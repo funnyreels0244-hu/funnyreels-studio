@@ -1,0 +1,14 @@
+.favstash-studio/
+exports/
+samples/
+work/*/video.mp4
+work/*/work-*
+work/*/snaps/
+work/*/voice/*.wav
+work/*/*.wav
+work/*/index.html
+work/*/_node.js
+work/*/assets/three.module.js
+work/*/assets/gsap.min.js
+__pycache__/
+*.mp4
