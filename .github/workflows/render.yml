@@ -47,6 +47,8 @@ jobs:
           python -m playwright install chromium-headless-shell
           [ -f ~/.cache/hyperframes/tts/models/kokoro-v1.0.onnx ] || .favstash-studio/runtime/node_modules/.bin/hyperframes tts "hello there" -v am_michael -o /tmp/t.wav
           [ -f /home/claude/models/small/model.bin ] || python -c "from huggingface_hub import snapshot_download as s; s('Systran/faster-whisper-small', local_dir='/home/claude/models/small')"
+          [ -d sfxlib ] || cat assets/sfxlib.tar.xz.* | xz -d | tar x
+          ls sfxlib | head
           python3 tools/hist/assemble.py
           gh release view renders >/dev/null 2>&1 || gh release create renders --title renders --notes "rendered videos (auto)"
       - name: Render queue
@@ -61,7 +63,7 @@ jobs:
             [ $(( $(date +%s) - start )) -gt 17000 ] && { echo "time budget used, rest next run"; break; }
             echo "::group::$e"
             python3 tools/hist/make.py work/$e voice page audio || { echo "BUILDFAIL $e"; echo "::endgroup::"; continue; }
-            bash tools/render.sh work/$e X; tail -3 /tmp/render-$e.log || true
+            bash tools/render.sh work/$e X; tail -5 /tmp/render-$e.log || true
             python3 tools/hist/make.py work/$e mux || true
             if [ -s "exports/$slug.mp4" ]; then
               python3 tools/qa/gate.py "exports/$slug.mp4" || true
