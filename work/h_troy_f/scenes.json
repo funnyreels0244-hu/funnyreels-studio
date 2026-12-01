@@ -1,0 +1,468 @@
+{
+"proj": [
+25,
+39
+],
+"bbox": [
+15,
+35,
+33,
+45
+],
+"layers": {
+"greek": [
+"world_bc1000.geojson",
+[
+"Greek city-states"
+]
+],
+"hitt": [
+"world_bc1500.geojson",
+[
+"Hittites"
+]
+],
+"turkey": [
+"world_2000.geojson",
+[
+"Turkey"
+]
+],
+"greece": [
+"world_2000.geojson",
+[
+"Greece"
+]
+]
+},
+"cities": {
+"Troy": [
+26.24,
+39.96
+],
+"Mycenae": [
+22.76,
+37.73
+],
+"Ithaca": [
+20.7,
+38.4
+]
+},
+"cast": {
+"ody": {
+"hat": "helmet",
+"robe": "#2a5aa0",
+"beard": "#3a2414",
+"pan": -0.2
+},
+"troj": {
+"hat": "helmet",
+"robe": "#c0302a",
+"pan": 0.2
+},
+"sch": {
+"hat": "hat",
+"robe": "#3a3a3a",
+"beard": "#7a4a22",
+"pan": 0.1
+}
+},
+"cam": [
+[
+25,
+39,
+70
+],
+[
+26.2,
+39.96,
+110
+],
+[
+26.2,
+39.96,
+120
+],
+[
+26.2,
+39.96,
+120
+],
+[
+26.2,
+39.96,
+110
+],
+[
+26.2,
+39.96,
+110
+],
+[
+24,
+39,
+60
+],
+[
+26.2,
+39.96,
+100
+],
+[
+26.2,
+39.96,
+120
+],
+[
+26.2,
+39.96,
+100
+],
+[
+26.2,
+39.96,
+100
+],
+[
+25,
+39,
+70
+]
+],
+"amb": [
+"wind",
+"shore",
+"crowd",
+"crowd",
+"night",
+"night",
+"wind",
+"wind",
+"crowd",
+"wind",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WAS THE TROJAN HORSE",
+"l2": "REAL OR JUST A STORY?"
+},
+{
+"type": "empire",
+"layer": "greece",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "turkey",
+"color": "#c0302a"
+},
+{
+"type": "icon",
+"kind": "horse",
+"at": [
+26,
+39.5
+],
+"s": 1.6
+}
+],
+[
+{
+"type": "city",
+"name": "Troy",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Mycenae",
+"dy": 60
+},
+{
+"type": "route",
+"from": "Mycenae",
+"to": "Troy",
+"dur": 2,
+"color": "#2a5aa0",
+"icon": "ship",
+"s": 0.7
+},
+{
+"type": "count",
+"from": 0,
+"to": 10,
+"suffix": " YEARS",
+"y": 560,
+"size": 110,
+"at_word": "ten",
+"dur": 0.8
+},
+{
+"type": "icon",
+"kind": "horse",
+"at": "Troy",
+"s": 1.6,
+"dx": -120,
+"dy": 140,
+"at_word": "horse",
+"sfx": "whoosh_heavy"
+},
+{
+"type": "label",
+"text": "THE LEGEND",
+"at": "Troy",
+"dy": -220,
+"size": 56
+}
+],
+[
+{
+"type": "token",
+"who": "ody",
+"at": "Troy",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"name": "ODYSSEUS"
+},
+{
+"type": "bubble",
+"text": "TRUST ME.\nTHEY'LL TAKE IT.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "troj",
+"at": "Troy",
+"s": 2.0,
+"dy": 330,
+"face": "wide",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "FREE HORSE!",
+"y": 520,
+"size": 110
+}
+],
+[
+{
+"type": "night"
+},
+{
+"type": "icon",
+"kind": "horse",
+"at": "Troy",
+"s": 1.6,
+"dy": 120
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Troy",
+"s": 1.2,
+"dx": 170,
+"dy": 60,
+"at_word": "falls",
+"sfx": "boom"
+},
+{
+"type": "stamp",
+"text": "TROY FALLS",
+"at_word": "falls",
+"y": 600,
+"color": "#7a2a1e",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "card",
+"title": "HOMER'S ILIAD",
+"icon": "book",
+"at_word": "iliad",
+"upto": "shows",
+"big": "NO HORSE",
+"bigy": 170,
+"bcolor": "#7a2a1e"
+},
+{
+"type": "stamp",
+"text": "ODYSSEY + ROMAN POETS",
+"at_word": "odyssey",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 70
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1870s",
+"color": "#3a3a3a"
+},
+{
+"type": "empire",
+"layer": "turkey",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Troy",
+"dy": 70
+},
+{
+"type": "token",
+"who": "sch",
+"at": "Troy",
+"s": 1.5,
+"dy": 280,
+"at_word": "heinrich",
+"name": "SCHLIEMANN"
+},
+{
+"type": "label",
+"text": "HISARLIK",
+"at": "Troy",
+"dy": -160,
+"size": 56,
+"at_word": "hisarlik"
+},
+{
+"type": "stamp",
+"text": "LAYER AFTER LAYER",
+"at_word": "layer",
+"y": 1250,
+"color": "#a07a1a",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "sch",
+"at": "Troy",
+"s": 2.0,
+"dy": 330,
+"face": "wide",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "I FOUND TROY!",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "PROBABLY TROY",
+"at_word": "agree",
+"y": 560,
+"color": "#2f7a4a",
+"size": 96
+},
+{
+"type": "ribbon",
+"text": "~1200 BC",
+"color": "#7a2a1e"
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Troy",
+"s": 1.2,
+"dy": 100,
+"at_word": "destroyed"
+},
+{
+"type": "stamp",
+"text": "DESTROYED",
+"at_word": "destroyed",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 96
+}
+],
+[
+{
+"type": "dim",
+"a": 0.3
+},
+{
+"type": "stamp",
+"text": "NO HORSE FOUND",
+"at_word": "found",
+"y": 560,
+"color": "#7a2a1e",
+"size": 96
+},
+{
+"type": "card",
+"title": "THEORIES",
+"at_word": "poetic",
+"upto": "earthquake",
+"items": [
+[
+"SIEGE ENGINE",
+"siege"
+],
+[
+"EARTHQUAKE",
+"earthquake"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "vs",
+"q": "THE TROJAN HORSE?",
+"left": {
+"label": "REAL",
+"color": "#2f7a4a",
+"who": "troj"
+},
+"right": {
+"label": "MYTH",
+"color": "#7a2a1e",
+"who": "ody"
+},
+"lt": "real",
+"rt": "myth"
+}
+]
+],
+"slug": "was-the-trojan-horse-real-v2",
+"bpm": 110,
+"short_of": "h_troy"
+}

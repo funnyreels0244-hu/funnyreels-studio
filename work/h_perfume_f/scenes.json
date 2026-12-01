@@ -1,0 +1,468 @@
+{
+"proj": [
+25,
+38
+],
+"bbox": [
+-5,
+60,
+25,
+52
+],
+"layers": {
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"france": [
+"world_2000.geojson",
+[
+"France"
+]
+]
+},
+"cities": {
+"Assur": [
+43.26,
+35.46
+],
+"Baghdad": [
+44.36,
+33.31
+],
+"Hamadan": [
+48.51,
+34.8
+],
+"Grasse": [
+6.92,
+43.66
+],
+"Paris": [
+2.35,
+48.86
+]
+},
+"cast": {
+"tapputi": {
+"hat": "queen",
+"robe": "#2a5aa0",
+"skin": "#b07a50",
+"hair": "#2a160c",
+"pan": -0.1
+},
+"french": {
+"hat": "hat",
+"robe": "#7a2aa0",
+"pan": 0.1
+},
+"sina": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a"
+}
+},
+"cam": [
+[
+25,
+38,
+26
+],
+[
+43.3,
+35.5,
+90
+],
+[
+43.3,
+35.5,
+90
+],
+[
+43.3,
+35.5,
+110
+],
+[
+44.4,
+33.3,
+90
+],
+[
+44.4,
+33.3,
+90
+],
+[
+48.5,
+34.8,
+90
+],
+[
+46,
+34,
+70
+],
+[
+6.9,
+43.7,
+90
+],
+[
+6.9,
+43.7,
+110
+],
+[
+25,
+38,
+28
+],
+[
+25,
+38,
+26
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED PERFUME?",
+"l2": "FRANCE OR THE MIDDLE EAST?"
+},
+{
+"type": "token",
+"who": "tapputi",
+"at": [
+43,
+35
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "french",
+"at": [
+7,
+44
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ASSYRIA \u00b7 ~1200 BC",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Assur",
+"dy": 70
+},
+{
+"type": "token",
+"who": "tapputi",
+"at": "Assur",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "tapputi",
+"name": "TAPPUTI"
+},
+{
+"type": "stamp",
+"text": "ROYAL PERFUMERS",
+"at_word": "royal",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "card",
+"title": "CLAY TABLET",
+"icon": "book",
+"items": [
+[
+"FLOWERS + OILS",
+"flowers"
+],
+[
+"HEAT + FILTER",
+"heating"
+]
+],
+"iy": 1080
+},
+{
+"type": "stamp",
+"text": "FIRST RECORDED CHEMIST",
+"at_word": "chemist",
+"y": 1400,
+"color": "#a07a1a",
+"size": 70
+}
+],
+[
+{
+"type": "token",
+"who": "tapputi",
+"at": "Assur",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "FIRST CHEMIST.\nALSO, I SMELL AMAZING.",
+"y": 520,
+"size": 76
+}
+],
+[
+{
+"type": "ribbon",
+"text": "BAGHDAD \u00b7 800s",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "card",
+"title": "AL-KINDI",
+"icon": "book",
+"big": "100+ RECIPES",
+"bigy": 170,
+"bcolor": "#2f7a4a"
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "~1000",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Hamadan",
+"dy": 70
+},
+{
+"type": "token",
+"who": "sina",
+"at": "Hamadan",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "sina",
+"name": "IBN SINA"
+},
+{
+"type": "stamp",
+"text": "ROSE WATER",
+"at_word": "rose",
+"y": 560,
+"color": "#c0302a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "DISTILLATION",
+"at_word": "distillation",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "card",
+"title": "ALEMBIC \u2190",
+"icon": "book",
+"items": [
+[
+"AL-INBIQ",
+"alembic"
+],
+[
+"ARABIC NAME",
+"arabic"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1600s\u20131700s",
+"color": "#7a2aa0"
+},
+{
+"type": "empire",
+"layer": "france",
+"color": "#7a2aa0"
+},
+{
+"type": "city",
+"name": "Grasse",
+"dy": 70
+},
+{
+"type": "token",
+"who": "french",
+"at": "Grasse",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "france"
+},
+{
+"type": "stamp",
+"text": "PERFUME CAPITAL",
+"at_word": "capital",
+"y": 1300,
+"color": "#7a2aa0",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "french",
+"at": "Grasse",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "PERFUME IS FRENCH.\nEVERYBODY KNOWS.",
+"y": 520,
+"size": 78
+}
+],
+[
+{
+"type": "stamp",
+"text": "FRANCE: THE BRAND",
+"at_word": "brand",
+"y": 560,
+"color": "#7a2aa0",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "MIDDLE EAST: THE SCIENCE",
+"at_word": "science",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 70
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED PERFUME?",
+"left": {
+"label": "MIDDLE EAST",
+"color": "#2f7a4a",
+"who": "tapputi",
+"size": 50
+},
+"right": {
+"label": "FRANCE",
+"color": "#7a2aa0",
+"who": "french"
+},
+"lt": "middle",
+"rt": "france"
+}
+]
+],
+"slug": "who-invented-perfume-middle-east-or-france-v2",
+"bpm": 104,
+"short_of": "h_perfume"
+}

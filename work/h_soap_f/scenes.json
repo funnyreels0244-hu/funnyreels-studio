@@ -1,0 +1,487 @@
+{
+"proj": [
+25,
+35
+],
+"bbox": [
+-10,
+50,
+25,
+48
+],
+"layers": {
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+],
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+],
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+]
+},
+"cities": {
+"Babylon": [
+44.42,
+32.54
+],
+"Aleppo": [
+37.16,
+36.2
+],
+"Rome": [
+12.5,
+41.9
+],
+"Castile": [
+-4.0,
+41.0
+]
+},
+"cast": {
+"roman": {
+"hat": "helmet",
+"robe": "#c0302a",
+"pan": -0.1
+},
+"aleppo": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+},
+"bab": {
+"hat": "crown",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#b07a50"
+}
+},
+"cam": [
+[
+25,
+35,
+26
+],
+[
+44.4,
+32.5,
+90
+],
+[
+20,
+36,
+40
+],
+[
+12.5,
+41.9,
+110
+],
+[
+40,
+33,
+50
+],
+[
+40,
+33,
+50
+],
+[
+37.2,
+36.2,
+100
+],
+[
+37.2,
+36.2,
+110
+],
+[
+15,
+40,
+30
+],
+[
+25,
+35,
+28
+],
+[
+12.5,
+41.9,
+110
+],
+[
+25,
+35,
+26
+]
+],
+"amb": [
+"crowd",
+"wind",
+"shore",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"shore",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED SOAP?",
+"l2": "BABYLON OR THE ARABS?"
+},
+{
+"type": "token",
+"who": "bab",
+"at": [
+44,
+32
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "aleppo",
+"at": [
+37,
+36
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "~2800 BC",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Babylon",
+"dy": 70
+},
+{
+"type": "token",
+"who": "bab",
+"at": "Babylon",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "mesopotamia"
+},
+{
+"type": "stamp",
+"text": "OIL + ASH",
+"at_word": "ash",
+"y": 560,
+"color": "#a07a1a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "FOR WOOL",
+"at_word": "wool",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#a07a1a",
+"at_word": "egyptians"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#c0302a",
+"at_word": "romans"
+},
+{
+"type": "stamp",
+"text": "OIL + SALTS",
+"at_word": "salts",
+"y": 560,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "SCRAPE IT OFF",
+"at_word": "scrape",
+"y": 1300,
+"color": "#c0302a",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "roman",
+"at": "Rome",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "VERY CLEAN.\nTRUST ME.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ISLAMIC GOLDEN AGE",
+"color": "#2f7a4a"
+},
+{
+"type": "stamp",
+"text": "HARD BARS",
+"at_word": "hard",
+"y": 560,
+"color": "#2f7a4a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "NICE SMELLS",
+"at_word": "smells",
+"y": 760,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "card",
+"title": "RECIPES",
+"icon": "book",
+"at_word": "recipes",
+"upto": "razi",
+"big": "AL-RAZI",
+"bigy": 170,
+"bcolor": "#2f7a4a"
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ALEPPO",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "syria",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Aleppo",
+"dy": 70
+},
+{
+"type": "token",
+"who": "aleppo",
+"at": "Aleppo",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "aleppo"
+},
+{
+"type": "stamp",
+"text": "OLIVE + LAUREL",
+"at_word": "laurel",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "aleppo",
+"at": "Aleppo",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "SMELL THAT.\nTHAT'S LAUREL.",
+"y": 520,
+"size": 90
+}
+],
+[
+{
+"type": "route",
+"from": "Aleppo",
+"to": "Castile",
+"dur": 2.5,
+"color": "#2f7a4a",
+"icon": "ship",
+"s": 0.6,
+"at_word": "bring"
+},
+{
+"type": "empire",
+"layer": "spain",
+"color": "#c0302a",
+"at_word": "spain"
+},
+{
+"type": "city",
+"name": "Castile",
+"dy": 70,
+"at_word": "castile"
+},
+{
+"type": "stamp",
+"text": "CASTILE SOAP",
+"at_word": "castile",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "BABYLON: FIRST SOAP-LIKE STUFF",
+"at_word": "first",
+"y": 560,
+"color": "#2a5aa0",
+"size": 60
+},
+{
+"type": "stamp",
+"text": "ARABS: THE REAL BAR",
+"at_word": "bar",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "roman",
+"at": "Rome",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "sad",
+"sweat": true
+},
+{
+"type": "bubble",
+"text": "FINE. I'LL STOP\nSCRAPING.",
+"y": 520,
+"size": 86
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED SOAP?",
+"left": {
+"label": "BABYLON",
+"color": "#2a5aa0",
+"who": "bab"
+},
+"right": {
+"label": "ARABS",
+"color": "#2f7a4a",
+"who": "aleppo"
+},
+"lt": "babylon",
+"rt": "arabs"
+}
+]
+],
+"slug": "who-invented-soap-babylon-or-arabs-v2",
+"bpm": 106,
+"short_of": "h_soap"
+}

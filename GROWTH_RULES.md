@@ -6,7 +6,8 @@ The **creative-director**, **animator** and **final-qa** agents must check every
 
 Format of each rule (from ECC growth-log): what we saw → root cause → rule → signal to watch.
 
-## R1. Length: 30–40 s, never over 42 s (since Dec 1)
+## R1. Length: aim 30–40 s, hard cap 44 s (since Dec 1)
+Why 44 not 42: the mid-video question adds ~2 s. Rather than cut the lines that give the other side of the story (accuracy first), the cap is 44 s. Voice speed 1.10, short question "Which side so far? Comment it."
 - **Seen:** on Instagram, people watched only 11–16 s of our 60–75 s reels (about 20%). On TikTok, a 60 s+ video needs about 40% completion to keep getting pushed.
 - **Root cause:** there are too many facts for how long viewers actually stay.
 - **Rule:** cut to the question, 3–4 strongest facts, 1 character punchline, and the VS card. Use `tools/hist/cut.py`.

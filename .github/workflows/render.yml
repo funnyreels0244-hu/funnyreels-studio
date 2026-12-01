@@ -1,0 +1,70 @@
+name: render
+# Renders every episode in queue/render.txt that has no video in the "renders" release yet,
+# then uploads the mp4 there. Runs on GitHub's machines: no laptop, no Claude session needed.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['queue/render.txt', 'work/**/scenes.json', 'tools/hist/runtime.js']
+  schedule:
+    - cron: '23 */4 * * *'
+concurrency: { group: render, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DO_NOT_TRACK: '1'
+      HYPERFRAMES_TELEMETRY: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Paths (scripts expect /home/claude/studio)
+        run: |
+          sudo mkdir -p /home/claude/models /home/claude/untrusted/skillvet
+          sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/studio
+          sudo chown -R "$USER" /home/claude
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-noto-color-emoji >/dev/null
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/hyperframes
+            ~/.cache/ms-playwright
+            /home/claude/models
+            .favstash-studio/runtime/node_modules
+          key: studio-v1-${{ hashFiles('tools/runtime-package.json') }}
+      - name: Install
+        run: |
+          mkdir -p .favstash-studio/runtime && cp tools/runtime-package.json .favstash-studio/runtime/package.json
+          (cd .favstash-studio/runtime && npm install --no-audit --no-fund --silent)
+          pip install -q kokoro-onnx==0.6.1 faster-whisper==1.2.1 soundfile scipy numpy playwright huggingface_hub
+          python -m playwright install chromium-headless-shell
+          [ -f ~/.cache/hyperframes/tts/models/kokoro-v1.0.onnx ] || .favstash-studio/runtime/node_modules/.bin/hyperframes tts "hello there" -v am_michael -o /tmp/t.wav
+          [ -f /home/claude/models/small/model.bin ] || python -c "from huggingface_hub import snapshot_download as s; s('Systran/faster-whisper-small', local_dir='/home/claude/models/small')"
+          python3 tools/hist/assemble.py
+          gh release view renders >/dev/null 2>&1 || gh release create renders --title renders --notes "rendered videos (auto)"
+      - name: Render queue
+        run: |
+          mkdir -p exports
+          have=$(gh release view renders --json assets -q '.assets[].name' || true)
+          start=$(date +%s)
+          for e in $(cat queue/render.txt); do
+            [ -d "work/$e" ] || continue
+            slug=$(python3 -c "import json;print(json.load(open('work/$e/scenes.json'))['slug'])")
+            echo "$have" | grep -qx "$slug.mp4" && continue
+            [ $(( $(date +%s) - start )) -gt 17000 ] && { echo "time budget used, rest next run"; break; }
+            echo "::group::$e"
+            python3 tools/hist/make.py work/$e voice page audio || { echo "BUILDFAIL $e"; echo "::endgroup::"; continue; }
+            bash tools/render.sh work/$e X; tail -3 /tmp/render-$e.log || true
+            python3 tools/hist/make.py work/$e mux || true
+            if [ -s "exports/$slug.mp4" ]; then
+              python3 tools/qa/gate.py "exports/$slug.mp4" || true
+              gh release upload renders "exports/$slug.mp4" --clobber && echo "UPLOADED $slug"
+            fi
+            rm -rf work/$e/work-* work/$e/video.mp4
+            echo "::endgroup::"
+          done

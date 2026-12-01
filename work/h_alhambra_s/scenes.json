@@ -1,0 +1,280 @@
+{
+"proj": [
+-4,
+38
+],
+"bbox": [
+-12,
+6,
+34,
+46
+],
+"layers": {
+"granada": [
+"world_1400.geojson",
+[
+"Granada"
+]
+],
+"castile": [
+"world_1400.geojson",
+[
+"Castile"
+]
+],
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+]
+},
+"cities": {
+"Granada": [
+-3.59,
+37.18
+],
+"Seville": [
+-5.98,
+37.39
+]
+},
+"cast": {
+"nasrid": {
+"hat": "kufi",
+"cap": "#c0302a",
+"robe": "#2f7a4a",
+"beard": "#1a0c06",
+"skin": "#c89a6a",
+"pan": -0.2
+},
+"isa": {
+"hat": "queen",
+"robe": "#c0302a",
+"skin": "#f0c8a0",
+"hair": "#7a4a22",
+"pan": 0.2
+},
+"irving": {
+"hat": "hat",
+"robe": "#2a3a6a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+-4,
+38,
+70
+],
+[
+-3.6,
+37.2,
+110
+],
+[
+-3.6,
+37.4,
+80
+],
+[
+-3.6,
+37.2,
+110
+],
+[
+-4,
+38,
+70
+],
+[
+-4,
+38,
+60
+]
+],
+"amb": [
+"wind",
+"wind",
+"crowd",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "THE ALHAMBRA:",
+"l2": "SPANISH OR ARAB?"
+},
+{
+"type": "empire",
+"layer": "spain",
+"color": "#c0302a"
+},
+{
+"type": "icon",
+"kind": "castle",
+"at": [
+-3.6,
+37.2
+],
+"s": 1.6,
+"dy": 40
+},
+{
+"type": "token",
+"who": "nasrid",
+"at": [
+-4,
+38
+],
+"s": 1.4,
+"dx": -200,
+"dy": 330,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "GRANADA \u00b7 1238",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "granada",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "castile",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Granada",
+"dy": 70
+},
+{
+"type": "token",
+"who": "nasrid",
+"at": "Granada",
+"s": 1.4,
+"dy": 280,
+"at_word": "muhammad",
+"name": "IBN AL-AHMAR"
+},
+{
+"type": "icon",
+"kind": "castle",
+"at": "Granada",
+"s": 1.2,
+"dx": 170,
+"dy": -40,
+"at_word": "palace"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "JANUARY 1492",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "castile",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "granada",
+"color": "#c0302a",
+"at_word": "surrenders"
+},
+{
+"type": "city",
+"name": "Granada",
+"dy": 70
+},
+{
+"type": "stamp",
+"text": "SURRENDER",
+"at_word": "surrenders",
+"y": 560,
+"color": "#c0302a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "+ COLUMBUS SAILS",
+"at_word": "columbus",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "isa",
+"at": "Granada",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"name": "ISABELLA"
+},
+{
+"type": "bubble",
+"text": "WE'LL TAKE\nTHE PALACE.",
+"y": 520,
+"size": 86
+}
+],
+[
+{
+"type": "empire",
+"layer": "spain",
+"color": "#c0302a"
+},
+{
+"type": "stamp",
+"text": "BUILT BY ARAB\nMUSLIM RULERS",
+"at_word": "built",
+"y": 560,
+"color": "#2f7a4a",
+"size": 72
+},
+{
+"type": "stamp",
+"text": "OWNED BY SPAIN\n500+ YEARS",
+"at_word": "owned",
+"y": 1250,
+"color": "#c0302a",
+"size": 72
+}
+],
+[
+{
+"type": "vs",
+"q": "THE ALHAMBRA IS...",
+"left": {
+"label": "SPANISH",
+"color": "#c0302a",
+"who": "isa"
+},
+"right": {
+"label": "ARAB",
+"color": "#2f7a4a",
+"who": "nasrid"
+},
+"lt": "spanish",
+"rt": "arab"
+}
+]
+],
+"slug": "is-the-alhambra-spanish-or-arab-short",
+"bpm": 96,
+"short_of": "h_alhambra"
+}

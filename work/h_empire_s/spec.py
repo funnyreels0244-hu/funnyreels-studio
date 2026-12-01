@@ -1,0 +1,11 @@
+CAST={'nar': ('am_michael', 1.0), 'gk': ('am_onyx', 0.95), 'vic': ('af_bella', 1.06)}
+LINES=[
+('nar', 'Biggest empire in history. The British, or the Mongols?', 0, 1.122, None),
+('nar', 'Within about seventy years, the Mongols control land from Korea to Eastern Europe. China, Persia, Russia. On horseback.', 0.3, 1.144, None),
+('nar', "It's the biggest connected land empire ever. One unbroken piece of land, about twenty four million square kilometers.", 0.3, 1.144, None),
+('nar', 'Which side so far? Comment it.', 0.2, 1.08, None),
+('nar', "By 1920, the British Empire covered about thirty five million square kilometers. Nearly a quarter of all land on Earth, and around a quarter of the world's people.", 0.3, 1.144, None),
+('gk', 'Ships are cheating.', 0.15, 1.045, None),
+('nar', 'So who had the bigger empire? The British, or the Mongols?', 0.3, 1.1, None),
+]
+HUMAN=['nar']

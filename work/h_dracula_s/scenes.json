@@ -1,0 +1,257 @@
+{
+"proj": [
+27,
+43
+],
+"bbox": [
+10,
+45,
+33,
+52
+],
+"layers": {
+"wal": [
+"world_1400.geojson",
+[
+"Principality of Wallachia"
+]
+],
+"otto": [
+"world_1400.geojson",
+[
+"Ottoman Empire"
+]
+],
+"romania": [
+"world_2000.geojson",
+[
+"Romania"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Targoviste": [
+25.46,
+44.93
+],
+"Edirne": [
+26.56,
+41.68
+],
+"Constantinople": [
+28.98,
+41.01
+]
+},
+"cast": {
+"vlad": {
+"hat": "crown",
+"robe": "#7a2a2a",
+"beard": "#1a0c06",
+"pan": -0.2
+},
+"mehmed": {
+"hat": "kufi",
+"cap": "#e8e8e8",
+"robe": "#2f7a4a",
+"beard": "#3a2414",
+"pan": 0.2
+},
+"kid": {
+"hat": "hat",
+"robe": "#7a2a2a",
+"pan": 0
+}
+},
+"cam": [
+[
+26,
+44,
+60
+],
+[
+25.5,
+44.9,
+100
+],
+[
+25.5,
+44.9,
+100
+],
+[
+25.5,
+44.9,
+80
+],
+[
+26,
+44,
+60
+]
+],
+"amb": [
+"wind",
+"wind",
+"fire",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "THE REAL DRACULA:",
+"l2": "HERO OR VILLAIN?"
+},
+{
+"type": "empire",
+"layer": "romania",
+"color": "#c0302a"
+},
+{
+"type": "token",
+"who": "vlad",
+"at": [
+25.5,
+45
+],
+"s": 1.6,
+"face": "angry"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "WALLACHIA \u00b7 1400s",
+"color": "#7a2a2a"
+},
+{
+"type": "empire",
+"layer": "wal",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Targoviste",
+"dy": 70
+},
+{
+"type": "token",
+"who": "vlad",
+"at": "Targoviste",
+"s": 1.5,
+"dy": 280,
+"at_word": "vlad",
+"name": "VLAD"
+},
+{
+"type": "card",
+"title": "DRACUL = DRAGON",
+"at_word": "dragon",
+"upto": "dragon",
+"big": "DRACULA",
+"bigy": 170,
+"bcolor": "#7a2a2a"
+},
+{
+"type": "stamp",
+"text": "SON OF THE DRAGON",
+"at_word": "son",
+"y": 1250,
+"color": "#7a2a2a",
+"size": 76
+}
+],
+[
+{
+"type": "empire",
+"layer": "wal",
+"color": "#c0302a"
+},
+{
+"type": "token",
+"who": "vlad",
+"at": "Targoviste",
+"s": 1.8,
+"dy": 330,
+"face": "angry",
+"at_word": "throne"
+},
+{
+"type": "stamp",
+"text": "THE IMPALER",
+"at_word": "impaling",
+"y": 560,
+"color": "#7a2a1e",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "THOUSANDS",
+"at_word": "thousands",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 96
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1897",
+"color": "#2a2a2a"
+},
+{
+"type": "card",
+"title": "BRAM STOKER",
+"icon": "book",
+"at_word": "stoker",
+"upto": "novel",
+"big": "\"DRACULA\"",
+"bigy": 170,
+"bcolor": "#7a2a2a"
+},
+{
+"type": "empire",
+"layer": "romania",
+"color": "#c0302a",
+"at_word": "romania"
+},
+{
+"type": "stamp",
+"text": "NATIONAL HERO?",
+"at_word": "hero",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "vs",
+"q": "VLAD THE IMPALER?",
+"left": {
+"label": "HERO",
+"color": "#2a5aa0",
+"who": "vlad"
+},
+"right": {
+"label": "VILLAIN",
+"color": "#7a2a1e",
+"who": "vlad"
+},
+"lt": "hero",
+"rt": "villain"
+}
+]
+],
+"slug": "vlad-the-impaler-hero-or-villain-short",
+"bpm": 112,
+"short_of": "h_dracula"
+}

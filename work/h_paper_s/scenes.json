@@ -1,0 +1,323 @@
+{
+"proj": [
+75,
+35
+],
+"bbox": [
+-15,
+125,
+10,
+55
+],
+"layers": {
+"han": [
+"world_100.geojson",
+[
+"Han"
+]
+],
+"tang": [
+"world_800.geojson",
+[
+"Tang Empire"
+]
+],
+"abbasid": [
+"world_800.geojson",
+[
+"Abbasid Caliphate"
+]
+],
+"umayyad": [
+"world_700.geojson",
+[
+"Umayyad Caliphate"
+]
+]
+},
+"cities": {
+"Luoyang": [
+112.45,
+34.62
+],
+"Talas": [
+72.25,
+42.52
+],
+"Samarkand": [
+66.96,
+39.65
+],
+"Baghdad": [
+44.4,
+33.3
+],
+"Xativa": [
+-0.52,
+38.99
+]
+},
+"cast": {
+"cai": {
+"hat": "scholar",
+"robe": "#c0302a",
+"beard": "#1a1a1a",
+"pan": -0.1
+},
+"harun": {
+"hat": "crown",
+"robe": "#2f7a4a",
+"beard": "#1a0c06",
+"skin": "#c89a6a",
+"pan": 0.2
+}
+},
+"cam": [
+[
+75,
+35,
+18
+],
+[
+112.4,
+34.6,
+90
+],
+[
+112.4,
+34.6,
+90
+],
+[
+70,
+41,
+70
+],
+[
+44.4,
+33.3,
+90
+],
+[
+75,
+35,
+20
+]
+],
+"amb": [
+"wind",
+"crowd",
+"crowd",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO GAVE THE WORLD PAPER?",
+"l2": "CHINA OR THE ARABS?"
+},
+{
+"type": "token",
+"who": "cai",
+"at": [
+100,
+35
+],
+"s": 1.4,
+"face": "smug",
+"prop": "scroll"
+},
+{
+"type": "token",
+"who": "harun",
+"at": [
+50,
+35
+],
+"s": 1.4,
+"face": "smug",
+"prop": "book"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "105 AD",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "han",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Luoyang",
+"dy": 70
+},
+{
+"type": "token",
+"who": "cai",
+"at": "Luoyang",
+"s": 1.5,
+"dy": 280,
+"at_word": "cai",
+"name": "CAI LUN",
+"prop": "scroll"
+},
+{
+"type": "card",
+"title": "THE RECIPE",
+"at_word": "bark",
+"upto": "pulp",
+"items": [
+[
+"TREE BARK",
+"bark"
+],
+[
+"RAGS",
+"rags"
+],
+[
+"FISHING NETS",
+"nets"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "751 \u00b7 TALAS",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "tang",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "abbasid",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Talas",
+"dy": 60
+},
+{
+"type": "city",
+"name": "Samarkand",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "sword",
+"at": "Talas",
+"s": 1,
+"dy": 100,
+"at_word": "battle"
+},
+{
+"type": "route",
+"from": "Talas",
+"to": "Samarkand",
+"dur": 2,
+"color": "#2f7a4a",
+"icon": "person",
+"s": 0.6,
+"at_word": "prisoners"
+},
+{
+"type": "label",
+"text": "THE STORY GOES",
+"at": "Talas",
+"dy": -200,
+"size": 48
+}
+],
+[
+{
+"type": "dim",
+"a": 0.2
+},
+{
+"type": "stamp",
+"text": "DEBATED",
+"at_word": "argue",
+"y": 560,
+"color": "#7a2a1e",
+"size": 96
+},
+{
+"type": "empire",
+"layer": "abbasid",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "ribbon",
+"text": "790s",
+"color": "#2f7a4a"
+},
+{
+"type": "stamp",
+"text": "PAPER MILL",
+"at_word": "mill",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO GETS PAPER?",
+"left": {
+"label": "CHINA",
+"color": "#c0302a",
+"who": "cai"
+},
+"right": {
+"label": "ARABS",
+"color": "#2f7a4a",
+"who": "harun"
+},
+"lt": "china",
+"rt": "arabs"
+}
+]
+],
+"slug": "who-gave-the-world-paper-china-or-arabs-short",
+"bpm": 104,
+"short_of": "h_paper"
+}

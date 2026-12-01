@@ -1,0 +1,269 @@
+{
+"proj": [
+10,
+47
+],
+"bbox": [
+-10,
+35,
+38,
+58
+],
+"layers": {
+"otto": [
+"world_1600.geojson",
+[
+"Ottoman Empire"
+]
+],
+"austria": [
+"world_2000.geojson",
+[
+"Austria"
+]
+],
+"france": [
+"world_2000.geojson",
+[
+"France"
+]
+]
+},
+"cities": {
+"Vienna": [
+16.37,
+48.21
+],
+"Paris": [
+2.35,
+48.86
+]
+},
+"cast": {
+"zang": {
+"hat": "hat",
+"robe": "#c0302a",
+"beard": "#3a2414",
+"pan": 0.1
+},
+"paris": {
+"hat": "veil",
+"veil": "#2a5aa0",
+"robe": "#2a5aa0",
+"pan": -0.2
+},
+"baker": {
+"hat": "scholar",
+"robe": "#e8e8e8",
+"pan": 0
+}
+},
+"cam": [
+[
+10,
+47,
+40
+],
+[
+16.4,
+48.2,
+100
+],
+[
+16.4,
+48.2,
+90
+],
+[
+16.4,
+48.2,
+100
+],
+[
+2.35,
+48.86,
+90
+],
+[
+10,
+47,
+40
+]
+],
+"amb": [
+"wind",
+"night",
+"wind",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "IS THE CROISSANT",
+"l2": "FRENCH OR AUSTRIAN?"
+},
+{
+"type": "empire",
+"layer": "france",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "austria",
+"color": "#c0302a"
+},
+{
+"type": "token",
+"who": "baker",
+"at": [
+9,
+47
+],
+"s": 1.5,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "VIENNA \u00b7 1683",
+"color": "#7a2a1e"
+},
+{
+"type": "night"
+},
+{
+"type": "empire",
+"layer": "otto",
+"color": "#2f7a4a",
+"reveal": 2,
+"from": "Vienna"
+},
+{
+"type": "city",
+"name": "Vienna",
+"dy": 70
+},
+{
+"type": "label",
+"text": "THE FAMOUS STORY",
+"at": "Vienna",
+"dy": -200,
+"size": 50
+},
+{
+"type": "token",
+"who": "baker",
+"at": "Vienna",
+"s": 1.4,
+"dy": 280,
+"at_word": "bakers",
+"name": "BAKERS",
+"face": "wide"
+},
+{
+"type": "stamp",
+"text": "TUNNELS!",
+"at_word": "digging",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "dim",
+"a": 0.35
+},
+{
+"type": "stamp",
+"text": "NO PROOF",
+"at_word": "proof",
+"y": 600,
+"size": 120,
+"color": "#7a2a1e"
+},
+{
+"type": "shake",
+"at_word": "proof"
+}
+],
+[
+{
+"type": "empire",
+"layer": "austria",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Vienna",
+"dy": 70
+},
+{
+"type": "card",
+"title": "WHAT IS REAL",
+"at_word": "real",
+"big": "THE KIPFERL",
+"bigy": 170,
+"bcolor": "#c0302a"
+},
+{
+"type": "stamp",
+"text": "FOR CENTURIES",
+"at_word": "centuries",
+"y": 1250,
+"size": 84
+}
+],
+[
+{
+"type": "stamp",
+"text": "FLAKY. BUTTERY.\nLAYERED.",
+"at_word": "flaky",
+"y": 560,
+"color": "#a07a1a",
+"size": 78
+},
+{
+"type": "stamp",
+"text": "EARLY 1900s",
+"at_word": "early",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 96
+},
+{
+"type": "token",
+"who": "paris",
+"at": "Paris",
+"s": 1.6,
+"dy": 380,
+"face": "smug"
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO OWNS THE CROISSANT?",
+"left": {
+"label": "FRANCE",
+"color": "#2a5aa0",
+"who": "paris"
+},
+"right": {
+"label": "AUSTRIA",
+"color": "#c0302a",
+"who": "zang"
+},
+"lt": "france",
+"rt": "austria"
+}
+]
+],
+"slug": "is-the-croissant-french-or-austrian-short",
+"bpm": 104,
+"short_of": "h_croissant"
+}

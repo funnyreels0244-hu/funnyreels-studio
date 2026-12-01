@@ -1,0 +1,346 @@
+{
+"proj": [
+38,
+33
+],
+"bbox": [
+25,
+50,
+25,
+42
+],
+"layers": {
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"armenia": [
+"world_2000.geojson",
+[
+"Armenia"
+]
+],
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+]
+},
+"cities": {
+"Tikrit": [
+43.68,
+34.6
+],
+"Dvin": [
+44.57,
+40.0
+],
+"Damascus": [
+36.29,
+33.51
+],
+"Cairo": [
+31.24,
+30.04
+],
+"Hattin": [
+35.45,
+32.8
+],
+"Jerusalem": [
+35.21,
+31.77
+]
+},
+"cast": {
+"saladin": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+},
+"shirkuh": {
+"hat": "turban",
+"robe": "#7a2a2a",
+"beard": "#3a2414",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"crus": {
+"hat": "helmet",
+"robe": "#c8c8c8"
+}
+},
+"cam": [
+[
+38,
+33,
+40
+],
+[
+44.5,
+37.5,
+60
+],
+[
+36.3,
+33.5,
+80
+],
+[
+36.3,
+33.5,
+80
+],
+[
+35.4,
+32.3,
+100
+],
+[
+38,
+33,
+40
+],
+[
+38,
+33,
+36
+]
+],
+"amb": [
+"wind",
+"wind",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "SALADIN:",
+"l2": "KURDISH OR ARAB?"
+},
+{
+"type": "token",
+"who": "saladin",
+"at": [
+38,
+33
+],
+"s": 1.6,
+"screen": [
+540,
+1050
+],
+"face": "smug",
+"sparkle": true
+}
+],
+[
+{
+"type": "empire",
+"layer": "armenia",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Dvin",
+"dy": 70
+},
+{
+"type": "route",
+"from": "Dvin",
+"to": "Tikrit",
+"dur": 2,
+"color": "#c0302a",
+"at_word": "come"
+},
+{
+"type": "stamp",
+"text": "KURDISH FAMILY",
+"at_word": "kurdish",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "syria",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Damascus",
+"dy": 70
+},
+{
+"type": "token",
+"who": "saladin",
+"at": "Damascus",
+"s": 1.4,
+"screen": [
+540,
+1080
+],
+"at_word": "grows"
+},
+{
+"type": "stamp",
+"text": "SPEAKS ARABIC",
+"at_word": "arabic",
+"y": 560,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "route",
+"from": "Damascus",
+"to": "Cairo",
+"dur": 2,
+"color": "#2f7a4a",
+"at_word": "egypt"
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1187 \u00b7 HATTIN",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Hattin",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Jerusalem",
+"dy": 60,
+"at_word": "jerusalem"
+},
+{
+"type": "shake",
+"at_word": "crushes"
+},
+{
+"type": "token",
+"who": "crus",
+"at": "Hattin",
+"s": 1.3,
+"screen": [
+760,
+1080
+],
+"face": "sad",
+"sweat": true
+},
+{
+"type": "token",
+"who": "saladin",
+"at": "Hattin",
+"s": 1.4,
+"screen": [
+320,
+1080
+],
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "JERUSALEM SURRENDERS",
+"at_word": "surrenders",
+"y": 560,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "stamp",
+"text": "KURDISH FAMILY",
+"at_word": "kurdish",
+"y": 560,
+"color": "#c0302a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "ARABIC LANGUAGE + CULTURE",
+"at_word": "culture",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 70
+},
+{
+"type": "token",
+"who": "saladin",
+"at": [
+38,
+33
+],
+"s": 1.6,
+"screen": [
+540,
+960
+],
+"face": "wide"
+}
+],
+[
+{
+"type": "vs",
+"q": "WHAT WAS SALADIN?",
+"left": {
+"label": "KURDISH",
+"color": "#c0302a",
+"who": "saladin"
+},
+"right": {
+"label": "ARAB",
+"color": "#2f7a4a",
+"who": "saladin"
+},
+"lt": "kurdish",
+"rt": "arab"
+}
+]
+],
+"slug": "was-saladin-kurdish-or-arab-short",
+"bpm": 106,
+"short_of": "h_saladin"
+}

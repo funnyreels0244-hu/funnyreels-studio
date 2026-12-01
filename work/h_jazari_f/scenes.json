@@ -1,0 +1,443 @@
+{
+"proj": [
+20,
+45
+],
+"bbox": [
+-12,
+50,
+30,
+58
+],
+"layers": {
+"uk": [
+"world_1800.geojson",
+[
+"United Kingdom"
+]
+],
+"turkey": [
+"world_2000.geojson",
+[
+"Turkey"
+]
+]
+},
+"cities": {
+"London": [
+-0.13,
+51.51
+],
+"Diyarbakir": [
+40.23,
+37.91
+]
+},
+"cast": {
+"ada": {
+"hat": "queen",
+"robe": "#7a3a9a",
+"skin": "#f0c8a0",
+"hair": "#3a2414",
+"pan": 0.2
+},
+"jaz": {
+"hat": "scholar",
+"robe": "#2f7a4a",
+"beard": "#3a2414",
+"skin": "#c89a6a",
+"pan": -0.2
+},
+"robot": {
+"hat": "helmet",
+"robe": "#a0a8b0",
+"pan": 0
+}
+},
+"cam": [
+[
+20,
+45,
+26
+],
+[
+-0.13,
+51.5,
+90
+],
+[
+-0.13,
+51.5,
+90
+],
+[
+-0.13,
+51.5,
+110
+],
+[
+40.2,
+37.9,
+90
+],
+[
+40.2,
+37.9,
+90
+],
+[
+40.2,
+37.9,
+90
+],
+[
+40.2,
+37.9,
+110
+],
+[
+40.2,
+37.9,
+90
+],
+[
+20,
+45,
+30
+],
+[
+20,
+45,
+28
+]
+],
+"amb": [
+"wind",
+"crowd",
+"night",
+"crowd",
+"wind",
+"wind",
+"shore",
+"crowd",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "FIRST PROGRAMMER EVER?",
+"l2": "ADA LOVELACE OR AL-JAZARI?"
+},
+{
+"type": "token",
+"who": "ada",
+"at": [
+5,
+47
+],
+"s": 1.4,
+"face": "smug"
+},
+{
+"type": "token",
+"who": "jaz",
+"at": [
+35,
+42
+],
+"s": 1.4,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "LONDON \u00b7 1843",
+"color": "#7a3a9a"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#7a3a9a"
+},
+{
+"type": "city",
+"name": "London",
+"dy": 70
+},
+{
+"type": "token",
+"who": "ada",
+"at": "London",
+"s": 1.5,
+"dy": 280,
+"at_word": "ada",
+"name": "ADA LOVELACE",
+"prop": "book"
+},
+{
+"type": "card",
+"title": "ANALYTICAL ENGINE",
+"icon": "box",
+"at_word": "machine",
+"upto": "engine",
+"big": "NEVER FINISHED",
+"bigy": 170,
+"bcolor": "#7a2a1e"
+}
+],
+[
+{
+"type": "empire",
+"layer": "uk",
+"color": "#7a3a9a"
+},
+{
+"type": "stamp",
+"text": "STEP BY STEP",
+"at_word": "step",
+"y": 560,
+"color": "#7a3a9a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "\"FIRST PROGRAM\"",
+"at_word": "program",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 96
+},
+{
+"type": "icon",
+"kind": "scroll",
+"at": "London",
+"s": 1.2,
+"dy": 100
+}
+],
+[
+{
+"type": "token",
+"who": "ada",
+"at": "London",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "IT COULD DO MORE\nTHAN MATH, TOO.",
+"y": 520,
+"size": 74
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1206",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "turkey",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Diyarbakir",
+"dy": 70
+},
+{
+"type": "token",
+"who": "jaz",
+"at": "Diyarbakir",
+"s": 1.5,
+"dy": 280,
+"at_word": "jazari",
+"name": "AL-JAZARI",
+"prop": "book"
+},
+{
+"type": "count",
+"from": 0,
+"to": 600,
+"prefix": "~",
+"suffix": " YEARS EARLIER",
+"y": 1250,
+"size": 80,
+"at_word": "hundred",
+"dur": 1.2
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "card",
+"title": "AL-JAZARI'S MACHINES",
+"at_word": "water",
+"upto": "music",
+"items": [
+[
+"WATER CLOCKS",
+"water"
+],
+[
+"ROBOT SERVANT",
+"servant"
+],
+[
+"ROBOT BAND",
+"band"
+]
+],
+"iy": 1050
+},
+{
+"type": "token",
+"who": "robot",
+"at": "Diyarbakir",
+"s": 1.5,
+"dy": 380,
+"at_word": "robot",
+"name": "ROBOT",
+"face": "smug"
+}
+],
+[
+{
+"type": "token",
+"who": "jaz",
+"at": "Diyarbakir",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "MY ROBOTS\nPLAY DRUMS.",
+"y": 520,
+"size": 92
+}
+],
+[
+{
+"type": "icon",
+"kind": "box",
+"at": "Diyarbakir",
+"s": 1.3,
+"dy": 100,
+"at_word": "pegs"
+},
+{
+"type": "stamp",
+"text": "MOVE THE PEGS",
+"at_word": "pegs",
+"y": 560,
+"color": "#2f7a4a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "PROGRAMMABLE?",
+"at_word": "programmable",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "ada",
+"at": [
+5,
+47
+],
+"s": 1.6,
+"screen": [
+300,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "jaz",
+"at": [
+35,
+42
+],
+"s": 1.6,
+"screen": [
+780,
+1050
+],
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "PEGS",
+"at_word": "pegs",
+"y": 560,
+"color": "#2f7a4a",
+"size": 100,
+"x": 300
+},
+{
+"type": "stamp",
+"text": "CODE",
+"at_word": "code",
+"y": 560,
+"color": "#7a3a9a",
+"size": 100,
+"x": 780
+}
+],
+[
+{
+"type": "vs",
+"q": "FIRST PROGRAMMER?",
+"left": {
+"label": "ADA",
+"color": "#7a3a9a",
+"who": "ada"
+},
+"right": {
+"label": "AL-JAZARI",
+"color": "#2f7a4a",
+"who": "jaz",
+"size": 56
+},
+"lt": "ada",
+"rt": "jazari"
+}
+]
+],
+"slug": "first-programmer-ada-lovelace-or-al-jazari-v2",
+"bpm": 108,
+"short_of": "h_jazari"
+}

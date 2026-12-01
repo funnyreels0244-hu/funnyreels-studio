@@ -1,0 +1,307 @@
+{
+"proj": [
+-2,
+52
+],
+"bbox": [
+-12,
+12,
+46,
+60
+],
+"layers": {
+"saxons": [
+"world_500.geojson",
+[
+"Anglo-Saxons",
+"Saxons"
+]
+],
+"eng": [
+"world_1100.geojson",
+[
+"England"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Glastonbury": [
+-2.71,
+51.15
+],
+"Monmouth": [
+-2.71,
+51.81
+],
+"Badon?": [
+-2.36,
+51.38
+]
+},
+"cast": {
+"arthur": {
+"hat": "crown",
+"robe": "#c0302a",
+"beard": "#7a4a22",
+"pan": 0
+},
+"geoff": {
+"hat": "scholar",
+"robe": "#3a3a3a",
+"pan": 0.2
+},
+"monk": {
+"hat": "hood",
+"robe": "#6a4a2a",
+"pan": -0.2
+},
+"gildas": {
+"hat": "hood",
+"robe": "#4a3a2a",
+"beard": "#e8e8e8",
+"pan": 0
+}
+},
+"cam": [
+[
+-2,
+53,
+50
+],
+[
+-2,
+52.5,
+70
+],
+[
+-2.7,
+51.8,
+90
+],
+[
+-2.7,
+51.8,
+90
+],
+[
+-2.7,
+51.15,
+90
+],
+[
+-2.7,
+51.15,
+110
+],
+[
+-2,
+53,
+50
+]
+],
+"amb": [
+"wind",
+"wind",
+"crowd",
+"crowd",
+"fire",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WAS KING ARTHUR REAL?",
+"l2": "OR A LEGEND?"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#c0302a"
+},
+{
+"type": "token",
+"who": "arthur",
+"at": [
+-2,
+53
+],
+"s": 1.6,
+"face": "smug",
+"prop": "sword"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "~830 AD",
+"color": "#3a3a3a"
+},
+{
+"type": "card",
+"title": "FIRST MENTION",
+"icon": "book",
+"at_word": "history",
+"big": "12 BATTLES",
+"bigy": 170,
+"bcolor": "#c0302a"
+},
+{
+"type": "count",
+"from": 0,
+"to": 300,
+"suffix": " YEARS LATER",
+"y": 1250,
+"size": 86,
+"at_word": "three",
+"dur": 1.2
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1136",
+"color": "#3a3a3a"
+},
+{
+"type": "empire",
+"layer": "eng",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Monmouth",
+"dy": 70
+},
+{
+"type": "token",
+"who": "geoff",
+"at": "Monmouth",
+"s": 1.5,
+"dy": 280,
+"at_word": "geoffrey",
+"name": "GEOFFREY OF MONMOUTH",
+"prop": "book"
+},
+{
+"type": "stamp",
+"text": "SUPERSTAR KING",
+"at_word": "superstar",
+"y": 1250,
+"color": "#c0302a",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1191",
+"color": "#6a4a2a"
+},
+{
+"type": "city",
+"name": "Glastonbury",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Glastonbury",
+"s": 1,
+"dx": -170,
+"dy": 100,
+"at_word": "fire"
+},
+{
+"type": "icon",
+"kind": "skull",
+"at": "Glastonbury",
+"s": 1,
+"dx": 150,
+"dy": 150,
+"at_word": "grave"
+},
+{
+"type": "token",
+"who": "monk",
+"at": "Glastonbury",
+"s": 1.4,
+"dy": 320,
+"at_word": "monks",
+"name": "MONKS"
+},
+{
+"type": "stamp",
+"text": "NEEDED MONEY",
+"at_word": "money",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "monk",
+"at": "Glastonbury",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "GREAT TIMING.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "KING ARTHUR?",
+"left": {
+"label": "REAL",
+"color": "#2f7a4a",
+"who": "arthur"
+},
+"right": {
+"label": "LEGEND",
+"color": "#7a3a9a",
+"who": "geoff"
+},
+"lt": "real",
+"rt": "legend"
+}
+]
+],
+"slug": "was-king-arthur-real-short",
+"bpm": 100,
+"short_of": "h_arthur"
+}

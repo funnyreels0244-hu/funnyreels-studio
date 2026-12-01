@@ -1,0 +1,508 @@
+{
+"proj": [
+25,
+33
+],
+"bbox": [
+-15,
+60,
+20,
+50
+],
+"layers": {
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+]
+},
+"cities": {
+"Alexandria": [
+29.9,
+31.2
+],
+"Baghdad": [
+44.36,
+33.31
+],
+"Shiraz": [
+52.53,
+29.59
+],
+"Toledo": [
+-4.02,
+39.86
+]
+},
+"cast": {
+"alsufi": {
+"hat": "turban",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+},
+"monk": {
+"hat": "hood",
+"robe": "#7a4a22",
+"pan": -0.1
+},
+"ptolemy": {
+"hat": "scholar",
+"robe": "#e8e8e8",
+"beard": "#c8c8c8"
+}
+},
+"cam": [
+[
+25,
+33,
+26
+],
+[
+29.9,
+31.2,
+90
+],
+[
+44.4,
+33.3,
+90
+],
+[
+52.5,
+29.6,
+90
+],
+[
+52.5,
+29.6,
+110
+],
+[
+52.5,
+29.6,
+110
+],
+[
+52.5,
+29.6,
+80
+],
+[
+-4,
+39.9,
+90
+],
+[
+-4,
+39.9,
+90
+],
+[
+-4,
+39.9,
+110
+],
+[
+25,
+33,
+30
+],
+[
+25,
+33,
+28
+]
+],
+"amb": [
+"night",
+"shore",
+"crowd",
+"night",
+"night",
+"night",
+"night",
+"crowd",
+"night",
+"crowd",
+"night",
+null
+],
+"lines": [
+[
+{
+"type": "night"
+},
+{
+"type": "title",
+"l1": "WHY DO STARS HAVE",
+"l2": "ARABIC NAMES?"
+},
+{
+"type": "stamp",
+"text": "BETELGEUSE",
+"at_word": "betelgeuse",
+"y": 560,
+"color": "#a07a1a",
+"size": 80,
+"rot": 0.05
+},
+{
+"type": "stamp",
+"text": "RIGEL",
+"at_word": "rigel",
+"y": 760,
+"color": "#2a5aa0",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "ALDEBARAN",
+"at_word": "aldebaran",
+"y": 960,
+"color": "#c0302a",
+"size": 80,
+"rot": -0.05
+},
+{
+"type": "stamp",
+"text": "VEGA",
+"at_word": "vega",
+"y": 1160,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ALEXANDRIA \u00b7 ~150 AD",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Alexandria",
+"dy": 70
+},
+{
+"type": "token",
+"who": "ptolemy",
+"at": "Alexandria",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "ptolemy",
+"name": "PTOLEMY"
+},
+{
+"type": "count",
+"from": 0,
+"to": 1000,
+"prefix": "~",
+"suffix": " STARS",
+"y": 560,
+"size": 100,
+"at_word": "thousand",
+"dur": 1.2
+}
+],
+[
+{
+"type": "ribbon",
+"text": "BAGHDAD \u00b7 800s",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "book",
+"at": "Baghdad",
+"s": 1.3,
+"dy": 140,
+"at_word": "translates"
+},
+{
+"type": "stamp",
+"text": "ALMAGEST",
+"at_word": "almagest",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 110
+}
+],
+[
+{
+"type": "ribbon",
+"text": "964",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Shiraz",
+"dy": 70
+},
+{
+"type": "token",
+"who": "alsufi",
+"at": "Shiraz",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "sufi",
+"name": "AL-SUFI"
+},
+{
+"type": "card",
+"title": "BOOK OF FIXED STARS",
+"icon": "book",
+"at_word": "book",
+"upto": "every",
+"big": "ALL 48",
+"bigy": 170,
+"bcolor": "#2a5aa0"
+}
+],
+[
+{
+"type": "night"
+},
+{
+"type": "token",
+"who": "alsufi",
+"at": "Shiraz",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "ALSO, I FOUND A\nLITTLE CLOUD.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "night"
+},
+{
+"type": "stamp",
+"text": "ANDROMEDA GALAXY",
+"at_word": "andromeda",
+"y": 560,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "FIRST RECORD",
+"at_word": "first",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "TOLEDO \u00b7 1100s",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "spain",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Toledo",
+"dy": 70
+},
+{
+"type": "route",
+"from": "Baghdad",
+"to": "Toledo",
+"dur": 2.5,
+"color": "#c0302a",
+"at_word": "translates"
+},
+{
+"type": "stamp",
+"text": "ARABIC \u2192 LATIN",
+"at_word": "latin",
+"y": 560,
+"color": "#c0302a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "SOMETIMES BADLY",
+"at_word": "badly",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 90
+}
+],
+[
+{
+"type": "card",
+"title": "YAD AL-JAWZA",
+"icon": "book",
+"items": [
+[
+"THE HAND OF THE GIANT",
+"hand"
+],
+[
+"\u2192 BETELGEUSE",
+"stuck"
+]
+],
+"iy": 1100
+},
+{
+"type": "stamp",
+"text": "MISREAD",
+"at_word": "misread",
+"y": 1400,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "monk",
+"at": "Toledo",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "CLOSE ENOUGH.",
+"y": 520,
+"size": 110
+}
+],
+[
+{
+"type": "night"
+},
+{
+"type": "stamp",
+"text": "ALDEBARAN = THE FOLLOWER",
+"at_word": "aldebaran",
+"y": 560,
+"color": "#c0302a",
+"size": 70
+},
+{
+"type": "stamp",
+"text": "RIGEL = FOOT",
+"at_word": "rigel",
+"y": 860,
+"color": "#2a5aa0",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "VEGA = SWOOPING EAGLE",
+"at_word": "vega",
+"y": 1160,
+"color": "#2f7a4a",
+"size": 70
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO NAMED THE STARS?",
+"left": {
+"label": "GREEKS",
+"color": "#2a5aa0",
+"who": "ptolemy"
+},
+"right": {
+"label": "ARABIC",
+"color": "#2f7a4a",
+"who": "alsufi"
+},
+"lt": "greeks",
+"rt": "arabic"
+}
+]
+],
+"slug": "why-do-stars-have-arabic-names-v2",
+"bpm": 100,
+"short_of": "h_stars"
+}

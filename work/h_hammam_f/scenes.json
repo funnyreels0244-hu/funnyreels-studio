@@ -1,0 +1,472 @@
+{
+"proj": [
+25,
+38
+],
+"bbox": [
+0,
+50,
+25,
+48
+],
+"layers": {
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+],
+"jordan": [
+"world_2000.geojson",
+[
+"Jordan"
+]
+],
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"turkey": [
+"world_2000.geojson",
+[
+"Turkey"
+]
+],
+"rome": [
+"world_100.geojson",
+[
+"Roman Empire"
+]
+],
+"umayyad": [
+"world_700.geojson",
+[
+"Umayyad Caliphate"
+]
+]
+},
+"cities": {
+"Rome": [
+12.5,
+41.9
+],
+"Qusayr Amra": [
+36.58,
+31.8
+],
+"Baghdad": [
+44.36,
+33.31
+],
+"Istanbul": [
+28.98,
+41.01
+]
+},
+"cast": {
+"roman": {
+"hat": "helmet",
+"robe": "#c0302a",
+"pan": -0.1
+},
+"arab": {
+"hat": "kufi",
+"cap": "#e8e8e8",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+25,
+38,
+24
+],
+[
+12.5,
+41.9,
+60
+],
+[
+12.5,
+41.9,
+110
+],
+[
+8,
+45,
+35
+],
+[
+36.6,
+31.8,
+90
+],
+[
+36.6,
+31.8,
+90
+],
+[
+36.6,
+31.8,
+80
+],
+[
+36.6,
+31.8,
+110
+],
+[
+44.4,
+33.3,
+90
+],
+[
+29,
+41,
+90
+],
+[
+25,
+38,
+26
+],
+[
+25,
+38,
+24
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"crowd",
+"wind",
+"desert",
+"desert",
+"desert",
+"desert",
+"crowd",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED THE HAMMAM?",
+"l2": "ROMANS OR ARABS?"
+},
+{
+"type": "token",
+"who": "roman",
+"at": [
+12,
+42
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "arab",
+"at": [
+37,
+32
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "empire",
+"layer": "rome",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Rome",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "temple",
+"at": "Rome",
+"s": 1.3,
+"dy": 140
+},
+{
+"type": "card",
+"title": "THERMAE",
+"icon": "box",
+"items": [
+[
+"HOT ROOM",
+"hot"
+],
+[
+"WARM ROOM",
+"warm"
+],
+[
+"COLD ROOM",
+"cold"
+]
+],
+"iy": 1050
+}
+],
+[
+{
+"type": "token",
+"who": "roman",
+"at": "Rome",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "WE BASICALLY INVENTED\nBEING CLEAN.",
+"y": 520,
+"size": 76
+}
+],
+[
+{
+"type": "stamp",
+"text": "ROME FALLS",
+"at_word": "falls",
+"y": 560,
+"color": "#7a2a1e",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "BATHS DIE OUT",
+"at_word": "die",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "700s",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "umayyad",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Qusayr Amra",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "castle",
+"at": "Qusayr Amra",
+"s": 1.3,
+"dy": 140
+},
+{
+"type": "stamp",
+"text": "DESERT PALACE BATHS",
+"at_word": "desert",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 76
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "stamp",
+"text": "NO COLD POOL",
+"at_word": "cold",
+"y": 560,
+"color": "#2a5aa0",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "BIGGER LOUNGES",
+"at_word": "bigger",
+"y": 760,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "EVERY TOWN",
+"at_word": "every",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "arab",
+"at": "Qusayr Amra",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "COLD POOL?\nNAH, WE'RE GOOD.",
+"y": 520,
+"size": 90
+}
+],
+[
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "count",
+"from": 0,
+"to": 60000,
+"suffix": " BATHS?",
+"y": 560,
+"size": 100,
+"at_word": "sixty",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "EXAGGERATED",
+"at_word": "exaggerated",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "turkey",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Istanbul",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "dome",
+"at": "Istanbul",
+"s": 1.4,
+"dy": 140
+},
+{
+"type": "stamp",
+"text": "\"TURKISH BATH\"",
+"at_word": "turkish",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "ROMANS: FIRST VERSION",
+"at_word": "first",
+"y": 560,
+"color": "#c0302a",
+"size": 76
+},
+{
+"type": "stamp",
+"text": "HAMMAM: ISLAMIC WORLD",
+"at_word": "islamic",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 76
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED THE HAMMAM?",
+"left": {
+"label": "ROMANS",
+"color": "#c0302a",
+"who": "roman"
+},
+"right": {
+"label": "ARABS",
+"color": "#2f7a4a",
+"who": "arab"
+},
+"lt": "romans",
+"rt": "arabs"
+}
+]
+],
+"slug": "who-invented-the-hammam-romans-or-arabs-v2",
+"bpm": 104,
+"short_of": "h_hammam"
+}

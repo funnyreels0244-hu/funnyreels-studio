@@ -1,0 +1,533 @@
+{
+"proj": [
+38,
+33
+],
+"bbox": [
+25,
+50,
+25,
+42
+],
+"layers": {
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"armenia": [
+"world_2000.geojson",
+[
+"Armenia"
+]
+],
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+]
+},
+"cities": {
+"Tikrit": [
+43.68,
+34.6
+],
+"Dvin": [
+44.57,
+40.0
+],
+"Damascus": [
+36.29,
+33.51
+],
+"Cairo": [
+31.24,
+30.04
+],
+"Hattin": [
+35.45,
+32.8
+],
+"Jerusalem": [
+35.21,
+31.77
+]
+},
+"cast": {
+"saladin": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+},
+"shirkuh": {
+"hat": "turban",
+"robe": "#7a2a2a",
+"beard": "#3a2414",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"crus": {
+"hat": "helmet",
+"robe": "#c8c8c8"
+}
+},
+"cam": [
+[
+38,
+33,
+40
+],
+[
+43.7,
+34.6,
+90
+],
+[
+44.5,
+37.5,
+60
+],
+[
+43.7,
+34.6,
+100
+],
+[
+43.7,
+34.6,
+110
+],
+[
+43.7,
+34.6,
+110
+],
+[
+36.3,
+33.5,
+80
+],
+[
+33.5,
+31.5,
+50
+],
+[
+35.4,
+32.3,
+100
+],
+[
+35.2,
+31.8,
+110
+],
+[
+38,
+33,
+40
+],
+[
+38,
+33,
+36
+]
+],
+"amb": [
+"wind",
+"crowd",
+"wind",
+"night",
+"night",
+"night",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "SALADIN:",
+"l2": "KURDISH OR ARAB?"
+},
+{
+"type": "token",
+"who": "saladin",
+"at": [
+38,
+33
+],
+"s": 1.6,
+"screen": [
+540,
+1050
+],
+"face": "smug",
+"sparkle": true
+}
+],
+[
+{
+"type": "ribbon",
+"text": "TIKRIT \u00b7 ~1137",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Tikrit",
+"dy": 70
+},
+{
+"type": "token",
+"who": "saladin",
+"at": "Tikrit",
+"s": 1.4,
+"screen": [
+540,
+1080
+],
+"at_word": "yusuf",
+"name": "YUSUF"
+},
+{
+"type": "card",
+"title": "SALAH AD-DIN",
+"icon": "book",
+"at_word": "title",
+"upto": "faith",
+"big": "A TITLE",
+"bigy": 170,
+"bcolor": "#2f7a4a"
+}
+],
+[
+{
+"type": "empire",
+"layer": "armenia",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Dvin",
+"dy": 70
+},
+{
+"type": "route",
+"from": "Dvin",
+"to": "Tikrit",
+"dur": 2,
+"color": "#c0302a",
+"at_word": "come"
+},
+{
+"type": "stamp",
+"text": "KURDISH FAMILY",
+"at_word": "kurdish",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "night"
+},
+{
+"type": "label",
+"text": "THE STORY GOES",
+"at": "Tikrit",
+"dy": -200,
+"size": 50
+},
+{
+"type": "token",
+"who": "shirkuh",
+"at": "Tikrit",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"face": "wide",
+"at_word": "shirkuh",
+"name": "SHIRKUH"
+},
+{
+"type": "stamp",
+"text": "KICKED OUT",
+"at_word": "kicked",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 110
+}
+],
+[
+{
+"type": "night"
+},
+{
+"type": "token",
+"who": "shirkuh",
+"at": "Tikrit",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "sad",
+"sweat": true
+},
+{
+"type": "bubble",
+"text": "BAD TIMING.\nI KNOW.",
+"y": 520,
+"size": 96
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "empire",
+"layer": "syria",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Damascus",
+"dy": 70
+},
+{
+"type": "token",
+"who": "saladin",
+"at": "Damascus",
+"s": 1.4,
+"screen": [
+540,
+1080
+],
+"at_word": "grows"
+},
+{
+"type": "stamp",
+"text": "SPEAKS ARABIC",
+"at_word": "arabic",
+"y": 560,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "route",
+"from": "Damascus",
+"to": "Cairo",
+"dur": 2,
+"color": "#2f7a4a",
+"at_word": "egypt"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1169",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "syria",
+"color": "#2f7a4a",
+"at_word": "syria"
+},
+{
+"type": "city",
+"name": "Cairo",
+"dy": 70
+},
+{
+"type": "token",
+"who": "saladin",
+"at": "Cairo",
+"s": 1.4,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"at_word": "running"
+},
+{
+"type": "stamp",
+"text": "EGYPT + SYRIA",
+"at_word": "both",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1187 \u00b7 HATTIN",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Hattin",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Jerusalem",
+"dy": 60,
+"at_word": "jerusalem"
+},
+{
+"type": "shake",
+"at_word": "crushes"
+},
+{
+"type": "token",
+"who": "crus",
+"at": "Hattin",
+"s": 1.3,
+"screen": [
+760,
+1080
+],
+"face": "sad",
+"sweat": true
+},
+{
+"type": "token",
+"who": "saladin",
+"at": "Hattin",
+"s": 1.4,
+"screen": [
+320,
+1080
+],
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "JERUSALEM SURRENDERS",
+"at_word": "surrenders",
+"y": 560,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "saladin",
+"at": "Jerusalem",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "PAY THE RANSOM,\nAND YOU CAN GO.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "stamp",
+"text": "KURDISH FAMILY",
+"at_word": "kurdish",
+"y": 560,
+"color": "#c0302a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "ARABIC LANGUAGE + CULTURE",
+"at_word": "culture",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 70
+},
+{
+"type": "token",
+"who": "saladin",
+"at": [
+38,
+33
+],
+"s": 1.6,
+"screen": [
+540,
+960
+],
+"face": "wide"
+}
+],
+[
+{
+"type": "vs",
+"q": "WHAT WAS SALADIN?",
+"left": {
+"label": "KURDISH",
+"color": "#c0302a",
+"who": "saladin"
+},
+"right": {
+"label": "ARAB",
+"color": "#2f7a4a",
+"who": "saladin"
+},
+"lt": "kurdish",
+"rt": "arab"
+}
+]
+],
+"slug": "was-saladin-kurdish-or-arab-v2",
+"bpm": 106,
+"short_of": "h_saladin"
+}

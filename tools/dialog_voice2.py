@@ -3,7 +3,7 @@ import re
 # dialogue voices: per-character Kokoro voice + pitch-up (cartoon), per-line speed, silent beats, fx
 import sys,json,importlib.util,pathlib,glob,subprocess,numpy as np,soundfile as sf,kokoro_onnx
 ep=pathlib.Path(sys.argv[1]);sp=importlib.util.spec_from_file_location('s',ep/'spec.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
-K=kokoro_onnx.Kokoro('/root/.cache/hyperframes/tts/models/kokoro-v1.0.onnx',glob.glob('/root/.cache/hyperframes/tts/voices/*')[0])
+import os as _os;_C=next(d for d in ['/root/.cache/hyperframes/tts',_os.path.expanduser('~/.cache/hyperframes/tts')] if _os.path.exists(d+'/models/kokoro-v1.0.onnx'));K=kokoro_onnx.Kokoro(_C+'/models/kokoro-v1.0.onnx',glob.glob(_C+'/voices/*')[0])
 SR=24000;rng=np.random.default_rng(4);t=0.05;parts=[np.zeros(int(.05*SR),np.float32)];lines=[]
 def muffle(a):  # chewing: lowpass-ish moving average + slight wobble
     k=np.ones(9)/9;b=np.convolve(a,k,'same');w=1+.25*np.sin(np.arange(len(b))/SR*2*np.pi*7);return (b*w).astype(np.float32)

@@ -1,0 +1,309 @@
+{
+"proj": [
+65,
+42
+],
+"bbox": [
+0,
+125,
+20,
+65
+],
+"layers": {
+"china": [
+"world_2000.geojson",
+[
+"China"
+]
+],
+"sweden": [
+"world_2000.geojson",
+[
+"Sweden"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+]
+},
+"cities": {
+"Chengdu": [
+104.07,
+30.67
+],
+"Kaifeng": [
+114.3,
+34.8
+],
+"Venice": [
+12.33,
+45.44
+],
+"Stockholm": [
+18.07,
+59.33
+],
+"Beijing": [
+116.4,
+39.9
+]
+},
+"cast": {
+"merchant": {
+"hat": "scholar",
+"robe": "#c0302a",
+"pan": -0.1
+},
+"polo": {
+"hat": "hat",
+"robe": "#7a2a2a",
+"pan": 0.1
+},
+"swede": {
+"hat": "hat",
+"robe": "#2a5aa0",
+"beard": "#c8a050"
+}
+},
+"cam": [
+[
+65,
+42,
+18
+],
+[
+104,
+30.7,
+90
+],
+[
+104,
+30.7,
+90
+],
+[
+104,
+30.7,
+90
+],
+[
+114.3,
+34.8,
+80
+],
+[
+65,
+45,
+20
+],
+[
+65,
+42,
+18
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED PAPER MONEY?",
+"l2": "CHINA OR EUROPE?"
+},
+{
+"type": "token",
+"who": "merchant",
+"at": [
+104,
+30
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "swede",
+"at": [
+18,
+59
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "SICHUAN \u00b7 1000s",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "china",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Chengdu",
+"dy": 70
+},
+{
+"type": "token",
+"who": "merchant",
+"at": "Chengdu",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "iron",
+"face": "sad",
+"sweat": true
+},
+{
+"type": "stamp",
+"text": "IRON COINS",
+"at_word": "iron",
+"y": 560,
+"color": "#7a4a22",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "HEAVY",
+"at_word": "weighs",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 120
+}
+],
+[
+{
+"type": "stamp",
+"text": "PAPER RECEIPTS",
+"at_word": "receipts",
+"y": 560,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "JIAOZI",
+"at_word": "jiaozi",
+"y": 1300,
+"color": "#c0302a",
+"size": 130
+},
+{
+"type": "token",
+"who": "merchant",
+"at": "Chengdu",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1024",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Kaifeng",
+"dy": 70
+},
+{
+"type": "card",
+"title": "SONG GOVERNMENT",
+"icon": "box",
+"big": "FIRST BANKNOTES",
+"bigy": 170,
+"bcolor": "#c0302a"
+}
+],
+[
+{
+"type": "count",
+"from": 0,
+"to": 600,
+"suffix": "+ YEARS",
+"y": 560,
+"size": 110,
+"at_word": "six",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "CHINA FIRST",
+"at_word": "china",
+"y": 1300,
+"color": "#c0302a",
+"size": 110
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED PAPER MONEY?",
+"left": {
+"label": "CHINA",
+"color": "#c0302a",
+"who": "merchant"
+},
+"right": {
+"label": "EUROPE",
+"color": "#2a5aa0",
+"who": "swede"
+},
+"lt": "china",
+"rt": "europe"
+}
+]
+],
+"slug": "who-invented-paper-money-china-or-europe-short",
+"bpm": 110,
+"short_of": "h_papermoney"
+}

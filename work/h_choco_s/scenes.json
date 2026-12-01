@@ -1,0 +1,361 @@
+{
+"proj": [
+-45,
+30
+],
+"bbox": [
+-120,
+20,
+5,
+60
+],
+"layers": {
+"aztec": [
+"world_1500.geojson",
+[
+"Aztec Empire"
+]
+],
+"castile": [
+"world_1500.geojson",
+[
+"Castille"
+]
+],
+"swiss": [
+"world_2000.geojson",
+[
+"Switzerland"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+],
+"mex": [
+"world_2000.geojson",
+[
+"Mexico"
+]
+]
+},
+"cities": {
+"Tenochtitlan": [
+-99.13,
+19.43
+],
+"Seville": [
+-5.98,
+37.39
+],
+"Bristol": [
+-2.59,
+51.45
+],
+"Vevey": [
+6.84,
+46.46
+]
+},
+"cast": {
+"aztec": {
+"hat": "crown",
+"robe": "#2f7a4a",
+"skin": "#a8724a",
+"pan": -0.2
+},
+"spain": {
+"hat": "hat",
+"robe": "#c0302a",
+"beard": "#3a2414",
+"pan": 0.1
+},
+"swiss": {
+"hat": "hat",
+"robe": "#c0302a",
+"pan": 0.2
+}
+},
+"cam": [
+[
+-45,
+35,
+22
+],
+[
+-99,
+19.4,
+100
+],
+[
+-99,
+19.4,
+110
+],
+[
+-50,
+30,
+24
+],
+[
+-6,
+37.4,
+100
+],
+[
+6.8,
+46.5,
+100
+],
+[
+6.8,
+46.5,
+110
+],
+[
+-45,
+35,
+24
+]
+],
+"amb": [
+"wind",
+"crowd",
+"crowd",
+"shore",
+"crowd",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED CHOCOLATE?",
+"l2": "AZTECS OR THE SWISS?"
+},
+{
+"type": "token",
+"who": "aztec",
+"at": [
+-90,
+35
+],
+"s": 1.4,
+"face": "smug"
+},
+{
+"type": "token",
+"who": "swiss",
+"at": [
+-10,
+35
+],
+"s": 1.4,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "MEXICO \u00b7 1500s",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "aztec",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Tenochtitlan",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "cup",
+"at": "Tenochtitlan",
+"s": 1.2,
+"dy": 120,
+"at_word": "drink"
+},
+{
+"type": "card",
+"title": "AZTEC CHOCOLATE",
+"at_word": "bitter",
+"upto": "chili",
+"items": [
+[
+"BITTER",
+"bitter"
+],
+[
+"FOAMY",
+"foamy"
+],
+[
+"COLD",
+"cold"
+],
+[
+"+ CHILI",
+"chili"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "token",
+"who": "aztec",
+"at": "Tenochtitlan",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "cup"
+},
+{
+"type": "bubble",
+"text": "SPICY IS\nTHE POINT.",
+"y": 520,
+"size": 92
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1500s",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "castile",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Seville",
+"dy": -40
+},
+{
+"type": "route",
+"from": "Tenochtitlan",
+"to": "Seville",
+"dur": 3,
+"color": "#c0302a",
+"icon": "ship",
+"s": 0.7,
+"at_word": "take"
+},
+{
+"type": "stamp",
+"text": "+ SUGAR",
+"at_word": "sugar",
+"y": 600,
+"color": "#c0302a",
+"size": 110
+}
+],
+[
+{
+"type": "token",
+"who": "spain",
+"at": "Seville",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "cup"
+},
+{
+"type": "bubble",
+"text": "BETTER.",
+"y": 520,
+"size": 120
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1875",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "swiss",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Vevey",
+"dy": 70
+},
+{
+"type": "token",
+"who": "swiss",
+"at": "Vevey",
+"s": 1.5,
+"dy": 280,
+"at_word": "daniel",
+"name": "DANIEL PETER"
+},
+{
+"type": "stamp",
+"text": "+ MILK",
+"at_word": "milk",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 110
+},
+{
+"type": "label",
+"text": "NESTLE",
+"at": "Vevey",
+"dy": -160,
+"size": 56,
+"at_word": "nestle"
+}
+],
+[
+{
+"type": "token",
+"who": "swiss",
+"at": "Vevey",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "YOU'RE WELCOME,\nWORLD.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO GETS CHOCOLATE?",
+"left": {
+"label": "AZTECS",
+"color": "#2f7a4a",
+"who": "aztec"
+},
+"right": {
+"label": "SWISS",
+"color": "#c0302a",
+"who": "swiss"
+},
+"lt": "aztecs",
+"rt": "swiss"
+}
+]
+],
+"slug": "who-invented-chocolate-aztecs-or-swiss-short",
+"bpm": 108,
+"short_of": "h_choco"
+}

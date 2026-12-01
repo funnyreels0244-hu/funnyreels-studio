@@ -1,0 +1,328 @@
+{
+"proj": [
+15,
+42
+],
+"bbox": [
+-12,
+45,
+25,
+58
+],
+"layers": {
+"uk": [
+"world_1600.geojson",
+[
+"England and Ireland"
+]
+],
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"germany": [
+"world_2000.geojson",
+[
+"Germany"
+]
+],
+"greece": [
+"world_2000.geojson",
+[
+"Greece"
+]
+]
+},
+"cities": {
+"Cairo": [
+31.24,
+30.05
+],
+"Damascus": [
+36.29,
+33.51
+],
+"London": [
+-0.13,
+51.51
+],
+"Berlin": [
+13.4,
+52.52
+],
+"Pergamon": [
+27.18,
+39.13
+]
+},
+"cast": {
+"nafis": {
+"hat": "kufi",
+"cap": "#e8e8e8",
+"robe": "#2f7a4a",
+"beard": "#3a2414",
+"skin": "#c89a6a",
+"pan": -0.2
+},
+"harvey": {
+"hat": "hat",
+"robe": "#2a2a2a",
+"beard": "#7a4a22",
+"pan": 0.2
+},
+"galen": {
+"hat": "scholar",
+"robe": "#e8d8a0",
+"beard": "#e8e8e8",
+"pan": 0
+},
+"doc": {
+"hat": "hat",
+"robe": "#2a3a6a",
+"pan": 0
+}
+},
+"cam": [
+[
+15,
+42,
+26
+],
+[
+31.2,
+30.05,
+90
+],
+[
+31.2,
+30.05,
+110
+],
+[
+31.2,
+30.05,
+110
+],
+[
+-0.13,
+51.5,
+90
+],
+[
+-0.13,
+51.5,
+110
+],
+[
+15,
+42,
+28
+]
+],
+"amb": [
+"wind",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO FIGURED OUT BLOOD FLOW?",
+"l2": "IBN AL-NAFIS OR HARVEY?"
+},
+{
+"type": "token",
+"who": "nafis",
+"at": [
+5,
+40
+],
+"s": 1.4,
+"face": "smug"
+},
+{
+"type": "token",
+"who": "harvey",
+"at": [
+25,
+40
+],
+"s": 1.4,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "CAIRO \u00b7 ~1242",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Cairo",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Damascus",
+"dy": 60
+},
+{
+"type": "token",
+"who": "nafis",
+"at": "Cairo",
+"s": 1.5,
+"dy": 280,
+"at_word": "nafis",
+"name": "IBN AL-NAFIS",
+"prop": "book"
+},
+{
+"type": "stamp",
+"text": "NO HOLES",
+"at_word": "holes",
+"y": 560,
+"color": "#2f7a4a",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "HEART \u2192 LUNGS \u2192 HEART",
+"at_word": "lungs",
+"y": 1250,
+"color": "#c0302a",
+"size": 70
+}
+],
+[
+{
+"type": "token",
+"who": "nafis",
+"at": "Cairo",
+"s": 2.0,
+"dy": 330,
+"face": "angry",
+"vib": true
+},
+{
+"type": "bubble",
+"text": "GALEN WAS\nWRONG.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ENGLAND \u00b7 1628",
+"color": "#2a2a2a"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "London",
+"dy": 70
+},
+{
+"type": "token",
+"who": "harvey",
+"at": "London",
+"s": 1.5,
+"dy": 280,
+"at_word": "harvey",
+"name": "WILLIAM HARVEY",
+"prop": "book"
+},
+{
+"type": "stamp",
+"text": "HEART = PUMP",
+"at_word": "pump",
+"y": 560,
+"color": "#c0302a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "FULL LOOP",
+"at_word": "loop",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 96
+}
+],
+[
+{
+"type": "token",
+"who": "harvey",
+"at": "London",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "I'LL TAKE\nTHE CREDIT.",
+"y": 520,
+"size": 92
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO GETS THE CREDIT?",
+"left": {
+"label": "IBN AL-NAFIS",
+"color": "#2f7a4a",
+"who": "nafis",
+"size": 56
+},
+"right": {
+"label": "HARVEY",
+"color": "#2a2a2a",
+"who": "harvey"
+},
+"lt": "nafis",
+"rt": "harvey"
+}
+]
+],
+"slug": "who-discovered-blood-circulation-ibn-al-nafis-short",
+"bpm": 100,
+"short_of": "h_nafis"
+}

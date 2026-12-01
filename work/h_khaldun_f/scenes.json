@@ -1,0 +1,440 @@
+{
+"proj": [
+0,
+42
+],
+"bbox": [
+-12,
+20,
+30,
+60
+],
+"layers": {
+"tunisia": [
+"world_2000.geojson",
+[
+"Tunisia"
+]
+],
+"algeria": [
+"world_2000.geojson",
+[
+"Algeria"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Tunis": [
+10.18,
+36.8
+],
+"Qalat Ibn Salama": [
+1.4,
+35.3
+],
+"Edinburgh": [
+-3.19,
+55.95
+],
+"Kirkcaldy": [
+-3.16,
+56.11
+]
+},
+"cast": {
+"khaldun": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"smith": {
+"hat": "hat",
+"robe": "#2a5aa0",
+"pan": 0.1
+}
+},
+"cam": [
+[
+0,
+42,
+30
+],
+[
+-3.2,
+56,
+90
+],
+[
+-3.2,
+56,
+110
+],
+[
+4,
+36,
+60
+],
+[
+1.4,
+35.3,
+90
+],
+[
+1.4,
+35.3,
+90
+],
+[
+1.4,
+35.3,
+90
+],
+[
+1.4,
+35.3,
+110
+],
+[
+-20,
+45,
+20
+],
+[
+0,
+45,
+30
+],
+[
+1.4,
+35.3,
+110
+],
+[
+0,
+42,
+30
+]
+],
+"amb": [
+"wind",
+"crowd",
+"crowd",
+"desert",
+"desert",
+"desert",
+"desert",
+"desert",
+"crowd",
+"wind",
+"desert",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "FATHER OF ECONOMICS?",
+"l2": "SMITH OR IBN KHALDUN?"
+},
+{
+"type": "token",
+"who": "smith",
+"at": [
+-3,
+56
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "khaldun",
+"at": [
+1,
+35
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "SCOTLAND \u00b7 1776",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Kirkcaldy",
+"dy": 70
+},
+{
+"type": "token",
+"who": "smith",
+"at": "Kirkcaldy",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "smith",
+"name": "ADAM SMITH"
+},
+{
+"type": "stamp",
+"text": "THE WEALTH OF NATIONS",
+"at_word": "wealth",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 70
+}
+],
+[
+{
+"type": "token",
+"who": "smith",
+"at": "Kirkcaldy",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "DIVISION OF LABOR.\nYOU'RE WELCOME.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1377",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "tunisia",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "algeria",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Tunis",
+"dy": -40
+},
+{
+"type": "city",
+"name": "Qalat Ibn Salama",
+"dy": 70,
+"at_word": "algeria"
+},
+{
+"type": "token",
+"who": "khaldun",
+"at": "Qalat Ibn Salama",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "khaldun",
+"name": "IBN KHALDUN"
+},
+{
+"type": "stamp",
+"text": "THE MUQADDIMAH",
+"at_word": "muqaddimah",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "card",
+"title": "THE MUQADDIMAH",
+"icon": "book",
+"items": [
+[
+"SPECIALIZE = RICHER",
+"specializing"
+],
+[
+"SUPPLY + DEMAND",
+"supply"
+],
+[
+"LABOR = WEALTH",
+"labor"
+]
+],
+"iy": 1050
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "stamp",
+"text": "LOW TAXES \u2192 MORE MONEY",
+"at_word": "low",
+"y": 560,
+"color": "#2f7a4a",
+"size": 70
+},
+{
+"type": "stamp",
+"text": "HIGH TAXES \u2192 LESS",
+"at_word": "high",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "khaldun",
+"at": "Qalat Ibn Salama",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "TAX PEOPLE TOO MUCH,\nAND YOU GET LESS.",
+"y": 520,
+"size": 74
+}
+],
+[
+{
+"type": "stamp",
+"text": "LAFFER CURVE",
+"at_word": "laffer",
+"y": 560,
+"color": "#a07a1a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "REAGAN QUOTED HIM",
+"at_word": "reagan",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "SMITH: THE SYSTEM",
+"at_word": "system",
+"y": 560,
+"color": "#2a5aa0",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "IBN KHALDUN: FIRST",
+"at_word": "first",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "khaldun",
+"at": "Qalat Ibn Salama",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "FOUR HUNDRED\nYEARS FIRST.",
+"y": 520,
+"size": 96
+}
+],
+[
+{
+"type": "vs",
+"q": "FATHER OF ECONOMICS?",
+"left": {
+"label": "IBN KHALDUN",
+"color": "#2f7a4a",
+"who": "khaldun",
+"size": 50
+},
+"right": {
+"label": "ADAM SMITH",
+"color": "#2a5aa0",
+"who": "smith",
+"size": 50
+},
+"lt": "khaldun",
+"rt": "smith"
+}
+]
+],
+"slug": "father-of-economics-ibn-khaldun-or-adam-smith-v2",
+"bpm": 104,
+"short_of": "h_khaldun"
+}

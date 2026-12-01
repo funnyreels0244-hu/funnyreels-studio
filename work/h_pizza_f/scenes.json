@@ -1,0 +1,489 @@
+{
+"proj": [
+-30,
+40
+],
+"bbox": [
+-85,
+25,
+20,
+55
+],
+"layers": {
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+],
+"usa": [
+"world_2000.geojson",
+[
+"United States"
+]
+],
+"mex": [
+"world_2000.geojson",
+[
+"Mexico"
+]
+]
+},
+"cities": {
+"Naples": [
+14.27,
+40.85
+],
+"New York": [
+-74.0,
+40.7
+],
+"Rome": [
+12.5,
+41.9
+]
+},
+"cast": {
+"esp": {
+"hat": "scholar",
+"robe": "#e8e8e8",
+"beard": "#3a2414",
+"pan": -0.1
+},
+"queen": {
+"hat": "queen",
+"robe": "#2a5aa0",
+"skin": "#f0c8a0",
+"hair": "#7a4a22",
+"pan": 0.2
+},
+"ny": {
+"hat": "hat",
+"robe": "#c0302a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+-30,
+42,
+22
+],
+[
+14,
+40,
+50
+],
+[
+-40,
+30,
+22
+],
+[
+14.3,
+40.85,
+100
+],
+[
+14.3,
+40.85,
+110
+],
+[
+14.3,
+40.85,
+110
+],
+[
+14.3,
+40.85,
+110
+],
+[
+14.3,
+40.85,
+90
+],
+[
+-30,
+42,
+24
+],
+[
+-74,
+40.7,
+110
+],
+[
+-74,
+40.7,
+70
+],
+[
+-30,
+42,
+24
+]
+],
+"amb": [
+"wind",
+"crowd",
+"shore",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"shore",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "IS PIZZA",
+"l2": "ITALIAN OR AMERICAN?"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "usa",
+"color": "#2a5aa0"
+},
+{
+"type": "token",
+"who": "esp",
+"at": [
+10,
+42
+],
+"s": 1.4,
+"face": "smug"
+},
+{
+"type": "token",
+"who": "ny",
+"at": [
+-80,
+40
+],
+"s": 1.4,
+"face": "smug"
+}
+],
+[
+{
+"type": "stamp",
+"text": "GREEKS",
+"at_word": "greeks",
+"y": 560,
+"color": "#2a5aa0",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "ROMANS",
+"at_word": "romans",
+"y": 860,
+"color": "#c0302a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "PERSIANS",
+"at_word": "persians",
+"y": 1160,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "NOT REALLY PIZZA",
+"at_word": "not",
+"y": 1400,
+"color": "#7a2a1e",
+"size": 70
+}
+],
+[
+{
+"type": "empire",
+"layer": "mex",
+"color": "#2f7a4a"
+},
+{
+"type": "route",
+"from": "New York",
+"to": "Naples",
+"dur": 3,
+"color": "#c0302a",
+"at_word": "reach",
+"icon": "ship",
+"s": 0.6
+},
+{
+"type": "stamp",
+"text": "TOMATOES",
+"at_word": "tomatoes",
+"y": 560,
+"color": "#c0302a",
+"size": 110
+},
+{
+"type": "ribbon",
+"text": "1500s",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Naples",
+"dy": 70,
+"at_word": "naples"
+},
+{
+"type": "stamp",
+"text": "STREET FOOD",
+"at_word": "street",
+"y": 1250,
+"color": "#a07a1a",
+"size": 96
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1889",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Naples",
+"dy": 70
+},
+{
+"type": "token",
+"who": "esp",
+"at": "Naples",
+"s": 1.4,
+"dx": -160,
+"dy": 300,
+"at_word": "raffaele",
+"name": "RAFFAELE ESPOSITO"
+},
+{
+"type": "token",
+"who": "queen",
+"at": "Naples",
+"s": 1.4,
+"dx": 170,
+"dy": 300,
+"at_word": "queen",
+"name": "QUEEN MARGHERITA"
+},
+{
+"type": "label",
+"text": "THE STORY GOES",
+"at": "Naples",
+"dy": -200,
+"size": 50
+},
+{
+"type": "stamp",
+"text": "RED \u00b7 WHITE \u00b7 GREEN",
+"at_word": "colors",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "esp",
+"at": "Naples",
+"s": 2.0,
+"dy": 330,
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "FOR YOU, YOUR\nMAJESTY.",
+"y": 520,
+"size": 86
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "queen",
+"at": "Naples",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "THIS ONE'S MY\nFAVORITE.",
+"y": 520,
+"size": 84
+}
+],
+[
+{
+"type": "dim",
+"a": 0.25
+},
+{
+"type": "stamp",
+"text": "DEBATED",
+"at_word": "argue",
+"y": 560,
+"color": "#7a2a1e",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "MARGHERITA IS REAL",
+"at_word": "real",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "route",
+"from": "Naples",
+"to": "New York",
+"dur": 3,
+"color": "#2f7a4a",
+"icon": "ship",
+"s": 0.7,
+"at_word": "immigrants"
+},
+{
+"type": "empire",
+"layer": "usa",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "New York",
+"dy": 70
+},
+{
+"type": "ribbon",
+"text": "1905",
+"color": "#2a5aa0"
+},
+{
+"type": "stamp",
+"text": "FIRST PIZZERIA",
+"at_word": "pizzeria",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "POST-WWII BOOM",
+"at_word": "war",
+"y": 560,
+"color": "#a07a1a",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "ny",
+"at": "New York",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "PEPPERONI. EXTRA\nCHEESE. DELIVERY.",
+"y": 520,
+"size": 72
+}
+],
+[
+{
+"type": "empire",
+"layer": "usa",
+"color": "#2a5aa0"
+},
+{
+"type": "stamp",
+"text": "CHAINS",
+"at_word": "chains",
+"y": 560,
+"color": "#c0302a",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "EVERYWHERE",
+"at_word": "everywhere",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 110
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO OWNS PIZZA?",
+"left": {
+"label": "ITALY",
+"color": "#2f7a4a",
+"who": "esp"
+},
+"right": {
+"label": "AMERICA",
+"color": "#2a5aa0",
+"who": "ny"
+},
+"lt": "italy",
+"rt": "america"
+}
+]
+],
+"slug": "is-pizza-italian-or-american-v2",
+"bpm": 112,
+"short_of": "h_pizza"
+}

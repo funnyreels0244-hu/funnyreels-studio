@@ -1,0 +1,348 @@
+{
+"proj": [
+32,
+22
+],
+"bbox": [
+24,
+40,
+10,
+32
+],
+"layers": {
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"sudan": [
+"world_2000.geojson",
+[
+"Sudan"
+]
+],
+"kush": [
+"world_bc700.geojson",
+[
+"Kush"
+]
+]
+},
+"cities": {
+"Giza": [
+31.13,
+29.98
+],
+"Mero\u00eb": [
+33.75,
+16.94
+],
+"Napata": [
+31.83,
+18.53
+],
+"Thebes": [
+32.64,
+25.7
+]
+},
+"cast": {
+"pharaoh": {
+"hat": "crown",
+"robe": "#a07a1a",
+"skin": "#a8724a",
+"pan": -0.1
+},
+"kush": {
+"hat": "crown",
+"robe": "#2a5aa0",
+"skin": "#5a3a22",
+"pan": 0.1
+}
+},
+"cam": [
+[
+32,
+22,
+40
+],
+[
+31.1,
+30,
+90
+],
+[
+31.1,
+30,
+110
+],
+[
+32.5,
+18,
+70
+],
+[
+32.5,
+18,
+70
+],
+[
+33.75,
+16.9,
+90
+],
+[
+32,
+22,
+40
+],
+[
+31.1,
+30,
+110
+],
+[
+32,
+22,
+40
+]
+],
+"amb": [
+"desert",
+"desert",
+"desert",
+"desert",
+"desert",
+"desert",
+"wind",
+"desert",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "MOST PYRAMIDS?",
+"l2": "EGYPT OR SUDAN?"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#a07a1a"
+},
+{
+"type": "empire",
+"layer": "sudan",
+"color": "#2a5aa0"
+},
+{
+"type": "token",
+"who": "pharaoh",
+"at": [
+31,
+28
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "kush",
+"at": [
+33,
+17
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#a07a1a"
+},
+{
+"type": "city",
+"name": "Giza",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "temple",
+"at": "Giza",
+"s": 1.4,
+"dy": 140
+},
+{
+"type": "count",
+"from": 0,
+"to": 120,
+"prefix": "~",
+"suffix": " PYRAMIDS",
+"y": 560,
+"size": 100,
+"at_word": "hundred",
+"dur": 1.2
+}
+],
+[
+{
+"type": "token",
+"who": "pharaoh",
+"at": "Giza",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "OBVIOUSLY US.",
+"y": 520,
+"size": 110
+}
+],
+[
+{
+"type": "empire",
+"layer": "sudan",
+"color": "#2a5aa0"
+},
+{
+"type": "ribbon",
+"text": "KINGDOM OF KUSH",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Napata",
+"dy": 70
+},
+{
+"type": "stamp",
+"text": "GO SOUTH",
+"at_word": "south",
+"y": 560,
+"color": "#2a5aa0",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "city",
+"name": "Mero\u00eb",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "temple",
+"at": "Mero\u00eb",
+"s": 1.3,
+"dy": 140
+},
+{
+"type": "count",
+"from": 0,
+"to": 200,
+"prefix": "~",
+"suffix": " AT MERO\u00cb",
+"y": 560,
+"size": 100,
+"at_word": "two",
+"dur": 1.2
+}
+],
+[
+{
+"type": "count",
+"from": 0,
+"to": 200,
+"suffix": "+ IN SUDAN",
+"y": 560,
+"size": 100,
+"at_word": "over",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "~DOUBLE EGYPT",
+"at_word": "double",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 110
+}
+],
+[
+{
+"type": "token",
+"who": "pharaoh",
+"at": "Giza",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "angry"
+},
+{
+"type": "bubble",
+"text": "OURS ARE\nBIGGER, THOUGH.",
+"y": 520,
+"size": 90
+}
+],
+[
+{
+"type": "vs",
+"q": "MOST PYRAMIDS?",
+"left": {
+"label": "EGYPT",
+"color": "#a07a1a",
+"who": "pharaoh"
+},
+"right": {
+"label": "SUDAN",
+"color": "#2a5aa0",
+"who": "kush"
+},
+"lt": "egypt",
+"rt": "sudan"
+}
+]
+],
+"slug": "most-pyramids-egypt-or-sudan-short",
+"bpm": 106,
+"short_of": "h_sudan"
+}

@@ -1,0 +1,493 @@
+{
+"proj": [
+60,
+35
+],
+"bbox": [
+-10,
+125,
+5,
+58
+],
+"layers": {
+"china": [
+"world_2000.geojson",
+[
+"China"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+],
+"india": [
+"world_2000.geojson",
+[
+"India"
+]
+],
+"portugal": [
+"world_2000.geojson",
+[
+"Portugal"
+]
+]
+},
+"cities": {
+"Hangzhou": [
+120.15,
+30.27
+],
+"Xian": [
+108.94,
+34.34
+],
+"London": [
+-0.12,
+51.5
+],
+"Lisbon": [
+-9.14,
+38.72
+],
+"Darjeeling": [
+88.26,
+27.04
+]
+},
+"cast": {
+"luyu": {
+"hat": "scholar",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"pan": -0.1
+},
+"brit": {
+"hat": "hat",
+"robe": "#c0302a",
+"pan": 0.1
+},
+"cath": {
+"hat": "queen",
+"robe": "#2a5aa0",
+"skin": "#f0c8a0",
+"hair": "#3a2414"
+}
+},
+"cam": [
+[
+60,
+35,
+18
+],
+[
+110,
+32,
+50
+],
+[
+109,
+34.3,
+90
+],
+[
+109,
+34.3,
+110
+],
+[
+10,
+45,
+30
+],
+[
+10,
+45,
+30
+],
+[
+-0.1,
+51.5,
+90
+],
+[
+-0.1,
+51.5,
+110
+],
+[
+60,
+30,
+20
+],
+[
+88,
+27,
+80
+],
+[
+-0.1,
+51.5,
+110
+],
+[
+60,
+35,
+18
+]
+],
+"amb": [
+"crowd",
+"wind",
+"crowd",
+"crowd",
+"shore",
+"shore",
+"crowd",
+"crowd",
+"shore",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "TEA:",
+"l2": "CHINESE OR BRITISH?"
+},
+{
+"type": "token",
+"who": "luyu",
+"at": [
+110,
+32
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug",
+"prop": "cup"
+},
+{
+"type": "token",
+"who": "brit",
+"at": [
+0,
+51
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug",
+"prop": "cup"
+}
+],
+[
+{
+"type": "empire",
+"layer": "china",
+"color": "#2f7a4a"
+},
+{
+"type": "label",
+"text": "THE LEGEND",
+"at": "Xian",
+"dy": -200,
+"size": 50
+},
+{
+"type": "stamp",
+"text": "LEAVES IN THE POT",
+"at_word": "leaves",
+"y": 560,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "REALLY OLD",
+"at_word": "old",
+"y": 1300,
+"color": "#a07a1a",
+"size": 110
+}
+],
+[
+{
+"type": "ribbon",
+"text": "700s",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Xian",
+"dy": 70
+},
+{
+"type": "token",
+"who": "luyu",
+"at": "Xian",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "lu",
+"name": "LU YU"
+},
+{
+"type": "card",
+"title": "THE CLASSIC OF TEA",
+"icon": "book",
+"items": [
+[
+"GROW IT",
+"grow"
+],
+[
+"BREW IT",
+"brew"
+],
+[
+"SERVE IT",
+"serve"
+]
+],
+"iy": 1050
+}
+],
+[
+{
+"type": "token",
+"who": "luyu",
+"at": "Xian",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "cup"
+},
+{
+"type": "bubble",
+"text": "WATER TEMPERATURE\nMATTERS.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1600s",
+"color": "#a07a1a"
+},
+{
+"type": "route",
+"from": "Hangzhou",
+"to": "Lisbon",
+"dur": 3,
+"color": "#a07a1a",
+"icon": "ship",
+"s": 0.6,
+"at_word": "traders"
+},
+{
+"type": "stamp",
+"text": "DUTCH + PORTUGUESE",
+"at_word": "dutch",
+"y": 1300,
+"color": "#a07a1a",
+"size": 80
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1662",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "portugal",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "London",
+"dy": 70
+},
+{
+"type": "token",
+"who": "cath",
+"at": "London",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "catherine",
+"name": "CATHERINE OF BRAGANZA"
+},
+{
+"type": "stamp",
+"text": "ROYAL HABIT",
+"at_word": "royal",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "brit",
+"at": "London",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "cup"
+},
+{
+"type": "bubble",
+"text": "FANCY.\nPOUR ME ONE.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1848",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "india",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Darjeeling",
+"dy": -40,
+"at_word": "india"
+},
+{
+"type": "route",
+"from": "Hangzhou",
+"to": "Darjeeling",
+"dur": 2.5,
+"color": "#2a5aa0",
+"at_word": "sneaks"
+},
+{
+"type": "stamp",
+"text": "SMUGGLED PLANTS",
+"at_word": "sneaks",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 90
+}
+],
+[
+{
+"type": "city",
+"name": "Darjeeling",
+"dy": 70
+},
+{
+"type": "stamp",
+"text": "INDIA GROWS IT",
+"at_word": "india",
+"y": 560,
+"color": "#2a5aa0",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "MILK \u00b7 SUGAR \u00b7 AFTERNOON TEA",
+"at_word": "milk",
+"y": 1300,
+"color": "#c0302a",
+"size": 64
+}
+],
+[
+{
+"type": "token",
+"who": "brit",
+"at": "London",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "cup",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "MILK FIRST.\nOBVIOUSLY.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "TEA?",
+"left": {
+"label": "CHINESE",
+"color": "#2f7a4a",
+"who": "luyu"
+},
+"right": {
+"label": "BRITISH",
+"color": "#c0302a",
+"who": "brit"
+},
+"lt": "chinese",
+"rt": "british"
+}
+]
+],
+"slug": "is-tea-chinese-or-british-v2",
+"bpm": 104,
+"short_of": "h_tea"
+}

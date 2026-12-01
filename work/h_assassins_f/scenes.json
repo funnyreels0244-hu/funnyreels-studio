@@ -1,0 +1,424 @@
+{
+"proj": [
+45,
+34
+],
+"bbox": [
+25,
+65,
+25,
+45
+],
+"layers": {
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+]
+},
+"cities": {
+"Alamut": [
+50.58,
+36.44
+],
+"Masyaf": [
+36.35,
+35.07
+],
+"Venice": [
+12.33,
+45.44
+]
+},
+"cast": {
+"hasan": {
+"hat": "turban",
+"robe": "#e8e8e8",
+"beard": "#3a2a1a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"polo": {
+"hat": "hat",
+"robe": "#7a2aa0",
+"pan": 0.1
+}
+},
+"cam": [
+[
+45,
+34,
+30
+],
+[
+50.6,
+36.4,
+90
+],
+[
+50.6,
+36.4,
+110
+],
+[
+44,
+35,
+45
+],
+[
+36.3,
+35.1,
+90
+],
+[
+36.3,
+35.1,
+90
+],
+[
+30,
+38,
+30
+],
+[
+50.6,
+36.4,
+80
+],
+[
+50.6,
+36.4,
+110
+],
+[
+50.6,
+36.4,
+80
+],
+[
+45,
+34,
+35
+],
+[
+45,
+34,
+30
+]
+],
+"amb": [
+"wind",
+"wind",
+"wind",
+"wind",
+"crowd",
+"crowd",
+"shore",
+"wind",
+"wind",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "THE HASHISH ASSASSINS:",
+"l2": "MYTH OR REAL?"
+},
+{
+"type": "token",
+"who": "hasan",
+"at": [
+50,
+36
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "polo",
+"at": [
+12,
+45
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "HASHISHIN \u2192 ASSASSIN",
+"at_word": "assassin",
+"y": 1500,
+"color": "#7a2a1e",
+"size": 70
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1090",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Alamut",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "castle",
+"at": "Alamut",
+"s": 1.4,
+"dy": 140
+},
+{
+"type": "token",
+"who": "hasan",
+"at": "Alamut",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "hasan",
+"name": "HASAN-I SABBAH"
+}
+],
+[
+{
+"type": "token",
+"who": "hasan",
+"at": "Alamut",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "NICE CASTLE.\nMINE NOW.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "SMALL + SURROUNDED",
+"at_word": "surrounded",
+"y": 560,
+"color": "#2f7a4a",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "TARGET THE LEADERS",
+"at_word": "leaders",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "empire",
+"layer": "syria",
+"color": "#7a2a1e"
+},
+{
+"type": "city",
+"name": "Masyaf",
+"dy": 70
+},
+{
+"type": "card",
+"title": "HASHISHIN",
+"icon": "book",
+"big": "= AN INSULT",
+"bigy": 170,
+"bcolor": "#7a2a1e"
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "route",
+"from": "Masyaf",
+"to": "Venice",
+"dur": 2.5,
+"color": "#c0302a",
+"icon": "ship",
+"s": 0.6,
+"at_word": "crusaders"
+},
+{
+"type": "stamp",
+"text": "ASSASSIN",
+"at_word": "assassin",
+"y": 1300,
+"color": "#c0302a",
+"size": 120
+}
+],
+[
+{
+"type": "label",
+"text": "MARCO POLO",
+"at": "Alamut",
+"dy": -200,
+"size": 50
+},
+{
+"type": "stamp",
+"text": "DRUGGED",
+"at_word": "drugs",
+"y": 560,
+"color": "#7a2aa0",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "SECRET GARDEN",
+"at_word": "garden",
+"y": 760,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "SENT TO KILL",
+"at_word": "kill",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "polo",
+"at": "Alamut",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "TRUST ME, I HEARD\nIT FROM A GUY.",
+"y": 520,
+"size": 84
+}
+],
+[
+{
+"type": "stamp",
+"text": "ALAMUT GONE BY THEN",
+"at_word": "destroyed",
+"y": 560,
+"color": "#7a2a1e",
+"size": 76
+},
+{
+"type": "stamp",
+"text": "NO HASHISH IN SOURCES",
+"at_word": "hashish",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 72
+}
+],
+[
+{
+"type": "stamp",
+"text": "NAME: REAL",
+"at_word": "name",
+"y": 560,
+"color": "#2f7a4a",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "DRUGS: AN INSULT",
+"at_word": "insult",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 96
+}
+],
+[
+{
+"type": "vs",
+"q": "HASHISH ASSASSINS?",
+"left": {
+"label": "MYTH",
+"color": "#2f7a4a",
+"who": "hasan"
+},
+"right": {
+"label": "REAL",
+"color": "#7a2aa0",
+"who": "polo"
+},
+"lt": "myth",
+"rt": "real"
+}
+]
+],
+"slug": "were-the-assassins-really-on-hashish-v2",
+"bpm": 108,
+"short_of": "h_assassins"
+}

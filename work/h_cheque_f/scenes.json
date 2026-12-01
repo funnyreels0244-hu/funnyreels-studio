@@ -1,0 +1,467 @@
+{
+"proj": [
+35,
+38
+],
+"bbox": [
+-10,
+65,
+25,
+55
+],
+"layers": {
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"abbasid": [
+"world_900.geojson",
+[
+"Abbasid Caliphate"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Ctesiphon": [
+44.58,
+33.09
+],
+"Baghdad": [
+44.36,
+33.31
+],
+"Basra": [
+47.78,
+30.5
+],
+"Cairo": [
+31.24,
+30.04
+],
+"Florence": [
+11.26,
+43.77
+],
+"London": [
+-0.12,
+51.5
+]
+},
+"cast": {
+"trader": {
+"hat": "turban",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"banker": {
+"hat": "hat",
+"robe": "#2f2f2f",
+"pan": 0.1
+}
+},
+"cam": [
+[
+35,
+38,
+24
+],
+[
+52,
+32,
+40
+],
+[
+40,
+31,
+50
+],
+[
+44.4,
+33.3,
+110
+],
+[
+38,
+31,
+50
+],
+[
+38,
+31,
+50
+],
+[
+10,
+46,
+40
+],
+[
+-0.1,
+51.5,
+110
+],
+[
+20,
+40,
+26
+],
+[
+52,
+32,
+40
+],
+[
+44.4,
+33.3,
+110
+],
+[
+35,
+38,
+24
+]
+],
+"amb": [
+"crowd",
+"wind",
+"crowd",
+"desert",
+"desert",
+"desert",
+"crowd",
+"crowd",
+"wind",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED THE CHECK?",
+"l2": "PERSIA OR EUROPE?"
+},
+{
+"type": "token",
+"who": "trader",
+"at": [
+52,
+32
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "banker",
+"at": [
+0,
+51
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ANCIENT PERSIA",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2a5aa0"
+},
+{
+"type": "stamp",
+"text": "CHAK = DOCUMENT",
+"at_word": "chak",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "abbasid",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Basra",
+"dy": -40
+},
+{
+"type": "city",
+"name": "Cairo",
+"dy": -40
+},
+{
+"type": "stamp",
+"text": "SAKK",
+"at_word": "sakk",
+"y": 560,
+"color": "#2f7a4a",
+"size": 130
+},
+{
+"type": "route",
+"from": "Basra",
+"to": "Cairo",
+"dur": 2.5,
+"color": "#2f7a4a",
+"at_word": "move"
+}
+],
+[
+{
+"type": "token",
+"who": "trader",
+"at": "Baghdad",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "WHY CARRY GOLD\nWHEN I CAN CARRY PAPER?",
+"y": 520,
+"size": 70
+}
+],
+[
+{
+"type": "route",
+"from": "Baghdad",
+"to": "Cairo",
+"dur": 2.5,
+"color": "#a07a1a",
+"icon": "horse",
+"s": 0.6
+},
+{
+"type": "stamp",
+"text": "NO ROBBERS",
+"at_word": "robbers",
+"y": 560,
+"color": "#2f7a4a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "NO HEAVY COINS",
+"at_word": "coins",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "empire",
+"layer": "italy",
+"color": "#c0302a",
+"at_word": "italian"
+},
+{
+"type": "city",
+"name": "Florence",
+"dy": -40,
+"at_word": "italian"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#2a5aa0",
+"at_word": "england"
+},
+{
+"type": "city",
+"name": "London",
+"dy": -40,
+"at_word": "england"
+},
+{
+"type": "stamp",
+"text": "BILLS OF EXCHANGE",
+"at_word": "bills",
+"y": 560,
+"color": "#c0302a",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "OLDEST UK CHECK: 1659",
+"at_word": "oldest",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "banker",
+"at": "London",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "SIGN HERE.\nAND HERE.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "PLOT TWIST",
+"at_word": "twist",
+"y": 560,
+"color": "#7a2a1e",
+"size": 120
+},
+{
+"type": "stamp",
+"text": "NOT FROM SAKK",
+"at_word": "sakk",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2a5aa0"
+},
+{
+"type": "icon",
+"kind": "chess",
+"at": "Ctesiphon",
+"s": 1.5,
+"dy": 150,
+"at_word": "chess"
+},
+{
+"type": "card",
+"title": "CHECK \u2192",
+"icon": "chess",
+"items": [
+[
+"CHESS \"CHECK\"",
+"chess"
+],
+[
+"SHAH = KING",
+"shah"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "token",
+"who": "trader",
+"at": "Baghdad",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "SO IT'S PERSIAN\nEITHER WAY.",
+"y": 520,
+"size": 90
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED THE CHECK?",
+"left": {
+"label": "PERSIA",
+"color": "#2a5aa0",
+"who": "trader"
+},
+"right": {
+"label": "EUROPE",
+"color": "#2f2f2f",
+"who": "banker"
+},
+"lt": "persia",
+"rt": "europe"
+}
+]
+],
+"slug": "who-invented-the-check-persia-or-europe-v2",
+"bpm": 108,
+"short_of": "h_cheque"
+}

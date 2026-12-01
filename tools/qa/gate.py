@@ -1,5 +1,5 @@
 """Growth-rules gate (GROWTH_RULES.md). usage: gate.py <video.mp4> [caption text]
-Checks: R1 length 25-42 s, R2 motion in first 1.2 s, vertical 1080x1920, audio present, R3 send-prompt in caption.
+Checks: R1 length 25-44 s, R2 motion in first 1.2 s, vertical 1080x1920, audio present, R3 send-prompt in caption.
 Exit 0 = PASS, 1 = FAIL. Prints one line per check."""
 import sys, json, subprocess
 import numpy as np
@@ -20,7 +20,7 @@ def main():
     v = [s for s in info['streams'] if s['codec_type'] == 'video'][0]
     has_a = any(s['codec_type'] == 'audio' for s in info['streams'])
     res = []
-    res.append(('R1 length 25-42s', 25 <= dur <= 42, f'{dur:.1f}s'))
+    res.append(('R1 length 25-44s', 25 <= dur <= 44, f'{dur:.1f}s'))
     res.append(('vertical 1080x1920', (v['width'], v['height']) == (1080, 1920), f"{v['width']}x{v['height']}"))
     res.append(('audio', has_a, ''))
     a, b = frame(p, 0.15), frame(p, 1.2)

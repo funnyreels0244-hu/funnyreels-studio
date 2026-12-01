@@ -1,0 +1,308 @@
+{
+"proj": [
+10,
+38
+],
+"bbox": [
+-12,
+50,
+28,
+48
+],
+"layers": {
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"abbasid": [
+"world_900.geojson",
+[
+"Abbasid Caliphate"
+]
+]
+},
+"cities": {
+"Baghdad": [
+44.36,
+33.31
+],
+"C\u00f3rdoba": [
+-4.78,
+37.88
+],
+"Almer\u00eda": [
+-2.46,
+36.84
+],
+"Seville": [
+-5.98,
+37.39
+]
+},
+"cast": {
+"ziryab": {
+"hat": "turban",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#8a5a3a",
+"pan": -0.1
+},
+"spain": {
+"hat": "hat",
+"robe": "#c0302a",
+"beard": "#3a2414",
+"pan": 0.1
+}
+},
+"cam": [
+[
+10,
+38,
+26
+],
+[
+44.4,
+33.3,
+80
+],
+[
+-4,
+39,
+70
+],
+[
+-4,
+39,
+70
+],
+[
+20,
+36,
+22
+],
+[
+-2.5,
+37,
+90
+],
+[
+10,
+38,
+26
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"wind",
+"wind",
+"shore",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED THE GUITAR?",
+"l2": "THE ARABS OR SPAIN?"
+},
+{
+"type": "token",
+"who": "ziryab",
+"at": [
+44,
+33
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "spain",
+"at": [
+-4,
+40
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "empire",
+"layer": "abbasid",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "ribbon",
+"text": "THE OUD",
+"color": "#2a5aa0"
+},
+{
+"type": "stamp",
+"text": "AL-UD = THE WOOD",
+"at_word": "wood",
+"y": 1300,
+"color": "#a07a1a",
+"size": 90
+}
+],
+[
+{
+"type": "empire",
+"layer": "spain",
+"color": "#c0302a"
+},
+{
+"type": "card",
+"title": "AL-UD \u2192",
+"icon": "book",
+"items": [
+[
+"LA\u00daD",
+"la\u00fad"
+],
+[
+"LUTE",
+"lute"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "822",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "C\u00f3rdoba",
+"dy": 70
+},
+{
+"type": "route",
+"from": "Baghdad",
+"to": "C\u00f3rdoba",
+"dur": 3,
+"color": "#2a5aa0",
+"at_word": "leaves"
+},
+{
+"type": "token",
+"who": "ziryab",
+"at": "C\u00f3rdoba",
+"s": 1.4,
+"screen": [
+540,
+1080
+],
+"at_word": "ziryab",
+"name": "ZIRYAB"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1800s",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Almer\u00eda",
+"dy": 70
+},
+{
+"type": "stamp",
+"text": "VIHUELA",
+"at_word": "vihuela",
+"y": 560,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "token",
+"who": "spain",
+"at": "Almer\u00eda",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "antonio",
+"name": "ANTONIO DE TORRES"
+},
+{
+"type": "stamp",
+"text": "MODERN GUITAR",
+"at_word": "modern",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED THE GUITAR?",
+"left": {
+"label": "ARABS",
+"color": "#2a5aa0",
+"who": "ziryab"
+},
+"right": {
+"label": "SPAIN",
+"color": "#c0302a",
+"who": "spain"
+},
+"lt": "arabs",
+"rt": "spain"
+}
+]
+],
+"slug": "who-invented-the-guitar-arabs-or-spain-short",
+"bpm": 104,
+"short_of": "h_guitar"
+}

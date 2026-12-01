@@ -1,0 +1,322 @@
+{
+"proj": [
+30,
+38
+],
+"bbox": [
+0,
+65,
+25,
+50
+],
+"layers": {
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+]
+},
+"cities": {
+"Persepolis": [
+52.89,
+29.93
+],
+"Yazd": [
+54.37,
+31.9
+],
+"Naples": [
+14.27,
+40.85
+],
+"Venice": [
+12.33,
+45.44
+]
+},
+"cast": {
+"persian": {
+"hat": "turban",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"polo": {
+"hat": "hat",
+"robe": "#7a2a2a",
+"pan": 0.1
+},
+"chef": {
+"hat": "scholar",
+"robe": "#e8e8e8"
+}
+},
+"cam": [
+[
+30,
+38,
+26
+],
+[
+52.9,
+29.9,
+80
+],
+[
+54.4,
+31.9,
+100
+],
+[
+54.4,
+31.9,
+100
+],
+[
+54.4,
+31.9,
+110
+],
+[
+14,
+42,
+70
+],
+[
+30,
+38,
+28
+],
+[
+30,
+38,
+26
+]
+],
+"amb": [
+"crowd",
+"desert",
+"desert",
+"desert",
+"desert",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED ICE CREAM?",
+"l2": "PERSIA OR ITALY?"
+},
+{
+"type": "token",
+"who": "persian",
+"at": [
+52,
+30
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug",
+"prop": "cup"
+},
+{
+"type": "token",
+"who": "chef",
+"at": [
+14,
+41
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "PERSIA \u00b7 ~400 BC",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Persepolis",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "cup",
+"at": "Persepolis",
+"s": 1.3,
+"dy": 140,
+"at_word": "sharbat"
+},
+{
+"type": "card",
+"title": "SHARBAT \u2192",
+"icon": "cup",
+"items": [
+[
+"SHERBET",
+"sherbet"
+],
+[
+"SORBET",
+"sorbet"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "city",
+"name": "Yazd",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "dome",
+"at": "Yazd",
+"s": 1.5,
+"dy": 150,
+"at_word": "domed"
+},
+{
+"type": "stamp",
+"text": "YAKHCHAL",
+"at_word": "yakhchals",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "persian",
+"at": "Yazd",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "ICE. IN THE DESERT.\nIN JULY.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ITALY \u00b7 1500s",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#2f7a4a"
+},
+{
+"type": "stamp",
+"text": "ICE + SALT",
+"at_word": "salt",
+"y": 560,
+"color": "#2a5aa0",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "FREEZES FASTER",
+"at_word": "faster",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "PERSIA: FIRST FROZEN DESSERTS",
+"at_word": "first",
+"y": 560,
+"color": "#2a5aa0",
+"size": 60
+},
+{
+"type": "stamp",
+"text": "ITALY: MADE IT CREAMY",
+"at_word": "creamy",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED ICE CREAM?",
+"left": {
+"label": "PERSIA",
+"color": "#2a5aa0",
+"who": "persian"
+},
+"right": {
+"label": "ITALY",
+"color": "#2f7a4a",
+"who": "chef"
+},
+"lt": "persia",
+"rt": "italy"
+}
+]
+],
+"slug": "who-invented-ice-cream-persia-or-italy-short",
+"bpm": 110,
+"short_of": "h_icecream"
+}

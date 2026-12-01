@@ -1,0 +1,472 @@
+{
+"proj": [
+-5,
+36
+],
+"bbox": [
+-12,
+2,
+30,
+44
+],
+"layers": {
+"umayyad": [
+"world_700.geojson",
+[
+"Umayyad Caliphate"
+]
+],
+"visi": [
+"world_700.geojson",
+[
+"Visigothic Kingdom"
+]
+]
+},
+"cities": {
+"Tangier": [
+-5.8,
+35.76
+],
+"Gibraltar": [
+-5.35,
+36.14
+],
+"Guadalete": [
+-5.9,
+36.6
+],
+"Toledo": [
+-4.02,
+39.86
+]
+},
+"cast": {
+"tariq": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#b07a50",
+"pan": 0.1
+},
+"roderic": {
+"hat": "crown",
+"robe": "#7a2a2a",
+"beard": "#7a4a22",
+"pan": -0.1
+},
+"musa": {
+"hat": "turban",
+"robe": "#e8e8e8",
+"beard": "#c8c8c8"
+}
+},
+"cam": [
+[
+-5,
+36,
+60
+],
+[
+-5.8,
+35.8,
+100
+],
+[
+-5.5,
+36,
+100
+],
+[
+-5.35,
+36.14,
+110
+],
+[
+-5.35,
+36.14,
+110
+],
+[
+-5.35,
+36.14,
+110
+],
+[
+-5.35,
+36.14,
+90
+],
+[
+-5,
+37.5,
+50
+],
+[
+-5.9,
+36.6,
+110
+],
+[
+-5,
+36,
+60
+],
+[
+-5,
+36,
+60
+],
+[
+-5,
+36,
+50
+]
+],
+"amb": [
+"shore",
+"crowd",
+"shore",
+"shore",
+"shore",
+"shore",
+"night",
+"crowd",
+"crowd",
+"wind",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "TARIQ IBN ZIYAD:",
+"l2": "BERBER OR ARAB?"
+},
+{
+"type": "token",
+"who": "tariq",
+"at": [
+-5,
+36
+],
+"s": 1.6,
+"screen": [
+540,
+1050
+],
+"face": "smug",
+"sparkle": true
+}
+],
+[
+{
+"type": "ribbon",
+"text": "711",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "umayyad",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Tangier",
+"dy": 70
+},
+{
+"type": "token",
+"who": "tariq",
+"at": "Tangier",
+"s": 1.4,
+"screen": [
+380,
+1080
+],
+"at_word": "tariq",
+"name": "TARIQ"
+},
+{
+"type": "token",
+"who": "musa",
+"at": "Tangier",
+"s": 1.3,
+"screen": [
+720,
+1080
+],
+"at_word": "musa",
+"name": "MUSA IBN NUSAYR"
+}
+],
+[
+{
+"type": "route",
+"from": "Tangier",
+"to": "Gibraltar",
+"dur": 2.5,
+"color": "#2f7a4a",
+"icon": "ship",
+"s": 0.7,
+"at_word": "crosses"
+},
+{
+"type": "empire",
+"layer": "visi",
+"color": "#c0302a"
+},
+{
+"type": "stamp",
+"text": "MOSTLY BERBERS",
+"at_word": "berbers",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 100
+}
+],
+[
+{
+"type": "city",
+"name": "Gibraltar",
+"dy": 70
+},
+{
+"type": "card",
+"title": "JABAL TARIQ",
+"icon": "temple",
+"items": [
+[
+"MOUNTAIN OF TARIQ",
+"mountain"
+],
+[
+"\u2192 GIBRALTAR",
+"gibraltar"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "token",
+"who": "tariq",
+"at": "Gibraltar",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "YEAH. IT'S NAMED\nAFTER ME.",
+"y": 520,
+"size": 86
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "label",
+"text": "THE STORY GOES",
+"at": "Gibraltar",
+"dy": -200,
+"size": 50
+},
+{
+"type": "icon",
+"kind": "ship",
+"at": "Gibraltar",
+"s": 1.3,
+"dy": 150,
+"at_word": "ships"
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Gibraltar",
+"s": 1.2,
+"dy": 120,
+"at_word": "burns"
+},
+{
+"type": "stamp",
+"text": "~400 YEARS LATER",
+"at_word": "later",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 90
+}
+],
+[
+{
+"type": "ribbon",
+"text": "JULY 711",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Guadalete",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Toledo",
+"dy": -40,
+"at_word": "spain"
+},
+{
+"type": "shake",
+"at_word": "beats"
+},
+{
+"type": "token",
+"who": "roderic",
+"at": "Guadalete",
+"s": 1.3,
+"screen": [
+760,
+1080
+],
+"face": "sad",
+"sweat": true,
+"name": "KING RODERIC"
+},
+{
+"type": "token",
+"who": "tariq",
+"at": "Guadalete",
+"s": 1.4,
+"screen": [
+320,
+1080
+],
+"face": "smug"
+},
+{
+"type": "empire",
+"layer": "umayyad",
+"color": "#2f7a4a",
+"at_word": "falls"
+}
+],
+[
+{
+"type": "token",
+"who": "roderic",
+"at": "Guadalete",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "wide",
+"sweat": true
+},
+{
+"type": "bubble",
+"text": "I DID NOT SEE\nTHAT COMING.",
+"y": 520,
+"size": 86
+}
+],
+[
+{
+"type": "card",
+"title": "WHAT WAS HE?",
+"icon": "book",
+"items": [
+[
+"MOST SOURCES: BERBER",
+"berber"
+],
+[
+"SOME: ARAB",
+"arab"
+],
+[
+"ONE: PERSIAN",
+"persian"
+]
+],
+"iy": 1080
+}
+],
+[
+{
+"type": "stamp",
+"text": "ARAB EMPIRE \u00b7 ARAB NAME",
+"at_word": "empire",
+"y": 560,
+"color": "#2a5aa0",
+"size": 70
+},
+{
+"type": "stamp",
+"text": "BERBER ARMY + FAMILY",
+"at_word": "army",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 70
+},
+{
+"type": "token",
+"who": "tariq",
+"at": [
+-5,
+36
+],
+"s": 1.6,
+"screen": [
+540,
+960
+],
+"face": "wide"
+}
+],
+[
+{
+"type": "vs",
+"q": "TARIQ IBN ZIYAD?",
+"left": {
+"label": "BERBER",
+"color": "#2f7a4a",
+"who": "tariq"
+},
+"right": {
+"label": "ARAB",
+"color": "#2a5aa0",
+"who": "tariq"
+},
+"lt": "berber",
+"rt": "arab"
+}
+]
+],
+"slug": "tariq-ibn-ziyad-berber-or-arab-v2",
+"bpm": 108,
+"short_of": "h_tariq"
+}

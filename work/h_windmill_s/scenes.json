@@ -1,0 +1,314 @@
+{
+"proj": [
+30,
+42
+],
+"bbox": [
+-10,
+70,
+25,
+58
+],
+"layers": {
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"afg": [
+"world_2000.geojson",
+[
+"Afghanistan"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+],
+"nl": [
+"world_2000.geojson",
+[
+"Netherlands"
+]
+]
+},
+"cities": {
+"Sistan": [
+61.5,
+31.0
+],
+"Nashtifan": [
+60.18,
+34.43
+],
+"Yorkshire": [
+-1.5,
+54.0
+],
+"Amsterdam": [
+4.9,
+52.37
+]
+},
+"cast": {
+"miller": {
+"hat": "turban",
+"robe": "#a07a1a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"dutch": {
+"hat": "hat",
+"robe": "#e07a1a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+30,
+42,
+24
+],
+[
+61.5,
+31,
+90
+],
+[
+-1,
+52,
+60
+],
+[
+-1,
+52,
+60
+],
+[
+4.9,
+52.4,
+90
+],
+[
+61.5,
+31,
+70
+],
+[
+30,
+42,
+24
+]
+],
+"amb": [
+"wind",
+"desert",
+"wind",
+"wind",
+"shore",
+"desert",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED THE WINDMILL?",
+"l2": "PERSIA OR EUROPE?"
+},
+{
+"type": "token",
+"who": "miller",
+"at": [
+61,
+31
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "dutch",
+"at": [
+5,
+52
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "900s",
+"color": "#a07a1a"
+},
+{
+"type": "city",
+"name": "Sistan",
+"dy": 70
+},
+{
+"type": "card",
+"title": "A GEOGRAPHER WRITES",
+"icon": "book",
+"items": [
+[
+"WINDMILLS",
+"windmills"
+],
+[
+"GRIND GRAIN",
+"grain"
+]
+],
+"iy": 1080
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1180s",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Yorkshire",
+"dy": 70
+},
+{
+"type": "stamp",
+"text": "BIG SAILS",
+"at_word": "sails",
+"y": 560,
+"color": "#2a5aa0",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "TURNS TO THE WIND",
+"at_word": "face",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 80
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "empire",
+"layer": "nl",
+"color": "#e07a1a"
+},
+{
+"type": "city",
+"name": "Amsterdam",
+"dy": 70
+},
+{
+"type": "token",
+"who": "dutch",
+"at": "Amsterdam",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "dutch"
+},
+{
+"type": "stamp",
+"text": "THOUSANDS",
+"at_word": "thousands",
+"y": 560,
+"color": "#e07a1a",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "PUMP WATER",
+"at_word": "pump",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "count",
+"from": 0,
+"to": 300,
+"prefix": "~",
+"suffix": " YEARS EARLIER",
+"y": 560,
+"size": 90,
+"at_word": "three",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "PERSIA FIRST",
+"at_word": "persia",
+"y": 1300,
+"color": "#a07a1a",
+"size": 110
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED THE WINDMILL?",
+"left": {
+"label": "PERSIA",
+"color": "#a07a1a",
+"who": "miller"
+},
+"right": {
+"label": "EUROPE",
+"color": "#e07a1a",
+"who": "dutch"
+},
+"lt": "persia",
+"rt": "europe"
+}
+]
+],
+"slug": "who-invented-the-windmill-persia-or-europe-short",
+"bpm": 104,
+"short_of": "h_windmill"
+}

@@ -1,0 +1,457 @@
+{
+"proj": [
+44,
+15
+],
+"bbox": [
+38,
+52,
+10,
+20
+],
+"layers": {
+"yemen": [
+"world_2000.geojson",
+[
+"Yemen"
+]
+]
+},
+"cities": {
+"Sana'a": [
+44.21,
+15.35
+],
+"Jibla": [
+44.15,
+13.92
+],
+"Marib": [
+45.32,
+15.46
+]
+},
+"cast": {
+"arwa": {
+"hat": "veil",
+"robe": "#2f7a4a",
+"skin": "#c89a6a",
+"pan": 0.1
+},
+"sheba": {
+"hat": "queen",
+"robe": "#a07a1a",
+"skin": "#a8724a",
+"hair": "#2a160c",
+"pan": -0.1
+}
+},
+"cam": [
+[
+44,
+15,
+60
+],
+[
+45.3,
+15.5,
+90
+],
+[
+45.3,
+15.5,
+110
+],
+[
+44.2,
+15,
+80
+],
+[
+44.2,
+15,
+90
+],
+[
+44.2,
+15,
+90
+],
+[
+44.2,
+15,
+110
+],
+[
+44.2,
+14.6,
+90
+],
+[
+44.15,
+13.9,
+100
+],
+[
+44.2,
+14.6,
+80
+],
+[
+44.15,
+13.9,
+110
+],
+[
+44,
+15,
+60
+]
+],
+"amb": [
+"wind",
+"wind",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+"crowd",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "GREATEST QUEEN OF YEMEN?",
+"l2": "SHEBA OR ARWA?"
+},
+{
+"type": "empire",
+"layer": "yemen",
+"color": "#2f7a4a"
+},
+{
+"type": "token",
+"who": "sheba",
+"at": [
+44,
+15
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "arwa",
+"at": [
+44,
+15
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "city",
+"name": "Marib",
+"dy": 70
+},
+{
+"type": "label",
+"text": "THE LEGEND",
+"at": "Marib",
+"dy": -200,
+"size": 50
+},
+{
+"type": "token",
+"who": "sheba",
+"at": "Marib",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "sheba",
+"name": "QUEEN OF SHEBA"
+},
+{
+"type": "stamp",
+"text": "NO HARD PROOF",
+"at_word": "proof",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "sheba",
+"at": "Marib",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "STILL FAMOUS\nTHOUGH.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "YEMEN \u00b7 ~1048",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "yemen",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Sana'a",
+"dy": 70
+},
+{
+"type": "token",
+"who": "arwa",
+"at": "Sana'a",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "arwa",
+"name": "ARWA"
+},
+{
+"type": "stamp",
+"text": "REAL + RECORDED",
+"at_word": "receipts",
+"y": 560,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "arwa",
+"at": "Sana'a",
+"s": 1.6,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"at_word": "takes"
+},
+{
+"type": "stamp",
+"text": "ARMIES",
+"at_word": "armies",
+"y": 560,
+"color": "#c0302a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "MONEY",
+"at_word": "money",
+"y": 760,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "POLITICS",
+"at_word": "politics",
+"y": 960,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "arwa",
+"at": "Sana'a",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "I'LL HANDLE IT.",
+"y": 520,
+"size": 110
+}
+],
+[
+{
+"type": "city",
+"name": "Jibla",
+"dy": 70
+},
+{
+"type": "route",
+"from": "Sana'a",
+"to": "Jibla",
+"dur": 2,
+"color": "#2f7a4a",
+"at_word": "moves"
+},
+{
+"type": "icon",
+"kind": "mosque",
+"at": "Jibla",
+"s": 1.3,
+"dy": 150,
+"at_word": "mosque"
+},
+{
+"type": "stamp",
+"text": "STILL STANDING",
+"at_word": "stand",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "icon",
+"kind": "mosque",
+"at": "Jibla",
+"s": 1.5,
+"dy": 120
+},
+{
+"type": "stamp",
+"text": "SERMONS IN HER NAME",
+"at_word": "sermons",
+"y": 560,
+"color": "#2f7a4a",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "ALMOST UNHEARD OF",
+"at_word": "unheard",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1138",
+"color": "#2f7a4a"
+},
+{
+"type": "count",
+"from": 0,
+"to": 50,
+"prefix": "~",
+"suffix": " YEARS",
+"y": 560,
+"size": 110,
+"at_word": "fifty",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "LITTLE QUEEN OF SHEBA",
+"at_word": "little",
+"y": 1300,
+"color": "#a07a1a",
+"size": 70
+}
+],
+[
+{
+"type": "token",
+"who": "arwa",
+"at": "Jibla",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "angry"
+},
+{
+"type": "bubble",
+"text": "LITTLE? I RULED\nFOR FIFTY YEARS.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "vs",
+"q": "GREATEST QUEEN OF YEMEN?",
+"left": {
+"label": "SHEBA",
+"color": "#a07a1a",
+"who": "sheba"
+},
+"right": {
+"label": "ARWA",
+"color": "#2f7a4a",
+"who": "arwa"
+},
+"lt": "sheba",
+"rt": "arwa"
+}
+]
+],
+"slug": "greatest-queen-of-yemen-sheba-or-arwa-v2",
+"bpm": 104,
+"short_of": "h_arwa"
+}

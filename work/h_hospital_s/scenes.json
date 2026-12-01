@@ -1,0 +1,351 @@
+{
+"proj": [
+30,
+37
+],
+"bbox": [
+5,
+55,
+25,
+48
+],
+"layers": {
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+],
+"turkey": [
+"world_2000.geojson",
+[
+"Turkey"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"abbasid": [
+"world_900.geojson",
+[
+"Abbasid Caliphate"
+]
+]
+},
+"cities": {
+"Rome": [
+12.5,
+41.9
+],
+"Caesarea": [
+35.48,
+38.72
+],
+"Baghdad": [
+44.36,
+33.31
+],
+"Damascus": [
+36.29,
+33.51
+],
+"Cairo": [
+31.24,
+30.04
+]
+},
+"cast": {
+"roman": {
+"hat": "helmet",
+"robe": "#c0302a",
+"pan": -0.1
+},
+"razi": {
+"hat": "turban",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+},
+"basil": {
+"hat": "hood",
+"robe": "#7a4a22",
+"beard": "#c8c8c8"
+},
+"doc": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a"
+}
+},
+"cam": [
+[
+30,
+37,
+24
+],
+[
+12.5,
+41.9,
+90
+],
+[
+44.4,
+33.3,
+90
+],
+[
+44.4,
+33.3,
+90
+],
+[
+44.4,
+33.3,
+100
+],
+[
+44.4,
+33.3,
+100
+],
+[
+30,
+37,
+24
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED",
+"l2": "THE HOSPITAL?"
+},
+{
+"type": "token",
+"who": "roman",
+"at": [
+12,
+42
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "doc",
+"at": [
+44,
+33
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ROME",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Rome",
+"dy": 70
+},
+{
+"type": "token",
+"who": "roman",
+"at": "Rome",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "romans"
+},
+{
+"type": "stamp",
+"text": "VALETUDINARIA",
+"at_word": "valetudinaria",
+"y": 560,
+"color": "#c0302a",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "SOLDIERS ONLY",
+"at_word": "soldiers",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "BAGHDAD \u00b7 ~805",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "abbasid",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "dome",
+"at": "Baghdad",
+"s": 1.4,
+"dy": 150,
+"at_word": "hospital"
+},
+{
+"type": "stamp",
+"text": "BIMARISTAN",
+"at_word": "bimaristan",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "doc",
+"at": "Baghdad",
+"s": 1.6,
+"screen": [
+540,
+1080
+],
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "RICH OR POOR",
+"at_word": "rich",
+"y": 560,
+"color": "#2a5aa0",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "EVERYONE",
+"at_word": "everyone",
+"y": 760,
+"color": "#2f7a4a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "FREE",
+"at_word": "free",
+"y": 1300,
+"color": "#c0302a",
+"size": 140
+}
+],
+[
+{
+"type": "label",
+"text": "THE STORY GOES",
+"at": "Baghdad",
+"dy": -200,
+"size": 50
+},
+{
+"type": "token",
+"who": "razi",
+"at": "Baghdad",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "razi",
+"name": "AL-RAZI"
+},
+{
+"type": "stamp",
+"text": "RAW MEAT TEST",
+"at_word": "meat",
+"y": 1300,
+"color": "#c0302a",
+"size": 90
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED THE HOSPITAL?",
+"left": {
+"label": "ROME",
+"color": "#c0302a",
+"who": "roman"
+},
+"right": {
+"label": "BAGHDAD",
+"color": "#2f7a4a",
+"who": "doc"
+},
+"lt": "rome",
+"rt": "baghdad"
+}
+]
+],
+"slug": "who-invented-the-hospital-baghdad-or-rome-short",
+"bpm": 104,
+"short_of": "h_hospital"
+}

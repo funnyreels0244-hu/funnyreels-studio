@@ -1,0 +1,503 @@
+{
+"proj": [
+40,
+20
+],
+"bbox": [
+-90,
+125,
+-10,
+45
+],
+"layers": {
+"china": [
+"world_2000.geojson",
+[
+"China"
+]
+],
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+],
+"kenya": [
+"world_2000.geojson",
+[
+"Kenya"
+]
+],
+"india": [
+"world_2000.geojson",
+[
+"India"
+]
+]
+},
+"cities": {
+"Nanjing": [
+118.8,
+32.06
+],
+"Calicut": [
+75.78,
+11.25
+],
+"Malindi": [
+40.12,
+-3.22
+],
+"Palos": [
+-6.89,
+37.23
+],
+"Bahamas": [
+-75.5,
+24.2
+]
+},
+"cast": {
+"zheng": {
+"hat": "ming",
+"robe": "#c0302a",
+"pan": -0.1
+},
+"columbus": {
+"hat": "hat",
+"robe": "#2a5aa0",
+"pan": 0.1
+}
+},
+"cam": [
+[
+40,
+20,
+14
+],
+[
+118.8,
+32,
+60
+],
+[
+118.8,
+32,
+80
+],
+[
+118.8,
+32,
+110
+],
+[
+80,
+10,
+22
+],
+[
+80,
+10,
+22
+],
+[
+118.8,
+32,
+50
+],
+[
+-40,
+30,
+18
+],
+[
+-6.9,
+37.2,
+110
+],
+[
+-40,
+30,
+16
+],
+[
+20,
+20,
+12
+],
+[
+40,
+20,
+14
+]
+],
+"amb": [
+"shore",
+"shore",
+"shore",
+"shore",
+"shore",
+"shore",
+"wind",
+"shore",
+"shore",
+"shore",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "BIGGER EXPLORER?",
+"l2": "ZHENG HE OR COLUMBUS?"
+},
+{
+"type": "empire",
+"layer": "china",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "spain",
+"color": "#2a5aa0"
+},
+{
+"type": "token",
+"who": "zheng",
+"at": [
+110,
+30
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "columbus",
+"at": [
+-5,
+40
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1405",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "china",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Nanjing",
+"dy": 70
+},
+{
+"type": "token",
+"who": "zheng",
+"at": "Nanjing",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "zheng",
+"name": "ZHENG HE"
+},
+{
+"type": "count",
+"from": 0,
+"to": 200,
+"suffix": "+ SHIPS",
+"y": 560,
+"size": 100,
+"at_word": "two",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "~27,000 MEN",
+"at_word": "thousand",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "card",
+"title": "TREASURE SHIPS",
+"icon": "ship",
+"items": [
+[
+"RECORDS: 100+ M",
+"hundred"
+],
+[
+"HISTORIANS: 50\u201370 M",
+"fifty"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "token",
+"who": "zheng",
+"at": "Nanjing",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "ROOM FOR\nEVERYBODY.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "7 VOYAGES",
+"at_word": "seven",
+"y": 560,
+"color": "#c0302a",
+"size": 100
+},
+{
+"type": "empire",
+"layer": "india",
+"color": "#c0302a",
+"at_word": "india"
+},
+{
+"type": "empire",
+"layer": "kenya",
+"color": "#c0302a",
+"at_word": "africa"
+},
+{
+"type": "city",
+"name": "Calicut",
+"dy": -40,
+"at_word": "india"
+},
+{
+"type": "city",
+"name": "Malindi",
+"dy": -40,
+"at_word": "africa"
+},
+{
+"type": "route",
+"from": "Nanjing",
+"to": "Malindi",
+"dur": 3,
+"color": "#c0302a",
+"icon": "ship",
+"s": 0.6,
+"at_word": "india"
+},
+{
+"type": "stamp",
+"text": "A GIRAFFE",
+"at_word": "giraffe",
+"y": 1300,
+"color": "#a07a1a",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1433",
+"color": "#7a2a1e"
+},
+{
+"type": "stamp",
+"text": "THE END",
+"at_word": "stops",
+"y": 560,
+"color": "#7a2a1e",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "LEFT TO ROT",
+"at_word": "rot",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1492",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "spain",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Palos",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Bahamas",
+"dy": -40
+},
+{
+"type": "token",
+"who": "columbus",
+"at": "Palos",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "columbus",
+"name": "COLUMBUS"
+},
+{
+"type": "stamp",
+"text": "3 SHIPS \u00b7 ~90 MEN",
+"at_word": "ninety",
+"y": 560,
+"color": "#2a5aa0",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "~26 M",
+"at_word": "twenty",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 110
+}
+],
+[
+{
+"type": "token",
+"who": "columbus",
+"at": "Palos",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"prop": "flag"
+},
+{
+"type": "bubble",
+"text": "IT'S NOT THE SIZE\nOF THE BOAT.",
+"y": 520,
+"size": 84
+}
+],
+[
+{
+"type": "route",
+"from": "Palos",
+"to": "Bahamas",
+"dur": 3,
+"color": "#2a5aa0",
+"icon": "ship",
+"s": 0.6,
+"at_word": "crossed"
+},
+{
+"type": "stamp",
+"text": "CHANGED THE WORLD",
+"at_word": "changed",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "ZHENG HE: BIGGER FLEET",
+"at_word": "fleet",
+"y": 560,
+"color": "#c0302a",
+"size": 72
+},
+{
+"type": "stamp",
+"text": "COLUMBUS: BIGGER IMPACT",
+"at_word": "impact",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 72
+}
+],
+[
+{
+"type": "vs",
+"q": "BIGGER EXPLORER?",
+"left": {
+"label": "ZHENG HE",
+"color": "#c0302a",
+"who": "zheng"
+},
+"right": {
+"label": "COLUMBUS",
+"color": "#2a5aa0",
+"who": "columbus"
+},
+"lt": "zheng",
+"rt": "columbus"
+}
+]
+],
+"slug": "bigger-explorer-zheng-he-or-columbus-v2",
+"bpm": 110,
+"short_of": "h_zhenghe"
+}

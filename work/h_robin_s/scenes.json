@@ -1,0 +1,261 @@
+{
+"proj": [
+-1.5,
+53
+],
+"bbox": [
+-8,
+4,
+49.5,
+56
+],
+"layers": {
+"eng": [
+"world_1500.geojson",
+[
+"England"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Sherwood": [
+-1.07,
+53.2
+],
+"Nottingham": [
+-1.15,
+52.95
+],
+"York": [
+-1.08,
+53.96
+]
+},
+"cast": {
+"robin": {
+"hat": "hood",
+"robe": "#2f7a4a",
+"pan": -0.2
+},
+"sheriff": {
+"hat": "hat",
+"robe": "#2a2a2a",
+"beard": "#1a1a1a",
+"pan": 0.2
+}
+},
+"cam": [
+[
+-1.5,
+53,
+60
+],
+[
+-1.07,
+53.2,
+100
+],
+[
+-1.07,
+53.2,
+110
+],
+[
+-1.07,
+53.2,
+110
+],
+[
+-1.5,
+53.3,
+70
+],
+[
+-1.07,
+53.2,
+90
+],
+[
+-1.5,
+53,
+60
+]
+],
+"amb": [
+"wind",
+"wind",
+"wind",
+"wind",
+"crowd",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WAS ROBIN HOOD REAL?",
+"l2": "OR A LEGEND?"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#2f7a4a"
+},
+{
+"type": "token",
+"who": "robin",
+"at": [
+-1.5,
+53
+],
+"s": 1.6,
+"face": "smug"
+}
+],
+[
+{
+"type": "empire",
+"layer": "eng",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Sherwood",
+"dy": 70
+},
+{
+"type": "token",
+"who": "robin",
+"at": "Sherwood",
+"s": 1.5,
+"dy": 280,
+"at_word": "outlaw",
+"name": "ROBIN HOOD"
+},
+{
+"type": "icon",
+"kind": "arrow",
+"at": "Sherwood",
+"s": 1,
+"dx": 170,
+"dy": 150,
+"at_word": "archer"
+},
+{
+"type": "stamp",
+"text": "ROB THE RICH",
+"at_word": "robbing",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "robin",
+"at": "Sherwood",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "gold"
+},
+{
+"type": "bubble",
+"text": "YOUR GOLD LOOKS\nHEAVY. LET ME HELP.",
+"y": 520,
+"size": 70
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1200s",
+"color": "#7a2a1e"
+},
+{
+"type": "card",
+"title": "COURT RECORDS",
+"icon": "scroll",
+"at_word": "court",
+"upto": "criminals",
+"big": "\"ROBEHOD\"",
+"bigy": 170,
+"bcolor": "#7a2a1e"
+},
+{
+"type": "stamp",
+"text": "= OUTLAW NICKNAME",
+"at_word": "joke",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 76
+}
+],
+[
+{
+"type": "stamp",
+"text": "DOZENS OF SUSPECTS",
+"at_word": "dozens",
+"y": 560,
+"color": "#2a5aa0",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "NONE PROVEN",
+"at_word": "proven",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "ROBIN HOOD?",
+"left": {
+"label": "REAL",
+"color": "#2f7a4a",
+"who": "robin"
+},
+"right": {
+"label": "LEGEND",
+"color": "#7a3a9a",
+"who": "sheriff"
+},
+"lt": "real",
+"rt": "legend"
+}
+]
+],
+"slug": "was-robin-hood-real-short",
+"bpm": 108,
+"short_of": "h_robin"
+}

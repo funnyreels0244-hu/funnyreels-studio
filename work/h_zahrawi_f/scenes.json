@@ -1,0 +1,408 @@
+{
+"proj": [
+30,
+32
+],
+"bbox": [
+-15,
+90,
+5,
+50
+],
+"layers": {
+"magadha": [
+"world_bc500.geojson",
+[
+"Magadha"
+]
+],
+"cordoba": [
+"world_1000.geojson",
+[
+"Caliphate of C\u00f3rdoba"
+]
+],
+"india": [
+"world_2000.geojson",
+[
+"India"
+]
+]
+},
+"cities": {
+"Varanasi": [
+83.0,
+25.32
+],
+"Cordoba": [
+-4.78,
+37.88
+],
+"Salerno": [
+14.77,
+40.68
+]
+},
+"cast": {
+"zah": {
+"hat": "kufi",
+"cap": "#e8e8e8",
+"robe": "#2f7a4a",
+"beard": "#3a2414",
+"skin": "#c89a6a",
+"pan": -0.2
+},
+"sus": {
+"hat": "scholar",
+"robe": "#d6a23a",
+"beard": "#e8e8e8",
+"skin": "#8a5a3a",
+"pan": 0.2
+}
+},
+"cam": [
+[
+35,
+32,
+18
+],
+[
+83,
+25.3,
+80
+],
+[
+83,
+25.3,
+110
+],
+[
+80,
+25,
+50
+],
+[
+80,
+25,
+50
+],
+[
+-4.8,
+37.9,
+90
+],
+[
+-4.8,
+37.9,
+100
+],
+[
+-4.8,
+37.9,
+110
+],
+[
+5,
+40,
+50
+],
+[
+35,
+32,
+20
+]
+],
+"amb": [
+"wind",
+"crowd",
+"crowd",
+"wind",
+"wind",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "FATHER OF SURGERY?",
+"l2": "AL-ZAHRAWI OR SUSHRUTA?"
+},
+{
+"type": "token",
+"who": "zah",
+"at": [
+10,
+37
+],
+"s": 1.4,
+"face": "smug"
+},
+{
+"type": "token",
+"who": "sus",
+"at": [
+70,
+25
+],
+"s": 1.4,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ANCIENT INDIA",
+"color": "#d6a23a"
+},
+{
+"type": "empire",
+"layer": "india",
+"color": "#d6a23a"
+},
+{
+"type": "city",
+"name": "Varanasi",
+"dy": 70
+},
+{
+"type": "token",
+"who": "sus",
+"at": "Varanasi",
+"s": 1.5,
+"dy": 280,
+"at_word": "sushruta",
+"name": "SUSHRUTA",
+"prop": "book"
+},
+{
+"type": "count",
+"from": 0,
+"to": 100,
+"suffix": "+ TOOLS",
+"y": 560,
+"size": 100,
+"at_word": "hundred",
+"dur": 1
+},
+{
+"type": "stamp",
+"text": "NOSE REBUILT",
+"at_word": "nose",
+"y": 1250,
+"color": "#a07a1a",
+"size": 96
+}
+],
+[
+{
+"type": "token",
+"who": "sus",
+"at": "Varanasi",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "sword"
+},
+{
+"type": "bubble",
+"text": "HOLD STILL.",
+"y": 520,
+"size": 110
+}
+],
+[
+{
+"type": "empire",
+"layer": "magadha",
+"color": "#d6a23a"
+},
+{
+"type": "stamp",
+"text": "DATE UNKNOWN",
+"at_word": "nobody",
+"y": 560,
+"color": "#7a2a1e",
+"size": 96
+},
+{
+"type": "count",
+"from": 0,
+"to": 2000,
+"suffix": "+ YEARS AGO",
+"y": 1250,
+"size": 84,
+"at_word": "thousand",
+"dur": 1.2
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "C\u00d3RDOBA \u00b7 ~1000",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "cordoba",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Cordoba",
+"dy": 70
+},
+{
+"type": "token",
+"who": "zah",
+"at": "Cordoba",
+"s": 1.5,
+"dy": 280,
+"at_word": "zahrawi",
+"name": "AL-ZAHRAWI",
+"prop": "book"
+},
+{
+"type": "count",
+"from": 0,
+"to": 30,
+"suffix": " VOLUMES",
+"y": 1250,
+"size": 100,
+"at_word": "thirty",
+"dur": 0.8
+}
+],
+[
+{
+"type": "card",
+"title": "THE SURGERY BOOK",
+"icon": "book",
+"at_word": "surgery",
+"upto": "bones",
+"items": [
+[
+"SCALPELS",
+"scalpels"
+],
+[
+"HOOKS",
+"hooks"
+],
+[
+"FORCEPS",
+"forceps"
+],
+[
+"BONE TOOLS",
+"bones"
+]
+],
+"iy": 1050
+},
+{
+"type": "count",
+"from": 0,
+"to": 200,
+"prefix": "~",
+"suffix": " INSTRUMENTS",
+"y": 560,
+"size": 84,
+"at_word": "two",
+"dur": 1.2
+}
+],
+[
+{
+"type": "token",
+"who": "zah",
+"at": "Cordoba",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "DRAW EVERYTHING.\nEXPLAIN EVERYTHING.",
+"y": 520,
+"size": 70
+}
+],
+[
+{
+"type": "city",
+"name": "Salerno",
+"dy": 60
+},
+{
+"type": "route",
+"from": "Cordoba",
+"to": "Salerno",
+"dur": 2,
+"color": "#2f7a4a",
+"at_word": "translated"
+},
+{
+"type": "stamp",
+"text": "LATIN",
+"at_word": "latin",
+"y": 560,
+"color": "#2a5aa0",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "\"ALBUCASIS\"",
+"at_word": "albucasis",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 96
+}
+],
+[
+{
+"type": "vs",
+"q": "FATHER OF SURGERY?",
+"left": {
+"label": "AL-ZAHRAWI",
+"color": "#2f7a4a",
+"who": "zah",
+"size": 56
+},
+"right": {
+"label": "SUSHRUTA",
+"color": "#d6a23a",
+"who": "sus"
+},
+"lt": "zahrawi",
+"rt": "sushruta"
+}
+]
+],
+"slug": "father-of-surgery-al-zahrawi-or-sushruta-v2",
+"bpm": 100,
+"short_of": "h_zahrawi"
+}

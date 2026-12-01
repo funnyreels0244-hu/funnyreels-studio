@@ -1,0 +1,290 @@
+{
+"proj": [
+45,
+30
+],
+"bbox": [
+25,
+70,
+18,
+42
+],
+"layers": {
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+]
+},
+"cities": {
+"Abydos": [
+31.92,
+26.18
+],
+"Ur": [
+46.1,
+30.96
+],
+"Burnt City": [
+61.33,
+30.6
+],
+"Tehran": [
+51.39,
+35.69
+]
+},
+"cast": {
+"pharaoh": {
+"hat": "crown",
+"robe": "#a07a1a",
+"skin": "#a8724a",
+"pan": -0.1
+},
+"persian": {
+"hat": "turban",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+45,
+30,
+30
+],
+[
+31.9,
+26.2,
+80
+],
+[
+61.3,
+30.6,
+90
+],
+[
+61.3,
+30.6,
+90
+],
+[
+61.3,
+30.6,
+80
+],
+[
+45,
+30,
+30
+],
+[
+45,
+30,
+30
+]
+],
+"amb": [
+"crowd",
+"desert",
+"desert",
+"desert",
+"wind",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "OLDEST BOARD GAME?",
+"l2": "EGYPT OR IRAN?"
+},
+{
+"type": "token",
+"who": "pharaoh",
+"at": [
+32,
+26
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "persian",
+"at": [
+61,
+30
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "EGYPT",
+"color": "#a07a1a"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#a07a1a"
+},
+{
+"type": "city",
+"name": "Abydos",
+"dy": 70
+},
+{
+"type": "card",
+"title": "SENET",
+"icon": "chess",
+"items": [
+[
+"30 SQUARES",
+"thirty"
+],
+[
+"~5,000 YEARS",
+"five"
+]
+],
+"iy": 1080
+}
+],
+[
+{
+"type": "ribbon",
+"text": "BURNT CITY",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Burnt City",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "chess",
+"at": "Burnt City",
+"s": 1.3,
+"dy": 140,
+"at_word": "board"
+},
+{
+"type": "stamp",
+"text": "DICE + 60 PIECES",
+"at_word": "dice",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "stamp",
+"text": "\"OLDEST BACKGAMMON\"",
+"at_word": "backgammon",
+"y": 560,
+"color": "#a07a1a",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "MORE LIKE A COUSIN",
+"at_word": "cousin",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 90
+}
+],
+[
+{
+"type": "stamp",
+"text": "OLDEST: SENET",
+"at_word": "age",
+"y": 560,
+"color": "#a07a1a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "BACKGAMMON: PERSIA",
+"at_word": "persia",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "vs",
+"q": "OLDEST BOARD GAME?",
+"left": {
+"label": "EGYPT",
+"color": "#a07a1a",
+"who": "pharaoh"
+},
+"right": {
+"label": "IRAN",
+"color": "#2a5aa0",
+"who": "persian"
+},
+"lt": "egypt",
+"rt": "iran"
+}
+]
+],
+"slug": "oldest-board-game-egypt-or-iran-short",
+"bpm": 106,
+"short_of": "h_boardgame"
+}

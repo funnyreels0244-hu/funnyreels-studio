@@ -1,0 +1,466 @@
+{
+"proj": [
+20,
+42
+],
+"bbox": [
+-5,
+40,
+30,
+55
+],
+"layers": {
+"byz": [
+"world_1000.geojson",
+[
+"Byzantine Empire"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+],
+"france": [
+"world_2000.geojson",
+[
+"France"
+]
+],
+"uk": [
+"world_2000.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Constantinople": [
+28.98,
+41.01
+],
+"Venice": [
+12.33,
+45.44
+],
+"Paris": [
+2.35,
+48.86
+],
+"London": [
+-0.12,
+51.5
+]
+},
+"cast": {
+"maria": {
+"hat": "queen",
+"robe": "#7a2aa0",
+"skin": "#f0c8a0",
+"hair": "#3a2414",
+"pan": -0.1
+},
+"damian": {
+"hat": "hood",
+"robe": "#7a4a22",
+"beard": "#c8c8c8",
+"pan": 0.1
+}
+},
+"cam": [
+[
+20,
+42,
+26
+],
+[
+10,
+46,
+40
+],
+[
+29,
+41,
+90
+],
+[
+12.3,
+45.4,
+90
+],
+[
+12.3,
+45.4,
+110
+],
+[
+12.3,
+45.4,
+110
+],
+[
+12.3,
+45.4,
+90
+],
+[
+12.3,
+45.4,
+110
+],
+[
+12.5,
+43,
+70
+],
+[
+5,
+48,
+40
+],
+[
+12.3,
+45.4,
+110
+],
+[
+20,
+42,
+26
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO INVENTED THE FORK?",
+"l2": "BYZANTINES OR ITALY?"
+},
+{
+"type": "token",
+"who": "maria",
+"at": [
+29,
+41
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "damian",
+"at": [
+12,
+45
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "angry"
+}
+],
+[
+{
+"type": "stamp",
+"text": "KNIFE",
+"at_word": "knife",
+"y": 560,
+"color": "#7a4a22",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "SPOON",
+"at_word": "spoon",
+"y": 760,
+"color": "#2a5aa0",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "HANDS",
+"at_word": "hands",
+"y": 1300,
+"color": "#c0302a",
+"size": 120
+}
+],
+[
+{
+"type": "empire",
+"layer": "byz",
+"color": "#7a2aa0"
+},
+{
+"type": "city",
+"name": "Constantinople",
+"dy": 70
+},
+{
+"type": "ribbon",
+"text": "BYZANTINE EMPIRE",
+"color": "#7a2aa0"
+},
+{
+"type": "stamp",
+"text": "LITTLE TABLE FORKS",
+"at_word": "forks",
+"y": 1300,
+"color": "#7a2aa0",
+"size": 90
+}
+],
+[
+{
+"type": "ribbon",
+"text": "VENICE \u00b7 1004",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Venice",
+"dy": 70
+},
+{
+"type": "token",
+"who": "maria",
+"at": "Venice",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "maria",
+"name": "MARIA ARGYROPOULINA"
+},
+{
+"type": "stamp",
+"text": "GOLDEN FORK",
+"at_word": "golden",
+"y": 560,
+"color": "#a07a1a",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "maria",
+"at": "Venice",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "WHAT? IT'S\nCLEANER.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "damian",
+"at": "Venice",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "peter",
+"name": "PETER DAMIAN",
+"face": "angry"
+},
+{
+"type": "stamp",
+"text": "SHOCKED",
+"at_word": "shocked",
+"y": 560,
+"color": "#7a2a1e",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "VANITY",
+"at_word": "vanity",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 120
+}
+],
+[
+{
+"type": "token",
+"who": "damian",
+"at": "Venice",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "angry",
+"vib": true
+},
+{
+"type": "bubble",
+"text": "GOD GAVE YOU\nFINGERS!",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1300s\u20131400s",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#2a5aa0"
+},
+{
+"type": "stamp",
+"text": "FORKS SPREAD",
+"at_word": "spreading",
+"y": 560,
+"color": "#2a5aa0",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "PASTA HELPED",
+"at_word": "pasta",
+"y": 1300,
+"color": "#a07a1a",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "france",
+"color": "#2a5aa0",
+"at_word": "france"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#c0302a",
+"at_word": "england"
+},
+{
+"type": "city",
+"name": "Paris",
+"dy": -40,
+"at_word": "france"
+},
+{
+"type": "city",
+"name": "London",
+"dy": -40,
+"at_word": "england"
+},
+{
+"type": "stamp",
+"text": "ENGLAND \u00b7 1600s",
+"at_word": "england",
+"y": 1300,
+"color": "#c0302a",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "maria",
+"at": "Venice",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "TOLD YOU.",
+"y": 520,
+"size": 120
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO INVENTED THE FORK?",
+"left": {
+"label": "BYZANTINES",
+"color": "#7a2aa0",
+"who": "maria",
+"size": 50
+},
+"right": {
+"label": "ITALY",
+"color": "#2a5aa0",
+"who": "damian"
+},
+"lt": "byzantines",
+"rt": "italy"
+}
+]
+],
+"slug": "who-invented-the-fork-byzantines-or-italy-v2",
+"bpm": 110,
+"short_of": "h_fork"
+}

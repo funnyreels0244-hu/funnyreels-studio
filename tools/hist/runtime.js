@@ -97,8 +97,16 @@ function render_el(e,t){const u=t-e.t0;if(t<e.t0||t>=e.t1)return;const P=()=>SPO
  }}
 const ORDER={empire:0,night:1,dim:2,route:3,city:4,label:4,icon:5,token:6,count:7,card:8,magnifier:8,vs:8,bubble:9,ribbon:9,title:9,stamp:10,flash:11,zzz:7,sparkles:7};
 const ELS=EL.slice().sort((a,b)=>(ORDER[a.type]??5)-(ORDER[b.type]??5));
+function opener(t){ // Dec 1: face-off in the first ~2.5 s (research: winners show the conflict + characters at once)
+ if(t>2.75)return;const TI=ELS.find(e=>e.type==='title'),V=ELS.find(e=>e.type==='vs');if(!TI||!V||!V.left||!V.right)return;
+ const a=t<2.25?1:clamp(1-(t-2.25)/.45);X.save();X.globalAlpha=a;
+ [[V.left,300,.02],[V.right,780,.22]].forEach(([sd,x,t0])=>{const k=pop(t,t0,.28);if(k<=0)return;X.save();X.translate(x,1160);X.scale(.74*k,.74*k);X.fillStyle=sd.color;X.beginPath();X.roundRect(-230,-330,460,640,30);X.fill();X.lineWidth=10;X.strokeStyle='rgba(0,0,0,.45)';X.stroke();X.restore();
+  person(x,1265,1.05*k,t,{who:sd.who});txt(sd.label,x,955,Math.min(64,sd.size||64),'#fff',{lw:12})});
+ const v=pop(t,.45,.25);if(v>0){X.save();X.translate(540,1160);X.scale(.8*v,.8*v);X.fillStyle='#ffd23a';X.beginPath();X.arc(0,0,90,0,6.28);X.fill();X.lineWidth=10;X.strokeStyle=INK;X.stroke();txt('VS',0,6,80,INK,{lw:0});X.restore()}
+ X.restore();title(t,TI.l1,TI.l2)}
 function frame(t){X.setTransform(1,0,0,1,0,0);camera(t);drawMap(t);
  for(const e of ELS)render_el(e,t);
+ opener(t);
  const v=X.createRadialGradient(W/2,H*.45,H*.3,W/2,H*.5,H*.85);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(40,20,5,.5)');X.fillStyle=v;X.fillRect(0,0,W,H);
  X.globalAlpha=.10;X.globalCompositeOperation='multiply';X.drawImage(grain,-hash(Math.floor(t*12))*40,0,W+80,H);X.globalCompositeOperation='source-over';X.globalAlpha=1;
  captions(t)}

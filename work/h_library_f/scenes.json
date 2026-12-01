@@ -1,0 +1,407 @@
+{
+"proj": [
+28,
+32
+],
+"bbox": [
+15,
+42,
+24,
+40
+],
+"layers": {
+"ptol": [
+"world_bc200.geojson",
+[
+"Ptolemaic Kingdom"
+]
+],
+"rome": [
+"world_bc1.geojson",
+[
+"Roman Empire"
+]
+],
+"egypt": [
+"world_2000.geojson",
+[
+"Egypt"
+]
+]
+},
+"cities": {
+"Alexandria": [
+29.92,
+31.2
+]
+},
+"cast": {
+"caesar": {
+"hat": "crown",
+"robe": "#7a2a2a",
+"pan": 0.2
+},
+"scholar": {
+"hat": "scholar",
+"robe": "#e8d8a0",
+"beard": "#e8e8e8",
+"pan": -0.2
+}
+},
+"cam": [
+[
+29.9,
+31,
+70
+],
+[
+29.9,
+31.2,
+100
+],
+[
+29.9,
+31.2,
+110
+],
+[
+29.9,
+31.2,
+100
+],
+[
+29.9,
+31.2,
+110
+],
+[
+29.9,
+31.2,
+110
+],
+[
+29.9,
+31.2,
+80
+],
+[
+29.9,
+31.2,
+90
+],
+[
+29.9,
+31.2,
+90
+],
+[
+29.9,
+31.2,
+90
+],
+[
+29.9,
+31,
+70
+]
+],
+"amb": [
+"wind",
+"shore",
+"crowd",
+"fire",
+"fire",
+"fire",
+"wind",
+"crowd",
+"wind",
+"wind",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHO DESTROYED THE",
+"l2": "LIBRARY OF ALEXANDRIA?"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#d6a23a"
+},
+{
+"type": "icon",
+"kind": "book",
+"at": [
+29.9,
+31.2
+],
+"s": 1.6,
+"screen": [
+540,
+1000
+]
+},
+{
+"type": "token",
+"who": "caesar",
+"at": [
+29,
+31
+],
+"s": 1.4,
+"screen": [
+260,
+1100
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "~280 BC",
+"color": "#a07a1a"
+},
+{
+"type": "empire",
+"layer": "ptol",
+"color": "#d6a23a"
+},
+{
+"type": "city",
+"name": "Alexandria",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "temple",
+"at": "Alexandria",
+"s": 1.3,
+"dy": 40
+},
+{
+"type": "icon",
+"kind": "ship",
+"at": "Alexandria",
+"s": 1,
+"dx": 180,
+"dy": 160,
+"at_word": "ship"
+},
+{
+"type": "stamp",
+"text": "COPIED EVERY BOOK",
+"at_word": "copied",
+"y": 1250,
+"color": "#a07a1a",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "scholar",
+"at": "Alexandria",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "scroll"
+},
+{
+"type": "bubble",
+"text": "WE KEEP THE\nORIGINALS.",
+"y": 520,
+"size": 92
+}
+],
+[
+{
+"type": "ribbon",
+"text": "48 BC",
+"color": "#7a2a2a"
+},
+{
+"type": "empire",
+"layer": "rome",
+"color": "#7a2a2a"
+},
+{
+"type": "token",
+"who": "caesar",
+"at": "Alexandria",
+"s": 1.4,
+"dy": 280,
+"at_word": "caesar",
+"name": "JULIUS CAESAR"
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Alexandria",
+"s": 1.3,
+"dx": 170,
+"dy": 160,
+"at_word": "fire",
+"sfx": "boom"
+},
+{
+"type": "stamp",
+"text": "BOOKS BURNED",
+"at_word": "burned",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 96
+}
+],
+[
+{
+"type": "token",
+"who": "caesar",
+"at": "Alexandria",
+"s": 2.0,
+"dy": 330,
+"face": "wide",
+"sweat": true
+},
+{
+"type": "bubble",
+"text": "THAT WAS AN\nACCIDENT.",
+"y": 520,
+"size": 92
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "card",
+"title": "SLOW DECLINE",
+"at_word": "shrank",
+"upto": "391",
+"items": [
+[
+"SCHOLARS KICKED OUT",
+"scholars"
+],
+[
+"FUNDING CUT",
+"funding"
+],
+[
+"WAR \u00b7 270s",
+"wars"
+],
+[
+"SISTER LIBRARY \u00b7 391",
+"sister"
+]
+],
+"iy": 1000
+}
+],
+[
+{
+"type": "ribbon",
+"text": "642",
+"color": "#2f7a4a"
+},
+{
+"type": "label",
+"text": "THE FAMOUS STORY",
+"at": "Alexandria",
+"dy": -200,
+"size": 50
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Alexandria",
+"s": 1.1,
+"dy": 120,
+"at_word": "burned"
+}
+],
+[
+{
+"type": "count",
+"from": 0,
+"to": 500,
+"suffix": "+ YEARS LATER",
+"y": 560,
+"size": 90,
+"at_word": "hundred",
+"dur": 1.2
+},
+{
+"type": "stamp",
+"text": "PROBABLY A LEGEND",
+"at_word": "legend",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 84
+}
+],
+[
+{
+"type": "dim",
+"a": 0.3
+},
+{
+"type": "icon",
+"kind": "book",
+"at": "Alexandria",
+"s": 1.4,
+"dy": 100
+},
+{
+"type": "stamp",
+"text": "FADED AWAY",
+"at_word": "faded",
+"y": 600,
+"color": "#7a3a9a",
+"size": 110
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO GETS THE BLAME?",
+"left": {
+"label": "CAESAR",
+"color": "#7a2a2a",
+"who": "caesar"
+},
+"right": {
+"label": "THE ARABS",
+"color": "#2f7a4a",
+"who": "scholar",
+"size": 56
+},
+"lt": "caesar",
+"rt": "arabs"
+}
+]
+],
+"slug": "who-destroyed-the-library-of-alexandria-v2",
+"bpm": 100,
+"short_of": "h_library"
+}

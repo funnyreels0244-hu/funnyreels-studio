@@ -1,0 +1,482 @@
+{
+"proj": [
+0,
+35
+],
+"bbox": [
+-80,
+60,
+5,
+60
+],
+"layers": {
+"ptol": [
+"world_bc300.geojson",
+[
+"Ptolemaic Kingdom"
+]
+],
+"abbasid": [
+"world_800.geojson",
+[
+"Abbasid Caliphate"
+]
+],
+"castile": [
+"world_1492.geojson",
+[
+"Castille"
+]
+]
+},
+"cities": {
+"Alexandria": [
+29.92,
+31.2
+],
+"Syene": [
+32.9,
+24.09
+],
+"Baghdad": [
+44.4,
+33.3
+],
+"Palos": [
+-6.89,
+37.23
+],
+"Paris": [
+2.35,
+48.86
+],
+"New York": [
+-74.0,
+40.7
+]
+},
+"cast": {
+"era": {
+"hat": "scholar",
+"robe": "#e8d8a0",
+"beard": "#e8e8e8",
+"pan": -0.1
+},
+"col": {
+"hat": "hat",
+"robe": "#7a2a2a",
+"pan": 0.2
+},
+"irving": {
+"hat": "hat",
+"robe": "#2a3a6a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+0,
+38,
+26
+],
+[
+-6.9,
+37.2,
+90
+],
+[
+-6.9,
+37.2,
+110
+],
+[
+10,
+35,
+30
+],
+[
+31,
+28,
+70
+],
+[
+31,
+28,
+70
+],
+[
+29.9,
+31.2,
+110
+],
+[
+30,
+40,
+30
+],
+[
+-30,
+30,
+22
+],
+[
+-74,
+40.7,
+80
+],
+[
+-74,
+40.7,
+110
+],
+[
+0,
+38,
+28
+]
+],
+"amb": [
+"wind",
+"shore",
+"shore",
+"wind",
+"desert",
+"desert",
+"desert",
+"crowd",
+"shore",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "DID MEDIEVAL PEOPLE THINK",
+"l2": "THE EARTH WAS FLAT?"
+},
+{
+"type": "token",
+"who": "col",
+"at": [
+-10,
+38
+],
+"s": 1.4,
+"face": "wide"
+},
+{
+"type": "icon",
+"kind": "lens",
+"at": [
+10,
+38
+],
+"s": 1.4
+}
+],
+[
+{
+"type": "empire",
+"layer": "castile",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Palos",
+"dy": 70
+},
+{
+"type": "token",
+"who": "col",
+"at": "Palos",
+"s": 1.5,
+"dy": 280,
+"at_word": "columbus",
+"name": "COLUMBUS"
+},
+{
+"type": "label",
+"text": "THE FAMOUS STORY",
+"at": "Palos",
+"dy": -200,
+"size": 50
+},
+{
+"type": "stamp",
+"text": "FALL OFF THE EDGE?",
+"at_word": "fall",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "col",
+"at": "Palos",
+"s": 2.0,
+"dy": 330,
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "IT'S ROUND,\nGUYS.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "dim",
+"a": 0.3
+},
+{
+"type": "count",
+"from": 0,
+"to": 1700,
+"prefix": "~",
+"suffix": " YEARS EARLIER",
+"y": 560,
+"size": 84,
+"at_word": "seventeen",
+"dur": 1.4
+},
+{
+"type": "stamp",
+"text": "THEY KNEW",
+"at_word": "knew",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 110
+}
+],
+[
+{
+"type": "ribbon",
+"text": "~240 BC",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "ptol",
+"color": "#d6a23a"
+},
+{
+"type": "city",
+"name": "Alexandria",
+"dy": -60
+},
+{
+"type": "city",
+"name": "Syene",
+"dy": 60
+},
+{
+"type": "token",
+"who": "era",
+"at": "Alexandria",
+"s": 1.4,
+"dy": 280,
+"at_word": "eratosthenes",
+"name": "ERATOSTHENES"
+},
+{
+"type": "route",
+"from": "Alexandria",
+"to": "Syene",
+"dur": 1.6,
+"color": "#2a5aa0",
+"at_word": "shadows"
+},
+{
+"type": "stamp",
+"text": "SURPRISINGLY CLOSE",
+"at_word": "close",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 80
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "era",
+"at": "Alexandria",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "lens"
+},
+{
+"type": "bubble",
+"text": "SHADOWS\nDON'T LIE.",
+"y": 520,
+"size": 96
+}
+],
+[
+{
+"type": "ribbon",
+"text": "800s",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "abbasid",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Baghdad",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "lens",
+"at": "Baghdad",
+"s": 1,
+"dy": 100,
+"at_word": "measure"
+},
+{
+"type": "city",
+"name": "Paris",
+"dy": 60,
+"at_word": "universities"
+},
+{
+"type": "card",
+"title": "MEDIEVAL TEXTBOOK",
+"icon": "book",
+"at_word": "textbook",
+"upto": "sphere",
+"big": "\"ON THE SPHERE\"",
+"bigy": 170,
+"bcolor": "#2a5aa0"
+}
+],
+[
+{
+"type": "stamp",
+"text": "ABOUT SIZE",
+"at_word": "size",
+"y": 560,
+"color": "#2a5aa0",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "LUCKY",
+"at_word": "lucky",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 120
+},
+{
+"type": "city",
+"name": "Palos",
+"dy": -40
+},
+{
+"type": "route",
+"from": "Palos",
+"to": "New York",
+"dur": 3,
+"color": "#7a2a2a",
+"icon": "ship",
+"s": 0.7,
+"at_word": "america"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1828",
+"color": "#2a3a6a"
+},
+{
+"type": "city",
+"name": "New York",
+"dy": 70
+},
+{
+"type": "token",
+"who": "irving",
+"at": "New York",
+"s": 1.5,
+"dy": 280,
+"at_word": "washington",
+"name": "WASHINGTON IRVING",
+"prop": "book"
+},
+{
+"type": "stamp",
+"text": "+ DRAMA",
+"at_word": "drama",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 110
+}
+],
+[
+{
+"type": "token",
+"who": "irving",
+"at": "New York",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"prop": "book"
+},
+{
+"type": "bubble",
+"text": "IT'S A BETTER\nSTORY.",
+"y": 520,
+"size": 92
+}
+],
+[
+{
+"type": "vs",
+"q": "MEDIEVAL FLAT EARTH?",
+"left": {
+"label": "MYTH",
+"color": "#2f7a4a",
+"who": "era"
+},
+"right": {
+"label": "TRUE",
+"color": "#7a2a1e",
+"who": "col"
+},
+"lt": "myth",
+"rt": "true"
+}
+]
+],
+"slug": "did-medieval-people-think-the-earth-was-flat-v2",
+"bpm": 104,
+"short_of": "h_flat"
+}

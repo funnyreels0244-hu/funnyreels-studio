@@ -1,0 +1,333 @@
+{
+"proj": [
+58,
+25
+],
+"bbox": [
+25,
+90,
+2,
+42
+],
+"layers": {
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+],
+"india": [
+"world_2000.geojson",
+[
+"India"
+]
+],
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"srilanka": [
+"world_2000.geojson",
+[
+"Sri Lanka"
+]
+]
+},
+"cities": {
+"Damascus": [
+36.29,
+33.51
+],
+"Golconda": [
+78.4,
+17.38
+],
+"Tamil Nadu": [
+78.6,
+11.1
+],
+"Isfahan": [
+51.67,
+32.65
+]
+},
+"cast": {
+"smith": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#2a1a0a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"india": {
+"hat": "turban",
+"robe": "#e08a2a",
+"beard": "#1a0e08",
+"skin": "#8a5a38",
+"pan": 0.1
+},
+"knight": {
+"hat": "helmet",
+"robe": "#c0302a"
+}
+},
+"cam": [
+[
+58,
+25,
+20
+],
+[
+36.3,
+33.5,
+90
+],
+[
+78.5,
+13,
+60
+],
+[
+78.5,
+13,
+60
+],
+[
+78.5,
+13,
+110
+],
+[
+50,
+25,
+25
+],
+[
+36.3,
+33.5,
+90
+],
+[
+58,
+25,
+20
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"fire",
+"fire",
+"fire",
+"desert",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "DAMASCUS STEEL:",
+"l2": "SYRIA OR INDIA?"
+},
+{
+"type": "empire",
+"layer": "syria",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "india",
+"color": "#e08a2a"
+},
+{
+"type": "token",
+"who": "smith",
+"at": [
+36,
+33
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "india",
+"at": [
+78,
+15
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "empire",
+"layer": "syria",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Damascus",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "sword",
+"at": "Damascus",
+"s": 1.4,
+"dy": 140
+},
+{
+"type": "stamp",
+"text": "FORGED + SOLD",
+"at_word": "forged",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 100
+}
+],
+[
+{
+"type": "empire",
+"layer": "india",
+"color": "#e08a2a"
+},
+{
+"type": "city",
+"name": "Tamil Nadu",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "fire",
+"at": "Tamil Nadu",
+"s": 1.3,
+"dy": 140
+},
+{
+"type": "card",
+"title": "WOOTZ",
+"icon": "box",
+"items": [
+[
+"STEEL CAKES",
+"cakes"
+],
+[
+"CLAY POTS",
+"clay"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "india",
+"at": "Tamil Nadu",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "WOOTZ. FROM US.\nSHIPPED TO YOU.",
+"y": 520,
+"size": 84
+}
+],
+[
+{
+"type": "card",
+"title": "ARAB POETRY",
+"icon": "book",
+"items": [
+[
+"MUHANNAD",
+"muhannad"
+],
+[
+"= FROM INDIA",
+"india"
+]
+],
+"iy": 1100
+}
+],
+[
+{
+"type": "stamp",
+"text": "NO PROOF",
+"at_word": "proof",
+"y": 560,
+"color": "#7a2a1e",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "JUST A BRAND?",
+"at_word": "brand",
+"y": 1300,
+"color": "#a07a1a",
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "DAMASCUS STEEL?",
+"left": {
+"label": "SYRIA",
+"color": "#2f7a4a",
+"who": "smith"
+},
+"right": {
+"label": "INDIA",
+"color": "#e08a2a",
+"who": "india"
+},
+"lt": "syria",
+"rt": "india"
+}
+]
+],
+"slug": "damascus-steel-syria-or-india-short",
+"bpm": 110,
+"short_of": "h_damascus"
+}

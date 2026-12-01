@@ -1,0 +1,295 @@
+{
+"proj": [
+28,
+40
+],
+"bbox": [
+15,
+75,
+30,
+50
+],
+"layers": {
+"turkey": [
+"world_2000.geojson",
+[
+"Turkey"
+]
+],
+"greece": [
+"world_2000.geojson",
+[
+"Greece"
+]
+],
+"ottoman": [
+"world_1500.geojson",
+[
+"Ottoman Empire"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+]
+},
+"cities": {
+"Istanbul": [
+28.98,
+41.01
+],
+"Athens": [
+23.73,
+37.98
+],
+"Rome": [
+12.5,
+41.9
+],
+"Samarkand": [
+66.97,
+39.65
+]
+},
+"cast": {
+"sultan": {
+"hat": "ottoman",
+"robe": "#c0302a",
+"beard": "#2a1a0a",
+"pan": 0.1
+},
+"greek": {
+"hat": "hat",
+"robe": "#2a5aa0",
+"beard": "#2a1a0a",
+"pan": -0.1
+},
+"jan": {
+"hat": "ottoman",
+"robe": "#2f7a4a"
+}
+},
+"cam": [
+[
+28,
+40,
+50
+],
+[
+20,
+39,
+50
+],
+[
+20,
+39,
+50
+],
+[
+50,
+40,
+26
+],
+[
+29,
+41,
+100
+],
+[
+28,
+40,
+50
+]
+],
+"amb": [
+"crowd",
+"shore",
+"shore",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "BAKLAVA:",
+"l2": "TURKISH OR GREEK?"
+},
+{
+"type": "empire",
+"layer": "turkey",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "greece",
+"color": "#2a5aa0"
+},
+{
+"type": "token",
+"who": "sultan",
+"at": [
+29,
+41
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "greek",
+"at": [
+23,
+38
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "angry"
+}
+],
+[
+{
+"type": "empire",
+"layer": "greece",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "italy",
+"color": "#a07a1a"
+},
+{
+"type": "city",
+"name": "Athens",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Rome",
+"dy": -40
+},
+{
+"type": "stamp",
+"text": "PLACENTA CAKE",
+"at_word": "placenta",
+"y": 560,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "PHYLLO = LEAF",
+"at_word": "phyllo",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "city",
+"name": "Samarkand",
+"dy": 70
+},
+{
+"type": "route",
+"from": "Samarkand",
+"to": "Istanbul",
+"dur": 3,
+"color": "#c0302a",
+"at_word": "folding"
+},
+{
+"type": "stamp",
+"text": "LAYERED BREADS",
+"at_word": "layered",
+"y": 560,
+"color": "#c0302a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "NAME: TURKISH",
+"at_word": "name",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "ISTANBUL \u00b7 1473",
+"color": "#c0302a"
+},
+{
+"type": "empire",
+"layer": "ottoman",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Istanbul",
+"dy": 70
+},
+{
+"type": "card",
+"title": "PALACE KITCHEN",
+"icon": "book",
+"big": "BAKLAVA",
+"bigy": 170,
+"bcolor": "#c0302a"
+}
+],
+[
+{
+"type": "vs",
+"q": "BAKLAVA?",
+"left": {
+"label": "TURKISH",
+"color": "#c0302a",
+"who": "sultan"
+},
+"right": {
+"label": "GREEK",
+"color": "#2a5aa0",
+"who": "greek"
+},
+"lt": "turkish",
+"rt": "greek"
+}
+]
+],
+"slug": "is-baklava-turkish-or-greek-short",
+"bpm": 108,
+"short_of": "h_baklava"
+}

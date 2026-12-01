@@ -1,0 +1,290 @@
+{
+"proj": [
+38,
+30
+],
+"bbox": [
+15,
+60,
+15,
+42
+],
+"layers": {
+"egypt": [
+"world_bc2000.geojson",
+[
+"Egypt"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+],
+"greece": [
+"world_2000.geojson",
+[
+"Greece"
+]
+]
+},
+"cities": {
+"Babylon": [
+44.42,
+32.54
+],
+"Ur": [
+46.1,
+30.96
+],
+"Thebes": [
+32.64,
+25.7
+],
+"Alexandria": [
+29.92,
+31.2
+]
+},
+"cast": {
+"bab": {
+"hat": "crown",
+"robe": "#2a5aa0",
+"beard": "#1a0c06",
+"skin": "#c89a6a",
+"pan": 0.2
+},
+"egy": {
+"hat": "crown",
+"robe": "#d6a23a",
+"skin": "#a8724a",
+"pan": -0.2
+}
+},
+"cam": [
+[
+38,
+30,
+40
+],
+[
+44.4,
+32.5,
+90
+],
+[
+44.4,
+32.5,
+90
+],
+[
+32.6,
+25.7,
+90
+],
+[
+30,
+31,
+60
+],
+[
+38,
+30,
+40
+]
+],
+"amb": [
+"wind",
+"desert",
+"desert",
+"night",
+"shore",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WHY 60 MINUTES IN AN HOUR?",
+"l2": "BABYLON OR EGYPT?"
+},
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#d6a23a"
+},
+{
+"type": "token",
+"who": "bab",
+"at": [
+44,
+34
+],
+"s": 1.4,
+"face": "smug"
+},
+{
+"type": "token",
+"who": "egy",
+"at": [
+31,
+26
+],
+"s": 1.4,
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "~2000 BC",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "iraq",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Babylon",
+"dy": 70
+},
+{
+"type": "city",
+"name": "Ur",
+"dy": 60
+},
+{
+"type": "token",
+"who": "bab",
+"at": "Babylon",
+"s": 1.4,
+"dy": 260,
+"at_word": "babylonians",
+"name": "BABYLONIANS"
+},
+{
+"type": "stamp",
+"text": "COUNT BY 60",
+"at_word": "sixty",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "ribbon",
+"text": "EGYPT",
+"color": "#a07a1a"
+},
+{
+"type": "empire",
+"layer": "egypt",
+"color": "#d6a23a"
+},
+{
+"type": "city",
+"name": "Thebes",
+"dy": 70
+},
+{
+"type": "night",
+"until": 5
+},
+{
+"type": "count",
+"from": 0,
+"to": 12,
+"suffix": " + 12",
+"y": 560,
+"size": 120,
+"at_word": "twelve",
+"dur": 0.8
+},
+{
+"type": "stamp",
+"text": "= 24 HOURS",
+"at_word": "twenty",
+"y": 1250,
+"color": "#a07a1a",
+"size": 110
+}
+],
+[
+{
+"type": "empire",
+"layer": "greece",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Alexandria",
+"dy": 70
+},
+{
+"type": "stamp",
+"text": "24 HOURS",
+"at_word": "hours",
+"y": 560,
+"color": "#a07a1a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "+ BASE 60",
+"at_word": "base",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO GETS THE CREDIT?",
+"left": {
+"label": "BABYLON",
+"color": "#2a5aa0",
+"who": "bab"
+},
+"right": {
+"label": "EGYPT",
+"color": "#d6a23a",
+"who": "egy"
+},
+"lt": "babylon",
+"rt": "egypt"
+}
+]
+],
+"slug": "why-60-minutes-in-an-hour-babylon-or-egypt-short",
+"bpm": 104,
+"short_of": "h_sixty"
+}

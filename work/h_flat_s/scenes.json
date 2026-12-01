@@ -1,0 +1,297 @@
+{
+"proj": [
+0,
+35
+],
+"bbox": [
+-80,
+60,
+5,
+60
+],
+"layers": {
+"ptol": [
+"world_bc300.geojson",
+[
+"Ptolemaic Kingdom"
+]
+],
+"abbasid": [
+"world_800.geojson",
+[
+"Abbasid Caliphate"
+]
+],
+"castile": [
+"world_1492.geojson",
+[
+"Castille"
+]
+]
+},
+"cities": {
+"Alexandria": [
+29.92,
+31.2
+],
+"Syene": [
+32.9,
+24.09
+],
+"Baghdad": [
+44.4,
+33.3
+],
+"Palos": [
+-6.89,
+37.23
+],
+"Paris": [
+2.35,
+48.86
+],
+"New York": [
+-74.0,
+40.7
+]
+},
+"cast": {
+"era": {
+"hat": "scholar",
+"robe": "#e8d8a0",
+"beard": "#e8e8e8",
+"pan": -0.1
+},
+"col": {
+"hat": "hat",
+"robe": "#7a2a2a",
+"pan": 0.2
+},
+"irving": {
+"hat": "hat",
+"robe": "#2a3a6a",
+"pan": 0.1
+}
+},
+"cam": [
+[
+0,
+38,
+26
+],
+[
+-6.9,
+37.2,
+90
+],
+[
+-6.9,
+37.2,
+110
+],
+[
+-6.9,
+37.2,
+110
+],
+[
+10,
+35,
+30
+],
+[
+-74,
+40.7,
+80
+],
+[
+0,
+38,
+28
+]
+],
+"amb": [
+"wind",
+"shore",
+"shore",
+"shore",
+"wind",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "DID MEDIEVAL PEOPLE THINK",
+"l2": "THE EARTH WAS FLAT?"
+},
+{
+"type": "token",
+"who": "col",
+"at": [
+-10,
+38
+],
+"s": 1.4,
+"face": "wide"
+},
+{
+"type": "icon",
+"kind": "lens",
+"at": [
+10,
+38
+],
+"s": 1.4
+}
+],
+[
+{
+"type": "empire",
+"layer": "castile",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Palos",
+"dy": 70
+},
+{
+"type": "token",
+"who": "col",
+"at": "Palos",
+"s": 1.5,
+"dy": 280,
+"at_word": "columbus",
+"name": "COLUMBUS"
+},
+{
+"type": "label",
+"text": "THE FAMOUS STORY",
+"at": "Palos",
+"dy": -200,
+"size": 50
+},
+{
+"type": "stamp",
+"text": "FALL OFF THE EDGE?",
+"at_word": "fall",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "col",
+"at": "Palos",
+"s": 2.0,
+"dy": 330,
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "IT'S ROUND,\nGUYS.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "dim",
+"a": 0.3
+},
+{
+"type": "count",
+"from": 0,
+"to": 1700,
+"prefix": "~",
+"suffix": " YEARS EARLIER",
+"y": 560,
+"size": 84,
+"at_word": "seventeen",
+"dur": 1.4
+},
+{
+"type": "stamp",
+"text": "THEY KNEW",
+"at_word": "knew",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 110
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1828",
+"color": "#2a3a6a"
+},
+{
+"type": "city",
+"name": "New York",
+"dy": 70
+},
+{
+"type": "token",
+"who": "irving",
+"at": "New York",
+"s": 1.5,
+"dy": 280,
+"at_word": "washington",
+"name": "WASHINGTON IRVING",
+"prop": "book"
+},
+{
+"type": "stamp",
+"text": "+ DRAMA",
+"at_word": "drama",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 110
+}
+],
+[
+{
+"type": "vs",
+"q": "MEDIEVAL FLAT EARTH?",
+"left": {
+"label": "MYTH",
+"color": "#2f7a4a",
+"who": "era"
+},
+"right": {
+"label": "TRUE",
+"color": "#7a2a1e",
+"who": "col"
+},
+"lt": "myth",
+"rt": "true"
+}
+]
+],
+"slug": "did-medieval-people-think-the-earth-was-flat-short",
+"bpm": 104,
+"short_of": "h_flat"
+}

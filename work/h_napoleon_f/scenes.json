@@ -1,0 +1,404 @@
+{
+"proj": [
+0,
+49
+],
+"bbox": [
+-12,
+20,
+40,
+58
+],
+"layers": {
+"france": [
+"world_1800.geojson",
+[
+"France"
+]
+],
+"uk": [
+"world_1800.geojson",
+[
+"United Kingdom"
+]
+]
+},
+"cities": {
+"Paris": [
+2.35,
+48.86
+],
+"London": [
+-0.13,
+51.51
+],
+"St Helena": [
+-5.7,
+-15.95
+]
+},
+"cast": {
+"nap": {
+"hat": "hat",
+"robe": "#2a3a6a",
+"pan": 0.1
+},
+"gil": {
+"hat": "hat",
+"robe": "#7a2a2a",
+"pan": -0.2
+},
+"guard": {
+"hat": "helmet",
+"robe": "#2a3a6a",
+"pan": 0
+}
+},
+"cam": [
+[
+1,
+50,
+40
+],
+[
+2.35,
+48.86,
+90
+],
+[
+2.35,
+48.86,
+110
+],
+[
+2.35,
+48.86,
+90
+],
+[
+2.35,
+48.86,
+90
+],
+[
+2.35,
+48.86,
+90
+],
+[
+2.35,
+48.86,
+110
+],
+[
+-0.13,
+51.51,
+90
+],
+[
+-0.13,
+51.51,
+110
+],
+[
+2.35,
+48.86,
+90
+],
+[
+1,
+50,
+40
+]
+],
+"amb": [
+"wind",
+"crowd",
+"crowd",
+"wind",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "WAS NAPOLEON SHORT?",
+"l2": "OR DID BRITAIN TROLL HIM?"
+},
+{
+"type": "empire",
+"layer": "france",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "uk",
+"color": "#c0302a"
+},
+{
+"type": "token",
+"who": "nap",
+"at": [
+2,
+47
+],
+"s": 1.2,
+"face": "angry"
+}
+],
+[
+{
+"type": "empire",
+"layer": "france",
+"color": "#2a5aa0"
+},
+{
+"type": "token",
+"who": "nap",
+"at": "Paris",
+"s": 1.1,
+"dy": 300,
+"face": "angry",
+"vib": true,
+"name": "NAPOLEON"
+},
+{
+"type": "stamp",
+"text": "NAPOLEON COMPLEX",
+"at_word": "complex",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 84
+}
+],
+[
+{
+"type": "token",
+"who": "nap",
+"at": "Paris",
+"s": 1.6,
+"dy": 330,
+"face": "angry",
+"vib": true
+},
+{
+"type": "bubble",
+"text": "I'M NOT\nANGRY.",
+"y": 520,
+"size": 110
+},
+{
+"type": "shake",
+"at_word": "angry"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1821",
+"color": "#2a3a6a"
+},
+{
+"type": "card",
+"title": "RECORDED HEIGHT",
+"icon": "scroll",
+"at_word": "height",
+"big": "5'2\"",
+"bigy": 170,
+"bcolor": "#2a5aa0"
+},
+{
+"type": "stamp",
+"text": "FRENCH INCHES",
+"at_word": "french",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 90
+}
+],
+[
+{
+"type": "card",
+"title": "IN ENGLISH INCHES",
+"icon": "scroll",
+"at_word": "converted",
+"big": "~5'7\"",
+"bigy": 170,
+"bcolor": "#2f7a4a"
+},
+{
+"type": "stamp",
+"text": "AVERAGE",
+"at_word": "average",
+"y": 1250,
+"color": "#2f7a4a",
+"size": 110
+}
+],
+[
+{
+"type": "stamp",
+"text": "COMMENT YOUR SIDE",
+"at_word": "which",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "WHO WINS SO FAR?",
+"at_word": "comment",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+],
+[
+{
+"type": "token",
+"who": "nap",
+"at": "Paris",
+"s": 2.0,
+"dy": 330,
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "THANK YOU.",
+"y": 520,
+"size": 110
+}
+],
+[
+{
+"type": "empire",
+"layer": "uk",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "London",
+"dy": 70
+},
+{
+"type": "token",
+"who": "gil",
+"at": "London",
+"s": 1.4,
+"dx": -150,
+"dy": 300,
+"at_word": "gillray",
+"name": "JAMES GILLRAY",
+"prop": "scroll"
+},
+{
+"type": "token",
+"who": "nap",
+"at": "London",
+"s": 0.9,
+"dx": 160,
+"dy": 340,
+"face": "angry",
+"vib": true
+},
+{
+"type": "stamp",
+"text": "\"LITTLE BONEY\"",
+"at_word": "boney",
+"y": 1250,
+"color": "#c0302a",
+"size": 90
+}
+],
+[
+{
+"type": "token",
+"who": "gil",
+"at": "London",
+"s": 2.0,
+"dy": 330,
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "MAKE HIM\nSMALLER.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "nap",
+"at": "Paris",
+"s": 1.3,
+"dy": 360,
+"face": "sad"
+},
+{
+"type": "token",
+"who": "guard",
+"at": "Paris",
+"s": 1.9,
+"dx": -200,
+"dy": 300,
+"at_word": "guard"
+},
+{
+"type": "token",
+"who": "guard",
+"at": "Paris",
+"s": 1.9,
+"dx": 200,
+"dy": 300,
+"at_word": "guard"
+},
+{
+"type": "stamp",
+"text": "\"THE LITTLE CORPORAL\"",
+"at_word": "corporal",
+"y": 560,
+"color": "#2a5aa0",
+"size": 70
+},
+{
+"type": "stamp",
+"text": "EXTRA TALL",
+"at_word": "tall",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 96
+}
+],
+[
+{
+"type": "vs",
+"q": "WAS NAPOLEON...",
+"left": {
+"label": "SHORT",
+"color": "#7a2a1e",
+"who": "nap"
+},
+"right": {
+"label": "PROPAGANDA",
+"color": "#c0302a",
+"who": "gil",
+"size": 52
+},
+"lt": "short",
+"rt": "propaganda"
+}
+]
+],
+"slug": "was-napoleon-actually-short-v2",
+"bpm": 110,
+"short_of": "h_napoleon"
+}
