@@ -1,0 +1,256 @@
+{
+ "slots_utc": {
+  "10am": "15:00:00Z",
+  "12pm": "17:00:00Z",
+  "3pm": "20:00:00Z",
+  "6pm": "23:00:00Z"
+ },
+ "plan": {
+  "2026-11-30": [
+   "was-cleopatra-egyptian-or-greek",
+   "who-found-america-first-vikings-or-columbus",
+   "were-the-pyramids-built-by-slaves",
+   "300-spartans-did-they-win-or-lose"
+  ],
+  "2026-12-01": [
+   "who-broke-the-sphinx-nose-napoleon",
+   "best-map-of-the-middle-ages-al-idrisi",
+   "greatest-traveler-ibn-battuta-or-marco-polo",
+   "richest-person-ever-mansa-musa"
+  ],
+  "2026-12-02": [
+   "who-invented-chocolate-aztecs-or-swiss",
+   "is-the-croissant-french-or-austrian",
+   "vlad-the-impaler-hero-or-villain",
+   "is-the-alhambra-spanish-or-arab"
+  ],
+  "2026-12-03": [
+   "who-gave-the-world-paper-china-or-arabs",
+   "who-discovered-blood-circulation-ibn-al-nafis",
+   "was-napoleon-actually-short",
+   "who-gave-the-world-coffee-ethiopia-or-yemen"
+  ],
+  "2026-12-04": [
+   "first-programmer-ada-lovelace-or-al-jazari",
+   "was-the-trojan-horse-real",
+   "did-vikings-wear-horned-helmets",
+   "father-of-surgery-al-zahrawi-or-sushruta"
+  ],
+  "2026-12-05": [
+   "is-pizza-italian-or-american",
+   "biggest-empire-ever-british-or-mongol",
+   "why-60-minutes-in-an-hour-babylon-or-egypt",
+   "was-king-arthur-real"
+  ],
+  "2026-12-06": [
+   "who-destroyed-the-library-of-alexandria",
+   "was-robin-hood-real",
+   "who-invented-the-compass-china-or-europe",
+   "who-invented-the-toothbrush-miswak-or-china"
+  ],
+  "2026-12-07": [
+   "did-medieval-people-think-the-earth-was-flat",
+   "who-flew-first-ibn-firnas-or-wright-brothers",
+   "is-shawarma-turkish-or-arab",
+   "why-do-stars-have-arabic-names"
+  ],
+  "2026-12-08": [
+   "was-saladin-kurdish-or-arab",
+   "who-invented-ice-cream-persia-or-italy",
+   "greatest-queen-of-yemen-sheba-or-arwa",
+   "who-invented-gunpowder-china-or-europe"
+  ],
+  "2026-12-09": [
+   "tariq-ibn-ziyad-berber-or-arab",
+   "is-tea-chinese-or-british",
+   "who-invented-the-coffee-shop-istanbul-or-london",
+   "most-pyramids-egypt-or-sudan"
+  ],
+  "2026-12-10": [
+   "who-invented-soap-babylon-or-arabs",
+   "who-invented-paper-money-china-or-europe",
+   "is-baklava-turkish-or-greek",
+   "father-of-economics-ibn-khaldun-or-adam-smith"
+  ],
+  "2026-12-11": [
+   "who-invented-the-guitar-arabs-or-spain",
+   "who-invented-the-fork-byzantines-or-italy",
+   "who-invented-the-hospital-baghdad-or-rome",
+   "who-invented-perfume-middle-east-or-france"
+  ],
+  "2026-12-12": [
+   "who-invented-the-check-persia-or-europe",
+   "who-invented-the-windmill-persia-or-europe",
+   "oldest-board-game-egypt-or-iran",
+   "bigger-explorer-zheng-he-or-columbus"
+  ],
+  "2026-12-13": [
+   "were-the-assassins-really-on-hashish",
+   "damascus-steel-syria-or-india",
+   "who-invented-the-hammam-romans-or-arabs",
+   "queen-of-sheba-yemen-or-ethiopia"
+  ]
+ },
+ "done": {
+  "was-cleopatra-egyptian-or-greek": {
+   "cf": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FYrAbXuysp9C3lWjp6CbKFg7vC/0efa0efe-e6b1-49ff-90f1-87df560b7ac2.mp4",
+   "buffer_tt": "6b0d4470c1f25bc8653c2a89",
+   "buffer_ig": "6b0d447211708d9fc89a56e7",
+   "due": "2026-11-30T15:00:00Z",
+   "youtube": "PENDING (daily upload limit)",
+   "verified": "sent tt+ig 15:03Z"
+  },
+  "300-spartans-did-they-win-or-lose": {
+   "cf": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FYrAbXuysp9C3lWjp6CbKFg7vC/a012db21-f405-4f3a-aba5-1eea9103e3f2.mp4",
+   "buffer_tt": "6b0d4a1d3810c4125b83cbf2",
+   "buffer_ig": "6b0d4a1fe350c670c705eeb9",
+   "due": "2026-11-30T23:00:00Z",
+   "youtube": "PENDING"
+  },
+  "who-found-america-first-vikings-or-columbus": {
+   "buffer_tt": "6b0d4c9d9e65ea32c191c384",
+   "buffer_ig": "6b0d4c9ebfa5481484d7d036",
+   "due": "2026-11-30T17:00:00Z",
+   "cf": "ad040c68-0124-492b-9ce5-70c7b6ccbe32",
+   "yt": "pending (limit)",
+   "verified": "sent tt+ig 17:03Z"
+  },
+  "were-the-pyramids-built-by-slaves": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-01T01:00Z"
+  },
+  "who-broke-the-sphinx-nose-napoleon": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-01T15:00Z"
+  },
+  "best-map-of-the-middle-ages-al-idrisi": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-01T17:00Z"
+  },
+  "greatest-traveler-ibn-battuta-or-marco-polo": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-01T20:00Z"
+  },
+  "richest-person-ever-mansa-musa": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-01T23:00Z"
+  },
+  "who-invented-chocolate-aztecs-or-swiss": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-02T15:00Z"
+  },
+  "is-the-croissant-french-or-austrian": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-02T17:00Z"
+  },
+  "vlad-the-impaler-hero-or-villain": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-02T20:00Z"
+  },
+  "is-the-alhambra-spanish-or-arab": {
+   "buffer": "scheduled tt+ig",
+   "due": "2026-12-02T23:00Z"
+  }
+ },
+ "cf": {
+  "were-the-pyramids-built-by-slaves": "130e4033-ff90-46e7-9026-631c8505965e",
+  "who-found-america-first-vikings-or-columbus": "ad040c68-0124-492b-9ce5-70c7b6ccbe32",
+  "300-spartans-did-they-win-or-lose": "a012db21-f405-4f3a-aba5-1eea9103e3f2",
+  "who-broke-the-sphinx-nose-napoleon": "fa7a4df7-b48c-47c4-9a07-81c1fbd98850",
+  "best-map-of-the-middle-ages-al-idrisi": "ed01964c-d12b-4636-89e4-bafd1ad58145",
+  "greatest-traveler-ibn-battuta-or-marco-polo": "cf856c3d-b874-446f-8be2-9b4625806da6",
+  "richest-person-ever-mansa-musa": "815520b3-823c-46c8-934e-caab43454cbf",
+  "is-the-croissant-french-or-austrian": "8b2ec1a1-09f4-4d1c-a4c9-2d6e5a14a46c",
+  "who-invented-chocolate-aztecs-or-swiss": "d9943b0a-eb6b-41be-8cae-8053ac4de85b",
+  "vlad-the-impaler-hero-or-villain": "3867ab20-ca9b-4e00-a736-5530979ef7db",
+  "who-gave-the-world-paper-china-or-arabs": "94efa70c-76fe-4dad-9a03-afab9e62f2ce",
+  "who-invented-the-toothbrush-miswak-or-china": "a681a392-2ca4-4065-9cb1-24db25f2804a",
+  "who-discovered-blood-circulation-ibn-al-nafis": "97c75a55-e0f0-4450-bc23-dcb6a83a0dae",
+  "is-the-alhambra-spanish-or-arab": "a3a7ad71-f4c2-493f-aaf2-3c8cd6be6fd7",
+  "who-invented-the-compass-china-or-europe": "f632d201-e471-45dc-a217-bc4221e89849",
+  "was-napoleon-actually-short": "e6fed8a0-548b-45b7-ae21-0f56dfd23d69",
+  "was-robin-hood-real": "9fa4c406-857f-4ec7-b4c0-66cef429aec3",
+  "did-medieval-people-think-the-earth-was-flat": "037203bc-8cc1-46c5-ab80-b19e93ffbb12",
+  "who-destroyed-the-library-of-alexandria": "364a0e3d-5576-4223-81b3-6b8b2d406214",
+  "first-programmer-ada-lovelace-or-al-jazari": "a25c2ec7-3848-4a63-b8bc-301c33ab8b9c",
+  "was-king-arthur-real": "f4689fc9-17bc-4500-aba8-9b81aee18829",
+  "was-the-trojan-horse-real": "d2ae3ca4-afca-4418-a18e-7c1d7618d7ff",
+  "why-60-minutes-in-an-hour-babylon-or-egypt": "e0cee4d1-6413-4f92-b4f8-59d9eb8a6692",
+  "biggest-empire-ever-british-or-mongol": "ea9c4a3c-4ec9-4516-867d-55203e2d1759",
+  "did-vikings-wear-horned-helmets": "4049c04c-bb55-437d-80a0-fc23fa099c86",
+  "father-of-surgery-al-zahrawi-or-sushruta": "6b26eaf7-84e7-4505-a39d-4eee589a6941",
+  "is-pizza-italian-or-american": "6849baa9-7e60-4d59-acb5-e18b11730674",
+  "who-gave-the-world-coffee-ethiopia-or-yemen": "7974bd71-97ea-4ab0-aa92-85797b9b0638",
+  "why-do-stars-have-arabic-names": "efeab901-58ee-4b21-88a7-322d8369fdec",
+  "was-saladin-kurdish-or-arab": "859e7687-92e6-431c-ab4f-77387e20b635",
+  "greatest-queen-of-yemen-sheba-or-arwa": "b178f2e9-fa61-43c2-b54b-7c3c8a0cf7ea",
+  "tariq-ibn-ziyad-berber-or-arab": "2afe4d37-0a53-48d8-9678-e483c059f814",
+  "who-invented-the-coffee-shop-istanbul-or-london": "5c20a23e-9e04-4b2c-b1df-2d67035bb634",
+  "who-flew-first-ibn-firnas-or-wright-brothers": "cc76ac4d-2652-4b9c-acb8-c341002df8e3",
+  "who-invented-soap-babylon-or-arabs": "1001035b-811e-463c-9d11-50843e350e48",
+  "who-invented-gunpowder-china-or-europe": "6e277141-b732-4e61-906b-64133e6299f1",
+  "who-invented-ice-cream-persia-or-italy": "11d6979c-7545-4df4-b810-4cb170b6509e",
+  "who-invented-the-guitar-arabs-or-spain": "95fc23bf-d1b1-463d-a966-0a8418a6364a",
+  "who-invented-the-hospital-baghdad-or-rome": "fe769802-88e0-4c9f-86f2-6069e1b9c2e1",
+  "who-invented-the-check-persia-or-europe": "3eb8e9d8-6cbb-443d-b2fd-51ac49ac8188",
+  "who-invented-paper-money-china-or-europe": "72cd3e5c-56a1-4fcd-92b3-6386750bd853",
+  "is-baklava-turkish-or-greek": "d94cef0a-7aac-4a4f-87c5-8f9a2e1c53c6",
+  "who-invented-the-windmill-persia-or-europe": "6211ffc4-47d0-4b11-b4da-5f13d0fd97aa",
+  "is-tea-chinese-or-british": "a396de2f-fae4-4872-9c32-2318a735970c",
+  "oldest-board-game-egypt-or-iran": "215b7d9c-ce89-4525-a76c-6d8c071fcf1f",
+  "is-shawarma-turkish-or-arab": "0a37bc89-cbe0-4471-83c8-ea2b81f7e2d3",
+  "most-pyramids-egypt-or-sudan": "4e506d0b-f66a-449a-87be-7a8f3257051d",
+  "queen-of-sheba-yemen-or-ethiopia": "9d4f8ae4-f22f-4a65-9931-6dbee5d73b77",
+  "damascus-steel-syria-or-india": "ddb29474-bdf9-4d6a-bddb-bb65e92e1fbd",
+  "who-invented-perfume-middle-east-or-france": "82b801a3-258c-4495-bb83-de9d6eb21203",
+  "were-the-assassins-really-on-hashish": "58974522-5abf-42ea-9f93-2f6567814a53",
+  "who-invented-the-fork-byzantines-or-italy": "98da95eb-3624-40e9-a30c-99b772ddf6b6",
+  "who-invented-the-hammam-romans-or-arabs": "b077aa64-d57e-4fa3-853f-afa8b9bc58b0",
+  "bigger-explorer-zheng-he-or-columbus": "ad068c2d-4591-4d23-9261-96014459bf7d",
+  "father-of-economics-ibn-khaldun-or-adam-smith": "0761ff4a-c49e-4d85-a85d-1af04912b568"
+ },
+ "stories": {
+  "who-found-america-first-vikings-or-columbus": "17999316324026160",
+  "was-cleopatra-egyptian-or-greek": "18342338974274492",
+  "300-spartans-did-they-win-or-lose": "18042497486896182",
+  "were-the-pyramids-built-by-slaves": "17974271909960673",
+  "who-broke-the-sphinx-nose-napoleon": "17969406474232603",
+  "best-map-of-the-middle-ages-al-idrisi": "17919770013513795",
+  "greatest-traveler-ibn-battuta-or-marco-polo": "17915711166596172"
+ },
+ "youtube": {
+  "was-cleopatra-egyptian-or-greek": "f8Y3u9gT51o (buffer)",
+  "300-spartans-did-they-win-or-lose": "J3zh-s96fZk (direct)",
+  "were-the-pyramids-built-by-slaves": "gGsr-bicP2Q (direct)",
+  "greatest-traveler-ibn-battuta-or-marco-polo": "3i18nlE_dGY (direct)",
+  "best-map-of-the-middle-ages-al-idrisi": "K5dc6B6C2j8 (direct; buffer hit 3/24h limit)",
+  "who-broke-the-sphinx-nose-napoleon": "BneCAkieli8 (buffer)",
+  "richest-person-ever-mansa-musa": "BUFFER scheduled 2026-12-02T01:50Z (YT Data API quota exhausted Dec 1) - do NOT direct upload"
+ },
+ "yt_plan": "2/day via Buffer at 10AM+12PM (Buffer cap), 2/day direct Composio public upload at 3PM+6PM",
+ "slugs_w2": {
+  "firnas": "who-flew-first-ibn-firnas-or-wright-brothers",
+  "stars": "why-do-stars-have-arabic-names",
+  "saladin": "was-saladin-kurdish-or-arab",
+  "arwa": "greatest-queen-of-yemen-sheba-or-arwa",
+  "tariq": "tariq-ibn-ziyad-berber-or-arab",
+  "coffeehouse": "who-invented-the-coffee-shop-istanbul-or-london",
+  "soap": "who-invented-soap-babylon-or-arabs",
+  "icecream": "who-invented-ice-cream-persia-or-italy",
+  "gunpowder": "who-invented-gunpowder-china-or-europe",
+  "guitar": "who-invented-the-guitar-arabs-or-spain",
+  "hospital": "who-invented-the-hospital-baghdad-or-rome",
+  "papermoney": "who-invented-paper-money-china-or-europe",
+  "fork": "who-invented-the-fork-byzantines-or-italy",
+  "tea": "is-tea-chinese-or-british",
+  "cheque": "who-invented-the-check-persia-or-europe",
+  "baklava": "is-baklava-turkish-or-greek",
+  "windmill": "who-invented-the-windmill-persia-or-europe",
+  "boardgame": "oldest-board-game-egypt-or-iran",
+  "shawarma": "is-shawarma-turkish-or-arab",
+  "sudan": "most-pyramids-egypt-or-sudan",
+  "khaldun": "father-of-economics-ibn-khaldun-or-adam-smith",
+  "perfume": "who-invented-perfume-middle-east-or-france"
+ },
+ "notes": {}
+}

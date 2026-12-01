@@ -47,7 +47,7 @@ EPS['sheba'] = dict(
    [T('queen', 'Jerusalem', 1.8, dx=-190, dy=330, face='smug'), IC('crown', 'Jerusalem', 1.4, dx=190, dy=240), LB('SOLOMON', 'Jerusalem', dx=190, dy=330, size=44), BU('RIDDLE\nTIME.', 520, tail=-150)],
    [T('queen', 'Jerusalem', 1.8, dx=-190, dy=330, face='smug'), IC('crown', 'Jerusalem', 1.4, dx=190, dy=240), LB('SOLOMON', 'Jerusalem', dx=190, dy=330, size=44), BU('ASK AWAY.', 520, tail=150)],
    [CI('Jerusalem'), dict(type='card', title='THE QURAN', icon='book', big='A TALKING BIRD', bigy=170, at_word='quran', upto='hoopoe'),
-    T('hoopoe', [38, 24], 1.4, at_word='hoopoe', face='wide', move=dict(to='Jerusalem', dur=2)), dict(type='night', at_word='sun')],
+    T('hoopoe', [38, 24], 1.4, at_word='hoopoe', face='wide', move=dict(to='Jerusalem', dy=260, dur=2)), dict(type='night', at_word='sun')],
    [T('hoopoe', 'Jerusalem', 1.9, dy=330, face='wide', vib=True), BU("I KNOW SOMETHING\nYOU DON'T.", 520, size=66)],
    [IC('crown', 'Jerusalem', 1.3, dx=200, dy=240), IC('castle', 'Jerusalem', 1, dx=-180, dy=180, at_word='throne', sfx='whoosh_heavy'), dict(type='flash', at_word='blink'),
     T('queen', 'Jerusalem', 1.6, dx=-160, dy=380, at_word='walks', face='wide'), ST('IT\'S GLASS', 'thinks', 1250, color='#2a6aa0', size=90)],
@@ -99,7 +99,7 @@ EPS['zero'] = dict(
    [T('brahma', 'Bhinmal', 2.0, dy=330, face='wide', sparkle=True), BU('NOTHING IS\nSOMETHING NOW.', 520, size=70)],
    [RB('BAGHDAD · ~825'), EM('abbasid', '#2f7a4a', until=9), CI('Baghdad'), dict(type='route', **{'from': 'Bhinmal', 'to': 'Baghdad'}, dur=2, icon='book', s=.6),
     T('x', 'Baghdad', 1.4, dy=280, hat='scholar', robe='#2f7a4a', beard='#2a1a10', prop='book', at_word='al', name='AL-KHWARIZMI'), LB('صفر = SIFR', 'Baghdad', dy=-230, size=70, at_word='sifr')],
-   [dict(type='card', title='ONE WORD, THREE LIVES', at_word='sifr', items=[['SIFR', 'sifr'], ['ZEPHIRUM', 'zephirum'], ['ZERO', 'zero'], ['CIPHER', 'cipher']], iy=-120)],
+   [dict(type='card', title='ONE WORD, MANY LIVES', at_word='sifr', items=[['SIFR', 'sifr'], ['ZEPHIRUM', 'zephirum'], ['ZERO', 'zero'], ['CIPHER', 'cipher']], iy=-120)],
    [RB('1202'), CI('Bejaia', dy=70), CI('Pisa'), dict(type='route', **{'from': 'Bejaia', 'to': 'Pisa'}, dur=2.5, icon='person', who='fib', s=.7, at_word='learns')],
    [T('fib', 'Pisa', 2.0, dy=330, face='smug', prop='scroll'), BU("TRUST ME,\nIT'S BETTER.", 520, size=74)],
    [EM('india', '#e08a3a', reveal=1.5, **{'from': 'Bhinmal'}), EM('abbasid', '#2f7a4a'), ST('"ARABIC" NUMERALS', 'arabic', 560, color='#2f7a4a', size=80), ST('"INDIAN NUMERALS"', 'indian', 1250, color='#c06a1a', size=86, rot=.08)],
@@ -283,7 +283,7 @@ EPS['camera'] = dict(
  scenes=dict(proj=[36, 28], bbox=[20, 55, 15, 40],
   layers={'fatimid': ['world_1000.geojson', ['Fatimid Caliphate']], 'buyid': ['world_1000.geojson', ['Buwayhid Emirates']]},
   cities={'Cairo': [31.24, 30.04], 'Basra': [47.8, 30.5], 'Aswan': [32.9, 24.09]},
-  cast={'ibn': dict(hat='scholar', robe='#4a6a9a', beard='#5a4a3a', pan=-.15), 'caliph': dict(hat='turban', robe='#7a2a8a', beard='#1a1a1a', pan=.2)},
+  cast={'ibn': dict(hat='scholar', robe='#4a6a9a', beard='#5a4a3a', pan=-.15), 'caliph': dict(hat='turban', robe='#7a2a8a', beard='#1a1a1a', pan=.2), 'ancient': dict(hat=None, robe='#f0ece0', beard='#bbb')},
   cam=[[38, 28, 50], [38, 29, 70], [31.24, 30.04, 150], [31.24, 30.04, 160], [32, 27, 90], [31.24, 30.04, 160], [31.24, 30.04, 150], [31.24, 30.04, 150], [31.24, 30.04, 130], [31.24, 30.04, 160], [36, 28, 50]],
   amb=['wind', 'crowd', 'crowd', 'crowd', 'shore', 'crowd', 'night', 'night', 'wind', 'wind', None],
   lines=[
@@ -297,7 +297,7 @@ EPS['camera'] = dict(
    [dict(type='dim', a=.55), dict(type='magnifier', kind='box', screen=[540, 900], r=330, s=1.8), LB('CAMERA = ROOM', [31.24, 30.04], dy=-520, size=72, at_word='camera')],
    [dict(type='card', title='BOOK OF OPTICS', icon='book', at_word='book', items=[['LIGHT GOES INTO', 'proves'], ['YOUR EYES', 'eyes'], ['PROVEN BY TESTS', 'tested']], iy=40)],
    [T('ibn', 'Cairo', 2.0, dy=330, face='smug', prop='lens'), BU('BEING CRAZY WAS\nTHE SMARTEST\nTHING I DID.', 520, size=62)],
-   [VS('WHO STARTED THE CAMERA?', dict(label='IBN AL-HAYTHAM', color='#2f7a4a', who='ibn', size=48), dict(label='THE ANCIENTS', color='#8a6a3a', who='caliph', size=56), 'ibn', 'ancients')]]))
+   [VS('WHO STARTED THE CAMERA?', dict(label='IBN AL-HAYTHAM', color='#2f7a4a', who='ibn', size=48), dict(label='THE ANCIENTS', color='#8a6a3a', who='ancient', size=56), 'ibn', 'ancients')]]))
 
 # ---------------------------------------------------------------- 8. Algebra
 EPS['algebra'] = dict(
@@ -323,7 +323,7 @@ EPS['algebra'] = dict(
   cam=[[40, 33, 50], [44.4, 33.3, 120], [50, 36, 60], [44.4, 33.3, 140], [44.4, 33.3, 160], [44.4, 33.3, 160], [44.4, 33.3, 120], [29.9, 31.2, 130], [29.9, 31.2, 160], [37, 32, 60], [37, 32, 50]],
   amb=['crowd', 'crowd', 'crowd', 'crowd', 'crowd', 'crowd', 'crowd', 'sea', 'sea', 'wind', None],
   lines=[
-   [dict(type='title', l1='HATE ALGEBRA?', l2='BAGHDAD OR GREECE?'), LB('x² + 10x = 39', [40, 32], size=90), T('kid', [40, 32], 1.6, dy=320, face='sad', sweat=True)],
+   [dict(type='title', l1='HATE ALGEBRA?', l2='BAGHDAD OR GREECE?'), LB('x² + 10x = 39', [40, 32], size=90, screen=[540, 560]), T('kid', [40, 32], 1.6, dy=320, face='sad', sweat=True)],
    [RB('BAGHDAD · ~820'), EM('abbasid', '#2f7a4a', until=7), CI('Baghdad', dy=70), IC('uni', 'Baghdad', 1.3, dy=40, at_word='house', name='HOUSE OF WISDOM'),
     dict(type='card', title='TRANSLATED', at_word='translate', upto='indian', items=[['GREEK', 'greek'], ['PERSIAN', 'persian'], ['INDIAN', 'indian']], iy=-80)],
    [CI('Khwarazm'), CI('Baghdad', dy=70), dict(type='route', **{'from': 'Khwarazm', 'to': 'Baghdad'}, dur=2, icon='person', who='khw', s=.8), ST('STEP BY STEP', 'step', 1250, size=90)],
@@ -334,7 +334,7 @@ EPS['algebra'] = dict(
    [RB('ALEXANDRIA · ~250 AD', color='#2a5aa0'), EM('roman', '#7a6aa0', until=10), CI('Alexandria', dy=70), T('dio', 'Alexandria', 1.5, dy=300, at_word='diophantus', name='DIOPHANTUS'),
     dict(type='count', **{'from': 0, 'to': 570}, prefix='~', suffix=' YEARS EARLIER', at_word='almost', y=560, size=86, dur=1.4)],
    [T('dio', 'Alexandria', 2.0, dy=330, face='smug'), BU('I WAS\nHERE FIRST.', 520, size=84)],
-   [EM('abbasid', '#2f7a4a'), T('dio', 'Alexandria', 1.4, dx=-150, dy=300, face='smug'), T('khw', 'Baghdad', 1.4, dx=150, dy=300, face='smug'), ST('FATHER?', 'father', 600, size=110)],
+   [EM('abbasid', '#2f7a4a'), T('dio', 'Alexandria', 1.7, screen=[300, 1180], face='smug'), T('khw', 'Baghdad', 1.7, screen=[780, 1180], face='smug'), ST('FATHER?', 'father', 600, size=110)],
    [VS('FATHER OF ALGEBRA?', dict(label='AL-KHWARIZMI', color='#2f7a4a', who='khw', size=52), dict(label='DIOPHANTUS', color='#2a5aa0', who='dio', size=56), 'al', 'diophantus')]]))
 
 # ---------------------------------------------------------------- 9. Arabian Nights / Aladdin
