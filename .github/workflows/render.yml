@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: '20' }
+        with: { node-version: '22' }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Paths (scripts expect /home/claude/studio)
@@ -39,9 +39,10 @@ jobs:
           key: studio-v1-${{ hashFiles('tools/runtime-package.json') }}
       - name: Install
         run: |
+          set -x
           mkdir -p .favstash-studio/runtime && cp tools/runtime-package.json .favstash-studio/runtime/package.json
-          (cd .favstash-studio/runtime && npm install --no-audit --no-fund --silent)
-          pip install -q kokoro-onnx==0.6.1 faster-whisper==1.2.1 soundfile scipy numpy playwright huggingface_hub
+          (cd .favstash-studio/runtime && npm install --no-audit --no-fund)
+          pip install kokoro-onnx==0.6.1 faster-whisper==1.2.1 soundfile scipy numpy playwright huggingface_hub
           python -m playwright install chromium-headless-shell
           [ -f ~/.cache/hyperframes/tts/models/kokoro-v1.0.onnx ] || .favstash-studio/runtime/node_modules/.bin/hyperframes tts "hello there" -v am_michael -o /tmp/t.wav
           [ -f /home/claude/models/small/model.bin ] || python -c "from huggingface_hub import snapshot_download as s; s('Systran/faster-whisper-small', local_dir='/home/claude/models/small')"
