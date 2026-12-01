@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
       GH_TOKEN: ${{ github.token }}
       DO_NOT_TRACK: '1'
       HYPERFRAMES_TELEMETRY: '0'
@@ -41,7 +42,7 @@ jobs:
         run: |
           set -x
           mkdir -p .favstash-studio/runtime && cp tools/runtime-package.json .favstash-studio/runtime/package.json
-          (cd .favstash-studio/runtime && npm install --no-audit --no-fund)
+          (cd .favstash-studio/runtime && npm install --no-audit --no-fund --onnxruntime-node-install-cuda=skip)
           pip install kokoro-onnx==0.6.1 faster-whisper==1.2.1 soundfile scipy numpy playwright huggingface_hub
           python -m playwright install chromium-headless-shell
           [ -f ~/.cache/hyperframes/tts/models/kokoro-v1.0.onnx ] || .favstash-studio/runtime/node_modules/.bin/hyperframes tts "hello there" -v am_michael -o /tmp/t.wav
