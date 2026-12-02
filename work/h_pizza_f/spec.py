@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'esp': ('am_puck', 1.15), 'queen': ('af_bella', 1.1), 'ny': ('bm_lewis', 1.08)}
 LINES=[
-('nar', 'Is pizza Italian, or American?', 0, 1.061, None),
+('nar', 'Pizza only exists because of a fruit from America.', 0, 1.061, None),
 ('nar', "People have been putting toppings on flatbread for thousands of years. Greeks, Romans, Persians. But that's not really pizza.", 0.25, 1.082, None),
 ('nar', 'The missing piece? Tomatoes. They come from the Americas, and only reach Europe in the 1500s. By the 1700s, poor people in Naples are eating tomato flatbread on the street.', 0.3, 1.082, None),
 ('nar', '1889. The story goes, a Naples pizza maker named Raffaele Esposito makes a pizza for Queen Margherita. Red tomato, white cheese, green basil. The colors of the Italian flag.', 0.3, 1.082, None),

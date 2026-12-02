@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'bab': ('am_echo', 1.06), 'egy': ('am_onyx', 0.97)}
 LINES=[
-('nar', 'Why does an hour have sixty minutes? Blame Babylon, or Egypt?', 0, 1.061, None),
+('nar', 'Every clock on Earth runs on a four thousand year old math trick.', 0, 1.061, None),
 ('nar', 'Mesopotamia, about four thousand years ago. The Sumerians and Babylonians count in groups of sixty, not ten.', 0.3, 1.082, None),
 ('bab', 'Sixty is just better.', 0.15, 1.092, None),
 ('nar', 'Why sixty? You can split it evenly into halves, thirds, quarters, fifths, sixths, tenths, twelfths. Super handy for trading and fractions.', 0.3, 1.082, None),

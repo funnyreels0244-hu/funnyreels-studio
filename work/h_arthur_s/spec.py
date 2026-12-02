@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'arthur': ('bm_george', 1.0), 'geoff': ('bm_lewis', 1.08), 'monk': ('am_puck', 1.15)}
 LINES=[
-('nar', 'Was King Arthur real? Or a legend?', 0, 1.122, None),
+('nar', "The monk who wrote about Arthur's biggest battle never mentions Arthur.", 0, 1.122, None),
 ('nar', "Arthur's name first shows up in a history written around 830, three hundred years later, listing twelve battles he supposedly won.", 0.3, 1.144, None),
 ('nar', 'Then in 1136, a writer named Geoffrey of Monmouth turns him into a superstar king who conquers half of Europe.', 0.3, 1.144, None),
 ('nar', 'Which side so far? Comment it.', 0.2, 1.08, None),

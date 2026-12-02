@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'arthur': ('bm_george', 1.0), 'geoff': ('bm_lewis', 1.08), 'monk': ('am_puck', 1.15)}
 LINES=[
-('nar', 'Was King Arthur real? Or a legend?', 0, 1.061, None),
+('nar', "The monk who wrote about Arthur's biggest battle never mentions Arthur.", 0, 1.061, None),
 ('nar', 'The story everyone knows. A sword in a stone, Excalibur, the Round Table, Camelot, and the wizard Merlin.', 0.25, 1.082, None),
 ('arthur', 'Only the true king can pull it out.', 0.15, 1.04, None),
 ('nar', 'Britain, around 500 AD. The Romans have left, and Anglo-Saxons are moving in. A British monk named Gildas writes about a big British victory at a place called Badon. But he never mentions Arthur.', 0.3, 1.082, None),

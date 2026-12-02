@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'gk': ('am_onyx', 0.95), 'vic': ('af_bella', 1.06)}
 LINES=[
-('nar', 'Biggest empire in history. The British, or the Mongols?', 0, 1.122, None),
+('nar', 'One family ruled from Korea to Europe in about seventy years.', 0, 1.122, None),
 ('nar', 'Within about seventy years, the Mongols control land from Korea to Eastern Europe. China, Persia, Russia. On horseback.', 0.3, 1.144, None),
 ('nar', "It's the biggest connected land empire ever. One unbroken piece of land, about twenty four million square kilometers.", 0.3, 1.144, None),
 ('nar', 'Which side so far? Comment it.', 0.2, 1.08, None),

@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'bab': ('am_echo', 1.06), 'emp': ('am_onyx', 0.97), 'addis': ('bm_lewis', 1.08)}
 LINES=[
-('nar', 'Who invented the toothbrush? The miswak, or China?', 0, 1.061, None),
+('nar', 'Millions of people still brush their teeth with a stick.', 0, 1.061, None),
 ('nar', 'Thousands of years ago, people across the Middle East, Africa, and India chew on twigs to clean their teeth. The most famous one is the miswak, from the arak tree.', 0.3, 1.082, None),
 ('nar', "It's still used by millions of people today, especially in the Muslim world, where it's a well known Sunnah. And studies have found the arak twig has natural antibacterial properties.", 0.3, 1.082, None),
 ('bab', "Nature's toothbrush.", 0.15, 1.092, None),

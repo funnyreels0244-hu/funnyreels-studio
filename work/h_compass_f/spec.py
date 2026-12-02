@@ -1,6 +1,6 @@
 CAST={'nar': ('am_michael', 1.0), 'shen': ('am_echo', 1.06), 'sailor': ('bm_lewis', 1.06)}
 LINES=[
-('nar', 'Who invented the compass? China, or Europe?', 0, 1.061, None),
+('nar', 'China had a compass needle about a hundred years before Europe.', 0, 1.061, None),
 ('nar', 'Ancient China. People notice a strange rock, lodestone, that always turns to point the same way. At first they use it for fortune telling.', 0.3, 1.082, None),
 ('nar', "Song dynasty, 1088. A scholar named Shen Kuo writes about a magnetized needle that points south, and notices it doesn't point exactly at true north and south.", 0.3, 1.082, None),
 ('shen', "It's slightly off. Interesting.", 0.15, 1.092, None),
