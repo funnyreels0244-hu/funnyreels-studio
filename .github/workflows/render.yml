@@ -65,7 +65,12 @@ jobs:
           for e in $(cat queue/render.txt); do
             [ -d "work/$e" ] || continue
             slug=$(python3 -c "import json;print(json.load(open('work/$e/scenes.json'))['slug'])")
-            echo "$have" | grep -qx "$slug.mp4" && continue
+            if echo "$have" | grep -qx "$slug.mp4"; then
+              if [ ! -f "/tmp/mw/media/$slug.mp4" ]; then
+                gh release download renders -p "$slug.mp4" -D /tmp/rel --clobber && ffmpeg -v error -y -i "/tmp/rel/$slug.mp4" -c:v libx264 -preset veryfast -crf 27 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "/tmp/mw/media/$slug.mp4" && (cd /tmp/mw && git add "media/$slug.mp4" && git commit -qm "media: $slug" && git push -q origin media) && echo "MEDIA $slug (backfill)"
+              fi
+              continue
+            fi
             [ $(( $(date +%s) - start )) -gt 17000 ] && { echo "time budget used, rest next run"; break; }
             echo "::group::$e"
             python3 tools/hist/make.py work/$e voice page audio || { echo "BUILDFAIL $e"; echo "::endgroup::"; continue; }
