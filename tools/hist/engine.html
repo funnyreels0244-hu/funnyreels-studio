@@ -121,7 +121,7 @@ function sparkles(t,x,y,r=160){for(let i=0;i<10;i++){const a=i/10*6.28+t*2,rr=r*
 // ---------- captions ----------
 const CH=[];L.forEach(l=>{let cur=[];l.words.forEach((w,i)=>{cur.push(w);if(/[.,!?]$/.test(w.w)||cur.length>=3||i===l.words.length-1){CH.push({s:cur[0].s,e:cur[cur.length-1].e,t:cur.map(x=>x.w).join(' ').toUpperCase(),who:l.who});cur=[]}})});
 for(let i=0;i<CH.length-1;i++)if(CH[i+1].s-CH[i].e<.4)CH[i].e=CH[i+1].s;
-function captions(t){const c=CH.find(c=>t>=c.s-.03&&t<c.e);if(!c)return;const k=1+.1*Math.exp(-Math.max(0,t-c.s)*14);X.save();X.translate(540,1470);X.scale(k,k);txt(c.t,0,0,c.t.length>16?64:76,c.who==='nar'?'#fff':'#ffe066',{sc:'#1a0c06',lw:16});X.restore()}
+function captions(t){const c=CH.find(c=>t>=c.s-.03&&t<c.e);if(!c)return;const k=1+.1*Math.exp(-Math.max(0,t-c.s)*14);X.save();X.translate(540,1390);X.scale(k,k);txt(c.t,0,0,c.t.length>16?64:76,c.who==='nar'?'#fff':'#ffe066',{sc:'#1a0c06',lw:16});X.restore()}
 // ---------- data-driven scenes (history map engine) ----------
 const SC=__SC__;
 const CAST=SC.cast||{};
