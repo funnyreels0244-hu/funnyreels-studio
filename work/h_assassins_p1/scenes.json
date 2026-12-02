@@ -1,0 +1,279 @@
+{
+"proj": [
+45,
+34
+],
+"bbox": [
+25,
+65,
+25,
+45
+],
+"layers": {
+"iran": [
+"world_2000.geojson",
+[
+"Iran"
+]
+],
+"syria": [
+"world_2000.geojson",
+[
+"Syria"
+]
+],
+"italy": [
+"world_2000.geojson",
+[
+"Italy"
+]
+]
+},
+"cities": {
+"Alamut": [
+50.58,
+36.44
+],
+"Masyaf": [
+36.35,
+35.07
+],
+"Venice": [
+12.33,
+45.44
+]
+},
+"cast": {
+"hasan": {
+"hat": "turban",
+"robe": "#e8e8e8",
+"beard": "#3a2a1a",
+"skin": "#c89a6a",
+"pan": -0.1
+},
+"polo": {
+"hat": "hat",
+"robe": "#7a2aa0",
+"pan": 0.1
+}
+},
+"cam": [
+[
+45,
+34,
+30
+],
+[
+50.6,
+36.4,
+90
+],
+[
+50.6,
+36.4,
+110
+],
+[
+44,
+35,
+45
+],
+[
+36.3,
+35.1,
+90
+],
+[
+30,
+38,
+30
+],
+[
+30,
+38,
+30
+]
+],
+"amb": [
+"wind",
+"wind",
+"wind",
+"wind",
+"crowd",
+"shore",
+"shore"
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "ASSASSIN MEANS",
+"l2": "HASHISH USER?"
+},
+{
+"type": "token",
+"who": "hasan",
+"at": [
+50,
+36
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "polo",
+"at": [
+12,
+45
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1090",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "iran",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "Alamut",
+"dy": 70
+},
+{
+"type": "icon",
+"kind": "castle",
+"at": "Alamut",
+"s": 1.4,
+"dy": 140
+},
+{
+"type": "token",
+"who": "hasan",
+"at": "Alamut",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "hasan",
+"name": "HASAN-I SABBAH"
+}
+],
+[
+{
+"type": "token",
+"who": "hasan",
+"at": "Alamut",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "NICE CASTLE.\nMINE NOW.",
+"y": 520,
+"size": 100
+}
+],
+[
+{
+"type": "stamp",
+"text": "SMALL + SURROUNDED",
+"at_word": "surrounded",
+"y": 560,
+"color": "#2f7a4a",
+"size": 80
+},
+{
+"type": "stamp",
+"text": "TARGET THE LEADERS",
+"at_word": "leaders",
+"y": 1300,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "empire",
+"layer": "syria",
+"color": "#7a2a1e"
+},
+{
+"type": "city",
+"name": "Masyaf",
+"dy": 70
+},
+{
+"type": "card",
+"title": "HASHISHIN",
+"icon": "book",
+"big": "= AN INSULT",
+"bigy": 170,
+"bcolor": "#7a2a1e"
+}
+],
+[
+{
+"type": "route",
+"from": "Masyaf",
+"to": "Venice",
+"dur": 2.5,
+"color": "#c0302a",
+"icon": "ship",
+"s": 0.6,
+"at_word": "crusaders"
+},
+{
+"type": "stamp",
+"text": "ASSASSIN",
+"at_word": "assassin",
+"y": 1300,
+"color": "#c0302a",
+"size": 120
+}
+],
+[
+{
+"type": "stamp",
+"text": "MARCO POLO'S STORY",
+"at_word": "wild",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "PART 2 TOMORROW",
+"at_word": "follow",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+]
+],
+"slug": "were-the-assassins-really-on-hashish-part-1",
+"bpm": 108,
+"short_of": "h_assassins_f"
+}

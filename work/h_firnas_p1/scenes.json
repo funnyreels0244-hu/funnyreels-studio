@@ -1,0 +1,240 @@
+{
+"proj": [
+-4,
+37
+],
+"bbox": [
+-90,
+50,
+20,
+55
+],
+"layers": {
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+],
+"usa": [
+"world_2000.geojson",
+[
+"United States"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+]
+},
+"cities": {
+"C\u00f3rdoba": [
+-4.78,
+37.88
+],
+"Kitty Hawk": [
+-75.7,
+36.0
+],
+"Baghdad": [
+44.36,
+33.31
+]
+},
+"cast": {
+"firnas": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#c8c8c8",
+"skin": "#c89a6a",
+"pan": -0.2
+},
+"wright": {
+"hat": "hat",
+"robe": "#2a5aa0",
+"pan": 0.2
+}
+},
+"cam": [
+[
+-4,
+37,
+40
+],
+[
+-4.8,
+37.9,
+90
+],
+[
+-4.8,
+37.9,
+100
+],
+[
+-4.8,
+37.9,
+110
+],
+[
+-4.8,
+37.9,
+110
+]
+],
+"amb": [
+"wind",
+"crowd",
+"wind",
+"wind",
+"wind"
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "HE JUMPED",
+"l2": "WITH WINGS IN 875"
+},
+{
+"type": "token",
+"who": "firnas",
+"at": [
+-4,
+37
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "wright",
+"at": [
+-75,
+36
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "ribbon",
+"text": "C\u00d3RDOBA \u00b7 ~875",
+"color": "#2f7a4a"
+},
+{
+"type": "empire",
+"layer": "spain",
+"color": "#2f7a4a"
+},
+{
+"type": "city",
+"name": "C\u00f3rdoba",
+"dy": 70
+},
+{
+"type": "token",
+"who": "firnas",
+"at": "C\u00f3rdoba",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "abbas",
+"name": "ABBAS IBN FIRNAS"
+},
+{
+"type": "stamp",
+"text": "POET \u00b7 INVENTOR \u00b7 ASTRONOMER",
+"at_word": "poet",
+"y": 1300,
+"color": "#2f7a4a",
+"size": 60
+}
+],
+[
+{
+"type": "token",
+"who": "firnas",
+"at": "C\u00f3rdoba",
+"s": 1.6,
+"screen": [
+540,
+1000
+],
+"face": "wide",
+"sparkle": true,
+"at_word": "feathers"
+},
+{
+"type": "stamp",
+"text": "FEATHERS + WINGS",
+"at_word": "feathers",
+"y": 560,
+"color": "#a07a1a",
+"size": 90
+},
+{
+"type": "stamp",
+"text": "JUMP",
+"at_word": "jumps",
+"y": 1300,
+"color": "#c0302a",
+"size": 120
+}
+],
+[
+{
+"type": "token",
+"who": "firnas",
+"at": "C\u00f3rdoba",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug"
+},
+{
+"type": "bubble",
+"text": "WATCH THIS.",
+"y": 520,
+"size": 120
+}
+],
+[
+{
+"type": "stamp",
+"text": "DID HE FLY?",
+"at_word": "fly",
+"y": 820,
+"color": "#c0302a",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "PART 2 TOMORROW",
+"at_word": "follow",
+"y": 1180,
+"color": "#2a5aa0",
+"rot": 0.08,
+"size": 86
+}
+]
+],
+"slug": "who-flew-first-ibn-firnas-or-wright-brothers-part-1",
+"bpm": 110,
+"short_of": "h_firnas_f"
+}

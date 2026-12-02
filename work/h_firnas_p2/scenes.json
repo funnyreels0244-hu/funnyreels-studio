@@ -1,0 +1,332 @@
+{
+"proj": [
+-4,
+37
+],
+"bbox": [
+-90,
+50,
+20,
+55
+],
+"layers": {
+"spain": [
+"world_2000.geojson",
+[
+"Spain"
+]
+],
+"usa": [
+"world_2000.geojson",
+[
+"United States"
+]
+],
+"iraq": [
+"world_2000.geojson",
+[
+"Iraq"
+]
+]
+},
+"cities": {
+"C\u00f3rdoba": [
+-4.78,
+37.88
+],
+"Kitty Hawk": [
+-75.7,
+36.0
+],
+"Baghdad": [
+44.36,
+33.31
+]
+},
+"cast": {
+"firnas": {
+"hat": "turban",
+"robe": "#2f7a4a",
+"beard": "#c8c8c8",
+"skin": "#c89a6a",
+"pan": -0.2
+},
+"wright": {
+"hat": "hat",
+"robe": "#2a5aa0",
+"pan": 0.2
+}
+},
+"cam": [
+[
+-4,
+37,
+40
+],
+[
+-4.8,
+37.9,
+90
+],
+[
+-4.8,
+37.9,
+110
+],
+[
+-4.8,
+37.9,
+90
+],
+[
+-4,
+37,
+40
+],
+[
+-75.7,
+36,
+90
+],
+[
+-75.7,
+36,
+110
+],
+[
+0,
+36,
+18
+]
+],
+"amb": [
+"wind",
+"wind",
+"crowd",
+"wind",
+"wind",
+"shore",
+"shore",
+null
+],
+"lines": [
+[
+{
+"type": "title",
+"l1": "PART 2:",
+"l2": "DID HE FLY?"
+},
+{
+"type": "token",
+"who": "firnas",
+"at": [
+-4,
+37
+],
+"s": 1.4,
+"screen": [
+330,
+1050
+],
+"face": "smug"
+},
+{
+"type": "token",
+"who": "wright",
+"at": [
+-75,
+36
+],
+"s": 1.4,
+"screen": [
+750,
+1050
+],
+"face": "smug"
+}
+],
+[
+{
+"type": "label",
+"text": "THE STORY GOES",
+"at": "C\u00f3rdoba",
+"dy": -200,
+"size": 50
+},
+{
+"type": "stamp",
+"text": "GLIDES",
+"at_word": "glides",
+"y": 560,
+"color": "#2f7a4a",
+"size": 110
+},
+{
+"type": "shake",
+"at_word": "landing"
+},
+{
+"type": "token",
+"who": "firnas",
+"at": "C\u00f3rdoba",
+"s": 1.6,
+"screen": [
+540,
+1080
+],
+"face": "sad",
+"sweat": true,
+"at_word": "landing"
+},
+{
+"type": "stamp",
+"text": "BAD LANDING",
+"at_word": "badly",
+"y": 1300,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "firnas",
+"at": "C\u00f3rdoba",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "sad",
+"sweat": true
+},
+{
+"type": "bubble",
+"text": "NOTE TO SELF.\nBIRDS HAVE TAILS.",
+"y": 520,
+"size": 78
+}
+],
+[
+{
+"type": "stamp",
+"text": "NO TAIL",
+"at_word": "tail",
+"y": 560,
+"color": "#c0302a",
+"size": 120
+},
+{
+"type": "stamp",
+"text": "TAILS HELP YOU LAND",
+"at_word": "land",
+"y": 1300,
+"color": "#2a5aa0",
+"size": 70
+}
+],
+[
+{
+"type": "dim",
+"a": 0.25
+},
+{
+"type": "card",
+"title": "WRITTEN DOWN",
+"icon": "book",
+"big": "CENTURIES LATER",
+"bigy": 170,
+"bcolor": "#7a2a1e"
+},
+{
+"type": "stamp",
+"text": "DEBATED",
+"at_word": "argue",
+"y": 1350,
+"color": "#7a2a1e",
+"size": 100
+}
+],
+[
+{
+"type": "ribbon",
+"text": "1903",
+"color": "#2a5aa0"
+},
+{
+"type": "empire",
+"layer": "usa",
+"color": "#2a5aa0"
+},
+{
+"type": "city",
+"name": "Kitty Hawk",
+"dy": 70
+},
+{
+"type": "token",
+"who": "wright",
+"at": "Kitty Hawk",
+"s": 1.5,
+"screen": [
+540,
+1080
+],
+"at_word": "wright",
+"name": "THE WRIGHT BROTHERS"
+},
+{
+"type": "count",
+"from": 0,
+"to": 12,
+"suffix": " SECONDS",
+"y": 560,
+"size": 100,
+"at_word": "twelve",
+"dur": 1
+}
+],
+[
+{
+"type": "token",
+"who": "wright",
+"at": "Kitty Hawk",
+"s": 2.0,
+"screen": [
+540,
+1080
+],
+"face": "smug",
+"sparkle": true
+},
+{
+"type": "bubble",
+"text": "TWELVE SECONDS.\nWITH AN ENGINE.",
+"y": 520,
+"size": 80
+}
+],
+[
+{
+"type": "vs",
+"q": "WHO FLEW FIRST?",
+"left": {
+"label": "IBN FIRNAS",
+"color": "#2f7a4a",
+"who": "firnas"
+},
+"right": {
+"label": "WRIGHT BROS",
+"color": "#2a5aa0",
+"who": "wright",
+"size": 52
+},
+"lt": "so",
+"rt": "wright"
+}
+]
+],
+"slug": "who-flew-first-ibn-firnas-or-wright-brothers-part-2",
+"bpm": 110,
+"short_of": "h_firnas_f"
+}
