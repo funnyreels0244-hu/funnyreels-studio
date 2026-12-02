@@ -80,7 +80,8 @@ jobs:
               python3 tools/qa/gate.py "exports/$slug.mp4" || true
               gh release upload renders "exports/$slug.mp4" --clobber && echo "UPLOADED $slug"
               ffmpeg -v error -y -i "exports/$slug.mp4" -c:v libx264 -preset veryfast -crf 27 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "/tmp/mw/media/$slug.mp4"
-              (cd /tmp/mw && git add "media/$slug.mp4" && git commit -qm "media: $slug" && git push -q origin media) && echo "MEDIA $slug"
+              ffmpeg -v error -y -i "exports/$slug.mp4" -vf "fps=1/4,scale=216:-1,tile=8x3" -frames:v 1 "/tmp/mw/media/$slug.jpg" || true
+              (cd /tmp/mw && git add "media/$slug.mp4" "media/$slug.jpg" && git commit -qm "media: $slug" && git push -q origin media) && echo "MEDIA $slug"
             fi
             rm -rf work/$e/work-* work/$e/video.mp4
             echo "::endgroup::"
