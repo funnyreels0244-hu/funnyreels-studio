@@ -1,3 +1,10 @@
+h_jazari_s
+h_troy_s
+h_horns_s
+h_zahrawi_s
+h_pizza_s
+h_empire_s
+h_sixty_s
 h_jazari_f
 h_troy_f
 h_horns_f
