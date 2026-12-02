@@ -1,4 +1,4 @@
-CAST={'nar': ('am_michael', 1.0), 'firnas': ('am_onyx', 1.0), 'wright': ('am_puck', 1.12)}
+CAST={'nar': ('am_puck', 1.0), 'firnas': ('am_onyx', 1.0), 'wright': ('am_michael', 1.12)}
 LINES=[
 ('nar', "Part two. A sixty five year old in Spain just jumped with homemade wings. Here's what happened.", 0, 1.06, None),
 ('nar', 'The story goes, he actually glides for a good distance. Then the landing goes very badly, and he hurts his back.', 0.3, 1.082, None),

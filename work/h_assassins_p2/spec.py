@@ -1,4 +1,4 @@
-CAST={'nar': ('am_michael', 1.0), 'hasan': ('am_onyx', 0.96), 'polo': ('bm_lewis', 1.08)}
+CAST={'nar': ('am_puck', 1.0), 'hasan': ('am_onyx', 0.96), 'polo': ('bm_lewis', 1.08)}
 LINES=[
 ('nar', 'Part two. The Assassins got their name from an insult. Then Marco Polo made it way worse.', 0, 1.06, None),
 ('nar', 'Then Marco Polo tells a wild story. The Old Man of the Mountain drugs young men, shows them a secret paradise garden, and sends them out to kill.', 0.3, 1.082, None),

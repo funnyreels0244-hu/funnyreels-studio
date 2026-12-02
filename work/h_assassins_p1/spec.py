@@ -1,4 +1,4 @@
-CAST={'nar': ('am_michael', 1.0), 'hasan': ('am_onyx', 0.96), 'polo': ('bm_lewis', 1.08)}
+CAST={'nar': ('am_puck', 1.0), 'hasan': ('am_onyx', 0.96), 'polo': ('bm_lewis', 1.08)}
 LINES=[
 ('nar', 'The word assassin comes from an insult. Hashishin. Hashish users.', 0, 1.06, None),
 ('nar', '1090. A Persian named Hasan-i Sabbah takes over the mountain castle of Alamut, in northern Iran.', 0.25, 1.082, None),

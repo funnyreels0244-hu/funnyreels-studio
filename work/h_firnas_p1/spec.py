@@ -1,4 +1,4 @@
-CAST={'nar': ('am_michael', 1.0), 'firnas': ('am_onyx', 1.0), 'wright': ('am_puck', 1.12)}
+CAST={'nar': ('am_puck', 1.0), 'firnas': ('am_onyx', 1.0), 'wright': ('am_michael', 1.12)}
 LINES=[
 ('nar', 'In 875, a sixty five year old man in Spain strapped on wings and jumped.', 0, 1.06, None),
 ('nar', 'Córdoba, around 875. Abbas ibn Firnas is a poet, an inventor, and an astronomer. And he wants to fly.', 0.25, 1.082, None),
