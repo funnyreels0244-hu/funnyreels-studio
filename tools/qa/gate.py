@@ -20,7 +20,8 @@ def main():
     v = [s for s in info['streams'] if s['codec_type'] == 'video'][0]
     has_a = any(s['codec_type'] == 'audio' for s in info['streams'])
     res = []
-    res.append(('R1 length 25-44s', 25 <= dur <= 44, f'{dur:.1f}s'))
+    LONG = '-v2' in p
+    res.append(('R1 length 25-44s (v2: 55-180s)', (55 <= dur <= 180) if LONG else (25 <= dur <= 44), f'{dur:.1f}s'))
     res.append(('vertical 1080x1920', (v['width'], v['height']) == (1080, 1920), f"{v['width']}x{v['height']}"))
     res.append(('audio', has_a, ''))
     a, b = frame(p, 0.15), frame(p, 1.2)
