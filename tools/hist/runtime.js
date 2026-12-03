@@ -73,6 +73,7 @@ function render_el(e,t){const u=t-e.t0;if(t<e.t0||t>=e.t1)return;const P=()=>SPO
  case'dim':X.fillStyle=`rgba(20,10,5,${e.a||.4})`;X.fillRect(0,0,W,H);break;
  case'flash':if(u<.3){X.fillStyle=`rgba(255,255,255,${.6*(1-u/.3)})`;X.fillRect(0,0,W,H)}break;
  case'ribbon':ribbon(t,e.t0,e.text,e.y||250,e.color);break;
+ case'closeup':{const a=clamp(u/.15);X.save();X.globalAlpha=a;const g=X.createRadialGradient(540,950,120,540,950,1150);g.addColorStop(0,e.bg1||'#6b4630');g.addColorStop(1,e.bg2||'#160d08');X.fillStyle=g;X.fillRect(0,0,W,H);X.fillStyle='rgba(255,228,160,.10)';X.beginPath();X.moveTo(390,0);X.lineTo(690,0);X.lineTo(960,1850);X.lineTo(120,1850);X.closePath();X.fill();X.restore();X.save();X.globalAlpha=a;person(e.x||540,e.y||1720,(e.s||4)*(0.94+0.06*clamp(u/.5)),t,{who:e.who,face:e.face});X.restore();break}
  case'title':title(t,e.l1,e.l2);break;
  case'city':city(e.name,clamp(u/.3),{dy:e.dy??-40,dx:e.dx});break;
  case'label':{const p=P();X.globalAlpha=clamp(u/.3);txt(e.text,p[0],p[1],e.size||48,e.color||'#fff7e0',{sc:INK,lw:10,rot:e.rot});X.globalAlpha=1;break}
