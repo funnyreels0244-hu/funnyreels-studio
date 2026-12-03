@@ -1,0 +1,266 @@
+{
+"proj": [
+-30,
+40
+],
+"bbox": [
+-85,
+25,
+20,
+55
+],
+"layers": {
+"usa": [
+"world_2000.geojson",
+[
+"United States"
+]
+]
+},
+"cities": {
+"Milwaukee": [
+-87.9,
+43.04
+]
+},
+"cast": {
+"teddy": {
+"robe": "#2b2b33",
+"skin": "#f0c8a0",
+"pan": 0.0
+}
+},
+"cam": [
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+60
+],
+[
+-87.9,
+43,
+60
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+40
+]
+],
+"amb": [
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
+"wind"
+],
+"lines": [
+[
+{
+"type": "closeup",
+"who": "teddy",
+"face": "smug"
+},
+{
+"type": "title",
+"l1": "SHOT IN THE CHEST",
+"l2": "THEN GAVE A SPEECH"
+}
+],
+[
+{
+"type": "empire",
+"layer": "usa",
+"color": "#2a5aa0"
+},
+{
+"type": "ribbon",
+"text": "OCT 1912",
+"color": "#c0302a"
+},
+{
+"type": "city",
+"name": "Milwaukee",
+"dy": -60,
+"at_word": "milwaukee"
+},
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "happy"
+},
+{
+"type": "stamp",
+"text": "BANG",
+"at_word": "fires",
+"y": 620,
+"color": "#c0302a",
+"size": 150
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "wide"
+},
+{
+"type": "stamp",
+"text": "50-PAGE SPEECH",
+"at_word": "fifty",
+"y": 560,
+"color": "#2a5aa0",
+"size": 96
+},
+{
+"type": "stamp",
+"text": "STEEL GLASSES CASE",
+"at_word": "steel",
+"y": 1250,
+"color": "#7a2a1e",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "sad"
+},
+{
+"type": "stamp",
+"text": "STILL HIT HIS CHEST",
+"at_word": "chest",
+"y": 560,
+"color": "#c0302a",
+"size": 86
+},
+{
+"type": "stamp",
+"text": "GO TO THE HOSPITAL!",
+"at_word": "hospital",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 80
+}
+],
+[
+{
+"type": "closeup",
+"who": "teddy",
+"face": "angry"
+},
+{
+"type": "stamp",
+"text": "NOPE",
+"at_word": "nope",
+"y": 420,
+"color": "#c0302a",
+"size": 160
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "~90 MINUTES",
+"at_word": "hour",
+"y": 560,
+"color": "#a07a1a",
+"size": 110
+},
+{
+"type": "stamp",
+"text": "BULLET HOLE",
+"at_word": "bullet",
+"y": 1250,
+"color": "#c0302a",
+"size": 90
+}
+],
+[
+{
+"type": "closeup",
+"who": "teddy",
+"face": "smug",
+"bg1": "#3a4a5a",
+"bg2": "#0d1218"
+},
+{
+"type": "stamp",
+"text": "STAYED FOR LIFE",
+"at_word": "rest",
+"y": 420,
+"color": "#c0302a",
+"size": 100
+}
+],
+[
+{
+"type": "closeup",
+"who": "teddy",
+"face": "happy"
+},
+{
+"type": "title",
+"l1": "WOULD YOU",
+"l2": "KEEP TALKING?"
+}
+]
+],
+"slug": "teddy-roosevelt-shot-then-gave-speech-test",
+"bpm": 110,
+"short_of": "h_teddy"
+}
