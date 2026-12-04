@@ -38,3 +38,8 @@ Read with xfer/ROUTINE.md (repo copy is from Dec 1). This file is the source of 
 - 12 YouTube replies posted Dec 2 (verified via API Dec 3). TikTok: 15 off-topic posts set to Only me, bio updated.
 - New research Dec 3: claude/competitor-stickmans-explain.md (face-first character, "you / in Japan" hooks, 1/day, 35–45 s).
 - Lost in the reset: local exports/, xfer/stories, testweek.csv rows after Dec 1 (the project doc test-week-log.md has them).
+
+- Dec 4, 3:30 AM: Sunday YouTube direct uploads:
+  - robin -m47Ym-Y6OA publishAt Dec 6 17Z
+  - compass X-UrrIQ-s1c publishAt Dec 6 20Z
+- Dec 3 evening: all 12 Thursday posts were live. Sun Buffer (TikTok/IG) has library 15Z + robin 17Z; compass/tooth still to add. YouTube Buffer has library 15Z + tooth 23Z.
