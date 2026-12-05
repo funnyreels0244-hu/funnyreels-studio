@@ -44,12 +44,37 @@
 [
 -87.9,
 43,
+40
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
 60
 ],
 [
 -87.9,
 43,
 60
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+40
+],
+[
+-87.9,
+43,
+40
 ],
 [
 -87.9,
@@ -79,6 +104,11 @@
 "crowd",
 "crowd",
 "crowd",
+"crowd",
+"crowd",
+"crowd",
+"crowd",
+"wind",
 "wind",
 "wind"
 ],
@@ -144,6 +174,54 @@
 },
 {
 "type": "stamp",
+"text": "JOHN SCHRANK",
+"at_word": "schrank",
+"y": 560,
+"color": "#c0302a",
+"size": 100
+},
+{
+"type": "stamp",
+"text": "\"McKINLEY'S GHOST\"",
+"at_word": "ghost",
+"y": 1250,
+"color": "#2a5aa0",
+"size": 80
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "angry"
+},
+{
+"type": "stamp",
+"text": "DON'T HURT HIM",
+"at_word": "hurt",
+"y": 560,
+"color": "#2a5aa0",
+"size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "wide"
+},
+{
+"type": "stamp",
 "text": "50-PAGE SPEECH",
 "at_word": "fifty",
 "y": 560,
@@ -189,6 +267,26 @@
 ],
 [
 {
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "wide"
+},
+{
+"type": "stamp",
+"text": "NO BLOOD",
+"at_word": "blood",
+"y": 560,
+"color": "#2a5aa0",
+"size": 120
+}
+],
+[
+{
 "type": "closeup",
 "who": "teddy",
 "face": "angry"
@@ -200,6 +298,26 @@
 "y": 420,
 "color": "#c0302a",
 "size": 160
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "smug"
+},
+{
+"type": "stamp",
+"text": "BLOOD-SOAKED SHIRT",
+"at_word": "blood",
+"y": 560,
+"color": "#c0302a",
+"size": 86
 }
 ],
 [
@@ -245,6 +363,26 @@
 "y": 420,
 "color": "#c0302a",
 "size": 100
+}
+],
+[
+{
+"type": "token",
+"who": "teddy",
+"at": [
+-87.9,
+43.04
+],
+"s": 1.6,
+"face": "sad"
+},
+{
+"type": "stamp",
+"text": "LOST TO WILSON",
+"at_word": "wilson",
+"y": 560,
+"color": "#2a5aa0",
+"size": 96
 }
 ],
 [
