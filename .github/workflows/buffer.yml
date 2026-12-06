@@ -1,0 +1,23 @@
+name: buffer
+on:
+  workflow_dispatch:
+    inputs:
+      query: {description: 'GraphQL query', required: true}
+      variables: {description: 'JSON variables', required: false, default: '{}'}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: call buffer
+        env:
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          Q: ${{ inputs.query }}
+          V: ${{ inputs.variables }}
+        run: |
+          python3 - <<'EOF'
+          import os, json, urllib.request
+          body=json.dumps({"query":os.environ["Q"],"variables":json.loads(os.environ.get("V") or "{}")}).encode()
+          req=urllib.request.Request("https://api.buffer.com",data=body,headers={"Authorization":"Bearer "+os.environ["BUFFER_KEY"],"Content-Type":"application/json"})
+          out=urllib.request.urlopen(req,timeout=60).read().decode()
+          print("RESULT_START"); print(out); print("RESULT_END")
+          EOF
