@@ -50,7 +50,7 @@ def step_page():
     T = json.load(open(f'{ep}/voice/timing.json')); dur = round(T['lines'][-1]['end'] + 2.2, 2)
     assert len(SCN['lines']) == len(T['lines']), ('scenes lines', len(SCN['lines']), 'voice lines', len(T['lines']))
     h = open(f'{ST}/tools/hist/engine.html').read()
-    sc = {'cast': SCN.get('cast', {}), 'cam': SCN['cam'], 'lines': SCN['lines']}
+    sc = {'cast': SCN.get('cast', {}), 'cam': SCN['cam'], 'lines': SCN['lines'], 'series': SCN.get('series')}
     h = h.replace('__T__', json.dumps(T)).replace('__MAP__', open(f'{ep}/map.json').read()).replace('__DUR__', str(dur)).replace('__SC__', json.dumps(sc))
     os.makedirs(f'{ep}/assets', exist_ok=True)
     if not os.path.exists(f'{ep}/assets/inter-tight-var.woff2'):
