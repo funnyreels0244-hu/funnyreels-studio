@@ -1,0 +1,24 @@
+name: longform
+# Weekly long video: joins a series' episodes (from the "renders" release) into one 16:9 8-10 min video.
+on:
+  workflow_dispatch:
+    inputs:
+      title: { description: 'Series title shown on chapter cards', required: true }
+      slugs: { description: 'Episode slugs in order, space separated (no .mp4)', required: true }
+      out:   { description: 'Output name (no .mp4)', required: true }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
+      - name: Build
+        run: |
+          mkdir -p eps
+          files=""
+          for s in ${{ inputs.slugs }}; do gh release download renders -p "$s.mp4" -D eps --clobber; files="$files eps/$s.mp4"; done
+          python3 tools/hist/longform.py "${{ inputs.out }}.mp4" "${{ inputs.title }}" $files | tee chapters.txt
+          gh release upload renders "${{ inputs.out }}.mp4" chapters.txt#"${{ inputs.out }}-chapters.txt" --clobber
