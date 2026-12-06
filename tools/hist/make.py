@@ -16,7 +16,8 @@ def step_map():
     proj = lambda c: [round((c[0] - lon0) * K, 3), round(-(c[1] - lat0), 3)]
     def polys(g):
         return [g['coordinates']] if g['type'] == 'Polygon' else (g['coordinates'] if g['type'] == 'MultiPolygon' else [])
-    def keep(r): return any(bb[0] <= c[0] <= bb[1] and bb[2] <= c[1] <= bb[3] for c in r)
+    def keep(r, pad=(0, 0)): return any(bb[0] - pad[0] <= c[0] <= bb[1] + pad[0] and bb[2] - pad[1] <= c[1] <= bb[3] + pad[1] for c in r)
+    PAD = (45, 35)  # land must also cover what the zoomed-out camera sees, not just the story box
     step = max(.03, (bb[1] - bb[0]) / 1500)
     def dec(r, s):
         o = []; last = None
@@ -28,17 +29,17 @@ def step_map():
     def load(f):
         if f not in cache: cache[f] = json.load(open(G + f))
         return cache[f]
-    def layer(f, names=None, s=step):
+    def layer(f, names=None, s=step, pad=(0, 0)):
         res = []
         for ft in load(f)['features']:
             n = ft['properties'].get('NAME') or ''
             if names and n not in names: continue
             for pg in polys(ft['geometry']):
-                if not keep(pg[0]): continue
+                if not keep(pg[0], pad): continue
                 r = dec(pg[0], s)
                 if r: res.append(r)
         return res
-    M = {'proj': [lon0, lat0], 'land': layer('world_2000.geojson', s=step * 1.3), 'layers': {}}
+    M = {'proj': [lon0, lat0], 'land': layer('world_2000.geojson', s=step * 1.3, pad=PAD), 'layers': {}}
     for k, (f, names) in SCN.get('layers', {}).items():
         M['layers'][k] = layer(f, set(names)); print('layer', k, len(M['layers'][k]))
         if not M['layers'][k]: print('  WARNING empty layer', k)
