@@ -1,6 +1,6 @@
-CAST={'nar': ('am_michael', 1.0), 'roman': ('bm_lewis', 1.06), 'razi': ('am_echo', 1.04)}
+CAST={'nar': ('am_puck', 1.0), 'roman': ('bm_lewis', 1.06), 'razi': ('am_echo', 1.04)}
 LINES=[
-('nar', 'Who invented the hospital as we know it? Rome, or Baghdad?', 0, 1.061, None),
+('nar', 'Baghdad had free hospitals for everyone, more than twelve hundred years ago.', 0, 1.061, None),
 ('nar', 'The Romans had military hospitals called valetudinaria. But they were for soldiers, not regular people.', 0.25, 1.082, None),
 ('roman', 'Sorry. Soldiers only.', 0.15, 1.102, None),
 ('nar', "Around 370 AD, a bishop named Basil builds a big charity hospital in Caesarea, in what's now Turkey.", 0.25, 1.082, None),

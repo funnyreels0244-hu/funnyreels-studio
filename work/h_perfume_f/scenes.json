@@ -186,7 +186,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "ASSYRIA \u00b7 ~1200 BC",
+"text": "ASSYRIA · ~1200 BC",
 "color": "#2a5aa0"
 },
 {
@@ -269,7 +269,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "BAGHDAD \u00b7 800s",
+"text": "BAGHDAD · 800s",
 "color": "#2f7a4a"
 },
 {
@@ -353,7 +353,7 @@ null
 [
 {
 "type": "card",
-"title": "ALEMBIC \u2190",
+"title": "ALEMBIC ←",
 "icon": "book",
 "items": [
 [
@@ -371,7 +371,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "1600s\u20131700s",
+"text": "1600s–1700s",
 "color": "#7a2aa0"
 },
 {
@@ -464,5 +464,6 @@ null
 ],
 "slug": "who-invented-perfume-middle-east-or-france-v2",
 "bpm": 104,
-"short_of": "h_perfume"
+"short_of": "h_perfume",
+"series": "WHO DID IT FIRST? EP.2"
 }

@@ -170,7 +170,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "CHINA \u00b7 800s",
+"text": "CHINA · 800s",
 "color": "#c0302a"
 },
 {
@@ -450,5 +450,6 @@ null
 ],
 "slug": "who-invented-gunpowder-china-or-europe-v2",
 "bpm": 112,
-"short_of": "h_gunpowder"
+"short_of": "h_gunpowder",
+"series": "WHO DID IT FIRST? EP.4"
 }

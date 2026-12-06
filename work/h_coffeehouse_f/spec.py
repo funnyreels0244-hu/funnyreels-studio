@@ -1,6 +1,6 @@
-CAST={'nar': ('am_michael', 1.0), 'syr': ('am_echo', 1.06), 'rosee': ('bm_lewis', 1.08)}
+CAST={'nar': ('am_puck', 1.0), 'syr': ('am_echo', 1.06), 'rosee': ('bm_lewis', 1.08)}
 LINES=[
-('nar', 'Who invented the coffee shop? Istanbul, or London?', 0, 1.061, None),
+('nar', "London didn't invent the coffee shop. Istanbul had hundreds of them first.", 0, 1.061, None),
 ('nar', 'Coffee drinking starts in Yemen. By the early 1500s, people in Mecca are drinking it together in tavern-like spots.', 0.25, 1.082, None),
 ('nar', 'Around 1554, two merchants from Syria open coffeehouses in Istanbul. People go crazy.', 0.25, 1.082, None),
 ('syr', 'Sit down. Have a cup. Stay a while.', 0.15, 1.102, None),

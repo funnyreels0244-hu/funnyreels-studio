@@ -297,7 +297,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "BAGHDAD \u00b7 ~805",
+"text": "BAGHDAD · ~805",
 "color": "#2f7a4a"
 },
 {
@@ -509,5 +509,6 @@ null
 ],
 "slug": "who-invented-the-hospital-baghdad-or-rome-v2",
 "bpm": 104,
-"short_of": "h_hospital"
+"short_of": "h_hospital",
+"series": "WHO DID IT FIRST? EP.1"
 }

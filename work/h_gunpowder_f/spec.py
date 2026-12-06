@@ -1,6 +1,6 @@
-CAST={'nar': ('am_michael', 1.0), 'monk': ('am_puck', 1.12), 'bacon': ('bm_lewis', 1.06)}
+CAST={'nar': ('am_puck', 1.0), 'monk': ('am_puck', 1.12), 'bacon': ('bm_lewis', 1.06)}
 LINES=[
-('nar', 'Who invented gunpowder? China, or Europe?', 0, 1.061, None),
+('nar', 'Chinese alchemists invented gunpowder while trying to make a potion to live forever.', 0, 1.061, None),
 ('nar', 'China, the 800s. Taoist alchemists are trying to cook up a potion to live forever.', 0.25, 1.082, None),
 ('nar', 'They mix saltpeter, sulfur, and charcoal. Instead of living forever, things catch fire. Fast.', 0.25, 1.082, None),
 ('monk', 'That is the opposite of living forever.', 0.15, 1.144, None),

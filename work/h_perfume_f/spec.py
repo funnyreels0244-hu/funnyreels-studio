@@ -1,6 +1,6 @@
-CAST={'nar': ('am_michael', 1.0), 'tapputi': ('af_bella', 1.06), 'french': ('bm_lewis', 1.08)}
+CAST={'nar': ('am_puck', 1.0), 'tapputi': ('af_bella', 1.06), 'french': ('bm_lewis', 1.08)}
 LINES=[
-('nar', 'Who invented perfume? France, or the Middle East?', 0, 1.061, None),
+('nar', "Perfume isn't French. A woman in ancient Iraq was making it over three thousand years ago.", 0, 1.061, None),
 ('nar', "Around 1200 BC, in Assyria, in today's Iraq, a woman named Tapputi runs a team of royal perfume makers.", 0.25, 1.082, None),
 ('nar', 'A clay tablet records her recipe. Flowers, oils, water, heating and filtering again and again. Historians call her the first recorded chemist.', 0.3, 1.082, None),
 ('tapputi', 'First chemist. Also, I smell amazing.', 0.15, 1.102, None),

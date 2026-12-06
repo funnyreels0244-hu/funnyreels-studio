@@ -215,7 +215,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "ISTANBUL \u00b7 ~1554",
+"text": "ISTANBUL · ~1554",
 "color": "#c0302a"
 },
 {
@@ -289,7 +289,7 @@ null
 },
 {
 "type": "stamp",
-"text": "CHESS \u00b7 POETRY \u00b7 POLITICS",
+"text": "CHESS · POETRY · POLITICS",
 "at_word": "chess",
 "y": 1300,
 "color": "#2a5aa0",
@@ -348,7 +348,7 @@ null
 [
 {
 "type": "ribbon",
-"text": "LONDON \u00b7 1652",
+"text": "LONDON · 1652",
 "color": "#2a5aa0"
 },
 {
@@ -387,7 +387,7 @@ null
 1080
 ],
 "at_word": "pasqua",
-"name": "PASQUA ROS\u00c9E"
+"name": "PASQUA ROSÉE"
 }
 ],
 [
@@ -474,5 +474,6 @@ null
 ],
 "slug": "who-invented-the-coffee-shop-istanbul-or-london-v2",
 "bpm": 108,
-"short_of": "h_coffeehouse"
+"short_of": "h_coffeehouse",
+"series": "WHO DID IT FIRST? EP.3"
 }
