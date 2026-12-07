@@ -46,5 +46,28 @@
   "6b1626d7c54b0ff2c97d7b21",
   "6b1626d833eb5c4cdc6a0716"
  ],
- "todo": "assassins only: QA sheet + swap TT 6b14c2341c202fc1dc44538c, IG 6b14c2368f3fff7d72acaf9e"
+ "todo": "assassins only: QA sheet + swap TT 6b14c2341c202fc1dc44538c, IG 6b14c2368f3fff7d72acaf9e",
+ "wed_pending": {
+  "note": "Buffer cap: add after Monday posts go out",
+  "tt_ep7": {
+   "due": "2026-12-09T21:00:00.000Z",
+   "media": "04d2b98c-4f83-4f9d-9add-863e55c70ce7",
+   "text": "who did it first ep.7 🌯 turks and arabs both claim shawarma. the answer is hiding in the name #storytime #history #shawarma #doner"
+  },
+  "ig_ep7": {
+   "due": "2026-12-09T18:00:00.000Z",
+   "media": "04d2b98c-4f83-4f9d-9add-863e55c70ce7",
+   "text": "1867, bursa. the story goes a cook named iskender stands the spit up and slices the meat thin. that one move led to doner, gyros and shawarma 🌯 who did it first ep.7\n\n#history #shawarma #doner #streetfood"
+  },
+  "tt_ep8": {
+   "due": "2026-12-09T23:00:00.000Z",
+   "media": "b03b835c-d5d6-4193-99c9-0975b1f483cb",
+   "text": "who did it first ep.8 📜 adam smith gets called the father of economics. ibn khaldun wrote the same big ideas about 400 years earlier #storytime #history #economics #ibnkhaldun"
+  },
+  "ig_ep8": {
+   "due": "2026-12-09T23:00:00.000Z",
+   "media": "b03b835c-d5d6-4193-99c9-0975b1f483cb",
+   "text": "1377, algeria. a scholar named ibn khaldun sits in a fortress and writes about supply, demand and taxes, about 400 years before adam smith 📜 who did it first ep.8\n\n#history #economics #ibnkhaldun #adamsmith"
+  }
+ }
 }
