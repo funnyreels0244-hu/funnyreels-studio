@@ -1,0 +1,38 @@
+{
+ "V2": {
+  "h_hospital_f": "who-invented-the-hospital-baghdad-or-rome-v2",
+  "h_perfume_f": "who-invented-perfume-middle-east-or-france-v2",
+  "h_gunpowder_f": "who-invented-gunpowder-china-or-europe-v2",
+  "h_stars_f": "why-do-stars-have-arabic-names-v2",
+  "h_flat_f": "did-medieval-people-think-the-earth-was-flat-v2",
+  "h_assassins_f": "were-the-assassins-really-on-hashish-v2"
+ },
+ "SWAP": {
+  "h_hospital_f": [
+   "6b15132f917a597feb9cc1d4",
+   "6b15132d6f7991d6c523b75b",
+   "6b151330b4760ec00e59057f"
+  ],
+  "h_perfume_f": [
+   "6b1513331c202fc1dc65be16",
+   "6b151332917a597feb9cc2f8",
+   "6b151335917a597feb9cc387"
+  ],
+  "h_gunpowder_f": [
+   "6b15134b8f3fff7d72ce5d83"
+  ],
+  "h_stars_f": [
+   "6b14c22fb4760ec00e36f38c",
+   "6b14c2306f7991d6c50279a4"
+  ],
+  "h_flat_f": [
+   "6b14c232917a597feb7b2fad",
+   "6b14c2331835e1e9e9080695",
+   "6b14c2376f7991d6c5027d15"
+  ],
+  "h_assassins_f": [
+   "6b14c2341c202fc1dc44538c",
+   "6b14c2368f3fff7d72acaf9e"
+  ]
+ }
+}
