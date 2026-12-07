@@ -29,6 +29,7 @@ jobs:
           sudo mkdir -p /home/claude/models /home/claude/untrusted/skillvet
           sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/studio
           sudo chown -R "$USER" /home/claude
+          git clone -q --depth 1 https://github.com/aourednik/historical-basemaps /home/claude/untrusted/skillvet/historical-basemaps || echo "basemaps clone failed"
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-noto-color-emoji >/dev/null
       - uses: actions/cache@v4
         with:
@@ -73,7 +74,8 @@ jobs:
             fi
             [ $(( $(date +%s) - start )) -gt 17000 ] && { echo "time budget used, rest next run"; break; }
             echo "::group::$e"
-            python3 tools/hist/make.py work/$e voice page audio || { echo "BUILDFAIL $e"; echo "::endgroup::"; continue; }
+            MAPSTEP=""; [ -f /home/claude/untrusted/skillvet/historical-basemaps/geojson/world_2000.geojson ] && MAPSTEP=map
+            python3 tools/hist/make.py work/$e $MAPSTEP voice page audio || { echo "BUILDFAIL $e"; echo "::endgroup::"; continue; }
             bash tools/render.sh work/$e X; tail -5 /tmp/render-$e.log || true
             python3 tools/hist/make.py work/$e mux || true
             if [ -s "exports/$slug.mp4" ]; then
