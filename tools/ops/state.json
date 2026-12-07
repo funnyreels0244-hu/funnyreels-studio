@@ -34,5 +34,17 @@
    "6b14c2341c202fc1dc44538c",
    "6b14c2368f3fff7d72acaf9e"
   ]
- }
+ },
+ "NEWM": {
+  "h_hospital_f": "2c3460b2-0f5b-485d-b22d-457b5e9b3106",
+  "h_perfume_f": "2732e269-0d18-46f0-a3d4-d61a8af78e9c",
+  "h_gunpowder_f": "b859a46a-f997-49b0-83a6-1ac1dbd346f7",
+  "h_stars_f": "a68d1563-f131-4d57-87e6-c8de5b6dad19",
+  "h_flat_f": "24aebb08-23c0-4766-9796-392f2590bbad"
+ },
+ "ep4": [
+  "6b1626d7c54b0ff2c97d7b21",
+  "6b1626d833eb5c4cdc6a0716"
+ ],
+ "todo": "assassins only: QA sheet + swap TT 6b14c2341c202fc1dc44538c, IG 6b14c2368f3fff7d72acaf9e"
 }
