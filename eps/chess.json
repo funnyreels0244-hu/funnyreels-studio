@@ -45,7 +45,13 @@
   },
   {
    "who": "in",
-   "text": "Shah mat... checkmate?!"
+   "text": "Shah mat... checkmate?!",
+   "say_options": [
+    "Shah mat... checkmate?!",
+    "Shaah maat... checkmate?!",
+    "Shah. Mat. Checkmate?!"
+   ],
+   "check": "Shah mat checkmate"
   },
   {
    "who": "un",

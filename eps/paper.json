@@ -45,7 +45,14 @@
   },
   {
    "who": "eg",
-   "text": "Papyrus."
+   "text": "Papyrus.",
+   "say_options": [
+    "Papyrus!",
+    "Pa-pie-rus!",
+    "Puh-PIE-russ!",
+    "Papyrus..."
+   ],
+   "check": "Papyrus"
   },
   {
    "who": "un",

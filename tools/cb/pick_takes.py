@@ -16,7 +16,7 @@ for epdir in sorted(glob.glob("/tmp/cbaudio/*/")):
     lines = json.load(open(f"{epdir}lines.json"))
     out = []
     for ln in lines:
-        takes = sorted(glob.glob(f"{epdir}line{ln['i']:02d}_s*.wav"))
+        takes = sorted(glob.glob(f"{epdir}line{ln['i']:02d}_*.wav"))
         scored = []
         for t in takes:
             segs, _ = w.transcribe(t, language="en", beam_size=5)
@@ -27,7 +27,7 @@ for epdir in sorted(glob.glob("/tmp/cbaudio/*/")):
         shutil.copy(best[1], f"{epdir}line{ln['i']:02d}.wav")
         out.append({**ln, "wer": best[0], "heard": best[2], "take": os.path.basename(best[1]), "all": [(s[0], s[2]) for s in scored]})
         print(ep, ln["i"], best[0], "|", ln["text"], "|", best[2])
-    for t in glob.glob(f"{epdir}line*_s*.wav"):
+    for t in glob.glob(f"{epdir}line*_*.wav"):
         os.remove(t)
     report[ep] = out
-json.dump(report, open("/tmp/cbaudio/report.json", "w"), indent=1)
+json.dump(report, open("/tmp/cbaudio/report_" + "_".join(sorted(report)) + ".json", "w"), indent=1)
