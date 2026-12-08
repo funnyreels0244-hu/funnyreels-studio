@@ -19,16 +19,13 @@ print("loaded", round(time.time() - t0, 1), "s, sr", sr)
 gap = lambda s: np.zeros(int(sr * s), dtype=np.float32)
 parts = []
 t0 = time.time()
+cat = [v for v in cat if v.get("language") == "en"]
 for i, v in enumerate(cat):
     a = tts.synth(f"Number {i + 1}. Excuse me? It grows in MY mountains!", voice=v["name"])
     parts += [a.astype(np.float32), gap(0.6)]
 sf.write(f"{OUT}/phonon_sampler.wav", np.concatenate(parts), sr)
 print("sampler", round(time.time() - t0, 1), "s")
-# pick 3 distinct male voices for the dialogue by description
-desc = lambda v: (v.get("description") or "").lower()
-males = [v for v in cat if "male" in desc(v) and "female" not in desc(v)] or cat
-pick = {"ye": males[0]["name"], "et": males[min(1, len(males) - 1)]["name"],
-        "un": next((v["name"] for v in males if any(k in desc(v) for k in ("deep", "older", "mature", "british"))), males[-1]["name"])}
+pick = {"ye": "Easton", "et": "Miles", "un": "Edwin"}
 print("dialogue voices", pick)
 parts, rep = [], []
 t0 = time.time()
