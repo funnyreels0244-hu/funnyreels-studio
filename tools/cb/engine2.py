@@ -825,12 +825,14 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
 
         visible = [c for c in cast if tt >= enter[c]]
         judges = [c for c in visible if cast[c]["slot"] == "judge"]
+        boxes = []  # on-screen ball boxes, so the prop card can dodge them
         debaters = [c for c in visible if cast[c]["slot"] != "judge"]
         # judge behind the bench
         for c in judges:
             p = place(c)
             spr = p["spr"].resize((p["ws"], p["hs"]), Image.BILINEAR)
             frame.alpha_composite(spr, (int(p["px"] - p["ws"] / 2), int(p["py"] - p["hs"] / 2)))
+            boxes.append((p["px"] - p["ws"] * 0.42, p["py"] - p["hs"] * 0.42, p["px"] + p["ws"] * 0.42, p["py"] + p["hs"] * 0.42))
             ang = 0
             if ln["who"] == c:
                 g = tt - ln["start"] + 0.05
@@ -857,26 +859,39 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
             frame.alpha_composite(spr, (int(p["px"] - p["ws"] / 2), int(p["py"] - p["hs"] + p["spr"].height * 0.17 * p["zl"])))
             top_y = p["py"] - p["hs"] + p["spr"].height * 0.17 * p["zl"] + p["hs"] * 0.12
             anchors[c] = (p["px"], top_y)
+            boxes.append((p["px"] - p["ws"] * 0.40, top_y - p["hs"] * 0.05, p["px"] + p["ws"] * 0.40, top_y + p["hs"] * 0.80))
+            boxes.append((p["px"] - p["ws"] * 0.30, top_y + p["hs"] * 0.10, p["px"] + p["ws"] * 0.30, top_y + p["hs"] * 0.62))  # face counts again (x2 weight)
+            boxes.append((p["px"] - p["ws"] * 0.30, top_y + p["hs"] * 0.10, p["px"] + p["ws"] * 0.30, top_y + p["hs"] * 0.62))
             if ots_code != c and 60 < p["px"] < W - 60:
                 tags.append((cast[c]["name"], p["px"], sy_ + 22 * zl, min(1.25, zl * 0.9)))
-        # props: a picture card in the upper corner opposite the speaker (never covers a face)
+        view_strip(layers["fg"][0], layers["fg"][1], layers["fg"][2], cam, frame)
+        # props: a picture card placed where it covers the least ball (drawn in front of the rail)
         if ln.get("prop") and tt < ln["until"] and ln["who"] in anchors:
             pp = clamp((tt - ln["start"]) / 0.25)
             s_ = back_out(pp) if pp < 1 else 1.0
             ax, ay = anchors[ln["who"]]
-            card_x = W - 215 if ax < W / 2 else 215
+            far = W - 215 if ax < W / 2 else 215
             if cast[ln["who"]]["slot"] == "judge":
-                card_x = W - 215
-            card_y = 700
-            cs = 330 * s_
+                far = W - 215
+            # try a few spots/sizes, keep the one that covers the least ball (faces stay clear in close-ups)
+            best = None
+            for k, (cx_, cy_, sz) in enumerate([(far, 700, 330), (far, 1080, 330), (W - far, 700, 330), (far, 1500, 300), (W - far, 1500, 300), (far, 640, 260), (far, 1120, 260), (W - far, 640, 260), (far, 600, 210)]):
+                bx = (cx_ - sz / 2, cy_ - sz / 2, cx_ + sz / 2, cy_ + sz / 2)
+                ov = sum(max(0, min(bx[2], q[2]) - max(bx[0], q[0])) * max(0, min(bx[3], q[3]) - max(bx[1], q[1])) for q in boxes)
+                score = ov / (sz * sz) + 0.03 * k
+                if best is None or score < best[0]:
+                    best = (score, cx_, cy_, sz)
+            if not hasattr(render, "_pc") or render._pc[0] != (id(ln), seg_start):
+                render._pc = ((id(ln), seg_start), best)  # lock the spot for the whole line so the card never jumps
+            _, card_x, card_y, base = render._pc[1]
+            cs = base * s_
             if cs > 4:
                 shadow = Image.new("RGBA", (int(cs) + 40, int(cs) + 40), (0, 0, 0, 0))
                 ImageDraw.Draw(shadow).rounded_rectangle((20, 26, int(cs) + 20, int(cs) + 26), radius=int(cs * 0.12), fill=(0, 0, 0, 110))
                 frame.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)), (int(card_x - cs / 2 - 20), int(card_y - cs / 2 - 20)))
                 dd = ImageDraw.Draw(frame)
                 dd.rounded_rectangle((card_x - cs / 2, card_y - cs / 2, card_x + cs / 2, card_y + cs / 2), radius=cs * 0.12, fill=(255, 252, 240), outline=INK, width=max(2, int(8 * s_)))
-                draw_prop(frame, ln["prop"], card_x, card_y, 1.45 * s_)
-        view_strip(layers["fg"][0], layers["fg"][1], layers["fg"][2], cam, frame)
+                draw_prop(frame, ln["prop"], card_x, card_y, 1.45 * s_ * base / 330)
         for name, tx_, ty_, ts in tags:  # name tags sit in front of the railing and always on screen
             ph = 66 * ts
             draw_nametag(frame, name, clamp(tx_, 130 * ts, W - 130 * ts), min(ty_, H - 150 - ph), ts)
