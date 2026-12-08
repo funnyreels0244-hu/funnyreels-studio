@@ -387,6 +387,7 @@ def draw_prop(img, name, cx, cy, s):
         for dx, dy in [(0.08, -0.1), (-0.08, 0.05), (0.1, 0.2)]:
             d.ellipse((cx + dx * k - k * 0.07, cy + dy * k - k * 0.07, cx + dx * k + k * 0.07, cy + dy * k + k * 0.07), fill=(210, 30, 40), outline=INK, width=2)
     elif name == "moon":
+        d.rounded_rectangle((cx - k * 0.62, cy - k * 0.62, cx + k * 0.62, cy + k * 0.62), radius=k * 0.12, fill=(40, 40, 90))
         d.ellipse((cx - k * 0.4, cy - k * 0.4, cx + k * 0.4, cy + k * 0.4), fill=(255, 240, 170), outline=INK, width=lw)
         d.ellipse((cx - k * 0.12, cy - k * 0.52, cx + k * 0.6, cy + k * 0.28), fill=(40, 40, 90))
         for sx, sy in [(-0.6, -0.5), (0.7, -0.6), (-0.7, 0.3)]:
@@ -404,6 +405,22 @@ def draw_prop(img, name, cx, cy, s):
         for i in range(6):
             y = cy - k * 0.36 + i * k * 0.145
             d.line((cx - k * 0.36, y, cx + k * 0.36, y), fill=(190, 160, 100), width=max(1, int(k * 0.02)))
+    elif name == "croissant":
+        for k2, (ox, oy, rr, col) in enumerate([(-0.42, 0.1, 0.24, (214, 150, 70)), (-0.2, -0.05, 0.3, (226, 166, 84)), (0.0, -0.1, 0.34, (236, 178, 92)), (0.2, -0.05, 0.3, (226, 166, 84)), (0.42, 0.1, 0.24, (214, 150, 70))]):
+            d.ellipse((cx + ox * k - rr * k, cy + oy * k - rr * k * 0.8, cx + ox * k + rr * k, cy + oy * k + rr * k * 0.8), fill=col, outline=INK, width=lw)
+        for ox in (-0.2, 0.0, 0.2):
+            d.arc((cx + ox * k - k * 0.12, cy - k * 0.25, cx + ox * k + k * 0.12, cy + k * 0.15), 250, 290, fill=(150, 95, 40), width=lw)
+    elif name == "ball":
+        d.ellipse((cx - k * 0.42, cy - k * 0.42, cx + k * 0.42, cy + k * 0.42), fill=(255, 255, 255), outline=INK, width=lw)
+        pts = [(cx + k * 0.16 * math.cos(a), cy + k * 0.16 * math.sin(a)) for a in [math.radians(-90 + 72 * i) for i in range(5)]]
+        d.polygon(pts, fill=(30, 30, 30))
+        for a in [math.radians(-90 + 72 * i) for i in range(5)]:
+            px, py = cx + k * 0.33 * math.cos(a), cy + k * 0.33 * math.sin(a)
+            d.line((cx + k * 0.16 * math.cos(a), cy + k * 0.16 * math.sin(a), px, py), fill=INK, width=max(1, lw // 2))
+            d.ellipse((px - k * 0.07, py - k * 0.07, px + k * 0.07, py + k * 0.07), fill=(30, 30, 30))
+    elif name == "digits":
+        d.rounded_rectangle((cx - k * 0.6, cy - k * 0.32, cx + k * 0.6, cy + k * 0.32), radius=k * 0.08, fill=(30, 60, 40), outline=(140, 95, 50), width=max(3, int(k * 0.06)))
+        d.text((cx, cy + k * 0.02), "1 2 3", font=font(F_HEAD, k * 0.42), fill=(245, 245, 235), anchor="mm")
     elif name in ("king", "knight", "elephant"):
         ch = {"king": "♚", "knight": "♞", "elephant": "♝"}[name]
         d.ellipse((cx - k * 0.55, cy - k * 0.55, cx + k * 0.55, cy + k * 0.55), fill=(255, 255, 255, 235), outline=INK, width=lw)
@@ -842,17 +859,23 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
             anchors[c] = (p["px"], top_y)
             if ots_code != c and 60 < p["px"] < W - 60:
                 tags.append((cast[c]["name"], p["px"], sy_ + 22 * zl, min(1.25, zl * 0.9)))
-        # props: next to the speaker's face, toward the middle of the screen, always on screen
+        # props: a picture card in the upper corner opposite the speaker (never covers a face)
         if ln.get("prop") and tt < ln["until"] and ln["who"] in anchors:
             pp = clamp((tt - ln["start"]) / 0.25)
             s_ = back_out(pp) if pp < 1 else 1.0
             ax, ay = anchors[ln["who"]]
-            spk_x = ax
-            side = 1 if spk_x < W / 2 else -1
-            zz = max(1.0, cam[2])
-            px_ = clamp(spk_x + side * 300 * min(1.6, zz), 190, W - 190)
-            py_ = clamp(ay + 120 * min(1.6, zz), 600, H - 560)
-            draw_prop(frame, ln["prop"], px_, py_, s_ * min(1.7, 1.1 * zz))
+            card_x = W - 215 if ax < W / 2 else 215
+            if cast[ln["who"]]["slot"] == "judge":
+                card_x = W - 215
+            card_y = 700
+            cs = 330 * s_
+            if cs > 4:
+                shadow = Image.new("RGBA", (int(cs) + 40, int(cs) + 40), (0, 0, 0, 0))
+                ImageDraw.Draw(shadow).rounded_rectangle((20, 26, int(cs) + 20, int(cs) + 26), radius=int(cs * 0.12), fill=(0, 0, 0, 110))
+                frame.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)), (int(card_x - cs / 2 - 20), int(card_y - cs / 2 - 20)))
+                dd = ImageDraw.Draw(frame)
+                dd.rounded_rectangle((card_x - cs / 2, card_y - cs / 2, card_x + cs / 2, card_y + cs / 2), radius=cs * 0.12, fill=(255, 252, 240), outline=INK, width=max(2, int(8 * s_)))
+                draw_prop(frame, ln["prop"], card_x, card_y, 1.45 * s_)
         view_strip(layers["fg"][0], layers["fg"][1], layers["fg"][2], cam, frame)
         for name, tx_, ty_, ts in tags:  # name tags sit in front of the railing and always on screen
             ph = 66 * ts

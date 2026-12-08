@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       eps: { description: "episodes to render", required: false, default: "coffee chess paper" }
+      tiktok: { description: "episodes to join into one TikTok cut (in order)", required: false, default: "" }
 permissions: { contents: write }
 jobs:
   render:
@@ -28,6 +29,11 @@ jobs:
             ffmpeg -v error -y -i out/cc_$e.mp4 -vf "fps=1,scale=270:-1,tile=8x4:padding=4" -frames:v 1 out/cc_$e.jpg
             ffmpeg -i out/cc_$e.mp4 -af silencedetect=n=-45dB:d=0.6,ebur128 -f null - 2>&1 | grep -E "silence_start|^\s+I:" || true
           done
+          if [ -n "${{ inputs.tiktok }}" ]; then
+            name=$(echo "${{ inputs.tiktok }}" | tr ' ' '_')
+            clips=""; for e in ${{ inputs.tiktok }}; do [ -f out/cc_$e.mp4 ] || cp /tmp/mw/cc/cc_$e.mp4 out/; clips="$clips out/cc_$e.mp4"; done
+            python3 tools/cb/compile.py out/tt_$name.mp4 $clips
+          fi
       - run: |
           git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
           cd /tmp/mw && git checkout -q -B media && mkdir -p cc && cp $GITHUB_WORKSPACE/out/*.mp4 $GITHUB_WORKSPACE/out/*.jpg cc/
