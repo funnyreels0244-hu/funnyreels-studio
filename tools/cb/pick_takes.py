@@ -10,6 +10,15 @@ def wer(ref, hyp):
         for j in range(1, len(h) + 1):
             d[i][j] = min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (r[i-1] != h[j-1]))
     return round(d[-1][-1] / max(1, len(r)), 3)
+def cer(ref, hyp):
+    r, h = "".join(norm(ref)), "".join(norm(hyp))
+    d = list(range(len(h) + 1))
+    for i in range(1, len(r) + 1):
+        prev, d[0] = d[0], i
+        for j in range(1, len(h) + 1):
+            cur = min(d[j] + 1, d[j-1] + 1, prev + (r[i-1] != h[j-1]))
+            prev, d[j] = d[j], cur
+    return round(d[-1] / max(1, len(r)), 3)
 report = {}
 for epdir in sorted(glob.glob("/tmp/cbaudio/*/")):
     ep = os.path.basename(epdir.rstrip("/"))
@@ -21,12 +30,12 @@ for epdir in sorted(glob.glob("/tmp/cbaudio/*/")):
         for t in takes:
             segs, _ = w.transcribe(t, language="en", beam_size=5)
             hyp = " ".join(s.text.strip() for s in segs)
-            scored.append((wer(ln["text"], hyp), t, hyp))
+            scored.append(((wer(ln["text"], hyp), cer(ln["text"], hyp)), t, hyp))
         scored.sort(key=lambda x: x[0])
         best = scored[0]
         shutil.copy(best[1], f"{epdir}line{ln['i']:02d}.wav")
-        out.append({**ln, "wer": best[0], "heard": best[2], "take": os.path.basename(best[1]), "all": [(s[0], s[2]) for s in scored]})
-        print(ep, ln["i"], best[0], "|", ln["text"], "|", best[2])
+        out.append({**ln, "wer": best[0], "heard": best[2], "take": os.path.basename(best[1]), "all": [(s[0], os.path.basename(s[1]), s[2]) for s in scored]})
+        print(ep, ln["i"], best[0][0], "|", ln["text"], "|", best[2])
     for t in glob.glob(f"{epdir}line*_*.wav"):
         os.remove(t)
     report[ep] = out
