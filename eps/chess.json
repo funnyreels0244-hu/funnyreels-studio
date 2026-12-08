@@ -1,0 +1,55 @@
+{
+ "cast": {
+  "in": {
+   "phonon": "Trevor"
+  },
+  "ir": {
+   "phonon": "Preston"
+  },
+  "un": {
+   "phonon": "Sir Bramwell"
+  }
+ },
+ "lines": [
+  {
+   "who": "in",
+   "text": "Chess? I invented it."
+  },
+  {
+   "who": "ir",
+   "text": "Then why do you say my words when you win?"
+  },
+  {
+   "who": "in",
+   "text": "What words?"
+  },
+  {
+   "who": "un",
+   "text": "Order! India. Proof."
+  },
+  {
+   "who": "in",
+   "text": "Chaturanga. India. Fifteen hundred years ago."
+  },
+  {
+   "who": "ir",
+   "text": "Then it came to Persia. And we named the ending."
+  },
+  {
+   "who": "un",
+   "text": "Named it what?"
+  },
+  {
+   "who": "ir",
+   "text": "When the king is trapped, we say... shah mat."
+  },
+  {
+   "who": "in",
+   "text": "Shah mat... checkmate?!"
+  },
+  {
+   "who": "un",
+   "text": "India made the game. Persia gave it its last word."
+  }
+ ]
+}

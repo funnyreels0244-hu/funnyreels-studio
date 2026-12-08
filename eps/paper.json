@@ -1,0 +1,55 @@
+{
+ "cast": {
+  "eg": {
+   "phonon": "Zoey"
+  },
+  "cn": {
+   "phonon": "Alfie"
+  },
+  "un": {
+   "phonon": "Sir Bramwell"
+  }
+ },
+ "lines": [
+  {
+   "who": "eg",
+   "text": "Paper? Egypt. Forty five hundred years ago."
+  },
+  {
+   "who": "cn",
+   "text": "That's not paper. That's a plant sandwich."
+  },
+  {
+   "who": "eg",
+   "text": "Excuse me?!"
+  },
+  {
+   "who": "un",
+   "text": "Order! China. Explain."
+  },
+  {
+   "who": "cn",
+   "text": "Papyrus is plant strips pressed flat."
+  },
+  {
+   "who": "cn",
+   "text": "Real paper? Fibers mashed to mush, dried into a sheet. China. Two thousand years ago."
+  },
+  {
+   "who": "eg",
+   "text": "So... I lose?"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Where does the word paper come from?"
+  },
+  {
+   "who": "eg",
+   "text": "Papyrus."
+  },
+  {
+   "who": "un",
+   "text": "China made paper. Egypt gave it its name."
+  }
+ ]
+}

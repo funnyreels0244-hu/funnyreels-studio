@@ -1,0 +1,20 @@
+name: cbvoice
+# Country Court voices: Phonon 31m (Apache-2.0) on GitHub CPU, 3 takes per line, Whisper picks the clearest.
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - run: pip install -q ptts soundfile numpy faster-whisper==1.2.1
+      - run: python3 tools/cb/voice_phonon.py
+      - run: python3 tools/cb/pick_takes.py
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw && git checkout -q -B media
+          rm -rf cbaudio && mkdir -p cbaudio && cp -r /tmp/cbaudio/* cbaudio/
+          git add cbaudio && git commit -qm "cb audio" && git push -q origin media

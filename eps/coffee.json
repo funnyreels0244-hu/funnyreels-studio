@@ -1,0 +1,57 @@
+{
+ "title": "WHO INVENTED\nCOFFEE?",
+ "badge": "COUNTRY COURT \u00b7 CASE 1",
+ "cast": {
+  "ye": {
+   "phonon": "Easton"
+  },
+  "et": {
+   "phonon": "Zoey"
+  },
+  "un": {
+   "phonon": "Sir Bramwell"
+  }
+ },
+ "lines": [
+  {
+   "who": "ye",
+   "text": "Coffee is mine!"
+  },
+  {
+   "who": "et",
+   "text": "Excuse me? It grows in my mountains!"
+  },
+  {
+   "who": "un",
+   "text": "Order! Proof. Now."
+  },
+  {
+   "who": "et",
+   "text": "The coffee plant grows wild in Ethiopia."
+  },
+  {
+   "who": "ye",
+   "text": "A plant is not a drink."
+  },
+  {
+   "who": "un",
+   "text": "So who drank it first?"
+  },
+  {
+   "who": "ye",
+   "text": "Oldest proof? Yemen. The fourteen hundreds."
+  },
+  {
+   "who": "et",
+   "text": "But why were you drinking it?"
+  },
+  {
+   "who": "ye",
+   "text": "To stay awake... and pray all night."
+  },
+  {
+   "who": "un",
+   "text": "Ethiopia grew it. Yemen woke up the world."
+  }
+ ]
+}
