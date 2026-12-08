@@ -1,0 +1,896 @@
+"""Country Court v2 renderer: courtroom set with depth layers, 3D-style camera shots,
+expressive faces with talking mouths, name tags, Earth-ball judge in a wig.
+
+Free stack: flag-icons (MIT), Phonon/Kokoro voices (Apache-2.0), PIL, numpy, ffmpeg.
+usage: python3 engine2.py episode.json out.mp4 [audio_dir]
+"""
+import io, json, math, os, random, subprocess, sys
+from functools import lru_cache
+
+import numpy as np
+import cairosvg
+import soundfile as sf
+from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageFilter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FLAGS = os.environ.get("CB_FLAGS", os.path.join(HERE, "..", "package", "flags", "4x3"))
+F_HEAD = os.path.join(HERE, "fonts", "Anton-Regular.ttf")
+F_BODY = os.path.join(HERE, "fonts", "Poppins-Bold.ttf")
+W, H, FPS, SR = 1080, 1920, 30, 24000
+INK = (22, 22, 26, 255)
+M = 360            # layer margin (px) so camera moves never show an edge
+FLOOR_Y = 1660     # where the debaters stand
+JUDGE_Y = 1010     # judge ball center line (behind the bench)
+BACKF = 0.72      # parallax factor of the courtroom set (judge shares it)
+
+
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def ease_io(p):
+    return 3 * p * p - 2 * p * p * p
+
+
+def ease_out(p):
+    return 1 - (1 - p) ** 3
+
+
+def back_out(p, s=1.8):
+    p -= 1
+    return p * p * ((s + 1) * p + s) + 1
+
+
+@lru_cache(maxsize=64)
+def font(path, size):
+    return ImageFont.truetype(path, max(4, int(size)))
+
+
+@lru_cache(maxsize=64)
+def flag_png(code, w, h):
+    png = cairosvg.svg2png(url=os.path.join(FLAGS, f"{code}.svg"), output_width=w, output_height=h)
+    return Image.open(io.BytesIO(png)).convert("RGBA")
+
+
+# ------------------------------------------------------------------ faces
+EARTH_LAND = [  # rough continents in unit-ball coords (x,y in -1..1)
+    [(-0.85, -0.45), (-0.55, -0.62), (-0.32, -0.48), (-0.38, -0.2), (-0.55, -0.05), (-0.62, 0.1), (-0.78, -0.12)],
+    [(-0.55, 0.12), (-0.38, 0.18), (-0.3, 0.42), (-0.42, 0.78), (-0.55, 0.62), (-0.6, 0.35)],
+    [(0.02, -0.55), (0.25, -0.62), (0.36, -0.4), (0.18, -0.3), (0.05, -0.36)],
+    [(0.04, -0.22), (0.3, -0.24), (0.42, 0.05), (0.3, 0.45), (0.16, 0.6), (0.08, 0.3), (-0.02, 0.02)],
+    [(0.38, -0.66), (0.86, -0.5), (0.9, -0.12), (0.62, 0.05), (0.45, -0.18)],
+    [(0.62, 0.42), (0.86, 0.38), (0.84, 0.6), (0.66, 0.62)],
+]
+
+
+def body_layer(code, size, box, flip=False):
+    layer = Image.new("RGBA", size, (0, 0, 0, 0))
+    x0, y0, x1, y1 = box
+    bw, bh = x1 - x0, y1 - y0
+    if code == "earth":
+        d = ImageDraw.Draw(layer)
+        d.rectangle(box, fill=(52, 128, 214, 255))
+        for poly in EARTH_LAND:
+            pts = [(x0 + bw / 2 + px * bw / 2, y0 + bh / 2 + py * bh / 2) for px, py in poly]
+            d.polygon(pts, fill=(88, 178, 84, 255))
+        return layer
+    fh = int(bh + 6)
+    fw = int(fh * 4 / 3)
+    f = flag_png(code, fw, fh)
+    if flip:
+        f = f.transpose(Image.FLIP_LEFT_RIGHT)
+    layer.paste(f, (int(x0 + (bw - fw) / 2), int(y0 + (bh - fh) / 2)))
+    return layer
+
+
+def draw_mouth(d, cx, cy, w, mood, openq, lw):
+    """Mouth below the eyes. openq 0..4 = how open (talking)."""
+    dark, tongue = (40, 18, 22, 255), (220, 80, 90, 255)
+    o = openq / 4.0
+    halo = (255, 255, 255, 235)
+    hw = lw + max(3, lw)
+    if o > 0.05:
+        mw = w * (0.55 if mood != "happy" else 0.7)
+        mh = w * (0.12 + 0.42 * o) * (1.25 if mood == "shock" else 1.0)
+        box = (cx - mw / 2, cy - mh * 0.35, cx + mw / 2, cy + mh * 0.65)
+        if mood == "happy":
+            d.chord((box[0] - hw / 2, box[1] - mh * 0.4 - hw / 2, box[2] + hw / 2, box[3] + hw / 2), 0, 180, fill=halo)
+            d.chord((box[0], box[1] - mh * 0.4, box[2], box[3]), 0, 180, fill=dark, outline=INK, width=lw)
+            d.chord((cx - mw * 0.3, box[3] - mh * 0.45, cx + mw * 0.3, box[3] + mh * 0.05), 180, 360, fill=tongue)
+        else:
+            d.ellipse((box[0] - hw / 2, box[1] - hw / 2, box[2] + hw / 2, box[3] + hw / 2), fill=halo)
+            d.ellipse(box, fill=dark, outline=INK, width=lw)
+            d.chord((cx - mw * 0.32, box[3] - mh * 0.5, cx + mw * 0.32, box[3] - lw * 0.5), 180, 360, fill=tongue)
+        if mood == "angry" and mh * 0.22 > lw * 1.5:  # teeth line
+            d.rectangle((box[0] + lw * 2, box[1] + lw, box[2] - lw * 2, box[1] + max(lw * 1.5, mh * 0.22)), fill=(250, 250, 250, 255))
+        return
+    mw = w * 0.42
+    # draw the closed mouth twice: a white halo, then the ink line, so it shows on dark stripes too
+    for col, wd in ((halo, hw), (None, lw)):
+        _closed_mouth(d, cx, cy, mw, mood, col, wd, dark, tongue)
+
+
+def _closed_mouth(d, cx, cy, mw, mood, col, lw, dark, tongue):
+    ink = col or INK
+    halo_pass = col is not None
+    if mood == "happy":
+        if halo_pass:
+            d.chord((cx - mw * 0.75 - lw, cy - mw * 0.45 - lw, cx + mw * 0.75 + lw, cy + mw * 0.55 + lw), 0, 180, fill=ink)
+        else:
+            d.chord((cx - mw * 0.75, cy - mw * 0.45, cx + mw * 0.75, cy + mw * 0.55), 0, 180, fill=dark, outline=INK, width=lw)
+            d.chord((cx - mw * 0.35, cy + mw * 0.15, cx + mw * 0.35, cy + mw * 0.6), 200, 340, fill=tongue)
+    elif mood == "sad":
+        d.arc((cx - mw * 0.5, cy, cx + mw * 0.5, cy + mw * 0.6), 200, 340, fill=ink, width=lw)
+    elif mood == "angry":
+        if halo_pass:
+            d.rounded_rectangle((cx - mw * 0.5 - lw / 2, cy - mw * 0.1 - lw / 2, cx + mw * 0.5 + lw / 2, cy + mw * 0.18 + lw / 2), radius=lw, fill=ink)
+        else:
+            d.rounded_rectangle((cx - mw * 0.5, cy - mw * 0.1, cx + mw * 0.5, cy + mw * 0.18), radius=lw, fill=(250, 250, 250, 255), outline=INK, width=lw)
+            d.line((cx - mw * 0.5, cy + mw * 0.04, cx + mw * 0.5, cy + mw * 0.04), fill=INK, width=max(1, lw // 2))
+    elif mood == "shock":
+        if halo_pass:
+            d.ellipse((cx - mw * 0.22 - lw / 2, cy - mw * 0.1 - lw / 2, cx + mw * 0.22 + lw / 2, cy + mw * 0.42 + lw / 2), fill=ink)
+        else:
+            d.ellipse((cx - mw * 0.22, cy - mw * 0.1, cx + mw * 0.22, cy + mw * 0.42), fill=dark, outline=INK, width=lw)
+    elif mood == "smug":
+        d.arc((cx - mw * 0.35, cy - mw * 0.55, cx + mw * 0.65, cy + mw * 0.22), 35, 125, fill=ink, width=lw)
+    else:
+        d.arc((cx - mw * 0.4, cy - mw * 0.3, cx + mw * 0.4, cy + mw * 0.2), 30, 150, fill=ink, width=lw)
+
+
+def draw_wig(im, box, s):
+    """Barrister wig: curly white top and side rolls."""
+    d = ImageDraw.Draw(im)
+    x0, y0, x1, y1 = box
+    bw, bh = x1 - x0, y1 - y0
+    cx = x0 + bw / 2
+    curl = (246, 246, 240, 255)
+    edge = (150, 150, 150, 255)
+    lw = max(2, int(bw * 0.012))
+    r = bw * 0.085
+    # one row of curls along the very top
+    r = bw * 0.072
+    for i in range(9):
+        a = math.pi * (1.1 + 0.8 * i / 8)
+        px, py = cx + math.cos(a) * bw * 0.46, y0 + bh * 0.5 + math.sin(a) * bh * 0.5
+        d.ellipse((px - r, py - r, px + r, py + r), fill=curl, outline=edge, width=lw)
+    # side rolls
+    for side in (-1, 1):
+        for k in range(3):
+            px = cx + side * bw * 0.5
+            py = y0 + bh * (0.5 + 0.13 * k)
+            d.ellipse((px - r * 1.05, py - r * 0.8, px + r * 1.05, py + r * 0.8), fill=curl, outline=edge, width=lw)
+
+
+@lru_cache(maxsize=1024)
+def ball_sprite(code, r, mood, look, blink, openq, wig=False):
+    SS = 2
+    R = r * SS
+    bw, bh = int(R * 2.08), int(R * 1.94)
+    pad = int(R * 0.28)
+    size = (bw + 2 * pad, bh + 2 * pad)
+    im = Image.new("RGBA", size, (0, 0, 0, 0))
+    box = (pad, pad, pad + bw, pad + bh)
+    layer = body_layer(code, size, box)
+    mask = Image.new("L", size, 0)
+    ImageDraw.Draw(mask).ellipse(box, fill=255)
+    im.paste(layer, (0, 0), mask)
+    # shading + rim light for a rounder, more 3D look
+    shade = Image.new("L", size, 0)
+    ImageDraw.Draw(shade).ellipse((pad + bw * 0.22, pad + bh * 0.3, pad + bw * 1.3, pad + bh * 1.4), fill=70)
+    shade = ImageChops.multiply(shade.filter(ImageFilter.GaussianBlur(R * 0.08)), mask)
+    im.paste((0, 0, 0, 255), (0, 0), shade)
+    hl = Image.new("L", size, 0)
+    ImageDraw.Draw(hl).ellipse((pad + bw * 0.16, pad + bh * 0.1, pad + bw * 0.42, pad + bh * 0.3), fill=95)
+    hl = ImageChops.multiply(hl.filter(ImageFilter.GaussianBlur(R * 0.05)), mask)
+    im.paste((255, 255, 255, 255), (0, 0), hl)
+    d = ImageDraw.Draw(im)
+    ow = max(2, int(bw * 0.045))
+    d.ellipse(box, outline=INK, width=ow)
+    cx, cy = pad + bw / 2 + look * bw * 0.12, pad + bh * 0.4
+    ew, eh = bw * 0.17, bh * 0.24
+    gap = ew * 0.5
+    lw = max(2, int(ow * 0.75))
+    for side in (-1, 1):
+        ex = cx + side * (gap / 2 + ew / 2)
+        e = [ex - ew / 2, cy - eh / 2, ex + ew / 2, cy + eh / 2]
+        if blink or mood == "happy":
+            if mood == "happy":
+                d.arc(e, 200, 340, fill=INK, width=lw * 2)
+            else:
+                d.line([(e[0], cy + eh * 0.1), (e[2], cy + eh * 0.1)], fill=INK, width=lw * 2)
+        else:
+            if mood == "shock":
+                e = [ex - ew * 0.62, cy - eh * 0.6, ex + ew * 0.62, cy + eh * 0.6]
+            d.ellipse(e, fill=(255, 255, 255, 255), outline=INK, width=lw)
+            if mood in ("angry", "sad", "smug"):
+                inner, outer, top = ex - side * ew / 2, ex + side * ew / 2, e[1]
+                if mood == "angry":
+                    yi, yo = top + eh * 0.47, top - eh * 0.06
+                elif mood == "sad":
+                    yi, yo = top - eh * 0.06, top + eh * 0.47
+                else:
+                    yi = yo = top + eh * 0.4
+                pm = Image.new("L", size, 0)
+                ImageDraw.Draw(pm).polygon([(inner, yi), (outer, yo), (outer, top - eh), (inner, top - eh)], fill=255)
+                em = Image.new("L", size, 0)
+                ImageDraw.Draw(em).ellipse((e[0] - lw, e[1] - lw, e[2] + lw, e[3] + lw), fill=255)
+                im.paste(layer, (0, 0), ImageChops.multiply(pm, em))
+                d = ImageDraw.Draw(im)
+                d.line([(inner, yi), (outer, yo)], fill=INK, width=lw * 2)
+        if mood == "shock":  # raised brows
+            d.arc((ex - ew * 0.6, e[1] - eh * 0.55, ex + ew * 0.6, e[1] + eh * 0.05), 200, 340, fill=INK, width=lw)
+    draw_mouth(d, cx, pad + bh * 0.7, bw * 0.5, mood, openq, lw)
+    if wig:
+        draw_wig(im, box, 1)
+    return im.resize((size[0] // SS, size[1] // SS), Image.LANCZOS)
+
+
+# ------------------------------------------------------------------ set (layers)
+def flag_banner(code, w, h):
+    """A hanging flag banner with soft fold shading."""
+    f = flag_png(code, w, h).copy()
+    sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(sh)
+    for i in range(0, w, 2):
+        v = int(40 * (0.5 + 0.5 * math.sin(i / w * math.pi * 3)))
+        d.line((i, 0, i, h), fill=(0, 0, 0, v))
+    f.alpha_composite(sh)
+    return f
+
+
+def make_layers(ep):
+    left = [c for c in ep["cast"] if ep["cast"][c]["slot"] == "left"][0]
+    right = [c for c in ep["cast"] if ep["cast"][c]["slot"] == "right"][0]
+    LW, LH = W + 2 * M, H + 2 * M
+    ox, oy = M, M  # world (0,0) of the screen at zoom 1 sits at (M,M) in a layer
+    # ---- wall (far)
+    wall = Image.new("RGBA", (LW, LH), (0, 0, 0, 255))
+    d = ImageDraw.Draw(wall)
+    top, bot = (196, 160, 120), (150, 104, 70)
+    for y in range(LH):
+        p = y / LH
+        d.line([(0, y), (LW, y)], fill=tuple(int(top[i] + (bot[i] - top[i]) * p) for i in range(3)))
+    # soft light from the top corners
+    shafts = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shafts)
+    for x0_, x1_, x2_, x3_ in ((ox - 100, ox + 120, ox + 560, ox + 180), (ox + W - 120, ox + W + 100, ox + W - 180, ox + W - 560)):
+        sd.polygon([(x0_, oy + 280), (x1_, oy + 280), (x2_, oy + 1400), (x3_, oy + 1400)], fill=(255, 240, 200, 34))
+    wall.alpha_composite(shafts.filter(ImageFilter.GaussianBlur(40)))
+    d = ImageDraw.Draw(wall)
+    # crown moulding
+    d.rectangle((0, oy + 300, LW, oy + 330), fill=(130, 88, 56))
+    d.line((0, oy + 330, LW, oy + 330), fill=(90, 60, 38), width=6)
+    # wood wainscot
+    d.rectangle((0, oy + 900, LW, LH), fill=(118, 70, 40))
+    for x in range(0, LW, 180):
+        d.rectangle((x + 20, oy + 950, x + 160, oy + 1270), outline=(92, 52, 28), width=8)
+    d.line((0, oy + 900, LW, oy + 900), fill=(80, 46, 24), width=14)
+    # country banners behind each side
+    for code, bx in ((left, ox + 95), (right, ox + W - 95 - 240)):
+        d.rectangle((bx - 18, oy + 392, bx + 258, oy + 404), fill=(200, 160, 60), outline=INK, width=4)
+        wall.alpha_composite(flag_banner(code, 240, 180), (bx, oy + 404))
+        d = ImageDraw.Draw(wall)
+        d.rectangle((bx, oy + 404, bx + 240, oy + 584), outline=INK, width=5)
+    # court seal
+    sx, sy = ox + W / 2, oy + 560
+    d.ellipse((sx - 150, sy - 150, sx + 150, sy + 150), fill=(220, 180, 80), outline=INK, width=8)
+    d.ellipse((sx - 118, sy - 118, sx + 118, sy + 118), fill=(52, 128, 214), outline=(120, 90, 30), width=6)
+    for poly in EARTH_LAND:
+        d.polygon([(sx + px * 118, sy + py * 118) for px, py in poly], fill=(88, 178, 84))
+    d.text((sx, sy + 190), "COUNTRY COURT", font=font(F_HEAD, 64), fill=(255, 230, 150), anchor="mm", stroke_width=5, stroke_fill=INK)
+    # columns
+    for cxp in (ox - 40, ox + W + 40):
+        d.rectangle((cxp - 70, 0, cxp + 70, LH), fill=(226, 210, 184), outline=(150, 130, 100), width=6)
+        for k in range(-2, 3):
+            d.line((cxp + k * 24, 0, cxp + k * 24, LH), fill=(196, 178, 150), width=6)
+    # ---- bench + floor (mid)
+    mid = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(mid)
+    fy = oy + 1330
+    for y in range(fy, LH):
+        p = (y - fy) / (LH - fy)
+        c = (int(70 + 40 * p), int(44 + 26 * p), int(28 + 16 * p))
+        d.line((0, y, LW, y), fill=c)
+    vx = ox + W / 2  # perspective floor boards
+    for k in range(-14, 15):
+        d.line((vx + k * 40, fy, vx + k * 240, LH), fill=(58, 34, 20), width=4)
+    bx0, bx1, by0, by1 = ox + 250, ox + W - 250, oy + 1060, oy + 1360
+    d.rounded_rectangle((bx0 - 30, by0 - 30, bx1 + 30, by0 + 20), radius=14, fill=(96, 56, 30), outline=INK, width=7)
+    d.rectangle((bx0, by0, bx1, by1), fill=(128, 76, 40), outline=INK, width=7)
+    for k in range(3):
+        px0 = bx0 + 30 + k * (bx1 - bx0 - 60) / 3
+        d.rectangle((px0 + 10, by0 + 50, px0 + (bx1 - bx0 - 60) / 3 - 10, by1 - 30), outline=(96, 56, 30), width=6)
+    d.rounded_rectangle((vx - 170, by0 + 90, vx + 170, by0 + 170), radius=12, fill=(214, 178, 90), outline=INK, width=5)
+    d.text((vx, by0 + 130), ep["cast"][[c for c in ep["cast"] if ep["cast"][c]["slot"] == "judge"][0]]["name"], font=font(F_HEAD, 50), fill=(60, 36, 18), anchor="mm")
+    # ---- foreground railing (near)
+    fg = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(fg)
+    ry = oy + 1800
+    d.rectangle((0, ry, LW, ry + 34), fill=(84, 46, 24), outline=INK, width=6)
+    for x in range(-40, LW, 120):
+        d.rounded_rectangle((x, ry + 30, x + 46, LH), radius=16, fill=(104, 60, 32), outline=INK, width=5)
+    fg = fg.filter(ImageFilter.GaussianBlur(3))
+    back = wall.copy()
+    back.alpha_composite(mid)
+    fy0 = oy + 1760
+    strip = fg.crop((0, fy0, LW, LH))
+    layers = {"back": (back, BACKF), "fg": (strip, 1.3, fy0)}
+    blurred = {"back": (back.filter(ImageFilter.GaussianBlur(9)), BACKF)}
+    return layers, blurred
+
+
+def view(layer_img, factor, cam):
+    """Crop+scale one layer for camera cam=(cx,cy,zoom), with parallax factor."""
+    cx, cy, z = cam
+    zl = 1 + (z - 1) * factor
+    lx = W / 2 + M + (cx - W / 2) * factor
+    ly = H / 2 + M + (cy - H / 2) * factor
+    cw, ch = W / zl, H / zl
+    LW, LH = layer_img.size
+    x0 = clamp(lx - cw / 2, 0, LW - cw)
+    y0 = clamp(ly - ch / 2, 0, LH - ch)
+    return layer_img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+
+
+def view_strip(strip, factor, y0_layer, cam, frame):
+    """Composite a horizontal strip layer (rows y0_layer.. of a full layer) without resizing the whole frame."""
+    cx, cy, z = cam
+    zl = 1 + (z - 1) * factor
+    lx = W / 2 + M + (cx - W / 2) * factor
+    ly = H / 2 + M + (cy - H / 2) * factor
+    cw, ch = W / zl, H / zl
+    LW = strip.size[0]
+    LH = y0_layer + strip.size[1]
+    x0 = clamp(lx - cw / 2, 0, LW - cw)
+    y0 = clamp(ly - ch / 2, 0, LH - ch)
+    top = max(y0, y0_layer)
+    if top >= y0 + ch:
+        return
+    out_top = int((top - y0) * zl)
+    out_h = H - out_top
+    if out_h <= 2:
+        return
+    part = strip.resize((W, out_h), Image.BILINEAR, box=(x0, top - y0_layer, x0 + cw, y0 + ch - y0_layer))
+    frame.alpha_composite(part, (0, out_top))
+
+
+def to_screen(x, y, cam, factor=1.0):
+    cx, cy, z = cam
+    zl = 1 + (z - 1) * factor
+    sx = (x - (W / 2 + (cx - W / 2) * factor)) * zl + W / 2
+    sy = (y - (H / 2 + (cy - H / 2) * factor)) * zl + H / 2
+    return sx, sy, zl
+
+
+# ------------------------------------------------------------------ props
+def draw_prop(img, name, cx, cy, s):
+    if s <= 0.02:
+        return
+    d = ImageDraw.Draw(img)
+    k = 150 * s
+    lw = max(2, int(k * 0.05))
+    if name == "cup":
+        x0, y0 = cx - k * 0.42, cy - k * 0.25
+        d.rounded_rectangle((x0, y0, x0 + k * 0.7, y0 + k * 0.62), radius=k * 0.12, fill=(250, 250, 250), outline=INK, width=lw)
+        d.ellipse((x0 + k * 0.06, y0 - k * 0.05, x0 + k * 0.64, y0 + k * 0.12), fill=(92, 55, 30), outline=INK, width=lw)
+        d.arc((x0 + k * 0.58, y0 + k * 0.08, x0 + k * 0.92, y0 + k * 0.42), 270, 90, fill=INK, width=lw)
+        for i in range(3):
+            sx = x0 + k * (0.18 + 0.17 * i)
+            d.arc((sx - k * 0.06, y0 - k * 0.42, sx + k * 0.06, y0 - k * 0.22), 90, 270, fill=(255, 255, 255), width=lw)
+            d.arc((sx - k * 0.06, y0 - k * 0.24, sx + k * 0.06, y0 - k * 0.06), 270, 90, fill=(255, 255, 255), width=lw)
+    elif name == "plant":
+        d.line((cx, cy + k * 0.45, cx, cy - k * 0.4), fill=(70, 120, 40), width=max(3, int(k * 0.07)))
+        for dx, dy in [(-1, -0.25), (1, -0.05), (-1, 0.15), (1, 0.3)]:
+            lx, ly = cx + dx * k * 0.22, cy + dy * k
+            d.ellipse((lx - k * 0.2, ly - k * 0.09, lx + k * 0.2, ly + k * 0.09), fill=(60, 150, 60), outline=INK, width=2)
+        for dx, dy in [(0.08, -0.1), (-0.08, 0.05), (0.1, 0.2)]:
+            d.ellipse((cx + dx * k - k * 0.07, cy + dy * k - k * 0.07, cx + dx * k + k * 0.07, cy + dy * k + k * 0.07), fill=(210, 30, 40), outline=INK, width=2)
+    elif name == "moon":
+        d.ellipse((cx - k * 0.4, cy - k * 0.4, cx + k * 0.4, cy + k * 0.4), fill=(255, 240, 170), outline=INK, width=lw)
+        d.ellipse((cx - k * 0.12, cy - k * 0.52, cx + k * 0.6, cy + k * 0.28), fill=(40, 40, 90))
+        for sx, sy in [(-0.6, -0.5), (0.7, -0.6), (-0.7, 0.3)]:
+            d.text((cx + sx * k, cy + sy * k), "✦", font=font("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", k * 0.3), fill=(255, 240, 170), anchor="mm")
+    elif name == "paper":
+        d.rectangle((cx - k * 0.35, cy - k * 0.45, cx + k * 0.35, cy + k * 0.45), fill=(255, 255, 250), outline=INK, width=lw)
+        for i in range(5):
+            y = cy - k * 0.3 + i * k * 0.14
+            d.line((cx - k * 0.24, y, cx + k * 0.24, y), fill=(150, 150, 160), width=max(2, int(k * 0.025)))
+    elif name == "papyrus":
+        d.rectangle((cx - k * 0.38, cy - k * 0.45, cx + k * 0.38, cy + k * 0.45), fill=(214, 186, 120), outline=INK, width=lw)
+        for i in range(7):
+            x = cx - k * 0.32 + i * k * 0.107
+            d.line((x, cy - k * 0.42, x, cy + k * 0.42), fill=(176, 146, 86), width=max(2, int(k * 0.03)))
+        for i in range(6):
+            y = cy - k * 0.36 + i * k * 0.145
+            d.line((cx - k * 0.36, y, cx + k * 0.36, y), fill=(190, 160, 100), width=max(1, int(k * 0.02)))
+    elif name in ("king", "knight", "elephant"):
+        ch = {"king": "♚", "knight": "♞", "elephant": "♝"}[name]
+        d.ellipse((cx - k * 0.55, cy - k * 0.55, cx + k * 0.55, cy + k * 0.55), fill=(255, 255, 255, 235), outline=INK, width=lw)
+        d.text((cx, cy + k * 0.04), ch, font=font("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", k * 0.85), fill=(30, 30, 30), anchor="mm")
+
+
+def draw_gavel(img, cx, cy, s, ang):
+    k = 120 * s
+    g = Image.new("RGBA", (int(k * 2.4), int(k * 2.4)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(g)
+    o = k * 1.2
+    d.rounded_rectangle((o - k * 0.06, o - k * 0.95, o + k * 0.06, o), radius=k * 0.04, fill=(140, 85, 40), outline=INK, width=max(2, int(k * 0.035)))
+    d.rounded_rectangle((o - k * 0.32, o - k * 1.12, o + k * 0.32, o - k * 0.82), radius=k * 0.06, fill=(120, 70, 30), outline=INK, width=max(2, int(k * 0.04)))
+    g = g.rotate(-ang, resample=Image.BICUBIC, center=(o, o))
+    img.alpha_composite(g, (int(cx - o), int(cy - o)))
+
+
+def draw_nametag(img, text, cx, top, s):
+    d = ImageDraw.Draw(img)
+    f = font(F_HEAD, 46 * s)
+    tw = f.getlength(text)
+    pw, ph = tw + 44 * s, 66 * s
+    d.rounded_rectangle((cx - pw / 2, top, cx + pw / 2, top + ph), radius=14 * s, fill=(28, 28, 34, 235), outline=(255, 214, 110), width=max(2, int(4 * s)))
+    d.text((cx, top + ph / 2 + 1), text, font=f, fill=(255, 236, 170), anchor="mm")
+
+
+# ------------------------------------------------------------------ text UI
+def wrap(text, f, maxw):
+    words, lines, cur = text.split(), [], ""
+    for w_ in words:
+        t = (cur + " " + w_).strip()
+        if f.getlength(t) <= maxw or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w_
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def draw_bubble(img, text, shown, ax, ay, side, pop=1.0, min_y=300):
+    d = ImageDraw.Draw(img)
+    f = font(F_BODY, 60)
+    lines = wrap(text, f, 860)
+    lh = 76
+    tw = max(f.getlength(l) for l in lines)
+    bw, bh = tw + 70, lh * len(lines) + 46
+    bx = clamp(ax - bw / 2 + side * 60, 36, W - 36 - bw)
+    by = max(min_y, min(ay - 60 - bh, H - 420 - bh))
+    if pop < 1:
+        cx, cy = bx + bw / 2, by + bh
+        d.rounded_rectangle((cx - bw * pop / 2, cy - bh * pop, cx + bw * pop / 2, cy), radius=34 * pop, fill=(255, 255, 255), outline=INK, width=7)
+        return
+    tx = clamp(ax, bx + 60, bx + bw - 60)
+    tip = (clamp(ax, 40, W - 40), clamp(ay - 14, by + bh + 20, H - 40))
+    d.polygon([(tx - 34, by + bh - 6), (tx + 34, by + bh - 6), tip], fill=(255, 255, 255))
+    d.line([(tx - 34, by + bh), tip, (tx + 34, by + bh)], fill=INK, width=7, joint="curve")
+    d.rounded_rectangle((bx, by, bx + bw, by + bh), radius=34, fill=(255, 255, 255), outline=INK, width=7)
+    d.rectangle((tx - 30, by + bh - 9, tx + 30, by + bh - 1), fill=(255, 255, 255))
+    count = 0
+    for i, l in enumerate(lines):
+        show = []
+        for w_ in l.split():
+            if count < shown:
+                show.append(w_)
+            count += 1
+        if show:
+            d.text((bx + 35, by + 23 + i * lh), " ".join(show), font=f, fill=(20, 20, 24))
+
+
+def draw_header(img, title, t, badge):
+    top = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(top)
+    for y in range(420):
+        gd.line((0, y, W, y), fill=(10, 8, 6, int(150 * (1 - y / 420) ** 1.5)))
+    img.alpha_composite(top)
+    d = ImageDraw.Draw(img)
+    p = clamp(t / 0.35)
+    s = 0.88 + 0.12 * back_out(p) if p < 1 else 1.0
+    shrink = ease_io(clamp((t - 2.0) / 0.4))
+    s *= 1 - 0.36 * shrink
+    f = font(F_HEAD, 112 * s)
+    y = 196 - 44 * shrink
+    for i, line in enumerate(title.split("\n")):
+        d.text((W / 2, y + i * 128 * s), line, font=f, fill=(255, 255, 255), anchor="mm", stroke_width=max(1, int(9 * s)), stroke_fill=INK)
+    fb = font(F_BODY, 34)
+    tb = fb.getlength(badge)
+    d.rounded_rectangle((W / 2 - tb / 2 - 22, 58, W / 2 + tb / 2 + 22, 108), radius=25, fill=(230, 40, 50), outline=INK, width=4)
+    d.text((W / 2, 84), badge, font=fb, fill="white", anchor="mm")
+
+
+# ------------------------------------------------------------------ audio
+def env(n, a=0.002, r=0.1):
+    t = np.arange(n) / SR
+    return np.minimum(1, t / max(a, 1e-4)) * np.exp(-t / r)
+
+
+def sfx(name, seed=0):
+    rng = np.random.default_rng(seed)
+    if name == "thud":
+        n = int(0.25 * SR); t = np.arange(n) / SR
+        return 0.9 * np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 8) + 45) / SR) * env(n, 0.002, 0.07)
+    if name == "boing":
+        n = int(0.32 * SR); t = np.arange(n) / SR
+        f = 420 + 160 * np.sin(2 * np.pi * 14 * t) * np.exp(-t * 6)
+        return 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.005, 0.12)
+    if name == "pop":
+        n = int(0.09 * SR); t = np.arange(n) / SR
+        return 0.45 * np.sin(2 * np.pi * np.cumsum(900 * np.exp(-t * 30) + 300) / SR) * env(n, 0.001, 0.03)
+    if name == "gavel":
+        out = np.zeros(int(0.5 * SR))
+        for k, off in enumerate((0.0, 0.18)):
+            n = int(0.16 * SR); t = np.arange(n) / SR
+            knock = rng.normal(0, 1, n) * env(n, 0.0005, 0.012) * 0.6
+            body = np.sin(2 * np.pi * 180 * t) * env(n, 0.001, 0.05) * 0.8
+            s = int(off * SR)
+            out[s:s + n] += (knock + body) * (1.0 if k == 0 else 0.8)
+        return out
+    if name == "whoosh":
+        n = int(0.28 * SR)
+        x = rng.normal(0, 1, n)
+        y = np.zeros(n); a = 0.0
+        for i in range(n):
+            c = 0.02 + 0.25 * math.sin(math.pi * i / n)
+            a += c * (x[i] - a); y[i] = a
+        return 0.5 * y * np.sin(np.linspace(0, math.pi, n))
+    if name == "ding":
+        n = int(0.9 * SR); t = np.arange(n) / SR
+        return 0.3 * (np.sin(2 * np.pi * 1318 * t) + 0.5 * np.sin(2 * np.pi * 1976 * t)) * env(n, 0.002, 0.35)
+    if name == "scratch":
+        n = int(0.35 * SR); t = np.arange(n) / SR
+        f = 1400 * (1 - t / 0.35) + 200
+        return 0.25 * (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.6 + rng.normal(0, 1, n) * 0.4) * env(n, 0.002, 0.15)
+    if name == "boom":
+        n = int(0.7 * SR); t = np.arange(n) / SR
+        return 0.8 * np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 3) + 30) / SR) * env(n, 0.003, 0.25) + rng.normal(0, 1, n) * env(n, 0.001, 0.05) * 0.15
+    raise ValueError(name)
+
+
+def music(dur):
+    bpm = 112; beat = 60 / bpm
+    n = int(dur * SR); out = np.zeros(n)
+    prog = [(220.0, [261.6, 329.6, 440.0]), (174.6, [261.6, 349.2, 440.0]), (196.0, [246.9, 293.7, 392.0]), (164.8, [246.9, 329.6, 415.3])]
+    b, t0 = 0, 0.0
+    while t0 < dur:
+        root, ch = prog[(b // 4) % 4]
+        s = int(t0 * SR); m = int(beat * SR); t = np.arange(m) / SR
+        seg = np.sin(2 * np.pi * root / 2 * t) * env(m, 0.005, 0.18) * 0.5
+        if b % 2 == 1:
+            seg = seg + sum(np.sin(2 * np.pi * f * t) * env(m, 0.003, 0.09) for f in ch) * 0.16
+        if b % 4 == 0:
+            seg = seg + np.random.default_rng(b).normal(0, 1, m) * env(m, 0.0005, 0.02) * 0.08
+        e = min(n, s + m)
+        out[s:e] += seg[: e - s]
+        b += 1; t0 += beat
+    return out
+
+
+def load_line_audio(path, tempo):
+    """Load a line wav, resample to SR and speed it up without changing pitch (ffmpeg atempo)."""
+    tmp = path + f".t{tempo}.wav"
+    if not os.path.exists(tmp):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af",
+                        f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={tempo}",
+                        "-ar", str(SR), "-ac", "1", tmp], check=True)
+    a, sr = sf.read(tmp, dtype="float32")
+    return a
+
+
+def kokoro_lines(ep):
+    from kokoro_onnx import Kokoro
+    k = Kokoro(os.path.join(HERE, "..", "dl", "kokoro-v1.0.int8.onnx"), os.path.join(HERE, "..", "dl", "voices-v1.0.bin"))
+    out = []
+    for ln in ep["lines"]:
+        c = ep["cast"][ln["who"]]
+        a, _ = k.create(ln.get("say", ln["text"]), voice=c["voice"], speed=c.get("speed", 1.1), lang="en-us")
+        out.append(a.astype(np.float32))
+    return out
+
+
+# ------------------------------------------------------------------ shots
+def plan_shots(ep, lines, enter, cast, slots):
+    """One shot per line: (kind, target x,y, zoom0, zoom1, dof, ots_blur_code, tilt)."""
+    shots = []
+    seen = set()
+    last_kind = None
+    n = len(lines)
+    for i, ln in enumerate(lines):
+        who = ln["who"]
+        slot = cast[who]["slot"]
+        x, y = slots[slot]
+        other = [c for c in cast if c != who and cast[c]["slot"] != "judge"]
+        new_entry = who not in seen and i > 0
+        seen.add(who)
+        payoff = ln.get("payoff") or (i == n - 2)
+        if i == 0:
+            shot = ("hook_close", x, y - 120, 1.55, 1.68, 0.8, None, 0)
+        elif new_entry and slot != "judge":
+            shot = ("wide", W / 2, H / 2 + 120, 1.0, 1.06, 0.0, None, 0)
+        elif slot == "judge":
+            if new_entry:
+                shot = ("judge_drop", W / 2, JUDGE_Y + 80, 1.12, 1.22, 0.3, None, 0)
+            elif i == n - 1:
+                shot = ("pullback", W / 2, H / 2 + 60, 1.28, 1.0, 0.0, None, 0)
+            else:
+                shot = ("judge_low", W / 2, JUDGE_Y + 120, 1.45, 1.55, 0.7, None, 0)
+        elif payoff:
+            shot = ("payoff_push", x, y - 140, 1.5, 1.95, 1.0, None, -2.5 if x < W / 2 else 2.5)
+        else:
+            kind = "ots" if last_kind != "ots" and other else "close"
+            if kind == "ots":
+                o = other[0]
+                ox_, oy_ = slots[cast[o]["slot"]]
+                shot = ("ots", x + (x - ox_) * 0.18, y - 160, 1.5, 1.58, 0.6, o, 0)
+            else:
+                shot = ("close", x, y - 130, 1.62, 1.72, 0.8, None, 0)
+        last_kind = shot[0]
+        shots.append(shot)
+    return shots
+
+
+# ------------------------------------------------------------------ main
+def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
+    os.makedirs(work, exist_ok=True)
+    cast = ep["cast"]
+    slots = {"left": (290, FLOOR_Y), "right": (790, FLOOR_Y), "judge": (W / 2, JUDGE_Y)}
+    radius = {"left": 205, "right": 205, "judge": 132}
+    # ---- voices
+    if audio_dir:
+        clips = [load_line_audio(os.path.join(audio_dir, f"line{i:02d}.wav"), tempo) for i in range(len(ep["lines"]))]
+    else:
+        clips = kokoro_lines(ep)
+    lines, t = [], 0.0
+    for i, (ln, a) in enumerate(zip(ep["lines"], clips)):
+        a = a / (np.max(np.abs(a)) + 1e-6) * 0.9
+        dur = len(a) / SR
+        lines.append(dict(ln, start=t, end=t + dur, audio=a))
+        t += dur + ln.get("gap", 0.12)
+    total = t + ep.get("tail", 0.5)
+    for i, ln in enumerate(lines):
+        ln["until"] = lines[i + 1]["start"] if i + 1 < len(lines) else total
+        # mouth envelope (per video frame)
+        a = ln["audio"]
+        hop = SR // FPS
+        rms = np.array([np.sqrt(np.mean(a[j:j + hop] ** 2)) if j < len(a) else 0 for j in range(0, len(a) + hop, hop)])
+        ln["mouth"] = np.clip(rms / (np.percentile(rms, 90) + 1e-6), 0, 1)
+
+    enter = {c: None for c in cast}
+    for ln in lines:
+        if enter[ln["who"]] is None:
+            enter[ln["who"]] = ln["start"] - 0.35
+    for c in cast:
+        if enter[c] is None:
+            enter[c] = 0
+    first = lines[0]["who"]
+    enter[first] = -10
+    shots = plan_shots(ep, lines, enter, cast, slots)
+
+    # ---- sound
+    fx = []
+    for c, te in enter.items():
+        if te > 0:
+            fx += [(te, "whoosh", 0.5), (te + 0.33, "thud", 0.9), (te + 0.34, "boing", 0.5)]
+    for i, ln in enumerate(lines):
+        if cast[ln["who"]]["slot"] == "judge":
+            fx.append((ln["start"] - 0.05, "gavel", 0.9))
+        for s in ln.get("sfx", []):
+            fx.append((ln["start"] + s.get("at", 0), s["name"], s.get("gain", 0.8)))
+        if ln.get("prop"):
+            fx.append((ln["start"] + 0.05, "pop", 0.7))
+        if i > 0 and shots[i][0] in ("ots", "payoff_push", "wide"):
+            fx.append((ln["start"] - 0.08, "whoosh", 0.3))
+        if shots[i][0] == "payoff_push":
+            fx.append((ln["start"], "boom", 0.5))
+    n = int(total * SR) + SR
+    mix = np.zeros(n)
+    vo = np.zeros(n)
+    for ln in lines:
+        s = int(ln["start"] * SR); a = ln["audio"]
+        mix[s:s + len(a)] += a
+        vo[s:s + len(a)] = 1
+    for st, name, g in fx:
+        a = sfx(name, seed=int(st * 100))
+        s = max(0, int(st * SR)); e = min(n, s + len(a))
+        mix[s:e] += a[: e - s] * g * 0.7
+    kern = np.ones(int(0.15 * SR)) / int(0.15 * SR)
+    vo = np.convolve(vo, kern, mode="same")
+    mus = music(total + 1)[:n]
+    mus = np.pad(mus, (0, n - len(mus)))
+    mix += mus * (0.2 - 0.11 * vo)
+    mix = mix[: int(total * SR)]
+    mix = mix / (np.max(np.abs(mix)) + 1e-6) * 0.95
+    wav = os.path.join(work, "mix.wav")
+    sf.write(wav, mix.astype(np.float32), SR)
+
+    # ---- frames
+    layers, blurred = make_layers(ep)
+    nframes = int(total * FPS)
+    ff = subprocess.Popen(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+         "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", "-movflags", "+faststart", out_path],
+        stdin=subprocess.PIPE)
+    rnd = random.Random(7)
+    blinks = {c: sorted(rnd.uniform(0.5, total) for _ in range(int(total / 2.6) + 1)) for c in cast}
+    shakes = [ln["start"] for ln in lines if cast[ln["who"]]["slot"] == "judge" and ln.get("mood") == "angry"]
+    shakes += [ln["start"] for i, ln in enumerate(lines) if shots[i][0] == "payoff_push"]
+    log = []
+    for fi in range(nframes):
+        tt = fi / FPS
+        li = max([i for i, ln in enumerate(lines) if ln["start"] - 0.02 <= tt] or [0])
+        ln = lines[li]
+        kind, tx, ty, z0, z1, dof, ots_code, tilt = shots[li]
+        seg_start, seg_end = ln["start"], ln["until"]
+        if ln["until"] - ln["start"] > 3.2 and kind in ("close", "ots", "hook_close", "judge_low") and tt >= (ln["start"] + ln["until"]) / 2:
+            # cut to a second angle so nothing holds longer than ~2.5 s
+            seg_start = (ln["start"] + ln["until"]) / 2
+            sx_, sy_ = slots[cast[ln["who"]]["slot"]]
+            if kind == "judge_low":
+                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("judge_wide", W / 2, JUDGE_Y + 220, 1.18, 1.26, 0.3, None, 0)
+            elif kind == "ots":
+                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("close2", sx_, sy_ - 150, 1.85, 1.95, 1.0, None, 0)
+            else:
+                others = [c for c in cast if c != ln["who"] and cast[c]["slot"] != "judge"]
+                o = others[0] if others else None
+                ox_ = slots[cast[o]["slot"]][0] if o else W / 2
+                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("ots", sx_ + (sx_ - ox_) * 0.18, sy_ - 160, 1.48, 1.56, 0.6, o, 0)
+        sp = clamp((tt - seg_start) / max(0.4, seg_end - seg_start))
+        if kind == "pullback":
+            zp = ease_io(clamp((tt - ln["start"]) / 1.2))
+        elif kind == "payoff_push":
+            zp = ease_out(clamp((tt - ln["start"]) / 0.9))
+        else:
+            zp = ease_io(sp)
+        z = z0 + (z1 - z0) * zp
+        cx, cy = tx, ty
+        # whip pan in: first 4 frames of an ots/close shot slide in from the previous side
+        whip = 0.0
+        if li > 0 and kind in ("ots", "payoff_push") and tt - seg_start < 0.13:
+            whip = 1 - (tt - seg_start) / 0.13
+            px = shots[li - 1][1]
+            cx = tx + (px - tx) * whip * 0.6
+        # shake
+        for s0 in shakes:
+            dt = tt - s0
+            if 0 <= dt < 0.3:
+                amp = 16 * (1 - dt / 0.3)
+                cx += amp * math.sin(dt * 90); cy += amp * math.cos(dt * 77)
+        # keep the visible window inside the set
+        zc = max(1.0, z)
+        cx = clamp(cx, W / 2 - (W / 2) * (1 - 1 / zc) - 60, W / 2 + (W / 2) * (1 - 1 / zc) + 60) if zc > 1.001 else W / 2
+        cam = (cx, cy, max(1.0, z))
+        dofv = dof if kind != "pullback" else dof * (1 - zp)
+        # background layers
+        frame = view((blurred if dofv >= 0.5 else layers)["back"][0], BACKF, cam)
+        # moods
+        moods = {c: cast[c].get("mood", "neutral") for c in cast}
+        for l2 in lines:
+            if l2["start"] - 0.02 <= tt:
+                moods[l2["who"]] = l2.get("mood", "neutral")
+                for c, mm in l2.get("react", {}).items():
+                    moods[c] = mm
+
+        def place(code):
+            slot = cast[code]["slot"]
+            factor = BACKF if slot == "judge" else 1.0
+            te = enter[code]
+            x, gy = slots[slot]
+            r = radius[slot]
+            pe = clamp((tt - te) / 0.33)
+            yoff = -1300 * (1 - pe) ** 2 if pe < 1 else 0
+            sx = sy = 1.0
+            land = tt - (te + 0.33)
+            if 0 <= land < 0.22:
+                q = math.sin(math.pi * land / 0.22)
+                sx, sy = 1 + 0.18 * q, 1 - 0.18 * q
+            openq = 0
+            if ln["who"] == code:
+                hp = (tt - ln["start"]) / 0.3
+                if 0 <= hp < 1:
+                    yoff += -50 * math.sin(math.pi * hp)
+                    sy *= 1 + 0.06 * math.sin(math.pi * hp); sx *= 1 - 0.05 * math.sin(math.pi * hp)
+                fidx = int((tt - ln["start"]) * FPS)
+                if 0 <= fidx < len(ln["mouth"]):
+                    m_ = ln["mouth"][fidx]
+                    openq = int(round(m_ * 4))
+                    sy *= 1 + 0.02 * m_; sx *= 1 - 0.015 * m_
+            sy *= 1 + 0.012 * math.sin(tt * 2.6 + (hash(code) % 7))
+            if ln["who"] != code:
+                look = clamp((slots[cast[ln["who"]]["slot"]][0] - x) / 300, -1, 1)
+            else:
+                others = [slots[cast[c]["slot"]][0] for c in cast if c != code and cast[c]["slot"] != "judge" and tt >= enter[c]]
+                look = clamp(((others[0] if others else W / 2) - x) / 300, -1, 1) if slot != "judge" else 0
+            look = round(look * 2) / 2
+            bl = any(0 <= tt - b < 0.12 for b in blinks[code])
+            flag = cast[code].get("flag", code)
+            spr = ball_sprite(flag, r, moods.get(code, "neutral"), look, bl, openq, wig=(slot == "judge"))
+            px, py, zl = to_screen(x, gy, cam, factor)
+            ws, hs = max(2, int(spr.width * sx * zl)), max(2, int(spr.height * sy * zl))
+            return dict(code=code, slot=slot, spr=spr, ws=ws, hs=hs, px=px, py=py + yoff * zl, zl=zl, x=x, r=r, factor=factor, yoff=yoff)
+
+        visible = [c for c in cast if tt >= enter[c]]
+        judges = [c for c in visible if cast[c]["slot"] == "judge"]
+        debaters = [c for c in visible if cast[c]["slot"] != "judge"]
+        # judge behind the bench
+        for c in judges:
+            p = place(c)
+            spr = p["spr"].resize((p["ws"], p["hs"]), Image.BILINEAR)
+            frame.alpha_composite(spr, (int(p["px"] - p["ws"] / 2), int(p["py"] - p["hs"] / 2)))
+            ang = 0
+            if ln["who"] == c:
+                g = tt - ln["start"] + 0.05
+                ang = 70 * max(0.0, math.sin(math.pi * clamp(g / 0.17))) + 55 * max(0.0, math.sin(math.pi * clamp((g - 0.18) / 0.15)))
+            gx, gy2, zl = to_screen(slots["judge"][0] + 170, slots["judge"][1] + 40 + p["yoff"], cam, BACKF)
+            draw_gavel(frame, gx, gy2, zl, 20 + ang)
+            p["anchor"] = (p["px"], p["py"] - p["hs"] * 0.42)
+            judge_anchor = p["anchor"]
+        anchors = {}
+        tags = []
+        for c in judges:
+            anchors[c] = judge_anchor
+        for c in debaters:
+            p = place(c)
+            # contact shadow
+            sx_, sy_, zl = to_screen(p["x"], slots[p["slot"]][1], cam)
+            shw = int(p["r"] * 2.1 * zl); shh = max(2, int(p["r"] * 0.35 * zl))
+            sh = Image.new("RGBA", (shw, shh), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).ellipse((0, 0, shw, shh), fill=(0, 0, 0, int(90 * (1 - min(1, -p["yoff"] / 700)))))
+            frame.alpha_composite(sh, (int(sx_ - shw / 2), int(sy_ - shh / 2 - 10 * zl)))
+            spr = p["spr"].resize((p["ws"], p["hs"]), Image.BILINEAR)
+            if ots_code == c:
+                spr = spr.filter(ImageFilter.GaussianBlur(6))
+            frame.alpha_composite(spr, (int(p["px"] - p["ws"] / 2), int(p["py"] - p["hs"] + p["spr"].height * 0.17 * p["zl"])))
+            top_y = p["py"] - p["hs"] + p["spr"].height * 0.17 * p["zl"] + p["hs"] * 0.12
+            anchors[c] = (p["px"], top_y)
+            if ots_code != c and 60 < p["px"] < W - 60:
+                tags.append((cast[c]["name"], p["px"], sy_ + 22 * zl, min(1.25, zl * 0.9)))
+        # props: next to the speaker's face, toward the middle of the screen, always on screen
+        if ln.get("prop") and tt < ln["until"] and ln["who"] in anchors:
+            pp = clamp((tt - ln["start"]) / 0.25)
+            s_ = back_out(pp) if pp < 1 else 1.0
+            ax, ay = anchors[ln["who"]]
+            spk_x = ax
+            side = 1 if spk_x < W / 2 else -1
+            zz = max(1.0, cam[2])
+            px_ = clamp(spk_x + side * 300 * min(1.6, zz), 190, W - 190)
+            py_ = clamp(ay + 120 * min(1.6, zz), 600, H - 560)
+            draw_prop(frame, ln["prop"], px_, py_, s_ * min(1.7, 1.1 * zz))
+        view_strip(layers["fg"][0], layers["fg"][1], layers["fg"][2], cam, frame)
+        for name, tx_, ty_, ts in tags:  # name tags sit in front of the railing and always on screen
+            ph = 66 * ts
+            draw_nametag(frame, name, clamp(tx_, 130 * ts, W - 130 * ts), min(ty_, H - 150 - ph), ts)
+        if tilt:
+            frame = frame.rotate(tilt * ease_out(clamp((tt - ln["start"]) / 0.6)), resample=Image.BILINEAR, expand=False, fillcolor=(0, 0, 0, 255), center=(W / 2, H / 2))
+            frame = frame.resize((W, H), Image.BILINEAR, box=(W * 0.03, H * 0.03, W * 0.97, H * 0.97))
+        if whip > 0:
+            frame = frame.filter(ImageFilter.BoxBlur(int(2 + 14 * whip)))
+        # UI
+        draw_header(frame, ep["title"], tt, ep["badge"])
+        if ln["who"] in anchors:
+            ax, ay = anchors[ln["who"]]
+            if tilt:
+                ax, ay = (ax - W * 0.03) / 0.94, (ay - H * 0.03) / 0.94
+            dur = max(0.3, ln["end"] - ln["start"])
+            nwords = len(ln["text"].split())
+            shown = int(clamp((tt - ln["start"]) / (dur * 0.85)) * nwords + 0.999)
+            if li == 0:
+                shown = max(shown, 2)
+            pop = 1.0 if li == 0 else clamp((tt - ln["start"] + 0.02) / 0.12)
+            side = -1 if ax > W / 2 + 40 else (1 if ax < W / 2 - 40 else 0)
+            hdr_bottom = 196 + 128 + 70 - (196 + 128 + 70 - 300) * ease_io(clamp((tt - 2.0) / 0.4))
+            draw_bubble(frame, ln["text"], max(1, shown), ax, ay, side, pop=pop, min_y=hdr_bottom)
+        d = ImageDraw.Draw(frame)
+        d.text((W / 2, H - 52), "@funnyreels · ai voices", font=font(F_BODY, 28), fill=(255, 255, 255, 210), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0))
+        ff.stdin.write(frame.convert("RGB").tobytes())
+        if fi % FPS == 0:
+            log.append((round(tt, 1), li, kind))
+    ff.stdin.close()
+    ff.wait()
+    json.dump({"total": total, "shots": [s[0] for s in shots], "lines": [{k: v for k, v in l.items() if k in ("who", "text", "start", "end")} for l in lines]},
+              open(os.path.join(work, "timing.json"), "w"), indent=1)
+    return total, shots
+
+
+if __name__ == "__main__":
+    ep = json.load(open(sys.argv[1]))
+    audio = sys.argv[3] if len(sys.argv) > 3 else None
+    tot, shots = render(ep, sys.argv[2], audio_dir=audio, work=os.path.splitext(sys.argv[2])[0] + "_work")
+    print("rendered", sys.argv[2], round(tot, 2), "s", [s[0] for s in shots])

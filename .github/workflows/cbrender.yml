@@ -1,0 +1,34 @@
+name: cbrender
+# Country Court: render episodes on GitHub (free CPU). Voices come from the media branch (cbvoice job).
+on:
+  workflow_dispatch:
+    inputs:
+      eps: { description: "episodes to render", required: false, default: "coffee chess paper" }
+permissions: { contents: write }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libcairo2 fonts-dejavu-core >/dev/null
+          pip install -q cairosvg pillow numpy soundfile
+          mkdir -p tools/cb/fonts
+          curl -sfL -o tools/cb/fonts/Anton-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf
+          curl -sfL -o tools/cb/fonts/Poppins-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf
+          npm pack -q flag-icons@7.6.0 && tar xzf flag-icons-7.6.0.tgz
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media
+      - run: |
+          mkdir -p out
+          for e in ${{ inputs.eps }}; do
+            CB_FLAGS=package/flags/4x3 python3 tools/cb/engine2.py eps/$e.json out/cc_$e.mp4 /tmp/mw/cbaudio/$e
+            ffmpeg -v error -y -i out/cc_$e.mp4 -vf "fps=1,scale=270:-1,tile=8x4:padding=4" -frames:v 1 out/cc_$e.jpg
+            ffmpeg -i out/cc_$e.mp4 -af silencedetect=n=-45dB:d=0.6,ebur128 -f null - 2>&1 | grep -E "silence_start|^\s+I:" || true
+          done
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          cd /tmp/mw && git checkout -q -B media && mkdir -p cc && cp $GITHUB_WORKSPACE/out/* cc/
+          git add cc && git commit -qm "country court renders" && git push -q origin media

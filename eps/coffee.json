@@ -1,57 +1,117 @@
 {
  "title": "WHO INVENTED\nCOFFEE?",
- "badge": "COUNTRY COURT \u00b7 CASE 1",
+ "badge": "COUNTRY COURT · CASE 1",
+ "theme": {
+  "seed": 4
+ },
  "cast": {
   "ye": {
-   "phonon": "Easton"
+   "voice": "am_puck",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Easton",
+   "name": "YEMEN"
   },
   "et": {
-   "phonon": "Zoey"
+   "voice": "am_michael",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Zoey",
+   "name": "ETHIOPIA"
   },
   "un": {
-   "phonon": "Sir Bramwell"
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
   }
  },
  "lines": [
   {
    "who": "ye",
-   "text": "Coffee is mine!"
+   "text": "Coffee is MINE.",
+   "say": "Coffee is mine!",
+   "mood": "angry",
+   "prop": "cup"
   },
   {
    "who": "et",
-   "text": "Excuse me? It grows in my mountains!"
+   "text": "Excuse me? It grows in MY mountains!",
+   "mood": "angry",
+   "react": {
+    "ye": "shock"
+   }
   },
   {
    "who": "un",
-   "text": "Order! Proof. Now."
+   "text": "ORDER! Proof. Now.",
+   "say": "Order! Proof. Now.",
+   "mood": "angry",
+   "react": {
+    "ye": "neutral",
+    "et": "neutral"
+   }
   },
   {
    "who": "et",
-   "text": "The coffee plant grows wild in Ethiopia."
+   "text": "The coffee plant grows wild in Ethiopia.",
+   "mood": "smug",
+   "prop": "plant"
   },
   {
    "who": "ye",
-   "text": "A plant is not a drink."
+   "text": "A plant is not a drink.",
+   "mood": "smug",
+   "react": {
+    "et": "angry"
+   }
   },
   {
    "who": "un",
-   "text": "So who drank it first?"
+   "text": "So who drank it first?",
+   "mood": "neutral"
   },
   {
    "who": "ye",
-   "text": "Oldest proof? Yemen. The fourteen hundreds."
+   "text": "Oldest proof? Yemen. The 1400s.",
+   "say": "Oldest proof? Yemen. The fourteen hundreds.",
+   "mood": "happy",
+   "react": {
+    "et": "shock"
+   }
   },
   {
    "who": "et",
-   "text": "But why were you drinking it?"
+   "text": "But WHY were you drinking it?",
+   "say": "But why were you drinking it?",
+   "mood": "angry"
   },
   {
    "who": "ye",
-   "text": "To stay awake... and pray all night."
+   "text": "To stay awake... and pray all night.",
+   "mood": "smug",
+   "prop": "moon",
+   "react": {
+    "et": "shock",
+    "un": "shock"
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.2
+    }
+   ]
   },
   {
    "who": "un",
-   "text": "Ethiopia grew it. Yemen woke up the world."
+   "text": "Ethiopia grew it. Yemen woke up the world.",
+   "mood": "happy",
+   "react": {
+    "ye": "happy",
+    "et": "happy"
+   }
   }
  ]
 }

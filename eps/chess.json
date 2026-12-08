@@ -1,51 +1,122 @@
 {
+ "title": "WHO INVENTED\nCHESS?",
+ "badge": "COUNTRY COURT · CASE 2",
+ "theme": {
+  "seed": 9,
+  "sky": [
+   [
+    120,
+    110,
+    200
+   ],
+   [
+    240,
+    190,
+    170
+   ]
+  ]
+ },
  "cast": {
   "in": {
-   "phonon": "Trevor"
+   "voice": "hm_omega",
+   "slot": "left",
+   "speed": 1.08,
+   "phonon": "Trevor",
+   "name": "INDIA"
   },
   "ir": {
-   "phonon": "Preston"
+   "voice": "bm_lewis",
+   "slot": "right",
+   "speed": 1.1,
+   "phonon": "Preston",
+   "name": "PERSIA (IRAN)"
   },
   "un": {
-   "phonon": "Sir Bramwell"
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
   }
  },
  "lines": [
   {
    "who": "in",
-   "text": "Chess? I invented it."
+   "text": "Chess? I invented it.",
+   "mood": "smug",
+   "prop": "king"
   },
   {
    "who": "ir",
-   "text": "Then why do you say my words when you win?"
+   "text": "Then why do you say MY words when you win?",
+   "say": "Then why do you say my words when you win?",
+   "mood": "smug",
+   "react": {
+    "in": "shock"
+   }
   },
   {
    "who": "in",
-   "text": "What words?"
+   "text": "...what words?",
+   "say": "What words?",
+   "mood": "shock"
   },
   {
    "who": "un",
-   "text": "Order! India. Proof."
+   "text": "ORDER! India. Proof.",
+   "say": "Order! India. Proof.",
+   "mood": "angry",
+   "react": {
+    "in": "neutral",
+    "ir": "neutral"
+   }
   },
   {
    "who": "in",
-   "text": "Chaturanga. India. Fifteen hundred years ago."
+   "text": "Chaturanga. India, 1,500 years ago.",
+   "say": "Chaturanga. India. Fifteen hundred years ago.",
+   "mood": "happy",
+   "prop": "elephant"
   },
   {
    "who": "ir",
-   "text": "Then it came to Persia. And we named the ending."
+   "text": "Then it came to Persia. And we named the ending.",
+   "mood": "smug",
+   "react": {
+    "in": "angry"
+   }
   },
   {
    "who": "un",
-   "text": "Named it what?"
+   "text": "Named it WHAT?",
+   "say": "Named it what?",
+   "mood": "neutral"
   },
   {
    "who": "ir",
-   "text": "When the king is trapped, we say... shah mat."
+   "text": "When the king is trapped, we say... shah mat.",
+   "say": "When the king is trapped, we say... shah mat.",
+   "mood": "smug",
+   "prop": "king",
+   "react": {
+    "in": "shock"
+   }
   },
   {
    "who": "in",
-   "text": "Shah mat... checkmate?!",
+   "text": "Shah mat... CHECKMATE?!",
+   "say": "Shah mat... checkmate?!",
+   "mood": "shock",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9
+    }
+   ],
+   "react": {
+    "un": "shock"
+   },
    "say_options": [
     "Shah mat... checkmate?!",
     "Shaah maat... checkmate?!",
@@ -55,7 +126,12 @@
   },
   {
    "who": "un",
-   "text": "India made the game. Persia gave it its last word."
+   "text": "India made the game. Persia gave it its last word.",
+   "mood": "happy",
+   "react": {
+    "in": "happy",
+    "ir": "happy"
+   }
   }
  ]
 }
