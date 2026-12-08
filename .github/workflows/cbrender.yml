@@ -37,4 +37,4 @@ jobs:
       - run: |
           git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
           cd /tmp/mw && git checkout -q -B media && mkdir -p cc && cp $GITHUB_WORKSPACE/out/*.mp4 $GITHUB_WORKSPACE/out/*.jpg cc/
-          git add cc && git commit -qm "country court renders" && git push -q origin media
+          git add cc && git commit -qm "country court renders" && for i in 1 2 3 4 5; do git pull -q --rebase origin media && git push -q origin media && break; sleep 7; done

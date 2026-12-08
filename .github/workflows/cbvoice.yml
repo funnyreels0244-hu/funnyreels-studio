@@ -21,4 +21,4 @@ jobs:
           git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
           git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw && git checkout -q -B media
           mkdir -p cbaudio && cp -r /tmp/cbaudio/* cbaudio/
-          git add cbaudio && git commit -qm "cb audio" && git push -q origin media
+          git add cbaudio && git commit -qm "cb audio" && for i in 1 2 3 4 5; do git pull -q --rebase origin media && git push -q origin media && break; sleep 7; done
