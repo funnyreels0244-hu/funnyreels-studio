@@ -6,7 +6,10 @@ import numpy as np, soundfile as sf, ptts
 OUT = "/tmp/cbaudio"
 only = {}
 for item in filter(None, os.environ.get("ONLY", "").split(",")):
-    e, i = item.split(":"); only.setdefault(e, set()).add(int(i))
+    if ":" in item:
+        e, i = item.split(":"); only.setdefault(e, set()).add(int(i))
+    else:
+        only[item] = None  # whole episode
 tts = ptts.TTS(lang="en")
 sr = tts.sample_rate
 for path in sorted(glob.glob("eps/*.json")):
@@ -17,7 +20,7 @@ for path in sorted(glob.glob("eps/*.json")):
     os.makedirs(f"{OUT}/{ep}", exist_ok=True)
     rep = []
     for i, ln in enumerate(d["lines"]):
-        if only and i not in only[ep]:
+        if only and only[ep] is not None and i not in only[ep]:
             continue
         c = d["cast"][ln["who"]]
         texts = ln.get("say_options") or [ln.get("say", ln["text"])]

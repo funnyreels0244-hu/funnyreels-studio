@@ -1,0 +1,119 @@
+{
+ "title": "WHO INVENTED\nTHE CROISSANT?",
+ "badge": "COUNTRY COURT · CASE 4",
+ "theme": {},
+ "cast": {
+  "fr": {
+   "slot": "left",
+   "phonon": "Hugh",
+   "name": "FRANCE",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "at": {
+   "slot": "right",
+   "phonon": "Russell",
+   "name": "AUSTRIA",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "un": {
+   "slot": "judge",
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "voice": "bm_george",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "fr",
+   "text": "The croissant? Pure French. Like me.",
+   "mood": "smug",
+   "prop": "croissant"
+  },
+  {
+   "who": "at",
+   "text": "Pure French? It's shaped like MY kipferl!",
+   "say": "Pure French? It's shaped like my kipferl!",
+   "mood": "angry",
+   "react": {
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Austria. What is a kipferl?",
+   "say": "Order! Austria. What is a kipferl?",
+   "mood": "angry",
+   "react": {
+    "fr": "neutral",
+    "at": "neutral"
+   }
+  },
+  {
+   "who": "at",
+   "text": "Crescent bread. Baked in Austria since the 1200s.",
+   "say": "Crescent bread. Baked in Austria since the twelve hundreds.",
+   "mood": "happy",
+   "prop": "croissant"
+  },
+  {
+   "who": "fr",
+   "text": "Then how did it end up in Paris?",
+   "mood": "smug",
+   "react": {
+    "at": "smug"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Yes. HOW?",
+   "say": "Yes. How?",
+   "mood": "neutral"
+  },
+  {
+   "who": "at",
+   "text": "In the 1830s, an Austrian army officer opened a bakery in Paris.",
+   "say": "In the eighteen thirties, an Austrian army officer opened a bakery in Paris.",
+   "mood": "smug",
+   "react": {
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "An ARMY OFFICER... baked my croissant?!",
+   "say": "An army officer... baked my croissant?!",
+   "mood": "shock",
+   "react": {
+    "un": "shock"
+   }
+  },
+  {
+   "who": "at",
+   "text": "And all of Paris copied him.",
+   "mood": "happy",
+   "react": {
+    "fr": "sad"
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.6
+    }
+   ],
+   "payoff": true
+  },
+  {
+   "who": "un",
+   "text": "Austria made the shape. France made it flaky.",
+   "mood": "happy",
+   "react": {
+    "fr": "happy",
+    "at": "happy"
+   }
+  }
+ ]
+}

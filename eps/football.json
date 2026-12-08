@@ -1,0 +1,120 @@
+{
+ "title": "WHO INVENTED\nFOOTBALL?",
+ "badge": "COUNTRY COURT · CASE 5",
+ "theme": {},
+ "cast": {
+  "gb-eng": {
+   "slot": "left",
+   "phonon": "Toby",
+   "name": "ENGLAND",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "cn": {
+   "slot": "right",
+   "phonon": "Alfie",
+   "name": "CHINA",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "un": {
+   "slot": "judge",
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "voice": "bm_george",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "gb-eng",
+   "text": "Football? Invented in England. Obviously.",
+   "mood": "smug",
+   "prop": "ball"
+  },
+  {
+   "who": "cn",
+   "text": "Two thousand years too late.",
+   "mood": "smug",
+   "react": {
+    "gb-eng": "shock"
+   }
+  },
+  {
+   "who": "gb-eng",
+   "text": "...EXCUSE ME?",
+   "say": "Excuse me?",
+   "mood": "angry",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! China. Proof.",
+   "say": "Order! China. Proof.",
+   "mood": "angry",
+   "react": {
+    "gb-eng": "neutral",
+    "cn": "neutral"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Cuju. It means kick ball. China, over 2,000 years ago.",
+   "say": "Cuju. It means kick ball. China, over two thousand years ago.",
+   "mood": "happy",
+   "prop": "ball"
+  },
+  {
+   "who": "gb-eng",
+   "text": "That's not football. Football has RULES.",
+   "say": "That's not football. Football has rules.",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "Fair point. Who wrote the rules?",
+   "mood": "neutral"
+  },
+  {
+   "who": "gb-eng",
+   "text": "London. 1863. The Football Association.",
+   "say": "London. Eighteen sixty three. The Football Association.",
+   "mood": "happy",
+   "react": {
+    "cn": "neutral"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "And who says cuju came first? FIFA.",
+   "say": "And who says cuju came first? FIFA.",
+   "mood": "smug",
+   "react": {
+    "gb-eng": "shock",
+    "un": "shock"
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.3
+    }
+   ],
+   "payoff": true
+  },
+  {
+   "who": "un",
+   "text": "China kicked first. England wrote the rules.",
+   "mood": "happy",
+   "react": {
+    "gb-eng": "happy",
+    "cn": "happy"
+   }
+  }
+ ]
+}

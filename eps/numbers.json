@@ -1,0 +1,113 @@
+{
+ "title": "WHO INVENTED\nOUR NUMBERS?",
+ "badge": "COUNTRY COURT · CASE 6",
+ "theme": {},
+ "cast": {
+  "iq": {
+   "slot": "left",
+   "phonon": "Miles",
+   "name": "IRAQ (BAGHDAD)",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "in": {
+   "slot": "right",
+   "phonon": "Trevor",
+   "name": "INDIA",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "un": {
+   "slot": "judge",
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "voice": "bm_george",
+   "speed": 1.08
+  }
+ },
+ "lines": [
+  {
+   "who": "iq",
+   "text": "1, 2, 3... ARABIC numerals. Mine.",
+   "say": "One, two, three... Arabic numerals. Mine.",
+   "mood": "smug",
+   "prop": "digits"
+  },
+  {
+   "who": "in",
+   "text": "Read the title of your own book.",
+   "mood": "smug",
+   "react": {
+    "iq": "shock"
+   }
+  },
+  {
+   "who": "iq",
+   "text": "...what book?",
+   "say": "What book?",
+   "mood": "shock"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! India. Explain.",
+   "say": "Order! India. Explain.",
+   "mood": "angry",
+   "react": {
+    "iq": "neutral",
+    "in": "neutral"
+   }
+  },
+  {
+   "who": "in",
+   "text": "Our ten digits, zero included, started in India.",
+   "mood": "happy",
+   "prop": "digits"
+  },
+  {
+   "who": "iq",
+   "text": "But Baghdad taught them to the world!",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "True. So... what book?",
+   "mood": "neutral"
+  },
+  {
+   "who": "in",
+   "text": "Around 825, a scholar in Baghdad, al-Khwarizmi, wrote the famous one.",
+   "say": "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one.",
+   "mood": "smug",
+   "react": {
+    "iq": "sad"
+   }
+  },
+  {
+   "who": "iq",
+   "text": "Its title... On the Calculation with HINDU Numerals.",
+   "say": "Its title... On the Calculation with Hindu Numerals.",
+   "mood": "sad",
+   "react": {
+    "in": "happy",
+    "un": "shock"
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5
+    }
+   ],
+   "payoff": true
+  },
+  {
+   "who": "un",
+   "text": "Case closed. India invented them. Baghdad delivered them.",
+   "mood": "happy",
+   "react": {
+    "iq": "happy",
+    "in": "happy"
+   }
+  }
+ ]
+}
