@@ -1,0 +1,123 @@
+{
+ "chess": [
+  {
+   "i": 8,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Shah mat checkmate",
+   "options": [
+    "Shah mat... checkmate?!",
+    "Shaah maat... checkmate?!",
+    "Shah. Mat. Checkmate?!"
+   ],
+   "wer": 0.667,
+   "heard": "Sean Matt. Checkmate.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     0.667,
+     "Sean Matt. Checkmate."
+    ],
+    [
+     0.667,
+     "Shawmat. Checkmate?"
+    ],
+    [
+     0.667,
+     "Shammot. Checkmate?"
+    ],
+    [
+     0.667,
+     "Shamut. Checkmate?"
+    ],
+    [
+     0.667,
+     "Scha. Matt Checkmate?"
+    ],
+    [
+     1.0,
+     "Shamad. Check me?"
+    ],
+    [
+     1.0,
+     "Shaw. Matt Jackmate."
+    ],
+    [
+     1.0,
+     "Shaw magic."
+    ],
+    [
+     1.333,
+     "Sean Matt. Check me?"
+    ]
+   ]
+  }
+ ],
+ "paper": [
+  {
+   "i": 8,
+   "who": "eg",
+   "voice": "Zoey",
+   "text": "Papyrus",
+   "options": [
+    "Papyrus!",
+    "Pa-pie-rus!",
+    "Puh-PIE-russ!",
+    "Papyrus..."
+   ],
+   "wer": 0.0,
+   "heard": "Papyrus.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Papyrus."
+    ],
+    [
+     0.0,
+     "Papyrus"
+    ],
+    [
+     0.0,
+     "Papyrus"
+    ],
+    [
+     0.0,
+     "Papyrus."
+    ],
+    [
+     0.0,
+     "Papyrus."
+    ],
+    [
+     1.0,
+     "Papiers"
+    ],
+    [
+     1.0,
+     "Papiers"
+    ],
+    [
+     1.0,
+     "Papiers."
+    ],
+    [
+     2.0,
+     "Pap Hyrus."
+    ],
+    [
+     2.0,
+     "PewPie Russ."
+    ],
+    [
+     3.0,
+     "Poop hear us."
+    ],
+    [
+     3.0,
+     "Poop-Hi-Rus"
+    ]
+   ]
+  }
+ ]
+}
