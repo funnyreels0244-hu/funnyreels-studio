@@ -1,0 +1,131 @@
+{
+ "title": "WHO INVENTED\nNOODLES?",
+ "badge": "COUNTRY COURT · CASE 8",
+ "theme": {
+  "seed": 8,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "it": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Teddy",
+   "name": "ITALY"
+  },
+  "cn": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Alfie",
+   "name": "CHINA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "it",
+   "text": "Pasta? ITALIAN. End of story.",
+   "mood": "smug",
+   "say": "Pasta? Italian. End of story.",
+   "prop": "pasta"
+  },
+  {
+   "who": "cn",
+   "text": "They dug up a bowl of OUR noodles. 4,000 years old.",
+   "mood": "smug",
+   "say": "They dug up a bowl of our noodles. Four thousand years old.",
+   "prop": "noodles",
+   "react": {
+    "it": "shock"
+   }
+  },
+  {
+   "who": "it",
+   "text": "IMPOSSIBLE!",
+   "mood": "angry",
+   "say": "Impossible!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! China. Go on.",
+   "mood": "angry",
+   "say": "Order! China. Go on.",
+   "react": {
+    "it": "neutral",
+    "cn": "neutral"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Admit it. Marco Polo brought noodles to Italy.",
+   "mood": "smug",
+   "react": {
+    "it": "angry"
+   }
+  },
+  {
+   "who": "it",
+   "text": "Lies! Sicily had pasta before he was even born!",
+   "mood": "angry",
+   "prop": "pasta"
+  },
+  {
+   "who": "un",
+   "text": "Italy is right. The Marco Polo story is a myth.",
+   "mood": "neutral",
+   "react": {
+    "cn": "shock",
+    "it": "smug"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "But the first noodles... still mine?",
+   "mood": "sad"
+  },
+  {
+   "who": "un",
+   "text": "First noodles? China. Best pasta? Italy. Marco Polo? Innocent.",
+   "mood": "happy",
+   "react": {
+    "it": "happy",
+    "cn": "happy"
+   }
+  }
+ ]
+}

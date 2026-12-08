@@ -421,6 +421,40 @@ def draw_prop(img, name, cx, cy, s):
     elif name == "digits":
         d.rounded_rectangle((cx - k * 0.6, cy - k * 0.32, cx + k * 0.6, cy + k * 0.32), radius=k * 0.08, fill=(30, 60, 40), outline=(140, 95, 50), width=max(3, int(k * 0.06)))
         d.text((cx, cy + k * 0.02), "1 2 3", font=font(F_HEAD, k * 0.42), fill=(245, 245, 235), anchor="mm")
+    elif name == "type":  # movable type: a tray of little metal letter blocks
+        d.rounded_rectangle((cx - k * 0.6, cy - k * 0.42, cx + k * 0.6, cy + k * 0.42), radius=k * 0.06, fill=(150, 100, 55), outline=INK, width=lw)
+        fs = font(F_HEAD, k * 0.2)
+        for r_ in range(3):
+            for c_ in range(4):
+                bx, by = cx - k * 0.45 + c_ * k * 0.3, cy - k * 0.27 + r_ * k * 0.27
+                d.rounded_rectangle((bx - k * 0.12, by - k * 0.11, bx + k * 0.12, by + k * 0.11), radius=k * 0.03, fill=(180, 184, 192), outline=INK, width=max(1, lw // 2))
+                d.text((bx, by + k * 0.01), "ABCDEFGHIJKL"[r_ * 4 + c_], font=fs, fill=(40, 40, 48), anchor="mm")
+    elif name == "press":  # a wooden screw press
+        w_ = max(3, int(k * 0.08))
+        d.rectangle((cx - k * 0.5, cy - k * 0.5, cx - k * 0.38, cy + k * 0.5), fill=(140, 90, 45), outline=INK, width=lw)
+        d.rectangle((cx + k * 0.38, cy - k * 0.5, cx + k * 0.5, cy + k * 0.5), fill=(140, 90, 45), outline=INK, width=lw)
+        d.rectangle((cx - k * 0.5, cy - k * 0.55, cx + k * 0.5, cy - k * 0.42), fill=(120, 75, 35), outline=INK, width=lw)
+        d.line((cx, cy - k * 0.42, cx, cy - k * 0.05), fill=(90, 90, 100), width=w_)
+        d.line((cx - k * 0.28, cy - k * 0.25, cx + k * 0.28, cy - k * 0.25), fill=(120, 75, 35), width=w_)
+        d.rectangle((cx - k * 0.3, cy - k * 0.07, cx + k * 0.3, cy + k * 0.03), fill=(120, 75, 35), outline=INK, width=lw)
+        d.rectangle((cx - k * 0.32, cy + k * 0.2, cx + k * 0.32, cy + k * 0.3), fill=(255, 255, 250), outline=INK, width=max(1, lw // 2))
+        d.rectangle((cx - k * 0.5, cy + k * 0.3, cx + k * 0.5, cy + k * 0.42), fill=(120, 75, 35), outline=INK, width=lw)
+    elif name == "noodles":
+        for i in range(6):
+            x = cx - k * 0.3 + i * k * 0.12
+            d.arc((x - k * 0.1, cy - k * 0.55, x + k * 0.1, cy + k * 0.05), 180, 360, fill=(240, 205, 110), width=max(3, int(k * 0.05)))
+            d.line((x - k * 0.1, cy - k * 0.25, x - k * 0.1, cy + k * 0.02), fill=(240, 205, 110), width=max(3, int(k * 0.05)))
+        d.line((cx + k * 0.15, cy - k * 0.75, cx + k * 0.05, cy - k * 0.05), fill=(150, 100, 50), width=max(3, int(k * 0.05)))
+        d.line((cx + k * 0.3, cy - k * 0.72, cx + k * 0.12, cy - k * 0.05), fill=(150, 100, 50), width=max(3, int(k * 0.05)))
+        d.chord((cx - k * 0.55, cy - k * 0.45, cx + k * 0.55, cy + k * 0.55), 0, 180, fill=(200, 60, 50), outline=INK, width=lw)
+        d.line((cx - k * 0.55, cy + k * 0.05, cx + k * 0.55, cy + k * 0.05), fill=INK, width=lw)
+        d.line((cx - k * 0.3, cy + k * 0.28, cx + k * 0.3, cy + k * 0.28), fill=(245, 215, 120), width=max(2, int(k * 0.03)))
+    elif name == "pasta":  # a plate of spaghetti with tomato sauce
+        d.ellipse((cx - k * 0.6, cy - k * 0.3, cx + k * 0.6, cy + k * 0.4), fill=(250, 250, 250), outline=INK, width=lw)
+        for i in range(7):
+            d.arc((cx - k * 0.38 + i * k * 0.04, cy - k * 0.2 + (i % 3) * k * 0.04, cx + k * 0.38 - i * k * 0.03, cy + k * 0.25), 160 + i * 20, 160 + i * 20 + 220, fill=(240, 205, 110), width=max(3, int(k * 0.045)))
+        d.ellipse((cx - k * 0.16, cy - k * 0.12, cx + k * 0.16, cy + k * 0.1), fill=(200, 45, 35), outline=INK, width=max(1, lw // 2))
+        d.ellipse((cx - k * 0.05, cy - k * 0.1, cx + k * 0.05, cy - k * 0.02), fill=(70, 150, 60))
     elif name in ("king", "knight", "elephant"):
         ch = {"king": "♚", "knight": "♞", "elephant": "♝"}[name]
         d.ellipse((cx - k * 0.55, cy - k * 0.55, cx + k * 0.55, cy + k * 0.55), fill=(255, 255, 255, 235), outline=INK, width=lw)

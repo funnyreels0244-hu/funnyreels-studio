@@ -1,0 +1,148 @@
+{
+ "title": "WHO INVENTED\nPRINTING?",
+ "badge": "COUNTRY COURT · CASE 7",
+ "theme": {
+  "seed": 7,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "de": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Edwin",
+   "name": "GERMANY"
+  },
+  "kr": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Harper",
+   "name": "SOUTH KOREA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "de",
+   "text": "Printing? GERMANY. Gutenberg. 1450.",
+   "mood": "smug",
+   "say": "Printing? Germany. Gutenberg. Fourteen fifty.",
+   "prop": "press"
+  },
+  {
+   "who": "kr",
+   "text": "Cute. We printed a whole book with metal letters in 1377.",
+   "mood": "smug",
+   "say": "Cute. We printed a whole book with metal letters in thirteen seventy seven.",
+   "prop": "type",
+   "react": {
+    "de": "shock"
+   }
+  },
+  {
+   "who": "de",
+   "text": "WHAT?!",
+   "mood": "angry",
+   "say": "What?!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Korea. Proof.",
+   "mood": "angry",
+   "say": "Order! Korea. Proof.",
+   "react": {
+    "de": "neutral",
+    "kr": "neutral"
+   }
+  },
+  {
+   "who": "kr",
+   "text": "It's called Jikji. It's still sitting in a library in Paris.",
+   "mood": "happy",
+   "say_options": [
+    "It's called Jikji. It's still sitting in a library in Paris.",
+    "It's called Jick-jee. It's still sitting in a library in Paris.",
+    "It's called Jik jee. It's still sitting in a library in Paris."
+   ],
+   "check": "It's called Jikji. It's still sitting in a library in Paris.",
+   "prop": "paper",
+   "react": {
+    "de": "sad"
+   }
+  },
+  {
+   "who": "de",
+   "text": "Okay... but MY press printed fast. Thousands of pages.",
+   "mood": "neutral",
+   "say": "Okay... but my press printed fast. Thousands of pages.",
+   "prop": "press"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who made movable letters FIRST?",
+   "mood": "smug",
+   "say": "Not so fast. Who made movable letters first?",
+   "react": {
+    "de": "shock",
+    "kr": "shock"
+   }
+  },
+  {
+   "who": "kr",
+   "text": "...China?",
+   "mood": "sad",
+   "say": "China?"
+  },
+  {
+   "who": "un",
+   "text": "China. Clay letters, around the year 1040.",
+   "mood": "neutral",
+   "say": "China. Clay letters, around the year ten forty.",
+   "prop": "type"
+  },
+  {
+   "who": "un",
+   "text": "China made the letters. Korea made them metal. Germany made it go viral.",
+   "mood": "happy",
+   "react": {
+    "de": "happy",
+    "kr": "happy"
+   }
+  }
+ ]
+}
