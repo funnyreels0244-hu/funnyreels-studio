@@ -1,0 +1,65 @@
+{
+ "phonon": [
+  {
+   "i": 0,
+   "text": "Coffee is mine!",
+   "heard": "Coffee is mine.",
+   "wer": 0.0
+  },
+  {
+   "i": 1,
+   "text": "Excuse me? It grows in my mountains!",
+   "heard": "Excuse me? It grows in my mountains.",
+   "wer": 0.0
+  },
+  {
+   "i": 2,
+   "text": "Order! Proof. Now.",
+   "heard": "Order. Proof. Now.",
+   "wer": 0.0
+  },
+  {
+   "i": 3,
+   "text": "The coffee plant grows wild in Ethiopia.",
+   "heard": "The coffee plant grows wild in Ethiopia.",
+   "wer": 0.0
+  },
+  {
+   "i": 4,
+   "text": "A plant is not a drink.",
+   "heard": "A plant is not a drink.",
+   "wer": 0.0
+  },
+  {
+   "i": 5,
+   "text": "So who drank it first?",
+   "heard": "So who drank it first?",
+   "wer": 0.0
+  },
+  {
+   "i": 6,
+   "text": "Oldest proof? Yemen. The fourteen hundreds.",
+   "heard": "Oldest proof? Yemen, the 1400s.",
+   "wer": 0.33
+  },
+  {
+   "i": 7,
+   "text": "But why were you drinking it?",
+   "heard": "but why were you drinking it?",
+   "wer": 0.0
+  },
+  {
+   "i": 8,
+   "text": "To stay awake... and pray all night.",
+   "heard": "to stay awake and pray all night.",
+   "wer": 0.0
+  },
+  {
+   "i": 9,
+   "text": "Ethiopia grew it. Yemen woke up the world.",
+   "heard": "Ethiopia grew it. Yemen woke up the world.",
+   "wer": 0.0
+  }
+ ],
+ "ming": []
+}
