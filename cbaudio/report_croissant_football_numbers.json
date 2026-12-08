@@ -4,24 +4,58 @@
    "i": 0,
    "who": "fr",
    "voice": "Hugh",
-   "text": "The croissant? Pure French. Like me.",
+   "text": "The croissant pure French like me",
    "options": [
-    "The croissant? Pure French. Like me."
+    "The croissant? Pure French. Like me.",
+    "The kwah-sahnt? Pure French. Like me.",
+    "The kruh-sahnt? Pure French. Like me."
    ],
    "wer": [
-    0.167,
-    0.107
+    0.0,
+    0.0
    ],
-   "heard": "The crosshunt? Pure French, like me.",
-   "take": "line00_o0_s4242.wav",
+   "heard": "The croissant. Pure French. Like me.",
+   "take": "line00_o2_s7.wav",
    "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o2_s7.wav",
+     "The croissant. Pure French. Like me."
+    ],
+    [
+     [
+      0.167,
+      0.036
+     ],
+     "line00_o2_s4242.wav",
+     "the croissants. Pure French. Like me."
+    ],
+    [
+     [
+      0.167,
+      0.036
+     ],
+     "line00_o2_s99.wav",
+     "The croissants. Pure French. Like me."
+    ],
     [
      [
       0.167,
       0.107
      ],
      "line00_o0_s4242.wav",
-     "The crosshunt? Pure French, like me."
+     "The crosshunt? Pure French. Like me."
+    ],
+    [
+     [
+      0.167,
+      0.107
+     ],
+     "line00_o0_s7.wav",
+     "The crosshunt? Pure French. Like me."
     ],
     [
      [
@@ -34,791 +68,119 @@
     [
      [
       0.333,
+      0.143
+     ],
+     "line00_o1_s7.wav",
+     "the corps sont, pure French, like me."
+    ],
+    [
+     [
+      0.5,
       0.107
      ],
-     "line00_o0_s7.wav",
-     "The Cross Hunt? Pure French. Like me."
-    ]
-   ]
-  },
-  {
-   "i": 1,
-   "who": "at",
-   "voice": "Russell",
-   "text": "Pure French? It's shaped like my kipferl!",
-   "options": [
-    "Pure French? It's shaped like my kipferl!"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Pure French, it's shaped like my Kipferl.",
-   "take": "line01_o0_s7.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line01_o0_s7.wav",
-     "Pure French, it's shaped like my Kipferl."
+     "line00_o1_s4242.wav",
+     "the co-or-sant. Pure French. Like me."
     ],
     [
      [
-      0.125,
-      0.094
+      0.5,
+      0.179
      ],
-     "line01_o0_s4242.wav",
-     "Pure French, it's shaped like my kipfrou."
-    ],
-    [
-     [
-      0.375,
-      0.125
-     ],
-     "line01_o0_s99.wav",
-     "Pure French, it's shaped like my kit for all."
-    ]
-   ]
-  },
-  {
-   "i": 2,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Order! Austria. What is a kipferl?",
-   "options": [
-    "Order! Austria. What is a kipferl?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Order! Austria! What is a Kipferl?",
-   "take": "line02_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s4242.wav",
-     "Order! Austria! What is a Kipferl?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s7.wav",
-     "Order. Austria. What is a Kipferl?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s99.wav",
-     "Order, Austria. What is a Kipferl?"
-    ]
-   ]
-  },
-  {
-   "i": 3,
-   "who": "at",
-   "voice": "Russell",
-   "text": "Crescent bread. Baked in Austria since the twelve hundreds.",
-   "options": [
-    "Crescent bread. Baked in Austria since the twelve hundreds."
-   ],
-   "wer": [
-    0.222,
-    0.265
-   ],
-   "heard": "Crescent bread, baked in Austria since the 1200s.",
-   "take": "line03_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.222,
-      0.265
-     ],
-     "line03_o0_s4242.wav",
-     "Crescent bread, baked in Austria since the 1200s."
-    ],
-    [
-     [
-      0.222,
-      0.265
-     ],
-     "line03_o0_s7.wav",
-     "Crescent bread, baked in Austria since the 1200s."
-    ],
-    [
-     [
-      0.222,
-      0.265
-     ],
-     "line03_o0_s99.wav",
-     "Crescent bread baked in Austria since the 1200s."
-    ]
-   ]
-  },
-  {
-   "i": 4,
-   "who": "fr",
-   "voice": "Hugh",
-   "text": "Then how did it end up in Paris?",
-   "options": [
-    "Then how did it end up in Paris?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Then how did it end up in Paris?",
-   "take": "line04_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s4242.wav",
-     "Then how did it end up in Paris?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s7.wav",
-     "Then how did it end up in Paris?"
-    ],
-    [
-     [
-      0.125,
-      0.083
-     ],
-     "line04_o0_s99.wav",
-     "Then how did he end up in Paris?"
-    ]
-   ]
-  },
-  {
-   "i": 5,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Yes. How?",
-   "options": [
-    "Yes. How?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Yes. How?",
-   "take": "line05_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s4242.wav",
-     "Yes. How?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s7.wav",
-     "Yes. How?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s99.wav",
-     "Yes. How?"
-    ]
-   ]
-  },
-  {
-   "i": 6,
-   "who": "at",
-   "voice": "Russell",
-   "text": "In the eighteen thirties, an Austrian army officer opened a bakery in Paris.",
-   "options": [
-    "In the eighteen thirties, an Austrian army officer opened a bakery in Paris."
-   ],
-   "wer": [
-    0.154,
-    0.242
-   ],
-   "heard": "In the 1830s, an Austrian army officer opened a bakery in Paris.",
-   "take": "line06_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.154,
-      0.242
-     ],
-     "line06_o0_s4242.wav",
-     "In the 1830s, an Austrian army officer opened a bakery in Paris."
-    ],
-    [
-     [
-      0.154,
-      0.242
-     ],
-     "line06_o0_s7.wav",
-     "In the 1830s, an Austrian army officer opened a bakery in Paris."
-    ],
-    [
-     [
-      0.154,
-      0.242
-     ],
-     "line06_o0_s99.wav",
-     "In the 1830s, an Austrian army officer opened a bakery in Paris."
-    ]
-   ]
-  },
-  {
-   "i": 7,
-   "who": "fr",
-   "voice": "Hugh",
-   "text": "An army officer... baked my croissant?!",
-   "options": [
-    "An army officer... baked my croissant?!"
-   ],
-   "wer": [
-    0.167,
-    0.034
-   ],
-   "heard": "An army officer bakes my croissant.",
-   "take": "line07_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.167,
-      0.034
-     ],
-     "line07_o0_s4242.wav",
-     "An army officer bakes my croissant."
-    ],
-    [
-     [
-      0.167,
-      0.034
-     ],
-     "line07_o0_s7.wav",
-     "An army officer bakes my croissant."
-    ],
-    [
-     [
-      0.333,
-      0.207
-     ],
-     "line07_o0_s99.wav",
-     "An army officer baits my crosshunt."
-    ]
-   ]
-  },
-  {
-   "i": 8,
-   "who": "at",
-   "voice": "Russell",
-   "text": "And all of Paris copied him.",
-   "options": [
-    "And all of Paris copied him."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "and all of Paris copied him.",
-   "take": "line08_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s4242.wav",
-     "and all of Paris copied him."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s7.wav",
-     "and all of Paris copied him."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s99.wav",
-     "and all of Paris copied him."
-    ]
-   ]
-  },
-  {
-   "i": 9,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Austria made the shape. France made it flaky.",
-   "options": [
-    "Austria made the shape. France made it flaky."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Austria made the shape. France made it flaky.",
-   "take": "line09_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s4242.wav",
-     "Austria made the shape. France made it flaky."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s7.wav",
-     "Austria made the shape. France made it flaky."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s99.wav",
-     "Austria made the shape. France made it flaky."
+     "line00_o1_s99.wav",
+     "The Coors aren't. Pure French. Like me."
     ]
    ]
   }
  ],
  "football": [
   {
-   "i": 0,
-   "who": "gb-eng",
-   "voice": "Toby",
-   "text": "Football? Invented in England. Obviously.",
-   "options": [
-    "Football? Invented in England. Obviously."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Football? Invented in England, obviously.",
-   "take": "line00_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line00_o0_s4242.wav",
-     "Football? Invented in England, obviously."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line00_o0_s7.wav",
-     "Football? Invented in England, obviously."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line00_o0_s99.wav",
-     "Football? Invented in England, obviously."
-    ]
-   ]
-  },
-  {
-   "i": 1,
-   "who": "cn",
-   "voice": "Alfie",
-   "text": "Two thousand years too late.",
-   "options": [
-    "Two thousand years too late."
-   ],
-   "wer": [
-    0.4,
-    0.478
-   ],
-   "heard": "2000 years too late.",
-   "take": "line01_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.4,
-      0.478
-     ],
-     "line01_o0_s4242.wav",
-     "2000 years too late."
-    ],
-    [
-     [
-      0.4,
-      0.478
-     ],
-     "line01_o0_s7.wav",
-     "2000 years too late."
-    ],
-    [
-     [
-      0.4,
-      0.478
-     ],
-     "line01_o0_s99.wav",
-     "2000 years too late."
-    ]
-   ]
-  },
-  {
-   "i": 2,
-   "who": "gb-eng",
-   "voice": "Toby",
-   "text": "Excuse me?",
-   "options": [
-    "Excuse me?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Excuse me?",
-   "take": "line02_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s4242.wav",
-     "Excuse me?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s7.wav",
-     "Excuse me."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s99.wav",
-     "Excuse me."
-    ]
-   ]
-  },
-  {
-   "i": 3,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Order! China. Proof.",
-   "options": [
-    "Order! China. Proof."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "order China proof",
-   "take": "line03_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line03_o0_s4242.wav",
-     "order China proof"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line03_o0_s7.wav",
-     "Order. China. Proof."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line03_o0_s99.wav",
-     "Order China Proof"
-    ]
-   ]
-  },
-  {
    "i": 4,
    "who": "cn",
    "voice": "Alfie",
-   "text": "Cuju. It means kick ball. China, over two thousand years ago.",
+   "text": "Kuju it means kick ball China over two thousand years ago",
    "options": [
-    "Cuju. It means kick ball. China, over two thousand years ago."
+    "Tsoo-joo. It means kick ball. China, over two thousand years ago.",
+    "Kuju. It means kick ball. China, over two thousand years ago.",
+    "Tsu-ju. It means kick ball. China, over two thousand years ago."
    ],
    "wer": [
     0.455,
-    0.298
+    0.255
    ],
-   "heard": "QGU. It means kickball. China over 2,000 years ago.",
-   "take": "line04_o0_s99.wav",
+   "heard": "Suju. It means kickball. China. Over 2,000 years ago.",
+   "take": "line04_o0_s7.wav",
    "all": [
     [
      [
       0.455,
-      0.298
-     ],
-     "line04_o0_s99.wav",
-     "QGU. It means kickball. China over 2,000 years ago."
-    ],
-    [
-     [
-      0.545,
-      0.319
-     ],
-     "line04_o0_s4242.wav",
-     "Q-Jew. It means kickball. China over 2,000 years ago."
-    ],
-    [
-     [
-      0.545,
-      0.319
+      0.255
      ],
      "line04_o0_s7.wav",
-     "Q-Jew. It means kickball. China over 2,000 years ago."
-    ]
-   ]
-  },
-  {
-   "i": 5,
-   "who": "gb-eng",
-   "voice": "Toby",
-   "text": "That's not football. Football has rules.",
-   "options": [
-    "That's not football. Football has rules."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "That's not football. Football has rules.",
-   "take": "line05_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s4242.wav",
-     "That's not football. Football has rules."
+     "Suju. It means kickball. China. Over 2,000 years ago."
     ],
     [
      [
-      0.0,
-      0.0
+      0.455,
+      0.255
      ],
-     "line05_o0_s7.wav",
-     "That's not football. Football has rules."
+     "line04_o0_s99.wav",
+     "Suju. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.0,
-      0.0
+      0.455,
+      0.255
      ],
-     "line05_o0_s99.wav",
-     "That's not football. Football has rules."
-    ]
-   ]
-  },
-  {
-   "i": 6,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Fair point. Who wrote the rules?",
-   "options": [
-    "Fair point. Who wrote the rules?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Fair point. Who wrote the rules?",
-   "take": "line06_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s4242.wav",
-     "Fair point. Who wrote the rules?"
+     "line04_o1_s4242.wav",
+     "Cuju. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.0,
-      0.0
+      0.455,
+      0.255
      ],
-     "line06_o0_s7.wav",
-     "Fair point. Who wrote the rules?"
+     "line04_o1_s7.wav",
+     "Cuju. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.0,
-      0.0
+      0.455,
+      0.255
      ],
-     "line06_o0_s99.wav",
-     "Fair point. Who wrote the rules?"
-    ]
-   ]
-  },
-  {
-   "i": 7,
-   "who": "gb-eng",
-   "voice": "Toby",
-   "text": "London. Eighteen sixty three. The Football Association.",
-   "options": [
-    "London. Eighteen sixty three. The Football Association."
-   ],
-   "wer": [
-    0.429,
-    0.391
-   ],
-   "heard": "London 1863 the Football Association",
-   "take": "line07_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.429,
-      0.391
-     ],
-     "line07_o0_s4242.wav",
-     "London 1863 the Football Association"
+     "line04_o1_s99.wav",
+     "Cuju. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.429,
-      0.391
+      0.455,
+      0.255
      ],
-     "line07_o0_s7.wav",
-     "London 1863 the Football Association"
+     "line04_o2_s7.wav",
+     "Suju. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.429,
-      0.391
+      0.545,
+      0.34
      ],
-     "line07_o0_s99.wav",
-     "London, 1863, the Football Association."
-    ]
-   ]
-  },
-  {
-   "i": 8,
-   "who": "cn",
-   "voice": "Alfie",
-   "text": "And who says cuju came first? FIFA.",
-   "options": [
-    "And who says cuju came first? FIFA."
-   ],
-   "wer": [
-    0.143,
-    0.037
-   ],
-   "heard": "And who says Kuju came first? FIFA.",
-   "take": "line08_o0_s7.wav",
-   "all": [
-    [
-     [
-      0.143,
-      0.037
-     ],
-     "line08_o0_s7.wav",
-     "And who says Kuju came first? FIFA."
+     "line04_o2_s4242.wav",
+     "See you. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.143,
-      0.037
+      0.636,
+      0.298
      ],
-     "line08_o0_s99.wav",
-     "And who says Kuju came first? FIFA."
+     "line04_o0_s4242.wav",
+     "Su ju ju. It means kickball. China over 2,000 years ago."
     ],
     [
      [
-      0.143,
-      0.111
+      0.636,
+      0.383
      ],
-     "line08_o0_s4242.wav",
-     "And who says Kyuji came first? FIFA."
-    ]
-   ]
-  },
-  {
-   "i": 9,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "China kicked first. England wrote the rules.",
-   "options": [
-    "China kicked first. England wrote the rules."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "China kicked first. England wrote the rules.",
-   "take": "line09_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s4242.wav",
-     "China kicked first. England wrote the rules."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s7.wav",
-     "China kicked first. England wrote the rules."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s99.wav",
-     "China kicked first. England wrote the rules."
+     "line04_o2_s99.wav",
+     "see you due. It means kickball. China over 2,000 years ago."
     ]
    ]
   }
@@ -828,286 +190,65 @@
    "i": 0,
    "who": "iq",
    "voice": "Miles",
-   "text": "One, two, three... Arabic numerals. Mine.",
+   "text": "One two three Arabic numerals they're mine",
    "options": [
-    "One, two, three... Arabic numerals. Mine."
+    "One, two, three... Arabic numerals. They're mine.",
+    "One, two, three... Arabic numerals. All mine!"
    ],
    "wer": [
-    0.333,
-    0.172
+    0.0,
+    0.0
    ],
-   "heard": "One, two, three. Arabic numerals. Mind sign.",
+   "heard": "One, two, three. Arabic numerals. They're mine.",
    "take": "line00_o0_s4242.wav",
    "all": [
     [
      [
-      0.333,
-      0.172
+      0.0,
+      0.0
      ],
      "line00_o0_s4242.wav",
-     "One, two, three. Arabic numerals. Mind sign."
+     "One, two, three. Arabic numerals. They're mine."
     ],
     [
      [
-      0.333,
-      0.172
+      0.0,
+      0.0
      ],
      "line00_o0_s7.wav",
-     "One, two, three. Arabic numerals, mine's mine."
+     "One, two, three. Arabic numerals. They're mine."
     ],
     [
      [
-      0.333,
-      0.172
+      0.0,
+      0.0
      ],
      "line00_o0_s99.wav",
-     "One, two, three. Arabic numerals, mine's mine."
-    ]
-   ]
-  },
-  {
-   "i": 1,
-   "who": "in",
-   "voice": "Trevor",
-   "text": "Read the title of your own book.",
-   "options": [
-    "Read the title of your own book."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Read the title of your own book.",
-   "take": "line01_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line01_o0_s4242.wav",
-     "Read the title of your own book."
+     "One, two, three. Arabic numerals. They're mine."
     ],
     [
      [
-      0.0,
-      0.0
+      0.25,
+      0.171
      ],
-     "line01_o0_s7.wav",
-     "Read the title of your own book."
+     "line00_o1_s4242.wav",
+     "One, two, three. Arabic numerals. All mine."
     ],
     [
      [
-      0.0,
-      0.0
+      0.25,
+      0.171
      ],
-     "line01_o0_s99.wav",
-     "Read the title of your own book."
-    ]
-   ]
-  },
-  {
-   "i": 2,
-   "who": "iq",
-   "voice": "Miles",
-   "text": "What book?",
-   "options": [
-    "What book?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "What book?",
-   "take": "line02_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s4242.wav",
-     "What book?"
+     "line00_o1_s7.wav",
+     "One. Two. Three. Arabic numerals. All mine."
     ],
     [
      [
-      0.0,
-      0.0
+      0.25,
+      0.171
      ],
-     "line02_o0_s7.wav",
-     "What book?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s99.wav",
-     "What book?"
-    ]
-   ]
-  },
-  {
-   "i": 3,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Order! India. Explain.",
-   "options": [
-    "Order! India. Explain."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Order. India. Explain.",
-   "take": "line03_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line03_o0_s4242.wav",
-     "Order. India. Explain."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line03_o0_s7.wav",
-     "Order. India. Explain."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line03_o0_s99.wav",
-     "Order. India. Explain."
-    ]
-   ]
-  },
-  {
-   "i": 4,
-   "who": "in",
-   "voice": "Trevor",
-   "text": "Our ten digits, zero included, started in India.",
-   "options": [
-    "Our ten digits, zero included, started in India."
-   ],
-   "wer": [
-    0.125,
-    0.079
-   ],
-   "heard": "Our 10 digits, zero included, started in India.",
-   "take": "line04_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.125,
-      0.079
-     ],
-     "line04_o0_s4242.wav",
-     "Our 10 digits, zero included, started in India."
-    ],
-    [
-     [
-      0.125,
-      0.079
-     ],
-     "line04_o0_s7.wav",
-     "Our 10 digits, zero included, started in India."
-    ],
-    [
-     [
-      0.125,
-      0.079
-     ],
-     "line04_o0_s99.wav",
-     "Our 10 digits, zero included, started in India."
-    ]
-   ]
-  },
-  {
-   "i": 5,
-   "who": "iq",
-   "voice": "Miles",
-   "text": "But Baghdad taught them to the world!",
-   "options": [
-    "But Baghdad taught them to the world!"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "but Baghdad taught them to the world.",
-   "take": "line05_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s4242.wav",
-     "but Baghdad taught them to the world."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s7.wav",
-     "but Baghdad taught them to the world."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s99.wav",
-     "but Baghdad taught them to the world."
-    ]
-   ]
-  },
-  {
-   "i": 6,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "True. So... what book?",
-   "options": [
-    "True. So... what book?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "True. So, what book?",
-   "take": "line06_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s4242.wav",
-     "True. So, what book?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s7.wav",
-     "True. So, what book?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s99.wav",
-     "True. So, what book?"
+     "line00_o1_s99.wav",
+     "One, two, three. Arabic numerals. All mine."
     ]
    ]
   },
@@ -1115,37 +256,87 @@
    "i": 7,
    "who": "in",
    "voice": "Trevor",
-   "text": "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one.",
+   "text": "Around 825 a scholar in Baghdad al Khwarizmi wrote the famous one",
    "options": [
-    "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one."
+    "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one.",
+    "Around eight twenty five, a scholar in Baghdad, al Khwa-rizmi, wrote the famous one.",
+    "Around eight twenty five, a scholar in Baghdad, al Kwa-riz-mee, wrote the famous one."
    ],
    "wer": [
-    0.429,
-    0.318
+    0.167,
+    0.019
    ],
-   "heard": "Around 825, a scholar in Baghdad, Al-Qur is me, wrote the famous one.",
-   "take": "line07_o0_s7.wav",
+   "heard": "Around 825, a scholar in Baghdad, Al Khwar Rizmi, wrote the famous one.",
+   "take": "line07_o1_s4242.wav",
    "all": [
     [
      [
-      0.429,
-      0.318
+      0.167,
+      0.019
+     ],
+     "line07_o1_s4242.wav",
+     "Around 825, a scholar in Baghdad, Al Khwar Rizmi, wrote the famous one."
+    ],
+    [
+     [
+      0.167,
+      0.019
+     ],
+     "line07_o2_s4242.wav",
+     "Around 825, a scholar in Baghdad, Al-Khwar-Rizmi, wrote the famous one."
+    ],
+    [
+     [
+      0.167,
+      0.056
+     ],
+     "line07_o1_s7.wav",
+     "Around 825, a scholar in Baghdad, Al-Qua-Rizmi, wrote the famous one."
+    ],
+    [
+     [
+      0.167,
+      0.056
+     ],
+     "line07_o2_s7.wav",
+     "Around 825, a scholar in Baghdad, Al-Qua-Rizmi, wrote the famous one."
+    ],
+    [
+     [
+      0.167,
+      0.056
+     ],
+     "line07_o2_s99.wav",
+     "Around 825, a scholar in Baghdad, Al-Qua-Rizmi, wrote the famous one."
+    ],
+    [
+     [
+      0.167,
+      0.074
+     ],
+     "line07_o1_s99.wav",
+     "Around 825, a scholar in Baghdad, Al-Qur-Rizmi, wrote the famous one."
+    ],
+    [
+     [
+      0.25,
+      0.111
      ],
      "line07_o0_s7.wav",
      "Around 825, a scholar in Baghdad, Al-Qur is me, wrote the famous one."
     ],
     [
      [
-      0.429,
-      0.333
+      0.25,
+      0.13
      ],
      "line07_o0_s4242.wav",
      "Around 825, a scholar in Baghdad, all quarries me, wrote the famous one."
     ],
     [
      [
-      0.5,
-      0.333
+      0.333,
+      0.13
      ],
      "line07_o0_s99.wav",
      "Around 825, a scholar in Baghdad, all core is me, wrote the famous one."
@@ -1156,15 +347,17 @@
    "i": 8,
    "who": "iq",
    "voice": "Miles",
-   "text": "Its title... On the Calculation with Hindu Numerals.",
+   "text": "Its title on the calculation with Hindu numerals",
    "options": [
-    "Its title... On the Calculation with Hindu Numerals."
+    "Its title... On the Calculation with Hindu Numerals.",
+    "Its title... On the Calculation, with Hindu numerals.",
+    "Its title... On the Calculation with Hindu New-mer-als."
    ],
    "wer": [
     0.125,
     0.073
    ],
-   "heard": "its title on The Calculation with Hindu Neurals.",
+   "heard": "its title. On the calculation with Hindu Neurals.",
    "take": "line08_o0_s4242.wav",
    "all": [
     [
@@ -1173,7 +366,55 @@
       0.073
      ],
      "line08_o0_s4242.wav",
-     "its title on The Calculation with Hindu Neurals."
+     "its title. On the calculation with Hindu Neurals."
+    ],
+    [
+     [
+      0.25,
+      0.0
+     ],
+     "line08_o1_s4242.wav",
+     "It's title on the calculation with Hindu numerals."
+    ],
+    [
+     [
+      0.25,
+      0.0
+     ],
+     "line08_o1_s7.wav",
+     "It's title on the calculation with Hindu numerals."
+    ],
+    [
+     [
+      0.25,
+      0.0
+     ],
+     "line08_o1_s99.wav",
+     "It's title on the calculation with Hindu numerals."
+    ],
+    [
+     [
+      0.25,
+      0.0
+     ],
+     "line08_o2_s4242.wav",
+     "It's title on the calculation with Hindu numerals."
+    ],
+    [
+     [
+      0.25,
+      0.0
+     ],
+     "line08_o2_s7.wav",
+     "It's title on the calculation with Hindu numerals."
+    ],
+    [
+     [
+      0.25,
+      0.0
+     ],
+     "line08_o2_s99.wav",
+     "It's title on the calculation with Hindu numerals."
     ],
     [
      [
@@ -1185,52 +426,11 @@
     ],
     [
      [
-      0.5,
-      0.122
+      0.375,
+      0.098
      ],
      "line08_o0_s99.wav",
-     "It's title on the calculation with Hindu near rolls."
-    ]
-   ]
-  },
-  {
-   "i": 9,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Case closed. India invented them. Baghdad delivered them.",
-   "options": [
-    "Case closed. India invented them. Baghdad delivered them."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Case closed. India invented them. Baghdad delivered them.",
-   "take": "line09_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s4242.wav",
-     "Case closed. India invented them. Baghdad delivered them."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s7.wav",
-     "Case closed. India invented them. Baghdad delivered them."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line09_o0_s99.wav",
-     "Case closed. India invented them. Baghdad delivered them."
+     "It's title. On the calculation with Hindu Neroes."
     ]
    ]
   }

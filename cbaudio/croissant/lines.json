@@ -3,90 +3,11 @@
   "i": 0,
   "who": "fr",
   "voice": "Hugh",
-  "text": "The croissant? Pure French. Like me.",
+  "text": "The croissant pure French like me",
   "options": [
-   "The croissant? Pure French. Like me."
-  ]
- },
- {
-  "i": 1,
-  "who": "at",
-  "voice": "Russell",
-  "text": "Pure French? It's shaped like my kipferl!",
-  "options": [
-   "Pure French? It's shaped like my kipferl!"
-  ]
- },
- {
-  "i": 2,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Order! Austria. What is a kipferl?",
-  "options": [
-   "Order! Austria. What is a kipferl?"
-  ]
- },
- {
-  "i": 3,
-  "who": "at",
-  "voice": "Russell",
-  "text": "Crescent bread. Baked in Austria since the twelve hundreds.",
-  "options": [
-   "Crescent bread. Baked in Austria since the twelve hundreds."
-  ]
- },
- {
-  "i": 4,
-  "who": "fr",
-  "voice": "Hugh",
-  "text": "Then how did it end up in Paris?",
-  "options": [
-   "Then how did it end up in Paris?"
-  ]
- },
- {
-  "i": 5,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Yes. How?",
-  "options": [
-   "Yes. How?"
-  ]
- },
- {
-  "i": 6,
-  "who": "at",
-  "voice": "Russell",
-  "text": "In the eighteen thirties, an Austrian army officer opened a bakery in Paris.",
-  "options": [
-   "In the eighteen thirties, an Austrian army officer opened a bakery in Paris."
-  ]
- },
- {
-  "i": 7,
-  "who": "fr",
-  "voice": "Hugh",
-  "text": "An army officer... baked my croissant?!",
-  "options": [
-   "An army officer... baked my croissant?!"
-  ]
- },
- {
-  "i": 8,
-  "who": "at",
-  "voice": "Russell",
-  "text": "And all of Paris copied him.",
-  "options": [
-   "And all of Paris copied him."
-  ]
- },
- {
-  "i": 9,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Austria made the shape. France made it flaky.",
-  "options": [
-   "Austria made the shape. France made it flaky."
+   "The croissant? Pure French. Like me.",
+   "The kwah-sahnt? Pure French. Like me.",
+   "The kruh-sahnt? Pure French. Like me."
   ]
  }
 ]

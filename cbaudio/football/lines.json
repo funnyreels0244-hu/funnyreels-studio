@@ -1,92 +1,13 @@
 [
  {
-  "i": 0,
-  "who": "gb-eng",
-  "voice": "Toby",
-  "text": "Football? Invented in England. Obviously.",
-  "options": [
-   "Football? Invented in England. Obviously."
-  ]
- },
- {
-  "i": 1,
-  "who": "cn",
-  "voice": "Alfie",
-  "text": "Two thousand years too late.",
-  "options": [
-   "Two thousand years too late."
-  ]
- },
- {
-  "i": 2,
-  "who": "gb-eng",
-  "voice": "Toby",
-  "text": "Excuse me?",
-  "options": [
-   "Excuse me?"
-  ]
- },
- {
-  "i": 3,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Order! China. Proof.",
-  "options": [
-   "Order! China. Proof."
-  ]
- },
- {
   "i": 4,
   "who": "cn",
   "voice": "Alfie",
-  "text": "Cuju. It means kick ball. China, over two thousand years ago.",
+  "text": "Kuju it means kick ball China over two thousand years ago",
   "options": [
-   "Cuju. It means kick ball. China, over two thousand years ago."
-  ]
- },
- {
-  "i": 5,
-  "who": "gb-eng",
-  "voice": "Toby",
-  "text": "That's not football. Football has rules.",
-  "options": [
-   "That's not football. Football has rules."
-  ]
- },
- {
-  "i": 6,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Fair point. Who wrote the rules?",
-  "options": [
-   "Fair point. Who wrote the rules?"
-  ]
- },
- {
-  "i": 7,
-  "who": "gb-eng",
-  "voice": "Toby",
-  "text": "London. Eighteen sixty three. The Football Association.",
-  "options": [
-   "London. Eighteen sixty three. The Football Association."
-  ]
- },
- {
-  "i": 8,
-  "who": "cn",
-  "voice": "Alfie",
-  "text": "And who says cuju came first? FIFA.",
-  "options": [
-   "And who says cuju came first? FIFA."
-  ]
- },
- {
-  "i": 9,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "China kicked first. England wrote the rules.",
-  "options": [
-   "China kicked first. England wrote the rules."
+   "Tsoo-joo. It means kick ball. China, over two thousand years ago.",
+   "Kuju. It means kick ball. China, over two thousand years ago.",
+   "Tsu-ju. It means kick ball. China, over two thousand years ago."
   ]
  }
 ]
