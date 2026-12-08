@@ -1,0 +1,614 @@
+[
+ {
+  "name": "Zoey",
+  "language": "en",
+  "voice_id": "NbpkqMVS3CJeq2j8",
+  "description": "Playful, upbeat and Gen Z energy voice with a standard American accent. Perfect for engaging conversations!"
+ },
+ {
+  "description": "Cheerful presence with real resonance under it, personable when the copy turns intimate and decisive on the final line.",
+  "name": "Juniper",
+  "language": "en",
+  "voice_id": "NIWIOv5vTi5eRMj8"
+ },
+ {
+  "language": "en",
+  "description": "Rounded, soft-edged tone with gentle lift at the end of phrases and an easy, relaxed delivery.",
+  "voice_id": "vjFyp2BcCyTlUmYb",
+  "name": "Everly"
+ },
+ {
+  "voice_id": "4SZHfMpw-p46Ywgs",
+  "language": "en",
+  "name": "Harper",
+  "description": "Modern, confident and friendly voice with a standard American accent."
+ },
+ {
+  "description": "Settled, even-toned and genuinely kind, with crisp consonants that hold up over a handset.",
+  "voice_id": "bXwrkHhURL1VFJdG",
+  "name": "Hadley",
+  "language": "en"
+ },
+ {
+  "name": "Delia",
+  "description": "Low, grounded and quick to the point, with a sincerity that keeps an apology honest.",
+  "voice_id": "nGzMHMPAWGaJFHOo",
+  "language": "en"
+ },
+ {
+  "description": "Punchy and close in, with crisp consonant attack that cuts through a music bed and pitch that lifts across each line.",
+  "language": "en",
+  "name": "Easton",
+  "voice_id": "LMDIYE0Oa377Qh6Z"
+ },
+ {
+  "language": "en",
+  "name": "Micah",
+  "voice_id": "40QrMVgAxFiUnP9f",
+  "description": "Buoyant and high in energy, with a playful lift at the ends of phrases and clean attack that survives a loud mix."
+ },
+ {
+  "voice_id": "0zLApsZfVLLNaEGl",
+  "language": "en",
+  "name": "Trevor",
+  "description": "Buoyant energy over a resonant mid-low core, phrases landing softly and consonants cutting through a handset."
+ },
+ {
+  "description": "A high-energy American adult voice that pushes and encourages with the intensity of someone who genuinely believes in you.",
+  "name": "Russell",
+  "voice_id": "_6Aslh2DxfmnRLmP",
+  "language": "en"
+ },
+ {
+  "language": "en",
+  "description": "Trim, focused delivery with clean edges on every consonant and a steady, low-set core that carries through phone bandwidth.",
+  "name": "Preston",
+  "voice_id": "qIxlZ7Ei8KvWlyQH"
+ },
+ {
+  "language": "en",
+  "description": "Resonant and decisive, with genuine dynamic range, dropping right down for one clause then driving back up.",
+  "name": "Miles",
+  "voice_id": "d9XCyhjo4JhkHF1d"
+ },
+ {
+  "language": "en",
+  "description": "A sparky, attentive British English adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants.",
+  "name": "Maeve",
+  "voice_id": "6PWnV0Nq4wu7RVBT"
+ },
+ {
+  "voice_id": "GgfEkEJtxZR7gnpy",
+  "language": "en",
+  "name": "Freya",
+  "description": "A young British voice, glossy and confident with fast, girly chatter and bubbly sparkle, perfect for a friendly receptionist or assistant."
+ },
+ {
+  "name": "Pippa",
+  "voice_id": "uem82D50GRv2Dwma",
+  "description": "A confident, upbeat British English adult voice with infectious energy. Perfect for proactive assistants and motivating customer success calls.",
+  "language": "en"
+ },
+ {
+  "description": "A young British voice with sharp, enthusiastic energy and crisp articulation, sparky and to the point for customer support and care.",
+  "name": "Elodie-Rose",
+  "voice_id": "y9bQqIDnyxwqK01t",
+  "language": "en"
+ },
+ {
+  "description": "A bubbly, friendly British English adult voice that puts callers instantly at ease. Great for onboarding assistants and warm concierge interactions.",
+  "language": "en",
+  "name": "Imogen",
+  "voice_id": "gDT1nz7Ie36ZhL-C"
+ },
+ {
+  "voice_id": "m9MxpY6IUGXtWp76",
+  "name": "Lottie",
+  "description": "Sparky and to the point, high forward energy with clean edges on the consonants and the range to drop low for one line then climb back.",
+  "language": "en"
+ },
+ {
+  "voice_id": "X6NceqF285Gr04gb",
+  "description": "Punchy and forward, with crisp consonant attack and a pitch that lifts across a line, sitting high over a music bed.",
+  "language": "en",
+  "name": "Alfie"
+ },
+ {
+  "language": "en",
+  "name": "Hugh",
+  "voice_id": "YyKcxPG7iIgS3jsK",
+  "description": "Soft and close, airy in texture, with lively pitch movement and an attentive, sincere delivery."
+ },
+ {
+  "name": "Edwin",
+  "description": "Efficient and firm, sincere in attention, with tidy articulation that holds up at phone bandwidth.",
+  "voice_id": "zUCxzrOrugTSis03",
+  "language": "en"
+ },
+ {
+  "voice_id": "JOW0vchyswkQUMDS",
+  "language": "en",
+  "description": "Light and airy, sitting a touch higher, with crisp consonants and a slow, patient delivery.",
+  "name": "Spencer"
+ },
+ {
+  "name": "Toby",
+  "voice_id": "dME3IWyZBvmh1n1q",
+  "language": "en",
+  "description": "A sparky, attentive British English adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants."
+ },
+ {
+  "voice_id": "Zn7g6NxLqXlJb7Qi",
+  "language": "en",
+  "description": "Sparky and close in, quick off the mark, with firm consonants and the range to drop right down for a clause then come back up.",
+  "name": "Teddy"
+ },
+ {
+  "description": "A glossy, confident young Castilian Spanish voice with fast, girly charm and warmth, a bubbly assistant that makes every chat sparkle.",
+  "voice_id": "b6FvJAiokjdqIti4",
+  "name": "Noa",
+  "language": "es"
+ },
+ {
+  "voice_id": "3p0eIGbkmny71GlA",
+  "description": "A bouncy, chipper young Castilian Spanish voice with a cute upward lilt, bringing playful energy to friendly reception and support.",
+  "language": "es",
+  "name": "Luc\u00eda-Sol"
+ },
+ {
+  "language": "es",
+  "name": "Candela",
+  "description": "An enthusiastic, bubbly young Castilian Spanish voice, animated like a beauty guru mid-tutorial, adding fun energy to customer care.",
+  "voice_id": "c9wqBDmQiBie5q6Y"
+ },
+ {
+  "description": "Sparky and forward, light on the air but firm on every consonant, landing the final line without pushing.",
+  "language": "es",
+  "name": "Celia",
+  "voice_id": "rmLBOdHrfkFym9MM"
+ },
+ {
+  "language": "es",
+  "voice_id": "u2UscyAnHilpiwmf",
+  "name": "Alba",
+  "description": "A sweet, expressive young Castilian Spanish voice, soft and girly with lively emphasis, sparky and to the point for efficient support."
+ },
+ {
+  "language": "es",
+  "description": "Rounded and softly resonant, settling low in the range, with phrases that land gently and an apology that sounds genuinely meant.",
+  "name": "Alicia",
+  "voice_id": "4701YgRXjkBcg6sL"
+ },
+ {
+  "voice_id": "jvPx8j8zLGQ3utZz",
+  "name": "Marcos",
+  "description": "A confident, upbeat Peninsular Spanish adult voice with infectious energy. Perfect for proactive assistants and motivating customer success calls.",
+  "language": "es"
+ },
+ {
+  "language": "es",
+  "name": "Borja",
+  "voice_id": "tIjCgP8v3RY8UpgM",
+  "description": "Resonant and punchy, driving a rhythmic read that cuts over a loud music bed and lands squarely on the brand name."
+ },
+ {
+  "language": "es",
+  "description": "An easy-going, friendly Peninsular Spanish adult voice that puts callers instantly at ease. Great for onboarding assistants and warm concierge interactions.",
+  "name": "Iker",
+  "voice_id": "t-_TS1e-0GzDAX02"
+ },
+ {
+  "language": "es",
+  "name": "Nuno",
+  "voice_id": "fghJGlv90qu8OJ36",
+  "description": "Resonant and easy-going, with a relaxed mid-range delivery and a hint of playful lift at the end of phrases."
+ },
+ {
+  "language": "es",
+  "name": "Izan",
+  "description": "Crisp consonant attack, forward energy and a punchy delivery that sits on top of a music bed.",
+  "voice_id": "Ejb29qHnSOK0cIHY"
+ },
+ {
+  "name": "Guillermo",
+  "description": "Low and resonant, settled in tone, with phrases that land softly and an apology that sounds genuinely meant.",
+  "voice_id": "FaLVVqpFQcDOtq45",
+  "language": "es"
+ },
+ {
+  "voice_id": "Sx8m6WdXBG06zwZT",
+  "description": "Fuller and grounded in the low end, with hard consonant edges and a decisive punch saved for the brand name.",
+  "language": "es",
+  "name": "Rebeca"
+ },
+ {
+  "description": "A confident, upbeat Mexican Spanish adult voice with the natural assurance of a closer. Ideal for proactive assistants and sales-led customer interactions.",
+  "language": "es",
+  "voice_id": "s58clrg2fe0MO7Y-",
+  "name": "Regina"
+ },
+ {
+  "name": "Danae",
+  "description": "Sparky and punchy, with a light, airy top end, clean attack on every word and a brisk rhythm that lands the brand name.",
+  "voice_id": "evfxKSxpDIhmsNoq",
+  "language": "es"
+ },
+ {
+  "voice_id": "KJpIQlbYrZPA4aLq",
+  "language": "es",
+  "name": "Azucena",
+  "description": "Weighted lower register with steady authority that comes from calm rather than volume, and diction that survives raised playback speed."
+ },
+ {
+  "voice_id": "qG5BXOJYrKEnXLIX",
+  "description": "Crisp consonant attack and a forward, sparky delivery that sits over a music bed, with pitch that lifts and drops inside a single line.",
+  "name": "Jimena",
+  "language": "es"
+ },
+ {
+  "name": "Ximena",
+  "language": "es",
+  "voice_id": "VDwnGxAo68C8U8vC",
+  "description": "A playful, expressive Mexican Spanish adult voice that turns everyday moments into stories. Great for engaging assistants and personable conversational AI."
+ },
+ {
+  "name": "Lalo",
+  "description": "Fuller and rounder low end, concise phrasing and a decisive drop on the last line, with range to pull back for one clause and push again.",
+  "voice_id": "F05gqkzX7WhKVpSL",
+  "language": "es"
+ },
+ {
+  "name": "Aldo",
+  "voice_id": "ax7dW1XB0eiMfHgO",
+  "language": "es",
+  "description": "Forward, close-miked energy with crisp consonant attack and pitch that climbs and drops across a line."
+ },
+ {
+  "voice_id": "ALczEazoF4n6PmGl",
+  "description": "Close, ringing tone with a grin in it, dropping right down for one clause then climbing into the payoff.",
+  "language": "es",
+  "name": "Yael"
+ },
+ {
+  "name": "Ulises",
+  "voice_id": "G5HLUsQd659UtRe7",
+  "language": "es",
+  "description": "Low and resonant, with a settled delivery and consonants that survive a handset."
+ },
+ {
+  "description": "Velvety and even tempered, sincere when an apology is due and genuinely pleased when the news is good.",
+  "name": "Leonel",
+  "voice_id": "BkuASiOJRrJEB5qA",
+  "language": "es"
+ },
+ {
+  "voice_id": "PwgPEaweQILZdGc4",
+  "name": "Nico",
+  "language": "es",
+  "description": "Sparky and to the point, with clean articulation that cuts through a loud music bed and a brisk rhythm that follows the copy's beats."
+ },
+ {
+  "name": "Nele",
+  "voice_id": "2A2fFf8SkDEJ8nzx",
+  "language": "de",
+  "description": "Rounded, open tone with gentle lift at the ends of phrases and an easy, flowing rhythm."
+ },
+ {
+  "description": "An upbeat young German voice with a light girlish tone and warm bounce, a chipper assistant who keeps things moving with a smile.",
+  "name": "Jette",
+  "voice_id": "4Mn9VfG2wsLLEzi5",
+  "language": "de"
+ },
+ {
+  "language": "de",
+  "name": "Annika",
+  "voice_id": "p6Uutkyi3j2iNAUu",
+  "description": "A sparky, attentive German adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants."
+ },
+ {
+  "name": "Jule",
+  "voice_id": "MxhgvuHuUER7qjmL",
+  "description": "Open and cheerful, sitting high and close over music, with an airy lift that softens where the copy turns personal.",
+  "language": "de"
+ },
+ {
+  "description": "High forward energy with a close, present tone and crisp consonant attack that cuts through a music bed, plus real lift on the punchline.",
+  "voice_id": "MOrDPn052KUlnKXk",
+  "language": "de",
+  "name": "Lotta"
+ },
+ {
+  "voice_id": "yadpmqsHVrYC0NJp",
+  "description": "Rounded and even in tone, sincere at the phrase ends, with consonants that hold up over a handset.",
+  "name": "Josefine",
+  "language": "de"
+ },
+ {
+  "name": "Anton",
+  "description": "A vibrant, engaging German adult voice that makes every explanation feel personal. Built for product guides and walk-through assistants.",
+  "voice_id": "3ZKKapPOvuWFcw9f",
+  "language": "de"
+ },
+ {
+  "name": "Mirko",
+  "voice_id": "Xn9xDzqSSr4xGTNg",
+  "language": "de",
+  "description": "Punchy and close-miked in feel, with hard edges on the consonants and a decisive drop on the final line."
+ },
+ {
+  "voice_id": "Kf5m22mROozoMWj3",
+  "name": "Mats",
+  "description": "A sparky, attentive German adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants.",
+  "language": "de"
+ },
+ {
+  "description": "An easy-going, friendly German adult voice that puts callers instantly at ease. Great for onboarding assistants and warm concierge interactions.",
+  "language": "de",
+  "name": "Henrik",
+  "voice_id": "yyS1KYWs6mXoEw7D"
+ },
+ {
+  "voice_id": "20zdyYrQPzKlCwkk",
+  "name": "Leon",
+  "language": "de",
+  "description": "A bright, welcoming German adult voice with the warmth of a great receptionist. Perfect for greeting customers and friendly front-line support."
+ },
+ {
+  "name": "Mika",
+  "voice_id": "R3uU1GTAZJotUhUs",
+  "language": "de",
+  "description": "Punchy and to the point, with a firm, resonant core, clean word endings and real snap between loud and quiet."
+ },
+ {
+  "name": "No\u00e9mie",
+  "voice_id": "FXxJ9mANRq6BCTX5",
+  "language": "fr",
+  "description": "A young Parisian voice, warm and expressive with a quick playful pace and delicate high notes, a care specialist who stays bright and witty."
+ },
+ {
+  "language": "fr",
+  "name": "Coralie",
+  "voice_id": "ZeSg853xFACESHHI",
+  "description": "A young Parisian voice, sweet and airy with fast, giggly girly charm, a bubbly assistant who makes every interaction feel light."
+ },
+ {
+  "language": "fr",
+  "name": "Tiphaine",
+  "voice_id": "0fvH6XAKvA748v2v",
+  "description": "Rounded, low-set tone with even phrasing and consonants that stay crisp through a handset."
+ },
+ {
+  "name": "Ma\u00eblys",
+  "voice_id": "s048cR1l2Jmu4k3B",
+  "language": "fr",
+  "description": "A young French voice, energetic and enthusiastic with a welcoming, upbeat delivery, sparky and to the point for responsive support."
+ },
+ {
+  "voice_id": "TUk4X11S6UytB3G6",
+  "language": "fr",
+  "description": "Airy and higher-set, gently buoyant, with sincerity that holds through an apology.",
+  "name": "Orianne"
+ },
+ {
+  "voice_id": "YhIHaAfQ0cQPDV9R",
+  "name": "Sol\u00e8ne",
+  "language": "fr",
+  "description": "A young French voice, bright and high-pitched, warm and enthusiastic at a lively pace, a receptionist who greets everyone with delight."
+ },
+ {
+  "name": "Augustin",
+  "voice_id": "Tek4tJXiX6_yvXq7",
+  "description": "A curious, animated French adult voice that lights up when sharing an unexpected fact. Perfect for geeky explainers and trivia-driven dialogue.",
+  "language": "fr"
+ },
+ {
+  "name": "Arnaud",
+  "description": "Low and firm, quick to the point, consonants holding their shape at phone bandwidth.",
+  "language": "fr",
+  "voice_id": "aXMVwiUhITMrwPzd"
+ },
+ {
+  "name": "Jules",
+  "voice_id": "YKeBw3OV1RgpdhLh",
+  "language": "fr",
+  "description": "A lively, expressive French adult voice that lights up around topics it loves. Great for animated recommendations and high-energy dialogue."
+ },
+ {
+  "voice_id": "rqqeErpASHVQXHDd",
+  "language": "fr",
+  "name": "Baptiste",
+  "description": "Lively and expressive, with pitch that lifts and dips across a phrase and a playful edge to every line."
+ },
+ {
+  "voice_id": "LIv4NaG8ay4Mhqtd",
+  "name": "Lucien",
+  "language": "fr",
+  "description": "Rounded and settled, phrases landing softly, with an apology that sounds genuinely meant and good news that sounds like good news."
+ },
+ {
+  "language": "fr",
+  "description": "An energetic, well-poised French adult voice with the confident assurance of a natural closer. Ideal for sales pitches and high-conviction content.",
+  "voice_id": "biuhvu17TxVKOcyy",
+  "name": "Marius"
+ },
+ {
+  "name": "Manuela-Lu",
+  "voice_id": "KgC2Nqnjj48NUiyV",
+  "language": "pt",
+  "description": "A bright, sweet, chirpy young voice with breathless excitement and a constant smile, a warm receptionist who greets everyone like a friend."
+ },
+ {
+  "name": "Isadora",
+  "language": "pt",
+  "voice_id": "CtNvKUUMrx1h56ih",
+  "description": "An upbeat young voice with a light girlish tone and warm bounce, quick and to the point, ideal for efficient, caring customer service."
+ },
+ {
+  "description": "Low-set and resonant, with firm even phrasing and short decisive sentences.",
+  "name": "D\u00e9bora",
+  "voice_id": "K8mj96kYHMy8q3Hb",
+  "language": "pt"
+ },
+ {
+  "voice_id": "6k6cRt7QJfm5ChrH",
+  "name": "Rafaela",
+  "language": "pt",
+  "description": "A spirited young voice with bell-like clarity and joyful bounce, narrating like the best sleepover ever, a light, fun personal assistant."
+ },
+ {
+  "description": "Quiet authority in a deep, resonant lower range, even in dynamics and firm at the end of every sentence.",
+  "voice_id": "sGCMzFIA53ppIngM",
+  "name": "Clarice",
+  "language": "pt"
+ },
+ {
+  "language": "pt",
+  "description": "Compact, resonant timbre with crisp consonants and focused, forward phrasing.",
+  "voice_id": "gOc90Rjmv5CobHCj",
+  "name": "Fl\u00e1via"
+ },
+ {
+  "voice_id": "NuUr_x5V90hSHzCJ",
+  "description": "A confident, upbeat Brazilian Portuguese adult voice with infectious energy. Perfect for proactive assistants and motivating customer success calls.",
+  "name": "Davi",
+  "language": "pt"
+ },
+ {
+  "description": "Lifted and lively, pitch moving across a phrase, articulation quick and tidy.",
+  "name": "Igor",
+  "language": "pt",
+  "voice_id": "l7520SIXi14iEamd"
+ },
+ {
+  "language": "pt",
+  "description": "Sparky and close, with clean attack, brisk rhythm and a decisive push on the final clause that cuts over a loud music bed.",
+  "name": "Kau\u00e3",
+  "voice_id": "6HftnVU1XqVBJS8t"
+ },
+ {
+  "language": "pt",
+  "name": "Vitor",
+  "description": "Lean and focused, with light pitch movement and a tidy rhythm that stays on point.",
+  "voice_id": "mWgyMRkFED70QxQv"
+ },
+ {
+  "voice_id": "JYtmeaysoaR0Wybf",
+  "name": "Ot\u00e1vio",
+  "language": "pt",
+  "description": "Low, chest-resonant and settled, with even dynamics and real pauses that hold a paragraph together."
+ },
+ {
+  "name": "Marcelo",
+  "voice_id": "qDeAnE4L4bk0BRz1",
+  "description": "Low and grounded, consonants firm, phrases short and sure of themselves.",
+  "language": "pt"
+ },
+ {
+  "description": "Full, rich mid-range tones, softly relaxed and spoken close to the mic, moving briskly with light pitch play.",
+  "voice_id": "gfP44RlHwr2kEwk7",
+  "name": "Bryony",
+  "language": "en"
+ },
+ {
+  "name": "Ninon",
+  "language": "fr",
+  "voice_id": "qtPlUYAZ4EJDuWMm",
+  "description": "Pitch that moves across a sentence, a rounded mid tone and a sense of humour kept well in check."
+ },
+ {
+  "language": "es",
+  "description": "Rounded, lightly resonant tone with gentle lift at the end of phrases and an even, relaxed delivery.",
+  "voice_id": "EQcQFGkYfMn5YJgx",
+  "name": "Nerea"
+ },
+ {
+  "name": "Svea",
+  "voice_id": "Adoh4wA9tp5QXJi9",
+  "language": "de",
+  "description": "Sparky and to the point, with clean consonant edges, brisk rhythm and a decisive drop on the final line."
+ },
+ {
+  "name": "Lilou",
+  "language": "fr",
+  "voice_id": "4iKxBtHBRzr1YOph",
+  "description": "A young Parisian voice, buoyant and tender with rippling laughter, a light-hearted support voice that smiles while it helps."
+ },
+ {
+  "name": "H\u00e9l\u00e8ne",
+  "description": "Deep and resonant, carrying authority through steadiness rather than volume, with diction that survives raised playback speed.",
+  "language": "fr",
+  "voice_id": "Vvakv7iWZCUrBooR"
+ },
+ {
+  "description": "An old British pirate captain from the West Country, around sixty. Deep, gravelly and booming, rolling his Rs, salt-cracked from decades of shouting over gales. Roguish and hearty, with a wicked chuckle under every boast.",
+  "voice_id": "xPDpsV3F592srkjA",
+  "language": "en",
+  "name": "Captain Silas Blackwater"
+ },
+ {
+  "name": "Morwenna of the Deep",
+  "description": "A sultry, seductive woman in her thirties. Low, husky alto, close to the microphone and almost whispered, slow and languid, purring, with a warm knowing smile in every word. Intimate, flirtatious and teasing, like a late-night torch singer luring someone closer, with a hint of danger underneath.",
+  "language": "en",
+  "voice_id": "nOykTmcH9ydsGGIc"
+ },
+ {
+  "description": "An elderly gravedigger in a Victorian churchyard. Low, raspy and half whispered, melancholic, with heavy pauses that let every word settle like dirt on a coffin lid.",
+  "name": "Old Mortlake",
+  "voice_id": "lX3LavMNdlIbgEHH",
+  "language": "en"
+ },
+ {
+  "name": "Azgorath",
+  "voice_id": "dGyGDKo2osj7h3s7",
+  "language": "en",
+  "description": "An enormous ancient demon. A cavernous, impossibly deep bass voice that rumbles like stone grinding in a crypt, with a dry rasping edge and a faint hiss on every s. Calm, slow and amused, never shouting, every syllable set down deliberately, menace held under perfect control."
+ },
+ {
+  "voice_id": "cXoIXJ2llS8S0WOW",
+  "name": "Fennick the Young Elf",
+  "language": "en",
+  "description": "A curious, kind-hearted elf boy of about ten. A natural child's voice in a warm, soft middle range, never squeaky or shrill, earnest and wide-eyed, a little breathless with excitement, speaking quickly when amazed. Clean, close studio recording with no background noise or hiss."
+ },
+ {
+  "voice_id": "GXaSqMEmOg12OIYb",
+  "language": "en",
+  "description": "A monstrous creature lurking in the dark. Gravelly, breathy and pitched near the floor, a threatening growl that stays quiet to stay frightening, with a slow mocking sneer.",
+  "name": "The Thing Under the Stairs"
+ },
+ {
+  "voice_id": "xO8xQo3BrB8FuI6J",
+  "description": "An ancient dragon, thousands of years old. Very low and resonant, deep chest weight with gravel at the bottom of the register, slow and controlled with long pauses, dry and offhand, with the flat calm of something far too old to be impressed.",
+  "name": "Vyrmathrax the Ancient",
+  "language": "en"
+ },
+ {
+  "description": "A big, good-natured ogre who lives under a bridge. Gruff and grainy, rumbling low end, heavy chest resonance, slow lumbering rhythm with loose rounded words, and warm humour sitting just under the grumble.",
+  "language": "en",
+  "name": "Grub the Ogre",
+  "voice_id": "cYtsRSxV5q9IMehn"
+ },
+ {
+  "voice_id": "gSgG5Tor0GPEnqzC",
+  "name": "Master Aldric",
+  "language": "en",
+  "description": "A wise old British wizard, around eighty. Rich and resonant with an aged grain, warm and kindly, deliberate pace with weighted pauses before the words that matter, able to rise into a ringing incantation."
+ },
+ {
+  "voice_id": "NIWoEurJHMJjyUTe",
+  "language": "en",
+  "description": "A regal, cold-hearted queen of ice. A cool, crystalline mezzo voice, poised and elegant, precise articulation, unhurried and quietly commanding, with an enigmatic chill and a faint smile that never warms.",
+  "name": "The Snow Queen"
+ },
+ {
+  "voice_id": "y2eiKxtQo2B67deU",
+  "name": "Sir Bramwell",
+  "language": "en",
+  "description": "A brave but pompous English knight, middle-aged. Booming, plummy and theatrical, full of puffed-up self-importance, rolling grand phrases, with a comic wobble of nerves showing through the bravado."
+ },
+ {
+  "name": "Fairy Godmother",
+  "description": "A kind fairy godmother, an older woman in her sixties. A low, warm, velvety alto voice, cosy and grandmotherly, unhurried and soothing, with a soft rich chuckle and a twinkle in every word. Gentle and reassuring, never high, never thin.",
+  "voice_id": "QXNr0SvkukLB4wPq",
+  "language": "en"
+ }
+]
