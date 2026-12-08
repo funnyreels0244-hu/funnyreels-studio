@@ -1,0 +1,95 @@
+{
+ "chess": [
+  {
+   "i": 8,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Shah mat checkmate",
+   "options": [
+    "Shah mat... checkmate?!",
+    "Shaah maat... checkmate?!",
+    "Shah. Mat. Checkmate?!"
+   ],
+   "wer": [
+    0.667,
+    0.062
+   ],
+   "heard": "Shawmat. Checkmate?",
+   "take": "line08_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.667,
+      0.062
+     ],
+     "line08_o0_s99.wav",
+     "Shawmat. Checkmate?"
+    ],
+    [
+     [
+      0.667,
+      0.125
+     ],
+     "line08_o1_s4242.wav",
+     "Shammot. Checkmate?"
+    ],
+    [
+     [
+      0.667,
+      0.125
+     ],
+     "line08_o1_s99.wav",
+     "Shamut. Checkmate?"
+    ],
+    [
+     [
+      0.667,
+      0.125
+     ],
+     "line08_o2_s7.wav",
+     "Shaw. Matt Checkmate?"
+    ],
+    [
+     [
+      0.667,
+      0.188
+     ],
+     "line08_o0_s4242.wav",
+     "Sean Matt. Checkmate."
+    ],
+    [
+     [
+      1.0,
+      0.25
+     ],
+     "line08_o1_s7.wav",
+     "Shamad. Check me?"
+    ],
+    [
+     [
+      1.0,
+      0.25
+     ],
+     "line08_o2_s4242.wav",
+     "Shaw. Matt Jackmate."
+    ],
+    [
+     [
+      1.0,
+      0.625
+     ],
+     "line08_o2_s99.wav",
+     "Shaw magic."
+    ],
+    [
+     [
+      1.333,
+      0.312
+     ],
+     "line08_o0_s7.wav",
+     "Sean Matt. Check me?"
+    ]
+   ]
+  }
+ ]
+}
