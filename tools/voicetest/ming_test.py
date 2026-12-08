@@ -5,6 +5,12 @@ sys.path.insert(0, "Ming-3.0-tts")
 import torch
 torch.set_num_threads(os.cpu_count() or 2)
 from ming_tts import MingTTS
+_syn = MingTTS.synthesize
+def _cpu_syn(self, *a, **k):
+    # the model code autocasts to bf16 only on CUDA; do the same on CPU
+    with torch.autocast(device_type="cpu", dtype=torch.bfloat16):
+        return _syn(self, *a, **k)
+MingTTS.synthesize = _cpu_syn
 
 OUT = "/tmp/vt"; os.makedirs(OUT, exist_ok=True)
 lines = json.load(open("tools/voicetest/lines.json"))
