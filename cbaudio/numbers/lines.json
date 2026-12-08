@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "One, two, three... Arabic numerals. Mine.",
+  "options": [
+   "One, two, three... Arabic numerals. Mine."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Read the title of your own book.",
+  "options": [
+   "Read the title of your own book."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "What book?",
+  "options": [
+   "What book?"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! India. Explain.",
+  "options": [
+   "Order! India. Explain."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Our ten digits, zero included, started in India.",
+  "options": [
+   "Our ten digits, zero included, started in India."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "But Baghdad taught them to the world!",
+  "options": [
+   "But Baghdad taught them to the world!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "True. So... what book?",
+  "options": [
+   "True. So... what book?"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one.",
+  "options": [
+   "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "Its title... On the Calculation with Hindu Numerals.",
+  "options": [
+   "Its title... On the Calculation with Hindu Numerals."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Case closed. India invented them. Baghdad delivered them.",
+  "options": [
+   "Case closed. India invented them. Baghdad delivered them."
+  ]
+ }
+]
