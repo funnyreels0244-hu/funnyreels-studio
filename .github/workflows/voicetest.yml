@@ -1,0 +1,48 @@
+name: voicetest
+# Free voice test: Phonon 31m (Apache-2.0) and Ming-3.0-tts-0.5b (MIT) on GitHub's CPU machines.
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  phonon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q ptts soundfile numpy
+      - run: python3 tools/voicetest/phonon_test.py
+      - uses: actions/upload-artifact@v4
+        with: { name: phonon, path: /tmp/vt }
+  ming:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git clone -q --depth 1 https://github.com/inclusionAI/Ming-3.0-tts.git
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.6.0 torchaudio==2.6.0
+          pip install -q transformers==4.46.3 tokenizers accelerate==1.3.0 huggingface_hub numpy soundfile==0.12.1 tqdm loguru x_transformers==2.9.2 diffusers==0.33.0 onnxruntime inflect einops packaging
+          free -g; nproc
+      - run: python3 tools/voicetest/ming_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ming, path: /tmp/vt }
+  publish:
+    needs: [phonon, ming]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/arts }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q faster-whisper==1.2.1
+          python3 tools/voicetest/check.py || true
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw && git checkout -q -B media
+          mkdir -p voicetest && rm -f voicetest/*
+          for f in /tmp/arts/*/*dialogue.wav /tmp/arts/*/*sampler.wav /tmp/arts/*/ming_ref_*.wav; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -b:a 128k "voicetest/$(basename "${f%.wav}").mp3"; done
+          cp /tmp/arts/*/*.json /tmp/arts/check.json voicetest/ 2>/dev/null || true
+          ls -la voicetest
+          git add voicetest && git commit -qm "voicetest results" && git push -q origin media
