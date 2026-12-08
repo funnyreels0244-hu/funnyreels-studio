@@ -78,8 +78,18 @@
   },
   "media": {
    "coffee": "e6df85a0-d0e8-4e25-bee6-6836484a828e",
-   "tt_4": "757a6e8b-d689-49f5-b143-e3f2589e9629"
+   "tt_4": "757a6e8b-d689-49f5-b143-e3f2589e9629",
+   "paper": "0f7b37b6-2b1c-4cc7-9b5c-122918d38a3b",
+   "croissant": "056e65f5-270d-40b4-9c06-999a626ef8a9",
+   "football": "d6b30604-90cd-4d63-bef1-590eddba85e7"
   },
-  "todo": "Fri/Sat Country Court posts once Tue posts free Buffer slots (IG/TT cap 10). Hold numbers/chess-iran pending Asem flag question."
+  "todo": "IG/TT queues full (10). Add IG croissant/football + TT next after Tue posts go out. Hold chess (Iran flag text) + numbers (Iraq flag text) pending Asem.",
+  "fri_sun": {
+   "yt_paper": "6b17d8c130bc24b3251b222d",
+   "yt_croissant": "6b17d8c2da1cd13e109d0bd4",
+   "yt_football": "6b17d8c330bc24b3251b252d",
+   "ig_paper": "6b17d8c4d6ddc93db1e3c420",
+   "tt_football": "6b17d8c57bafc6fa27dbe9f7"
+  }
  }
 }
