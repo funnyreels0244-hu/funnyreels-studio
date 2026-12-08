@@ -1,0 +1,94 @@
+[
+ {
+  "i": 0,
+  "who": "de",
+  "voice": "Edwin",
+  "text": "Printing? Germany. Gutenberg. Fourteen fifty.",
+  "options": [
+   "Printing? Germany. Gutenberg. Fourteen fifty."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "kr",
+  "voice": "Harper",
+  "text": "Cute. We printed a whole book with metal letters in thirteen seventy seven.",
+  "options": [
+   "Cute. We printed a whole book with metal letters in thirteen seventy seven."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "de",
+  "voice": "Edwin",
+  "text": "What?!",
+  "options": [
+   "What?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Korea. Proof.",
+  "options": [
+   "Order! Korea. Proof."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "kr",
+  "voice": "Harper",
+  "text": "It's called Jikji. It's still sitting in a library in Paris.",
+  "options": [
+   "It's called Jikji. It's still sitting in a library in Paris.",
+   "It's called Jick-jee. It's still sitting in a library in Paris.",
+   "It's called Jik jee. It's still sitting in a library in Paris."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "de",
+  "voice": "Edwin",
+  "text": "Okay... but my press printed fast. Thousands of pages.",
+  "options": [
+   "Okay... but my press printed fast. Thousands of pages."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Who made movable letters first?",
+  "options": [
+   "Not so fast. Who made movable letters first?"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "kr",
+  "voice": "Harper",
+  "text": "China?",
+  "options": [
+   "China?"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "China. Clay letters, around the year ten forty.",
+  "options": [
+   "China. Clay letters, around the year ten forty."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "China made the letters. Korea made them metal. Germany made it go viral.",
+  "options": [
+   "China made the letters. Korea made them metal. Germany made it go viral."
+  ]
+ }
+]

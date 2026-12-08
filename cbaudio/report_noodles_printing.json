@@ -1,0 +1,835 @@
+{
+ "noodles": [
+  {
+   "i": 0,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Pasta? Italian. End of story.",
+   "options": [
+    "Pasta? Italian. End of story."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Pasta Italian end of story",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Pasta Italian end of story"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Pasta. Italian. End of story."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Pasta Italian end of story"
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "They dug up a bowl of our noodles. Four thousand years old.",
+   "options": [
+    "They dug up a bowl of our noodles. Four thousand years old."
+   ],
+   "wer": [
+    0.167,
+    0.261
+   ],
+   "heard": "they dug up a bowl of our noodles, 4,000 years old.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.167,
+      0.261
+     ],
+     "line01_o0_s4242.wav",
+     "they dug up a bowl of our noodles, 4,000 years old."
+    ],
+    [
+     [
+      0.167,
+      0.261
+     ],
+     "line01_o0_s7.wav",
+     "they dug up a bowl of our noodles, 4,000 years old."
+    ],
+    [
+     [
+      0.167,
+      0.261
+     ],
+     "line01_o0_s99.wav",
+     "they dug up a bowl of our noodles, 4,000 years old."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Impossible!",
+   "options": [
+    "Impossible!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Impossible",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Impossible"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Impossible"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Impossible"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! China. Go on.",
+   "options": [
+    "Order! China. Go on."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "order China go on",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "order China go on"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order China go on"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. China. Go on."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "Admit it. Marco Polo brought noodles to Italy.",
+   "options": [
+    "Admit it. Marco Polo brought noodles to Italy."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Admit it, Marco Polo brought noodles to Italy.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "Admit it, Marco Polo brought noodles to Italy."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "Admit it, Marco Polo brought noodles to Italy."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "Admit it. Marco Polo brought noodles to Italy."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Lies! Sicily had pasta before he was even born!",
+   "options": [
+    "Lies! Sicily had pasta before he was even born!"
+   ],
+   "wer": [
+    0.111,
+    0.054
+   ],
+   "heard": "Lies, Sicily had pastor before he was even born.",
+   "take": "line05_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.111,
+      0.054
+     ],
+     "line05_o0_s7.wav",
+     "Lies, Sicily had pastor before he was even born."
+    ],
+    [
+     [
+      0.111,
+      0.054
+     ],
+     "line05_o0_s99.wav",
+     "Lies, Sicily had pastor before he was even born."
+    ],
+    [
+     [
+      0.222,
+      0.162
+     ],
+     "line05_o0_s4242.wav",
+     "Lies, Sicily had passed her before he was even born."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Italy is right. The Marco Polo story is a myth.",
+   "options": [
+    "Italy is right. The Marco Polo story is a myth."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Italy is right. The Marco Polo story is a myth.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Italy is right. The Marco Polo story is a myth."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Italy is right. The Marco Polo story is a myth."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Italy is right. The Marco Polo story is a myth."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "But the first noodles... still mine?",
+   "options": [
+    "But the first noodles... still mine?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "but the first noodles still mine.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "but the first noodles still mine."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "but the first noodles, still mine."
+    ],
+    [
+     [
+      0.167,
+      0.111
+     ],
+     "line07_o0_s7.wav",
+     "that the first noodles still mine."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "First noodles? China. Best pasta? Italy. Marco Polo? Innocent.",
+   "options": [
+    "First noodles? China. Best pasta? Italy. Marco Polo? Innocent."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "First noodles? China. Best pasta? Italy. Marco Polo. Innocent.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "First noodles? China. Best pasta? Italy. Marco Polo. Innocent."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "First noodles? China. Best pasta? Italy. Marco Polo. Innocent."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "First noodles? China. Best pasta? Italy. Marco Polo? Innocent."
+    ]
+   ]
+  }
+ ],
+ "printing": [
+  {
+   "i": 0,
+   "who": "de",
+   "voice": "Edwin",
+   "text": "Printing? Germany. Gutenberg. Fourteen fifty.",
+   "options": [
+    "Printing? Germany. Gutenberg. Fourteen fifty."
+   ],
+   "wer": [
+    0.4,
+    0.351
+   ],
+   "heard": "printing, Germany, Gutenberg, 1450.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.4,
+      0.351
+     ],
+     "line00_o0_s4242.wav",
+     "printing, Germany, Gutenberg, 1450."
+    ],
+    [
+     [
+      0.4,
+      0.351
+     ],
+     "line00_o0_s7.wav",
+     "printing, Germany, Gutenberg, 1450."
+    ],
+    [
+     [
+      0.4,
+      0.351
+     ],
+     "line00_o0_s99.wav",
+     "printing, Germany, Gutenberg, 1450."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "kr",
+   "voice": "Harper",
+   "text": "Cute. We printed a whole book with metal letters in thirteen seventy seven.",
+   "options": [
+    "Cute. We printed a whole book with metal letters in thirteen seventy seven."
+   ],
+   "wer": [
+    0.231,
+    0.328
+   ],
+   "heard": "Cute. We printed a whole book with metal letters in 1377.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.231,
+      0.328
+     ],
+     "line01_o0_s4242.wav",
+     "Cute. We printed a whole book with metal letters in 1377."
+    ],
+    [
+     [
+      0.231,
+      0.328
+     ],
+     "line01_o0_s7.wav",
+     "Cute. We printed a whole book with metal letters in 1377."
+    ],
+    [
+     [
+      0.231,
+      0.328
+     ],
+     "line01_o0_s99.wav",
+     "Cute. We printed a whole book with metal letters in 1377."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "voice": "Edwin",
+   "text": "What?!",
+   "options": [
+    "What?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "What?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "What?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "What?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "What?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Korea. Proof.",
+   "options": [
+    "Order! Korea. Proof."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Korea. Proof.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. Korea. Proof."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. Korea. Proof."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order Korea proof"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "kr",
+   "voice": "Harper",
+   "text": "It's called Jikji. It's still sitting in a library in Paris.",
+   "options": [
+    "It's called Jikji. It's still sitting in a library in Paris.",
+    "It's called Jick-jee. It's still sitting in a library in Paris.",
+    "It's called Jik jee. It's still sitting in a library in Paris."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "It's called Jikji. It's still sitting in a library in Paris.",
+   "take": "line04_o1_s99.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o1_s99.wav",
+     "It's called Jikji. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.077,
+      0.043
+     ],
+     "line04_o0_s99.wav",
+     "It's called Jiqui. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.077,
+      0.065
+     ],
+     "line04_o0_s4242.wav",
+     "It's called JQI. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.077,
+      0.065
+     ],
+     "line04_o1_s4242.wav",
+     "It's called JICG. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.077,
+      0.065
+     ],
+     "line04_o1_s7.wav",
+     "It's called JICG. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.077,
+      0.087
+     ],
+     "line04_o0_s7.wav",
+     "It's called GICU. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.154,
+      0.065
+     ],
+     "line04_o2_s4242.wav",
+     "It's called JIC-G. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.154,
+      0.065
+     ],
+     "line04_o2_s7.wav",
+     "It's called JIC-G. It's still sitting in a library in Paris."
+    ],
+    [
+     [
+      0.154,
+      0.065
+     ],
+     "line04_o2_s99.wav",
+     "It's called JIC-G. It's still sitting in a library in Paris."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "de",
+   "voice": "Edwin",
+   "text": "Okay... but my press printed fast. Thousands of pages.",
+   "options": [
+    "Okay... but my press printed fast. Thousands of pages."
+   ],
+   "wer": [
+    0.111,
+    0.049
+   ],
+   "heard": "OK, but my press printed fast. Thousands of pages.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.111,
+      0.049
+     ],
+     "line05_o0_s4242.wav",
+     "OK, but my press printed fast. Thousands of pages."
+    ],
+    [
+     [
+      0.111,
+      0.049
+     ],
+     "line05_o0_s7.wav",
+     "OK, but my press printed fast. Thousands of pages."
+    ],
+    [
+     [
+      0.111,
+      0.049
+     ],
+     "line05_o0_s99.wav",
+     "OK, but my press printed fast. Thousands of pages."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who made movable letters first?",
+   "options": [
+    "Not so fast. Who made movable letters first?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Who made movable letters first?",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Not so fast. Who made movable letters first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Not so fast. Who made movable letters first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Not so fast. Who made movable letters first?"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "kr",
+   "voice": "Harper",
+   "text": "China?",
+   "options": [
+    "China?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "China?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "China?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "China?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "China?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "China. Clay letters, around the year ten forty.",
+   "options": [
+    "China. Clay letters, around the year ten forty."
+   ],
+   "wer": [
+    0.25,
+    0.216
+   ],
+   "heard": "China clay letters around the year 1040",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.216
+     ],
+     "line08_o0_s4242.wav",
+     "China clay letters around the year 1040"
+    ],
+    [
+     [
+      0.25,
+      0.216
+     ],
+     "line08_o0_s7.wav",
+     "China clay letters around the year 1040"
+    ],
+    [
+     [
+      0.25,
+      0.216
+     ],
+     "line08_o0_s99.wav",
+     "China clay letters around the year 1040"
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "China made the letters. Korea made them metal. Germany made it go viral.",
+   "options": [
+    "China made the letters. Korea made them metal. Germany made it go viral."
+   ],
+   "wer": [
+    0.077,
+    0.018
+   ],
+   "heard": "China made the letters, Korea made the metal, Germany made it go viral.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.077,
+      0.018
+     ],
+     "line09_o0_s4242.wav",
+     "China made the letters, Korea made the metal, Germany made it go viral."
+    ],
+    [
+     [
+      0.077,
+      0.018
+     ],
+     "line09_o0_s7.wav",
+     "China made the letters. Korea made the metal. Germany made it go viral."
+    ],
+    [
+     [
+      0.077,
+      0.018
+     ],
+     "line09_o0_s99.wav",
+     "China made the letters. Korea made the metal. Germany made it go viral."
+    ]
+   ]
+  }
+ ]
+}
