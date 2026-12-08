@@ -31,7 +31,13 @@
    "who": "fr",
    "text": "The croissant? Pure French. Like me.",
    "mood": "smug",
-   "prop": "croissant"
+   "prop": "croissant",
+   "say_options": [
+    "The croissant? Pure French. Like me.",
+    "The kwah-sahnt? Pure French. Like me.",
+    "The kruh-sahnt? Pure French. Like me."
+   ],
+   "check": "The croissant pure French like me"
   },
   {
    "who": "at",

@@ -29,10 +29,15 @@
  "lines": [
   {
    "who": "iq",
-   "text": "1, 2, 3... ARABIC numerals. Mine.",
-   "say": "One, two, three... Arabic numerals. Mine.",
+   "text": "1, 2, 3... ARABIC numerals. They're MINE.",
+   "say": "One, two, three... Arabic numerals. They're mine.",
    "mood": "smug",
-   "prop": "digits"
+   "prop": "digits",
+   "say_options": [
+    "One, two, three... Arabic numerals. They're mine.",
+    "One, two, three... Arabic numerals. All mine!"
+   ],
+   "check": "One two three Arabic numerals they're mine"
   },
   {
    "who": "in",
@@ -81,7 +86,13 @@
    "mood": "smug",
    "react": {
     "iq": "sad"
-   }
+   },
+   "say_options": [
+    "Around eight twenty five, a scholar in Baghdad, al Khwarizmi, wrote the famous one.",
+    "Around eight twenty five, a scholar in Baghdad, al Khwa-rizmi, wrote the famous one.",
+    "Around eight twenty five, a scholar in Baghdad, al Kwa-riz-mee, wrote the famous one."
+   ],
+   "check": "Around 825 a scholar in Baghdad al Khwarizmi wrote the famous one"
   },
   {
    "who": "iq",
@@ -98,7 +109,13 @@
      "at": 1.5
     }
    ],
-   "payoff": true
+   "payoff": true,
+   "say_options": [
+    "Its title... On the Calculation with Hindu Numerals.",
+    "Its title... On the Calculation, with Hindu numerals.",
+    "Its title... On the Calculation with Hindu New-mer-als."
+   ],
+   "check": "Its title on the calculation with Hindu numerals"
   },
   {
    "who": "un",

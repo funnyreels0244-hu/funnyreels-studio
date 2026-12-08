@@ -68,7 +68,13 @@
    "text": "Cuju. It means kick ball. China, over 2,000 years ago.",
    "say": "Cuju. It means kick ball. China, over two thousand years ago.",
    "mood": "happy",
-   "prop": "ball"
+   "prop": "ball",
+   "say_options": [
+    "Tsoo-joo. It means kick ball. China, over two thousand years ago.",
+    "Kuju. It means kick ball. China, over two thousand years ago.",
+    "Tsu-ju. It means kick ball. China, over two thousand years ago."
+   ],
+   "check": "Kuju it means kick ball China over two thousand years ago"
   },
   {
    "who": "gb-eng",
