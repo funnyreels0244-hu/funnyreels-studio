@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Chess? I invented it."
+ },
+ {
+  "i": 1,
+  "who": "ir",
+  "voice": "Preston",
+  "text": "Then why do you say my words when you win?"
+ },
+ {
+  "i": 2,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "What words?"
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! India. Proof."
+ },
+ {
+  "i": 4,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Chaturanga. India. Fifteen hundred years ago."
+ },
+ {
+  "i": 5,
+  "who": "ir",
+  "voice": "Preston",
+  "text": "Then it came to Persia. And we named the ending."
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Named it what?"
+ },
+ {
+  "i": 7,
+  "who": "ir",
+  "voice": "Preston",
+  "text": "When the king is trapped, we say... shah mat."
+ },
+ {
+  "i": 8,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Shah mat... checkmate?!"
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "India made the game. Persia gave it its last word."
+ }
+]

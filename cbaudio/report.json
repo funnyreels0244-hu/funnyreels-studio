@@ -1,0 +1,698 @@
+{
+ "chess": [
+  {
+   "i": 0,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Chess? I invented it.",
+   "wer": 0.0,
+   "heard": "chess, I invented it.",
+   "take": "line00_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "chess, I invented it."
+    ],
+    [
+     0.0,
+     "chess, I invented it."
+    ],
+    [
+     0.0,
+     "Chess? I invented it."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "ir",
+   "voice": "Preston",
+   "text": "Then why do you say my words when you win?",
+   "wer": 0.0,
+   "heard": "Then why do you say my words when you win?",
+   "take": "line01_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Then why do you say my words when you win?"
+    ],
+    [
+     0.0,
+     "Then why do you say my words when you win?"
+    ],
+    [
+     0.0,
+     "Then why do you say my words when you win?"
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "What words?",
+   "wer": 0.0,
+   "heard": "What words?",
+   "take": "line02_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "What words?"
+    ],
+    [
+     0.0,
+     "What words?"
+    ],
+    [
+     0.0,
+     "What words?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! India. Proof.",
+   "wer": 0.0,
+   "heard": "Order. India. Proof.",
+   "take": "line03_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Order. India. Proof."
+    ],
+    [
+     0.0,
+     "Order India proof"
+    ],
+    [
+     0.0,
+     "Order. India. Proof."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Chaturanga. India. Fifteen hundred years ago.",
+   "wer": 0.333,
+   "heard": "Chaturanga, India, 1500 years ago.",
+   "take": "line04_s4242.wav",
+   "all": [
+    [
+     0.333,
+     "Chaturanga, India, 1500 years ago."
+    ],
+    [
+     0.5,
+     "Chachuranga, India 1500 years ago."
+    ],
+    [
+     0.5,
+     "Chachuranga, India 1500 years ago."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ir",
+   "voice": "Preston",
+   "text": "Then it came to Persia. And we named the ending.",
+   "wer": 0.0,
+   "heard": "then it came to Persia and we named the ending.",
+   "take": "line05_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "then it came to Persia and we named the ending."
+    ],
+    [
+     0.0,
+     "Then it came to Persia, and we named the ending."
+    ],
+    [
+     0.0,
+     "Then it came to Persia, and we named the ending."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Named it what?",
+   "wer": 0.0,
+   "heard": "Named it what?",
+   "take": "line06_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Named it what?"
+    ],
+    [
+     0.0,
+     "Named it what?"
+    ],
+    [
+     0.0,
+     "Named it what?"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "ir",
+   "voice": "Preston",
+   "text": "When the king is trapped, we say... shah mat.",
+   "wer": 0.0,
+   "heard": "When the king is trapped, we say, Shah Mat.",
+   "take": "line07_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "When the king is trapped, we say, Shah Mat."
+    ],
+    [
+     0.0,
+     "When the king is trapped, we say, Shah Mat."
+    ],
+    [
+     0.222,
+     "When the king is trapped, we say, Shao Man."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Shah mat... checkmate?!",
+   "wer": 0.667,
+   "heard": "Sean Matt. Checkmate.",
+   "take": "line08_s4242.wav",
+   "all": [
+    [
+     0.667,
+     "Sean Matt. Checkmate."
+    ],
+    [
+     0.667,
+     "Shawmat. Checkmate?"
+    ],
+    [
+     1.333,
+     "Sean Matt. Check me?"
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "India made the game. Persia gave it its last word.",
+   "wer": 0.0,
+   "heard": "India made the game. Persia gave it its last word.",
+   "take": "line09_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "India made the game. Persia gave it its last word."
+    ],
+    [
+     0.0,
+     "India made the game. Persia gave it its last word."
+    ],
+    [
+     0.0,
+     "India made the game. Persia gave it its last word."
+    ]
+   ]
+  }
+ ],
+ "coffee": [
+  {
+   "i": 0,
+   "who": "ye",
+   "voice": "Easton",
+   "text": "Coffee is mine!",
+   "wer": 0.0,
+   "heard": "Coffee is mine.",
+   "take": "line00_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Coffee is mine."
+    ],
+    [
+     0.0,
+     "coffee is mine."
+    ],
+    [
+     0.0,
+     "Coffee is mine."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "et",
+   "voice": "Zoey",
+   "text": "Excuse me? It grows in my mountains!",
+   "wer": 0.0,
+   "heard": "Excuse me? It grows in my mountains.",
+   "take": "line01_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Excuse me? It grows in my mountains."
+    ],
+    [
+     0.0,
+     "Excuse me? It grows in my mountains."
+    ],
+    [
+     0.0,
+     "Excuse me? It grows in my mountains."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Proof. Now.",
+   "wer": 0.0,
+   "heard": "Order. Proof. Now.",
+   "take": "line02_s7.wav",
+   "all": [
+    [
+     0.0,
+     "Order. Proof. Now."
+    ],
+    [
+     0.0,
+     "Order. Proof. Now."
+    ],
+    [
+     0.333,
+     "Order. Fruf. Now."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "et",
+   "voice": "Zoey",
+   "text": "The coffee plant grows wild in Ethiopia.",
+   "wer": 0.0,
+   "heard": "The coffee plant grows wild in Ethiopia.",
+   "take": "line03_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "The coffee plant grows wild in Ethiopia."
+    ],
+    [
+     0.0,
+     "The coffee plant grows wild in Ethiopia."
+    ],
+    [
+     0.0,
+     "The coffee plant grows wild in Ethiopia."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "ye",
+   "voice": "Easton",
+   "text": "A plant is not a drink.",
+   "wer": 0.0,
+   "heard": "A plant is not a drink.",
+   "take": "line04_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "A plant is not a drink."
+    ],
+    [
+     0.0,
+     "A plant is not a drink."
+    ],
+    [
+     0.0,
+     "A plant is not a drink."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "So who drank it first?",
+   "wer": 0.0,
+   "heard": "So who drank it first?",
+   "take": "line05_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "So who drank it first?"
+    ],
+    [
+     0.0,
+     "So who drank it first?"
+    ],
+    [
+     0.0,
+     "So who drank it first?"
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "ye",
+   "voice": "Easton",
+   "text": "Oldest proof? Yemen. The fourteen hundreds.",
+   "wer": 0.333,
+   "heard": "Oldest proof? Yemen. The 1400s.",
+   "take": "line06_s4242.wav",
+   "all": [
+    [
+     0.333,
+     "Oldest proof? Yemen. The 1400s."
+    ],
+    [
+     0.333,
+     "Oldest proof? Yemen. The 1400s."
+    ],
+    [
+     0.333,
+     "Oldest proof? Yemen. The 1400s."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "et",
+   "voice": "Zoey",
+   "text": "But why were you drinking it?",
+   "wer": 0.0,
+   "heard": "but why were you drinking it?",
+   "take": "line07_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "but why were you drinking it?"
+    ],
+    [
+     0.0,
+     "but why were you drinking it?"
+    ],
+    [
+     0.0,
+     "But why were you drinking it?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "ye",
+   "voice": "Easton",
+   "text": "To stay awake... and pray all night.",
+   "wer": 0.0,
+   "heard": "to stay awake and pray all night.",
+   "take": "line08_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "to stay awake and pray all night."
+    ],
+    [
+     0.0,
+     "to stay awake and pray all night."
+    ],
+    [
+     0.0,
+     "to stay awake and pray all night."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Ethiopia grew it. Yemen woke up the world.",
+   "wer": 0.0,
+   "heard": "Ethiopia grew it. Yemen woke up the world.",
+   "take": "line09_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Ethiopia grew it. Yemen woke up the world."
+    ],
+    [
+     0.0,
+     "Ethiopia grew it. Yemen woke up the world."
+    ],
+    [
+     0.0,
+     "Ethiopia grew it. Yemen woke up the world."
+    ]
+   ]
+  }
+ ],
+ "paper": [
+  {
+   "i": 0,
+   "who": "eg",
+   "voice": "Zoey",
+   "text": "Paper? Egypt. Forty five hundred years ago.",
+   "wer": 0.429,
+   "heard": "Paper, Egypt, 4,500 years ago.",
+   "take": "line00_s4242.wav",
+   "all": [
+    [
+     0.429,
+     "Paper, Egypt, 4,500 years ago."
+    ],
+    [
+     0.429,
+     "Paper, Egypt, 4500 years ago."
+    ],
+    [
+     0.429,
+     "Paper, Egypt, 4500 years ago."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "That's not paper. That's a plant sandwich.",
+   "wer": 0.0,
+   "heard": "That's not paper. That's a plant sandwich.",
+   "take": "line01_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "That's not paper. That's a plant sandwich."
+    ],
+    [
+     0.0,
+     "That's not paper. That's a plant sandwich."
+    ],
+    [
+     0.0,
+     "That's not paper. That's a plant sandwich."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "eg",
+   "voice": "Zoey",
+   "text": "Excuse me?!",
+   "wer": 0.0,
+   "heard": "Excuse me?",
+   "take": "line02_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Excuse me?"
+    ],
+    [
+     0.0,
+     "Excuse me?"
+    ],
+    [
+     0.0,
+     "Excuse me?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! China. Explain.",
+   "wer": 0.0,
+   "heard": "order China explain",
+   "take": "line03_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "order China explain"
+    ],
+    [
+     0.0,
+     "Order. China. Explain."
+    ],
+    [
+     0.0,
+     "Order. China. Explain."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "Papyrus is plant strips pressed flat.",
+   "wer": 0.0,
+   "heard": "Papyrus is plant strips pressed flat.",
+   "take": "line04_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Papyrus is plant strips pressed flat."
+    ],
+    [
+     0.0,
+     "Papyrus is plant strips pressed flat."
+    ],
+    [
+     0.0,
+     "Papyrus is plant strips pressed flat."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "Real paper? Fibers mashed to mush, dried into a sheet. China. Two thousand years ago.",
+   "wer": 0.133,
+   "heard": "Real paper? Fibers mashed to mush, dried into a sheet. China. 2000 years ago.",
+   "take": "line05_s4242.wav",
+   "all": [
+    [
+     0.133,
+     "Real paper? Fibers mashed to mush, dried into a sheet. China. 2000 years ago."
+    ],
+    [
+     0.133,
+     "Real paper? Fibers mashed to mush, dried into a sheet. China. 2000 years ago."
+    ],
+    [
+     0.133,
+     "Real paper? Fibers mashed to mush, dried into a sheet. China. 2000 years ago."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "eg",
+   "voice": "Zoey",
+   "text": "So... I lose?",
+   "wer": 0.0,
+   "heard": "So, I lose?",
+   "take": "line06_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "So, I lose?"
+    ],
+    [
+     0.0,
+     "So, I lose?"
+    ],
+    [
+     0.0,
+     "So, I lose?"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Where does the word paper come from?",
+   "wer": 0.0,
+   "heard": "Not so fast. Where does the word paper come from?",
+   "take": "line07_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "Not so fast. Where does the word paper come from?"
+    ],
+    [
+     0.0,
+     "Not so fast. Where does the word paper come from?"
+    ],
+    [
+     0.0,
+     "Not so fast. Where does the word paper come from?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "eg",
+   "voice": "Zoey",
+   "text": "Papyrus.",
+   "wer": 1.0,
+   "heard": "Papiers",
+   "take": "line08_s4242.wav",
+   "all": [
+    [
+     1.0,
+     "Papiers"
+    ],
+    [
+     1.0,
+     "Papiers"
+    ],
+    [
+     1.0,
+     "Papiers"
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "China made paper. Egypt gave it its name.",
+   "wer": 0.0,
+   "heard": "China made paper. Egypt gave it its name.",
+   "take": "line09_s4242.wav",
+   "all": [
+    [
+     0.0,
+     "China made paper. Egypt gave it its name."
+    ],
+    [
+     0.0,
+     "China made paper. Egypt gave it its name."
+    ],
+    [
+     0.0,
+     "China made paper. Egypt gave it its name."
+    ]
+   ]
+  }
+ ]
+}
