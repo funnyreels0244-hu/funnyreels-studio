@@ -907,9 +907,14 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
             far = W - 215 if ax < W / 2 else 215
             if cast[ln["who"]]["slot"] == "judge":
                 far = W - 215
+            # the wall sign text and the flag banners count as things not to cover too
+            for wx0, wy0, wx1, wy1, rep in ((W / 2 - 250, 690, W / 2 + 250, 800, 2), (W / 2 - 160, 400, W / 2 + 160, 720, 1), (95, 392, 335, 590, 1), (W - 335, 392, W - 95, 590, 1)):
+                p0 = to_screen(wx0, wy0, cam, BACKF); p1 = to_screen(wx1, wy1, cam, BACKF)
+                boxes.extend([(p0[0], p0[1], p1[0], p1[1])] * rep)
             # try a few spots/sizes, keep the one that covers the least ball (faces stay clear in close-ups)
             best = None
-            for k, (cx_, cy_, sz) in enumerate([(far, 700, 330), (far, 1080, 330), (W - far, 700, 330), (far, 1500, 300), (W - far, 1500, 300), (far, 640, 260), (far, 1120, 260), (W - far, 640, 260), (far, 600, 210)]):
+            far2 = 170 if far < W / 2 else W - 170
+            for k, (cx_, cy_, sz) in enumerate([(far, 700, 330), (far2, 735, 260), (far, 1080, 330), (W - far, 700, 330), (far, 1500, 300), (W - far, 1500, 300), (far, 640, 260), (far, 1120, 260), (W - far, 640, 260), (far, 600, 210)]):
                 bx = (cx_ - sz / 2, cy_ - sz / 2, cx_ + sz / 2, cy_ + sz / 2)
                 ov = sum(max(0, min(bx[2], q[2]) - max(bx[0], q[0])) * max(0, min(bx[3], q[3]) - max(bx[1], q[1])) for q in boxes)
                 score = ov / (sz * sz) + 0.03 * k
