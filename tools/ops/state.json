@@ -83,13 +83,45 @@
    "croissant": "056e65f5-270d-40b4-9c06-999a626ef8a9",
    "football": "d6b30604-90cd-4d63-bef1-590eddba85e7"
   },
-  "todo": "IG/TT queues full (10). Add IG croissant/football + TT next after Tue posts go out. Hold chess (Iran flag text) + numbers (Iraq flag text) pending Asem.",
+  "todo": "Thu TT compile (coffee chess paper croissant) still v3 render. Hold chess-only + numbers posts pending Asem flag answer. Long video who-did-it-first-ep1-8 (9:24) built; upload after 3AM ET quota reset, publish Thu 4PM ET.",
   "fri_sun": {
    "yt_paper": "6b17d8c130bc24b3251b222d",
    "yt_croissant": "6b17d8c2da1cd13e109d0bd4",
    "yt_football": "6b17d8c330bc24b3251b252d",
    "ig_paper": "6b17d8c4d6ddc93db1e3c420",
    "tt_football": "6b17d8c57bafc6fa27dbe9f7"
+  },
+  "media_v4": {
+   "coffee": "7e08b87c-69eb-452e-bd38-64389ef9ac04",
+   "paper": "2c5dbe3b-9c48-44a2-a15b-4b27d03106ee",
+   "croissant": "4cfb38dc-8ea6-4b1f-9b22-f3017914168f",
+   "football": "005d7264-265e-4205-ac80-b46f1002156d",
+   "printing": "a3e3c42c-8ba9-43b0-a81b-c64a7868ab57",
+   "noodles": "f758ed96-5157-4188-a895-0fe9b51ab228",
+   "tt2": "0abfe1cb-af93-4dfe-b288-437c655eb8ac"
+  },
+  "posts_added_dec9": {
+   "ig_croissant": "6b18bc42ee4647a4ea4b4396",
+   "ig_football": "6b18bc4303621d50715b202d",
+   "ig_printing": "6b18bc446c8b830c75ecf8ab",
+   "ig_noodles": "6b18bc4503621d50715b20b2",
+   "yt_printing": "6b18bc46e1411cd087690d4a",
+   "yt_noodles": "6b18bc4894ff6218562ffd65",
+   "tt_fri_now_compile2": "6b17d8c57bafc6fa27dbe9f7"
   }
+ },
+ "LF": {
+  "name": "who-did-it-first-ep1-8",
+  "chapters": [
+   "0:00 EP.1 hospitals",
+   "1:09 EP.2 perfume",
+   "2:24 EP.3 coffeehouse",
+   "3:33 EP.4 gunpowder",
+   "4:43 EP.5 hammam",
+   "5:56 EP.6 baklava",
+   "7:03 EP.7 shawarma",
+   "8:11 EP.8 ibn khaldun"
+  ],
+  "publish": "2026-12-10T21:00:00Z"
  }
 }
