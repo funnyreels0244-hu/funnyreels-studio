@@ -1,0 +1,85 @@
+[
+ {
+  "i": 0,
+  "who": "us",
+  "voice": "Russell",
+  "text": "The light bulb? Edison. USA. Everybody knows.",
+  "options": [
+   "The light bulb? Edison. USA. Everybody knows."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "gb-eng",
+  "voice": "Toby",
+  "text": "Everybody's wrong. Joseph Swan. England. He lit it first.",
+  "options": [
+   "Everybody's wrong. Joseph Swan. England. He lit it first."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "us",
+  "voice": "Russell",
+  "text": "Prove it!",
+  "options": [
+   "Prove it!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! England. Proof.",
+  "options": [
+   "Order! England. Proof."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "gb-eng",
+  "voice": "Toby",
+  "text": "February eighteen seventy nine. Newcastle. Seven hundred people watched my bulb glow.",
+  "options": [
+   "February eighteen seventy nine. Newcastle. Seven hundred people watched my bulb glow."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "gb-eng",
+  "voice": "Toby",
+  "text": "Edison's worked in October. Eight months later.",
+  "options": [
+   "Edison's worked in October. Eight months later."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "us",
+  "voice": "Russell",
+  "text": "Ours lasted longer though.",
+  "options": [
+   "Ours lasted longer though."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Who won the fight? Nobody.",
+  "options": [
+   "Not so fast. Who won the fight? Nobody."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Eighteen eighty three. They teamed up. One company. Ediswan.",
+  "options": [
+   "Eighteen eighty three. They teamed up. One company. Ediswan.",
+   "Eighteen eighty three. They teamed up. One company. Eddy-swan.",
+   "Eighteen eighty three. They teamed up. One company. Edi-swan."
+  ]
+ }
+]

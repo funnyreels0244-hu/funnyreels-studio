@@ -1,0 +1,1281 @@
+{
+ "airplane": [
+  {
+   "i": 0,
+   "who": "us",
+   "voice": "Russell",
+   "text": "The airplane? USA. Wright brothers. Nineteen oh three.",
+   "options": [
+    "The airplane? USA. Wright brothers. Nineteen oh three."
+   ],
+   "wer": [
+    0.375,
+    0.349
+   ],
+   "heard": "The airplane? USA. Wright Brothers. 1903.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.375,
+      0.349
+     ],
+     "line00_o0_s4242.wav",
+     "The airplane? USA. Wright Brothers. 1903."
+    ],
+    [
+     [
+      0.375,
+      0.349
+     ],
+     "line00_o0_s7.wav",
+     "The airplane? USA. Wright Brothers. 1903."
+    ],
+    [
+     [
+      0.75,
+      0.349
+     ],
+     "line00_o0_s99.wav",
+     "The airplane? U.S.A. Wright Brothers, 1903."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "br",
+   "voice": "Micah",
+   "text": "Wrong. Santos Dumont. Brazil. Nineteen oh six.",
+   "options": [
+    "Wrong. Santos-Dumont. Brazil. Nineteen oh six.",
+    "Wrong. Santos Dumont. Brazil. Nineteen oh six.",
+    "Wrong. Sahn-tos Doo-mon. Brazil. Nineteen oh six."
+   ],
+   "wer": [
+    0.429,
+    0.361
+   ],
+   "heard": "Wrong. Santos Dumont, Brazil, 1906.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o0_s4242.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o0_s7.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o0_s99.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o1_s4242.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o1_s7.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o1_s99.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o2_s4242.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o2_s7.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ],
+    [
+     [
+      0.429,
+      0.361
+     ],
+     "line01_o2_s99.wav",
+     "Wrong. Santos Dumont, Brazil, 1906."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Nineteen oh six comes after nineteen oh three!",
+   "options": [
+    "Nineteen oh six comes after nineteen oh three!"
+   ],
+   "wer": [
+    0.75,
+    0.737
+   ],
+   "heard": "1906 comes after 1903.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.75,
+      0.737
+     ],
+     "line02_o0_s4242.wav",
+     "1906 comes after 1903."
+    ],
+    [
+     [
+      0.75,
+      0.737
+     ],
+     "line02_o0_s7.wav",
+     "1906 comes after 1903."
+    ],
+    [
+     [
+      0.75,
+      0.737
+     ],
+     "line02_o0_s99.wav",
+     "1906 comes after 1903."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Brazil. Explain.",
+   "options": [
+    "Order! Brazil. Explain."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Brazil. Explain.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. Brazil. Explain."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. Brazil. Explain."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. Brazil. Explain."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "br",
+   "voice": "Micah",
+   "text": "Your plane took off from a rail. Mine took off on its own wheels.",
+   "options": [
+    "Your plane took off from a rail. Mine took off on its own wheels."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your plane took off from a rail. Mine took off on its own wheels.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "Your plane took off from a rail. Mine took off on its own wheels."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "Your plane took off from a rail. Mine took off on its own wheels."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "Your plane took off from a rail. Mine took off on its own wheels."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "br",
+   "voice": "Micah",
+   "text": "In Paris. In front of a crowd. On camera.",
+   "options": [
+    "In Paris. In front of a crowd. On camera."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "in Paris, in front of a crowd, on camera.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "in Paris, in front of a crowd, on camera."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "in Paris, in front of a crowd, on camera."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "in Paris, in front of a crowd, on camera."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Hey, we had witnesses too!",
+   "options": [
+    "Hey, we had witnesses too!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Hey, we had witnesses too.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Hey, we had witnesses too."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Hey, we had witnesses too."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Hey, we had witnesses too."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who flew first?",
+   "options": [
+    "Not so fast. Who flew first?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Who flew first?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Who flew first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Who flew first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Who flew first?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "USA flew first. Brazil flew first where everyone could see.",
+   "options": [
+    "USA flew first. Brazil flew first where everyone could see."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "USA flew first. Brazil flew first where everyone could see.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "USA flew first. Brazil flew first where everyone could see."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "USA flew first. Brazil flew first where everyone could see."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "USA flew first. Brazil flew first where everyone could see."
+    ]
+   ]
+  }
+ ],
+ "chocolate": [
+  {
+   "i": 0,
+   "who": "ch",
+   "voice": "Spencer",
+   "text": "Chocolate? Swiss. Obviously.",
+   "options": [
+    "Chocolate? Swiss. Obviously."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "chocolate. Swiss, obviously.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "chocolate. Swiss, obviously."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Chocolate. Swiss. Obviously."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Chocolate. Swiss, obviously."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "mx",
+   "voice": "Delia",
+   "text": "Swiss? We were drinking it thirty nine hundred years ago.",
+   "options": [
+    "Swiss? We were drinking it thirty nine hundred years ago."
+   ],
+   "wer": [
+    0.4,
+    0.391
+   ],
+   "heard": "Swiss? We were drinking at 3,900 years ago.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.4,
+      0.391
+     ],
+     "line01_o0_s4242.wav",
+     "Swiss? We were drinking at 3,900 years ago."
+    ],
+    [
+     [
+      0.4,
+      0.391
+     ],
+     "line01_o0_s7.wav",
+     "Swiss, we were drinking at 3,900 years ago."
+    ],
+    [
+     [
+      0.4,
+      0.391
+     ],
+     "line01_o0_s99.wav",
+     "Swiss? We were drinking at 3,900 years ago."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "ch",
+   "voice": "Spencer",
+   "text": "Drinking it?!",
+   "options": [
+    "Drinking it?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "drinking it.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "drinking it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "drinking it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "drinking it."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Mexico. Explain.",
+   "options": [
+    "Order! Mexico. Explain."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Mexico. Explain.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. Mexico. Explain."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. Mexico. Explain."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order! Mexico. Explain."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "mx",
+   "voice": "Delia",
+   "text": "Cacao drinks in clay cups. Chiapas, Mexico. Nineteen hundred B C.",
+   "options": [
+    "Cacao drinks in clay cups. Chiapas, Mexico. Nineteen hundred B C.",
+    "Ka-cow drinks in clay cups. Chee-ah-pas, Mexico. Nineteen hundred B C."
+   ],
+   "wer": [
+    0.364,
+    0.294
+   ],
+   "heard": "Cacao Drinks in Clay Cups, Chiapas, Mexico, 1900 BC.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.364,
+      0.294
+     ],
+     "line04_o0_s4242.wav",
+     "Cacao Drinks in Clay Cups, Chiapas, Mexico, 1900 BC."
+    ],
+    [
+     [
+      0.364,
+      0.294
+     ],
+     "line04_o0_s7.wav",
+     "Cacao Drinks in Clay Cups, Chiapas, Mexico, 1900 BC."
+    ],
+    [
+     [
+      0.364,
+      0.294
+     ],
+     "line04_o0_s99.wav",
+     "Cacao Drinks in Clay Cups, Chiapas, Mexico, 1900 BC."
+    ],
+    [
+     [
+      0.455,
+      0.412
+     ],
+     "line04_o1_s7.wav",
+     "K-Cow Drinks and Clay Cups, Chiapas, Mexico, 1900 B.C."
+    ],
+    [
+     [
+      0.545,
+      0.373
+     ],
+     "line04_o1_s4242.wav",
+     "Kei Kao Drinks in Clay Cups, Chiapas, Mexico 1900 BC"
+    ],
+    [
+     [
+      0.545,
+      0.373
+     ],
+     "line04_o1_s99.wav",
+     "Kay Cow Drinks in Clay Cups, Chiapas, Mexico, 1900 BC."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ch",
+   "voice": "Spencer",
+   "text": "Fine. But milk chocolate? Eighteen seventy five. Switzerland.",
+   "options": [
+    "Fine. But milk chocolate? Eighteen seventy five. Switzerland."
+   ],
+   "wer": [
+    0.375,
+    0.38
+   ],
+   "heard": "Fine. But milk chocolate. 1875. Switzerland.",
+   "take": "line05_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.375,
+      0.38
+     ],
+     "line05_o0_s7.wav",
+     "Fine. But milk chocolate. 1875. Switzerland."
+    ],
+    [
+     [
+      0.375,
+      0.38
+     ],
+     "line05_o0_s99.wav",
+     "Fine. But milk chocolate. 1875. Switzerland."
+    ],
+    [
+     [
+      0.5,
+      0.44
+     ],
+     "line05_o0_s4242.wav",
+     "Fine. Milk chocolate. 1875. Switzerland."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "mx",
+   "voice": "Delia",
+   "text": "Okay, that one's yours.",
+   "options": [
+    "Okay, that one's yours."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Okay, that one's yours.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Okay, that one's yours."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Okay, that one's yours."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Okay, that one's yours."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who used cacao first?",
+   "options": [
+    "Not so fast. Who used cacao first?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Who used cacao first?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Who used cacao first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Who used cacao first?"
+    ],
+    [
+     [
+      0.143,
+      0.038
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Who use cacao first?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Ecuador. Fifty three hundred years ago.",
+   "options": [
+    "Ecuador. Fifty three hundred years ago."
+   ],
+   "wer": [
+    0.5,
+    0.531
+   ],
+   "heard": "Ecuador. 5300 years ago.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.5,
+      0.531
+     ],
+     "line08_o0_s4242.wav",
+     "Ecuador. 5300 years ago."
+    ],
+    [
+     [
+      0.5,
+      0.531
+     ],
+     "line08_o0_s7.wav",
+     "Ecuador 5,300 years ago"
+    ],
+    [
+     [
+      0.5,
+      0.531
+     ],
+     "line08_o0_s99.wav",
+     "Ecuador, 5300 years ago."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Ecuador found it. Mexico made the drink. Switzerland added the milk.",
+   "options": [
+    "Ecuador found it. Mexico made the drink. Switzerland added the milk."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Ecuador found it. Mexico made the drink. Switzerland added the milk.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Ecuador found it. Mexico made the drink. Switzerland added the milk."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Ecuador found it. Mexico made the drink. Switzerland added the milk."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Ecuador found it. Mexico made the drink. Switzerland added the milk."
+    ]
+   ]
+  }
+ ],
+ "lightbulb": [
+  {
+   "i": 0,
+   "who": "us",
+   "voice": "Russell",
+   "text": "The light bulb? Edison. USA. Everybody knows.",
+   "options": [
+    "The light bulb? Edison. USA. Everybody knows."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "The light bulb? Edison. USA. Everybody knows.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "The light bulb? Edison. USA. Everybody knows."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "The light bulb? Edison. USA. Everybody knows."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "The light bulb? Edison. USA. Everybody knows."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "gb-eng",
+   "voice": "Toby",
+   "text": "Everybody's wrong. Joseph Swan. England. He lit it first.",
+   "options": [
+    "Everybody's wrong. Joseph Swan. England. He lit it first."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Everybody's wrong. Joseph swan England. He lit it first",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s4242.wav",
+     "Everybody's wrong. Joseph swan England. He lit it first"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "Everybody's wrong. Joseph swan England. He lit it first"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "Everybody's wrong. Joseph swan. England. He lit it first."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Prove it!",
+   "options": [
+    "Prove it!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Prove it.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Prove it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Prove it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Prove it."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! England. Proof.",
+   "options": [
+    "Order! England. Proof."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. England. Proof.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. England. Proof."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. England. Proof."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. England. Proof."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "gb-eng",
+   "voice": "Toby",
+   "text": "February eighteen seventy nine. Newcastle. Seven hundred people watched my bulb glow.",
+   "options": [
+    "February eighteen seventy nine. Newcastle. Seven hundred people watched my bulb glow."
+   ],
+   "wer": [
+    0.5,
+    0.465
+   ],
+   "heard": "February 1879. Newcastle. 700 people watch my bulb glow.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.5,
+      0.465
+     ],
+     "line04_o0_s4242.wav",
+     "February 1879. Newcastle. 700 people watch my bulb glow."
+    ],
+    [
+     [
+      0.583,
+      0.479
+     ],
+     "line04_o0_s99.wav",
+     "February 1879. Newcastle. 700 people watch my bulb blow."
+    ],
+    [
+     [
+      0.667,
+      0.507
+     ],
+     "line04_o0_s7.wav",
+     "February 1879. Newcastle. 700 people watch my bowl blow."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "gb-eng",
+   "voice": "Toby",
+   "text": "Edison's worked in October. Eight months later.",
+   "options": [
+    "Edison's worked in October. Eight months later."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Edison's worked in October, eight months later.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "Edison's worked in October, eight months later."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "Edison's worked in October, eight months later."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "Edison's worked in October, eight months later."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Ours lasted longer though.",
+   "options": [
+    "Ours lasted longer though."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Ours lasted longer though.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Ours lasted longer though."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Ours lasted longer though."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Ours lasted longer though."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who won the fight? Nobody.",
+   "options": [
+    "Not so fast. Who won the fight? Nobody."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Who won the fight? Nobody.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Who won the fight? Nobody."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Who won the fight? Nobody."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Who won the fight? Nobody."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Eighteen eighty three. They teamed up. One company. Ediswan.",
+   "options": [
+    "Eighteen eighty three. They teamed up. One company. Ediswan.",
+    "Eighteen eighty three. They teamed up. One company. Eddy-swan.",
+    "Eighteen eighty three. They teamed up. One company. Edi-swan."
+   ],
+   "wer": [
+    0.333,
+    0.396
+   ],
+   "heard": "1883. They teamed up. One company. Ediswan.",
+   "take": "line08_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.396
+     ],
+     "line08_o0_s99.wav",
+     "1883. They teamed up. One company. Ediswan."
+    ],
+    [
+     [
+      0.556,
+      0.438
+     ],
+     "line08_o1_s4242.wav",
+     "1883 they teamed up one company Eddie swan"
+    ],
+    [
+     [
+      0.556,
+      0.438
+     ],
+     "line08_o1_s7.wav",
+     "1883. They teamed up. One company. Eddie Swan."
+    ],
+    [
+     [
+      0.556,
+      0.438
+     ],
+     "line08_o1_s99.wav",
+     "1883. They teamed up. One company. Eddie Swan."
+    ],
+    [
+     [
+      0.556,
+      0.458
+     ],
+     "line08_o2_s4242.wav",
+     "1883 they teamed up one company 80 swan"
+    ],
+    [
+     [
+      0.556,
+      0.458
+     ],
+     "line08_o2_s7.wav",
+     "1883. They teamed up. One company. 80 Swan."
+    ],
+    [
+     [
+      0.556,
+      0.458
+     ],
+     "line08_o2_s99.wav",
+     "1883 they teamed up one company 80 Swan"
+    ],
+    [
+     [
+      0.667,
+      0.5
+     ],
+     "line08_o0_s4242.wav",
+     "1883. They teamed up. One company. It is one."
+    ],
+    [
+     [
+      0.667,
+      0.5
+     ],
+     "line08_o0_s7.wav",
+     "1883. They teamed up. One company. It is one."
+    ]
+   ]
+  }
+ ]
+}
