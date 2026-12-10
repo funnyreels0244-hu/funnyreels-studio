@@ -1,0 +1,139 @@
+{
+ "title": "WHO INVENTED\nTHE AIRPLANE?",
+ "badge": "COUNTRY COURT · CASE 9",
+ "theme": {
+  "seed": 9,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "us": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Russell",
+   "name": "USA"
+  },
+  "br": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Micah",
+   "name": "BRAZIL"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "The airplane? USA. Wright brothers. 1903.",
+   "mood": "smug",
+   "say": "The airplane? USA. Wright brothers. Nineteen oh three.",
+   "prop": "plane"
+  },
+  {
+   "who": "br",
+   "text": "Wrong. Santos-Dumont. Brazil. 1906.",
+   "mood": "smug",
+   "say_options": [
+    "Wrong. Santos-Dumont. Brazil. Nineteen oh six.",
+    "Wrong. Santos Dumont. Brazil. Nineteen oh six.",
+    "Wrong. Sahn-tos Doo-mon. Brazil. Nineteen oh six."
+   ],
+   "check": "Wrong. Santos Dumont. Brazil. Nineteen oh six.",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "1906 comes AFTER 1903!",
+   "mood": "angry",
+   "say": "Nineteen oh six comes after nineteen oh three!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Brazil. Explain.",
+   "mood": "angry",
+   "say": "Order! Brazil. Explain.",
+   "react": {
+    "us": "neutral",
+    "br": "neutral"
+   }
+  },
+  {
+   "who": "br",
+   "text": "Your plane took off from a rail. Mine took off on its own wheels.",
+   "mood": "smug",
+   "prop": "plane",
+   "react": {
+    "us": "sad"
+   }
+  },
+  {
+   "who": "br",
+   "text": "In Paris. In front of a crowd. On camera.",
+   "mood": "happy"
+  },
+  {
+   "who": "us",
+   "text": "Hey, we had witnesses too!",
+   "mood": "angry",
+   "react": {
+    "br": "smug"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who flew FIRST?",
+   "mood": "smug",
+   "say": "Not so fast. Who flew first?",
+   "react": {
+    "us": "shock",
+    "br": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "USA flew first. Brazil flew first where everyone could see.",
+   "mood": "happy",
+   "react": {
+    "us": "happy",
+    "br": "happy"
+   }
+  }
+ ]
+}

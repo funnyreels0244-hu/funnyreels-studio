@@ -1,0 +1,149 @@
+{
+ "title": "WHO INVENTED\nCHOCOLATE?",
+ "badge": "COUNTRY COURT · CASE 11",
+ "theme": {
+  "seed": 11,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "ch": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Spencer",
+   "name": "SWITZERLAND"
+  },
+  "mx": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Delia",
+   "name": "MEXICO"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "ch",
+   "text": "Chocolate? Swiss. Obviously.",
+   "mood": "smug",
+   "prop": "chocolate"
+  },
+  {
+   "who": "mx",
+   "text": "Swiss? We were drinking it 3,900 years ago.",
+   "mood": "smug",
+   "say": "Swiss? We were drinking it thirty nine hundred years ago.",
+   "prop": "cacao",
+   "react": {
+    "ch": "shock"
+   }
+  },
+  {
+   "who": "ch",
+   "text": "DRINKING it?!",
+   "mood": "angry",
+   "say": "Drinking it?!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Mexico. Explain.",
+   "mood": "angry",
+   "say": "Order! Mexico. Explain.",
+   "react": {
+    "ch": "neutral",
+    "mx": "neutral"
+   }
+  },
+  {
+   "who": "mx",
+   "text": "Cacao drinks in clay cups. Chiapas, Mexico. 1900 BC.",
+   "mood": "happy",
+   "say_options": [
+    "Cacao drinks in clay cups. Chiapas, Mexico. Nineteen hundred B C.",
+    "Ka-cow drinks in clay cups. Chee-ah-pas, Mexico. Nineteen hundred B C."
+   ],
+   "check": "Cacao drinks in clay cups. Chiapas, Mexico. Nineteen hundred B C.",
+   "prop": "cacao",
+   "react": {
+    "ch": "sad"
+   }
+  },
+  {
+   "who": "ch",
+   "text": "Fine. But MILK chocolate? 1875. Switzerland.",
+   "mood": "smug",
+   "say": "Fine. But milk chocolate? Eighteen seventy five. Switzerland.",
+   "prop": "chocolate"
+  },
+  {
+   "who": "mx",
+   "text": "...okay, that one's yours.",
+   "mood": "sad",
+   "say": "Okay, that one's yours."
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who used cacao FIRST?",
+   "mood": "smug",
+   "say": "Not so fast. Who used cacao first?",
+   "react": {
+    "ch": "shock",
+    "mx": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Ecuador. 5,300 years ago.",
+   "mood": "neutral",
+   "say": "Ecuador. Fifty three hundred years ago.",
+   "react": {
+    "ch": "shock",
+    "mx": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Ecuador found it. Mexico made the drink. Switzerland added the milk.",
+   "mood": "happy",
+   "react": {
+    "ch": "happy",
+    "mx": "happy"
+   }
+  }
+ ]
+}

@@ -455,6 +455,39 @@ def draw_prop(img, name, cx, cy, s):
             d.arc((cx - k * 0.38 + i * k * 0.04, cy - k * 0.2 + (i % 3) * k * 0.04, cx + k * 0.38 - i * k * 0.03, cy + k * 0.25), 160 + i * 20, 160 + i * 20 + 220, fill=(240, 205, 110), width=max(3, int(k * 0.045)))
         d.ellipse((cx - k * 0.16, cy - k * 0.12, cx + k * 0.16, cy + k * 0.1), fill=(200, 45, 35), outline=INK, width=max(1, lw // 2))
         d.ellipse((cx - k * 0.05, cy - k * 0.1, cx + k * 0.05, cy - k * 0.02), fill=(70, 150, 60))
+    elif name == "plane":  # an early biplane, side view
+        w_ = max(3, int(k * 0.05))
+        d.rectangle((cx - k * 0.6, cy - k * 0.38, cx + k * 0.45, cy - k * 0.22), fill=(235, 220, 180), outline=INK, width=max(2, lw // 2))
+        d.rectangle((cx - k * 0.6, cy + k * 0.04, cx + k * 0.45, cy + k * 0.2), fill=(235, 220, 180), outline=INK, width=max(2, lw // 2))
+        for x in (-0.45, -0.1, 0.25):
+            d.line((cx + x * k, cy - k * 0.24, cx + x * k, cy + k * 0.06), fill=INK, width=w_)
+        d.line((cx - k * 0.2, cy - k * 0.09, cx + k * 0.6, cy - k * 0.09), fill=(140, 90, 45), width=max(3, int(k * 0.06)))
+        d.rectangle((cx + k * 0.55, cy - k * 0.2, cx + k * 0.66, cy + k * 0.02), fill=(235, 220, 180), outline=INK, width=lw)
+        d.ellipse((cx - k * 0.72, cy - k * 0.2, cx - k * 0.6, cy + k * 0.02), fill=(160, 160, 170), outline=INK, width=max(1, lw // 2))
+        for x in (-0.3, 0.1):
+            d.ellipse((cx + x * k - k * 0.07, cy + k * 0.22, cx + x * k + k * 0.07, cy + k * 0.36), fill=(40, 40, 44))
+        d.line((cx - k * 0.3, cy + k * 0.14, cx - k * 0.3, cy + k * 0.24), fill=INK, width=w_)
+        d.line((cx + k * 0.1, cy + k * 0.14, cx + k * 0.1, cy + k * 0.24), fill=INK, width=w_)
+    elif name == "bulb":
+        d.ellipse((cx - k * 0.55, cy - k * 0.75, cx + k * 0.55, cy + k * 0.3), fill=(255, 240, 150, 120))
+        d.ellipse((cx - k * 0.32, cy - k * 0.55, cx + k * 0.32, cy + k * 0.1), fill=(255, 236, 140), outline=INK, width=lw)
+        d.polygon([(cx - k * 0.18, cy + k * 0.02), (cx + k * 0.18, cy + k * 0.02), (cx + k * 0.13, cy + k * 0.22), (cx - k * 0.13, cy + k * 0.22)], fill=(255, 236, 140), outline=INK)
+        d.rectangle((cx - k * 0.14, cy + k * 0.22, cx + k * 0.14, cy + k * 0.4), fill=(170, 170, 178), outline=INK, width=lw)
+        for yy in (0.28, 0.34):
+            d.line((cx - k * 0.14, cy + k * yy, cx + k * 0.14, cy + k * yy), fill=INK, width=max(1, lw // 2))
+        d.line((cx - k * 0.08, cy + k * 0.02, cx - k * 0.08, cy - k * 0.2, cx, cy - k * 0.28, cx + k * 0.08, cy - k * 0.2, cx + k * 0.08, cy + k * 0.02), fill=(200, 110, 30), width=max(2, int(k * 0.03)))
+    elif name == "chocolate":  # a bar with a bite out of the corner
+        d.rounded_rectangle((cx - k * 0.5, cy - k * 0.36, cx + k * 0.5, cy + k * 0.36), radius=k * 0.05, fill=(92, 52, 30), outline=INK, width=lw)
+        for r_ in range(2):
+            for c_ in range(3):
+                x0 = cx - k * 0.44 + c_ * k * 0.3; y0 = cy - k * 0.3 + r_ * k * 0.31
+                d.rounded_rectangle((x0, y0, x0 + k * 0.26, y0 + k * 0.27), radius=k * 0.03, fill=(118, 70, 40), outline=(70, 38, 20), width=max(1, lw // 2))
+        d.ellipse((cx + k * 0.32, cy - k * 0.52, cx + k * 0.66, cy - k * 0.18), fill=(255, 252, 240))
+    elif name == "cacao":  # a cacao pod
+        d.ellipse((cx - k * 0.28, cy - k * 0.55, cx + k * 0.28, cy + k * 0.55), fill=(214, 140, 40), outline=INK, width=lw)
+        for x in (-0.12, 0.0, 0.12):
+            d.line((cx + x * k, cy - k * 0.42, cx + x * k * 1.3, cy, cx + x * k, cy + k * 0.42), fill=(170, 100, 25), width=max(2, int(k * 0.03)), joint="curve")
+        d.line((cx, cy - k * 0.55, cx + k * 0.06, cy - k * 0.72), fill=(90, 60, 30), width=max(3, int(k * 0.05)))
     elif name in ("king", "knight", "elephant"):
         ch = {"king": "♚", "knight": "♞", "elephant": "♝"}[name]
         d.ellipse((cx - k * 0.55, cy - k * 0.55, cx + k * 0.55, cy + k * 0.55), fill=(255, 255, 255, 235), outline=INK, width=lw)

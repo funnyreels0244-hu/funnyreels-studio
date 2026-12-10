@@ -1,0 +1,135 @@
+{
+ "title": "WHO INVENTED\nTHE LIGHT BULB?",
+ "badge": "COUNTRY COURT · CASE 10",
+ "theme": {
+  "seed": 10,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "us": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Russell",
+   "name": "USA"
+  },
+  "gb-eng": {
+   "voice": "am_puck",
+   "slot": "right",
+   "speed": 1.1,
+   "phonon": "Toby",
+   "name": "ENGLAND"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "The light bulb? Edison. USA. Everybody knows.",
+   "mood": "smug",
+   "prop": "bulb"
+  },
+  {
+   "who": "gb-eng",
+   "text": "Everybody's wrong. Joseph Swan. England. He lit it first.",
+   "mood": "smug",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "PROVE IT!",
+   "mood": "angry",
+   "say": "Prove it!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! England. Proof.",
+   "mood": "angry",
+   "say": "Order! England. Proof.",
+   "react": {
+    "us": "neutral",
+    "gb-eng": "neutral"
+   }
+  },
+  {
+   "who": "gb-eng",
+   "text": "February 1879. Newcastle. 700 people watched my bulb glow.",
+   "mood": "happy",
+   "say": "February eighteen seventy nine. Newcastle. Seven hundred people watched my bulb glow.",
+   "prop": "bulb",
+   "react": {
+    "us": "sad"
+   }
+  },
+  {
+   "who": "gb-eng",
+   "text": "Edison's worked in October. Eight months later.",
+   "mood": "smug"
+  },
+  {
+   "who": "us",
+   "text": "Ours lasted longer though.",
+   "mood": "neutral"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who won the fight? Nobody.",
+   "mood": "smug",
+   "react": {
+    "us": "shock",
+    "gb-eng": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "1883. They teamed up. One company. Ediswan.",
+   "mood": "happy",
+   "say_options": [
+    "Eighteen eighty three. They teamed up. One company. Ediswan.",
+    "Eighteen eighty three. They teamed up. One company. Eddy-swan.",
+    "Eighteen eighty three. They teamed up. One company. Edi-swan."
+   ],
+   "check": "Eighteen eighty three. They teamed up. One company. Ediswan.",
+   "react": {
+    "us": "happy",
+    "gb-eng": "happy"
+   }
+  }
+ ]
+}
