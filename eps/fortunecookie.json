@@ -1,0 +1,126 @@
+{
+ "title": "WHO INVENTED\nFORTUNE COOKIES?",
+ "badge": "COUNTRY COURT · CASE 18",
+ "theme": {
+  "seed": 18,
+  "sky": [
+   [
+    240,
+    150,
+    130
+   ],
+   [
+    255,
+    220,
+    200
+   ]
+  ],
+  "hill": [
+   160,
+   130,
+   100
+  ],
+  "ground": [
+   170,
+   120,
+   80
+  ]
+ },
+ "cast": {
+  "cn": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Maeve",
+   "name": "CHINA"
+  },
+  "jp": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "JAPAN"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "cn",
+   "text": "Fortune cookies. Every Chinese restaurant has them. Ours.",
+   "mood": "happy"
+  },
+  {
+   "who": "jp",
+   "text": "Kyoto. 1878. A drawing of a baker making them.",
+   "mood": "smug",
+   "say": "Kyoto. Eighteen seventy eight. A drawing of a baker making them.",
+   "react": {
+    "cn": "shock"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "In JAPAN?!",
+   "mood": "angry",
+   "say": "In Japan?!"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! China. Do people in China even eat them?",
+   "mood": "angry",
+   "react": {
+    "cn": "neutral",
+    "jp": "neutral"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "...not really.",
+   "mood": "sad",
+   "say": "Not really."
+  },
+  {
+   "who": "jp",
+   "text": "Ours were bigger. And made by hand.",
+   "mood": "happy",
+   "react": {
+    "cn": "sad"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Then how did they end up with us?",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. The story goes, in World War Two, Chinese restaurants in America took over the cookie.",
+   "mood": "smug",
+   "react": {
+    "cn": "shock",
+    "jp": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Japan made it. America sells it. China gets the credit.",
+   "mood": "happy",
+   "react": {
+    "cn": "happy",
+    "jp": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? China or Japan?",
+   "mood": "happy"
+  }
+ ]
+}
