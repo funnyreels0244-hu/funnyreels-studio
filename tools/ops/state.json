@@ -52,22 +52,22 @@
   "tt_ep7": {
    "due": "2026-12-09T21:00:00.000Z",
    "media": "04d2b98c-4f83-4f9d-9add-863e55c70ce7",
-   "text": "who did it first ep.7 🌯 turks and arabs both claim shawarma. the answer is hiding in the name #storytime #history #shawarma #doner"
+   "text": "who did it first ep.7 \ud83c\udf2f turks and arabs both claim shawarma. the answer is hiding in the name #storytime #history #shawarma #doner"
   },
   "ig_ep7": {
    "due": "2026-12-09T18:00:00.000Z",
    "media": "04d2b98c-4f83-4f9d-9add-863e55c70ce7",
-   "text": "1867, bursa. the story goes a cook named iskender stands the spit up and slices the meat thin. that one move led to doner, gyros and shawarma 🌯 who did it first ep.7\n\n#history #shawarma #doner #streetfood"
+   "text": "1867, bursa. the story goes a cook named iskender stands the spit up and slices the meat thin. that one move led to doner, gyros and shawarma \ud83c\udf2f who did it first ep.7\n\n#history #shawarma #doner #streetfood"
   },
   "tt_ep8": {
    "due": "2026-12-09T23:00:00.000Z",
    "media": "b03b835c-d5d6-4193-99c9-0975b1f483cb",
-   "text": "who did it first ep.8 📜 adam smith gets called the father of economics. ibn khaldun wrote the same big ideas about 400 years earlier #storytime #history #economics #ibnkhaldun"
+   "text": "who did it first ep.8 \ud83d\udcdc adam smith gets called the father of economics. ibn khaldun wrote the same big ideas about 400 years earlier #storytime #history #economics #ibnkhaldun"
   },
   "ig_ep8": {
    "due": "2026-12-09T23:00:00.000Z",
    "media": "b03b835c-d5d6-4193-99c9-0975b1f483cb",
-   "text": "1377, algeria. a scholar named ibn khaldun sits in a fortress and writes about supply, demand and taxes, about 400 years before adam smith 📜 who did it first ep.8\n\n#history #economics #ibnkhaldun #adamsmith"
+   "text": "1377, algeria. a scholar named ibn khaldun sits in a fortress and writes about supply, demand and taxes, about 400 years before adam smith \ud83d\udcdc who did it first ep.8\n\n#history #economics #ibnkhaldun #adamsmith"
   }
  },
  "CC": {
@@ -150,7 +150,7 @@
   "publish": "2026-12-10T21:00:00Z",
   "youtube_id": "-2hOGa47voY",
   "status": "uploaded private, publishAt 2026-12-10T21:00:00Z, AI label on, 9:19",
-  "title": "Who Invented Hospitals, Coffeehouses and Gunpowder? | Who Did It First EP.1–8"
+  "title": "Who Invented Hospitals, Coffeehouses and Gunpowder? | Who Did It First EP.1\u20138"
  },
  "PLAYLIST": {
   "id": "PLatCZ42srnrY",
@@ -161,5 +161,6 @@
    "e-vthFp6C7U"
   ],
   "todo": "add EP.4 gunpowder lFnSFkVgsSc (quota ran out Dec 10), then EP.5-8 YT Shorts as they post"
- }
+ },
+ "todo_dec11_night": "Asem Dec 11 4:36PM: ideas must be funnier + worldwide (not just Middle East); faces were creepy. DONE: engine2 mouths softened (commit 5b7d541). NEW eps 15-18 committed: meatballs(se/tr), hawaiian(us/ca), panamahat(pa/ec), fortunecookie(cn/jp) - all fact-checked Dec 11; every case now ends with judge 'Your verdict? X or Y?' line. TONIGHT: (1) add props meatball/pizza/hat/cookie to draw_prop; (2) voice+render 15-18 with new faces, contact-sheet QA; (3) re-render telephone/fries/golf with new faces and swap Buffer assets on queued posts; (4) next batch from 'name lies' pillar: chicken tikka masala (uk/in), caesar salad (mx/it), french toast (fr/it-rome), german chocolate cake (us/de), danish pastry (dk/at), basketball (ca/us), pavlova (au/nz). Fact-check each first."
 }
