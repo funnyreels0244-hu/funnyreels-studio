@@ -108,7 +108,12 @@
    "prop": "golf",
    "react": {
     "gb-sct": "sad"
-   }
+   },
+   "say_options": [
+    "Stick. Ball. Hit it far. Sound familiar?",
+    "A stick. A ball. Hit it far. Sound familiar?"
+   ],
+   "check": "Stick. Ball. Hit it far. Sound familiar?"
   },
   {
    "who": "gb-sct",
@@ -116,7 +121,8 @@
    "mood": "smug",
    "say_options": [
     "Did your kolf have holes in the ground?",
-    "Did your colf have holes in the ground?"
+    "Did your colf have holes in the ground?",
+    "Did your game have holes in the ground?"
    ],
    "check": "Did your kolf have holes in the ground?",
    "react": {

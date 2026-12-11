@@ -55,7 +55,13 @@
    "who": "be",
    "text": "French fries? Belgian. The name is a mistake.",
    "mood": "smug",
-   "prop": "fries"
+   "prop": "fries",
+   "say_options": [
+    "French fries? Belgian. The name is a mistake.",
+    "Fries. French fries? Belgian. The name is a mistake.",
+    "French... fries? Belgian. The name is a mistake."
+   ],
+   "check": "French fries? Belgian. The name is a mistake."
   },
   {
    "who": "fr",
@@ -128,13 +134,17 @@
   },
   {
    "who": "un",
-   "text": "Paris street carts, 1780s. France gets the fries. Belgium gets the mayo.",
+   "text": "Paris street carts, 1780s. France gets the fries. Belgium gets the mayonnaise.",
    "mood": "happy",
-   "say": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo.",
    "react": {
     "be": "happy",
     "fr": "happy"
-   }
+   },
+   "say_options": [
+    "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayonnaise.",
+    "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo-nnaise."
+   ],
+   "check": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayonnaise."
   }
  ]
 }
