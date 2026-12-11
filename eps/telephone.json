@@ -1,0 +1,138 @@
+{
+ "title": "WHO INVENTED\nTHE TELEPHONE?",
+ "badge": "COUNTRY COURT · CASE 12",
+ "theme": {
+  "seed": 12,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "us": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Russell",
+   "name": "USA"
+  },
+  "it": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Teddy",
+   "name": "ITALY"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "The telephone? Alexander Graham Bell. USA. 1876.",
+   "mood": "smug",
+   "say": "The telephone? Alexander Graham Bell. USA. Eighteen seventy six.",
+   "prop": "phone"
+  },
+  {
+   "who": "it",
+   "text": "Meucci. Italian. He filed his papers in 1871.",
+   "mood": "smug",
+   "say_options": [
+    "Meucci. Italian. He filed his papers in eighteen seventy one.",
+    "May-oo-chee. Italian. He filed his papers in eighteen seventy one.",
+    "Meh-oo-chee. Italian. He filed his papers in eighteen seventy one."
+   ],
+   "check": "Meucci. Italian. He filed his papers in eighteen seventy one.",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Then why didn't he get the patent?!",
+   "mood": "angry",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Italy. Answer that.",
+   "mood": "angry",
+   "say": "Order! Italy. Answer that.",
+   "react": {
+    "us": "neutral",
+    "it": "neutral"
+   }
+  },
+  {
+   "who": "it",
+   "text": "He couldn't pay the ten dollar fee to keep it going.",
+   "mood": "sad",
+   "prop": "phone"
+  },
+  {
+   "who": "it",
+   "text": "And in 2002, your own Congress said he deserves credit.",
+   "mood": "smug",
+   "say": "And in two thousand two, your own Congress said he deserves credit.",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "That was only the House!",
+   "mood": "angry",
+   "react": {
+    "it": "smug"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Where was Bell born?",
+   "mood": "smug",
+   "react": {
+    "us": "shock",
+    "it": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Scotland. Meucci lived in New York. Two immigrants, one American fight.",
+   "mood": "happy",
+   "react": {
+    "us": "happy",
+    "it": "happy"
+   }
+  }
+ ]
+}

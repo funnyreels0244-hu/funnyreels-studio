@@ -488,6 +488,28 @@ def draw_prop(img, name, cx, cy, s):
         for x in (-0.12, 0.0, 0.12):
             d.line((cx + x * k, cy - k * 0.42, cx + x * k * 1.3, cy, cx + x * k, cy + k * 0.42), fill=(170, 100, 25), width=max(2, int(k * 0.03)), joint="curve")
         d.line((cx, cy - k * 0.55, cx + k * 0.06, cy - k * 0.72), fill=(90, 60, 30), width=max(3, int(k * 0.05)))
+    elif name == "phone":  # old candlestick telephone
+        d.rectangle((cx - k * 0.06, cy - k * 0.35, cx + k * 0.06, cy + k * 0.32), fill=(40, 40, 44), outline=INK, width=max(1, lw // 2))
+        d.ellipse((cx - k * 0.3, cy + k * 0.26, cx + k * 0.3, cy + k * 0.44), fill=(40, 40, 44), outline=INK, width=max(1, lw // 2))
+        d.ellipse((cx - k * 0.17, cy - k * 0.52, cx + k * 0.17, cy - k * 0.3), fill=(60, 60, 66), outline=INK, width=max(1, lw // 2))
+        d.line((cx + k * 0.06, cy - k * 0.1, cx + k * 0.32, cy - k * 0.1), fill=(40, 40, 44), width=max(3, int(k * 0.04)))
+        d.rounded_rectangle((cx + k * 0.3, cy - k * 0.3, cx + k * 0.44, cy + k * 0.05), radius=k * 0.05, fill=(40, 40, 44), outline=INK, width=max(1, lw // 2))
+        d.ellipse((cx + k * 0.28, cy - k * 0.36, cx + k * 0.46, cy - k * 0.24), fill=(70, 70, 76), outline=INK, width=max(1, lw // 2))
+    elif name == "fries":
+        for i, a in enumerate((-12, -6, 0, 6, 12, -3, 3)):
+            x = cx + (i - 3) * k * 0.08
+            top = cy - k * (0.62 if i % 2 else 0.5)
+            d.line((x, top, x + a * k * 0.006, cy), fill=(245, 200, 70), width=max(4, int(k * 0.07)))
+        d.polygon([(cx - k * 0.36, cy - k * 0.12), (cx + k * 0.36, cy - k * 0.12), (cx + k * 0.28, cy + k * 0.5), (cx - k * 0.28, cy + k * 0.5)], fill=(210, 40, 40), outline=INK)
+        d.ellipse((cx - k * 0.12, cy + k * 0.08, cx + k * 0.12, cy + k * 0.3), fill=(255, 235, 120), outline=INK)
+    elif name == "golf":  # flag on a green, ball, club
+        d.ellipse((cx - k * 0.6, cy + k * 0.18, cx + k * 0.6, cy + k * 0.5), fill=(90, 170, 70), outline=INK, width=max(1, lw // 2))
+        d.ellipse((cx + k * 0.08, cy + k * 0.28, cx + k * 0.26, cy + k * 0.36), fill=(30, 30, 30))
+        d.line((cx + k * 0.17, cy + k * 0.32, cx + k * 0.17, cy - k * 0.55), fill=INK, width=max(3, int(k * 0.035)))
+        d.polygon([(cx + k * 0.17, cy - k * 0.55), (cx + k * 0.5, cy - k * 0.43), (cx + k * 0.17, cy - k * 0.31)], fill=(220, 40, 40), outline=INK)
+        d.ellipse((cx - k * 0.34, cy + k * 0.18, cx - k * 0.22, cy + k * 0.3), fill=(255, 255, 255), outline=INK, width=max(1, lw // 3))
+        d.line((cx - k * 0.5, cy - k * 0.5, cx - k * 0.38, cy + k * 0.22), fill=(150, 150, 160), width=max(3, int(k * 0.035)))
+        d.line((cx - k * 0.38, cy + k * 0.22, cx - k * 0.26, cy + k * 0.24), fill=(150, 150, 160), width=max(4, int(k * 0.06)))
     elif name in ("king", "knight", "elephant"):
         ch = {"king": "♚", "knight": "♞", "elephant": "♝"}[name]
         d.ellipse((cx - k * 0.55, cy - k * 0.55, cx + k * 0.55, cy + k * 0.55), fill=(255, 255, 255, 235), outline=INK, width=lw)

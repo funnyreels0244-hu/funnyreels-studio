@@ -1,0 +1,153 @@
+{
+ "title": "WHO INVENTED\nGOLF?",
+ "badge": "COUNTRY COURT · CASE 14",
+ "theme": {
+  "seed": 14,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "gb-sct": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Maeve",
+   "name": "SCOTLAND"
+  },
+  "nl": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "NETHERLANDS"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "gb-sct",
+   "text": "Golf? Scottish. We banned it in 1457. That's how big it was.",
+   "mood": "smug",
+   "say": "Golf? Scottish. We banned it in fourteen fifty seven. That's how big it was.",
+   "prop": "golf"
+  },
+  {
+   "who": "nl",
+   "text": "Cute. The story goes we played kolf in 1297.",
+   "mood": "smug",
+   "say_options": [
+    "Cute. The story goes we played kolf in twelve ninety seven.",
+    "Cute. The story goes we played colf in twelve ninety seven."
+   ],
+   "check": "Cute. The story goes we played kolf in twelve ninety seven.",
+   "react": {
+    "gb-sct": "shock"
+   }
+  },
+  {
+   "who": "gb-sct",
+   "text": "KOLF?! That's not even a word!",
+   "mood": "angry",
+   "say_options": [
+    "Kolf?! That's not even a word!",
+    "Colf?! That's not even a word!"
+   ],
+   "check": "Kolf?! That's not even a word!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Netherlands. Explain kolf.",
+   "mood": "angry",
+   "say_options": [
+    "Order! Netherlands. Explain kolf.",
+    "Order! Netherlands. Explain colf."
+   ],
+   "check": "Order! Netherlands. Explain kolf.",
+   "react": {
+    "gb-sct": "neutral",
+    "nl": "neutral"
+   }
+  },
+  {
+   "who": "nl",
+   "text": "Stick. Ball. Hit it far. Sound familiar?",
+   "mood": "happy",
+   "prop": "golf",
+   "react": {
+    "gb-sct": "sad"
+   }
+  },
+  {
+   "who": "gb-sct",
+   "text": "Did your kolf have holes in the ground?",
+   "mood": "smug",
+   "say_options": [
+    "Did your kolf have holes in the ground?",
+    "Did your colf have holes in the ground?"
+   ],
+   "check": "Did your kolf have holes in the ground?",
+   "react": {
+    "nl": "shock"
+   }
+  },
+  {
+   "who": "nl",
+   "text": "...we hit posts.",
+   "mood": "sad",
+   "say": "We hit posts."
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who made it 18 holes?",
+   "mood": "smug",
+   "say": "Not so fast. Who made it eighteen holes?",
+   "react": {
+    "gb-sct": "shock",
+    "nl": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "St Andrews, Scotland, 1764. Dutch swing. Scottish holes.",
+   "mood": "happy",
+   "say": "Saint Andrews, Scotland, seventeen sixty four. Dutch swing. Scottish holes.",
+   "react": {
+    "gb-sct": "happy",
+    "nl": "happy"
+   }
+  }
+ ]
+}

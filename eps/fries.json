@@ -1,0 +1,140 @@
+{
+ "title": "WHO INVENTED\nFRENCH FRIES?",
+ "badge": "COUNTRY COURT · CASE 13",
+ "theme": {
+  "seed": 13,
+  "sky": [
+   [
+    250,
+    170,
+    90
+   ],
+   [
+    255,
+    225,
+    160
+   ]
+  ],
+  "hill": [
+   214,
+   180,
+   110
+  ],
+  "ground": [
+   200,
+   160,
+   90
+  ]
+ },
+ "cast": {
+  "be": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Lottie",
+   "name": "BELGIUM"
+  },
+  "fr": {
+   "voice": "am_puck",
+   "slot": "right",
+   "speed": 1.1,
+   "phonon": "Hugh",
+   "name": "FRANCE"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "be",
+   "text": "French fries? Belgian. The name is a mistake.",
+   "mood": "smug",
+   "prop": "fries"
+  },
+  {
+   "who": "fr",
+   "text": "A mistake? It literally says FRENCH.",
+   "mood": "smug",
+   "say": "A mistake? It literally says French.",
+   "react": {
+    "be": "angry"
+   }
+  },
+  {
+   "who": "be",
+   "text": "American soldiers named them in World War 1. They thought we were France!",
+   "mood": "angry",
+   "say": "American soldiers named them in World War One. They thought we were France!",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Belgium. Your proof.",
+   "mood": "angry",
+   "say": "Order! Belgium. Your proof.",
+   "react": {
+    "be": "neutral",
+    "fr": "neutral"
+   }
+  },
+  {
+   "who": "be",
+   "text": "1680. Namur. The river froze, so we fried potatoes instead of fish.",
+   "mood": "happy",
+   "say_options": [
+    "Sixteen eighty. Namur. The river froze, so we fried potatoes instead of fish.",
+    "Sixteen eighty. Nah-moor. The river froze, so we fried potatoes instead of fish."
+   ],
+   "check": "Sixteen eighty. Namur. The river froze, so we fried potatoes instead of fish.",
+   "prop": "fries",
+   "react": {
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "Potatoes didn't even reach your region until the 1730s.",
+   "mood": "smug",
+   "say": "Potatoes didn't even reach your region until the seventeen thirties.",
+   "react": {
+    "be": "shock"
+   }
+  },
+  {
+   "who": "be",
+   "text": "...details.",
+   "mood": "sad",
+   "say": "Details."
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who has the oldest real story?",
+   "mood": "smug",
+   "react": {
+    "be": "shock",
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Paris street carts, 1780s. France gets the fries. Belgium gets the mayo.",
+   "mood": "happy",
+   "say": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo.",
+   "react": {
+    "be": "happy",
+    "fr": "happy"
+   }
+  }
+ ]
+}
