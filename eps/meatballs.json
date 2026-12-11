@@ -1,0 +1,128 @@
+{
+ "title": "WHO INVENTED\nSWEDISH MEATBALLS?",
+ "badge": "COUNTRY COURT · CASE 15",
+ "theme": {
+  "seed": 15,
+  "sky": [
+   [
+    120,
+    170,
+    230
+   ],
+   [
+    200,
+    225,
+    250
+   ]
+  ],
+  "hill": [
+   150,
+   170,
+   120
+  ],
+  "ground": [
+   120,
+   140,
+   90
+  ]
+ },
+ "cast": {
+  "se": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Maeve",
+   "name": "SWEDEN"
+  },
+  "tr": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "TURKEY"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "se",
+   "text": "Swedish meatballs. It's literally in the name.",
+   "mood": "smug"
+  },
+  {
+   "who": "tr",
+   "text": "Then why did your own account say they're Turkish? In 2018.",
+   "mood": "smug",
+   "say": "Then why did your own account say they're Turkish? In twenty eighteen.",
+   "react": {
+    "se": "shock"
+   }
+  },
+  {
+   "who": "se",
+   "text": "...we were being polite.",
+   "mood": "sad",
+   "say": "We were being polite."
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Turkey. Your proof.",
+   "mood": "angry",
+   "react": {
+    "se": "neutral",
+    "tr": "neutral"
+   }
+  },
+  {
+   "who": "tr",
+   "text": "Your king lived with us for five years. He went home with our recipe.",
+   "mood": "happy",
+   "react": {
+    "se": "sad"
+   }
+  },
+  {
+   "who": "se",
+   "text": "We added lingonberry jam! That counts!",
+   "mood": "angry"
+  },
+  {
+   "who": "tr",
+   "text": "Jam. On meat.",
+   "mood": "smug",
+   "react": {
+    "se": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Turkey wasn't even a country back then.",
+   "mood": "smug",
+   "react": {
+    "se": "shock",
+    "tr": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Ottoman recipe. Swedish jam. IKEA gets the money.",
+   "mood": "happy",
+   "react": {
+    "se": "happy",
+    "tr": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Sweden or Turkey?",
+   "mood": "happy"
+  }
+ ]
+}
