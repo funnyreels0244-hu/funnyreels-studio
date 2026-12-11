@@ -102,7 +102,11 @@
    "airplane": "abb34d91-d44a-467a-856f-adfc7d9577af",
    "lightbulb": "a1a14b83-2831-4a40-9ff4-c628ab70f8f1",
    "chocolate": "7ddc5a46-7aed-4b53-8f86-99f842ec8af7",
-   "tt3": "913b4529-910c-43df-a640-846590e0b2fa"
+   "tt3": "913b4529-910c-43df-a640-846590e0b2fa",
+   "telephone": "dc4f351e-1d93-4c91-98a7-9b5136ac7475",
+   "fries": "5f3dafb1-890a-4752-84ec-e7ed6448370d",
+   "golf": "de1bc483-3974-48d4-93bd-18132041e75d",
+   "tt4": "7648e680-3b0e-437f-856f-155d3b03f487"
   },
   "posts_added_dec9": {
    "ig_croissant": "6b18bc42ee4647a4ea4b4396",
@@ -121,7 +125,15 @@
    "ig_lightbulb": "6b1a0d90c06f3994c68b7e02",
    "ig_chocolate": "6b1a0d91c06f3994c68b7e03",
    "tt_compile3_sat": "6b1a0d926ff2a3f273ce750b"
-  }
+  },
+  "posts_added_dec11": {
+   "p1": "6b1b614e898034b4522e89d0",
+   "ytelephone": "6b1b614ea46e408d2099a920",
+   "yfries": "6b1b6150a46e408d2099a921",
+   "itelephone": "6b1b6151a8083ebd216302c9",
+   "ifries": "6b1b6152a8083ebd216302ca"
+  },
+  "decisions_dec11": "Asem said make the calls: Country Court only; Iraq/Iran cases (chess, numbers) stay off; golf ready, not yet queued (caps)."
  },
  "LF": {
   "name": "who-did-it-first-ep1-8",
