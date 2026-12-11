@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "cn",
+  "voice": "Maeve",
+  "text": "Fortune cookies. Every Chinese restaurant has them. Ours.",
+  "options": [
+   "Fortune cookies. Every Chinese restaurant has them. Ours."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "jp",
+  "voice": "Pippa",
+  "text": "Kyoto. Eighteen seventy eight. A drawing of a baker making them.",
+  "options": [
+   "Kyoto. Eighteen seventy eight. A drawing of a baker making them."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "cn",
+  "voice": "Maeve",
+  "text": "In Japan?!",
+  "options": [
+   "In Japan?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! China. Do people in China even eat them?",
+  "options": [
+   "ORDER! China. Do people in China even eat them?"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "cn",
+  "voice": "Maeve",
+  "text": "Not really.",
+  "options": [
+   "Not really."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "jp",
+  "voice": "Pippa",
+  "text": "Ours were bigger. And made by hand.",
+  "options": [
+   "Ours were bigger. And made by hand."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "cn",
+  "voice": "Maeve",
+  "text": "Then how did they end up with us?",
+  "options": [
+   "Then how did they end up with us?"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. The story goes, in World War Two, Chinese restaurants in America took over the cookie.",
+  "options": [
+   "Not so fast. The story goes, in World War Two, Chinese restaurants in America took over the cookie."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Japan made it. America sells it. China gets the credit.",
+  "options": [
+   "Japan made it. America sells it. China gets the credit."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? China or Japan?",
+  "options": [
+   "Your verdict? China or Japan?"
+  ]
+ }
+]
