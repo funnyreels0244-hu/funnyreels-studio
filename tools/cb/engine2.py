@@ -83,59 +83,46 @@ def body_layer(code, size, box, flip=False):
     return layer
 
 
+SOFT_HALO = (255, 255, 255, 110)
+
+
 def draw_mouth(d, cx, cy, w, mood, openq, lw):
-    """Mouth below the eyes. openq 0..4 = how open (talking)."""
-    dark, tongue = (40, 18, 22, 255), (220, 80, 90, 255)
+    """Mouth below the eyes. openq 0..4 = how open (talking). Dec 11: smaller, softer mouths (old ones read as creepy)."""
+    dark, tongue = (70, 30, 34, 255), (232, 110, 118, 255)
     o = openq / 4.0
-    halo = (255, 255, 255, 235)
-    hw = lw + max(3, lw)
+    hw = lw + 2
     if o > 0.05:
-        mw = w * (0.55 if mood != "happy" else 0.7)
-        mh = w * (0.12 + 0.42 * o) * (1.25 if mood == "shock" else 1.0)
-        box = (cx - mw / 2, cy - mh * 0.35, cx + mw / 2, cy + mh * 0.65)
-        if mood == "happy":
-            d.chord((box[0] - hw / 2, box[1] - mh * 0.4 - hw / 2, box[2] + hw / 2, box[3] + hw / 2), 0, 180, fill=halo)
-            d.chord((box[0], box[1] - mh * 0.4, box[2], box[3]), 0, 180, fill=dark, outline=INK, width=lw)
-            d.chord((cx - mw * 0.3, box[3] - mh * 0.45, cx + mw * 0.3, box[3] + mh * 0.05), 180, 360, fill=tongue)
+        mw = w * (0.36 if mood != "happy" else 0.44)
+        mh = w * (0.08 + 0.27 * o) * (1.2 if mood == "shock" else 1.0)
+        box = (cx - mw / 2, cy - mh * 0.4, cx + mw / 2, cy + mh * 0.6)
+        if mood == "happy":  # small rounded D, flat top
+            d.chord((box[0] - hw / 2, box[1] - mh * 0.5 - hw / 2, box[2] + hw / 2, box[3] + hw / 2), 0, 180, fill=SOFT_HALO)
+            d.chord((box[0], box[1] - mh * 0.5, box[2], box[3]), 0, 180, fill=dark, outline=INK, width=lw)
         else:
-            d.ellipse((box[0] - hw / 2, box[1] - hw / 2, box[2] + hw / 2, box[3] + hw / 2), fill=halo)
+            d.ellipse((box[0] - hw / 2, box[1] - hw / 2, box[2] + hw / 2, box[3] + hw / 2), fill=SOFT_HALO)
             d.ellipse(box, fill=dark, outline=INK, width=lw)
-            d.chord((cx - mw * 0.32, box[3] - mh * 0.5, cx + mw * 0.32, box[3] - lw * 0.5), 180, 360, fill=tongue)
-        if mood == "angry" and mh * 0.22 > lw * 1.5:  # teeth line
-            d.rectangle((box[0] + lw * 2, box[1] + lw, box[2] - lw * 2, box[1] + max(lw * 1.5, mh * 0.22)), fill=(250, 250, 250, 255))
+        if mh > lw * 5:
+            d.chord((cx - mw * 0.25, box[3] - mh * 0.38, cx + mw * 0.25, box[3] - lw * 0.6), 180, 360, fill=tongue)
         return
-    mw = w * 0.42
-    # draw the closed mouth twice: a white halo, then the ink line, so it shows on dark stripes too
-    for col, wd in ((halo, hw), (None, lw)):
-        _closed_mouth(d, cx, cy, mw, mood, col, wd, dark, tongue)
+    mw = w * 0.36
+    for col, wd in ((SOFT_HALO, hw), (None, lw)):
+        _closed_mouth(d, cx, cy, mw, mood, col, wd)
 
 
-def _closed_mouth(d, cx, cy, mw, mood, col, lw, dark, tongue):
+def _closed_mouth(d, cx, cy, mw, mood, col, lw):
     ink = col or INK
-    halo_pass = col is not None
     if mood == "happy":
-        if halo_pass:
-            d.chord((cx - mw * 0.75 - lw, cy - mw * 0.45 - lw, cx + mw * 0.75 + lw, cy + mw * 0.55 + lw), 0, 180, fill=ink)
-        else:
-            d.chord((cx - mw * 0.75, cy - mw * 0.45, cx + mw * 0.75, cy + mw * 0.55), 0, 180, fill=dark, outline=INK, width=lw)
-            d.chord((cx - mw * 0.35, cy + mw * 0.15, cx + mw * 0.35, cy + mw * 0.6), 200, 340, fill=tongue)
-    elif mood == "sad":
-        d.arc((cx - mw * 0.5, cy, cx + mw * 0.5, cy + mw * 0.6), 200, 340, fill=ink, width=lw)
-    elif mood == "angry":
-        if halo_pass:
-            d.rounded_rectangle((cx - mw * 0.5 - lw / 2, cy - mw * 0.1 - lw / 2, cx + mw * 0.5 + lw / 2, cy + mw * 0.18 + lw / 2), radius=lw, fill=ink)
-        else:
-            d.rounded_rectangle((cx - mw * 0.5, cy - mw * 0.1, cx + mw * 0.5, cy + mw * 0.18), radius=lw, fill=(250, 250, 250, 255), outline=INK, width=lw)
-            d.line((cx - mw * 0.5, cy + mw * 0.04, cx + mw * 0.5, cy + mw * 0.04), fill=INK, width=max(1, lw // 2))
+        d.arc((cx - mw * 0.5, cy - mw * 0.35, cx + mw * 0.5, cy + mw * 0.3), 20, 160, fill=ink, width=lw)
+    elif mood in ("sad", "angry"):
+        h = 0.45 if mood == "sad" else 0.35
+        d.arc((cx - mw * 0.4, cy, cx + mw * 0.4, cy + mw * h), 205, 335, fill=ink, width=lw)
     elif mood == "shock":
-        if halo_pass:
-            d.ellipse((cx - mw * 0.22 - lw / 2, cy - mw * 0.1 - lw / 2, cx + mw * 0.22 + lw / 2, cy + mw * 0.42 + lw / 2), fill=ink)
-        else:
-            d.ellipse((cx - mw * 0.22, cy - mw * 0.1, cx + mw * 0.22, cy + mw * 0.42), fill=dark, outline=INK, width=lw)
+        r = mw * 0.13
+        d.ellipse((cx - r, cy - r * 0.6, cx + r, cy + r * 1.4), fill=(col or (70, 30, 34, 255)), outline=None if col else INK, width=lw)
     elif mood == "smug":
-        d.arc((cx - mw * 0.35, cy - mw * 0.55, cx + mw * 0.65, cy + mw * 0.22), 35, 125, fill=ink, width=lw)
+        d.arc((cx - mw * 0.3, cy - mw * 0.4, cx + mw * 0.5, cy + mw * 0.18), 35, 125, fill=ink, width=lw)
     else:
-        d.arc((cx - mw * 0.4, cy - mw * 0.3, cx + mw * 0.4, cy + mw * 0.2), 30, 150, fill=ink, width=lw)
+        d.arc((cx - mw * 0.35, cy - mw * 0.25, cx + mw * 0.35, cy + mw * 0.18), 35, 145, fill=ink, width=lw)
 
 
 def draw_wig(im, box, s):
