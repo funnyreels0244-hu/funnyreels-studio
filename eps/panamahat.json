@@ -1,0 +1,135 @@
+{
+ "title": "WHO INVENTED\nTHE PANAMA HAT?",
+ "badge": "COUNTRY COURT · CASE 17",
+ "theme": {
+  "seed": 17,
+  "sky": [
+   [
+    110,
+    200,
+    220
+   ],
+   [
+    210,
+    240,
+    245
+   ]
+  ],
+  "hill": [
+   110,
+   170,
+   100
+  ],
+  "ground": [
+   190,
+   165,
+   110
+  ]
+ },
+ "cast": {
+  "pa": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Maeve",
+   "name": "PANAMA"
+  },
+  "ec": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "ECUADOR"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "pa",
+   "text": "The Panama hat. It says Panama. Case closed.",
+   "mood": "smug"
+  },
+  {
+   "who": "ec",
+   "text": "We weave it. By hand. From toquilla straw.",
+   "mood": "smug",
+   "say_options": [
+    "We weave it. By hand. From toquilla straw.",
+    "We weave it. By hand. From toe-key-ya straw."
+   ],
+   "check": "We weave it. By hand. From toquilla straw.",
+   "react": {
+    "pa": "shock"
+   }
+  },
+  {
+   "who": "pa",
+   "text": "Then why does the whole world call it Panama?!",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Ecuador. Answer that.",
+   "mood": "angry",
+   "react": {
+    "pa": "neutral",
+    "ec": "neutral"
+   }
+  },
+  {
+   "who": "ec",
+   "text": "1906. Roosevelt wore one at your canal. The photos did the rest.",
+   "mood": "sad",
+   "say": "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest."
+  },
+  {
+   "who": "pa",
+   "text": "So it's ours. By photo.",
+   "mood": "happy",
+   "react": {
+    "ec": "angry"
+   }
+  },
+  {
+   "who": "ec",
+   "text": "UNESCO says it's ours! 2012!",
+   "mood": "angry",
+   "say": "Unesco says it's ours! Twenty twelve!"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Panama has its own hat. The pintao.",
+   "mood": "smug",
+   "say_options": [
+    "Not so fast. Panama has its own hat. The pintao.",
+    "Not so fast. Panama has its own hat. The peen-tah-oh."
+   ],
+   "check": "Not so fast. Panama has its own hat. The pintao.",
+   "react": {
+    "pa": "shock",
+    "ec": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo.",
+   "mood": "happy",
+   "react": {
+    "pa": "happy",
+    "ec": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Panama or Ecuador?",
+   "mood": "happy"
+  }
+ ]
+}
