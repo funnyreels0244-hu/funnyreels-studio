@@ -1,0 +1,1290 @@
+{
+ "fries": [
+  {
+   "i": 0,
+   "who": "be",
+   "voice": "Lottie",
+   "text": "French fries? Belgian. The name is a mistake.",
+   "options": [
+    "French fries? Belgian. The name is a mistake."
+   ],
+   "wer": [
+    0.125,
+    0.143
+   ],
+   "heard": "French phrase? Belgian. The name is a mistake.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.143
+     ],
+     "line00_o0_s4242.wav",
+     "French phrase? Belgian. The name is a mistake."
+    ],
+    [
+     [
+      0.125,
+      0.143
+     ],
+     "line00_o0_s7.wav",
+     "French phrase. Belgian. The name is a mistake."
+    ],
+    [
+     [
+      0.125,
+      0.143
+     ],
+     "line00_o0_s99.wav",
+     "French phrase, Belgian. The name is a mistake."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "fr",
+   "voice": "Hugh",
+   "text": "A mistake? It literally says French.",
+   "options": [
+    "A mistake? It literally says French."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "a mistake. It literally says French.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s4242.wav",
+     "a mistake. It literally says French."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "a mistake. It literally says French."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "a mistake. It literally says French."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "be",
+   "voice": "Lottie",
+   "text": "American soldiers named them in World War One. They thought we were France!",
+   "options": [
+    "American soldiers named them in World War One. They thought we were France!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "American soldiers named them in World War One. They thought we were France.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "American soldiers named them in World War One. They thought we were France."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "American soldiers named them in World War One. They thought we were France."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "American soldiers named them in World War One. They thought we were France."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Belgium. Your proof.",
+   "options": [
+    "Order! Belgium. Your proof."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Belgium your proof",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Belgium your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order Belgium your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order Belgium your proof"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "be",
+   "voice": "Lottie",
+   "text": "Sixteen eighty. Namur. The river froze, so we fried potatoes instead of fish.",
+   "options": [
+    "Sixteen eighty. Namur. The river froze, so we fried potatoes instead of fish.",
+    "Sixteen eighty. Nah-moor. The river froze, so we fried potatoes instead of fish."
+   ],
+   "wer": [
+    0.231,
+    0.23
+   ],
+   "heard": "1680, Namor, the river froze so we fried potatoes instead of fish.",
+   "take": "line04_o1_s4242.wav",
+   "all": [
+    [
+     [
+      0.231,
+      0.23
+     ],
+     "line04_o1_s4242.wav",
+     "1680, Namor, the river froze so we fried potatoes instead of fish."
+    ],
+    [
+     [
+      0.231,
+      0.246
+     ],
+     "line04_o0_s4242.wav",
+     "1680. Nummer. The river froze, so we fried potatoes instead of fish."
+    ],
+    [
+     [
+      0.231,
+      0.246
+     ],
+     "line04_o0_s7.wav",
+     "1680. Nummer. The river froze so we fried potatoes instead of fish."
+    ],
+    [
+     [
+      0.231,
+      0.262
+     ],
+     "line04_o1_s7.wav",
+     "1680. Now more. The river froze, so we fried potatoes instead of fish."
+    ],
+    [
+     [
+      0.231,
+      0.262
+     ],
+     "line04_o1_s99.wav",
+     "1680. Now more. The river froze, so we fried potatoes instead of fish."
+    ],
+    [
+     [
+      0.308,
+      0.262
+     ],
+     "line04_o0_s99.wav",
+     "1680. Nemur. The river froze, so we fried the potatoes instead of fish."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "fr",
+   "voice": "Hugh",
+   "text": "Potatoes didn't even reach your region until the seventeen thirties.",
+   "options": [
+    "Potatoes didn't even reach your region until the seventeen thirties."
+   ],
+   "wer": [
+    0.182,
+    0.281
+   ],
+   "heard": "Potatoes didn't even reach your region until the 1730s.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.182,
+      0.281
+     ],
+     "line05_o0_s4242.wav",
+     "Potatoes didn't even reach your region until the 1730s."
+    ],
+    [
+     [
+      0.182,
+      0.281
+     ],
+     "line05_o0_s7.wav",
+     "Potatoes didn't even reach your region until the 1730s."
+    ],
+    [
+     [
+      0.182,
+      0.281
+     ],
+     "line05_o0_s99.wav",
+     "Potatoes didn't even reach your region until the 1730s."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "be",
+   "voice": "Lottie",
+   "text": "Details.",
+   "options": [
+    "Details."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "details.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "details."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "details."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "details."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who has the oldest real story?",
+   "options": [
+    "Not so fast. Who has the oldest real story?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Who has the oldest real story?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Who has the oldest real story?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Who has the oldest real story?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Who has the oldest real story?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo.",
+   "options": [
+    "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo."
+   ],
+   "wer": [
+    0.231,
+    0.261
+   ],
+   "heard": "Paris street carts 1780s France gets the fries Belgium gets the mail",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.231,
+      0.261
+     ],
+     "line08_o0_s4242.wav",
+     "Paris street carts 1780s France gets the fries Belgium gets the mail"
+    ],
+    [
+     [
+      0.231,
+      0.261
+     ],
+     "line08_o0_s7.wav",
+     "Paris street carts 1780s France gets the fries Belgium gets the mail"
+    ],
+    [
+     [
+      0.231,
+      0.261
+     ],
+     "line08_o0_s99.wav",
+     "Paris street carts 1780s France gets the fries Belgium gets the mail"
+    ]
+   ]
+  }
+ ],
+ "golf": [
+  {
+   "i": 0,
+   "who": "gb-sct",
+   "voice": "Maeve",
+   "text": "Golf? Scottish. We banned it in fourteen fifty seven. That's how big it was.",
+   "options": [
+    "Golf? Scottish. We banned it in fourteen fifty seven. That's how big it was."
+   ],
+   "wer": [
+    0.2,
+    0.31
+   ],
+   "heard": "Golf? Scottish. We banned it in 1457. That's how big it was.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.2,
+      0.31
+     ],
+     "line00_o0_s4242.wav",
+     "Golf? Scottish. We banned it in 1457. That's how big it was."
+    ],
+    [
+     [
+      0.2,
+      0.31
+     ],
+     "line00_o0_s7.wav",
+     "Golf? Scottish. We banned it in 1457. That's how big it was."
+    ],
+    [
+     [
+      0.2,
+      0.31
+     ],
+     "line00_o0_s99.wav",
+     "Golf. Scottish. We banned it in 1457. That's how big it was."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "nl",
+   "voice": "Pippa",
+   "text": "Cute. The story goes we played kolf in twelve ninety seven.",
+   "options": [
+    "Cute. The story goes we played kolf in twelve ninety seven.",
+    "Cute. The story goes we played colf in twelve ninety seven."
+   ],
+   "wer": [
+    0.364,
+    0.383
+   ],
+   "heard": "Cute. The story goes we played Colf in 1297.",
+   "take": "line01_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.364,
+      0.383
+     ],
+     "line01_o0_s7.wav",
+     "Cute. The story goes we played Colf in 1297."
+    ],
+    [
+     [
+      0.364,
+      0.383
+     ],
+     "line01_o0_s99.wav",
+     "Cute. The story goes we played Colf in 1297."
+    ],
+    [
+     [
+      0.364,
+      0.383
+     ],
+     "line01_o1_s4242.wav",
+     "Cute. The story goes we played Colf in 1297."
+    ],
+    [
+     [
+      0.364,
+      0.383
+     ],
+     "line01_o1_s99.wav",
+     "Cute. The story goes we played Colf in 1297."
+    ],
+    [
+     [
+      0.364,
+      0.404
+     ],
+     "line01_o0_s4242.wav",
+     "Cute. The story goes we played Calf in 1297."
+    ],
+    [
+     [
+      0.364,
+      0.404
+     ],
+     "line01_o1_s7.wav",
+     "Cute. The story goes we played CULF in 1297."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "gb-sct",
+   "voice": "Maeve",
+   "text": "Kolf?! That's not even a word!",
+   "options": [
+    "Kolf?! That's not even a word!",
+    "Colf?! That's not even a word!"
+   ],
+   "wer": [
+    0.143,
+    0.143
+   ],
+   "heard": "Culp? That's not even a word.",
+   "take": "line02_o1_s7.wav",
+   "all": [
+    [
+     [
+      0.143,
+      0.143
+     ],
+     "line02_o1_s7.wav",
+     "Culp? That's not even a word."
+    ],
+    [
+     [
+      0.143,
+      0.19
+     ],
+     "line02_o0_s4242.wav",
+     "Cough? That's not even a word."
+    ],
+    [
+     [
+      0.143,
+      0.19
+     ],
+     "line02_o0_s7.wav",
+     "Cough? That's not even a word."
+    ],
+    [
+     [
+      0.143,
+      0.19
+     ],
+     "line02_o0_s99.wav",
+     "Cough? That's not even a word!"
+    ],
+    [
+     [
+      0.143,
+      0.19
+     ],
+     "line02_o1_s4242.wav",
+     "Cough? That's not even a word."
+    ],
+    [
+     [
+      0.143,
+      0.19
+     ],
+     "line02_o1_s99.wav",
+     "Cough? That's not even a word!"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Netherlands. Explain kolf.",
+   "options": [
+    "Order! Netherlands. Explain kolf.",
+    "Order! Netherlands. Explain colf."
+   ],
+   "wer": [
+    0.25,
+    0.074
+   ],
+   "heard": "Order. Netherlands. Explain CULF.",
+   "take": "line03_o1_s7.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.074
+     ],
+     "line03_o1_s7.wav",
+     "Order. Netherlands. Explain CULF."
+    ],
+    [
+     [
+      0.25,
+      0.074
+     ],
+     "line03_o1_s99.wav",
+     "Order. Netherlands. Explain CULF."
+    ],
+    [
+     [
+      0.25,
+      0.148
+     ],
+     "line03_o0_s4242.wav",
+     "Order Netherlands explain cough"
+    ],
+    [
+     [
+      0.25,
+      0.148
+     ],
+     "line03_o0_s7.wav",
+     "Order Netherlands explain cough"
+    ],
+    [
+     [
+      0.25,
+      0.148
+     ],
+     "line03_o0_s99.wav",
+     "Order. Netherlands. Explain cough."
+    ],
+    [
+     [
+      0.25,
+      0.148
+     ],
+     "line03_o1_s4242.wav",
+     "Order. Netherlands. Explain cough."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "nl",
+   "voice": "Pippa",
+   "text": "Stick. Ball. Hit it far. Sound familiar?",
+   "options": [
+    "Stick. Ball. Hit it far. Sound familiar?"
+   ],
+   "wer": [
+    0.143,
+    0.067
+   ],
+   "heard": "Stick. Bowl. Hit it far. Sound familiar?",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.143,
+      0.067
+     ],
+     "line04_o0_s4242.wav",
+     "Stick. Bowl. Hit it far. Sound familiar?"
+    ],
+    [
+     [
+      0.143,
+      0.067
+     ],
+     "line04_o0_s7.wav",
+     "Stick. Bowl. Hit it far. Sound familiar?"
+    ],
+    [
+     [
+      0.143,
+      0.067
+     ],
+     "line04_o0_s99.wav",
+     "Stick. Bowl. Hit it far. Sound familiar?"
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "gb-sct",
+   "voice": "Maeve",
+   "text": "Did your kolf have holes in the ground?",
+   "options": [
+    "Did your kolf have holes in the ground?",
+    "Did your colf have holes in the ground?"
+   ],
+   "wer": [
+    0.125,
+    0.129
+   ],
+   "heard": "Did your cough have holes in the ground?",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.129
+     ],
+     "line05_o0_s4242.wav",
+     "Did your cough have holes in the ground?"
+    ],
+    [
+     [
+      0.125,
+      0.129
+     ],
+     "line05_o0_s7.wav",
+     "Did your cough have holes in the ground?"
+    ],
+    [
+     [
+      0.125,
+      0.129
+     ],
+     "line05_o0_s99.wav",
+     "Did your cough have holes in the ground?"
+    ],
+    [
+     [
+      0.125,
+      0.129
+     ],
+     "line05_o1_s4242.wav",
+     "Did your cough have holes in the ground?"
+    ],
+    [
+     [
+      0.125,
+      0.129
+     ],
+     "line05_o1_s7.wav",
+     "Did your cough have holes in the ground?"
+    ],
+    [
+     [
+      0.125,
+      0.129
+     ],
+     "line05_o1_s99.wav",
+     "Did your cough have holes in the ground?"
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "nl",
+   "voice": "Pippa",
+   "text": "We hit posts.",
+   "options": [
+    "We hit posts."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "We hit Posts.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "We hit Posts."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "We hit Posts."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "We hit Posts."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who made it eighteen holes?",
+   "options": [
+    "Not so fast. Who made it eighteen holes?"
+   ],
+   "wer": [
+    0.125,
+    0.258
+   ],
+   "heard": "Not so fast. Who made it 18 holes?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.258
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Who made it 18 holes?"
+    ],
+    [
+     [
+      0.125,
+      0.258
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Who made it 18 holes?"
+    ],
+    [
+     [
+      0.125,
+      0.258
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Who made it 18 holes?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Saint Andrews, Scotland, seventeen sixty four. Dutch swing. Scottish holes.",
+   "options": [
+    "Saint Andrews, Scotland, seventeen sixty four. Dutch swing. Scottish holes."
+   ],
+   "wer": [
+    0.4,
+    0.344
+   ],
+   "heard": "St. Andrews, Scotland, 1764. Dutch Swing, Scottish Holes.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.4,
+      0.344
+     ],
+     "line08_o0_s4242.wav",
+     "St. Andrews, Scotland, 1764. Dutch Swing, Scottish Holes."
+    ],
+    [
+     [
+      0.4,
+      0.344
+     ],
+     "line08_o0_s7.wav",
+     "St. Andrews, Scotland, 1764. Dutch Swing, Scottish Holes."
+    ],
+    [
+     [
+      0.4,
+      0.344
+     ],
+     "line08_o0_s99.wav",
+     "St Andrews, Scotland, 1764 Dutch Swing, Scottish Holes"
+    ]
+   ]
+  }
+ ],
+ "telephone": [
+  {
+   "i": 0,
+   "who": "us",
+   "voice": "Russell",
+   "text": "The telephone? Alexander Graham Bell. USA. Eighteen seventy six.",
+   "options": [
+    "The telephone? Alexander Graham Bell. USA. Eighteen seventy six."
+   ],
+   "wer": [
+    0.333,
+    0.346
+   ],
+   "heard": "The Telephone? Alexander Graham Bell, USA, 1876.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.346
+     ],
+     "line00_o0_s4242.wav",
+     "The Telephone? Alexander Graham Bell, USA, 1876."
+    ],
+    [
+     [
+      0.333,
+      0.346
+     ],
+     "line00_o0_s7.wav",
+     "the telephone? Alexander Graham Bell, USA, 1876."
+    ],
+    [
+     [
+      0.333,
+      0.346
+     ],
+     "line00_o0_s99.wav",
+     "the telephone? Alexander Graham Bell, USA, 1876."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Meucci. Italian. He filed his papers in eighteen seventy one.",
+   "options": [
+    "Meucci. Italian. He filed his papers in eighteen seventy one.",
+    "May-oo-chee. Italian. He filed his papers in eighteen seventy one.",
+    "Meh-oo-chee. Italian. He filed his papers in eighteen seventy one."
+   ],
+   "wer": [
+    0.3,
+    0.367
+   ],
+   "heard": "Meucci, Italian. He filed his papers in 1871.",
+   "take": "line01_o1_s7.wav",
+   "all": [
+    [
+     [
+      0.3,
+      0.367
+     ],
+     "line01_o1_s7.wav",
+     "Meucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.3,
+      0.367
+     ],
+     "line01_o1_s99.wav",
+     "Meucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.3,
+      0.367
+     ],
+     "line01_o2_s4242.wav",
+     "Meucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.3,
+      0.367
+     ],
+     "line01_o2_s7.wav",
+     "Meucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.4,
+      0.388
+     ],
+     "line01_o0_s4242.wav",
+     "Mucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.4,
+      0.388
+     ],
+     "line01_o0_s7.wav",
+     "Mucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.4,
+      0.388
+     ],
+     "line01_o0_s99.wav",
+     "Mucci, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.5,
+      0.408
+     ],
+     "line01_o1_s4242.wav",
+     "Meo Chi, Italian. He filed his papers in 1871."
+    ],
+    [
+     [
+      0.5,
+      0.429
+     ],
+     "line01_o2_s99.wav",
+     "Mayu Chi, Italian. He filed his papers in 1871."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Then why didn't he get the patent?!",
+   "options": [
+    "Then why didn't he get the patent?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then why didn't he get the patent?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Then why didn't he get the patent?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Then why didn't he get the patent?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Then why didn't he get the patent?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Italy. Answer that.",
+   "options": [
+    "Order! Italy. Answer that."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Italy. Answer that.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. Italy. Answer that."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order Italy answer that"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order Italy answer that"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "He couldn't pay the ten dollar fee to keep it going.",
+   "options": [
+    "He couldn't pay the ten dollar fee to keep it going."
+   ],
+   "wer": [
+    0.167,
+    0.225
+   ],
+   "heard": "he couldn't pay the $10 fee to keep it going.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.167,
+      0.225
+     ],
+     "line04_o0_s4242.wav",
+     "he couldn't pay the $10 fee to keep it going."
+    ],
+    [
+     [
+      0.167,
+      0.225
+     ],
+     "line04_o0_s7.wav",
+     "he couldn't pay the $10 fee to keep it going."
+    ],
+    [
+     [
+      0.167,
+      0.225
+     ],
+     "line04_o0_s99.wav",
+     "he couldn't pay the $10 fee to keep it going."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "And in two thousand two, your own Congress said he deserves credit.",
+   "options": [
+    "And in two thousand two, your own Congress said he deserves credit."
+   ],
+   "wer": [
+    0.25,
+    0.259
+   ],
+   "heard": "And in 2002, your own Congress said he deserves credit.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.259
+     ],
+     "line05_o0_s4242.wav",
+     "And in 2002, your own Congress said he deserves credit."
+    ],
+    [
+     [
+      0.25,
+      0.259
+     ],
+     "line05_o0_s7.wav",
+     "And in 2002, your own Congress said he deserves credit."
+    ],
+    [
+     [
+      0.25,
+      0.259
+     ],
+     "line05_o0_s99.wav",
+     "And in 2002, your own Congress said he deserves credit."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "voice": "Russell",
+   "text": "That was only the House!",
+   "options": [
+    "That was only the House!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "That was only the house.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "That was only the house."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "That was only the house."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "That was only the house."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Where was Bell born?",
+   "options": [
+    "Not so fast. Where was Bell born?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Where was Bell born?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Where was Bell born?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Where was Bell born?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Where was Bell born?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Scotland. Meucci lived in New York. Two immigrants, one American fight.",
+   "options": [
+    "Scotland. Meucci lived in New York. Two immigrants, one American fight."
+   ],
+   "wer": [
+    0.091,
+    0.018
+   ],
+   "heard": "Scotland. Mucci lived in New York. Two immigrants, one American fight.",
+   "take": "line08_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.091,
+      0.018
+     ],
+     "line08_o0_s7.wav",
+     "Scotland. Mucci lived in New York. Two immigrants, one American fight."
+    ],
+    [
+     [
+      0.091,
+      0.018
+     ],
+     "line08_o0_s99.wav",
+     "Scotland. Mucci lived in New York. Two immigrants, one American fight."
+    ],
+    [
+     [
+      0.091,
+      0.035
+     ],
+     "line08_o0_s4242.wav",
+     "Scotland. Muchi lived in New York. Two immigrants, one American fight."
+    ]
+   ]
+  }
+ ]
+}

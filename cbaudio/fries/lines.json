@@ -1,0 +1,84 @@
+[
+ {
+  "i": 0,
+  "who": "be",
+  "voice": "Lottie",
+  "text": "French fries? Belgian. The name is a mistake.",
+  "options": [
+   "French fries? Belgian. The name is a mistake."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "A mistake? It literally says French.",
+  "options": [
+   "A mistake? It literally says French."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "be",
+  "voice": "Lottie",
+  "text": "American soldiers named them in World War One. They thought we were France!",
+  "options": [
+   "American soldiers named them in World War One. They thought we were France!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Belgium. Your proof.",
+  "options": [
+   "Order! Belgium. Your proof."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "be",
+  "voice": "Lottie",
+  "text": "Sixteen eighty. Namur. The river froze, so we fried potatoes instead of fish.",
+  "options": [
+   "Sixteen eighty. Namur. The river froze, so we fried potatoes instead of fish.",
+   "Sixteen eighty. Nah-moor. The river froze, so we fried potatoes instead of fish."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "Potatoes didn't even reach your region until the seventeen thirties.",
+  "options": [
+   "Potatoes didn't even reach your region until the seventeen thirties."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "be",
+  "voice": "Lottie",
+  "text": "Details.",
+  "options": [
+   "Details."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Who has the oldest real story?",
+  "options": [
+   "Not so fast. Who has the oldest real story?"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo.",
+  "options": [
+   "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo."
+  ]
+ }
+]
