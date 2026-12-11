@@ -3,21 +3,10 @@
   "i": 0,
   "who": "be",
   "voice": "Lottie",
-  "text": "French fries? Belgian. The name is a mistake.",
+  "text": "Fries? Belgian. The French part is a mistake.",
   "options": [
-   "French fries? Belgian. The name is a mistake.",
-   "Fries. French fries? Belgian. The name is a mistake.",
-   "French... fries? Belgian. The name is a mistake."
-  ]
- },
- {
-  "i": 8,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayonnaise.",
-  "options": [
-   "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayonnaise.",
-   "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo-nnaise."
+   "Fries? Belgian. The French part is a mistake.",
+   "Fries? They're Belgian. The French part is a mistake."
   ]
  }
 ]

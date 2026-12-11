@@ -3,21 +3,20 @@
   "i": 4,
   "who": "nl",
   "voice": "Pippa",
-  "text": "Stick. Ball. Hit it far. Sound familiar?",
+  "text": "A stick and a ball. Hit it far. Sound familiar?",
   "options": [
-   "Stick. Ball. Hit it far. Sound familiar?",
-   "A stick. A ball. Hit it far. Sound familiar?"
+   "A stick and a ball. Hit it far. Sound familiar?",
+   "Take a stick and a ball. Hit it far. Sound familiar?"
   ]
  },
  {
   "i": 5,
   "who": "gb-sct",
   "voice": "Maeve",
-  "text": "Did your kolf have holes in the ground?",
+  "text": "Did your game have holes in the ground?",
   "options": [
-   "Did your kolf have holes in the ground?",
-   "Did your colf have holes in the ground?",
-   "Did your game have holes in the ground?"
+   "Did your game have holes in the ground?",
+   "So did your game have holes in the ground?"
   ]
  }
 ]

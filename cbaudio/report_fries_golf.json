@@ -4,156 +4,65 @@
    "i": 0,
    "who": "be",
    "voice": "Lottie",
-   "text": "French fries? Belgian. The name is a mistake.",
+   "text": "Fries? Belgian. The French part is a mistake.",
    "options": [
-    "French fries? Belgian. The name is a mistake.",
-    "Fries. French fries? Belgian. The name is a mistake.",
-    "French... fries? Belgian. The name is a mistake."
+    "Fries? Belgian. The French part is a mistake.",
+    "Fries? They're Belgian. The French part is a mistake."
    ],
    "wer": [
-    0.125,
-    0.057
+    0.0,
+    0.0
    ],
-   "heard": "French. Fresh. Belgian. The name is a mistake.",
-   "take": "line00_o2_s4242.wav",
+   "heard": "Fries? Belgian. The French part is a mistake.",
+   "take": "line00_o0_s4242.wav",
    "all": [
     [
      [
-      0.125,
-      0.057
-     ],
-     "line00_o2_s4242.wav",
-     "French. Fresh. Belgian. The name is a mistake."
-    ],
-    [
-     [
-      0.125,
-      0.057
-     ],
-     "line00_o2_s7.wav",
-     "French. Fresh. Belgian. The name is a mistake."
-    ],
-    [
-     [
-      0.125,
-      0.057
-     ],
-     "line00_o2_s99.wav",
-     "French. Fresh. Belgian. The name is a mistake."
-    ],
-    [
-     [
-      0.125,
-      0.143
+      0.0,
+      0.0
      ],
      "line00_o0_s4242.wav",
-     "French phrase? Belgian. The name is a mistake."
+     "Fries? Belgian. The French part is a mistake."
     ],
     [
      [
-      0.125,
-      0.143
+      0.0,
+      0.0
      ],
      "line00_o0_s7.wav",
-     "French phrase. Belgian. The name is a mistake."
+     "Fries? Belgian. The French part is a mistake."
     ],
     [
      [
-      0.125,
-      0.143
+      0.0,
+      0.0
      ],
      "line00_o0_s99.wav",
-     "French phrase, Belgian. The name is a mistake."
+     "fries, Belgian, the French part is a mistake."
     ],
     [
      [
-      0.125,
-      0.143
+      0.25,
+      0.171
      ],
      "line00_o1_s4242.wav",
-     "Fries. French fries. Belgian. The name is a mistake."
+     "Fries? They're Belgian. The French part is a mistake."
     ],
     [
      [
-      0.125,
-      0.143
+      0.25,
+      0.171
      ],
      "line00_o1_s7.wav",
-     "Fries. French fries. Belgian. The name is a mistake."
+     "Fries? They're Belgian. The French part is a mistake."
     ],
     [
      [
-      0.125,
-      0.143
+      0.25,
+      0.171
      ],
      "line00_o1_s99.wav",
-     "Fries. French fries. Belgian. The name is a mistake."
-    ]
-   ]
-  },
-  {
-   "i": 8,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayonnaise.",
-   "options": [
-    "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayonnaise.",
-    "Paris street carts, seventeen eighties. France gets the fries. Belgium gets the mayo-nnaise."
-   ],
-   "wer": [
-    0.154,
-    0.213
-   ],
-   "heard": "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise",
-   "take": "line08_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.154,
-      0.213
-     ],
-     "line08_o0_s4242.wav",
-     "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise"
-    ],
-    [
-     [
-      0.154,
-      0.213
-     ],
-     "line08_o0_s7.wav",
-     "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise"
-    ],
-    [
-     [
-      0.154,
-      0.213
-     ],
-     "line08_o0_s99.wav",
-     "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise"
-    ],
-    [
-     [
-      0.154,
-      0.213
-     ],
-     "line08_o1_s4242.wav",
-     "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise"
-    ],
-    [
-     [
-      0.154,
-      0.213
-     ],
-     "line08_o1_s7.wav",
-     "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise"
-    ],
-    [
-     [
-      0.154,
-      0.213
-     ],
-     "line08_o1_s99.wav",
-     "Paris street carts 1780s France gets the fries Belgium gets the mayonnaise"
+     "Fries? They're Belgian. The French part is a mistake."
     ]
    ]
   }
@@ -163,65 +72,65 @@
    "i": 4,
    "who": "nl",
    "voice": "Pippa",
-   "text": "Stick. Ball. Hit it far. Sound familiar?",
+   "text": "A stick and a ball. Hit it far. Sound familiar?",
    "options": [
-    "Stick. Ball. Hit it far. Sound familiar?",
-    "A stick. A ball. Hit it far. Sound familiar?"
+    "A stick and a ball. Hit it far. Sound familiar?",
+    "Take a stick and a ball. Hit it far. Sound familiar?"
    ],
    "wer": [
-    0.143,
-    0.067
+    0.0,
+    0.0
    ],
-   "heard": "Stick. Bowl. Hit it far. Sound familiar?",
+   "heard": "A stick and a ball. Hit it far. Sound familiar?",
    "take": "line04_o0_s4242.wav",
    "all": [
     [
      [
-      0.143,
-      0.067
+      0.0,
+      0.0
      ],
      "line04_o0_s4242.wav",
-     "Stick. Bowl. Hit it far. Sound familiar?"
+     "A stick and a ball. Hit it far. Sound familiar?"
     ],
     [
      [
-      0.143,
-      0.067
+      0.1,
+      0.057
      ],
      "line04_o0_s7.wav",
-     "Stick. Bowl. Hit it far. Sound familiar?"
+     "A stick and a bowl. Hit it far. Sound familiar?"
     ],
     [
      [
-      0.143,
-      0.067
+      0.1,
+      0.057
      ],
      "line04_o0_s99.wav",
-     "Stick. Bowl. Hit it far. Sound familiar?"
+     "A stick and a bowl. Hit it far. Sound familiar?"
     ],
     [
      [
-      0.286,
-      0.067
-     ],
-     "line04_o1_s7.wav",
-     "A stick. A ball. Hit it far. Sound familiar?"
-    ],
-    [
-     [
-      0.429,
-      0.133
+      0.2,
+      0.171
      ],
      "line04_o1_s4242.wav",
-     "A stick. A bowl. Hit it far. Sound familiar?"
+     "Take a stick and a bowl. Hit it far. Sound familiar?"
     ],
     [
      [
-      0.429,
-      0.133
+      0.2,
+      0.171
+     ],
+     "line04_o1_s7.wav",
+     "Take a stick and a bowl. Hit it far. Sound familiar?"
+    ],
+    [
+     [
+      0.2,
+      0.171
      ],
      "line04_o1_s99.wav",
-     "A stick. A bowl. Hit it far. Sound familiar?"
+     "Take a stick and a bowl. Hit it far. Sound familiar?"
     ]
    ]
   },
@@ -229,90 +138,65 @@
    "i": 5,
    "who": "gb-sct",
    "voice": "Maeve",
-   "text": "Did your kolf have holes in the ground?",
+   "text": "Did your game have holes in the ground?",
    "options": [
-    "Did your kolf have holes in the ground?",
-    "Did your colf have holes in the ground?",
-    "Did your game have holes in the ground?"
+    "Did your game have holes in the ground?",
+    "So did your game have holes in the ground?"
    ],
    "wer": [
-    0.125,
-    0.129
+    0.0,
+    0.0
    ],
-   "heard": "Did your cough have holes in the ground?",
+   "heard": "Did your game have holes in the ground?",
    "take": "line05_o0_s4242.wav",
    "all": [
     [
      [
-      0.125,
-      0.129
+      0.0,
+      0.0
      ],
      "line05_o0_s4242.wav",
-     "Did your cough have holes in the ground?"
+     "Did your game have holes in the ground?"
     ],
     [
      [
-      0.125,
-      0.129
+      0.0,
+      0.0
      ],
      "line05_o0_s7.wav",
-     "Did your cough have holes in the ground?"
+     "Did your game have holes in the ground?"
     ],
     [
      [
-      0.125,
-      0.129
+      0.0,
+      0.0
      ],
      "line05_o0_s99.wav",
-     "Did your cough have holes in the ground?"
+     "Did your game have holes in the ground?"
     ],
     [
      [
       0.125,
-      0.129
+      0.065
      ],
      "line05_o1_s4242.wav",
-     "Did your cough have holes in the ground?"
+     "So did your game have holes in the ground?"
     ],
     [
      [
       0.125,
-      0.129
+      0.065
      ],
      "line05_o1_s7.wav",
-     "Did your cough have holes in the ground?"
+     "So did your game have holes in the ground?"
     ],
     [
      [
       0.125,
-      0.129
+      0.065
      ],
      "line05_o1_s99.wav",
-     "Did your cough have holes in the ground?"
-    ],
-    [
-     [
-      0.125,
-      0.129
-     ],
-     "line05_o2_s4242.wav",
-     "Did your game have holes in the ground?"
-    ],
-    [
-     [
-      0.125,
-      0.129
-     ],
-     "line05_o2_s7.wav",
-     "Did your game have holes in the ground?"
-    ],
-    [
-     [
-      0.125,
-      0.129
-     ],
-     "line05_o2_s99.wav",
-     "Did your game have holes in the ground?"
+     "So did your game have holes in the ground?"
     ]
    ]
   }
