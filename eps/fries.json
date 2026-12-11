@@ -53,15 +53,14 @@
  "lines": [
   {
    "who": "be",
-   "text": "French fries? Belgian. The name is a mistake.",
+   "text": "Fries? Belgian. The French part is a mistake.",
    "mood": "smug",
    "prop": "fries",
    "say_options": [
-    "French fries? Belgian. The name is a mistake.",
-    "Fries. French fries? Belgian. The name is a mistake.",
-    "French... fries? Belgian. The name is a mistake."
+    "Fries? Belgian. The French part is a mistake.",
+    "Fries? They're Belgian. The French part is a mistake."
    ],
-   "check": "French fries? Belgian. The name is a mistake."
+   "check": "Fries? Belgian. The French part is a mistake."
   },
   {
    "who": "fr",
