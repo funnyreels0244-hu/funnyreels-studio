@@ -12,6 +12,9 @@ import cairosvg
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageFilter
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import scenes  # on-location shots (Dec 11)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 FLAGS = os.environ.get("CB_FLAGS", os.path.join(HERE, "..", "package", "flags", "4x3"))
 F_HEAD = os.path.join(HERE, "fonts", "Anton-Regular.ttf")
@@ -768,6 +771,8 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
             fx.append((ln["start"] + s.get("at", 0), s["name"], s.get("gain", 0.8)))
         if ln.get("prop"):
             fx.append((ln["start"] + 0.05, "pop", 0.7))
+        if ln.get("scene"):
+            fx.append((ln["start"] - 0.06, "whoosh", 0.7))
         if i > 0 and shots[i][0] in ("ots", "payoff_push", "wide"):
             fx.append((ln["start"] - 0.08, "whoosh", 0.3))
         if shots[i][0] == "payoff_push":
@@ -810,6 +815,33 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
         tt = fi / FPS
         li = max([i for i, ln in enumerate(lines) if ln["start"] - 0.02 <= tt] or [0])
         ln = lines[li]
+        if ln.get("scene") and cast[ln["who"]]["slot"] != "judge":
+            # ON LOCATION: cut from the courtroom to where the story happened; one camera moving through depth planes
+            ti = tt - ln["start"]
+            p = clamp(ti / max(0.4, ln["until"] - ln["start"]))
+            fidx = int(ti * FPS)
+            m_ = ln["mouth"][fidx] if 0 <= fidx < len(ln["mouth"]) else 0
+            bl = any(0 <= tt - b < 0.12 for b in blinks[ln["who"]])
+            spr = ball_sprite(cast[ln["who"]].get("flag", ln["who"]), 230, ln.get("mood", "neutral"), 0.0, bl, int(round(m_ * 4)))
+            move = ln.get("move") or scenes.MOVES[li % len(scenes.MOVES)]
+            hp = ti / 0.3
+            bounce = 50 * math.sin(math.pi * hp) if 0 <= hp < 1 else 0.0
+            frame, (ax, ay), label = scenes.render_frame(ln["scene"], move, p, spr, bounce)
+            if ti < 0.14:
+                frame = frame.filter(ImageFilter.BoxBlur(int(2 + 16 * (1 - ti / 0.14))))
+            draw_header(frame, ep["title"], tt, ep["badge"])
+            scenes.draw_place_tag(frame, ln.get("place", label), ti, font(F_HEAD, 46))
+            dur = max(0.3, ln["end"] - ln["start"])
+            nwords = len(ln["text"].split())
+            shown = int(clamp(ti / (dur * 0.85)) * nwords + 0.999)
+            hdr_bottom = 196 + 128 + 70 - (196 + 128 + 70 - 300) * ease_io(clamp((tt - 2.0) / 0.4))
+            draw_bubble(frame, ln["text"], max(1, shown), ax, ay, 0, pop=clamp((ti + 0.02) / 0.12), min_y=hdr_bottom)
+            d = ImageDraw.Draw(frame)
+            d.text((W / 2, H - 52), "@funnyreels · ai voices", font=font(F_BODY, 28), fill=(255, 255, 255, 210), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0))
+            ff.stdin.write(frame.convert("RGB").tobytes())
+            if fi % FPS == 0:
+                log.append((round(tt, 1), li, "location:" + ln["scene"]))
+            continue
         kind, tx, ty, z0, z1, dof, ots_code, tilt = shots[li]
         seg_start, seg_end = ln["start"], ln["until"]
         if ln["until"] - ln["start"] > 3.2 and kind in ("close", "ots", "hook_close", "judge_low") and tt >= (ln["start"] + ln["until"]) / 2:
