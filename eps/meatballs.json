@@ -86,12 +86,16 @@
    "mood": "happy",
    "react": {
     "se": "sad"
-   }
+   },
+   "scene": "ottoman",
+   "place": "OTTOMAN EMPIRE · 1709-1714"
   },
   {
    "who": "se",
    "text": "We added lingonberry jam! That counts!",
-   "mood": "angry"
+   "mood": "angry",
+   "scene": "stockholm",
+   "place": "SWEDEN"
   },
   {
    "who": "tr",
