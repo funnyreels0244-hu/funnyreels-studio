@@ -67,7 +67,9 @@
    "check": "We weave it. By hand. From toquilla straw.",
    "react": {
     "pa": "shock"
-   }
+   },
+   "scene": "ecuador",
+   "place": "MONTECRISTI, ECUADOR"
   },
   {
    "who": "pa",
@@ -87,7 +89,9 @@
    "who": "ec",
    "text": "1906. Roosevelt wore one at your canal. The photos did the rest.",
    "mood": "sad",
-   "say": "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest."
+   "say": "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest.",
+   "scene": "canal",
+   "place": "PANAMA CANAL · 1906"
   },
   {
    "who": "pa",
