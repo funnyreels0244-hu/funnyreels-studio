@@ -63,7 +63,9 @@
    "say": "Chatham, Ontario. Nineteen sixty two. A Greek guy named Sam.",
    "react": {
     "us": "shock"
-   }
+   },
+   "scene": "diner",
+   "place": "CHATHAM, ONTARIO · 1962"
   },
   {
    "who": "us",
