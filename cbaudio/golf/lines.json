@@ -1,50 +1,12 @@
 [
  {
-  "i": 0,
-  "who": "gb-sct",
-  "voice": "Maeve",
-  "text": "Golf? Scottish. We banned it in fourteen fifty seven. That's how big it was.",
-  "options": [
-   "Golf? Scottish. We banned it in fourteen fifty seven. That's how big it was."
-  ]
- },
- {
-  "i": 1,
-  "who": "nl",
-  "voice": "Pippa",
-  "text": "Cute. The story goes we played kolf in twelve ninety seven.",
-  "options": [
-   "Cute. The story goes we played kolf in twelve ninety seven.",
-   "Cute. The story goes we played colf in twelve ninety seven."
-  ]
- },
- {
-  "i": 2,
-  "who": "gb-sct",
-  "voice": "Maeve",
-  "text": "Kolf?! That's not even a word!",
-  "options": [
-   "Kolf?! That's not even a word!",
-   "Colf?! That's not even a word!"
-  ]
- },
- {
-  "i": 3,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Order! Netherlands. Explain kolf.",
-  "options": [
-   "Order! Netherlands. Explain kolf.",
-   "Order! Netherlands. Explain colf."
-  ]
- },
- {
   "i": 4,
   "who": "nl",
   "voice": "Pippa",
   "text": "Stick. Ball. Hit it far. Sound familiar?",
   "options": [
-   "Stick. Ball. Hit it far. Sound familiar?"
+   "Stick. Ball. Hit it far. Sound familiar?",
+   "A stick. A ball. Hit it far. Sound familiar?"
   ]
  },
  {
@@ -54,34 +16,8 @@
   "text": "Did your kolf have holes in the ground?",
   "options": [
    "Did your kolf have holes in the ground?",
-   "Did your colf have holes in the ground?"
-  ]
- },
- {
-  "i": 6,
-  "who": "nl",
-  "voice": "Pippa",
-  "text": "We hit posts.",
-  "options": [
-   "We hit posts."
-  ]
- },
- {
-  "i": 7,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Not so fast. Who made it eighteen holes?",
-  "options": [
-   "Not so fast. Who made it eighteen holes?"
-  ]
- },
- {
-  "i": 8,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Saint Andrews, Scotland, seventeen sixty four. Dutch swing. Scottish holes.",
-  "options": [
-   "Saint Andrews, Scotland, seventeen sixty four. Dutch swing. Scottish holes."
+   "Did your colf have holes in the ground?",
+   "Did your game have holes in the ground?"
   ]
  }
 ]
