@@ -63,7 +63,9 @@
    "say": "Kyoto. Eighteen seventy eight. A drawing of a baker making them.",
    "react": {
     "cn": "shock"
-   }
+   },
+   "scene": "kyoto",
+   "place": "KYOTO, JAPAN · 1878"
   },
   {
    "who": "cn",
