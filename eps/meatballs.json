@@ -54,7 +54,8 @@
   {
    "who": "se",
    "text": "Swedish meatballs. It's literally in the name.",
-   "mood": "smug"
+   "mood": "smug",
+   "prop": "meatballs"
   },
   {
    "who": "tr",
@@ -95,7 +96,8 @@
    "text": "We added lingonberry jam! That counts!",
    "mood": "angry",
    "scene": "stockholm",
-   "place": "SWEDEN"
+   "place": "SWEDEN",
+   "prop": "jam"
   },
   {
    "who": "tr",
