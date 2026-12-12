@@ -54,7 +54,8 @@
   {
    "who": "cn",
    "text": "Fortune cookies. Every Chinese restaurant has them. Ours.",
-   "mood": "happy"
+   "mood": "happy",
+   "prop": "cookie"
   },
   {
    "who": "jp",
@@ -94,7 +95,8 @@
    "mood": "happy",
    "react": {
     "cn": "sad"
-   }
+   },
+   "prop": "cookie"
   },
   {
    "who": "cn",
