@@ -1,202 +1,86 @@
 {
  "fries": [
   {
-   "i": 0,
-   "who": "be",
-   "voice": "Lottie",
-   "text": "Fries? Belgian. The French part is a mistake.",
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Belgium or France?",
    "options": [
-    "Fries? Belgian. The French part is a mistake.",
-    "Fries? They're Belgian. The French part is a mistake."
+    "Your verdict? Belgium or France?"
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "Fries? Belgian. The French part is a mistake.",
-   "take": "line00_o0_s4242.wav",
+   "heard": "Your verdict? Belgium or France?",
+   "take": "line09_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line00_o0_s4242.wav",
-     "Fries? Belgian. The French part is a mistake."
+     "line09_o0_s4242.wav",
+     "Your verdict? Belgium or France?"
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line00_o0_s7.wav",
-     "Fries? Belgian. The French part is a mistake."
+     "line09_o0_s7.wav",
+     "Your verdict, Belgium or France?"
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line00_o0_s99.wav",
-     "fries, Belgian, the French part is a mistake."
-    ],
-    [
-     [
-      0.25,
-      0.171
-     ],
-     "line00_o1_s4242.wav",
-     "Fries? They're Belgian. The French part is a mistake."
-    ],
-    [
-     [
-      0.25,
-      0.171
-     ],
-     "line00_o1_s7.wav",
-     "Fries? They're Belgian. The French part is a mistake."
-    ],
-    [
-     [
-      0.25,
-      0.171
-     ],
-     "line00_o1_s99.wav",
-     "Fries? They're Belgian. The French part is a mistake."
+     "line09_o0_s99.wav",
+     "Your verdict? Belgium or France?"
     ]
    ]
   }
  ],
  "golf": [
   {
-   "i": 4,
-   "who": "nl",
-   "voice": "Pippa",
-   "text": "A stick and a ball. Hit it far. Sound familiar?",
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Scotland or the Netherlands?",
    "options": [
-    "A stick and a ball. Hit it far. Sound familiar?",
-    "Take a stick and a ball. Hit it far. Sound familiar?"
+    "Your verdict? Scotland or the Netherlands?"
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "A stick and a ball. Hit it far. Sound familiar?",
-   "take": "line04_o0_s4242.wav",
+   "heard": "Your verdict? Scotland or the Netherlands?",
+   "take": "line09_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line04_o0_s4242.wav",
-     "A stick and a ball. Hit it far. Sound familiar?"
-    ],
-    [
-     [
-      0.1,
-      0.057
-     ],
-     "line04_o0_s7.wav",
-     "A stick and a bowl. Hit it far. Sound familiar?"
-    ],
-    [
-     [
-      0.1,
-      0.057
-     ],
-     "line04_o0_s99.wav",
-     "A stick and a bowl. Hit it far. Sound familiar?"
-    ],
-    [
-     [
-      0.2,
-      0.171
-     ],
-     "line04_o1_s4242.wav",
-     "Take a stick and a bowl. Hit it far. Sound familiar?"
-    ],
-    [
-     [
-      0.2,
-      0.171
-     ],
-     "line04_o1_s7.wav",
-     "Take a stick and a bowl. Hit it far. Sound familiar?"
-    ],
-    [
-     [
-      0.2,
-      0.171
-     ],
-     "line04_o1_s99.wav",
-     "Take a stick and a bowl. Hit it far. Sound familiar?"
-    ]
-   ]
-  },
-  {
-   "i": 5,
-   "who": "gb-sct",
-   "voice": "Maeve",
-   "text": "Did your game have holes in the ground?",
-   "options": [
-    "Did your game have holes in the ground?",
-    "So did your game have holes in the ground?"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Did your game have holes in the ground?",
-   "take": "line05_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s4242.wav",
-     "Did your game have holes in the ground?"
+     "line09_o0_s4242.wav",
+     "Your verdict? Scotland or the Netherlands?"
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line05_o0_s7.wav",
-     "Did your game have holes in the ground?"
+     "line09_o0_s7.wav",
+     "Your verdict? Scotland or the Netherlands?"
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line05_o0_s99.wav",
-     "Did your game have holes in the ground?"
-    ],
-    [
-     [
-      0.125,
-      0.065
-     ],
-     "line05_o1_s4242.wav",
-     "So did your game have holes in the ground?"
-    ],
-    [
-     [
-      0.125,
-      0.065
-     ],
-     "line05_o1_s7.wav",
-     "So did your game have holes in the ground?"
-    ],
-    [
-     [
-      0.125,
-      0.065
-     ],
-     "line05_o1_s99.wav",
-     "So did your game have holes in the ground?"
+     "line09_o0_s99.wav",
+     "Your verdict? Scotland or the Netherlands?"
     ]
    ]
   }

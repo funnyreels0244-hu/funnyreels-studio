@@ -1,22 +1,11 @@
 [
  {
-  "i": 4,
-  "who": "nl",
-  "voice": "Pippa",
-  "text": "A stick and a ball. Hit it far. Sound familiar?",
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Scotland or the Netherlands?",
   "options": [
-   "A stick and a ball. Hit it far. Sound familiar?",
-   "Take a stick and a ball. Hit it far. Sound familiar?"
-  ]
- },
- {
-  "i": 5,
-  "who": "gb-sct",
-  "voice": "Maeve",
-  "text": "Did your game have holes in the ground?",
-  "options": [
-   "Did your game have holes in the ground?",
-   "So did your game have holes in the ground?"
+   "Your verdict? Scotland or the Netherlands?"
   ]
  }
 ]
