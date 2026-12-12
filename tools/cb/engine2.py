@@ -500,6 +500,50 @@ def draw_prop(img, name, cx, cy, s):
         d.ellipse((cx - k * 0.34, cy + k * 0.18, cx - k * 0.22, cy + k * 0.3), fill=(255, 255, 255), outline=INK, width=max(1, lw // 3))
         d.line((cx - k * 0.5, cy - k * 0.5, cx - k * 0.38, cy + k * 0.22), fill=(150, 150, 160), width=max(3, int(k * 0.035)))
         d.line((cx - k * 0.38, cy + k * 0.22, cx - k * 0.26, cy + k * 0.24), fill=(150, 150, 160), width=max(4, int(k * 0.06)))
+    elif name == "meatballs":  # plate of meatballs with gravy
+        d.ellipse((cx - k * 0.62, cy - k * 0.22, cx + k * 0.62, cy + k * 0.42), fill=(250, 250, 250), outline=INK, width=lw)
+        d.ellipse((cx - k * 0.48, cy - k * 0.12, cx + k * 0.48, cy + k * 0.32), fill=(176, 120, 70))
+        for ox, oy in [(-0.26, 0.02), (0.0, -0.08), (0.26, 0.02), (-0.13, 0.16), (0.13, 0.16)]:
+            x, y = cx + ox * k, cy + oy * k
+            d.ellipse((x - k * 0.15, y - k * 0.14, x + k * 0.15, y + k * 0.14), fill=(120, 70, 40), outline=INK, width=max(1, lw // 2))
+            d.ellipse((x - k * 0.08, y - k * 0.09, x - k * 0.01, y - k * 0.03), fill=(170, 110, 70))
+    elif name == "jam":  # lingonberry jam jar
+        d.rounded_rectangle((cx - k * 0.32, cy - k * 0.3, cx + k * 0.32, cy + k * 0.5), radius=k * 0.1, fill=(190, 30, 50), outline=INK, width=lw)
+        d.rectangle((cx - k * 0.36, cy - k * 0.48, cx + k * 0.36, cy - k * 0.3), fill=(240, 240, 240), outline=INK, width=lw)
+        d.rounded_rectangle((cx - k * 0.22, cy - k * 0.05, cx + k * 0.22, cy + k * 0.25), radius=k * 0.04, fill=(255, 250, 235), outline=INK, width=max(1, lw // 2))
+        for ox in (-0.1, 0.0, 0.1):
+            d.ellipse((cx + ox * k - k * 0.04, cy + k * 0.06, cx + ox * k + k * 0.04, cy + k * 0.14), fill=(200, 30, 50))
+        d.ellipse((cx - k * 0.2, cy - k * 0.24, cx - k * 0.1, cy - k * 0.1), fill=(240, 120, 130))
+    elif name in ("pizza", "pineapple_pizza"):  # slice of pizza with pineapple + ham
+        d.polygon([(cx - k * 0.55, cy - k * 0.4), (cx + k * 0.55, cy - k * 0.4), (cx, cy + k * 0.6)], fill=(250, 200, 80), outline=INK)
+        d.rounded_rectangle((cx - k * 0.62, cy - k * 0.55, cx + k * 0.62, cy - k * 0.36), radius=k * 0.09, fill=(210, 150, 70), outline=INK, width=lw)
+        for ox, oy in [(-0.28, -0.22), (0.22, -0.2), (0.0, 0.05), (-0.08, 0.3)]:
+            d.ellipse((cx + ox * k - k * 0.09, cy + oy * k - k * 0.07, cx + ox * k + k * 0.09, cy + oy * k + k * 0.07), fill=(220, 120, 130), outline=INK, width=1)
+        for ox, oy in [(0.02, -0.25), (-0.18, 0.0), (0.18, 0.0), (0.04, 0.22)]:
+            x, y = cx + ox * k, cy + oy * k
+            d.polygon([(x - k * 0.08, y - k * 0.05), (x + k * 0.08, y - k * 0.05), (x + k * 0.05, y + k * 0.06), (x - k * 0.05, y + k * 0.06)], fill=(255, 225, 60), outline=INK)
+    elif name == "pineapple":
+        for a in (-35, -15, 0, 15, 35):
+            r_ = math.radians(a - 90)
+            d.polygon([(cx - k * 0.05, cy - k * 0.3), (cx + k * 0.05, cy - k * 0.3), (cx + k * 0.42 * math.cos(r_), cy - k * 0.3 + k * 0.42 * math.sin(r_))], fill=(60, 150, 60), outline=INK)
+        d.ellipse((cx - k * 0.3, cy - k * 0.35, cx + k * 0.3, cy + k * 0.55), fill=(240, 180, 50), outline=INK, width=lw)
+        for i in range(-3, 4):
+            d.line((cx + i * k * 0.09 - k * 0.2, cy - k * 0.25, cx + i * k * 0.09 + k * 0.2, cy + k * 0.45), fill=(180, 120, 30), width=max(1, lw // 2))
+            d.line((cx + i * k * 0.09 + k * 0.2, cy - k * 0.25, cx + i * k * 0.09 - k * 0.2, cy + k * 0.45), fill=(180, 120, 30), width=max(1, lw // 2))
+        d.ellipse((cx - k * 0.3, cy - k * 0.35, cx + k * 0.3, cy + k * 0.55), outline=INK, width=lw)
+    elif name == "hat":  # straw panama hat with black band
+        d.ellipse((cx - k * 0.7, cy + k * 0.02, cx + k * 0.7, cy + k * 0.34), fill=(236, 214, 160), outline=INK, width=lw)
+        d.rounded_rectangle((cx - k * 0.36, cy - k * 0.42, cx + k * 0.36, cy + k * 0.2), radius=k * 0.16, fill=(240, 220, 170), outline=INK, width=lw)
+        d.line((cx, cy - k * 0.42, cx, cy - k * 0.25), fill=(200, 175, 120), width=max(2, lw))
+        d.rectangle((cx - k * 0.36, cy - k * 0.04, cx + k * 0.36, cy + k * 0.08), fill=(30, 30, 34))
+        for i in range(-5, 6):
+            d.line((cx + i * k * 0.06, cy + k * 0.1, cx + i * k * 0.12, cy + k * 0.3), fill=(205, 182, 125), width=1)
+    elif name == "cookie":  # fortune cookie with a paper slip
+        d.pieslice((cx - k * 0.55, cy - k * 0.38, cx + k * 0.05, cy + k * 0.38), 90, 270, fill=(232, 176, 90), outline=INK, width=lw)
+        d.pieslice((cx - k * 0.05, cy - k * 0.38, cx + k * 0.55, cy + k * 0.38), 270, 90, fill=(232, 176, 90), outline=INK, width=lw)
+        d.polygon([(cx - k * 0.25, cy - k * 0.3), (cx, cy + k * 0.08), (cx + k * 0.25, cy - k * 0.3)], fill=(214, 150, 70), outline=INK)
+        d.polygon([(cx - k * 0.08, cy + k * 0.05), (cx + k * 0.72, cy + k * 0.18), (cx + k * 0.7, cy + k * 0.34), (cx - k * 0.1, cy + k * 0.2)], fill=(255, 255, 250), outline=INK)
+        d.line((cx + k * 0.1, cy + k * 0.17, cx + k * 0.55, cy + k * 0.25), fill=(200, 40, 40), width=max(1, lw // 2))
     elif name in ("king", "knight", "elephant"):
         ch = {"king": "♚", "knight": "♞", "elephant": "♝"}[name]
         d.ellipse((cx - k * 0.55, cy - k * 0.55, cx + k * 0.55, cy + k * 0.55), fill=(255, 255, 255, 235), outline=INK, width=lw)
