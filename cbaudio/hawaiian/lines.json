@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "us",
+  "voice": "Maeve",
+  "text": "Hawaiian pizza. Pineapple. Aloha. Obviously us.",
+  "options": [
+   "Hawaiian pizza. Pineapple. Aloha. Obviously us."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "ca",
+  "voice": "Pippa",
+  "text": "Chatham, Ontario. Nineteen sixty two. A Greek guy named Sam.",
+  "options": [
+   "Chatham, Ontario. Nineteen sixty two. A Greek guy named Sam."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "us",
+  "voice": "Maeve",
+  "text": "A Greek guy? In Canada?!",
+  "options": [
+   "A Greek guy? In Canada?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! Canada. Then why is it called Hawaiian?",
+  "options": [
+   "ORDER! Canada. Then why is it called Hawaiian?"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "ca",
+  "voice": "Pippa",
+  "text": "The story goes, the pineapple can said Hawaiian.",
+  "options": [
+   "The story goes, the pineapple can said Hawaiian."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "us",
+  "voice": "Maeve",
+  "text": "So Hawaii did nothing?",
+  "options": [
+   "So Hawaii did nothing?"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "ca",
+  "voice": "Pippa",
+  "text": "You grew the pineapple. Thank you for your service.",
+  "options": [
+   "You grew the pineapple. Thank you for your service."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Half the planet hates this pizza.",
+  "options": [
+   "Not so fast. Half the planet hates this pizza."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Canada made it. Hawaii gets the blame.",
+  "options": [
+   "Canada made it. Hawaii gets the blame."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Pineapple on pizza. Yes or no?",
+  "options": [
+   "Your verdict? Pineapple on pizza. Yes or no?"
+  ]
+ }
+]

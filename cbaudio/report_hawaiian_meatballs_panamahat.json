@@ -1,0 +1,1288 @@
+{
+ "hawaiian": [
+  {
+   "i": 0,
+   "who": "us",
+   "voice": "Maeve",
+   "text": "Hawaiian pizza. Pineapple. Aloha. Obviously us.",
+   "options": [
+    "Hawaiian pizza. Pineapple. Aloha. Obviously us."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Hawaiian pizza, pineapple, aloha, obviously us.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Hawaiian pizza, pineapple, aloha, obviously us."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Hawaiian Pizza, Pineapple, Aloha, obviously us."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Hawaiian pizza, pineapple, aloha, obviously us."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "Chatham, Ontario. Nineteen sixty two. A Greek guy named Sam.",
+   "options": [
+    "Chatham, Ontario. Nineteen sixty two. A Greek guy named Sam."
+   ],
+   "wer": [
+    0.3,
+    0.34
+   ],
+   "heard": "Chatham, Ontario, 1962, a Greek guy named Sam.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.3,
+      0.34
+     ],
+     "line01_o0_s4242.wav",
+     "Chatham, Ontario, 1962, a Greek guy named Sam."
+    ],
+    [
+     [
+      0.3,
+      0.34
+     ],
+     "line01_o0_s7.wav",
+     "Chatham, Ontario, 1962, a Greek guy named Sam."
+    ],
+    [
+     [
+      0.3,
+      0.34
+     ],
+     "line01_o0_s99.wav",
+     "Chatham, Ontario, 1962, a Greek guy named Sam."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "voice": "Maeve",
+   "text": "A Greek guy? In Canada?!",
+   "options": [
+    "A Greek guy? In Canada?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "A Greek guy in Canada?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "A Greek guy in Canada?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "A Greek guy in Canada?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "A Greek guy in Canada?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "ORDER! Canada. Then why is it called Hawaiian?",
+   "options": [
+    "ORDER! Canada. Then why is it called Hawaiian?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Canada then why is it called Hawaiian?",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Canada then why is it called Hawaiian?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order Canada then why is it called Hawaiian?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "order Canada, then why is it called Hawaiian?"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "The story goes, the pineapple can said Hawaiian.",
+   "options": [
+    "The story goes, the pineapple can said Hawaiian."
+   ],
+   "wer": [
+    0.125,
+    0.077
+   ],
+   "heard": "The story goes, the pineapple can set Hawaiian.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.077
+     ],
+     "line04_o0_s4242.wav",
+     "The story goes, the pineapple can set Hawaiian."
+    ],
+    [
+     [
+      0.125,
+      0.077
+     ],
+     "line04_o0_s7.wav",
+     "The story goes, the pineapple can set Hawaiian."
+    ],
+    [
+     [
+      0.125,
+      0.077
+     ],
+     "line04_o0_s99.wav",
+     "The story goes, the pineapple can set Hawaiian."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "voice": "Maeve",
+   "text": "So Hawaii did nothing?",
+   "options": [
+    "So Hawaii did nothing?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "So Hawaii did nothing.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "So Hawaii did nothing."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "So Hawaii did nothing."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "So Hawaii did nothing."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "You grew the pineapple. Thank you for your service.",
+   "options": [
+    "You grew the pineapple. Thank you for your service."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "You grew the pineapple. Thank you for your service.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "You grew the pineapple. Thank you for your service."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "You grew the pineapple. Thank you for your service."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "You grew the pineapple. Thank you for your service."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Half the planet hates this pizza.",
+   "options": [
+    "Not so fast. Half the planet hates this pizza."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Half the planet hates this pizza.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Half the planet hates this pizza."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Half the planet hates this pizza."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Half the planet hates this pizza."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Canada made it. Hawaii gets the blame.",
+   "options": [
+    "Canada made it. Hawaii gets the blame."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Canada made it. Hawaii gets the blame.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Canada made it. Hawaii gets the blame."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Canada made it. Hawaii gets the blame."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Canada made it. Hawaii gets the blame."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Pineapple on pizza. Yes or no?",
+   "options": [
+    "Your verdict? Pineapple on pizza. Yes or no?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Pineapple on pizza. Yes or no?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Pineapple on pizza. Yes or no?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Pineapple on pizza. Yes or no?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict? Pineapple on pizza. Yes or no?"
+    ]
+   ]
+  }
+ ],
+ "meatballs": [
+  {
+   "i": 0,
+   "who": "se",
+   "voice": "Maeve",
+   "text": "Swedish meatballs. It's literally in the name.",
+   "options": [
+    "Swedish meatballs. It's literally in the name."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Swedish meatballs. It's literally in the name.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Swedish meatballs. It's literally in the name."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Swedish meatballs. It's literally in the name."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Swedish meatballs. It's literally in the name."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "tr",
+   "voice": "Pippa",
+   "text": "Then why did your own account say they're Turkish? In twenty eighteen.",
+   "options": [
+    "Then why did your own account say they're Turkish? In twenty eighteen."
+   ],
+   "wer": [
+    0.154,
+    0.25
+   ],
+   "heard": "Then why did your own account say they're Turkish in 2018?",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.154,
+      0.25
+     ],
+     "line01_o0_s4242.wav",
+     "Then why did your own account say they're Turkish in 2018?"
+    ],
+    [
+     [
+      0.154,
+      0.25
+     ],
+     "line01_o0_s7.wav",
+     "Then why did your own account say they're Turkish in 2018?"
+    ],
+    [
+     [
+      0.154,
+      0.25
+     ],
+     "line01_o0_s99.wav",
+     "Then why did your own account say they're Turkish in 2018?"
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "se",
+   "voice": "Maeve",
+   "text": "We were being polite.",
+   "options": [
+    "We were being polite."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "We were being polite.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "We were being polite."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "We were being polite."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "We were being polite."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "ORDER! Turkey. Your proof.",
+   "options": [
+    "ORDER! Turkey. Your proof."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Turkey your proof",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Turkey your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order turkey your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. Turkey, your proof."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "tr",
+   "voice": "Pippa",
+   "text": "Your king lived with us for five years. He went home with our recipe.",
+   "options": [
+    "Your king lived with us for five years. He went home with our recipe."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your King lived with us for five years. He went home with our recipe.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "Your King lived with us for five years. He went home with our recipe."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "Your king lived with us for five years. He went home with our recipe."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "Your king lived with us for five years. He went home with our recipe."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "se",
+   "voice": "Maeve",
+   "text": "We added lingonberry jam! That counts!",
+   "options": [
+    "We added lingonberry jam! That counts!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "We added lingonberry jam. That counts.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "We added lingonberry jam. That counts."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "We added lingonberry jam. That counts."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "We added lingonberry jam. That counts."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "tr",
+   "voice": "Pippa",
+   "text": "Jam. On meat.",
+   "options": [
+    "Jam. On meat."
+   ],
+   "wer": [
+    0.333,
+    0.111
+   ],
+   "heard": "Jam. On Meet.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.111
+     ],
+     "line06_o0_s4242.wav",
+     "Jam. On Meet."
+    ],
+    [
+     [
+      0.333,
+      0.111
+     ],
+     "line06_o0_s7.wav",
+     "Jam. On Meet."
+    ],
+    [
+     [
+      0.333,
+      0.111
+     ],
+     "line06_o0_s99.wav",
+     "Jam. On Meet."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Turkey wasn't even a country back then.",
+   "options": [
+    "Not so fast. Turkey wasn't even a country back then."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Turkey wasn't even a country back then.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Turkey wasn't even a country back then."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Turkey wasn't even a country back then."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Turkey wasn't even a country back then."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Ottoman recipe. Swedish jam. IKEA gets the money.",
+   "options": [
+    "Ottoman recipe. Swedish jam. IKEA gets the money."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Ottoman recipe. Swedish jam. Ikea gets the money.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Ottoman recipe. Swedish jam. Ikea gets the money."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Ottoman recipe. Swedish jam. Ikea gets the money."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Ottoman recipe. Swedish jam. Ikea gets the money."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Sweden or Turkey?",
+   "options": [
+    "Your verdict? Sweden or Turkey?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Sweden or Turkey?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Sweden or Turkey?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Sweden or Turkey?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, Sweden or Turkey?"
+    ]
+   ]
+  }
+ ],
+ "panamahat": [
+  {
+   "i": 0,
+   "who": "pa",
+   "voice": "Maeve",
+   "text": "The Panama hat. It says Panama. Case closed.",
+   "options": [
+    "The Panama hat. It says Panama. Case closed."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "The Panama hat. It says Panama. Case closed.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "The Panama hat. It says Panama. Case closed."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "The Panama hat. It says Panama. Case closed."
+    ],
+    [
+     [
+      0.125,
+      0.029
+     ],
+     "line00_o0_s7.wav",
+     "The Panama Hats. It says Panama. Case closed."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "ec",
+   "voice": "Pippa",
+   "text": "We weave it. By hand. From toquilla straw.",
+   "options": [
+    "We weave it. By hand. From toquilla straw.",
+    "We weave it. By hand. From toe-key-ya straw."
+   ],
+   "wer": [
+    0.125,
+    0.062
+   ],
+   "heard": "We weave it, by hand, from tequila straw.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.062
+     ],
+     "line01_o0_s4242.wav",
+     "We weave it, by hand, from tequila straw."
+    ],
+    [
+     [
+      0.125,
+      0.125
+     ],
+     "line01_o1_s99.wav",
+     "We weave it, by hand, from Tokiya Straw."
+    ],
+    [
+     [
+      0.25,
+      0.156
+     ],
+     "line01_o1_s4242.wav",
+     "We weave it, by hand, from Toki-Yai Straw."
+    ],
+    [
+     [
+      0.25,
+      0.156
+     ],
+     "line01_o1_s7.wav",
+     "We weave it, by hand, from Toki-Yai Straw."
+    ],
+    [
+     [
+      0.375,
+      0.062
+     ],
+     "line01_o0_s7.wav",
+     "We weave it, by hand, from to kill a straw."
+    ],
+    [
+     [
+      0.375,
+      0.062
+     ],
+     "line01_o0_s99.wav",
+     "We weave it, by hand, from to kill a straw."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "pa",
+   "voice": "Maeve",
+   "text": "Then why does the whole world call it Panama?!",
+   "options": [
+    "Then why does the whole world call it Panama?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then why does the whole world call it Panama?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Then why does the whole world call it Panama?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Then why does the whole world call it Panama?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Then why does the whole world call it Panama?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "ORDER! Ecuador. Answer that.",
+   "options": [
+    "ORDER! Ecuador. Answer that."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Ecuador answer that",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Ecuador answer that"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. Ecuador. Answer that."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. Ecuador. Answer that."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "ec",
+   "voice": "Pippa",
+   "text": "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest.",
+   "options": [
+    "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest."
+   ],
+   "wer": [
+    0.214,
+    0.22
+   ],
+   "heard": "1906. Roosevelt wore one at your canal. The photos did the rest.",
+   "take": "line04_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.214,
+      0.22
+     ],
+     "line04_o0_s7.wav",
+     "1906. Roosevelt wore one at your canal. The photos did the rest."
+    ],
+    [
+     [
+      0.214,
+      0.22
+     ],
+     "line04_o0_s99.wav",
+     "1906. Roosevelt wore one at your canal. The photos did the rest."
+    ],
+    [
+     [
+      0.286,
+      0.254
+     ],
+     "line04_o0_s4242.wav",
+     "1906 Roosevelt war one at your canal the photos did the rest"
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "pa",
+   "voice": "Maeve",
+   "text": "So it's ours. By photo.",
+   "options": [
+    "So it's ours. By photo."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "So it's ours, by photo.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "So it's ours, by photo."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "So it's ours, by Photo."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "So it's ours, by Photo."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "ec",
+   "voice": "Pippa",
+   "text": "Unesco says it's ours! Twenty twelve!",
+   "options": [
+    "Unesco says it's ours! Twenty twelve!"
+   ],
+   "wer": [
+    0.429,
+    0.448
+   ],
+   "heard": "Onesco says it's ours, 2012.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.429,
+      0.448
+     ],
+     "line06_o0_s4242.wav",
+     "Onesco says it's ours, 2012."
+    ],
+    [
+     [
+      0.429,
+      0.448
+     ],
+     "line06_o0_s7.wav",
+     "Onesco says it's ours, 2012."
+    ],
+    [
+     [
+      0.429,
+      0.448
+     ],
+     "line06_o0_s99.wav",
+     "Onesco says it's ours, 2012."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Panama has its own hat. The pintao.",
+   "options": [
+    "Not so fast. Panama has its own hat. The pintao.",
+    "Not so fast. Panama has its own hat. The peen-tah-oh."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Panama has its own hat. The Pintao.",
+   "take": "line07_o1_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o1_s7.wav",
+     "Not so fast. Panama has its own hat. The Pintao."
+    ],
+    [
+     [
+      0.1,
+      0.056
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Panama has its own hat. The Pintel."
+    ],
+    [
+     [
+      0.1,
+      0.056
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Panama has its own hat. The Pintow."
+    ],
+    [
+     [
+      0.1,
+      0.056
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Panama has its own hat. The Pintel."
+    ],
+    [
+     [
+      0.2,
+      0.0
+     ],
+     "line07_o1_s4242.wav",
+     "Not so fast. Panama has its own hat. The Pin Tao."
+    ],
+    [
+     [
+      0.2,
+      0.139
+     ],
+     "line07_o1_s99.wav",
+     "Not so fast. Panama has its own hat. The peen tallow."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo.",
+   "options": [
+    "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Panama or Ecuador?",
+   "options": [
+    "Your verdict? Panama or Ecuador?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Panama or Ecuador?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Panama or Ecuador?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Panama or Ecuador?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, Panama or Ecuador."
+    ]
+   ]
+  }
+ ]
+}

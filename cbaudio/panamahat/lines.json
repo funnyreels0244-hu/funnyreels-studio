@@ -1,0 +1,94 @@
+[
+ {
+  "i": 0,
+  "who": "pa",
+  "voice": "Maeve",
+  "text": "The Panama hat. It says Panama. Case closed.",
+  "options": [
+   "The Panama hat. It says Panama. Case closed."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "ec",
+  "voice": "Pippa",
+  "text": "We weave it. By hand. From toquilla straw.",
+  "options": [
+   "We weave it. By hand. From toquilla straw.",
+   "We weave it. By hand. From toe-key-ya straw."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "pa",
+  "voice": "Maeve",
+  "text": "Then why does the whole world call it Panama?!",
+  "options": [
+   "Then why does the whole world call it Panama?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! Ecuador. Answer that.",
+  "options": [
+   "ORDER! Ecuador. Answer that."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "ec",
+  "voice": "Pippa",
+  "text": "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest.",
+  "options": [
+   "Nineteen oh six. Roosevelt wore one at your canal. The photos did the rest."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "pa",
+  "voice": "Maeve",
+  "text": "So it's ours. By photo.",
+  "options": [
+   "So it's ours. By photo."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "ec",
+  "voice": "Pippa",
+  "text": "Unesco says it's ours! Twenty twelve!",
+  "options": [
+   "Unesco says it's ours! Twenty twelve!"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Panama has its own hat. The pintao.",
+  "options": [
+   "Not so fast. Panama has its own hat. The pintao.",
+   "Not so fast. Panama has its own hat. The peen-tah-oh."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo.",
+  "options": [
+   "Ecuador makes the hat. Panama gets the name. Roosevelt gets the photo."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Panama or Ecuador?",
+  "options": [
+   "Your verdict? Panama or Ecuador?"
+  ]
+ }
+]

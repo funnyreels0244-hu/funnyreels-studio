@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "se",
+  "voice": "Maeve",
+  "text": "Swedish meatballs. It's literally in the name.",
+  "options": [
+   "Swedish meatballs. It's literally in the name."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "tr",
+  "voice": "Pippa",
+  "text": "Then why did your own account say they're Turkish? In twenty eighteen.",
+  "options": [
+   "Then why did your own account say they're Turkish? In twenty eighteen."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "se",
+  "voice": "Maeve",
+  "text": "We were being polite.",
+  "options": [
+   "We were being polite."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! Turkey. Your proof.",
+  "options": [
+   "ORDER! Turkey. Your proof."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "tr",
+  "voice": "Pippa",
+  "text": "Your king lived with us for five years. He went home with our recipe.",
+  "options": [
+   "Your king lived with us for five years. He went home with our recipe."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "se",
+  "voice": "Maeve",
+  "text": "We added lingonberry jam! That counts!",
+  "options": [
+   "We added lingonberry jam! That counts!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "tr",
+  "voice": "Pippa",
+  "text": "Jam. On meat.",
+  "options": [
+   "Jam. On meat."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Turkey wasn't even a country back then.",
+  "options": [
+   "Not so fast. Turkey wasn't even a country back then."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Ottoman recipe. Swedish jam. IKEA gets the money.",
+  "options": [
+   "Ottoman recipe. Swedish jam. IKEA gets the money."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Sweden or Turkey?",
+  "options": [
+   "Your verdict? Sweden or Turkey?"
+  ]
+ }
+]
