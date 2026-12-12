@@ -1,85 +1,11 @@
 [
  {
-  "i": 0,
-  "who": "us",
-  "voice": "Russell",
-  "text": "The telephone? Alexander Graham Bell. USA. Eighteen seventy six.",
-  "options": [
-   "The telephone? Alexander Graham Bell. USA. Eighteen seventy six."
-  ]
- },
- {
-  "i": 1,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "Meucci. Italian. He filed his papers in eighteen seventy one.",
-  "options": [
-   "Meucci. Italian. He filed his papers in eighteen seventy one.",
-   "May-oo-chee. Italian. He filed his papers in eighteen seventy one.",
-   "Meh-oo-chee. Italian. He filed his papers in eighteen seventy one."
-  ]
- },
- {
-  "i": 2,
-  "who": "us",
-  "voice": "Russell",
-  "text": "Then why didn't he get the patent?!",
-  "options": [
-   "Then why didn't he get the patent?!"
-  ]
- },
- {
-  "i": 3,
+  "i": 9,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "Order! Italy. Answer that.",
+  "text": "Your verdict? USA or Italy?",
   "options": [
-   "Order! Italy. Answer that."
-  ]
- },
- {
-  "i": 4,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "He couldn't pay the ten dollar fee to keep it going.",
-  "options": [
-   "He couldn't pay the ten dollar fee to keep it going."
-  ]
- },
- {
-  "i": 5,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "And in two thousand two, your own Congress said he deserves credit.",
-  "options": [
-   "And in two thousand two, your own Congress said he deserves credit."
-  ]
- },
- {
-  "i": 6,
-  "who": "us",
-  "voice": "Russell",
-  "text": "That was only the House!",
-  "options": [
-   "That was only the House!"
-  ]
- },
- {
-  "i": 7,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Not so fast. Where was Bell born?",
-  "options": [
-   "Not so fast. Where was Bell born?"
-  ]
- },
- {
-  "i": 8,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Scotland. Meucci lived in New York. Two immigrants, one American fight.",
-  "options": [
-   "Scotland. Meucci lived in New York. Two immigrants, one American fight."
+   "Your verdict? USA or Italy?"
   ]
  }
 ]

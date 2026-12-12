@@ -1,0 +1,45 @@
+{
+ "telephone": [
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? USA or Italy?",
+   "options": [
+    "Your verdict? USA or Italy?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "your verdict, USA or Italy.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "your verdict, USA or Italy."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? USA or Italy?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, USA or Italy."
+    ]
+   ]
+  }
+ ]
+}
