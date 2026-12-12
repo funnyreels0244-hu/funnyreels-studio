@@ -54,7 +54,8 @@
   {
    "who": "pa",
    "text": "The Panama hat. It says Panama. Case closed.",
-   "mood": "smug"
+   "mood": "smug",
+   "prop": "hat"
   },
   {
    "who": "ec",
@@ -99,7 +100,8 @@
    "mood": "happy",
    "react": {
     "ec": "angry"
-   }
+   },
+   "prop": "hat"
   },
   {
    "who": "ec",
