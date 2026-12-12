@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "who": "dk",
+  "voice": "Lottie",
+  "text": "Danish pastry. It's in the name. Next case.",
+  "options": [
+   "Danish pastry. It's in the name. Next case."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "at",
+  "voice": "Teddy",
+  "text": "Then why do you call it Vienna bread?",
+  "options": [
+   "Then why do you call it Vienna bread?"
+  ]
+ },
+ {
+  "i": 2,
+  "who": "dk",
+  "voice": "Lottie",
+  "text": "That's just a word.",
+  "options": [
+   "That's just a word."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Austria. Your proof.",
+  "options": [
+   "Order! Austria. Your proof."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "at",
+  "voice": "Teddy",
+  "text": "The story goes, your bakers went on strike in eighteen fifty. So you hired us.",
+  "options": [
+   "The story goes, your bakers went on strike in eighteen fifty. So you hired us."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "dk",
+  "voice": "Lottie",
+  "text": "Temporarily! And we added more butter!",
+  "options": [
+   "Temporarily! And we added more butter!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "at",
+  "voice": "Teddy",
+  "text": "Butter is not an invention.",
+  "options": [
+   "Butter is not an invention."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Austria. What do you call it?",
+  "options": [
+   "Not so fast. Austria. What do you call it?"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "at",
+  "voice": "Teddy",
+  "text": "Copenhagen pastry.",
+  "options": [
+   "Copenhagen pastry."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Two countries. One pastry. Both blaming the other.",
+  "options": [
+   "Two countries. One pastry. Both blaming the other."
+  ]
+ },
+ {
+  "i": 10,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Denmark or Austria?",
+  "options": [
+   "Your verdict? Denmark or Austria?"
+  ]
+ }
+]

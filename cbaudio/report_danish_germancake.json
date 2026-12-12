@@ -1,0 +1,908 @@
+{
+ "danish": [
+  {
+   "i": 0,
+   "who": "dk",
+   "voice": "Lottie",
+   "text": "Danish pastry. It's in the name. Next case.",
+   "options": [
+    "Danish pastry. It's in the name. Next case."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Danish pastry. It's in the name. Next case.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Danish pastry. It's in the name. Next case."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Danish pastry. It's in the name. Next case."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Danish pastry. It's in the name. Next case."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "at",
+   "voice": "Teddy",
+   "text": "Then why do you call it Vienna bread?",
+   "options": [
+    "Then why do you call it Vienna bread?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then why do you call it Vienna bread?",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s4242.wav",
+     "Then why do you call it Vienna bread?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "Then why do you call it Vienna bread?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "Then why do you call it Vienna bread?"
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "dk",
+   "voice": "Lottie",
+   "text": "That's just a word.",
+   "options": [
+    "That's just a word."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "That's just a word.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "That's just a word."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "That's just a word."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "That's just a word."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Austria. Your proof.",
+   "options": [
+    "Order! Austria. Your proof."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Austria your proof",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Austria your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order Austria your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order Austria your proof"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "at",
+   "voice": "Teddy",
+   "text": "The story goes, your bakers went on strike in eighteen fifty. So you hired us.",
+   "options": [
+    "The story goes, your bakers went on strike in eighteen fifty. So you hired us."
+   ],
+   "wer": [
+    0.133,
+    0.213
+   ],
+   "heard": "The story goes, your bakers went on strike in 1850, so you hired us.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.133,
+      0.213
+     ],
+     "line04_o0_s4242.wav",
+     "The story goes, your bakers went on strike in 1850, so you hired us."
+    ],
+    [
+     [
+      0.133,
+      0.213
+     ],
+     "line04_o0_s7.wav",
+     "The story goes, your bakers went on strike in 1850, so you hired us."
+    ],
+    [
+     [
+      0.133,
+      0.213
+     ],
+     "line04_o0_s99.wav",
+     "The story goes, your bakers went on strike in 1850, so you hired us."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "dk",
+   "voice": "Lottie",
+   "text": "Temporarily! And we added more butter!",
+   "options": [
+    "Temporarily! And we added more butter!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "temporarily, and we added more butter.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "temporarily, and we added more butter."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "temporarily, and we added more butter."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "temporarily, and we added more butter."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "at",
+   "voice": "Teddy",
+   "text": "Butter is not an invention.",
+   "options": [
+    "Butter is not an invention."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Butter is not an invention.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Butter is not an invention."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Butter is not an invention."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Butter is not an invention."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Austria. What do you call it?",
+   "options": [
+    "Not so fast. Austria. What do you call it?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Austria. What do you call it?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Austria. What do you call it?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Austria. What do you call it?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Austria. What do you call it?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "at",
+   "voice": "Teddy",
+   "text": "Copenhagen pastry.",
+   "options": [
+    "Copenhagen pastry."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Copenhagen Pastry",
+   "take": "line08_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Copenhagen Pastry"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Copenhagen Pastry"
+    ],
+    [
+     [
+      0.5,
+      0.062
+     ],
+     "line08_o0_s4242.wav",
+     "Copenhagen Postry"
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Two countries. One pastry. Both blaming the other.",
+   "options": [
+    "Two countries. One pastry. Both blaming the other."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Two countries, one pastry, both blaming the other.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Two countries, one pastry, both blaming the other."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Two countries, one pastry, both blaming the other."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "two countries, one pastry, both blaming the other."
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Denmark or Austria?",
+   "options": [
+    "Your verdict? Denmark or Austria?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Denmark or Austria?",
+   "take": "line10_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s4242.wav",
+     "Your verdict? Denmark or Austria?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s7.wav",
+     "Your verdict? Denmark or Austria?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s99.wav",
+     "Your verdict? Denmark or Austria?"
+    ]
+   ]
+  }
+ ],
+ "germancake": [
+  {
+   "i": 0,
+   "who": "de",
+   "voice": "Spencer",
+   "text": "German chocolate cake. It says German. Dahnkuh.",
+   "options": [
+    "German chocolate cake. It says German. Dahnkuh."
+   ],
+   "wer": [
+    0.143,
+    0.053
+   ],
+   "heard": "German chocolate cake. It says German. Danku.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.143,
+      0.053
+     ],
+     "line00_o0_s4242.wav",
+     "German chocolate cake. It says German. Danku."
+    ],
+    [
+     [
+      0.143,
+      0.053
+     ],
+     "line00_o0_s7.wav",
+     "German chocolate cake. It says German. Danku."
+    ],
+    [
+     [
+      0.143,
+      0.053
+     ],
+     "line00_o0_s99.wav",
+     "German chocolate cake. It says German. Danku."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Dallas, Texas. Nineteen fifty seven. A homemaker's recipe in the newspaper.",
+   "options": [
+    "Dallas, Texas. Nineteen fifty seven. A homemaker's recipe in the newspaper."
+   ],
+   "wer": [
+    0.25,
+    0.3
+   ],
+   "heard": "Dallas, Texas, 1957, a homemaker's recipe in the newspaper.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.3
+     ],
+     "line01_o0_s4242.wav",
+     "Dallas, Texas, 1957, a homemaker's recipe in the newspaper."
+    ],
+    [
+     [
+      0.25,
+      0.3
+     ],
+     "line01_o0_s7.wav",
+     "Dallas, Texas, 1957, a homemaker's recipe in the newspaper."
+    ],
+    [
+     [
+      0.25,
+      0.3
+     ],
+     "line01_o0_s99.wav",
+     "Dallas, Texas. 1957. A homemaker's recipe in the newspaper."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "voice": "Spencer",
+   "text": "Then why is it called German?!",
+   "options": [
+    "Then why is it called German?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then why is it called German?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Then why is it called German?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Then why is it called German?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Then why is it called German?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! U.S.A. Explain the name.",
+   "options": [
+    "Order! U.S.A. Explain the name."
+   ],
+   "wer": [
+    0.429,
+    0.0
+   ],
+   "heard": "Order. USA explain the name.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. USA explain the name."
+    ],
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. USA explain the name."
+    ],
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. USA explain the name."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "voice": "Russell",
+   "text": "A guy named Sam German made the chocolate. In eighteen fifty two.",
+   "options": [
+    "A guy named Sam German made the chocolate. In eighteen fifty two."
+   ],
+   "wer": [
+    0.25,
+    0.308
+   ],
+   "heard": "A guy named Sam German made the chocolate in 1852.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.308
+     ],
+     "line04_o0_s4242.wav",
+     "A guy named Sam German made the chocolate in 1852."
+    ],
+    [
+     [
+      0.25,
+      0.308
+     ],
+     "line04_o0_s7.wav",
+     "A guy named Sam German made the chocolate in 1852."
+    ],
+    [
+     [
+      0.25,
+      0.308
+     ],
+     "line04_o0_s99.wav",
+     "A guy named Sam German made the chocolate in 1852."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "de",
+   "voice": "Spencer",
+   "text": "A man. Named German.",
+   "options": [
+    "A man. Named German."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "A man named German.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "A man named German."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "A man named German."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "A man named German."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "voice": "Russell",
+   "text": "It was German's cake. Then everyone dropped the S.",
+   "options": [
+    "It was German's cake. Then everyone dropped the S."
+   ],
+   "wer": [
+    0.1,
+    0.026
+   ],
+   "heard": "It was German's cake. Then everyone dropped the SS.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.1,
+      0.026
+     ],
+     "line06_o0_s4242.wav",
+     "It was German's cake. Then everyone dropped the SS."
+    ],
+    [
+     [
+      0.1,
+      0.026
+     ],
+     "line06_o0_s7.wav",
+     "It was German's cake. Then everyone dropped the SM."
+    ],
+    [
+     [
+      0.1,
+      0.026
+     ],
+     "line06_o0_s99.wav",
+     "It was German's cake. Then everyone dropped the SS."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Is Baker's Chocolate named after bakers?",
+   "options": [
+    "Not so fast. Is Baker's Chocolate named after bakers?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Is Baker's chocolate named after Bakers?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Is Baker's chocolate named after Bakers?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Is Baker's chocolate named after bakers?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Is Baker's chocolate named after bakers?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "voice": "Russell",
+   "text": "No. A guy named Baker.",
+   "options": [
+    "No. A guy named Baker."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "No. A guy named Baker.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "No. A guy named Baker."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "No. A guy named Baker."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "No. A guy named Baker."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Texas made it. Sam German named it. Germany got free credit.",
+   "options": [
+    "Texas made it. Sam German named it. Germany got free credit."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Texas made it. Sam German named it. Germany got free credit",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Texas made it. Sam German named it. Germany got free credit"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Texas made it. Sam German named it. Germany got free credit."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Texas made it. Sam German named it. Germany got free credit."
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Germany or U.S.A.?",
+   "options": [
+    "Your verdict? Germany or U.S.A.?"
+   ],
+   "wer": [
+    0.429,
+    0.043
+   ],
+   "heard": "Your verdict? Germany or USAA?",
+   "take": "line10_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.429,
+      0.043
+     ],
+     "line10_o0_s4242.wav",
+     "Your verdict? Germany or USAA?"
+    ],
+    [
+     [
+      0.429,
+      0.043
+     ],
+     "line10_o0_s99.wav",
+     "Your verdict? Germany or USAA?"
+    ],
+    [
+     [
+      0.429,
+      0.13
+     ],
+     "line10_o0_s7.wav",
+     "Your verdict? Germany or USA say."
+    ]
+   ]
+  }
+ ]
+}

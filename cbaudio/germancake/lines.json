@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "German chocolate cake. It says German. Dahnkuh.",
+  "options": [
+   "German chocolate cake. It says German. Dahnkuh."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "us",
+  "voice": "Russell",
+  "text": "Dallas, Texas. Nineteen fifty seven. A homemaker's recipe in the newspaper.",
+  "options": [
+   "Dallas, Texas. Nineteen fifty seven. A homemaker's recipe in the newspaper."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "Then why is it called German?!",
+  "options": [
+   "Then why is it called German?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! U.S.A. Explain the name.",
+  "options": [
+   "Order! U.S.A. Explain the name."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "us",
+  "voice": "Russell",
+  "text": "A guy named Sam German made the chocolate. In eighteen fifty two.",
+  "options": [
+   "A guy named Sam German made the chocolate. In eighteen fifty two."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "A man. Named German.",
+  "options": [
+   "A man. Named German."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "us",
+  "voice": "Russell",
+  "text": "It was German's cake. Then everyone dropped the S.",
+  "options": [
+   "It was German's cake. Then everyone dropped the S."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Is Baker's Chocolate named after bakers?",
+  "options": [
+   "Not so fast. Is Baker's Chocolate named after bakers?"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "us",
+  "voice": "Russell",
+  "text": "No. A guy named Baker.",
+  "options": [
+   "No. A guy named Baker."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Texas made it. Sam German named it. Germany got free credit.",
+  "options": [
+   "Texas made it. Sam German named it. Germany got free credit."
+  ]
+ },
+ {
+  "i": 10,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Germany or U.S.A.?",
+  "options": [
+   "Your verdict? Germany or U.S.A.?"
+  ]
+ }
+]
