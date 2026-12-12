@@ -1,0 +1,112 @@
+{
+ "title": "WHO INVENTED\nGERMAN CHOCOLATE CAKE?",
+ "badge": "COUNTRY COURT · CASE 19",
+ "theme": {
+  "seed": 19,
+  "sky": [
+   [
+    240,
+    170,
+    120
+   ],
+   [
+    255,
+    225,
+    190
+   ]
+  ],
+  "hill": [
+   150,
+   110,
+   80
+  ],
+  "ground": [
+   160,
+   115,
+   80
+  ]
+ },
+ "cast": {
+  "de": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Spencer",
+   "name": "GERMANY"
+  },
+  "us": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Russell",
+   "name": "USA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "de",
+   "text": "German chocolate cake. It says German. Danke.",
+   "say": "German chocolate cake. It says German. Dahnkuh.",
+   "mood": "smug",
+   "prop": "chocolate"
+  },
+  {
+   "who": "us",
+   "text": "Dallas, Texas. 1957. A homemaker's recipe in the newspaper.",
+   "say": "Dallas, Texas. Nineteen fifty seven. A homemaker's recipe in the newspaper.",
+   "scene": "diner",
+   "place": "DALLAS, TEXAS · 1957"
+  },
+  {
+   "who": "de",
+   "text": "Then why is it called GERMAN?!",
+   "say": "Then why is it called German?!"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! USA. Explain the name.",
+   "say": "Order! U.S.A. Explain the name."
+  },
+  {
+   "who": "us",
+   "text": "A guy named Sam German made the chocolate. In 1852.",
+   "say": "A guy named Sam German made the chocolate. In eighteen fifty two.",
+   "prop": "chocolate"
+  },
+  {
+   "who": "de",
+   "text": "...a man. Named German.",
+   "say": "A man. Named German."
+  },
+  {
+   "who": "us",
+   "text": "It was German's cake. Then everyone dropped the S."
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Is Baker's Chocolate named after bakers?"
+  },
+  {
+   "who": "us",
+   "text": "...no. A guy named Baker.",
+   "say": "No. A guy named Baker."
+  },
+  {
+   "who": "un",
+   "text": "Texas made it. Sam German named it. Germany got free credit."
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Germany or USA?",
+   "say": "Your verdict? Germany or U.S.A.?"
+  }
+ ]
+}
