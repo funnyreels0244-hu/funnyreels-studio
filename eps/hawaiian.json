@@ -54,7 +54,8 @@
   {
    "who": "us",
    "text": "Hawaiian pizza. Pineapple. Aloha. Obviously us.",
-   "mood": "happy"
+   "mood": "happy",
+   "prop": "pizza"
   },
   {
    "who": "ca",
@@ -88,7 +89,8 @@
    "mood": "happy",
    "react": {
     "us": "sad"
-   }
+   },
+   "prop": "pineapple"
   },
   {
    "who": "us",
