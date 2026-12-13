@@ -8,6 +8,8 @@ import io, json, math, os, random, subprocess, sys
 from functools import lru_cache
 
 import numpy as np
+import random
+import cv2
 import cairosvg
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageFilter
@@ -249,9 +251,52 @@ def ball_sprite(code, r, mood, look, blink, openq, wig=False):
         im.alpha_composite(ck.filter(ImageFilter.GaussianBlur(R * 0.03)))
         d = ImageDraw.Draw(im)
     draw_mouth(d, cx, pad + bh * 0.7, bw * 0.5, mood, openq, lw)
+    if code != "earth" or mood in ("angry", "shock"):
+        emotion_marks(im, mood, pad, bw, bh, cx, cy, ew, eh, lw)
     if wig:
         draw_wig(im, box, 1)
     return im.resize((size[0] // SS, size[1] // SS), Image.LANCZOS)
+
+
+def emotion_marks(im, mood, pad, bw, bh, cx, cy, ew, eh, lw):
+    """Dec 13: cartoon emotion marks so feelings read at a glance (Asem: more emotion)."""
+    d = ImageDraw.Draw(im)
+    BLUE = (120, 200, 255, 255)
+    def drop(x, y, s):  # teardrop, point up
+        d.polygon([(x, y - s * 1.9), (x - s * 0.86, y - s * 0.35), (x + s * 0.86, y - s * 0.35)], fill=BLUE)
+        d.ellipse((x - s, y - s, x + s, y + s), fill=BLUE)
+        d.line([(x, y - s * 1.9), (x - s * 0.9, y - s * 0.3)], fill=INK, width=lw)
+        d.line([(x, y - s * 1.9), (x + s * 0.9, y - s * 0.3)], fill=INK, width=lw)
+        d.arc((x - s, y - s, x + s, y + s), -30, 210, fill=INK, width=lw)
+        d.ellipse((x - s * 0.5, y - s * 0.45, x - s * 0.1, y - s * 0.05), fill=(255, 255, 255, 255))
+    if mood == "shock":  # sweat drop + 3 thin surprise lines
+        drop(pad + bw * 0.9, pad + bh * 0.2, bw * 0.055)
+        ax_, ay_ = pad + bw / 2, pad + bh / 2
+        for a in (-62, -90, -118):
+            r0, r1 = bw * 0.55, bw * 0.7
+            ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a))
+            d.line([(ax_ + r0 * ca, ay_ + r0 * sa), (ax_ + r1 * ca, ay_ + r1 * sa)], fill=INK, width=int(lw * 1.3))
+    elif mood == "angry":  # classic red anger vein (4 curved marks)
+        vx, vy, s = pad + bw * 0.16, pad + bh * 0.12, bw * 0.072
+        for col, wd in (((255, 255, 255, 255), lw * 3.4), ((225, 30, 40, 255), lw * 1.8)):
+            for qx, qy in ((1, 1), (-1, 1), (-1, -1), (1, -1)):
+                ox, oy = vx + qx * s * 1.1, vy + qy * s * 1.1
+                mid = math.degrees(math.atan2(-qy, -qx))
+                d.arc((ox - s, oy - s, ox + s, oy + s), mid - 52, mid + 52, fill=col, width=int(wd))
+    elif mood == "sad":  # one tear per eye + gloom lines
+        for side in (-1, 1):
+            drop(cx + side * ew * 0.95, cy + eh * 0.85, bw * 0.032)
+        for k in range(4):
+            gx = pad + bw * (0.3 + 0.13 * k)
+            d.line([(gx, pad + bh * 0.02), (gx, pad + bh * 0.1)], fill=(90, 90, 140, 170), width=lw)
+    elif mood in ("smug", "happy"):  # sparkle
+        sx, sy, s = pad + bw * 0.9, pad + bh * 0.08, bw * 0.06
+        pts = []
+        for k in range(8):
+            rr = s if k % 2 == 0 else s * 0.3
+            a = math.radians(k * 45 - 90)
+            pts.append((sx + rr * math.cos(a), sy + rr * math.sin(a)))
+        d.polygon(pts, fill=(255, 225, 80, 255), outline=INK)
 
 
 # ------------------------------------------------------------------ set (layers)
@@ -741,6 +786,61 @@ def music(dur):
     return out
 
 
+def turn_gap(ln, nxt, cast, rng):
+    """Dec 13: human turn-taking instead of one fixed 0.12 s gap (Asem: voices not fluent)."""
+    if nxt is None:
+        return 0.12
+    words = len(nxt["text"].split())
+    same = nxt["who"] == ln["who"]
+    if nxt["text"].startswith("..."):
+        return rng.uniform(0.45, 0.6)          # hesitation
+    if ln["text"].rstrip().endswith("!") and not same and (nxt.get("mood") in ("angry", "shock") or words <= 4):
+        return -rng.uniform(0.08, 0.15)        # cuts in / talks over
+    if words <= 4 and not same:
+        return rng.uniform(0.03, 0.1)          # quick comeback
+    if cast[nxt["who"]]["slot"] == "judge" and cast[ln["who"]]["slot"] != "judge":
+        return rng.uniform(0.28, 0.4)          # judge takes a beat
+    if ln["text"].rstrip().endswith("?"):
+        return rng.uniform(0.2, 0.3)
+    if same:
+        return rng.uniform(0.25, 0.35)
+    return rng.uniform(0.1, 0.22)
+
+
+_IR = {}
+def _room_ir(kind):
+    if kind not in _IR:
+        r = np.random.default_rng(5 if kind == "court" else 9)
+        n = int(SR * (0.45 if kind == "court" else 0.18))
+        t = np.arange(n) / SR
+        ir = r.standard_normal(n) * np.exp(-t / (0.09 if kind == "court" else 0.03))
+        ir[: int(0.004 * SR)] = 0
+        _IR[kind] = ir / np.sqrt(np.sum(ir ** 2))
+    return _IR[kind]
+
+
+def humanize_voice(a, slot, outdoors=False):
+    """Light room + mic chain: high-pass, gentle compression, 5-10% room reverb, 1 ms of breathy air."""
+    a = a.astype(np.float64)
+    # high-pass ~90 Hz (one-pole)
+    k = math.exp(-2 * math.pi * 90 / SR); y = np.empty_like(a); prev_x = prev_y = 0.0
+    for i in range(len(a)):
+        prev_y = k * (prev_y + a[i] - prev_x); prev_x = a[i]; y[i] = prev_y
+    a = y
+    # gentle compression (soft knee, 2:1 above -18 dB)
+    env = np.convolve(np.abs(a), np.ones(240) / 240, mode="same") + 1e-6
+    peak = np.max(env)
+    thr = peak * 0.125
+    gain = np.where(env > thr, (thr + (env - thr) / 2) / env, 1.0)
+    a = a * gain
+    ir = _room_ir("out" if outdoors else "court")
+    wet = np.convolve(a, ir)[: len(a) + int(0.05 * SR)]
+    a = np.pad(a, (0, len(wet) - len(a)))
+    mixw = 0.05 if outdoors else (0.1 if slot == "judge" else 0.08)
+    a = a + wet * mixw * (np.max(np.abs(a)) / (np.max(np.abs(wet)) + 1e-9))
+    return a.astype(np.float32)
+
+
 def load_line_audio(path, tempo):
     """Load a line wav, resample to SR and speed it up without changing pitch (ffmpeg atempo)."""
     tmp = path + f".t{tempo}.wav"
@@ -779,16 +879,16 @@ def plan_shots(ep, lines, enter, cast, slots):
         seen.add(who)
         payoff = ln.get("payoff") or (i == n - 2)
         if i == 0:
-            shot = ("hook_close", x, y - 120, 1.55, 1.68, 0.8, None, 0)
+            shot = ("hook_close", x, y - 120, 1.45, 1.85, 0.8, None, 0)
         elif new_entry and slot != "judge":
-            shot = ("wide", W / 2, H / 2 + 120, 1.0, 1.06, 0.0, None, 0)
+            shot = ("wide", W / 2, H / 2 + 120, 1.0, 1.16, 0.0, None, 0)
         elif slot == "judge":
             if new_entry:
-                shot = ("judge_drop", W / 2, JUDGE_Y + 80, 1.12, 1.22, 0.3, None, 0)
+                shot = ("judge_drop", W / 2, JUDGE_Y + 80, 1.1, 1.38, 0.3, None, 0)
             elif i == n - 1:
                 shot = ("pullback", W / 2, H / 2 + 60, 1.28, 1.0, 0.0, None, 0)
             else:
-                shot = ("judge_low", W / 2, JUDGE_Y + 120, 1.45, 1.55, 0.7, None, 0)
+                shot = ("judge_low", W / 2, JUDGE_Y + 120, 1.4, 1.72, 0.7, None, 0)
         elif payoff:
             shot = ("payoff_push", x, y - 140, 1.5, 1.95, 1.0, None, -2.5 if x < W / 2 else 2.5)
         else:
@@ -796,16 +896,16 @@ def plan_shots(ep, lines, enter, cast, slots):
             if kind == "ots":
                 o = other[0]
                 ox_, oy_ = slots[cast[o]["slot"]]
-                shot = ("ots", x + (x - ox_) * 0.18, y - 160, 1.5, 1.58, 0.6, o, 0)
+                shot = ("ots", x + (x - ox_) * 0.18, y - 160, 1.42, 1.7, 0.6, o, 0)
             else:
-                shot = ("close", x, y - 130, 1.62, 1.72, 0.8, None, 0)
+                shot = ("close", x, y - 130, 1.55, 1.9, 0.8, None, 0)
         last_kind = shot[0]
         shots.append(shot)
     return shots
 
 
 # ------------------------------------------------------------------ main
-def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
+def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
     os.makedirs(work, exist_ok=True)
     cast = ep["cast"]
     for _ln in ep["lines"]:
@@ -819,11 +919,16 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
     else:
         clips = kokoro_lines(ep)
     lines, t = [], 0.0
-    for i, (ln, a) in enumerate(zip(ep["lines"], clips)):
-        a = a / (np.max(np.abs(a)) + 1e-6) * 0.9
+    vrng = random.Random(ep.get("theme", {}).get("seed", 1))
+    LOUD = {"angry": 1.0, "shock": 0.95, "happy": 0.88, "smug": 0.84, "neutral": 0.86, "sad": 0.68}
+    src = ep["lines"]
+    for i, (ln, a) in enumerate(zip(src, clips)):
+        mood = ln.get("mood") or auto_mood(ln, cast)
+        a = humanize_voice(a, cast[ln["who"]]["slot"], outdoors=bool(ln.get("scene")))
+        a = a / (np.max(np.abs(a)) + 1e-6) * LOUD.get(mood, 0.86) * vrng.uniform(0.94, 1.0)
         dur = len(a) / SR
         lines.append(dict(ln, start=t, end=t + dur, audio=a))
-        t += dur + ln.get("gap", 0.12)
+        t += dur + (ln["gap"] if "gap" in ln else turn_gap(ln, src[i + 1] if i + 1 < len(src) else None, cast, vrng))
     total = t + ep.get("tail", 0.5)
     for i, ln in enumerate(lines):
         ln["until"] = lines[i + 1]["start"] if i + 1 < len(lines) else total
@@ -878,6 +983,8 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
     mus = music(total + 1)[:n]
     mus = np.pad(mus, (0, n - len(mus)))
     mix += mus * (0.2 - 0.11 * vo)
+    rt = np.cumsum(np.random.default_rng(3).standard_normal(n)); rt -= np.convolve(rt, np.ones(2400) / 2400, mode="same")
+    mix += rt / (np.max(np.abs(rt)) + 1e-9) * 0.004   # faint room tone so silences aren't digital zero
     mix = mix[: int(total * SR)]
     mix = mix / (np.max(np.abs(mix)) + 1e-6) * 0.95
     wav = os.path.join(work, "mix.wav")
@@ -934,14 +1041,14 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
             seg_start = (ln["start"] + ln["until"]) / 2
             sx_, sy_ = slots[cast[ln["who"]]["slot"]]
             if kind == "judge_low":
-                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("judge_wide", W / 2, JUDGE_Y + 220, 1.18, 1.26, 0.3, None, 0)
+                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("judge_wide", W / 2, JUDGE_Y + 220, 1.3, 1.12, 0.3, None, 0)
             elif kind == "ots":
-                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("close2", sx_, sy_ - 150, 1.85, 1.95, 1.0, None, 0)
+                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("close2", sx_, sy_ - 150, 1.95, 1.75, 1.0, None, 0)
             else:
                 others = [c for c in cast if c != ln["who"] and cast[c]["slot"] != "judge"]
                 o = others[0] if others else None
                 ox_ = slots[cast[o]["slot"]][0] if o else W / 2
-                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("ots", sx_ + (sx_ - ox_) * 0.18, sy_ - 160, 1.48, 1.56, 0.6, o, 0)
+                kind, tx, ty, z0, z1, dof, ots_code, tilt = ("ots", sx_ + (sx_ - ox_) * 0.18, sy_ - 160, 1.7, 1.48, 0.6, o, 0)
         sp = clamp((tt - seg_start) / max(0.4, seg_end - seg_start))
         if kind == "pullback":
             zp = ease_io(clamp((tt - ln["start"]) / 1.2))
@@ -953,10 +1060,18 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
         cx, cy = tx, ty
         # whip pan in: first 4 frames of an ots/close shot slide in from the previous side
         whip = 0.0
-        if li > 0 and kind in ("ots", "payoff_push") and tt - seg_start < 0.13:
-            whip = 1 - (tt - seg_start) / 0.13
+        if li > 0 and kind in ("ots", "payoff_push", "close") and tt - seg_start < 0.2 and abs(shots[li - 1][1] - tx) > 120:
+            whip = 1 - ease_out((tt - seg_start) / 0.2)
             px = shots[li - 1][1]
-            cx = tx + (px - tx) * whip * 0.6
+            cx = tx + (px - tx) * whip
+        # reaction punch-in: quick zoom bump when someone gets shocked or angry
+        if (ln.get("mood") in ("angry", "shock") or "shock" in (ln.get("react") or {}).values()):
+            dtp = tt - ln["start"]
+            if 0 <= dtp < 0.35:
+                z *= 1 + 0.14 * math.sin(math.pi * dtp / 0.35)
+        # handheld drift so no shot is ever dead still
+        cx += 7 * math.sin(tt * 1.3) + 3 * math.sin(tt * 3.1)
+        cy += 6 * math.sin(tt * 1.7 + 1.0)
         # shake
         for s0 in shakes:
             dt = tt - s0
@@ -1099,6 +1214,11 @@ def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
         if whip > 0:
             frame = frame.filter(ImageFilter.BoxBlur(int(2 + 14 * whip)))
         # UI
+        if whip > 0.15:
+            arr = np.asarray(frame.convert("RGB"))
+            k = max(3, int(60 * whip)) | 1
+            ker = np.zeros((1, k), np.float32); ker[0, :] = 1.0 / k
+            frame = Image.fromarray(cv2.filter2D(arr, -1, ker)).convert("RGBA")
         draw_header(frame, ep["title"], tt, ep["badge"])
         if ln["who"] in anchors:
             ax, ay = anchors[ln["who"]]
