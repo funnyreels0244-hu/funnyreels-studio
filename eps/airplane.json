@@ -134,6 +134,11 @@
     "us": "happy",
     "br": "happy"
    }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? USA or Brazil?",
+   "say": "Your verdict? U.S.A. or Brazil?"
   }
  ]
 }
