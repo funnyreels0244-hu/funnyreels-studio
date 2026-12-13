@@ -16,7 +16,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libcairo2 fonts-dejavu-core >/dev/null
-          pip install -q cairosvg pillow numpy soundfile
+          pip install -q cairosvg pillow numpy soundfile opencv-python-headless
           mkdir -p tools/cb/fonts
           curl -sfL -o tools/cb/fonts/Anton-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf
           curl -sfL -o tools/cb/fonts/Poppins-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf
