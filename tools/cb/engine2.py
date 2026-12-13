@@ -79,14 +79,37 @@ def body_layer(code, size, box, flip=False):
         return layer
     fh = int(bh + 6)
     fw = int(fh * 4 / 3)
-    f = flag_png(code, fw, fh)
+    # Dec 13: flags whose crest sits where the face goes use the official civil flag (no crest)
+    f = flag_png(CIVIL_FLAG.get(code, code), fw, fh)
     if flip:
         f = f.transpose(Image.FLIP_LEFT_RIGHT)
     layer.paste(f, (int(x0 + (bw - fw) / 2), int(y0 + (bh - fh) / 2)))
     return layer
 
 
-SOFT_HALO = (255, 255, 255, 110)
+CIVIL_FLAG = {"ec": "co"}  # Ecuador civil ensign = same tricolor, no coat of arms
+
+
+def auto_mood(ln, cast):
+    """Dec 13: lines with no mood get one from how they read, so faces react."""
+    t = ln.get("text", "").strip()
+    judge = cast.get(ln["who"], {}).get("slot") == "judge"
+    if t.lower().startswith("your verdict"):
+        return "happy"
+    if t.startswith("ORDER"):
+        return "angry"
+    if t.lower().startswith("not so fast"):
+        return "smug"
+    if "?!" in t or t.endswith("!?"):
+        return "shock"
+    if t.startswith("...") or t.startswith("…"):
+        return "sad"
+    if not judge and t.endswith("!"):
+        return "angry"
+    return "neutral"
+
+
+SOFT_HALO = (0, 0, 0, 0)  # Dec 13: halo removed (Asem: white around the mouth)
 
 
 def draw_mouth(d, cx, cy, w, mood, openq, lw):
@@ -99,17 +122,14 @@ def draw_mouth(d, cx, cy, w, mood, openq, lw):
         mh = w * (0.08 + 0.27 * o) * (1.2 if mood == "shock" else 1.0)
         box = (cx - mw / 2, cy - mh * 0.4, cx + mw / 2, cy + mh * 0.6)
         if mood == "happy":  # small rounded D, flat top
-            d.chord((box[0] - hw / 2, box[1] - mh * 0.5 - hw / 2, box[2] + hw / 2, box[3] + hw / 2), 0, 180, fill=SOFT_HALO)
             d.chord((box[0], box[1] - mh * 0.5, box[2], box[3]), 0, 180, fill=dark, outline=INK, width=lw)
         else:
-            d.ellipse((box[0] - hw / 2, box[1] - hw / 2, box[2] + hw / 2, box[3] + hw / 2), fill=SOFT_HALO)
             d.ellipse(box, fill=dark, outline=INK, width=lw)
         if mh > lw * 5:
             d.chord((cx - mw * 0.25, box[3] - mh * 0.38, cx + mw * 0.25, box[3] - lw * 0.6), 180, 360, fill=tongue)
         return
     mw = w * 0.36
-    for col, wd in ((SOFT_HALO, hw), (None, lw)):
-        _closed_mouth(d, cx, cy, mw, mood, col, wd)
+    _closed_mouth(d, cx, cy, mw, mood, None, lw)
 
 
 def _closed_mouth(d, cx, cy, mw, mood, col, lw):
@@ -193,6 +213,16 @@ def ball_sprite(code, r, mood, look, blink, openq, wig=False):
             if mood == "shock":
                 e = [ex - ew * 0.62, cy - eh * 0.6, ex + ew * 0.62, cy + eh * 0.6]
             d.ellipse(e, fill=(255, 255, 255, 255), outline=INK, width=lw)
+            # Dec 13: pupils + shine so eyes look alive (Asem: expressions not human)
+            pr = 0.36 if mood == "shock" else 0.5
+            pw_, ph_ = (e[2] - e[0]) * pr, (e[3] - e[1]) * pr * 1.05
+            px_ = (e[0] + e[2]) / 2 + max(-1, min(1, look * 4)) * (e[2] - e[0]) * 0.2
+            py_ = (e[1] + e[3]) / 2 + (e[3] - e[1]) * (0.12 if mood == "sad" else 0.06)
+            d.ellipse((px_ - pw_ / 2, py_ - ph_ / 2, px_ + pw_ / 2, py_ + ph_ / 2), fill=(28, 24, 30, 255))
+            sr = pw_ * 0.22
+            d.ellipse((px_ - pw_ * 0.28 - sr, py_ - ph_ * 0.28 - sr, px_ - pw_ * 0.28 + sr, py_ - ph_ * 0.28 + sr), fill=(255, 255, 255, 255))
+            if mood in ("neutral", "happy"):  # soft brow
+                d.arc((ex - ew * 0.55, e[1] - eh * 0.42, ex + ew * 0.55, e[1] + eh * 0.18), 205, 335, fill=INK, width=lw)
             if mood in ("angry", "sad", "smug"):
                 inner, outer, top = ex - side * ew / 2, ex + side * ew / 2, e[1]
                 if mood == "angry":
@@ -210,6 +240,14 @@ def ball_sprite(code, r, mood, look, blink, openq, wig=False):
                 d.line([(inner, yi), (outer, yo)], fill=INK, width=lw * 2)
         if mood == "shock":  # raised brows
             d.arc((ex - ew * 0.6, e[1] - eh * 0.55, ex + ew * 0.6, e[1] + eh * 0.05), 200, 340, fill=INK, width=lw)
+    if mood in ("happy", "smug") and code != "earth":  # light cheeks
+        ck = Image.new("RGBA", size, (0, 0, 0, 0))
+        cd = ImageDraw.Draw(ck)
+        for side in (-1, 1):
+            hx, hy = cx + side * ew * 1.15, cy + eh * 0.75
+            cd.ellipse((hx - ew * 0.42, hy - eh * 0.16, hx + ew * 0.42, hy + eh * 0.16), fill=(255, 120, 130, 80))
+        im.alpha_composite(ck.filter(ImageFilter.GaussianBlur(R * 0.03)))
+        d = ImageDraw.Draw(im)
     draw_mouth(d, cx, pad + bh * 0.7, bw * 0.5, mood, openq, lw)
     if wig:
         draw_wig(im, box, 1)
@@ -770,6 +808,9 @@ def plan_shots(ep, lines, enter, cast, slots):
 def render(ep, out_path, audio_dir=None, tempo=1.12, work="work"):
     os.makedirs(work, exist_ok=True)
     cast = ep["cast"]
+    for _ln in ep["lines"]:
+        if "mood" not in _ln:
+            _ln["mood"] = auto_mood(_ln, cast)
     slots = {"left": (290, FLOOR_Y), "right": (790, FLOOR_Y), "judge": (W / 2, JUDGE_Y)}
     radius = {"left": 205, "right": 205, "judge": 132}
     # ---- voices
