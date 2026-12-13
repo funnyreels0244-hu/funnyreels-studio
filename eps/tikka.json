@@ -1,0 +1,100 @@
+{
+ "title": "WHO INVENTED\nCHICKEN TIKKA MASALA?",
+ "badge": "COUNTRY COURT · CASE 24",
+ "theme": {
+  "seed": 24,
+  "sky": [
+   [
+    250,
+    180,
+    100
+   ],
+   [
+    255,
+    225,
+    170
+   ]
+  ],
+  "hill": [
+   150,
+   120,
+   90
+  ],
+  "ground": [
+   165,
+   125,
+   85
+  ]
+ },
+ "cast": {
+  "in": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Spencer",
+   "name": "INDIA"
+  },
+  "gb-sct": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Hugh",
+   "name": "SCOTLAND"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "in",
+   "text": "Chicken tikka masala. Curry. India. Done.",
+   "mood": "smug"
+  },
+  {
+   "who": "gb-sct",
+   "text": "Glasgow, Scotland. The story goes, the 1970s. A customer said his chicken was too dry.",
+   "say": "Glasgow, Scotland. The story goes, the nineteen seventies. A customer said his chicken was too dry."
+  },
+  {
+   "who": "in",
+   "text": "SCOTLAND?!",
+   "say": "Scotland?!"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Scotland. Who made the sauce?",
+   "say": "Order! Scotland. Who made the sauce?"
+  },
+  {
+   "who": "gb-sct",
+   "text": "A chef named Ali Ahmed Aslam. At the Shish Mahal."
+  },
+  {
+   "who": "in",
+   "text": "So an Indian chef!"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Where was Mr Ali from?"
+  },
+  {
+   "who": "gb-sct",
+   "text": "...Pakistan.",
+   "say": "Pakistan."
+  },
+  {
+   "who": "un",
+   "text": "A Pakistani chef. A Scottish kitchen. India gets the credit."
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? India or Scotland?"
+  }
+ ]
+}
