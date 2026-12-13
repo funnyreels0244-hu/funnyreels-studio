@@ -1,0 +1,102 @@
+{
+ "title": "WHO INVENTED\nTHE PAVLOVA?",
+ "badge": "COUNTRY COURT · CASE 23",
+ "theme": {
+  "seed": 23,
+  "sky": [
+   [
+    200,
+    225,
+    250
+   ],
+   [
+    245,
+    250,
+    255
+   ]
+  ],
+  "hill": [
+   150,
+   120,
+   90
+  ],
+  "ground": [
+   165,
+   125,
+   85
+  ]
+ },
+ "cast": {
+  "au": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Russell",
+   "name": "AUSTRALIA"
+  },
+  "nz": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Maeve",
+   "name": "NEW ZEALAND"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "au",
+   "text": "Pavlova. Aussie Christmas. Everyone knows.",
+   "mood": "smug"
+  },
+  {
+   "who": "nz",
+   "text": "The Oxford Dictionary says the first recipe was ours. 1927.",
+   "say": "The Oxford Dictionary says the first recipe was ours. Nineteen twenty seven."
+  },
+  {
+   "who": "au",
+   "text": "A DICTIONARY?!",
+   "say": "A dictionary?!"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Australia. Your proof.",
+   "say": "Order! Australia. Your proof."
+  },
+  {
+   "who": "au",
+   "text": "The story goes, a Perth chef made it for the ballerina herself."
+  },
+  {
+   "who": "nz",
+   "text": "New Zealand had 21 pavlova recipes before your first one.",
+   "say": "New Zealand had twenty one pavlova recipes before your first one."
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. New Zealand, what was in that 1927 recipe?",
+   "say": "Not so fast. New Zealand, what was in that nineteen twenty seven recipe?"
+  },
+  {
+   "who": "nz",
+   "text": "...it was jelly.",
+   "say": "It was jelly."
+  },
+  {
+   "who": "un",
+   "text": "Named after a Russian. Written down by Kiwis. Nobody invented meringue."
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Australia or New Zealand?"
+  }
+ ]
+}
