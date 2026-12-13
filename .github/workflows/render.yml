@@ -5,8 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths: ['queue/render.txt', 'work/**/scenes.json', 'tools/hist/runtime.js']
-  schedule:
-    - cron: '23 */4 * * *'
+  # schedule removed Dec 13: history pipeline retired; it burned Actions minutes every 4 h
 concurrency: { group: render, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
