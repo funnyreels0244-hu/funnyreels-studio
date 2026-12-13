@@ -127,6 +127,13 @@
   },
   {
    "date": "2026-12-13",
+   "time": "16:00",
+   "pf": "yt",
+   "slug": "telephone",
+   "status": "scheduled_studio:1n8F69vP8kk"
+  },
+  {
+   "date": "2026-12-13",
    "time": "18:00",
    "pf": "ig",
    "slug": "germancake",
@@ -137,20 +144,48 @@
    "time": "18:00",
    "pf": "yt",
    "slug": "fortunecookie",
-   "status": "scheduled_studio"
+   "status": "scheduled_studio:M8TbPFmLcVU"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "hawaiian",
+   "status": "pending"
   },
   {
    "date": "2026-12-14",
    "time": "10:00",
    "pf": "yt",
-   "slug": "telephone",
+   "slug": "fries",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "danish",
    "status": "pending"
   },
   {
    "date": "2026-12-14",
    "time": "13:00",
    "pf": "yt",
-   "slug": "fries",
+   "slug": "golf",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "panamahat",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "telephone",
    "status": "pending"
   },
   {
@@ -161,37 +196,23 @@
    "status": "scheduled_studio"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "time": "10:00",
    "pf": "ig",
-   "slug": "hawaiian",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "12:00",
-   "pf": "ig",
-   "slug": "danish",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:00",
-   "pf": "ig",
-   "slug": "panamahat",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:00",
-   "pf": "ig",
-   "slug": "telephone",
+   "slug": "fries",
    "status": "pending"
   },
   {
    "date": "2026-12-15",
    "time": "10:00",
    "pf": "yt",
+   "slug": "noodles",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "12:00",
+   "pf": "ig",
    "slug": "golf",
    "status": "pending"
   },
@@ -199,7 +220,21 @@
    "date": "2026-12-15",
    "time": "13:00",
    "pf": "yt",
+   "slug": "airplane",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:00",
+   "pf": "ig",
    "slug": "noodles",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "airplane",
    "status": "pending"
   },
   {
@@ -210,65 +245,30 @@
    "status": "scheduled_studio"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "time": "10:00",
    "pf": "ig",
-   "slug": "fries",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "12:00",
-   "pf": "ig",
-   "slug": "golf",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:00",
-   "pf": "ig",
-   "slug": "noodles",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:00",
-   "pf": "ig",
-   "slug": "airplane",
+   "slug": "lightbulb",
    "status": "pending"
   },
   {
    "date": "2026-12-16",
    "time": "10:00",
    "pf": "yt",
-   "slug": "airplane",
+   "slug": "lightbulb",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "chocolate",
    "status": "pending"
   },
   {
    "date": "2026-12-16",
    "time": "13:00",
    "pf": "yt",
-   "slug": "lightbulb",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:00",
-   "pf": "yt",
-   "slug": "hawaiian",
-   "status": "scheduled_studio"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:00",
-   "pf": "ig",
-   "slug": "lightbulb",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "12:00",
-   "pf": "ig",
    "slug": "chocolate",
    "status": "pending"
   },
@@ -287,24 +287,10 @@
    "status": "pending"
   },
   {
-   "date": "2026-12-17",
-   "time": "10:00",
-   "pf": "yt",
-   "slug": "chocolate",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "13:00",
-   "pf": "yt",
-   "slug": "printing",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-16",
    "time": "18:00",
    "pf": "yt",
-   "slug": "danish",
+   "slug": "hawaiian",
    "status": "scheduled_studio"
   },
   {
@@ -312,6 +298,13 @@
    "time": "10:00",
    "pf": "ig",
    "slug": "caesar",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "printing",
    "status": "pending"
   },
   {
@@ -323,23 +316,37 @@
   },
   {
    "date": "2026-12-17",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "basketball",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
    "time": "15:00",
    "pf": "ig",
    "slug": "tikka",
    "status": "pending"
   },
   {
+   "date": "2026-12-17",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "danish",
+   "status": "scheduled_studio"
+  },
+  {
    "date": "2026-12-18",
    "time": "10:00",
    "pf": "yt",
-   "slug": "basketball",
+   "slug": "caesar",
    "status": "pending"
   },
   {
    "date": "2026-12-18",
    "time": "13:00",
    "pf": "yt",
-   "slug": "caesar",
+   "slug": "pavlova",
    "status": "pending"
   },
   {
@@ -352,13 +359,6 @@
   {
    "date": "2026-12-19",
    "time": "10:00",
-   "pf": "yt",
-   "slug": "pavlova",
-   "status": "pending"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "13:00",
    "pf": "yt",
    "slug": "tikka",
    "status": "pending"
