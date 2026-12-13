@@ -1,0 +1,104 @@
+{
+ "title": "WHO INVENTED\nBASKETBALL?",
+ "badge": "COUNTRY COURT · CASE 21",
+ "theme": {
+  "seed": 21,
+  "sky": [
+   [
+    250,
+    170,
+    110
+   ],
+   [
+    255,
+    225,
+    180
+   ]
+  ],
+  "hill": [
+   150,
+   120,
+   90
+  ],
+  "ground": [
+   165,
+   125,
+   85
+  ]
+ },
+ "cast": {
+  "us": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Russell",
+   "name": "USA"
+  },
+  "ca": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "CANADA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Basketball. NBA. Jordan. Obviously American.",
+   "mood": "smug",
+   "prop": "ball"
+  },
+  {
+   "who": "ca",
+   "text": "The guy who invented it was born in Ontario.",
+   "say": "The guy who invented it was born in Ontario."
+  },
+  {
+   "who": "us",
+   "text": "WHAT?!",
+   "say": "What?!"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Canada. Name him.",
+   "say": "Order! Canada. Name him."
+  },
+  {
+   "who": "ca",
+   "text": "James Naismith. Canadian. 1891. Peach baskets.",
+   "say": "James Naismith. Canadian. Eighteen ninety one. Peach baskets."
+  },
+  {
+   "who": "us",
+   "text": "Peach baskets?! You couldn't afford a hoop?",
+   "say": "Peach baskets? You couldn't afford a hoop?"
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Where did he invent it?"
+  },
+  {
+   "who": "us",
+   "text": "...Springfield, Massachusetts.",
+   "say": "Springfield, Massachusetts."
+  },
+  {
+   "who": "un",
+   "text": "A Canadian invented it. In America. For American students."
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? USA or Canada?",
+   "say": "Your verdict? U.S.A. or Canada?"
+  }
+ ]
+}
