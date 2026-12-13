@@ -1,83 +1,11 @@
 [
  {
-  "i": 0,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "Pasta? Italian. End of story.",
-  "options": [
-   "Pasta? Italian. End of story."
-  ]
- },
- {
-  "i": 1,
-  "who": "cn",
-  "voice": "Alfie",
-  "text": "They dug up a bowl of our noodles. Four thousand years old.",
-  "options": [
-   "They dug up a bowl of our noodles. Four thousand years old."
-  ]
- },
- {
-  "i": 2,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "Impossible!",
-  "options": [
-   "Impossible!"
-  ]
- },
- {
-  "i": 3,
+  "i": 9,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "Order! China. Go on.",
+  "text": "Your verdict? Italy or China?",
   "options": [
-   "Order! China. Go on."
-  ]
- },
- {
-  "i": 4,
-  "who": "cn",
-  "voice": "Alfie",
-  "text": "Admit it. Marco Polo brought noodles to Italy.",
-  "options": [
-   "Admit it. Marco Polo brought noodles to Italy."
-  ]
- },
- {
-  "i": 5,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "Lies! Sicily had pasta before he was even born!",
-  "options": [
-   "Lies! Sicily had pasta before he was even born!"
-  ]
- },
- {
-  "i": 6,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Italy is right. The Marco Polo story is a myth.",
-  "options": [
-   "Italy is right. The Marco Polo story is a myth."
-  ]
- },
- {
-  "i": 7,
-  "who": "cn",
-  "voice": "Alfie",
-  "text": "But the first noodles... still mine?",
-  "options": [
-   "But the first noodles... still mine?"
-  ]
- },
- {
-  "i": 8,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "First noodles? China. Best pasta? Italy. Marco Polo? Innocent.",
-  "options": [
-   "First noodles? China. Best pasta? Italy. Marco Polo? Innocent."
+   "Your verdict? Italy or China?"
   ]
  }
 ]

@@ -1,93 +1,11 @@
 [
  {
-  "i": 0,
-  "who": "ch",
-  "voice": "Spencer",
-  "text": "Chocolate? Swiss. Obviously.",
-  "options": [
-   "Chocolate? Swiss. Obviously."
-  ]
- },
- {
-  "i": 1,
-  "who": "mx",
-  "voice": "Delia",
-  "text": "Swiss? We were drinking it thirty nine hundred years ago.",
-  "options": [
-   "Swiss? We were drinking it thirty nine hundred years ago."
-  ]
- },
- {
-  "i": 2,
-  "who": "ch",
-  "voice": "Spencer",
-  "text": "Drinking it?!",
-  "options": [
-   "Drinking it?!"
-  ]
- },
- {
-  "i": 3,
+  "i": 10,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "Order! Mexico. Explain.",
+  "text": "Your verdict? Switzerland or Mexico?",
   "options": [
-   "Order! Mexico. Explain."
-  ]
- },
- {
-  "i": 4,
-  "who": "mx",
-  "voice": "Delia",
-  "text": "Cacao drinks in clay cups. Chiapas, Mexico. Nineteen hundred B C.",
-  "options": [
-   "Cacao drinks in clay cups. Chiapas, Mexico. Nineteen hundred B C.",
-   "Ka-cow drinks in clay cups. Chee-ah-pas, Mexico. Nineteen hundred B C."
-  ]
- },
- {
-  "i": 5,
-  "who": "ch",
-  "voice": "Spencer",
-  "text": "Fine. But milk chocolate? Eighteen seventy five. Switzerland.",
-  "options": [
-   "Fine. But milk chocolate? Eighteen seventy five. Switzerland."
-  ]
- },
- {
-  "i": 6,
-  "who": "mx",
-  "voice": "Delia",
-  "text": "Okay, that one's yours.",
-  "options": [
-   "Okay, that one's yours."
-  ]
- },
- {
-  "i": 7,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Not so fast. Who used cacao first?",
-  "options": [
-   "Not so fast. Who used cacao first?"
-  ]
- },
- {
-  "i": 8,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Ecuador. Fifty three hundred years ago.",
-  "options": [
-   "Ecuador. Fifty three hundred years ago."
-  ]
- },
- {
-  "i": 9,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "Ecuador found it. Mexico made the drink. Switzerland added the milk.",
-  "options": [
-   "Ecuador found it. Mexico made the drink. Switzerland added the milk."
+   "Your verdict? Switzerland or Mexico?"
   ]
  }
 ]

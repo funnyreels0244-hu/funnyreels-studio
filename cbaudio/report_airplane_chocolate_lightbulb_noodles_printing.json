@@ -1,0 +1,217 @@
+{
+ "airplane": [
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? U.S.A. or Brazil?",
+   "options": [
+    "Your verdict? U.S.A. or Brazil?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? U.S.A. or Brazil?",
+   "take": "line09_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? U.S.A. or Brazil?"
+    ],
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict? USA or Brazil?"
+    ],
+    [
+     [
+      0.429,
+      0.045
+     ],
+     "line09_o0_s4242.wav",
+     "your verdict, USAR or Brazil."
+    ]
+   ]
+  }
+ ],
+ "chocolate": [
+  {
+   "i": 10,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Switzerland or Mexico?",
+   "options": [
+    "Your verdict? Switzerland or Mexico?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Switzerland or Mexico?",
+   "take": "line10_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s4242.wav",
+     "Your verdict? Switzerland or Mexico?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s7.wav",
+     "Your verdict? Switzerland or Mexico?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s99.wav",
+     "Your verdict? Switzerland or Mexico?"
+    ]
+   ]
+  }
+ ],
+ "lightbulb": [
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? U.S.A. or England?",
+   "options": [
+    "Your verdict? U.S.A. or England?"
+   ],
+   "wer": [
+    0.429,
+    0.0
+   ],
+   "heard": "Your verdict? USA or England?",
+   "take": "line09_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? USA or England?"
+    ],
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict? USA or England?"
+    ],
+    [
+     [
+      0.429,
+      0.043
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? USAR or England?"
+    ]
+   ]
+  }
+ ],
+ "noodles": [
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Italy or China?",
+   "options": [
+    "Your verdict? Italy or China?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Italy or China?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Italy or China?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Italy or China?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict? Italy or China?"
+    ]
+   ]
+  }
+ ],
+ "printing": [
+  {
+   "i": 10,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Germany or Korea?",
+   "options": [
+    "Your verdict? Germany or Korea?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Germany or Korea?",
+   "take": "line10_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s4242.wav",
+     "Your verdict? Germany or Korea?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s7.wav",
+     "your verdict, Germany or Korea."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s99.wav",
+     "Your verdict? Germany or Korea?"
+    ]
+   ]
+  }
+ ]
+}
