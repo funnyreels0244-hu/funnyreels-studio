@@ -1,0 +1,367 @@
+{
+ "note": "Funnyreels posting queue (Dec 13). Times are America/New_York. pf: yt/ig/tt. Slots from Metricool best-time data: YT 10,13,(18); IG 10,12,15,18; TT 10,12,16,18. TikTok runs are scheduled in TikTok Studio by a separate daily task. The nightly factory adds 4 new cases/day and appends to plan. Every video must have faces v3 (engine 0aa9ef7+) and a verdict line, and its contact sheet checked, before posting.",
+ "cases": {
+  "telephone": {
+   "yt_title": "Who Invented the Telephone: USA or Italy? ☎️ | Country Court",
+   "yt_desc": "1871, new york. an italian named antonio meucci files papers for a talking telegraph but can't afford to keep them going. bell gets the patent in 1876. court ruled. who actually invented it? 🇺🇸 or 🇮🇹 👇\nai voices\n\n#shorts #countryballs #history #telephone",
+   "ig_cap": "1871, new york. an italian named antonio meucci files papers for a talking telegraph but can't afford to keep them going. bell gets the patent in 1876 ☎️ country court. pick a side 🇺🇸 or 🇮🇹 👇 ai voices\n\n#countryballs #history #telephone",
+   "tt_cap": "usa vs italy in country court ☎️ who's right 👇 #countryballs #history #telephone #storytime"
+  },
+  "fries": {
+   "yt_title": "Who Invented French Fries: Belgium or France? 🍟 | Country Court",
+   "yt_desc": "1780s, paris. street carts on the pont neuf sell fried potatoes. belgium says 1680, but there were no potatoes there yet. court ruled. who actually invented it? 🇧🇪 or 🇫🇷 👇\nai voices\n\n#shorts #countryballs #history #fries",
+   "ig_cap": "1780s, paris. street carts on the pont neuf sell fried potatoes. belgium says 1680, but there were no potatoes there yet 🍟 country court. pick a side 🇧🇪 or 🇫🇷 👇 ai voices\n\n#countryballs #history #fries",
+   "tt_cap": "belgium vs france in country court 🍟 who's right 👇 #countryballs #history #fries #storytime"
+  },
+  "golf": {
+   "yt_title": "Who Invented Golf: Scotland or the Netherlands? ⛳ | Country Court",
+   "yt_desc": "1764, st andrews. scotland makes golf 18 holes. the dutch say they were hitting balls with sticks in 1297. court ruled. who actually invented it? 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or 🇳🇱 👇\nai voices\n\n#shorts #countryballs #history #golf",
+   "ig_cap": "1764, st andrews. scotland makes golf 18 holes. the dutch say they were hitting balls with sticks in 1297 ⛳ country court. pick a side 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or 🇳🇱 👇 ai voices\n\n#countryballs #history #golf",
+   "tt_cap": "scotland vs the netherlands in country court ⛳ who's right 👇 #countryballs #history #golf #storytime"
+  },
+  "noodles": {
+   "yt_title": "Who Invented Noodles: Italy or China? 🍜 | Country Court",
+   "yt_desc": "4,000 years ago, china. archaeologists dig up a bowl of noodles. italy says pasta is italian and marco polo didn't bring it. court ruled. who actually invented it? 🇮🇹 or 🇨🇳 👇\nai voices\n\n#shorts #countryballs #history #noodles",
+   "ig_cap": "4,000 years ago, china. archaeologists dig up a bowl of noodles. italy says pasta is italian and marco polo didn't bring it 🍜 country court. pick a side 🇮🇹 or 🇨🇳 👇 ai voices\n\n#countryballs #history #noodles",
+   "tt_cap": "italy vs china in country court 🍜 who's right 👇 #countryballs #history #noodles #storytime"
+  },
+  "airplane": {
+   "yt_title": "Who Invented the Airplane: USA or Brazil? ✈️ | Country Court",
+   "yt_desc": "1906, paris. a brazilian named santos-dumont flies a plane on its own wheels in front of a crowd. the wright brothers flew 3 years earlier though. court ruled. who actually invented it? 🇺🇸 or 🇧🇷 👇\nai voices\n\n#shorts #countryballs #history #airplane",
+   "ig_cap": "1906, paris. a brazilian named santos-dumont flies a plane on its own wheels in front of a crowd. the wright brothers flew 3 years earlier though ✈️ country court. pick a side 🇺🇸 or 🇧🇷 👇 ai voices\n\n#countryballs #history #airplane",
+   "tt_cap": "usa vs brazil in country court ✈️ who's right 👇 #countryballs #history #airplane #storytime"
+  },
+  "lightbulb": {
+   "yt_title": "Who Invented the Light Bulb: USA or England? 💡 | Country Court",
+   "yt_desc": "1879, newcastle. joseph swan lights a bulb in front of 700 people, 8 months before edison's worked. court ruled. who actually invented it? 🇺🇸 or 🏴󠁧󠁢󠁥󠁮󠁧󠁿 👇\nai voices\n\n#shorts #countryballs #history #lightbulb",
+   "ig_cap": "1879, newcastle. joseph swan lights a bulb in front of 700 people, 8 months before edison's worked 💡 country court. pick a side 🇺🇸 or 🏴󠁧󠁢󠁥󠁮󠁧󠁿 👇 ai voices\n\n#countryballs #history #lightbulb",
+   "tt_cap": "usa vs england in country court 💡 who's right 👇 #countryballs #history #lightbulb #storytime"
+  },
+  "chocolate": {
+   "yt_title": "Who Invented Chocolate: Switzerland or Mexico? 🍫 | Country Court",
+   "yt_desc": "1900 bc, chiapas. people in what's now mexico drink cacao out of clay cups. switzerland shows up with milk chocolate in 1875. court ruled. who actually invented it? 🇨🇭 or 🇲🇽 👇\nai voices\n\n#shorts #countryballs #history #chocolate",
+   "ig_cap": "1900 bc, chiapas. people in what's now mexico drink cacao out of clay cups. switzerland shows up with milk chocolate in 1875 🍫 country court. pick a side 🇨🇭 or 🇲🇽 👇 ai voices\n\n#countryballs #history #chocolate",
+   "tt_cap": "switzerland vs mexico in country court 🍫 who's right 👇 #countryballs #history #chocolate #storytime"
+  },
+  "printing": {
+   "yt_title": "Who Invented Printing: Germany or Korea? 📖 | Country Court",
+   "yt_desc": "1377, korea. a book called jikji gets printed with metal letters, 73 years before gutenberg. court ruled. who actually invented it? 🇩🇪 or 🇰🇷 👇\nai voices\n\n#shorts #countryballs #history #printing",
+   "ig_cap": "1377, korea. a book called jikji gets printed with metal letters, 73 years before gutenberg 📖 country court. pick a side 🇩🇪 or 🇰🇷 👇 ai voices\n\n#countryballs #history #printing",
+   "tt_cap": "germany vs korea in country court 📖 who's right 👇 #countryballs #history #printing #storytime"
+  },
+  "fortunecookie": {
+   "yt_title": "Who Invented Fortune Cookies: China or Japan? 🥠 | Country Court",
+   "yt_desc": "1878, kyoto. a drawing shows a japanese baker making fortune cookies. china says they're chinese. court ruled. who actually invented it? 🇨🇳 or 🇯🇵 👇\nai voices\n\n#shorts #countryballs #history #fortunecookie",
+   "ig_cap": "1878, kyoto. a drawing shows a japanese baker making fortune cookies. china says they're chinese 🥠 country court. pick a side 🇨🇳 or 🇯🇵 👇 ai voices\n\n#countryballs #history #fortunecookie",
+   "tt_cap": "china vs japan in country court 🥠 who's right 👇 #countryballs #history #fortunecookie #storytime"
+  },
+  "meatballs": {
+   "yt_title": "Who Invented Swedish Meatballs: Sweden or Turkey? 🧆 | Country Court",
+   "yt_desc": "1714, sweden. king charles xii comes home from the ottoman empire. sweden's own account once said he brought the recipe. court ruled. who actually invented it? 🇸🇪 or 🇹🇷 👇\nai voices\n\n#shorts #countryballs #history #meatballs",
+   "ig_cap": "1714, sweden. king charles xii comes home from the ottoman empire. sweden's own account once said he brought the recipe 🧆 country court. pick a side 🇸🇪 or 🇹🇷 👇 ai voices\n\n#countryballs #history #meatballs",
+   "tt_cap": "sweden vs turkey in country court 🧆 who's right 👇 #countryballs #history #meatballs #storytime"
+  },
+  "germancake": {
+   "yt_title": "Who Invented German Chocolate Cake: Germany or USA? 🍫 | Country Court",
+   "yt_desc": "1957, dallas. a homemaker's cake recipe hits the newspaper. it's named after a guy called sam german, not germany. court ruled. who actually invented it? 🇩🇪 or 🇺🇸 👇\nai voices\n\n#shorts #countryballs #history #chocolatecake",
+   "ig_cap": "1957, dallas. a homemaker's cake recipe hits the newspaper. it's named after a guy called sam german, not germany 🍫 country court. pick a side 🇩🇪 or 🇺🇸 👇 ai voices\n\n#countryballs #history #chocolatecake",
+   "tt_cap": "germany vs usa in country court 🍫 who's right 👇 #countryballs #history #chocolatecake #storytime"
+  },
+  "hawaiian": {
+   "yt_title": "Who Invented Hawaiian Pizza: Hawaii or Canada? 🍍 | Country Court",
+   "yt_desc": "1962, chatham ontario. a greek guy named sam puts canned pineapple on a pizza in canada. court ruled. who actually invented it? 🌺 or 🇨🇦 👇\nai voices\n\n#shorts #countryballs #history #hawaiianpizza",
+   "ig_cap": "1962, chatham ontario. a greek guy named sam puts canned pineapple on a pizza in canada 🍍 country court. pick a side 🌺 or 🇨🇦 👇 ai voices\n\n#countryballs #history #hawaiianpizza",
+   "tt_cap": "hawaii vs canada in country court 🍍 who's right 👇 #countryballs #history #hawaiianpizza #storytime"
+  },
+  "danish": {
+   "yt_title": "Who Invented the Danish Pastry: Denmark or Austria? 🥐 | Country Court",
+   "yt_desc": "1850, copenhagen. the story goes danish bakers strike and austrian bakers fill in. denmark still calls it vienna bread. court ruled. who actually invented it? 🇩🇰 or 🇦🇹 👇\nai voices\n\n#shorts #countryballs #history #danish",
+   "ig_cap": "1850, copenhagen. the story goes danish bakers strike and austrian bakers fill in. denmark still calls it vienna bread 🥐 country court. pick a side 🇩🇰 or 🇦🇹 👇 ai voices\n\n#countryballs #history #danish",
+   "tt_cap": "denmark vs austria in country court 🥐 who's right 👇 #countryballs #history #danish #storytime"
+  },
+  "panamahat": {
+   "yt_title": "Who Invented the Panama Hat: Panama or Ecuador? 👒 | Country Court",
+   "yt_desc": "1906, panama canal. roosevelt wears a hat woven in ecuador and the whole world calls it a panama hat. court ruled. who actually invented it? 🇵🇦 or 🇪🇨 👇\nai voices\n\n#shorts #countryballs #history #panamahat",
+   "ig_cap": "1906, panama canal. roosevelt wears a hat woven in ecuador and the whole world calls it a panama hat 👒 country court. pick a side 🇵🇦 or 🇪🇨 👇 ai voices\n\n#countryballs #history #panamahat",
+   "tt_cap": "panama vs ecuador in country court 👒 who's right 👇 #countryballs #history #panamahat #storytime"
+  },
+  "basketball": {
+   "yt_title": "Who Invented Basketball: USA or Canada? 🏀 | Country Court",
+   "yt_desc": "1891, springfield massachusetts. a canadian named james naismith nails peach baskets to a balcony. court ruled. who actually invented it? 🇺🇸 or 🇨🇦 👇\nai voices\n\n#shorts #countryballs #history #basketball",
+   "ig_cap": "1891, springfield massachusetts. a canadian named james naismith nails peach baskets to a balcony 🏀 country court. pick a side 🇺🇸 or 🇨🇦 👇 ai voices\n\n#countryballs #history #basketball",
+   "tt_cap": "usa vs canada in country court 🏀 who's right 👇 #countryballs #history #basketball #storytime"
+  },
+  "caesar": {
+   "yt_title": "Who Invented Caesar Salad: Italy or Mexico? 🥗 | Country Court",
+   "yt_desc": "1924, tijuana. an italian chef named caesar cardini runs out of food on the fourth of july and throws a salad together. court ruled. who actually invented it? 🇮🇹 or 🇲🇽 👇\nai voices\n\n#shorts #countryballs #history #caesarsalad",
+   "ig_cap": "1924, tijuana. an italian chef named caesar cardini runs out of food on the fourth of july and throws a salad together 🥗 country court. pick a side 🇮🇹 or 🇲🇽 👇 ai voices\n\n#countryballs #history #caesarsalad",
+   "tt_cap": "italy vs mexico in country court 🥗 who's right 👇 #countryballs #history #caesarsalad #storytime"
+  },
+  "pavlova": {
+   "yt_title": "Who Invented the Pavlova: Australia or New Zealand? 🍰 | Country Court",
+   "yt_desc": "1926, a russian ballerina named anna pavlova tours australia and new zealand. both say they made her dessert first. court ruled. who actually invented it? 🇦🇺 or 🇳🇿 👇\nai voices\n\n#shorts #countryballs #history #pavlova",
+   "ig_cap": "1926, a russian ballerina named anna pavlova tours australia and new zealand. both say they made her dessert first 🍰 country court. pick a side 🇦🇺 or 🇳🇿 👇 ai voices\n\n#countryballs #history #pavlova",
+   "tt_cap": "australia vs new zealand in country court 🍰 who's right 👇 #countryballs #history #pavlova #storytime"
+  },
+  "tikka": {
+   "yt_title": "Who Invented Chicken Tikka Masala: India or Scotland? 🍛 | Country Court",
+   "yt_desc": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry. court ruled. who actually invented it? 🇮🇳 or 🏴󠁧󠁢󠁳󠁣󠁴󠁿 👇\nai voices\n\n#shorts #countryballs #history #tikkamasala",
+   "ig_cap": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry 🍛 country court. pick a side 🇮🇳 or 🏴󠁧󠁢󠁳󠁣󠁴󠁿 👇 ai voices\n\n#countryballs #history #tikkamasala",
+   "tt_cap": "india vs scotland in country court 🍛 who's right 👇 #countryballs #history #tikkamasala #storytime"
+  }
+ },
+ "plan": [
+  {
+   "date": "2026-12-13",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "fortunecookie",
+   "status": "container_18238755706331027"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "meatballs",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "germancake",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "fortunecookie",
+   "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "telephone",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "fries",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "meatballs",
+   "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "hawaiian",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "danish",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "panamahat",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "telephone",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "golf",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "noodles",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "germancake",
+   "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "fries",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "golf",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "noodles",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "airplane",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "airplane",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "lightbulb",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "hawaiian",
+   "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "lightbulb",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "chocolate",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "printing",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "basketball",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "chocolate",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "printing",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "danish",
+   "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "caesar",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "pavlova",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "tikka",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "basketball",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "caesar",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "panamahat",
+   "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "pavlova",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "tikka",
+   "status": "pending"
+  }
+ ]
+}
