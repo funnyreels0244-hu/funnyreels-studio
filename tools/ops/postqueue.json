@@ -128,6 +128,13 @@
   {
    "date": "2026-12-13",
    "time": "16:00",
+   "pf": "tt",
+   "slug": "tt_telephone_fries_golf",
+   "status": "metricool:466428870"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
    "pf": "yt",
    "slug": "telephone",
    "status": "scheduled_studio:1n8F69vP8kk"
@@ -138,6 +145,13 @@
    "pf": "ig",
    "slug": "germancake",
    "status": "pending"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:00",
+   "pf": "tt",
+   "slug": "fortunecookie",
+   "status": "metricool:466429120"
   },
   {
    "date": "2026-12-13",
@@ -363,5 +377,11 @@
    "slug": "tikka",
    "status": "pending"
   }
+ ],
+ "tt_used": [
+  "telephone",
+  "fries",
+  "golf",
+  "fortunecookie"
  ]
 }
