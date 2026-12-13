@@ -1,0 +1,101 @@
+{
+ "title": "WHO INVENTED\nCAESAR SALAD?",
+ "badge": "COUNTRY COURT · CASE 22",
+ "theme": {
+  "seed": 22,
+  "sky": [
+   [
+    245,
+    200,
+    120
+   ],
+   [
+    255,
+    235,
+    190
+   ]
+  ],
+  "hill": [
+   150,
+   120,
+   90
+  ],
+  "ground": [
+   165,
+   125,
+   85
+  ]
+ },
+ "cast": {
+  "it": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Teddy",
+   "name": "ITALY"
+  },
+  "mx": {
+   "voice": "am_eric",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Delia",
+   "name": "MEXICO"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "it",
+   "text": "Caesar salad. Julius Caesar. Rome. Ours.",
+   "mood": "smug",
+   "prop": "plant"
+  },
+  {
+   "who": "mx",
+   "text": "Julius Caesar never ate it. Tijuana. 1924.",
+   "say": "Julius Caesar never ate it. Tijuana. Nineteen twenty four."
+  },
+  {
+   "who": "it",
+   "text": "Then why is it called CAESAR?!",
+   "say": "Then why is it called Caesar?!"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Mexico. Explain the name.",
+   "say": "Order! Mexico. Explain the name."
+  },
+  {
+   "who": "mx",
+   "text": "A chef named Caesar Cardini. Fourth of July. The kitchen ran out of food."
+  },
+  {
+   "who": "it",
+   "text": "Cardini... that's an Italian name.",
+   "say": "Cardini. That's an Italian name."
+  },
+  {
+   "who": "mx",
+   "text": "He was born in Italy. He made it in Mexico."
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. Who ate it first?"
+  },
+  {
+   "who": "un",
+   "text": "Italian chef. Mexican kitchen. American tourists."
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Italy or Mexico?"
+  }
+ ]
+}
