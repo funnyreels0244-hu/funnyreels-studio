@@ -1,0 +1,1650 @@
+{
+ "basketball": [
+  {
+   "i": 0,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Basketball. NBA. Jordan. Obviously American.",
+   "options": [
+    "Basketball. NBA. Jordan. Obviously American."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "basketball, NBA, Jordan, obviously American.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "basketball, NBA, Jordan, obviously American."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "basketball, NBA, Jordan, obviously American."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "basketball, NBA, Jordan, obviously American."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "The guy who invented it was born in Ontario.",
+   "options": [
+    "The guy who invented it was born in Ontario."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "The guy who invented it was born in Ontario.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s4242.wav",
+     "The guy who invented it was born in Ontario."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "the guy who invented it was born in Ontario."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "the guy who invented it was born in Ontario."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "voice": "Russell",
+   "text": "What?!",
+   "options": [
+    "What?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "What?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "What?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "What?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "What?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Canada. Name him.",
+   "options": [
+    "Order! Canada. Name him."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Canada name him",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Canada name him"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. Canada. Name him."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order, Canada, name him."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "James Naismith. Canadian. Eighteen ninety one. Peach baskets.",
+   "options": [
+    "James Naismith. Canadian. Eighteen ninety one. Peach baskets."
+   ],
+   "wer": [
+    0.5,
+    0.36
+   ],
+   "heard": "James Naysmith, Canadian, 1891. Peach Baskets.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.5,
+      0.36
+     ],
+     "line04_o0_s4242.wav",
+     "James Naysmith, Canadian, 1891. Peach Baskets."
+    ],
+    [
+     [
+      0.5,
+      0.36
+     ],
+     "line04_o0_s7.wav",
+     "James Naysmith, Canadian, 1891. Peach Baskets."
+    ],
+    [
+     [
+      0.5,
+      0.36
+     ],
+     "line04_o0_s99.wav",
+     "James Naysmith, Canadian, 1891. Peach Baskets."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Peach baskets? You couldn't afford a hoop?",
+   "options": [
+    "Peach baskets? You couldn't afford a hoop?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Peach Baskets? You couldn't afford a hoop?",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "Peach Baskets? You couldn't afford a hoop?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "Peach baskets? You couldn't afford a hoop?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "Peach Baskets? You couldn't afford a hoop?"
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Where did he invent it?",
+   "options": [
+    "Not so fast. Where did he invent it?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Where did he invent it?",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Not so fast. Where did he invent it?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Not so fast. Where did he invent it?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Not so fast. Where did he invent it?"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "voice": "Russell",
+   "text": "Springfield, Massachusetts.",
+   "options": [
+    "Springfield, Massachusetts."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Springfield, Massachusetts.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Springfield, Massachusetts."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Springfield, Massachusetts."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Springfield, Massachusetts."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "A Canadian invented it. In America. For American students.",
+   "options": [
+    "A Canadian invented it. In America. For American students."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "a Canadian invented it in America for American students.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "a Canadian invented it in America for American students."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "a Canadian invented it in America for American students."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "a Canadian invented it in America for American students."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? U.S.A. or Canada?",
+   "options": [
+    "Your verdict? U.S.A. or Canada?"
+   ],
+   "wer": [
+    0.429,
+    0.0
+   ],
+   "heard": "Your verdict, USA or Canada.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict, USA or Canada."
+    ],
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "your verdict, USA or Canada."
+    ],
+    [
+     [
+      0.429,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, USA or Canada."
+    ]
+   ]
+  }
+ ],
+ "caesar": [
+  {
+   "i": 0,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Caesar salad. Julius Caesar. Rome. Ours.",
+   "options": [
+    "Caesar salad. Julius Caesar. Rome. Ours."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Caesar Salad Julius Caesar Rome ours",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Caesar Salad Julius Caesar Rome ours"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Caesar Salad, Julius Caesar, Rome, ours."
+    ],
+    [
+     [
+      0.167,
+      0.129
+     ],
+     "line00_o0_s7.wav",
+     "Caesar Salad, Julius Caesar, Rome, ours, ours."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "mx",
+   "voice": "Delia",
+   "text": "Julius Caesar never ate it. Tijuana. Nineteen twenty four.",
+   "options": [
+    "Julius Caesar never ate it. Tijuana. Nineteen twenty four."
+   ],
+   "wer": [
+    0.333,
+    0.383
+   ],
+   "heard": "Julius Caesar never ate it. Tijuana, 1924.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.383
+     ],
+     "line01_o0_s4242.wav",
+     "Julius Caesar never ate it. Tijuana, 1924."
+    ],
+    [
+     [
+      0.333,
+      0.383
+     ],
+     "line01_o0_s99.wav",
+     "Julius Caesar never ate it. Tijuana, 1924."
+    ],
+    [
+     [
+      0.556,
+      0.468
+     ],
+     "line01_o0_s7.wav",
+     "Julius Caesar Never Aided, Tijuana, 1924."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Then why is it called Caesar?!",
+   "options": [
+    "Then why is it called Caesar?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then why is it called Caesar?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Then why is it called Caesar?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Then why is it called Caesar?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Then why is it called Caesar?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Mexico. Explain the name.",
+   "options": [
+    "Order! Mexico. Explain the name."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Mexico, explain the name.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. Mexico, explain the name."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order. Mexico. Explain the name."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order. Mexico. Explain the name."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "mx",
+   "voice": "Delia",
+   "text": "A chef named Caesar Cardini. Fourth of July. The kitchen ran out of food.",
+   "options": [
+    "A chef named Caesar Cardini. Fourth of July. The kitchen ran out of food."
+   ],
+   "wer": [
+    0.143,
+    0.088
+   ],
+   "heard": "A chef named Cesar Cardini, 4th of July, the kitchen ran out of food.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.143,
+      0.088
+     ],
+     "line04_o0_s4242.wav",
+     "A chef named Cesar Cardini, 4th of July, the kitchen ran out of food."
+    ],
+    [
+     [
+      0.143,
+      0.088
+     ],
+     "line04_o0_s7.wav",
+     "A chef named Cesar Cardini, 4th of July, the kitchen ran out of food."
+    ],
+    [
+     [
+      0.143,
+      0.088
+     ],
+     "line04_o0_s99.wav",
+     "A chef named Cesar Cardini, 4th of July, the kitchen ran out of food."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Cardini. That's an Italian name.",
+   "options": [
+    "Cardini. That's an Italian name."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Cardini. That's an Italian name.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "Cardini. That's an Italian name."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "Cardini. That's an Italian name."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "Cardini. That's an Italian name."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "mx",
+   "voice": "Delia",
+   "text": "He was born in Italy. He made it in Mexico.",
+   "options": [
+    "He was born in Italy. He made it in Mexico."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "He was born in Italy. He made it in Mexico.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "He was born in Italy. He made it in Mexico."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "He was born in Italy. He made it in Mexico."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "He was born in Italy. He made it in Mexico."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Who ate it first?",
+   "options": [
+    "Not so fast. Who ate it first?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Who ate it first?",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Not so fast. Who ate it first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Not so fast. Who ate it first?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Not so fast. Who ate it first?"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Italian chef. Mexican kitchen. American tourists.",
+   "options": [
+    "Italian chef. Mexican kitchen. American tourists."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Italian chef, Mexican kitchen, American tourists.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Italian chef, Mexican kitchen, American tourists."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Italian chef. Mexican kitchen. American tourists."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Italian chef Mexican kitchen American tourists"
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Italy or Mexico?",
+   "options": [
+    "Your verdict? Italy or Mexico?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Italy or Mexico?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Italy or Mexico?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Italy or Mexico?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, Italy or Mexico."
+    ]
+   ]
+  }
+ ],
+ "pavlova": [
+  {
+   "i": 0,
+   "who": "au",
+   "voice": "Russell",
+   "text": "Pavlova. Aussie Christmas. Everyone knows.",
+   "options": [
+    "Pavlova. Aussie Christmas. Everyone knows."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Pavlova, Aussie Christmas, everyone knows.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Pavlova, Aussie Christmas, everyone knows."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Pavlova, Aussie Christmas, everyone knows."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Pavlova, Aussie Christmas, everyone knows."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "nz",
+   "voice": "Maeve",
+   "text": "The Oxford Dictionary says the first recipe was ours. Nineteen twenty seven.",
+   "options": [
+    "The Oxford Dictionary says the first recipe was ours. Nineteen twenty seven."
+   ],
+   "wer": [
+    0.25,
+    0.302
+   ],
+   "heard": "The Oxford Dictionary says the first recipe was ours, 1927.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.302
+     ],
+     "line01_o0_s4242.wav",
+     "The Oxford Dictionary says the first recipe was ours, 1927."
+    ],
+    [
+     [
+      0.25,
+      0.302
+     ],
+     "line01_o0_s7.wav",
+     "The Oxford Dictionary says the first recipe was ours, 1927."
+    ],
+    [
+     [
+      0.25,
+      0.302
+     ],
+     "line01_o0_s99.wav",
+     "The Oxford Dictionary says the first recipe was ours, 1927."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "au",
+   "voice": "Russell",
+   "text": "A dictionary?!",
+   "options": [
+    "A dictionary?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "A dictionary?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "A dictionary?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "A dictionary?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "A dictionary?"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Australia. Your proof.",
+   "options": [
+    "Order! Australia. Your proof."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Australia your proof",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Australia your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order Australia your proof"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order Australia your proof"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "au",
+   "voice": "Russell",
+   "text": "The story goes, a Perth chef made it for the ballerina herself.",
+   "options": [
+    "The story goes, a Perth chef made it for the ballerina herself."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "The story goes, a Perth chef made it for the ballerina herself.",
+   "take": "line04_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "The story goes, a Perth chef made it for the ballerina herself."
+    ],
+    [
+     [
+      0.083,
+      0.06
+     ],
+     "line04_o0_s4242.wav",
+     "The story goes, a purse chef made it for the ballerina herself."
+    ],
+    [
+     [
+      0.083,
+      0.06
+     ],
+     "line04_o0_s7.wav",
+     "The story goes, a perched chef made it for the ballerina herself."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "nz",
+   "voice": "Maeve",
+   "text": "New Zealand had twenty one pavlova recipes before your first one.",
+   "options": [
+    "New Zealand had twenty one pavlova recipes before your first one."
+   ],
+   "wer": [
+    0.182,
+    0.167
+   ],
+   "heard": "New Zealand had 21 Pavlova recipes before your first one.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.182,
+      0.167
+     ],
+     "line05_o0_s4242.wav",
+     "New Zealand had 21 Pavlova recipes before your first one."
+    ],
+    [
+     [
+      0.182,
+      0.167
+     ],
+     "line05_o0_s7.wav",
+     "New Zealand had 21 Pavlova recipes before your first one."
+    ],
+    [
+     [
+      0.182,
+      0.167
+     ],
+     "line05_o0_s99.wav",
+     "New Zealand had 21 Pavlova recipes before your first one."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. New Zealand, what was in that nineteen twenty seven recipe?",
+   "options": [
+    "Not so fast. New Zealand, what was in that nineteen twenty seven recipe?"
+   ],
+   "wer": [
+    0.231,
+    0.333
+   ],
+   "heard": "Not so fast. New Zealand, what was in that 1927 recipe?",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.231,
+      0.333
+     ],
+     "line06_o0_s4242.wav",
+     "Not so fast. New Zealand, what was in that 1927 recipe?"
+    ],
+    [
+     [
+      0.231,
+      0.333
+     ],
+     "line06_o0_s7.wav",
+     "Not so fast. New Zealand, what was in that 1927 recipe?"
+    ],
+    [
+     [
+      0.231,
+      0.333
+     ],
+     "line06_o0_s99.wav",
+     "Not so fast. New Zealand, what was in that 1927 recipe?"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "nz",
+   "voice": "Maeve",
+   "text": "It was jelly.",
+   "options": [
+    "It was jelly."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "It was jelly.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "It was jelly."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "It was jelly."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "It was jelly."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Named after a Russian. Written down by Kiwis. Nobody invented meringue.",
+   "options": [
+    "Named after a Russian. Written down by Kiwis. Nobody invented meringue."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Named after a Russian, written down by Kiwis, nobody invented Meringue.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Named after a Russian, written down by Kiwis, nobody invented Meringue."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "named after a Russian, written down by Kiwis. Nobody invented Meringue."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Named after a Russian. Written down by Kiwis. Nobody invented Meringue."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Australia or New Zealand?",
+   "options": [
+    "Your verdict? Australia or New Zealand?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Australia or New Zealand?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Australia or New Zealand?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Australia or New Zealand?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict? Australia or New Zealand?"
+    ]
+   ]
+  }
+ ],
+ "tikka": [
+  {
+   "i": 0,
+   "who": "in",
+   "voice": "Spencer",
+   "text": "Chicken tikka masala. Curry. India. Done.",
+   "options": [
+    "Chicken tikka masala. Curry. India. Done."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Chicken Tikka Masala. Curry. India. Done.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Chicken Tikka Masala. Curry. India. Done."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Chicken Tikka Masala. Curry. India. Done."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Chicken Tikka Masala. Curry. India. Done."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "gb-sct",
+   "voice": "Hugh",
+   "text": "Glasgow, Scotland. The story goes, the nineteen seventies. A customer said his chicken was too dry.",
+   "options": [
+    "Glasgow, Scotland. The story goes, the nineteen seventies. A customer said his chicken was too dry."
+   ],
+   "wer": [
+    0.125,
+    0.203
+   ],
+   "heard": "Glasgow, Scotland. The story goes, the 1970s, a customer said his chicken was too dry.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.203
+     ],
+     "line01_o0_s4242.wav",
+     "Glasgow, Scotland. The story goes, the 1970s, a customer said his chicken was too dry."
+    ],
+    [
+     [
+      0.125,
+      0.203
+     ],
+     "line01_o0_s7.wav",
+     "Glasgow, Scotland. The story goes, the 1970s. A customer said his chicken was too dry."
+    ],
+    [
+     [
+      0.125,
+      0.203
+     ],
+     "line01_o0_s99.wav",
+     "Glasgow, Scotland. The story goes, the 1970s. A customer said his chicken was too dry."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "in",
+   "voice": "Spencer",
+   "text": "Scotland?!",
+   "options": [
+    "Scotland?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Scotland?",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Scotland?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Scotland?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Scotland"
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Scotland. Who made the sauce?",
+   "options": [
+    "Order! Scotland. Who made the sauce?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order Scotland who made the sauce",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order Scotland who made the sauce"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order Scotland who made the sauce?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order Scotland who made the sauce?"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "gb-sct",
+   "voice": "Hugh",
+   "text": "A chef named Ali Ahmed Aslam. At the Shish Mahal.",
+   "options": [
+    "A chef named Ali Ahmed Aslam. At the Shish Mahal."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "a chef named Ali Ahmed Aslam at the Shish Mahal.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "a chef named Ali Ahmed Aslam at the Shish Mahal."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "a chef named Ali Ahmed Aslam, at the Shish Mahal."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "A chef named Ali Ahmed Aslam at the Shish Mahal."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "in",
+   "voice": "Spencer",
+   "text": "So an Indian chef!",
+   "options": [
+    "So an Indian chef!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "So an Indian chef.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "So an Indian chef."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "So an Indian chef."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "So an Indian chef."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not so fast. Where was Mr Ali from?",
+   "options": [
+    "Not so fast. Where was Mr Ali from?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not so fast. Where was Mr. Ali from?",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Not so fast. Where was Mr. Ali from?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Not so fast. Where was Mr. Ali from?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Not so fast. Where was Mr. Ali from?"
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "gb-sct",
+   "voice": "Hugh",
+   "text": "Pakistan.",
+   "options": [
+    "Pakistan."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Pakistan.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Pakistan."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Pakistan."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Pakistan"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "A Pakistani chef. A Scottish kitchen. India gets the credit.",
+   "options": [
+    "A Pakistani chef. A Scottish kitchen. India gets the credit."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "a Pakistani chef, a Scottish kitchen. India gets the credit.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "a Pakistani chef, a Scottish kitchen. India gets the credit."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "a Pakistani chef, a Scottish kitchen. India gets the credit."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "a Pakistani chef, a Scottish kitchen. India gets the credit."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? India or Scotland?",
+   "options": [
+    "Your verdict? India or Scotland?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? India or Scotland?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? India or Scotland?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? India or Scotland?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, India or Scotland?"
+    ]
+   ]
+  }
+ ]
+}

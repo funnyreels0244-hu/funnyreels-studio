@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "au",
+  "voice": "Russell",
+  "text": "Pavlova. Aussie Christmas. Everyone knows.",
+  "options": [
+   "Pavlova. Aussie Christmas. Everyone knows."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "nz",
+  "voice": "Maeve",
+  "text": "The Oxford Dictionary says the first recipe was ours. Nineteen twenty seven.",
+  "options": [
+   "The Oxford Dictionary says the first recipe was ours. Nineteen twenty seven."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "au",
+  "voice": "Russell",
+  "text": "A dictionary?!",
+  "options": [
+   "A dictionary?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Australia. Your proof.",
+  "options": [
+   "Order! Australia. Your proof."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "au",
+  "voice": "Russell",
+  "text": "The story goes, a Perth chef made it for the ballerina herself.",
+  "options": [
+   "The story goes, a Perth chef made it for the ballerina herself."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "nz",
+  "voice": "Maeve",
+  "text": "New Zealand had twenty one pavlova recipes before your first one.",
+  "options": [
+   "New Zealand had twenty one pavlova recipes before your first one."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. New Zealand, what was in that nineteen twenty seven recipe?",
+  "options": [
+   "Not so fast. New Zealand, what was in that nineteen twenty seven recipe?"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "nz",
+  "voice": "Maeve",
+  "text": "It was jelly.",
+  "options": [
+   "It was jelly."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Named after a Russian. Written down by Kiwis. Nobody invented meringue.",
+  "options": [
+   "Named after a Russian. Written down by Kiwis. Nobody invented meringue."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Australia or New Zealand?",
+  "options": [
+   "Your verdict? Australia or New Zealand?"
+  ]
+ }
+]

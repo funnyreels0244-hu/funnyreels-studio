@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "it",
+  "voice": "Teddy",
+  "text": "Caesar salad. Julius Caesar. Rome. Ours.",
+  "options": [
+   "Caesar salad. Julius Caesar. Rome. Ours."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "mx",
+  "voice": "Delia",
+  "text": "Julius Caesar never ate it. Tijuana. Nineteen twenty four.",
+  "options": [
+   "Julius Caesar never ate it. Tijuana. Nineteen twenty four."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "it",
+  "voice": "Teddy",
+  "text": "Then why is it called Caesar?!",
+  "options": [
+   "Then why is it called Caesar?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Mexico. Explain the name.",
+  "options": [
+   "Order! Mexico. Explain the name."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "mx",
+  "voice": "Delia",
+  "text": "A chef named Caesar Cardini. Fourth of July. The kitchen ran out of food.",
+  "options": [
+   "A chef named Caesar Cardini. Fourth of July. The kitchen ran out of food."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "it",
+  "voice": "Teddy",
+  "text": "Cardini. That's an Italian name.",
+  "options": [
+   "Cardini. That's an Italian name."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "mx",
+  "voice": "Delia",
+  "text": "He was born in Italy. He made it in Mexico.",
+  "options": [
+   "He was born in Italy. He made it in Mexico."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Who ate it first?",
+  "options": [
+   "Not so fast. Who ate it first?"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Italian chef. Mexican kitchen. American tourists.",
+  "options": [
+   "Italian chef. Mexican kitchen. American tourists."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Italy or Mexico?",
+  "options": [
+   "Your verdict? Italy or Mexico?"
+  ]
+ }
+]

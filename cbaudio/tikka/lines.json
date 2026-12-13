@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "in",
+  "voice": "Spencer",
+  "text": "Chicken tikka masala. Curry. India. Done.",
+  "options": [
+   "Chicken tikka masala. Curry. India. Done."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "gb-sct",
+  "voice": "Hugh",
+  "text": "Glasgow, Scotland. The story goes, the nineteen seventies. A customer said his chicken was too dry.",
+  "options": [
+   "Glasgow, Scotland. The story goes, the nineteen seventies. A customer said his chicken was too dry."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "in",
+  "voice": "Spencer",
+  "text": "Scotland?!",
+  "options": [
+   "Scotland?!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Scotland. Who made the sauce?",
+  "options": [
+   "Order! Scotland. Who made the sauce?"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "gb-sct",
+  "voice": "Hugh",
+  "text": "A chef named Ali Ahmed Aslam. At the Shish Mahal.",
+  "options": [
+   "A chef named Ali Ahmed Aslam. At the Shish Mahal."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "in",
+  "voice": "Spencer",
+  "text": "So an Indian chef!",
+  "options": [
+   "So an Indian chef!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. Where was Mr Ali from?",
+  "options": [
+   "Not so fast. Where was Mr Ali from?"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "gb-sct",
+  "voice": "Hugh",
+  "text": "Pakistan.",
+  "options": [
+   "Pakistan."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "A Pakistani chef. A Scottish kitchen. India gets the credit.",
+  "options": [
+   "A Pakistani chef. A Scottish kitchen. India gets the credit."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? India or Scotland?",
+  "options": [
+   "Your verdict? India or Scotland?"
+  ]
+ }
+]
