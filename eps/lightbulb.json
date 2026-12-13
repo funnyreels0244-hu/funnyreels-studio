@@ -130,6 +130,11 @@
     "us": "happy",
     "gb-eng": "happy"
    }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? USA or England?",
+   "say": "Your verdict? U.S.A. or England?"
   }
  ]
 }
