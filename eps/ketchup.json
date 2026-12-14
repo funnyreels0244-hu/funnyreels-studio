@@ -74,13 +74,8 @@
    }
   },
   {
-   "who": "us",
-   "text": "FISH?! On my FRIES?!",
-   "mood": "shock"
-  },
-  {
    "who": "un",
-   "text": "SILENCE in my court! China. Proof. Now.",
+   "text": "SILENCE! China. Proof. Now.",
    "mood": "angry",
    "react": {
     "us": "neutral",
@@ -102,9 +97,9 @@
   },
   {
    "who": "us",
-   "text": "Okay but the RED one? 1812. Philadelphia. Tomato ketchup.",
+   "text": "1812! Philadelphia! Tomato ketchup!",
    "mood": "angry",
-   "say": "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup.",
+   "say": "Eighteen twelve! Philadelphia! Tomato ketchup!",
    "react": {
     "cn": "shock"
    }
