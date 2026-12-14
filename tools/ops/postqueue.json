@@ -470,12 +470,48 @@
    "pf": "yt",
    "slug": "frenchthings",
    "status": "pending"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-14",
+   "time": "10:00",
+   "slug": "tt_noodles_airplane_lightbulb",
+   "status": "metricool:467342564"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "slug": "chocolate",
+   "status": "metricool:467331705"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-14",
+   "time": "16:00",
+   "slug": "tt_printing_meatballs_germancake",
+   "status": "metricool:467342443"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "slug": "hawaiian",
+   "status": "metricool:467331920"
   }
  ],
  "tt_used": [
   "telephone",
   "fries",
   "golf",
-  "fortunecookie"
+  "fortunecookie",
+  "noodles",
+  "airplane",
+  "lightbulb",
+  "chocolate",
+  "printing",
+  "meatballs",
+  "germancake",
+  "hawaiian"
  ]
 }
