@@ -1,0 +1,136 @@
+{
+ "title": "WHY IS TURKEY\nCALLED TURKEY?",
+ "badge": "COUNTRY COURT · CASE 26",
+ "theme": {
+  "seed": 26,
+  "sky": [
+   [
+    200,
+    140,
+    90
+   ],
+   [
+    250,
+    225,
+    180
+   ]
+  ],
+  "hill": [
+   150,
+   150,
+   80
+  ],
+  "ground": [
+   180,
+   140,
+   90
+  ]
+ },
+ "cast": {
+  "mx": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Delia",
+   "name": "MEXICO"
+  },
+  "tr": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "TURKEY"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "mx",
+   "text": "Thanksgiving bird? OUR bird. Raised in Mexico first.",
+   "mood": "smug"
+  },
+  {
+   "who": "tr",
+   "text": "Bro. It's literally called turkey. Read the label.",
+   "mood": "smug",
+   "react": {
+    "mx": "angry"
+   }
+  },
+  {
+   "who": "mx",
+   "text": "WHAT?! You never even had one!",
+   "mood": "angry",
+   "react": {
+    "tr": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Bro. Sit DOWN. Turkey, explain the name.",
+   "mood": "angry",
+   "react": {
+    "mx": "neutral",
+    "tr": "neutral"
+   }
+  },
+  {
+   "who": "tr",
+   "text": "Okay so... the English bought a different bird from our merchants.",
+   "mood": "sad",
+   "scene": "ottoman",
+   "place": "CONSTANTINOPLE · 1500s"
+  },
+  {
+   "who": "mx",
+   "text": "The guinea fowl! From AFRICA!",
+   "mood": "happy",
+   "react": {
+    "tr": "sad"
+   }
+  },
+  {
+   "who": "tr",
+   "text": "Then your bird showed up, and they mixed them up. Not my fault.",
+   "mood": "sad",
+   "react": {
+    "mx": "smug"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
+   "mood": "smug",
+   "say_options": [
+    "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
+    "Plot twist. In Turkey, the bird is called hin-dee. Meaning Indian."
+   ],
+   "check": "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
+   "react": {
+    "mx": "shock",
+    "tr": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Mexico raised it. Turkey got the name. India got the blame.",
+   "mood": "happy",
+   "react": {
+    "mx": "happy",
+    "tr": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Turkey or Mexico?",
+   "mood": "happy"
+  }
+ ]
+}
