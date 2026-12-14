@@ -1,0 +1,137 @@
+{
+ "title": "APPEAL: WHO\nMADE PASTA?",
+ "badge": "COUNTRY COURT · CASE 27",
+ "theme": {
+  "seed": 27,
+  "sky": [
+   [
+    120,
+    170,
+    230
+   ],
+   [
+    220,
+    235,
+    250
+   ]
+  ],
+  "hill": [
+   100,
+   160,
+   90
+  ],
+  "ground": [
+   190,
+   170,
+   120
+  ]
+ },
+ "cast": {
+  "it": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Teddy",
+   "name": "ITALY"
+  },
+  "cn": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Alfie",
+   "name": "CHINA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "it",
+   "text": "I'm appealing case eight. New evidence. Dried pasta.",
+   "mood": "angry",
+   "prop": "pasta"
+  },
+  {
+   "who": "cn",
+   "text": "Bro, you lost. Our noodles are 4,000 years old.",
+   "mood": "smug",
+   "prop": "noodles",
+   "say": "Bro, you lost. Our noodles are four thousand years old.",
+   "react": {
+    "it": "angry"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Overruled... hmm. Wait. Let him cook.",
+   "mood": "neutral"
+  },
+  {
+   "who": "it",
+   "text": "1154. Sicily. Whole factories. Shiploads of pasta. Exported everywhere.",
+   "mood": "happy",
+   "say": "Eleven fifty four. Sicily. Whole factories. Shiploads of pasta. Exported everywhere.",
+   "react": {
+    "cn": "shock"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Okay... and who wrote that down?",
+   "mood": "smug"
+  },
+  {
+   "who": "it",
+   "text": "Uh... a geographer. Al-Idrisi.",
+   "mood": "sad",
+   "say_options": [
+    "Uh... a geographer. Al-Idrisi.",
+    "Uh... a geographer. Al Ee-dree-see."
+   ],
+   "check": "Uh... a geographer. Al Idrisi."
+  },
+  {
+   "who": "cn",
+   "text": "An ARAB geographer? Interesting.",
+   "mood": "smug",
+   "react": {
+    "it": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Not so fast. They called it itriyya. An Arabic word.",
+   "mood": "smug",
+   "say_options": [
+    "Not so fast. They called it itriyya. An Arabic word.",
+    "Not so fast. They called it it-ree-ya. An Arabic word."
+   ],
+   "check": "Not so fast. They called it itriyya. An Arabic word.",
+   "react": {
+    "it": "shock",
+    "cn": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "China: first noodles. Arab Sicily: first pasta factory. Appeal... half granted.",
+   "mood": "happy",
+   "say": "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted.",
+   "react": {
+    "it": "happy",
+    "cn": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Italy or China?",
+   "mood": "happy"
+  }
+ ]
+}
