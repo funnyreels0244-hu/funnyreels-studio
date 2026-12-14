@@ -53,7 +53,7 @@
  "lines": [
   {
    "who": "un",
-   "text": "Speed trial! Three French things. Any of them French? GO.",
+   "text": "Speed trial! Three French things. GO.",
    "mood": "happy"
   },
   {
@@ -72,13 +72,8 @@
    }
   },
   {
-   "who": "fr",
-   "text": "WHAT?! Fine. French dressing.",
-   "mood": "angry"
-  },
-  {
    "who": "de",
-   "text": "The orange stuff? Bro. That's American.",
+   "text": "French dressing? The orange stuff? Bro. American.",
    "mood": "smug",
    "react": {
     "fr": "angry"
