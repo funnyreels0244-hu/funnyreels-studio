@@ -1,0 +1,130 @@
+{
+ "title": "IS ANYTHING\nFRENCH FRENCH?",
+ "badge": "COUNTRY COURT · CASE 28",
+ "theme": {
+  "seed": 28,
+  "sky": [
+   [
+    150,
+    130,
+    220
+   ],
+   [
+    225,
+    215,
+    250
+   ]
+  ],
+  "hill": [
+   110,
+   165,
+   110
+  ],
+  "ground": [
+   185,
+   165,
+   125
+  ]
+ },
+ "cast": {
+  "fr": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Hugh",
+   "name": "FRANCE"
+  },
+  "de": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Spencer",
+   "name": "GERMANY"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "un",
+   "text": "Speed trial! Three French things. Any of them French? GO.",
+   "mood": "happy"
+  },
+  {
+   "who": "fr",
+   "text": "French toast. Obviously ours. Next.",
+   "mood": "smug",
+   "prop": "paper"
+  },
+  {
+   "who": "un",
+   "text": "Roman cookbook. Apicius. Over 1,500 years old. NEXT.",
+   "mood": "smug",
+   "say": "Roman cookbook. Apicius. Over fifteen hundred years old. Next.",
+   "react": {
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "WHAT?! Fine. French dressing.",
+   "mood": "angry"
+  },
+  {
+   "who": "de",
+   "text": "The orange stuff? Bro. That's American.",
+   "mood": "smug",
+   "react": {
+    "fr": "angry"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "Okay but the French horn. It's in the NAME!",
+   "mood": "angry"
+  },
+  {
+   "who": "de",
+   "text": "Valves? A German. 1814. You're welcome.",
+   "mood": "smug",
+   "say": "Valves? A German. Eighteen fourteen. You're welcome.",
+   "react": {
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "And in France, French toast is called lost bread. Pain perdu.",
+   "mood": "smug",
+   "say_options": [
+    "And in France, French toast is called lost bread. Pain perdu.",
+    "And in France, French toast is called lost bread. Pan pair-doo."
+   ],
+   "check": "And in France, French toast is called lost bread. Pain perdu.",
+   "react": {
+    "fr": "sad",
+    "de": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "France: zero for three. Germany: why are you even here?",
+   "mood": "happy",
+   "react": {
+    "de": "shock",
+    "fr": "sad"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? France or Germany?",
+   "mood": "happy"
+  }
+ ]
+}
