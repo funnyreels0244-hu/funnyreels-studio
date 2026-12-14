@@ -975,7 +975,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
         mix[s:s + len(a)] += a
         vo[s:s + len(a)] = 1
     for st, name, g in fx:
-        a = sfx(name, seed=int(st * 100))
+        a = sfx(name, seed=abs(int(st * 100)))
         s = max(0, int(st * SR)); e = min(n, s + len(a))
         mix[s:e] += a[: e - s] * g * 0.7
     kern = np.ones(int(0.15 * SR)) / int(0.15 * SR)
