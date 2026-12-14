@@ -65,14 +65,6 @@
    }
   },
   {
-   "who": "mx",
-   "text": "WHAT?! You never even had one!",
-   "mood": "angry",
-   "react": {
-    "tr": "shock"
-   }
-  },
-  {
    "who": "un",
    "text": "Bro. Sit DOWN. Turkey, explain the name.",
    "mood": "angry",
@@ -98,7 +90,7 @@
   },
   {
    "who": "tr",
-   "text": "Then your bird showed up, and they mixed them up. Not my fault.",
+   "text": "Then your bird showed up. They mixed them up.",
    "mood": "sad",
    "react": {
     "mx": "smug"
