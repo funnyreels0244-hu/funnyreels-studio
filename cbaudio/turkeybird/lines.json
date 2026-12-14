@@ -19,15 +19,6 @@
  },
  {
   "i": 2,
-  "who": "mx",
-  "voice": "Delia",
-  "text": "WHAT?! You never even had one!",
-  "options": [
-   "WHAT?! You never even had one!"
-  ]
- },
- {
-  "i": 3,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Bro. Sit DOWN. Turkey, explain the name.",
@@ -36,7 +27,7 @@
   ]
  },
  {
-  "i": 4,
+  "i": 3,
   "who": "tr",
   "voice": "Pippa",
   "text": "Okay so... the English bought a different bird from our merchants.",
@@ -45,7 +36,7 @@
   ]
  },
  {
-  "i": 5,
+  "i": 4,
   "who": "mx",
   "voice": "Delia",
   "text": "The guinea fowl! From AFRICA!",
@@ -54,16 +45,16 @@
   ]
  },
  {
-  "i": 6,
+  "i": 5,
   "who": "tr",
   "voice": "Pippa",
-  "text": "Then your bird showed up, and they mixed them up. Not my fault.",
+  "text": "Then your bird showed up. They mixed them up.",
   "options": [
-   "Then your bird showed up, and they mixed them up. Not my fault."
+   "Then your bird showed up. They mixed them up."
   ]
  },
  {
-  "i": 7,
+  "i": 6,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
@@ -73,7 +64,7 @@
   ]
  },
  {
-  "i": 8,
+  "i": 7,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Mexico raised it. Turkey got the name. India got the blame.",
@@ -82,7 +73,7 @@
   ]
  },
  {
-  "i": 9,
+  "i": 8,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Your verdict? Turkey or Mexico?",

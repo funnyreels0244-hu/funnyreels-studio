@@ -21,9 +21,9 @@
   "i": 2,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "Overruled... hmm. Wait. Let him cook.",
+  "text": "Wait. Let him cook.",
   "options": [
-   "Overruled... hmm. Wait. Let him cook."
+   "Wait. Let him cook."
   ]
  },
  {
@@ -37,25 +37,16 @@
  },
  {
   "i": 4,
-  "who": "cn",
-  "voice": "Alfie",
-  "text": "Okay... and who wrote that down?",
+  "who": "it",
+  "voice": "Teddy",
+  "text": "Written down by a geographer. Al Idrisi.",
   "options": [
-   "Okay... and who wrote that down?"
+   "Written down by a geographer. Al-Idrisi.",
+   "Written down by a geographer. Al Ee-dree-see."
   ]
  },
  {
   "i": 5,
-  "who": "it",
-  "voice": "Teddy",
-  "text": "Uh... a geographer. Al Idrisi.",
-  "options": [
-   "Uh... a geographer. Al-Idrisi.",
-   "Uh... a geographer. Al Ee-dree-see."
-  ]
- },
- {
-  "i": 6,
   "who": "cn",
   "voice": "Alfie",
   "text": "An ARAB geographer? Interesting.",
@@ -64,7 +55,7 @@
   ]
  },
  {
-  "i": 7,
+  "i": 6,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Not so fast. They called it itriyya. An Arabic word.",
@@ -74,16 +65,16 @@
   ]
  },
  {
-  "i": 8,
+  "i": 7,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted.",
+  "text": "China, first noodles. Arab Sicily, first pasta factory. Half granted.",
   "options": [
-   "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted."
+   "China, first noodles. Arab Sicily, first pasta factory. Half granted."
   ]
  },
  {
-  "i": 9,
+  "i": 8,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Your verdict? Italy or China?",

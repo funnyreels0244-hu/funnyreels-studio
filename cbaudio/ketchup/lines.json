@@ -28,24 +28,15 @@
  },
  {
   "i": 3,
-  "who": "us",
-  "voice": "Easton",
-  "text": "FISH?! On my FRIES?!",
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "SILENCE! China. Proof. Now.",
   "options": [
-   "FISH?! On my FRIES?!"
+   "SILENCE! China. Proof. Now."
   ]
  },
  {
   "i": 4,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "SILENCE in my court! China. Proof. Now.",
-  "options": [
-   "SILENCE in my court! China. Proof. Now."
-  ]
- },
- {
-  "i": 5,
   "who": "cn",
   "voice": "Alfie",
   "text": "Hokkien word. Ketchup. Fermented fish sauce.",
@@ -55,16 +46,16 @@
   ]
  },
  {
-  "i": 6,
+  "i": 5,
   "who": "us",
   "voice": "Easton",
-  "text": "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup.",
+  "text": "Eighteen twelve! Philadelphia! Tomato ketchup!",
   "options": [
-   "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup."
+   "Eighteen twelve! Philadelphia! Tomato ketchup!"
   ]
  },
  {
-  "i": 7,
+  "i": 6,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Hold on. Before tomatoes, Britain made it out of mushrooms.",
@@ -73,7 +64,7 @@
   ]
  },
  {
-  "i": 8,
+  "i": 7,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "China named it. Britain borrowed it. America made it red.",
@@ -82,7 +73,7 @@
   ]
  },
  {
-  "i": 9,
+  "i": 8,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Your verdict? China or USA?",

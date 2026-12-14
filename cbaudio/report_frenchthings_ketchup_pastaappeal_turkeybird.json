@@ -4,40 +4,40 @@
    "i": 0,
    "who": "un",
    "voice": "Sir Bramwell",
-   "text": "Speed trial! Three French things. Any of them French? GO.",
+   "text": "Speed trial! Three French things. GO.",
    "options": [
-    "Speed trial! Three French things. Any of them French? GO."
+    "Speed trial! Three French things. GO."
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "speed trial, three French things. Any of them French? Go!",
-   "take": "line00_o0_s7.wav",
+   "heard": "Speed trial, three French things, go.",
+   "take": "line00_o0_s99.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line00_o0_s7.wav",
-     "speed trial, three French things. Any of them French? Go!"
-    ],
-    [
-     [
-      0.1,
-      0.023
-     ],
      "line00_o0_s99.wav",
-     "speed trial, three French things. Any of them French? Geo."
+     "Speed trial, three French things, go."
     ],
     [
      [
-      0.1,
-      0.045
+      0.167,
+      0.069
      ],
      "line00_o0_s4242.wav",
-     "Speed Trial. Three French things. Any of them French? Joe."
+     "Speed Trial. Three French things. Joe."
+    ],
+    [
+     [
+      0.167,
+      0.069
+     ],
+     "line00_o0_s7.wav",
+     "Speed Trial. Three French things. Joe."
     ]
    ]
   },
@@ -111,7 +111,7 @@
       0.32
      ],
      "line02_o0_s7.wav",
-     "Roman Cookbook. Apecious. Over 1500 years old. Next."
+     "Roman cookbook. Apecious. Over 1500 years old. Next."
     ],
     [
      [
@@ -125,17 +125,17 @@
   },
   {
    "i": 3,
-   "who": "fr",
-   "voice": "Hugh",
-   "text": "WHAT?! Fine. French dressing.",
+   "who": "de",
+   "voice": "Spencer",
+   "text": "French dressing? The orange stuff? Bro. American.",
    "options": [
-    "WHAT?! Fine. French dressing."
+    "French dressing? The orange stuff? Bro. American."
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "What? Fine. French dressing.",
+   "heard": "French dressing? The orange stuff. Bro. American.",
    "take": "line03_o0_s4242.wav",
    "all": [
     [
@@ -144,7 +144,7 @@
       0.0
      ],
      "line03_o0_s4242.wav",
-     "What? Fine. French dressing."
+     "French dressing? The orange stuff. Bro. American."
     ],
     [
      [
@@ -152,7 +152,7 @@
       0.0
      ],
      "line03_o0_s7.wav",
-     "What. Fine. French dressing."
+     "French dressing? The orange stuff. Bro. American."
     ],
     [
      [
@@ -160,53 +160,12 @@
       0.0
      ],
      "line03_o0_s99.wav",
-     "What. Fine. French dressing."
+     "French dressing? The orange stuff. Bro. American."
     ]
    ]
   },
   {
    "i": 4,
-   "who": "de",
-   "voice": "Spencer",
-   "text": "The orange stuff? Bro. That's American.",
-   "options": [
-    "The orange stuff? Bro. That's American."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "the orange stuff. Bro, that's American.",
-   "take": "line04_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s4242.wav",
-     "the orange stuff. Bro, that's American."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s7.wav",
-     "the orange stuff. Bro. That's American."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s99.wav",
-     "the orange stuff. Bro. That's American."
-    ]
-   ]
-  },
-  {
-   "i": 5,
    "who": "fr",
    "voice": "Hugh",
    "text": "Okay but the French horn. It's in the NAME!",
@@ -218,14 +177,14 @@
     0.0
    ],
    "heard": "Okay, but the French horn. It's in the name.",
-   "take": "line05_o0_s4242.wav",
+   "take": "line04_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line05_o0_s4242.wav",
+     "line04_o0_s4242.wav",
      "Okay, but the French horn. It's in the name."
     ],
     [
@@ -233,7 +192,7 @@
       0.0,
       0.0
      ],
-     "line05_o0_s7.wav",
+     "line04_o0_s7.wav",
      "Okay, but the French horn. It's in the name."
     ],
     [
@@ -241,13 +200,13 @@
       0.0,
       0.0
      ],
-     "line05_o0_s99.wav",
+     "line04_o0_s99.wav",
      "Okay, but the French horn. It's in the name."
     ]
    ]
   },
   {
-   "i": 6,
+   "i": 5,
    "who": "de",
    "voice": "Spencer",
    "text": "Valves? A German. Eighteen fourteen. You're welcome.",
@@ -258,23 +217,15 @@
     0.375,
     0.415
    ],
-   "heard": "Valvies. A German. 1814. You're welcome.",
-   "take": "line06_o0_s4242.wav",
+   "heard": "Valvers. A German. 1814. You're welcome.",
+   "take": "line05_o0_s7.wav",
    "all": [
     [
      [
       0.375,
       0.415
      ],
-     "line06_o0_s4242.wav",
-     "Valvies. A German. 1814. You're welcome."
-    ],
-    [
-     [
-      0.375,
-      0.415
-     ],
-     "line06_o0_s7.wav",
+     "line05_o0_s7.wav",
      "Valvers. A German. 1814. You're welcome."
     ],
     [
@@ -282,13 +233,21 @@
       0.375,
       0.415
      ],
-     "line06_o0_s99.wav",
-     "Valvers A German 1814 You're welcome"
+     "line05_o0_s99.wav",
+     "Valvers. A German. 1814. You're welcome."
+    ],
+    [
+     [
+      0.375,
+      0.439
+     ],
+     "line05_o0_s4242.wav",
+     "Valviz. A German. 1814. You're welcome."
     ]
    ]
   },
   {
-   "i": 7,
+   "i": 6,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "And in France, French toast is called lost bread. Pain perdu.",
@@ -300,47 +259,47 @@
     0.182,
     0.0
    ],
-   "heard": "And in France, French toast is called lost bread. Pain-per-du.",
-   "take": "line07_o0_s4242.wav",
+   "heard": "And in France, French toast is called lost bread, pain-per-du.",
+   "take": "line06_o0_s7.wav",
    "all": [
     [
      [
       0.182,
       0.0
      ],
-     "line07_o0_s4242.wav",
-     "And in France, French toast is called lost bread. Pain-per-du."
-    ],
-    [
-     [
-      0.182,
-      0.0
-     ],
-     "line07_o0_s7.wav",
+     "line06_o0_s7.wav",
      "And in France, French toast is called lost bread, pain-per-du."
     ],
     [
      [
       0.182,
-      0.083
+      0.021
      ],
-     "line07_o0_s99.wav",
-     "And in France, French toast is called lost bread. Pain-pour-doux."
+     "line06_o0_s4242.wav",
+     "And in France, French toast is called lost bread. Pain per do."
+    ],
+    [
+     [
+      0.182,
+      0.042
+     ],
+     "line06_o0_s99.wav",
+     "And in France, French toast is called lost bread. Pain-per-doux."
     ],
     [
      [
       0.273,
       0.104
      ],
-     "line07_o1_s4242.wav",
-     "And in France, French toast is called lost bread, pan-pair-deux."
+     "line06_o1_s4242.wav",
+     "And in France, French toast is called lost bread. Pan-pair-deux."
     ],
     [
      [
       0.273,
       0.104
      ],
-     "line07_o1_s7.wav",
+     "line06_o1_s7.wav",
      "And in France, French toast is called lost bread, pan-pair-deux."
     ],
     [
@@ -348,13 +307,13 @@
       0.273,
       0.146
      ],
-     "line07_o1_s99.wav",
+     "line06_o1_s99.wav",
      "And in France, French toast is called lost bread, hand-pair-deux."
     ]
    ]
   },
   {
-   "i": 8,
+   "i": 7,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "France: zero for three. Germany: why are you even here?",
@@ -365,37 +324,37 @@
     0.0,
     0.0
    ],
-   "heard": "France, zero for three. Germany, why are you even here?",
-   "take": "line08_o0_s4242.wav",
+   "heard": "France. Zero for three. Germany. Why are you even here?",
+   "take": "line07_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s4242.wav",
-     "France, zero for three. Germany, why are you even here?"
+     "line07_o0_s4242.wav",
+     "France. Zero for three. Germany. Why are you even here?"
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s7.wav",
-     "France, zero for three. Germany, why are you even here?"
+     "line07_o0_s7.wav",
+     "France. Zero for three. Germany. Why are you even here?"
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s99.wav",
+     "line07_o0_s99.wav",
      "France zero for three Germany. Why are you even here?"
     ]
    ]
   },
   {
-   "i": 9,
+   "i": 8,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? France or Germany?",
@@ -407,14 +366,14 @@
     0.0
    ],
    "heard": "Your verdict? France or Germany?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? France or Germany?"
     ],
     [
@@ -422,7 +381,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? France or Germany?"
     ],
     [
@@ -430,7 +389,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "Your verdict? France or Germany?"
     ]
    ]
@@ -465,15 +424,15 @@
       0.0,
       0.0
      ],
-     "line00_o0_s99.wav",
-     "ketchup. Our word. Our sauce. Pay up America."
+     "line00_o0_s7.wav",
+     "ketchup, our word, our sauce. Pay up America."
     ],
     [
      [
       0.375,
       0.118
      ],
-     "line00_o0_s7.wav",
+     "line00_o0_s99.wav",
      "catch up. Our word. Our source. Pay up America."
     ]
    ]
@@ -562,17 +521,17 @@
   },
   {
    "i": 3,
-   "who": "us",
-   "voice": "Easton",
-   "text": "FISH?! On my FRIES?!",
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "SILENCE! China. Proof. Now.",
    "options": [
-    "FISH?! On my FRIES?!"
+    "SILENCE! China. Proof. Now."
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "Fish on my fries?",
+   "heard": "Silence. China. Proof. Now.",
    "take": "line03_o0_s4242.wav",
    "all": [
     [
@@ -581,7 +540,7 @@
       0.0
      ],
      "line03_o0_s4242.wav",
-     "Fish on my fries?"
+     "Silence. China. Proof. Now."
     ],
     [
      [
@@ -589,61 +548,20 @@
       0.0
      ],
      "line03_o0_s7.wav",
-     "Fish on my fries."
+     "Silence. China. Proof. Now."
     ],
     [
      [
-      0.25,
-      0.077
+      0.0,
+      0.0
      ],
      "line03_o0_s99.wav",
-     "Fish on my Fies."
+     "Silence. China. Proof. Now."
     ]
    ]
   },
   {
    "i": 4,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "SILENCE in my court! China. Proof. Now.",
-   "options": [
-    "SILENCE in my court! China. Proof. Now."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Silence in my Court. China. Proof. Now.",
-   "take": "line04_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s4242.wav",
-     "Silence in my Court. China. Proof. Now."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s7.wav",
-     "Silence in my court, China. Proof now."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s99.wav",
-     "Silence in my court. China. Proof. Now."
-    ]
-   ]
-  },
-  {
-   "i": 5,
    "who": "cn",
    "voice": "Alfie",
    "text": "Hokkien word. Ketchup. Fermented fish sauce.",
@@ -655,23 +573,23 @@
     0.333,
     0.083
    ],
-   "heard": "Hokkien word, k-chap, fermented fish sauce.",
-   "take": "line05_o0_s99.wav",
+   "heard": "Hokkien word, K-Chap, fermented fish sauce.",
+   "take": "line04_o0_s99.wav",
    "all": [
     [
      [
       0.333,
       0.083
      ],
-     "line05_o0_s99.wav",
-     "Hokkien word, k-chap, fermented fish sauce."
+     "line04_o0_s99.wav",
+     "Hokkien word, K-Chap, fermented fish sauce."
     ],
     [
      [
       0.667,
       0.222
      ],
-     "line05_o0_s4242.wav",
+     "line04_o0_s4242.wav",
      "Hockey and Word, K-Chap, Fermented Fish Sauce."
     ],
     [
@@ -679,7 +597,7 @@
       0.667,
       0.222
      ],
-     "line05_o0_s7.wav",
+     "line04_o0_s7.wav",
      "Hockey and Word, K-Chap, Fermented Fish Sauce."
     ],
     [
@@ -687,15 +605,15 @@
       0.667,
       0.222
      ],
-     "line05_o1_s4242.wav",
-     "Hockey and Word, K-Chop, fermented fish sauce."
+     "line04_o1_s4242.wav",
+     "Hockey and Word, K-Chop, Fermented Fish Sauce."
     ],
     [
      [
       0.667,
       0.222
      ],
-     "line05_o1_s7.wav",
+     "line04_o1_s7.wav",
      "hockey and word, K-Chop, fermented fish sauce."
     ],
     [
@@ -703,54 +621,54 @@
       0.667,
       0.222
      ],
-     "line05_o1_s99.wav",
+     "line04_o1_s99.wav",
      "Hockey and Word, K-Chop, Fermented Fish Sauce."
     ]
    ]
   },
   {
-   "i": 6,
+   "i": 5,
    "who": "us",
    "voice": "Easton",
-   "text": "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup.",
+   "text": "Eighteen twelve! Philadelphia! Tomato ketchup!",
    "options": [
-    "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup."
+    "Eighteen twelve! Philadelphia! Tomato ketchup!"
    ],
    "wer": [
     0.4,
-    0.291
+    0.359
    ],
-   "heard": "Okay, but the red one 1812 Philadelphia tomato catch up",
-   "take": "line06_o0_s4242.wav",
+   "heard": "1812 Philadelphia tomato ketchup",
+   "take": "line05_o0_s4242.wav",
    "all": [
     [
      [
       0.4,
-      0.291
+      0.359
      ],
-     "line06_o0_s4242.wav",
-     "Okay, but the red one 1812 Philadelphia tomato catch up"
+     "line05_o0_s4242.wav",
+     "1812 Philadelphia tomato ketchup"
     ],
     [
      [
       0.4,
-      0.291
+      0.359
      ],
-     "line06_o0_s7.wav",
-     "Okay, but the red one 1812 Philadelphia tomato catch up"
+     "line05_o0_s7.wav",
+     "1812 Philadelphia tomato ketchup"
     ],
     [
      [
       0.4,
-      0.291
+      0.359
      ],
-     "line06_o0_s99.wav",
-     "Okay, but the red one 1812 Philadelphia tomato catch up"
+     "line05_o0_s99.wav",
+     "1812 Philadelphia tomato ketchup"
     ]
    ]
   },
   {
-   "i": 7,
+   "i": 6,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Hold on. Before tomatoes, Britain made it out of mushrooms.",
@@ -762,14 +680,14 @@
     0.0
    ],
    "heard": "Hold on. Before tomatoes, Britain made it out of mushrooms.",
-   "take": "line07_o0_s4242.wav",
+   "take": "line06_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line07_o0_s4242.wav",
+     "line06_o0_s4242.wav",
      "Hold on. Before tomatoes, Britain made it out of mushrooms."
     ],
     [
@@ -777,21 +695,21 @@
       0.0,
       0.0
      ],
-     "line07_o0_s7.wav",
-     "Hold on. Before tomatoes, Britain made it out of mushrooms."
+     "line06_o0_s7.wav",
+     "Hold on. Before Tomatoes, Britain made it out of mushrooms."
     ],
     [
      [
       0.0,
       0.0
      ],
-     "line07_o0_s99.wav",
+     "line06_o0_s99.wav",
      "Hold on. Before tomatoes, Britain made it out of mushrooms."
     ]
    ]
   },
   {
-   "i": 8,
+   "i": 7,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "China named it. Britain borrowed it. America made it red.",
@@ -803,14 +721,14 @@
     0.0
    ],
    "heard": "China named it. Britain borrowed it. America made it red.",
-   "take": "line08_o0_s4242.wav",
+   "take": "line07_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s4242.wav",
+     "line07_o0_s4242.wav",
      "China named it. Britain borrowed it. America made it red."
     ],
     [
@@ -818,7 +736,7 @@
       0.0,
       0.0
      ],
-     "line08_o0_s7.wav",
+     "line07_o0_s7.wav",
      "China named it. Britain borrowed it. America made it red."
     ],
     [
@@ -826,13 +744,13 @@
       0.0,
       0.0
      ],
-     "line08_o0_s99.wav",
+     "line07_o0_s99.wav",
      "China named it. Britain borrowed it. America made it red."
     ]
    ]
   },
   {
-   "i": 9,
+   "i": 8,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? China or USA?",
@@ -844,14 +762,14 @@
     0.0
    ],
    "heard": "Your verdict? China or USA?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? China or USA?"
     ],
     [
@@ -859,7 +777,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? China or USA?"
     ],
     [
@@ -867,7 +785,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "Your verdict? China or USA?"
     ]
    ]
@@ -883,12 +801,20 @@
     "I'm appealing case eight. New evidence. Dried pasta."
    ],
    "wer": [
-    0.222,
-    0.171
+    0.111,
+    0.122
    ],
-   "heard": "I'm Appealing Case 8, New Evidence, Dried Pastor",
-   "take": "line00_o0_s4242.wav",
+   "heard": "I'm appealing case 8, new evidence, dried pasta.",
+   "take": "line00_o0_s99.wav",
    "all": [
+    [
+     [
+      0.111,
+      0.122
+     ],
+     "line00_o0_s99.wav",
+     "I'm appealing case 8, new evidence, dried pasta."
+    ],
     [
      [
       0.222,
@@ -904,14 +830,6 @@
      ],
      "line00_o0_s7.wav",
      "I'm Appealing Case 8, New Evidence, Dried Pastor."
-    ],
-    [
-     [
-      0.222,
-      0.171
-     ],
-     "line00_o0_s99.wav",
-     "I'm appealing Case 8, New Evidence, Dried Pastor."
     ]
    ]
   },
@@ -960,24 +878,32 @@
    "i": 2,
    "who": "un",
    "voice": "Sir Bramwell",
-   "text": "Overruled... hmm. Wait. Let him cook.",
+   "text": "Wait. Let him cook.",
    "options": [
-    "Overruled... hmm. Wait. Let him cook."
+    "Wait. Let him cook."
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "Overruled. Hmm. Wait. Let him cook.",
-   "take": "line02_o0_s7.wav",
+   "heard": "Wait. Let him cook.",
+   "take": "line02_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
+     "line02_o0_s4242.wav",
+     "Wait. Let him cook."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
      "line02_o0_s7.wav",
-     "Overruled. Hmm. Wait. Let him cook."
+     "Wait. Let him cook."
     ],
     [
      [
@@ -985,15 +911,7 @@
       0.0
      ],
      "line02_o0_s99.wav",
-     "Overruled hmm wait, let him cook"
-    ],
-    [
-     [
-      0.333,
-      0.192
-     ],
-     "line02_o0_s4242.wav",
-     "Overalled. Wait. Let him cook."
+     "Wait. Let him cook."
     ]
    ]
   },
@@ -1026,7 +944,7 @@
       0.217
      ],
      "line03_o0_s7.wav",
-     "1154. Sicily. Whole factories. Shiploads of pasta. Exported everywhere."
+     "1154, Sicily, whole factories, shiploads of pasta, exported everywhere."
     ],
     [
      [
@@ -1034,119 +952,78 @@
       0.217
      ],
      "line03_o0_s99.wav",
-     "1154, Sicily, whole factories, shiploads of pasta, exported everywhere."
+     "1154. Sicily. Whole factories. Shiploads of pasta. Exported everywhere."
     ]
    ]
   },
   {
    "i": 4,
-   "who": "cn",
-   "voice": "Alfie",
-   "text": "Okay... and who wrote that down?",
+   "who": "it",
+   "voice": "Teddy",
+   "text": "Written down by a geographer. Al Idrisi.",
    "options": [
-    "Okay... and who wrote that down?"
+    "Written down by a geographer. Al-Idrisi.",
+    "Written down by a geographer. Al Ee-dree-see."
    ],
    "wer": [
-    0.0,
-    0.0
+    0.286,
+    0.062
    ],
-   "heard": "Okay, and who wrote that down?",
-   "take": "line04_o0_s4242.wav",
+   "heard": "Written down by a geographer, Allied Risi.",
+   "take": "line04_o0_s99.wav",
    "all": [
     [
      [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s4242.wav",
-     "Okay, and who wrote that down?"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s7.wav",
-     "Okay, and who wrote that down?"
-    ],
-    [
-     [
-      0.0,
-      0.0
+      0.286,
+      0.062
      ],
      "line04_o0_s99.wav",
-     "Okay, and who wrote that down?"
+     "Written down by a geographer, Allied Risi."
+    ],
+    [
+     [
+      0.286,
+      0.094
+     ],
+     "line04_o0_s4242.wav",
+     "Written down by a geographer. Alliedrici."
+    ],
+    [
+     [
+      0.286,
+      0.094
+     ],
+     "line04_o0_s7.wav",
+     "Written down by a geographer. Alliedrici."
+    ],
+    [
+     [
+      0.429,
+      0.031
+     ],
+     "line04_o1_s4242.wav",
+     "Written down by a geographer, Al-E-Dri-Si."
+    ],
+    [
+     [
+      0.429,
+      0.031
+     ],
+     "line04_o1_s7.wav",
+     "Written down by a geographer, Al-E-Dri-Si."
+    ],
+    [
+     [
+      0.429,
+      0.031
+     ],
+     "line04_o1_s99.wav",
+     "Written down by a geographer, Al-E-Dri-Si."
     ]
    ]
   },
   {
    "i": 5,
-   "who": "it",
-   "voice": "Teddy",
-   "text": "Uh... a geographer. Al Idrisi.",
-   "options": [
-    "Uh... a geographer. Al-Idrisi.",
-    "Uh... a geographer. Al Ee-dree-see."
-   ],
-   "wer": [
-    0.2,
-    0.095
-   ],
-   "heard": "a geographer, Al-Idrisi.",
-   "take": "line05_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.2,
-      0.095
-     ],
-     "line05_o0_s4242.wav",
-     "a geographer, Al-Idrisi."
-    ],
-    [
-     [
-      0.4,
-      0.048
-     ],
-     "line05_o0_s99.wav",
-     "Uh, a geographer, Al-I-Drizi."
-    ],
-    [
-     [
-      0.4,
-      0.095
-     ],
-     "line05_o0_s7.wav",
-     "Uh, a geographer, Aladresi."
-    ],
-    [
-     [
-      1.0,
-      0.381
-     ],
-     "line05_o1_s4242.wav",
-     "A. A geographer. L. E. D. C."
-    ],
-    [
-     [
-      1.0,
-      0.381
-     ],
-     "line05_o1_s7.wav",
-     "a... a geographer, L. E. D. C."
-    ],
-    [
-     [
-      1.0,
-      0.381
-     ],
-     "line05_o1_s99.wav",
-     "a... a geographer. L.E.D.C."
-    ]
-   ]
-  },
-  {
-   "i": 6,
    "who": "cn",
    "voice": "Alfie",
    "text": "An ARAB geographer? Interesting.",
@@ -1158,36 +1035,36 @@
     0.0
    ],
    "heard": "an Arab geographer. Interesting.",
-   "take": "line06_o0_s7.wav",
+   "take": "line05_o0_s7.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line06_o0_s7.wav",
+     "line05_o0_s7.wav",
      "an Arab geographer. Interesting."
     ],
     [
      [
-      0.5,
-      0.111
+      0.25,
+      0.037
      ],
-     "line06_o0_s99.wav",
-     "and Arab geography. Interesting."
+     "line05_o0_s99.wav",
+     "and Arab Geographer. Interesting."
     ],
     [
      [
       0.75,
       0.296
      ],
-     "line06_o0_s4242.wav",
+     "line05_o0_s4242.wav",
      "and a rabbiogrova, interesting."
     ]
    ]
   },
   {
-   "i": 7,
+   "i": 6,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Not so fast. They called it itriyya. An Arabic word.",
@@ -1196,10 +1073,75 @@
     "Not so fast. They called it it-ree-ya. An Arabic word."
    ],
    "wer": [
+    0.1,
+    0.05
+   ],
+   "heard": "Not so fast. They called it Itria, an Arabic word.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.1,
+      0.05
+     ],
+     "line06_o0_s4242.wav",
+     "Not so fast. They called it Itria, an Arabic word."
+    ],
+    [
+     [
+      0.1,
+      0.05
+     ],
+     "line06_o0_s7.wav",
+     "Not so fast. They called it Itria, an Arabic word."
+    ],
+    [
+     [
+      0.1,
+      0.075
+     ],
+     "line06_o0_s99.wav",
+     "Not so fast. They called it Idria, an Arabic word."
+    ],
+    [
+     [
+      0.1,
+      0.075
+     ],
+     "line06_o1_s7.wav",
+     "Not so fast. They called it Ibriyah, an Arabic word."
+    ],
+    [
+     [
+      0.1,
+      0.1
+     ],
+     "line06_o1_s99.wav",
+     "Not so fast. They called it Riyah, an Arabic word."
+    ],
+    [
+     [
+      0.2,
+      0.05
+     ],
+     "line06_o1_s4242.wav",
+     "Not so fast. They called it it Riyah, an Arabic word."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "China, first noodles. Arab Sicily, first pasta factory. Half granted.",
+   "options": [
+    "China, first noodles. Arab Sicily, first pasta factory. Half granted."
+   ],
+   "wer": [
     0.0,
     0.0
    ],
-   "heard": "Not so fast. They called it Itriyya, an Arabic word.",
+   "heard": "China first noodles Arab Sicily first pasta factory half granted",
    "take": "line07_o0_s4242.wav",
    "all": [
     [
@@ -1208,93 +1150,28 @@
       0.0
      ],
      "line07_o0_s4242.wav",
-     "Not so fast. They called it Itriyya, an Arabic word."
+     "China first noodles Arab Sicily first pasta factory half granted"
     ],
     [
      [
-      0.1,
-      0.05
+      0.0,
+      0.0
      ],
      "line07_o0_s7.wav",
-     "Not so fast. They called it Itria, an Arabic word."
+     "China first noodles Arab Sicily first pasta factory half granted"
     ],
     [
      [
-      0.1,
-      0.075
+      0.0,
+      0.0
      ],
      "line07_o0_s99.wav",
-     "Not so fast. They called it Idria, an Arabic word."
-    ],
-    [
-     [
-      0.1,
-      0.075
-     ],
-     "line07_o1_s7.wav",
-     "Not so fast, they called it Ibriyah, an Arabic word."
-    ],
-    [
-     [
-      0.1,
-      0.1
-     ],
-     "line07_o1_s99.wav",
-     "Not so fast, they called it Riyah, an Arabic word."
-    ],
-    [
-     [
-      0.2,
-      0.05
-     ],
-     "line07_o1_s4242.wav",
-     "Not so fast. They called it it Riyah, an Arabic word."
+     "China first noodles Arab Sicily first pasta factory half granted"
     ]
    ]
   },
   {
    "i": 8,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted.",
-   "options": [
-    "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "China first noodles Arab Sicily first pasta factory appeal half granted",
-   "take": "line08_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s4242.wav",
-     "China first noodles Arab Sicily first pasta factory appeal half granted"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s7.wav",
-     "China first noodles Arab Sicily first pasta factory appeal half-granted"
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s99.wav",
-     "China first noodles Arab Sicily first pasta factory appeal half-granted"
-    ]
-   ]
-  },
-  {
-   "i": 9,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? Italy or China?",
@@ -1306,14 +1183,14 @@
     0.0
    ],
    "heard": "Your verdict? Italy or China?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? Italy or China?"
     ],
     [
@@ -1321,7 +1198,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? Italy or China?"
     ],
     [
@@ -1329,7 +1206,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "Your verdict? Italy or China?"
     ]
    ]
@@ -1373,7 +1250,7 @@
       0.0
      ],
      "line00_o0_s4242.wav",
-     "Thanksgiving bird, O-U-R bird, raised in Mexico first."
+     "Thanksgiving Bird, O-U-R Bird, raised in Mexico first."
     ]
    ]
   },
@@ -1389,7 +1266,7 @@
     0.0,
     0.0
    ],
-   "heard": "Bro, it's literally called turkey. Read the label.",
+   "heard": "Bro. It's literally called turkey. Read the label.",
    "take": "line01_o0_s4242.wav",
    "all": [
     [
@@ -1398,7 +1275,7 @@
       0.0
      ],
      "line01_o0_s4242.wav",
-     "Bro, it's literally called turkey. Read the label."
+     "Bro. It's literally called turkey. Read the label."
     ],
     [
      [
@@ -1414,53 +1291,12 @@
       0.0
      ],
      "line01_o0_s99.wav",
-     "Bro, it's literally called turkey. Read the label."
+     "Bro. It's literally called turkey. Read the label."
     ]
    ]
   },
   {
    "i": 2,
-   "who": "mx",
-   "voice": "Delia",
-   "text": "WHAT?! You never even had one!",
-   "options": [
-    "WHAT?! You never even had one!"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "What? You never even had one.",
-   "take": "line02_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s4242.wav",
-     "What? You never even had one."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s7.wav",
-     "What? You never even had one."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s99.wav",
-     "What? You never even had one."
-    ]
-   ]
-  },
-  {
-   "i": 3,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Bro. Sit DOWN. Turkey, explain the name.",
@@ -1472,36 +1308,36 @@
     0.0
    ],
    "heard": "Bro. Sit down. Turkey. Explain the name.",
-   "take": "line03_o0_s99.wav",
+   "take": "line02_o0_s7.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line03_o0_s99.wav",
+     "line02_o0_s7.wav",
      "Bro. Sit down. Turkey. Explain the name."
     ],
     [
      [
-      0.143,
-      0.067
+      0.0,
+      0.0
      ],
-     "line03_o0_s4242.wav",
-     "Bro. Sit down in. Turkey. Explain the name."
+     "line02_o0_s99.wav",
+     "Bro, sit down. Turkey, explain the name."
     ],
     [
      [
       0.143,
       0.067
      ],
-     "line03_o0_s7.wav",
+     "line02_o0_s4242.wav",
      "Bro. Sit down in. Turkey. Explain the name."
     ]
    ]
   },
   {
-   "i": 4,
+   "i": 3,
    "who": "tr",
    "voice": "Pippa",
    "text": "Okay so... the English bought a different bird from our merchants.",
@@ -1513,14 +1349,14 @@
     0.0
    ],
    "heard": "Okay, so. The English bought a different bird from our merchants.",
-   "take": "line04_o0_s4242.wav",
+   "take": "line03_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line04_o0_s4242.wav",
+     "line03_o0_s4242.wav",
      "Okay, so. The English bought a different bird from our merchants."
     ],
     [
@@ -1528,7 +1364,7 @@
       0.0,
       0.0
      ],
-     "line04_o0_s7.wav",
+     "line03_o0_s7.wav",
      "Okay, so the English bought a different bird from our merchants."
     ],
     [
@@ -1536,13 +1372,13 @@
       0.0,
       0.0
      ],
-     "line04_o0_s99.wav",
+     "line03_o0_s99.wav",
      "Okay, so the English bought a different bird from our merchants."
     ]
    ]
   },
   {
-   "i": 5,
+   "i": 4,
    "who": "mx",
    "voice": "Delia",
    "text": "The guinea fowl! From AFRICA!",
@@ -1554,14 +1390,14 @@
     0.0
    ],
    "heard": "The Guinea Fowl from Africa.",
-   "take": "line05_o0_s4242.wav",
+   "take": "line04_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line05_o0_s4242.wav",
+     "line04_o0_s4242.wav",
      "The Guinea Fowl from Africa."
     ],
     [
@@ -1569,8 +1405,41 @@
       0.0,
       0.0
      ],
-     "line05_o0_s7.wav",
+     "line04_o0_s7.wav",
      "The Guinea Fowl from Africa."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "The Guinea Fowl from Africa."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "tr",
+   "voice": "Pippa",
+   "text": "Then your bird showed up. They mixed them up.",
+   "options": [
+    "Then your bird showed up. They mixed them up."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then your bird showed up. They mixed them up.",
+   "take": "line05_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "Then your bird showed up. They mixed them up."
     ],
     [
      [
@@ -1578,53 +1447,20 @@
       0.0
      ],
      "line05_o0_s99.wav",
-     "The Guinea Fowl from Africa."
+     "Then your bird showed up. They mixed them up."
+    ],
+    [
+     [
+      0.111,
+      0.029
+     ],
+     "line05_o0_s4242.wav",
+     "Then your birds showed up. They mixed them up."
     ]
    ]
   },
   {
    "i": 6,
-   "who": "tr",
-   "voice": "Pippa",
-   "text": "Then your bird showed up, and they mixed them up. Not my fault.",
-   "options": [
-    "Then your bird showed up, and they mixed them up. Not my fault."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Then your bird showed up, and they mixed them up. Not my fault.",
-   "take": "line06_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s4242.wav",
-     "Then your bird showed up, and they mixed them up. Not my fault."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s7.wav",
-     "Then your bird showed up and they mixed them up. Not my fault."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s99.wav",
-     "Then your bird showed up and they mixed them up. Not my fault."
-    ]
-   ]
-  },
-  {
-   "i": 7,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
@@ -1637,14 +1473,14 @@
     0.0
    ],
    "heard": "plot twist. In Turkey, the bird is called Hindi, meaning Indian.",
-   "take": "line07_o0_s4242.wav",
+   "take": "line06_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line07_o0_s4242.wav",
+     "line06_o0_s4242.wav",
      "plot twist. In Turkey, the bird is called Hindi, meaning Indian."
     ],
     [
@@ -1652,7 +1488,7 @@
       0.0,
       0.0
      ],
-     "line07_o0_s7.wav",
+     "line06_o0_s7.wav",
      "plot twist. In Turkey, the bird is called Hindi, meaning Indian."
     ],
     [
@@ -1660,7 +1496,7 @@
       0.0,
       0.0
      ],
-     "line07_o0_s99.wav",
+     "line06_o0_s99.wav",
      "plot twist. In Turkey, the bird is called Hindi, meaning Indian."
     ],
     [
@@ -1668,7 +1504,7 @@
       0.0,
       0.0
      ],
-     "line07_o1_s7.wav",
+     "line06_o1_s7.wav",
      "plot twist. In Turkey, the bird is called Hindi, meaning Indian."
     ],
     [
@@ -1676,7 +1512,7 @@
       0.0,
       0.0
      ],
-     "line07_o1_s99.wav",
+     "line06_o1_s99.wav",
      "plot twist. In Turkey, the bird is called Hindi, meaning Indian."
     ],
     [
@@ -1684,13 +1520,13 @@
       0.091,
       0.02
      ],
-     "line07_o1_s4242.wav",
+     "line06_o1_s4242.wav",
      "Plop twist. In Turkey, the bird is called hindi, meaning Indian."
     ]
    ]
   },
   {
-   "i": 8,
+   "i": 7,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Mexico raised it. Turkey got the name. India got the blame.",
@@ -1702,14 +1538,14 @@
     0.0
    ],
    "heard": "Mexico raised it. Turkey got the name. India got the blame.",
-   "take": "line08_o0_s4242.wav",
+   "take": "line07_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s4242.wav",
+     "line07_o0_s4242.wav",
      "Mexico raised it. Turkey got the name. India got the blame."
     ],
     [
@@ -1717,7 +1553,7 @@
       0.0,
       0.0
      ],
-     "line08_o0_s7.wav",
+     "line07_o0_s7.wav",
      "Mexico raised it. Turkey got the name. India got the blame."
     ],
     [
@@ -1725,13 +1561,13 @@
       0.0,
       0.0
      ],
-     "line08_o0_s99.wav",
+     "line07_o0_s99.wav",
      "Mexico raised it. Turkey got the name. India got the blame."
     ]
    ]
   },
   {
-   "i": 9,
+   "i": 8,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? Turkey or Mexico?",
@@ -1743,14 +1579,14 @@
     0.0
    ],
    "heard": "Your verdict? Turkey or Mexico?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? Turkey or Mexico?"
     ],
     [
@@ -1758,7 +1594,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? Turkey or Mexico?"
     ],
     [
@@ -1766,7 +1602,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "Your verdict? Turkey or Mexico?"
     ]
    ]
