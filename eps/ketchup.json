@@ -1,0 +1,136 @@
+{
+ "title": "WHO INVENTED\nKETCHUP?",
+ "badge": "COUNTRY COURT · CASE 25",
+ "theme": {
+  "seed": 25,
+  "sky": [
+   [
+    240,
+    120,
+    110
+   ],
+   [
+    255,
+    220,
+    200
+   ]
+  ],
+  "hill": [
+   110,
+   170,
+   100
+  ],
+  "ground": [
+   200,
+   160,
+   110
+  ]
+ },
+ "cast": {
+  "cn": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Alfie",
+   "name": "CHINA"
+  },
+  "us": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Easton",
+   "name": "USA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "cn",
+   "text": "Ketchup. Our word. Our sauce. Pay up, America.",
+   "mood": "smug",
+   "prop": "fries"
+  },
+  {
+   "who": "us",
+   "text": "WHAT?! Bro, it's red. It's tomatoes. It's America.",
+   "mood": "angry",
+   "react": {
+    "cn": "smug"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Ours had no tomatoes. Honestly? It was fish.",
+   "mood": "smug",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "FISH?! On my FRIES?!",
+   "mood": "shock"
+  },
+  {
+   "who": "un",
+   "text": "SILENCE in my court! China. Proof. Now.",
+   "mood": "angry",
+   "react": {
+    "us": "neutral",
+    "cn": "neutral"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Hokkien word. Kê-tsiap. Fermented fish sauce.",
+   "mood": "happy",
+   "say_options": [
+    "Hokkien word. Kay-chap. Fermented fish sauce.",
+    "Hokkien word. Keh-chop. Fermented fish sauce."
+   ],
+   "check": "Hokkien word. Ketchup. Fermented fish sauce.",
+   "react": {
+    "us": "sad"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Okay but the RED one? 1812. Philadelphia. Tomato ketchup.",
+   "mood": "angry",
+   "say": "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup.",
+   "react": {
+    "cn": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Hold on. Before tomatoes, Britain made it out of mushrooms.",
+   "mood": "smug",
+   "react": {
+    "us": "shock",
+    "cn": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "China named it. Britain borrowed it. America made it red.",
+   "mood": "happy",
+   "react": {
+    "us": "happy",
+    "cn": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? China or USA?",
+   "mood": "happy"
+  }
+ ]
+}
