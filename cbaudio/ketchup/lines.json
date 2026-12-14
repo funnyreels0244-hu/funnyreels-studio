@@ -1,0 +1,93 @@
+[
+ {
+  "i": 0,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Ketchup. Our word. Our sauce. Pay up, America.",
+  "options": [
+   "Ketchup. Our word. Our sauce. Pay up, America."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "us",
+  "voice": "Easton",
+  "text": "WHAT?! Bro, it's red. It's tomatoes. It's America.",
+  "options": [
+   "WHAT?! Bro, it's red. It's tomatoes. It's America."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Ours had no tomatoes. Honestly? It was fish.",
+  "options": [
+   "Ours had no tomatoes. Honestly? It was fish."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "us",
+  "voice": "Easton",
+  "text": "FISH?! On my FRIES?!",
+  "options": [
+   "FISH?! On my FRIES?!"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "SILENCE in my court! China. Proof. Now.",
+  "options": [
+   "SILENCE in my court! China. Proof. Now."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Hokkien word. Ketchup. Fermented fish sauce.",
+  "options": [
+   "Hokkien word. Kay-chap. Fermented fish sauce.",
+   "Hokkien word. Keh-chop. Fermented fish sauce."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "us",
+  "voice": "Easton",
+  "text": "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup.",
+  "options": [
+   "Okay but the red one? Eighteen twelve. Philadelphia. Tomato ketchup."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Hold on. Before tomatoes, Britain made it out of mushrooms.",
+  "options": [
+   "Hold on. Before tomatoes, Britain made it out of mushrooms."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "China named it. Britain borrowed it. America made it red.",
+  "options": [
+   "China named it. Britain borrowed it. America made it red."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? China or USA?",
+  "options": [
+   "Your verdict? China or USA?"
+  ]
+ }
+]

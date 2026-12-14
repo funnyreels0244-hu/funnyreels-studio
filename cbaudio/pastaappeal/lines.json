@@ -1,0 +1,94 @@
+[
+ {
+  "i": 0,
+  "who": "it",
+  "voice": "Teddy",
+  "text": "I'm appealing case eight. New evidence. Dried pasta.",
+  "options": [
+   "I'm appealing case eight. New evidence. Dried pasta."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Bro, you lost. Our noodles are four thousand years old.",
+  "options": [
+   "Bro, you lost. Our noodles are four thousand years old."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Overruled... hmm. Wait. Let him cook.",
+  "options": [
+   "Overruled... hmm. Wait. Let him cook."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "it",
+  "voice": "Teddy",
+  "text": "Eleven fifty four. Sicily. Whole factories. Shiploads of pasta. Exported everywhere.",
+  "options": [
+   "Eleven fifty four. Sicily. Whole factories. Shiploads of pasta. Exported everywhere."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Okay... and who wrote that down?",
+  "options": [
+   "Okay... and who wrote that down?"
+  ]
+ },
+ {
+  "i": 5,
+  "who": "it",
+  "voice": "Teddy",
+  "text": "Uh... a geographer. Al Idrisi.",
+  "options": [
+   "Uh... a geographer. Al-Idrisi.",
+   "Uh... a geographer. Al Ee-dree-see."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "An ARAB geographer? Interesting.",
+  "options": [
+   "An ARAB geographer? Interesting."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not so fast. They called it itriyya. An Arabic word.",
+  "options": [
+   "Not so fast. They called it itriyya. An Arabic word.",
+   "Not so fast. They called it it-ree-ya. An Arabic word."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted.",
+  "options": [
+   "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Italy or China?",
+  "options": [
+   "Your verdict? Italy or China?"
+  ]
+ }
+]

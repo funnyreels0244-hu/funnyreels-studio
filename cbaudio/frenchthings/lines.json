@@ -1,0 +1,93 @@
+[
+ {
+  "i": 0,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Speed trial! Three French things. Any of them French? GO.",
+  "options": [
+   "Speed trial! Three French things. Any of them French? GO."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "French toast. Obviously ours. Next.",
+  "options": [
+   "French toast. Obviously ours. Next."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Roman cookbook. Apicius. Over fifteen hundred years old. Next.",
+  "options": [
+   "Roman cookbook. Apicius. Over fifteen hundred years old. Next."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "WHAT?! Fine. French dressing.",
+  "options": [
+   "WHAT?! Fine. French dressing."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "The orange stuff? Bro. That's American.",
+  "options": [
+   "The orange stuff? Bro. That's American."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "Okay but the French horn. It's in the NAME!",
+  "options": [
+   "Okay but the French horn. It's in the NAME!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "Valves? A German. Eighteen fourteen. You're welcome.",
+  "options": [
+   "Valves? A German. Eighteen fourteen. You're welcome."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "And in France, French toast is called lost bread. Pain perdu.",
+  "options": [
+   "And in France, French toast is called lost bread. Pain perdu.",
+   "And in France, French toast is called lost bread. Pan pair-doo."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "France: zero for three. Germany: why are you even here?",
+  "options": [
+   "France: zero for three. Germany: why are you even here?"
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? France or Germany?",
+  "options": [
+   "Your verdict? France or Germany?"
+  ]
+ }
+]

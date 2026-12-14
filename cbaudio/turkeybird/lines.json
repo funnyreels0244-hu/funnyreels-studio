@@ -1,0 +1,93 @@
+[
+ {
+  "i": 0,
+  "who": "mx",
+  "voice": "Delia",
+  "text": "Thanksgiving bird? OUR bird. Raised in Mexico first.",
+  "options": [
+   "Thanksgiving bird? OUR bird. Raised in Mexico first."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "tr",
+  "voice": "Pippa",
+  "text": "Bro. It's literally called turkey. Read the label.",
+  "options": [
+   "Bro. It's literally called turkey. Read the label."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "mx",
+  "voice": "Delia",
+  "text": "WHAT?! You never even had one!",
+  "options": [
+   "WHAT?! You never even had one!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Bro. Sit DOWN. Turkey, explain the name.",
+  "options": [
+   "Bro. Sit DOWN. Turkey, explain the name."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "tr",
+  "voice": "Pippa",
+  "text": "Okay so... the English bought a different bird from our merchants.",
+  "options": [
+   "Okay so... the English bought a different bird from our merchants."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "mx",
+  "voice": "Delia",
+  "text": "The guinea fowl! From AFRICA!",
+  "options": [
+   "The guinea fowl! From AFRICA!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "tr",
+  "voice": "Pippa",
+  "text": "Then your bird showed up, and they mixed them up. Not my fault.",
+  "options": [
+   "Then your bird showed up, and they mixed them up. Not my fault."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
+  "options": [
+   "Plot twist. In Turkey, the bird is called hindi. Meaning Indian.",
+   "Plot twist. In Turkey, the bird is called hin-dee. Meaning Indian."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Mexico raised it. Turkey got the name. India got the blame.",
+  "options": [
+   "Mexico raised it. Turkey got the name. India got the blame."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Turkey or Mexico?",
+  "options": [
+   "Your verdict? Turkey or Mexico?"
+  ]
+ }
+]
