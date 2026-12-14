@@ -69,7 +69,7 @@
   },
   {
    "who": "un",
-   "text": "Overruled... hmm. Wait. Let him cook.",
+   "text": "Wait. Let him cook.",
    "mood": "neutral"
   },
   {
@@ -82,19 +82,14 @@
    }
   },
   {
-   "who": "cn",
-   "text": "Okay... and who wrote that down?",
-   "mood": "smug"
-  },
-  {
    "who": "it",
-   "text": "Uh... a geographer. Al-Idrisi.",
+   "text": "Written down by a geographer. Al-Idrisi.",
    "mood": "sad",
    "say_options": [
-    "Uh... a geographer. Al-Idrisi.",
-    "Uh... a geographer. Al Ee-dree-see."
+    "Written down by a geographer. Al-Idrisi.",
+    "Written down by a geographer. Al Ee-dree-see."
    ],
-   "check": "Uh... a geographer. Al Idrisi."
+   "check": "Written down by a geographer. Al Idrisi."
   },
   {
    "who": "cn",
@@ -120,9 +115,9 @@
   },
   {
    "who": "un",
-   "text": "China: first noodles. Arab Sicily: first pasta factory. Appeal... half granted.",
+   "text": "China: first noodles. Arab Sicily: first pasta factory. Half granted.",
    "mood": "happy",
-   "say": "China, first noodles. Arab Sicily, first pasta factory. Appeal... half granted.",
+   "say": "China, first noodles. Arab Sicily, first pasta factory. Half granted.",
    "react": {
     "it": "happy",
     "cn": "happy"
