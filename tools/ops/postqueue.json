@@ -108,6 +108,30 @@
    "yt_desc": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry. court ruled. who actually invented it? 🇮🇳 or 🏴󠁧󠁢󠁳󠁣󠁴󠁿 👇\nai voices\n\n#shorts #countryballs #history #tikkamasala",
    "ig_cap": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry 🍛 country court. pick a side 🇮🇳 or 🏴󠁧󠁢󠁳󠁣󠁴󠁿 👇 ai voices\n\n#countryballs #history #tikkamasala",
    "tt_cap": "india vs scotland in country court 🍛 who's right 👇 #countryballs #history #tikkamasala #storytime"
+  },
+  "ketchup": {
+   "yt_title": "Who Invented Ketchup: China or USA? 🍅 | Country Court",
+   "yt_desc": "1812, philadelphia. a guy named james mease prints the first tomato ketchup recipe. but the word is way older than that. court ruled. who's actually right? 🇨🇳 or 🇺🇸 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #ketchup",
+   "ig_cap": "1812, philadelphia. a guy named james mease prints the first tomato ketchup recipe. but the word is way older than that 😭 country court. pick a side 🇨🇳 or 🇺🇸 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #ketchup",
+   "tt_cap": "china vs usa in country court 😭 who's right 👇 #countryballs #history #ketchup #storytime"
+  },
+  "turkeybird": {
+   "yt_title": "Who Named the Turkey: Turkey or Mexico? 🦃 | Country Court",
+   "yt_desc": "1500s, constantinople. english merchants buy a bird from turkish traders. it wasn't even the same bird. court ruled. who's actually right? 🇹🇷 or 🇲🇽 👇\nai voices\n\n#shorts #countryballs #history #turkey",
+   "ig_cap": "1500s, constantinople. english merchants buy a bird from turkish traders. it wasn't even the same bird 😭 country court. pick a side 🇹🇷 or 🇲🇽 👇 ai voices\n\n#countryballs #history #turkey",
+   "tt_cap": "turkey vs mexico in country court 😭 who's right 👇 #countryballs #history #turkey #storytime"
+  },
+  "pastaappeal": {
+   "yt_title": "Who Invented Pasta: Italy or China? 🍝 | Country Court Appeal",
+   "yt_desc": "1154, sicily. a geographer named al-idrisi writes about mills making shiploads of dried pasta. italy appealed case 8. court ruled. who's actually right? 🇮🇹 or 🇨🇳 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #pasta",
+   "ig_cap": "1154, sicily. a geographer named al-idrisi writes about mills making shiploads of dried pasta. italy appealed case 8 😭 country court. pick a side 🇮🇹 or 🇨🇳 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #pasta",
+   "tt_cap": "italy vs china round 2 in country court 😭 who's right 👇 #countryballs #history #pasta #storytime"
+  },
+  "frenchthings": {
+   "yt_title": "Is Anything French Actually French? France or Germany? 🥖 | Country Court",
+   "yt_desc": "1814, germany. a horn player named heinrich stölzel puts valves on the horn. france is not having a good day. court ruled. who's actually right? 🇫🇷 or 🇩🇪 👇\nai voices\n\n#shorts #countryballs #history #frenchtoast",
+   "ig_cap": "1814, germany. a horn player named heinrich stölzel puts valves on the horn. france is not having a good day 😭 country court. pick a side 🇫🇷 or 🇩🇪 👇 ai voices\n\n#countryballs #history #frenchtoast",
+   "tt_cap": "france vs germany speed trial in country court 😭 who's right 👇 #countryballs #history #frenchtoast #storytime"
   }
  },
  "plan": [
@@ -389,6 +413,62 @@
    "time": "10:00",
    "pf": "yt",
    "slug": "tikka",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "ketchup",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "turkeybird",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "pastaappeal",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "frenchthings",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "ketchup",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "turkeybird",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "pastaappeal",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "frenchthings",
    "status": "pending"
   }
  ],
