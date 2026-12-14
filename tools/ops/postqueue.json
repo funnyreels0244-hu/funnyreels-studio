@@ -116,14 +116,14 @@
    "time": "12:00",
    "pf": "ig",
    "slug": "fortunecookie",
-   "status": "container_18238755706331027"
+   "status": "missed_requeued_by_strategist"
   },
   {
    "date": "2026-12-13",
    "time": "15:00",
    "pf": "ig",
    "slug": "meatballs",
-   "status": "pending"
+   "status": "missed_requeued_by_strategist"
   },
   {
    "date": "2026-12-13",
@@ -345,9 +345,23 @@
   {
    "date": "2026-12-17",
    "time": "18:00",
+   "pf": "ig",
+   "slug": "fortunecookie",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:00",
    "pf": "yt",
    "slug": "danish",
    "status": "scheduled_studio"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "meatballs",
+   "status": "pending"
   },
   {
    "date": "2026-12-18",
