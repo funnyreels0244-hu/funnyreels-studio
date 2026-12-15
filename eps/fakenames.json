@@ -58,7 +58,7 @@
   },
   {
    "who": "un",
-   "text": "Speed trial! Ten seconds a claim. Germany, proof.",
+   "text": "Speed trial! Germany, proof. Fast.",
    "mood": "happy",
    "react": {
     "us": "shock"
@@ -88,14 +88,6 @@
    "mood": "happy"
   },
   {
-   "who": "de",
-   "text": "Bro, you just made my argument for me.",
-   "mood": "smug",
-   "react": {
-    "us": "shock"
-   }
-  },
-  {
    "who": "un",
    "text": "Last one. Guinea pig. Who owns it?",
    "mood": "neutral",
@@ -111,7 +103,7 @@
   },
   {
    "who": "un",
-   "text": "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here.",
+   "text": "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here.",
    "mood": "happy",
    "react": {
     "de": "shock",
