@@ -1,0 +1,140 @@
+{
+ "title": "WHO INVENTED\nTHE KIWI?",
+ "badge": "COUNTRY COURT · CASE 29",
+ "theme": {
+  "seed": 29,
+  "sky": [
+   [
+    90,
+    170,
+    120
+   ],
+   [
+    215,
+    245,
+    215
+   ]
+  ],
+  "hill": [
+   80,
+   150,
+   80
+  ],
+  "ground": [
+   170,
+   150,
+   100
+  ]
+ },
+ "cast": {
+  "nz": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Zoey",
+   "name": "NEW ZEALAND"
+  },
+  "cn": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Alfie",
+   "name": "CHINA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "nz",
+   "text": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly.",
+   "mood": "smug",
+   "prop": "plant"
+  },
+  {
+   "who": "cn",
+   "text": "Bro. That's MY fruit. You just put a bird on it.",
+   "mood": "angry",
+   "react": {
+    "nz": "shock"
+   }
+  },
+  {
+   "who": "nz",
+   "text": "WHAT?! It grows everywhere here!",
+   "mood": "angry",
+   "react": {
+    "cn": "smug"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Objection noted. Ignored. China, prove it.",
+   "mood": "angry",
+   "react": {
+    "nz": "neutral",
+    "cn": "neutral"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "Yangtze valley. We called it yangtao. You called it Chinese gooseberry.",
+   "mood": "smug",
+   "say_options": [
+    "Yangtze valley. We called it yang-tao. You called it Chinese gooseberry.",
+    "Yang-tsee valley. We called it yahng-tow. You called it Chinese gooseberry."
+   ],
+   "check": "Yangtze valley. We called it yangtao. You called it Chinese gooseberry.",
+   "react": {
+    "nz": "sad"
+   }
+  },
+  {
+   "who": "nz",
+   "text": "Okay... a teacher brought the seeds over in 1904.",
+   "mood": "sad",
+   "say": "Okay... a teacher brought the seeds over in nineteen oh four.",
+   "react": {
+    "cn": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "And in 1959, exporters wanted a new name. First pick? Melonette.",
+   "mood": "smug",
+   "say": "And in nineteen fifty nine, exporters wanted a new name. First pick? Melonette.",
+   "react": {
+    "nz": "shock",
+    "cn": "shock"
+   }
+  },
+  {
+   "who": "cn",
+   "text": "MELONETTE?!",
+   "mood": "shock",
+   "react": {
+    "nz": "sad"
+   }
+  },
+  {
+   "who": "un",
+   "text": "China grew it. New Zealand named it. Melonette almost ruined it.",
+   "mood": "happy",
+   "react": {
+    "nz": "happy",
+    "cn": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? China or New Zealand?",
+   "mood": "happy"
+  }
+ ]
+}
