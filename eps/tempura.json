@@ -81,14 +81,6 @@
    "place": "NAGASAKI, JAPAN · 1500s"
   },
   {
-   "who": "jp",
-   "text": "Green beans?! Bro, that's a side dish.",
-   "mood": "shock",
-   "react": {
-    "pt": "angry"
-   }
-  },
-  {
    "who": "pt",
    "text": "Peixinhos da horta. Little fish of the garden.",
    "mood": "smug",
