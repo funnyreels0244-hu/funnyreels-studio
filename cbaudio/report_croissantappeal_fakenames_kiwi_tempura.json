@@ -156,11 +156,11 @@
     ],
     [
      [
-      0.125,
+      0.25,
       0.081
      ],
      "line03_o0_s99.wav",
-     "Your kitfoil was bread. Soft. Boring. No layers."
+     "Your kit full was bread. Soft. Boring. No layers."
     ]
    ]
   },
@@ -207,113 +207,72 @@
   },
   {
    "i": 5,
-   "who": "at",
-   "voice": "Russell",
-   "text": "Wait. Is that... true?",
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "True. But. What do French bakeries call croissants? Viennoiserie.",
    "options": [
-    "Wait. Is that... true?"
+    "True. But. What do French bakeries call croissants? Viennoiserie.",
+    "True. But. What do French bakeries call croissants? Vee-en-wah-zuh-ree."
    ],
    "wer": [
-    0.0,
-    0.0
+    0.222,
+    0.075
    ],
-   "heard": "Wait, is that true?",
+   "heard": "True. But what do French bakeries call croissants via noisery?",
    "take": "line05_o0_s4242.wav",
    "all": [
     [
      [
-      0.0,
-      0.0
+      0.222,
+      0.075
      ],
      "line05_o0_s4242.wav",
-     "Wait, is that true?"
+     "True. But what do French bakeries call croissants via noisery?"
     ],
     [
      [
-      0.0,
-      0.0
+      0.222,
+      0.075
      ],
      "line05_o0_s7.wav",
-     "Wait, is that true?"
+     "True, but what do French bakeries call croissants via noisery?"
     ],
     [
      [
-      0.0,
-      0.0
+      0.333,
+      0.075
+     ],
+     "line05_o1_s7.wav",
+     "True. But what do French bakeries call croissants? Viennois du R\u00e9."
+    ],
+    [
+     [
+      0.333,
+      0.132
      ],
      "line05_o0_s99.wav",
-     "Wait, is that true?"
+     "True. What do French bakeries call croissants? Via noisery."
+    ],
+    [
+     [
+      0.333,
+      0.132
+     ],
+     "line05_o1_s4242.wav",
+     "True. But, what do French bakeries call croissants? Viennois-Zous-Arri."
+    ],
+    [
+     [
+      0.444,
+      0.17
+     ],
+     "line05_o1_s99.wav",
+     "True. What do French bakeries call croissants? Viennois-Zou-oui."
     ]
    ]
   },
   {
    "i": 6,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "It is. But. Look what French bakeries call croissants. Viennoiserie.",
-   "options": [
-    "It is. But. Look what French bakeries call croissants. Viennoiserie.",
-    "It is. But. Look what French bakeries call croissants. Vee-en-wah-zuh-ree."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "It is. But. Look what French bakeries call croissants. Viennoiserie.",
-   "take": "line06_o0_s7.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line06_o0_s7.wav",
-     "It is. But. Look what French bakeries call croissants. Viennoiserie."
-    ],
-    [
-     [
-      0.2,
-      0.091
-     ],
-     "line06_o0_s4242.wav",
-     "It is. But look what French bakeries call croissants. Viennese-ery."
-    ],
-    [
-     [
-      0.3,
-      0.073
-     ],
-     "line06_o1_s7.wav",
-     "It is. But, look what French bakeries call croissants. Viennois-sur-Rey."
-    ],
-    [
-     [
-      0.3,
-      0.109
-     ],
-     "line06_o1_s4242.wav",
-     "It is. But look what French bakeries call croissants. Viennois du Havre."
-    ],
-    [
-     [
-      0.3,
-      0.109
-     ],
-     "line06_o1_s99.wav",
-     "It is. But look what French bakeries call croissants. Viennois-sur-Evry."
-    ],
-    [
-     [
-      0.3,
-      0.127
-     ],
-     "line06_o0_s99.wav",
-     "It is. What? Look what French bakeries call croissants. Via noisery."
-    ]
-   ]
-  },
-  {
-   "i": 7,
    "who": "at",
    "voice": "Russell",
    "text": "Vienna stuff. Say it again, France. Slowly.",
@@ -325,14 +284,14 @@
     0.0
    ],
    "heard": "Vienna stuff. Say it again, France. Slowly.",
-   "take": "line07_o0_s4242.wav",
+   "take": "line06_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line07_o0_s4242.wav",
+     "line06_o0_s4242.wav",
      "Vienna stuff. Say it again, France. Slowly."
     ],
     [
@@ -340,7 +299,7 @@
       0.0,
       0.0
      ],
-     "line07_o0_s7.wav",
+     "line06_o0_s7.wav",
      "Vienna stuff. Say it again, France. Slowly."
     ],
     [
@@ -348,13 +307,13 @@
       0.0,
       0.0
      ],
-     "line07_o0_s99.wav",
-     "Vienna stuff. Say it again, France. Slowly."
+     "line06_o0_s99.wav",
+     "Vienna stuff. Say it again, France, slowly."
     ]
    ]
   },
   {
-   "i": 8,
+   "i": 7,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Appeal half granted. France made it flaky. Your own label says Vienna.",
@@ -366,14 +325,14 @@
     0.0
    ],
    "heard": "Appeal half-granted. France made it flaky. Your own label says Vienna.",
-   "take": "line08_o0_s4242.wav",
+   "take": "line07_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s4242.wav",
+     "line07_o0_s4242.wav",
      "Appeal half-granted. France made it flaky. Your own label says Vienna."
     ],
     [
@@ -381,7 +340,7 @@
       0.0,
       0.0
      ],
-     "line08_o0_s7.wav",
+     "line07_o0_s7.wav",
      "Appeal half-granted. France made it flaky. Your own label says Vienna."
     ],
     [
@@ -389,13 +348,13 @@
       0.0,
       0.0
      ],
-     "line08_o0_s99.wav",
+     "line07_o0_s99.wav",
      "Appeal half-granted. France made it flaky. Your own label says Vienna."
     ]
    ]
   },
   {
-   "i": 9,
+   "i": 8,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? France or Austria?",
@@ -407,14 +366,14 @@
     0.0
    ],
    "heard": "Your verdict? France or Austria?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? France or Austria?"
     ],
     [
@@ -422,7 +381,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? France or Austria?"
     ],
     [
@@ -430,7 +389,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "your verdict, France or Austria."
     ]
    ]
@@ -482,40 +441,40 @@
    "i": 1,
    "who": "un",
    "voice": "Sir Bramwell",
-   "text": "Speed trial! Ten seconds a claim. Germany, proof.",
+   "text": "Speed trial! Germany, proof. Fast.",
    "options": [
-    "Speed trial! Ten seconds a claim. Germany, proof."
+    "Speed trial! Germany, proof. Fast."
    ],
    "wer": [
-    0.375,
-    0.105
+    0.0,
+    0.0
    ],
-   "heard": "speed trial, 10 seconds acclaim, Germany proof.",
+   "heard": "speed trial. Germany. Proof. Fast.",
    "take": "line01_o0_s4242.wav",
    "all": [
     [
      [
-      0.375,
-      0.105
+      0.0,
+      0.0
      ],
      "line01_o0_s4242.wav",
-     "speed trial, 10 seconds acclaim, Germany proof."
+     "speed trial. Germany. Proof. Fast."
     ],
     [
      [
-      0.375,
-      0.105
+      0.0,
+      0.0
      ],
      "line01_o0_s7.wav",
-     "speed trial, 10 seconds acclaim, Germany proof."
+     "speed trial. Germany. Proof. Fast."
     ],
     [
      [
-      0.375,
-      0.105
+      0.0,
+      0.0
      ],
      "line01_o0_s99.wav",
-     "speed trial, 10 seconds acclaim, Germany proof."
+     "speed trial. Germany. Proof. Fast."
     ]
    ]
   },
@@ -588,16 +547,16 @@
       0.0,
       0.0
      ],
-     "line03_o0_s99.wav",
-     "Okay, that's fair. But Jerusalem artichoke, mine."
+     "line03_o0_s7.wav",
+     "Okay, that's fair. But Jerusalem artichoke? Mine."
     ],
     [
      [
-      0.375,
-      0.053
+      0.0,
+      0.0
      ],
-     "line03_o0_s7.wav",
-     "Okay, that's fair. But Jerusalem are to choke? Mine."
+     "line03_o0_s99.wav",
+     "Okay, that's fair. But Jerusalem artichoke, mine."
     ]
    ]
   },
@@ -630,7 +589,7 @@
       0.017
      ],
      "line04_o0_s7.wav",
-     "Native plant. Not from Jerusalem. Not even in artichoke. It's a sunflower."
+     "native plant. Not from Jerusalem. Not even in artichoke. It's a sunflower."
     ],
     [
      [
@@ -644,47 +603,6 @@
   },
   {
    "i": 5,
-   "who": "de",
-   "voice": "Spencer",
-   "text": "Bro, you just made my argument for me.",
-   "options": [
-    "Bro, you just made my argument for me."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Bro, you just made my argument for me.",
-   "take": "line05_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s4242.wav",
-     "Bro, you just made my argument for me."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s7.wav",
-     "Bro, you just made my argument for me."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line05_o0_s99.wav",
-     "Bro, you just made my argument for me."
-    ]
-   ]
-  },
-  {
-   "i": 6,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Last one. Guinea pig. Who owns it?",
@@ -696,14 +614,14 @@
     0.0
    ],
    "heard": "Last one. Guinea Pig. Who owns it?",
-   "take": "line06_o0_s4242.wav",
+   "take": "line05_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line06_o0_s4242.wav",
+     "line05_o0_s4242.wav",
      "Last one. Guinea Pig. Who owns it?"
     ],
     [
@@ -711,7 +629,7 @@
       0.0,
       0.0
      ],
-     "line06_o0_s7.wav",
+     "line05_o0_s7.wav",
      "Last one. Guinea pig. Who owns it?"
     ],
     [
@@ -719,13 +637,13 @@
       0.0,
       0.0
      ],
-     "line06_o0_s99.wav",
+     "line05_o0_s99.wav",
      "Last one. Guinea pig. Who owns it?"
     ]
    ]
   },
   {
-   "i": 7,
+   "i": 6,
    "who": "us",
    "voice": "Easton",
    "text": "Guinea! It's in the... oh no.",
@@ -737,6 +655,47 @@
     0.0
    ],
    "heard": "Guinea, it's in the, oh no.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Guinea, it's in the, oh no."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Guinea, it's in the, oh no."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Guinea. It's in the... Oh no."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here.",
+   "options": [
+    "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here.",
    "take": "line07_o0_s4242.wav",
    "all": [
     [
@@ -745,7 +704,7 @@
       0.0
      ],
      "line07_o0_s4242.wav",
-     "Guinea, it's in the, oh no."
+     "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here."
     ],
     [
      [
@@ -753,7 +712,7 @@
       0.0
      ],
      "line07_o0_s7.wav",
-     "Guinea. It's in the... Oh no."
+     "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here."
     ],
     [
      [
@@ -761,53 +720,12 @@
       0.0
      ],
      "line07_o0_s99.wav",
-     "Guinea. It's in the... Oh, no."
+     "Not from Guinea, not a pig. It's from Peru. And Peru isn't even here."
     ]
    ]
   },
   {
    "i": 8,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here.",
-   "options": [
-    "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here.",
-   "take": "line08_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line08_o0_s4242.wav",
-     "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here."
-    ],
-    [
-     [
-      0.062,
-      0.036
-     ],
-     "line08_o0_s7.wav",
-     "Not from Guinea. Not a pig. The ends. Peru wins. And Peru isn't even here."
-    ],
-    [
-     [
-      0.062,
-      0.055
-     ],
-     "line08_o0_s99.wav",
-     "Not from Guinea. Not a pig. The end. Peru wins. And Peru isn't even here."
-    ]
-   ]
-  },
-  {
-   "i": 9,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? Germany or USA?",
@@ -819,14 +737,14 @@
     0.0
    ],
    "heard": "Your verdict? Germany or USA?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? Germany or USA?"
     ],
     [
@@ -834,7 +752,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? Germany or USA?"
     ],
     [
@@ -842,8 +760,8 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
-     "your verdict, Germany or USA."
+     "line08_o0_s99.wav",
+     "Your verdict, Germany or USA."
     ]
    ]
   }
@@ -853,15 +771,15 @@
    "i": 0,
    "who": "nz",
    "voice": "Zoey",
-   "text": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly.",
+   "text": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed.",
    "options": [
-    "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly."
+    "Kiwi fruit. Kiwi bird. Kiwi people. Case closed."
    ],
    "wer": [
     0.0,
     0.0
    ],
-   "heard": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly.",
+   "heard": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed.",
    "take": "line00_o0_s4242.wav",
    "all": [
     [
@@ -870,7 +788,7 @@
       0.0
      ],
      "line00_o0_s4242.wav",
-     "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly."
+     "Kiwi fruit. Kiwi bird. Kiwi people. Case closed."
     ],
     [
      [
@@ -878,7 +796,7 @@
       0.0
      ],
      "line00_o0_s7.wav",
-     "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly."
+     "Kiwi fruit, kiwi bird, kiwi people. Case closed."
     ],
     [
      [
@@ -886,7 +804,7 @@
       0.0
      ],
      "line00_o0_s99.wav",
-     "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly."
+     "kiwi fruit, kiwi bird, kiwi people. Case closed."
     ]
    ]
   },
@@ -933,47 +851,6 @@
   },
   {
    "i": 2,
-   "who": "nz",
-   "voice": "Zoey",
-   "text": "WHAT?! It grows everywhere here!",
-   "options": [
-    "WHAT?! It grows everywhere here!"
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "What? It grows everywhere here.",
-   "take": "line02_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s4242.wav",
-     "What? It grows everywhere here."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s7.wav",
-     "What? It grows everywhere here."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line02_o0_s99.wav",
-     "What? It grows everywhere here."
-    ]
-   ]
-  },
-  {
-   "i": 3,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Objection noted. Ignored. China, prove it.",
@@ -985,14 +862,14 @@
     0.0
    ],
    "heard": "Objection noted. Ignored. China. Prove it.",
-   "take": "line03_o0_s4242.wav",
+   "take": "line02_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line03_o0_s4242.wav",
+     "line02_o0_s4242.wav",
      "Objection noted. Ignored. China. Prove it."
     ],
     [
@@ -1000,7 +877,7 @@
       0.0,
       0.0
      ],
-     "line03_o0_s7.wav",
+     "line02_o0_s7.wav",
      "Objection noted. Ignored. China. Prove it."
     ],
     [
@@ -1008,13 +885,13 @@
       0.0,
       0.0
      ],
-     "line03_o0_s99.wav",
+     "line02_o0_s99.wav",
      "Objection noted. Ignored. China. Prove it."
     ]
    ]
   },
   {
-   "i": 4,
+   "i": 3,
    "who": "cn",
    "voice": "Alfie",
    "text": "Yangtze valley. We called it yangtao. You called it Chinese gooseberry.",
@@ -1027,14 +904,22 @@
     0.034
    ],
    "heard": "Yangtze Valley. We called it Yangtze. You called it Chinese gooseberry.",
-   "take": "line04_o0_s99.wav",
+   "take": "line03_o0_s7.wav",
    "all": [
     [
      [
       0.091,
       0.034
      ],
-     "line04_o0_s99.wav",
+     "line03_o0_s7.wav",
+     "Yangtze Valley. We called it Yangtze. You called it Chinese gooseberry."
+    ],
+    [
+     [
+      0.091,
+      0.034
+     ],
+     "line03_o0_s99.wav",
      "Yangtze Valley. We called it Yangtze. You called it Chinese gooseberry."
     ],
     [
@@ -1042,7 +927,7 @@
       0.182,
       0.0
      ],
-     "line04_o0_s4242.wav",
+     "line03_o0_s4242.wav",
      "Yangtze Valley. We called it Yang Tao. You called it Chinese gooseberry."
     ],
     [
@@ -1050,7 +935,7 @@
       0.182,
       0.0
      ],
-     "line04_o1_s4242.wav",
+     "line03_o1_s4242.wav",
      "Yangtze Valley. We called it Yang Tao. You called it Chinese gooseberry."
     ],
     [
@@ -1058,7 +943,7 @@
       0.182,
       0.0
      ],
-     "line04_o1_s99.wav",
+     "line03_o1_s99.wav",
      "Yangtze Valley. We called it Yang Tao. You called it Chinese gooseberry."
     ],
     [
@@ -1066,21 +951,13 @@
       0.182,
       0.052
      ],
-     "line04_o1_s7.wav",
-     "Yangtze Valley. We called it Yangtze Tao. You called it Chinese gooseberry."
-    ],
-    [
-     [
-      0.273,
-      0.034
-     ],
-     "line04_o0_s7.wav",
-     "Yangse Valley. We called it Yang Tao. You called it Chinese gooseberry."
+     "line03_o1_s7.wav",
+     "Yangtze Valley. We called it Yangtze Tao. You called it Chinese Gooseberry."
     ]
    ]
   },
   {
-   "i": 5,
+   "i": 4,
    "who": "nz",
    "voice": "Zoey",
    "text": "Okay... a teacher brought the seeds over in nineteen oh four.",
@@ -1092,14 +969,14 @@
     0.298
    ],
    "heard": "Okay, a teacher brought the seeds over in 1904.",
-   "take": "line05_o0_s4242.wav",
+   "take": "line04_o0_s4242.wav",
    "all": [
     [
      [
       0.273,
       0.298
      ],
-     "line05_o0_s4242.wav",
+     "line04_o0_s4242.wav",
      "Okay, a teacher brought the seeds over in 1904."
     ],
     [
@@ -1107,7 +984,7 @@
       0.273,
       0.298
      ],
-     "line05_o0_s7.wav",
+     "line04_o0_s7.wav",
      "Okay, a teacher brought the seeds over in 1904."
     ],
     [
@@ -1115,13 +992,13 @@
       0.273,
       0.298
      ],
-     "line05_o0_s99.wav",
+     "line04_o0_s99.wav",
      "Okay, a teacher brought the seeds over in 1904."
     ]
    ]
   },
   {
-   "i": 6,
+   "i": 5,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "And in nineteen fifty nine, exporters wanted a new name. First pick? Melonette.",
@@ -1133,118 +1010,168 @@
     0.317
    ],
    "heard": "And in 1959, exporters wanted a new name. First pick, Melanet.",
-   "take": "line06_o0_s4242.wav",
+   "take": "line05_o0_s4242.wav",
    "all": [
     [
      [
       0.308,
       0.317
      ],
-     "line06_o0_s4242.wav",
+     "line05_o0_s4242.wav",
      "And in 1959, exporters wanted a new name. First pick, Melanet."
     ],
     [
      [
       0.308,
       0.317
+     ],
+     "line05_o0_s7.wav",
+     "And in 1959, exporters wanted a new name. First pick, Melanet."
+    ],
+    [
+     [
+      0.308,
+      0.317
+     ],
+     "line05_o0_s99.wav",
+     "And in 1959, exporters wanted a new name. First pick, Melanet."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "cn",
+   "voice": "Alfie",
+   "text": "Melonette? Bro, what?",
+   "options": [
+    "Melonette?! Bro, what?!",
+    "Mel-uh-net?! Bro, what?!",
+    "Melon-ette?! Bro, what?!"
+   ],
+   "wer": [
+    0.333,
+    0.062
+   ],
+   "heard": "Melanette? Bro, what?",
+   "take": "line06_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.062
      ],
      "line06_o0_s7.wav",
-     "And in 1959, exporters wanted a new name. First pick, Melanet."
+     "Melanette? Bro, what?"
     ],
     [
      [
-      0.308,
-      0.317
+      0.333,
+      0.062
      ],
      "line06_o0_s99.wav",
-     "And in 1959, exporters wanted a new name. First pick, Melanet."
+     "Melanette? Bro, what?"
+    ],
+    [
+     [
+      0.333,
+      0.062
+     ],
+     "line06_o2_s7.wav",
+     "Melanette? Bro, what?"
+    ],
+    [
+     [
+      0.333,
+      0.062
+     ],
+     "line06_o2_s99.wav",
+     "Melanette? Bro, what?"
+    ],
+    [
+     [
+      0.667,
+      0.312
+     ],
+     "line06_o0_s4242.wav",
+     "Melanette? Bro, what, what?"
+    ],
+    [
+     [
+      0.667,
+      0.312
+     ],
+     "line06_o2_s4242.wav",
+     "Melanette? Bro, what, what?"
+    ],
+    [
+     [
+      0.667,
+      0.438
+     ],
+     "line06_o1_s7.wav",
+     "Melunet? Bro, what, what?"
+    ],
+    [
+     [
+      0.667,
+      0.5
+     ],
+     "line06_o1_s4242.wav",
+     "Mellunet. Bro, what, what?"
+    ],
+    [
+     [
+      0.667,
+      0.5
+     ],
+     "line06_o1_s99.wav",
+     "Mellunet? Bro, what? What?"
     ]
    ]
   },
   {
    "i": 7,
-   "who": "cn",
-   "voice": "Alfie",
-   "text": "MELONETTE?!",
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "China grew it. New Zealand named it.",
    "options": [
-    "MELONETTE?!"
+    "China grew it. New Zealand named it."
    ],
    "wer": [
-    1.0,
-    0.333
+    0.0,
+    0.0
    ],
-   "heard": "Melonsie.",
-   "take": "line07_o0_s99.wav",
+   "heard": "China grew it. New Zealand named it.",
+   "take": "line07_o0_s4242.wav",
    "all": [
     [
      [
-      1.0,
-      0.333
-     ],
-     "line07_o0_s99.wav",
-     "Melonsie."
-    ],
-    [
-     [
-      1.0,
-      0.444
+      0.0,
+      0.0
      ],
      "line07_o0_s4242.wav",
-     "melonsay."
+     "China grew it. New Zealand named it."
     ],
     [
      [
-      1.0,
-      0.556
+      0.0,
+      0.0
      ],
      "line07_o0_s7.wav",
-     "Melansey."
+     "China grew it. New Zealand named it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "China grew it. New Zealand named it."
     ]
    ]
   },
   {
    "i": 8,
-   "who": "un",
-   "voice": "Sir Bramwell",
-   "text": "China grew it. New Zealand named it. Melonette almost ruined it.",
-   "options": [
-    "China grew it. New Zealand named it. Melonette almost ruined it."
-   ],
-   "wer": [
-    0.091,
-    0.059
-   ],
-   "heard": "China grew it. New Zealand named it. Melanet almost ruined it.",
-   "take": "line08_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.091,
-      0.059
-     ],
-     "line08_o0_s4242.wav",
-     "China grew it. New Zealand named it. Melanet almost ruined it."
-    ],
-    [
-     [
-      0.091,
-      0.059
-     ],
-     "line08_o0_s7.wav",
-     "China grew it. New Zealand named it. Melanet almost ruined it."
-    ],
-    [
-     [
-      0.091,
-      0.059
-     ],
-     "line08_o0_s99.wav",
-     "China grew it. New Zealand named it. Melanet almost ruined it."
-    ]
-   ]
-  },
-  {
-   "i": 9,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? China or New Zealand?",
@@ -1256,14 +1183,14 @@
     0.0
    ],
    "heard": "Your verdict? China or New Zealand?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? China or New Zealand?"
     ],
     [
@@ -1271,7 +1198,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? China or New Zealand?"
     ],
     [
@@ -1279,7 +1206,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "Your verdict? China or New Zealand?"
     ]
    ]
@@ -1452,47 +1379,6 @@
   },
   {
    "i": 4,
-   "who": "jp",
-   "voice": "Maeve",
-   "text": "Green beans?! Bro, that's a side dish.",
-   "options": [
-    "Green beans?! Bro, that's a side dish."
-   ],
-   "wer": [
-    0.0,
-    0.0
-   ],
-   "heard": "Green beans? Bro, that's a side dish.",
-   "take": "line04_o0_s4242.wav",
-   "all": [
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s4242.wav",
-     "Green beans? Bro, that's a side dish."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s7.wav",
-     "Green beans? Bro, that's a side dish."
-    ],
-    [
-     [
-      0.0,
-      0.0
-     ],
-     "line04_o0_s99.wav",
-     "Green beans? Bro, that's a side dish."
-    ]
-   ]
-  },
-  {
-   "i": 5,
    "who": "pt",
    "voice": "Lottie",
    "text": "Peixinhos da horta. Little fish of the garden.",
@@ -1506,14 +1392,14 @@
     0.081
    ],
    "heard": "Paisinios da Horta, little fish of the garden.",
-   "take": "line05_o2_s4242.wav",
+   "take": "line04_o2_s4242.wav",
    "all": [
     [
      [
       0.125,
       0.081
      ],
-     "line05_o2_s4242.wav",
+     "line04_o2_s4242.wav",
      "Paisinios da Horta, little fish of the garden."
     ],
     [
@@ -1521,7 +1407,7 @@
       0.125,
       0.081
      ],
-     "line05_o2_s7.wav",
+     "line04_o2_s7.wav",
      "Paisinios da Horta, little fish of the garden."
     ],
     [
@@ -1529,7 +1415,7 @@
       0.125,
       0.081
      ],
-     "line05_o2_s99.wav",
+     "line04_o2_s99.wav",
      "Paisinios da Horta, little fish of the garden."
     ],
     [
@@ -1537,7 +1423,7 @@
       0.25,
       0.108
      ],
-     "line05_o0_s7.wav",
+     "line04_o0_s7.wav",
      "Piki News, Da Horta, Little Fish of the Garden."
     ],
     [
@@ -1545,45 +1431,45 @@
       0.25,
       0.108
      ],
-     "line05_o0_s99.wav",
+     "line04_o0_s99.wav",
      "Pekinghu's Da Horta, little fish of the garden."
     ],
     [
      [
-      0.375,
-      0.297
+      0.25,
+      0.135
      ],
-     "line05_o1_s4242.wav",
-     "Paisingouche d'Aute, Little Fish of the Garden"
+     "line04_o0_s4242.wav",
+     "Pthi News, Da Horta, Little Fish of the Garden."
     ],
     [
      [
       0.375,
       0.297
      ],
-     "line05_o1_s7.wav",
+     "line04_o1_s4242.wav",
      "Paisingouche d'Aute, little fish of the garden."
     ],
     [
      [
-      0.5,
-      0.216
+      0.375,
+      0.297
      ],
-     "line05_o0_s4242.wav",
-     "Pee-thee News, Dar Horta, Little Fish of the Garden"
+     "line04_o1_s7.wav",
+     "Paisingouche d'Aute, little fish of the garden."
     ],
     [
      [
       0.5,
       0.243
      ],
-     "line05_o1_s99.wav",
-     "Peking-Ust-Dau-Aute, little fish of the garden."
+     "line04_o1_s99.wav",
+     "Peking-Ust-Dau-Aute, Little Fish of the Garden"
     ]
    ]
   },
   {
-   "i": 6,
+   "i": 5,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
@@ -1595,7 +1481,72 @@
     0.0,
     0.0
    ],
-   "heard": "And the name? The story goes it's Latin. Tempora. Fasting days. No meat.",
+   "heard": "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "And the name? The story goes it's Latin. Tempora. Fasting days, no meat."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "And the name? The story goes it's Latin. Tempora. Fasting days. No meat."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "And the name? The story goes it's Latin. Tempora. Fasting days, no meat."
+    ],
+    [
+     [
+      0.071,
+      0.019
+     ],
+     "line05_o1_s4242.wav",
+     "And the name? The story goes it's Latin. Temporar. Fasting days. No meat."
+    ],
+    [
+     [
+      0.071,
+      0.019
+     ],
+     "line05_o1_s7.wav",
+     "And the name? The story goes it's Latin. Tempor\u00e0. Fasting days. No meat."
+    ],
+    [
+     [
+      0.071,
+      0.019
+     ],
+     "line05_o1_s99.wav",
+     "And the name? The story goes it's Latin. Tempor\u00e0. Fasting days, no meat."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "jp",
+   "voice": "Maeve",
+   "text": "Wait. So it was fasting food?!",
+   "options": [
+    "Wait. So it was fasting food?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Wait, so it was fasting food.",
    "take": "line06_o0_s4242.wav",
    "all": [
     [
@@ -1604,7 +1555,7 @@
       0.0
      ],
      "line06_o0_s4242.wav",
-     "And the name? The story goes it's Latin. Tempora. Fasting days. No meat."
+     "Wait, so it was fasting food."
     ],
     [
      [
@@ -1612,7 +1563,7 @@
       0.0
      ],
      "line06_o0_s7.wav",
-     "And the name? The story goes it's Latin. Tempora. Fasting days. No meat."
+     "Wait, so it was fasting food."
     ],
     [
      [
@@ -1620,77 +1571,12 @@
       0.0
      ],
      "line06_o0_s99.wav",
-     "And the name? The story goes it's Latin. Tempora. Fasting days, no meat."
-    ],
-    [
-     [
-      0.071,
-      0.019
-     ],
-     "line06_o1_s4242.wav",
-     "And the name? The story goes it's Latin. Tempor\u00e0. Fasting days, no meat."
-    ],
-    [
-     [
-      0.071,
-      0.019
-     ],
-     "line06_o1_s7.wav",
-     "And the name? The story goes it's Latin. Tempor\u00e0. Fasting days. No meat."
-    ],
-    [
-     [
-      0.071,
-      0.019
-     ],
-     "line06_o1_s99.wav",
-     "And the name? The story goes it's Latin. Tempor\u00e0. Fasting days, no meat."
+     "Wait. So it was fasting food."
     ]
    ]
   },
   {
    "i": 7,
-   "who": "jp",
-   "voice": "Maeve",
-   "text": "So it was DIET food?",
-   "options": [
-    "So it was DIET food?"
-   ],
-   "wer": [
-    0.2,
-    0.133
-   ],
-   "heard": "so it was DIY food.",
-   "take": "line07_o0_s7.wav",
-   "all": [
-    [
-     [
-      0.2,
-      0.133
-     ],
-     "line07_o0_s7.wav",
-     "so it was DIY food."
-    ],
-    [
-     [
-      0.2,
-      0.2
-     ],
-     "line07_o0_s4242.wav",
-     "so it was dear food."
-    ],
-    [
-     [
-      0.4,
-      0.133
-     ],
-     "line07_o0_s99.wav",
-     "so it was DIA eat food."
-    ]
-   ]
-  },
-  {
-   "i": 8,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Portugal brought the batter. Japan made it light. Lent made it happen.",
@@ -1702,14 +1588,14 @@
     0.0
    ],
    "heard": "Portugal brought the batter. Japan made it light. Lent made it happen.",
-   "take": "line08_o0_s4242.wav",
+   "take": "line07_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line08_o0_s4242.wav",
+     "line07_o0_s4242.wav",
      "Portugal brought the batter. Japan made it light. Lent made it happen."
     ],
     [
@@ -1717,7 +1603,7 @@
       0.0,
       0.0
      ],
-     "line08_o0_s7.wav",
+     "line07_o0_s7.wav",
      "Portugal brought the batter. Japan made it light. Lent made it happen."
     ],
     [
@@ -1725,13 +1611,13 @@
       0.0,
       0.0
      ],
-     "line08_o0_s99.wav",
+     "line07_o0_s99.wav",
      "Portugal brought the batter. Japan made it light. Lent made it happen."
     ]
    ]
   },
   {
-   "i": 9,
+   "i": 8,
    "who": "un",
    "voice": "Sir Bramwell",
    "text": "Your verdict? Japan or Portugal?",
@@ -1743,14 +1629,14 @@
     0.0
    ],
    "heard": "Your verdict? Japan or Portugal?",
-   "take": "line09_o0_s4242.wav",
+   "take": "line08_o0_s4242.wav",
    "all": [
     [
      [
       0.0,
       0.0
      ],
-     "line09_o0_s4242.wav",
+     "line08_o0_s4242.wav",
      "Your verdict? Japan or Portugal?"
     ],
     [
@@ -1758,7 +1644,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s7.wav",
+     "line08_o0_s7.wav",
      "Your verdict? Japan or Portugal?"
     ],
     [
@@ -1766,7 +1652,7 @@
       0.0,
       0.0
      ],
-     "line09_o0_s99.wav",
+     "line08_o0_s99.wav",
      "Your verdict? Japan or Portugal?"
     ]
    ]

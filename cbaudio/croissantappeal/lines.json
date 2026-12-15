@@ -46,25 +46,16 @@
  },
  {
   "i": 5,
-  "who": "at",
-  "voice": "Russell",
-  "text": "Wait. Is that... true?",
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "True. But. What do French bakeries call croissants? Viennoiserie.",
   "options": [
-   "Wait. Is that... true?"
+   "True. But. What do French bakeries call croissants? Viennoiserie.",
+   "True. But. What do French bakeries call croissants? Vee-en-wah-zuh-ree."
   ]
  },
  {
   "i": 6,
-  "who": "un",
-  "voice": "Sir Bramwell",
-  "text": "It is. But. Look what French bakeries call croissants. Viennoiserie.",
-  "options": [
-   "It is. But. Look what French bakeries call croissants. Viennoiserie.",
-   "It is. But. Look what French bakeries call croissants. Vee-en-wah-zuh-ree."
-  ]
- },
- {
-  "i": 7,
   "who": "at",
   "voice": "Russell",
   "text": "Vienna stuff. Say it again, France. Slowly.",
@@ -73,7 +64,7 @@
   ]
  },
  {
-  "i": 8,
+  "i": 7,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Appeal half granted. France made it flaky. Your own label says Vienna.",
@@ -82,7 +73,7 @@
   ]
  },
  {
-  "i": 9,
+  "i": 8,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Your verdict? France or Austria?",

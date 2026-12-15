@@ -37,15 +37,6 @@
  },
  {
   "i": 4,
-  "who": "jp",
-  "voice": "Maeve",
-  "text": "Green beans?! Bro, that's a side dish.",
-  "options": [
-   "Green beans?! Bro, that's a side dish."
-  ]
- },
- {
-  "i": 5,
   "who": "pt",
   "voice": "Lottie",
   "text": "Peixinhos da horta. Little fish of the garden.",
@@ -56,7 +47,7 @@
   ]
  },
  {
-  "i": 6,
+  "i": 5,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
@@ -66,7 +57,7 @@
   ]
  },
  {
-  "i": 7,
+  "i": 6,
   "who": "jp",
   "voice": "Maeve",
   "text": "Wait. So it was fasting food?!",
@@ -75,7 +66,7 @@
   ]
  },
  {
-  "i": 8,
+  "i": 7,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Portugal brought the batter. Japan made it light. Lent made it happen.",
@@ -84,7 +75,7 @@
   ]
  },
  {
-  "i": 9,
+  "i": 8,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Your verdict? Japan or Portugal?",

@@ -12,9 +12,9 @@
   "i": 1,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "Speed trial! Ten seconds a claim. Germany, proof.",
+  "text": "Speed trial! Germany, proof. Fast.",
   "options": [
-   "Speed trial! Ten seconds a claim. Germany, proof."
+   "Speed trial! Germany, proof. Fast."
   ]
  },
  {
@@ -46,15 +46,6 @@
  },
  {
   "i": 5,
-  "who": "de",
-  "voice": "Spencer",
-  "text": "Bro, you just made my argument for me.",
-  "options": [
-   "Bro, you just made my argument for me."
-  ]
- },
- {
-  "i": 6,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Last one. Guinea pig. Who owns it?",
@@ -63,7 +54,7 @@
   ]
  },
  {
-  "i": 7,
+  "i": 6,
   "who": "us",
   "voice": "Easton",
   "text": "Guinea! It's in the... oh no.",
@@ -72,16 +63,16 @@
   ]
  },
  {
-  "i": 8,
+  "i": 7,
   "who": "un",
   "voice": "Sir Bramwell",
-  "text": "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here.",
+  "text": "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here.",
   "options": [
-   "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here."
+   "Not from Guinea. Not a pig. It's from Peru. And Peru isn't even here."
   ]
  },
  {
-  "i": 9,
+  "i": 8,
   "who": "un",
   "voice": "Sir Bramwell",
   "text": "Your verdict? Germany or USA?",
