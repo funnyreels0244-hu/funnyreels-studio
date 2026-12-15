@@ -210,7 +210,7 @@
    "time": "13:00",
    "pf": "yt",
    "slug": "golf",
-   "status": "pending"
+   "status": "missed_requeued_by_strategist"
   },
   {
    "date": "2026-12-14",
@@ -498,6 +498,13 @@
    "time": "18:00",
    "slug": "hawaiian",
    "status": "metricool:467331920"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "golf",
+   "status": "pending"
   }
  ],
  "tt_used": [
