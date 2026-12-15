@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "Chinese checkers. Ours. Not Chinese. Not checkers.",
+  "options": [
+   "Chinese checkers. Ours. Not Chinese. Not checkers."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Speed trial! Ten seconds a claim. Germany, proof.",
+  "options": [
+   "Speed trial! Ten seconds a claim. Germany, proof."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "Eighteen ninety two. Shtern Halma. Star board. Then America slapped China on the box.",
+  "options": [
+   "Eighteen ninety two. Shtern Halma. Star board. Then America slapped China on the box."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "us",
+  "voice": "Easton",
+  "text": "Okay that's fair. But Jerusalem artichoke? MINE.",
+  "options": [
+   "Okay that's fair. But Jerusalem artichoke? MINE."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "us",
+  "voice": "Easton",
+  "text": "Native plant. Not from Jerusalem. Not even an artichoke. It's a sunflower!",
+  "options": [
+   "Native plant. Not from Jerusalem. Not even an artichoke. It's a sunflower!"
+  ]
+ },
+ {
+  "i": 5,
+  "who": "de",
+  "voice": "Spencer",
+  "text": "Bro, you just made my argument for me.",
+  "options": [
+   "Bro, you just made my argument for me."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Last one. Guinea pig. Who owns it?",
+  "options": [
+   "Last one. Guinea pig. Who owns it?"
+  ]
+ },
+ {
+  "i": 7,
+  "who": "us",
+  "voice": "Easton",
+  "text": "Guinea! It's in the... oh no.",
+  "options": [
+   "Guinea! It's in the... oh no."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here.",
+  "options": [
+   "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Germany or USA?",
+  "options": [
+   "Your verdict? Germany or USA?"
+  ]
+ }
+]

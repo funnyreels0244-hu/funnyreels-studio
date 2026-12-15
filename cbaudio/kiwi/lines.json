@@ -1,0 +1,93 @@
+[
+ {
+  "i": 0,
+  "who": "nz",
+  "voice": "Zoey",
+  "text": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly.",
+  "options": [
+   "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Bro. That's MY fruit. You just put a bird on it.",
+  "options": [
+   "Bro. That's MY fruit. You just put a bird on it."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "nz",
+  "voice": "Zoey",
+  "text": "WHAT?! It grows everywhere here!",
+  "options": [
+   "WHAT?! It grows everywhere here!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Objection noted. Ignored. China, prove it.",
+  "options": [
+   "Objection noted. Ignored. China, prove it."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "Yangtze valley. We called it yangtao. You called it Chinese gooseberry.",
+  "options": [
+   "Yangtze valley. We called it yang-tao. You called it Chinese gooseberry.",
+   "Yang-tsee valley. We called it yahng-tow. You called it Chinese gooseberry."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "nz",
+  "voice": "Zoey",
+  "text": "Okay... a teacher brought the seeds over in nineteen oh four.",
+  "options": [
+   "Okay... a teacher brought the seeds over in nineteen oh four."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "And in nineteen fifty nine, exporters wanted a new name. First pick? Melonette.",
+  "options": [
+   "And in nineteen fifty nine, exporters wanted a new name. First pick? Melonette."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "cn",
+  "voice": "Alfie",
+  "text": "MELONETTE?!",
+  "options": [
+   "MELONETTE?!"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "China grew it. New Zealand named it. Melonette almost ruined it.",
+  "options": [
+   "China grew it. New Zealand named it. Melonette almost ruined it."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? China or New Zealand?",
+  "options": [
+   "Your verdict? China or New Zealand?"
+  ]
+ }
+]

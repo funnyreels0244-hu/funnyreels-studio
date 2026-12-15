@@ -1,0 +1,95 @@
+[
+ {
+  "i": 0,
+  "who": "pt",
+  "voice": "Lottie",
+  "text": "Japan, that crispy shrimp you love? You're welcome.",
+  "options": [
+   "Japan, that crispy shrimp you love? You're welcome."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "jp",
+  "voice": "Maeve",
+  "text": "Excuse me?! Tempura is the most Japanese food ever.",
+  "options": [
+   "Excuse me?! Tempura is the most Japanese food ever."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Silence in my court! Portugal. Where is this coming from?",
+  "options": [
+   "Silence in my court! Portugal. Where is this coming from?"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "pt",
+  "voice": "Lottie",
+  "text": "Our missionaries landed here. Fried green beans in batter.",
+  "options": [
+   "Our missionaries landed here. Fried green beans in batter."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "jp",
+  "voice": "Maeve",
+  "text": "Green beans?! Bro, that's a side dish.",
+  "options": [
+   "Green beans?! Bro, that's a side dish."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "pt",
+  "voice": "Lottie",
+  "text": "Peixinhos da horta. Little fish of the garden.",
+  "options": [
+   "Peixinhos da horta. Little fish of the garden.",
+   "Pay-sheen-yoosh da or-ta. Little fish of the garden.",
+   "Pie-sheen-yos da horta. Little fish of the garden."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
+  "options": [
+   "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
+   "And the name? The story goes it's Latin. Tem-po-ra. Fasting days, no meat."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "jp",
+  "voice": "Maeve",
+  "text": "So it was DIET food?",
+  "options": [
+   "So it was DIET food?"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Portugal brought the batter. Japan made it light. Lent made it happen.",
+  "options": [
+   "Portugal brought the batter. Japan made it light. Lent made it happen."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Japan or Portugal?",
+  "options": [
+   "Your verdict? Japan or Portugal?"
+  ]
+ }
+]

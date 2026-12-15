@@ -1,0 +1,93 @@
+[
+ {
+  "i": 0,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "Appeal! Case four was rigged. I have new evidence.",
+  "options": [
+   "Appeal! Case four was rigged. I have new evidence."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "at",
+  "voice": "Russell",
+  "text": "Rigged? You lost to an army officer with a bakery.",
+  "options": [
+   "Rigged? You lost to an army officer with a bakery."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Sit DOWN. Both of you. France, go.",
+  "options": [
+   "Sit DOWN. Both of you. France, go."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "Your kipferl was bread. Soft. Boring. No layers.",
+  "options": [
+   "Your kipferl was bread. Soft. Boring. No layers."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "fr",
+  "voice": "Hugh",
+  "text": "The flaky butter layers? First written in French cookbooks. Early nineteen hundreds.",
+  "options": [
+   "The flaky butter layers? First written in French cookbooks. Early nineteen hundreds."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "at",
+  "voice": "Russell",
+  "text": "Wait. Is that... true?",
+  "options": [
+   "Wait. Is that... true?"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "It is. But. Look what French bakeries call croissants. Viennoiserie.",
+  "options": [
+   "It is. But. Look what French bakeries call croissants. Viennoiserie.",
+   "It is. But. Look what French bakeries call croissants. Vee-en-wah-zuh-ree."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "at",
+  "voice": "Russell",
+  "text": "Vienna stuff. Say it again, France. Slowly.",
+  "options": [
+   "Vienna stuff. Say it again, France. Slowly."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Appeal half granted. France made it flaky. Your own label says Vienna.",
+  "options": [
+   "Appeal half granted. France made it flaky. Your own label says Vienna."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? France or Austria?",
+  "options": [
+   "Your verdict? France or Austria?"
+  ]
+ }
+]
