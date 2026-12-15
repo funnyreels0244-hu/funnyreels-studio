@@ -1,0 +1,139 @@
+{
+ "title": "WHO INVENTED\nTEMPURA?",
+ "badge": "COUNTRY COURT · CASE 30",
+ "theme": {
+  "seed": 30,
+  "sky": [
+   [
+    250,
+    170,
+    140
+   ],
+   [
+    255,
+    230,
+    200
+   ]
+  ],
+  "hill": [
+   120,
+   150,
+   90
+  ],
+  "ground": [
+   190,
+   160,
+   120
+  ]
+ },
+ "cast": {
+  "jp": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Maeve",
+   "name": "JAPAN"
+  },
+  "pt": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Lottie",
+   "name": "PORTUGAL"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "pt",
+   "text": "Japan, that crispy shrimp you love? You're welcome.",
+   "mood": "smug"
+  },
+  {
+   "who": "jp",
+   "text": "Excuse me?! Tempura is the most Japanese food ever.",
+   "mood": "angry",
+   "react": {
+    "pt": "smug"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Silence in my court! Portugal. Where is this coming from?",
+   "mood": "angry",
+   "react": {
+    "jp": "neutral",
+    "pt": "neutral"
+   }
+  },
+  {
+   "who": "pt",
+   "text": "Our missionaries landed here. Fried green beans in batter.",
+   "mood": "happy",
+   "scene": "kyoto",
+   "place": "NAGASAKI, JAPAN · 1500s"
+  },
+  {
+   "who": "jp",
+   "text": "Green beans?! Bro, that's a side dish.",
+   "mood": "shock",
+   "react": {
+    "pt": "angry"
+   }
+  },
+  {
+   "who": "pt",
+   "text": "Peixinhos da horta. Little fish of the garden.",
+   "mood": "smug",
+   "say_options": [
+    "Peixinhos da horta. Little fish of the garden.",
+    "Pay-sheen-yoosh da or-ta. Little fish of the garden.",
+    "Pie-sheen-yos da horta. Little fish of the garden."
+   ],
+   "check": "Peixinhos da horta. Little fish of the garden.",
+   "react": {
+    "jp": "sad"
+   }
+  },
+  {
+   "who": "un",
+   "text": "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
+   "mood": "smug",
+   "say_options": [
+    "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
+    "And the name? The story goes it's Latin. Tem-po-ra. Fasting days, no meat."
+   ],
+   "check": "And the name? The story goes it's Latin. Tempora. Fasting days, no meat.",
+   "react": {
+    "jp": "shock",
+    "pt": "shock"
+   }
+  },
+  {
+   "who": "jp",
+   "text": "So it was DIET food?",
+   "mood": "shock"
+  },
+  {
+   "who": "un",
+   "text": "Portugal brought the batter. Japan made it light. Lent made it happen.",
+   "mood": "happy",
+   "react": {
+    "jp": "happy",
+    "pt": "happy"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Japan or Portugal?",
+   "mood": "happy"
+  }
+ ]
+}
