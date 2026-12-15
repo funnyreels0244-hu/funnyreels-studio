@@ -89,22 +89,14 @@
    "say": "The flaky butter layers? First written in French cookbooks. Early nineteen hundreds."
   },
   {
-   "who": "at",
-   "text": "Wait. Is that... true?",
-   "mood": "shock",
-   "react": {
-    "fr": "smug"
-   }
-  },
-  {
    "who": "un",
-   "text": "It is. BUT. Look what French bakeries call croissants. Viennoiserie.",
+   "text": "True. BUT. What do French bakeries call croissants? Viennoiserie.",
    "mood": "smug",
    "say_options": [
-    "It is. But. Look what French bakeries call croissants. Viennoiserie.",
-    "It is. But. Look what French bakeries call croissants. Vee-en-wah-zuh-ree."
+    "True. But. What do French bakeries call croissants? Viennoiserie.",
+    "True. But. What do French bakeries call croissants? Vee-en-wah-zuh-ree."
    ],
-   "check": "It is. But. Look what French bakeries call croissants. Viennoiserie.",
+   "check": "True. But. What do French bakeries call croissants? Viennoiserie.",
    "react": {
     "fr": "shock",
     "at": "happy"
