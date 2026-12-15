@@ -116,8 +116,14 @@
   },
   {
    "who": "cn",
-   "text": "MELONETTE?!",
+   "text": "MELONETTE?! Bro, what?!",
    "mood": "shock",
+   "say_options": [
+    "Melonette?! Bro, what?!",
+    "Mel-uh-net?! Bro, what?!",
+    "Melon-ette?! Bro, what?!"
+   ],
+   "check": "Melonette? Bro, what?",
    "react": {
     "nz": "sad"
    }
