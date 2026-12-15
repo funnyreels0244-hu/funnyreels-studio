@@ -132,6 +132,30 @@
    "yt_desc": "1814, germany. a horn player named heinrich stölzel puts valves on the horn. france is not having a good day. court ruled. who's actually right? 🇫🇷 or 🇩🇪 👇\nai voices\n\n#shorts #countryballs #history #frenchtoast",
    "ig_cap": "1814, germany. a horn player named heinrich stölzel puts valves on the horn. france is not having a good day 😭 country court. pick a side 🇫🇷 or 🇩🇪 👇 ai voices\n\n#countryballs #history #frenchtoast",
    "tt_cap": "france vs germany speed trial in country court 😭 who's right 👇 #countryballs #history #frenchtoast #storytime"
+  },
+  "kiwi": {
+   "yt_title": "Who Invented Kiwi: China or New Zealand? 🥝 | Country Court",
+   "yt_desc": "1959, auckland. a fruit company needs a new name for the chinese gooseberry. their first idea was not great. court ruled. who's actually right? 🇨🇳 or 🇳🇿 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #kiwi",
+   "ig_cap": "1959, auckland. a fruit company needs a new name for the chinese gooseberry and their first pick was... melonette 😭 country court. pick a side 🇨🇳 or 🇳🇿 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #kiwi",
+   "tt_cap": "china vs new zealand over the kiwi in country court 😭 who's right 👇 #countryballs #history #kiwi #storytime"
+  },
+  "tempura": {
+   "yt_title": "Who Invented Tempura: Japan or Portugal? 🍤 | Country Court",
+   "yt_desc": "1500s, nagasaki. portuguese missionaries show up with fried green beans in batter. japan is not ready for this. court ruled. who's actually right? 🇯🇵 or 🇵🇹 👇\nai voices\n\n#shorts #countryballs #history #tempura",
+   "ig_cap": "1500s, nagasaki. portuguese missionaries show up frying green beans in batter and japan's favorite food is never the same 😭 country court. pick a side 🇯🇵 or 🇵🇹 👇 ai voices\n\n#countryballs #history #tempura",
+   "tt_cap": "japan vs portugal over tempura in country court 😭 who's right 👇 #countryballs #history #tempura #storytime"
+  },
+  "croissantappeal": {
+   "yt_title": "Who Made the Croissant: France or Austria? 🥐 | Country Court Appeal",
+   "yt_desc": "early 1900s, paris. french bakers swap the kipferl's bread dough for flaky butter layers. france appealed case 4. court ruled. who's actually right? 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #croissant",
+   "ig_cap": "early 1900s, paris. french bakers give the austrian kipferl flaky butter layers. france appealed case 4 😭 country court. pick a side 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
+   "tt_cap": "france appealed the croissant case in country court 😭 who's right 👇 #countryballs #history #croissant #storytime"
+  },
+  "fakenames": {
+   "yt_title": "Whose Name Is Lying: Germany or USA? 🤥 | Country Court",
+   "yt_desc": "1892, germany. a game company puts halma on a star board. america renames it chinese checkers. speed trial. who's actually right? 🇩🇪 or 🇺🇸 👇\nai voices\n\n#shorts #countryballs #history #chinesecheckers",
+   "ig_cap": "1892, germany. a game company puts halma on a star board and america calls it chinese checkers 😭 country court speed trial. pick a side 🇩🇪 or 🇺🇸 👇 ai voices\n\n#countryballs #history #chinesecheckers",
+   "tt_cap": "germany vs usa speed trial in country court 😭 who's right 👇 #countryballs #history #chinesecheckers #storytime"
   }
  },
  "plan": [
@@ -504,6 +528,62 @@
    "time": "18:00",
    "pf": "yt",
    "slug": "golf",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "kiwi",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "13:00",
+   "pf": "yt",
+   "slug": "tempura",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "croissantappeal",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:00",
+   "pf": "yt",
+   "slug": "fakenames",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "kiwi",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:00",
+   "pf": "ig",
+   "slug": "tempura",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "croissantappeal",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "10:00",
+   "pf": "ig",
+   "slug": "fakenames",
    "status": "pending"
   }
  ],
