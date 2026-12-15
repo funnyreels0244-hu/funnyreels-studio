@@ -53,7 +53,7 @@
  "lines": [
   {
    "who": "nz",
-   "text": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed, honestly.",
+   "text": "Kiwi fruit. Kiwi bird. Kiwi people. Case closed.",
    "mood": "smug",
    "prop": "plant"
   },
@@ -63,14 +63,6 @@
    "mood": "angry",
    "react": {
     "nz": "shock"
-   }
-  },
-  {
-   "who": "nz",
-   "text": "WHAT?! It grows everywhere here!",
-   "mood": "angry",
-   "react": {
-    "cn": "smug"
    }
   },
   {
@@ -130,7 +122,7 @@
   },
   {
    "who": "un",
-   "text": "China grew it. New Zealand named it. Melonette almost ruined it.",
+   "text": "China grew it. New Zealand named it.",
    "mood": "happy",
    "react": {
     "nz": "happy",
