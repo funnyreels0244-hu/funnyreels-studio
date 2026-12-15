@@ -1,0 +1,127 @@
+{
+ "title": "WHOSE NAME\nIS LYING?",
+ "badge": "COUNTRY COURT · CASE 32",
+ "theme": {
+  "seed": 32,
+  "sky": [
+   [
+    120,
+    140,
+    210
+   ],
+   [
+    215,
+    225,
+    250
+   ]
+  ],
+  "hill": [
+   100,
+   155,
+   110
+  ],
+  "ground": [
+   180,
+   160,
+   125
+  ]
+ },
+ "cast": {
+  "de": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Spencer",
+   "name": "GERMANY"
+  },
+  "us": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Easton",
+   "name": "USA"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "de",
+   "text": "Chinese checkers. Ours. Not Chinese. Not checkers.",
+   "mood": "smug"
+  },
+  {
+   "who": "un",
+   "text": "Speed trial! Ten seconds a claim. Germany, proof.",
+   "mood": "happy",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "de",
+   "text": "1892. Stern-Halma. Star board. Then America slapped China on the box.",
+   "mood": "smug",
+   "say": "Eighteen ninety two. Shtern Halma. Star board. Then America slapped China on the box.",
+   "react": {
+    "us": "sad"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Okay that's fair. But Jerusalem artichoke? MINE.",
+   "mood": "angry",
+   "prop": "plant",
+   "react": {
+    "de": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Native plant. Not from Jerusalem. Not even an artichoke. It's a sunflower!",
+   "mood": "happy"
+  },
+  {
+   "who": "de",
+   "text": "Bro, you just made my argument for me.",
+   "mood": "smug",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Last one. Guinea pig. Who owns it?",
+   "mood": "neutral",
+   "react": {
+    "de": "neutral",
+    "us": "neutral"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Guinea! It's in the... oh no.",
+   "mood": "shock"
+  },
+  {
+   "who": "un",
+   "text": "Not from Guinea. Not a pig. The Andes. Peru wins, and Peru isn't even here.",
+   "mood": "happy",
+   "react": {
+    "de": "shock",
+    "us": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Germany or USA?",
+   "mood": "happy"
+  }
+ ]
+}
