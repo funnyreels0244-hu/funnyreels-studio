@@ -585,6 +585,34 @@
    "pf": "ig",
    "slug": "fakenames",
    "status": "pending"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-15",
+   "time": "10:00",
+   "slug": "tt_danish_panamahat_ketchup",
+   "status": "metricool:469126946"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "slug": "kiwi",
+   "status": "metricool:469112082"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-15",
+   "time": "16:00",
+   "slug": "tt_turkeybird_pastaappeal_frenchthings",
+   "status": "metricool:469127273"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "slug": "tempura",
+   "status": "metricool:469112239"
   }
  ],
  "tt_used": [
@@ -599,6 +627,14 @@
   "printing",
   "meatballs",
   "germancake",
-  "hawaiian"
+  "hawaiian",
+  "danish",
+  "panamahat",
+  "ketchup",
+  "kiwi",
+  "turkeybird",
+  "pastaappeal",
+  "frenchthings",
+  "tempura"
  ]
 }
