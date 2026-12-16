@@ -1,0 +1,127 @@
+{
+ "title": "APPEAL: WHO GOT\nTHE ALGORITHM?",
+ "badge": "COUNTRY COURT · CASE 35",
+ "theme": {
+  "seed": 35,
+  "sky": [
+   [
+    230,
+    180,
+    120
+   ],
+   [
+    255,
+    235,
+    200
+   ]
+  ],
+  "hill": [
+   150,
+   140,
+   90
+  ],
+  "ground": [
+   205,
+   175,
+   125
+  ]
+ },
+ "cast": {
+  "iq": {
+   "slot": "left",
+   "phonon": "Miles",
+   "name": "IRAQ (BAGHDAD)",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "in": {
+   "slot": "right",
+   "phonon": "Trevor",
+   "name": "INDIA",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "iq",
+   "text": "Appeal! Case six. Fine, you got the digits. But I'm BACK.",
+   "mood": "angry",
+   "prop": "digits"
+  },
+  {
+   "who": "in",
+   "text": "Back for what, bro? You already lost.",
+   "mood": "smug",
+   "react": {
+    "iq": "angry"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Enough! Iraq, one shot. Make it count.",
+   "mood": "angry",
+   "react": {
+    "iq": "neutral",
+    "in": "neutral"
+   }
+  },
+  {
+   "who": "iq",
+   "text": "Algebra. From al-jabr. A Baghdad book, around 830.",
+   "mood": "smug",
+   "say": "Algebra. From al jabr. A Baghdad book, around eight thirty.",
+   "react": {
+    "in": "shock"
+   }
+  },
+  {
+   "who": "iq",
+   "text": "And algorithm? That's his NAME. Al-Khwarizmi. Every app on your phone.",
+   "mood": "happy",
+   "prop": "phone",
+   "say_options": [
+    "And algorithm? That's his name. Al Khwarizmi. Every app on your phone.",
+    "And algorithm? That's his name. Al Kwa-riz-mee. Every app on your phone."
+   ],
+   "check": "And algorithm? That's his name. Al Khwarizmi. Every app on your phone."
+  },
+  {
+   "who": "in",
+   "text": "WHAT?! My phone runs on your guy?!",
+   "mood": "shock"
+  },
+  {
+   "who": "un",
+   "text": "Small problem. Al-Khwarizmi means 'from Khwarazm'. That's around Uzbekistan today.",
+   "mood": "smug",
+   "say_options": [
+    "Small problem. Al Khwarizmi means from Khwarazm. That's around Uzbekistan today.",
+    "Small problem. Al Kwa-riz-mee means from Kwa-razm. That's around Uzbekistan today."
+   ],
+   "check": "Small problem. Al Khwarizmi means from Khwarazm. That's around Uzbekistan today.",
+   "react": {
+    "iq": "shock",
+    "in": "happy"
+   }
+  },
+  {
+   "who": "iq",
+   "text": "...He WORKED in Baghdad though!",
+   "mood": "sad"
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Iraq or India?",
+   "mood": "happy"
+  }
+ ]
+}
