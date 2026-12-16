@@ -1,0 +1,121 @@
+{
+ "title": "IS SWEDISH\nMASSAGE SWEDISH?",
+ "badge": "COUNTRY COURT · CASE 34",
+ "theme": {
+  "seed": 34,
+  "sky": [
+   [
+    140,
+    170,
+    215
+   ],
+   [
+    225,
+    235,
+    250
+   ]
+  ],
+  "hill": [
+   95,
+   140,
+   105
+  ],
+  "ground": [
+   175,
+   165,
+   135
+  ]
+ },
+ "cast": {
+  "se": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Zoey",
+   "name": "SWEDEN"
+  },
+  "nl": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Delia",
+   "name": "NETHERLANDS"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "un",
+   "text": "Court is in session. On a canal. Because SOMEONE lied about a massage.",
+   "mood": "neutral",
+   "scene": "canal",
+   "place": "AMSTERDAM · 1860s",
+   "react": {
+    "se": "shock",
+    "nl": "smug"
+   }
+  },
+  {
+   "who": "se",
+   "text": "Lied?! Swedish massage. Sweden's gift to sore backs. You're welcome.",
+   "mood": "smug"
+  },
+  {
+   "who": "nl",
+   "text": "Funny. Ask a Swede what they call it.",
+   "mood": "smug",
+   "react": {
+    "se": "neutral"
+   }
+  },
+  {
+   "who": "se",
+   "text": "...Classic massage. WAIT. Why does that matter?",
+   "mood": "shock"
+  },
+  {
+   "who": "nl",
+   "text": "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+   "mood": "happy",
+   "say_options": [
+    "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+    "A Dutch doctor. Yo-hahn Mets-ger. He named the strokes. Ef-fluh-rahzh. Pet-ree-sahzh."
+   ],
+   "check": "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+   "react": {
+    "se": "shock"
+   }
+  },
+  {
+   "who": "se",
+   "text": "French words?! From a Dutch guy?! In MY massage?!",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up.",
+   "mood": "smug",
+   "react": {
+    "se": "sad",
+    "nl": "happy"
+   }
+  },
+  {
+   "who": "nl",
+   "text": "Sweden. You've been taking credit for my backrub.",
+   "mood": "smug"
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Sweden or Netherlands?",
+   "mood": "happy"
+  }
+ ]
+}
