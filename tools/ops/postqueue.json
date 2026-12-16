@@ -613,6 +613,20 @@
    "time": "18:00",
    "slug": "tempura",
    "status": "metricool:469112239"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-16",
+   "time": "12:00",
+   "slug": "croissantappeal",
+   "status": "metricool:470812731"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "slug": "fakenames",
+   "status": "metricool:470812944"
   }
  ],
  "tt_used": [
@@ -635,6 +649,8 @@
   "turkeybird",
   "pastaappeal",
   "frenchthings",
-  "tempura"
+  "tempura",
+  "croissantappeal",
+  "fakenames"
  ]
 }
