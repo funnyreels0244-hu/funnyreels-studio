@@ -1,0 +1,118 @@
+{
+ "title": "WHOSE FOOD\nNAME IS FAKE?",
+ "badge": "COUNTRY COURT · CASE 36",
+ "theme": {
+  "seed": 36,
+  "sky": [
+   [
+    160,
+    120,
+    200
+   ],
+   [
+    235,
+    215,
+    245
+   ]
+  ],
+  "hill": [
+   105,
+   150,
+   115
+  ],
+  "ground": [
+   190,
+   165,
+   130
+  ]
+ },
+ "cast": {
+  "ca": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Pippa",
+   "name": "CANADA"
+  },
+  "in": {
+   "slot": "right",
+   "phonon": "Trevor",
+   "name": "INDIA",
+   "voice": "am_puck",
+   "speed": 1.1
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "ca",
+   "text": "Canadian bacon. Ours. It's literally in the name, eh?",
+   "mood": "smug"
+  },
+  {
+   "who": "un",
+   "text": "Speed trial! Three claims. Clock's running.",
+   "mood": "happy",
+   "react": {
+    "in": "smug"
+   }
+  },
+  {
+   "who": "in",
+   "text": "Bro, Canadians don't even call it that! It's back bacon!",
+   "mood": "angry",
+   "react": {
+    "ca": "shock"
+   }
+  },
+  {
+   "who": "ca",
+   "text": "...Americans named it. Okay. Next.",
+   "mood": "sad"
+  },
+  {
+   "who": "in",
+   "text": "Easy. Bombay duck. Mumbai's famous duck.",
+   "mood": "smug"
+  },
+  {
+   "who": "un",
+   "text": "It's a fish. A lizardfish. The story goes 'duck' came from 'dak'. Mail.",
+   "mood": "smug",
+   "react": {
+    "in": "shock",
+    "ca": "happy"
+   }
+  },
+  {
+   "who": "in",
+   "text": "FINE. India ink. That one's definitely mine.",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "Made in China first. It just came to Europe through India trade.",
+   "mood": "happy",
+   "react": {
+    "in": "sad"
+   }
+  },
+  {
+   "who": "ca",
+   "text": "So nobody here owns anything? Love that for us.",
+   "mood": "happy"
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? Canada or India?",
+   "mood": "happy"
+  }
+ ]
+}
