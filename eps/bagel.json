@@ -1,0 +1,122 @@
+{
+ "title": "WHO INVENTED\nTHE BAGEL?",
+ "badge": "COUNTRY COURT · CASE 33",
+ "theme": {
+  "seed": 33,
+  "sky": [
+   [
+    110,
+    150,
+    200
+   ],
+   [
+    220,
+    230,
+    245
+   ]
+  ],
+  "hill": [
+   110,
+   150,
+   100
+  ],
+  "ground": [
+   185,
+   160,
+   120
+  ]
+ },
+ "cast": {
+  "us": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.12,
+   "phonon": "Easton",
+   "name": "USA"
+  },
+  "pl": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.12,
+   "phonon": "Teddy",
+   "name": "POLAND"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.08,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "New York bagel. Best bread on Earth. Invented right here, bro.",
+   "mood": "smug"
+  },
+  {
+   "who": "pl",
+   "text": "Invented?! WHAT?! It came over on a boat. From us!",
+   "mood": "angry",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Order! Order! Poland. Receipts. Now.",
+   "mood": "angry",
+   "react": {
+    "us": "neutral",
+    "pl": "neutral"
+   }
+  },
+  {
+   "who": "pl",
+   "text": "Kraków, 1610. Bagels in the city rules. Gifts for new moms.",
+   "mood": "smug",
+   "prop": "paper",
+   "say": "Krakow, sixteen ten. Bagels in the city rules. Gifts for new moms.",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "1610?! That's before... okay, that's before me.",
+   "mood": "shock",
+   "say": "Sixteen ten?! That's before... okay, that's before me."
+  },
+  {
+   "who": "un",
+   "text": "It gets worse. An older ring bread. Obwarzanek. 1394. Bought for the queen.",
+   "mood": "smug",
+   "say_options": [
+    "It gets worse. An older ring bread. Obwarzanek. Thirteen ninety four. Bought for the queen.",
+    "It gets worse. An older ring bread. Ob-va-zhah-nek. Thirteen ninety four. Bought for the queen."
+   ],
+   "check": "It gets worse. An older ring bread. Obwarzanek. Thirteen ninety four. Bought for the queen.",
+   "react": {
+    "us": "sad",
+    "pl": "happy"
+   }
+  },
+  {
+   "who": "pl",
+   "text": "Six hundred years, bro. You added cream cheese.",
+   "mood": "happy"
+  },
+  {
+   "who": "us",
+   "text": "Honestly? Cream cheese was a big deal.",
+   "mood": "sad"
+  },
+  {
+   "who": "un",
+   "text": "Your verdict? USA or Poland?",
+   "mood": "happy"
+  }
+ ]
+}
