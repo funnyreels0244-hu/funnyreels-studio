@@ -388,7 +388,7 @@
    "time": "15:00",
    "pf": "ig",
    "slug": "tikka",
-   "status": "pending"
+   "status": "failed:no_media_cc_tikka.mp4_missing_on_media_branch"
   },
   {
    "date": "2026-12-17",
