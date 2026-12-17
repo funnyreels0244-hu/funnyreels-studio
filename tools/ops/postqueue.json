@@ -374,7 +374,7 @@
    "time": "12:00",
    "pf": "ig",
    "slug": "pavlova",
-   "status": "pending"
+   "status": "failed:no_media_cc_pavlova.mp4_missing_on_media_branch"
   },
   {
    "date": "2026-12-17",
