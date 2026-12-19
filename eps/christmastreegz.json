@@ -30,24 +30,27 @@
   "ee": {
    "voice": "bf_emma",
    "slot": "left",
-   "speed": 1.25,
+   "speed": 1.1,
    "phonon": "Pippa",
-   "name": "ESTONIA"
+   "name": "ESTONIA",
+   "kokoro": "am_puck"
   },
   "lv": {
    "voice": "bf_emma",
    "slot": "right",
-   "speed": 1.25,
+   "speed": 1.1,
    "phonon": "Maeve",
-   "name": "LATVIA"
+   "name": "LATVIA",
+   "kokoro": "am_liam"
   },
   "un": {
    "voice": "bm_george",
    "slot": "judge",
-   "speed": 1.18,
+   "speed": 1.06,
    "phonon": "Sir Bramwell",
    "name": "JUDGE EARTH",
-   "flag": "earth"
+   "flag": "earth",
+   "kokoro": "am_onyx"
   }
  },
  "lines": [
