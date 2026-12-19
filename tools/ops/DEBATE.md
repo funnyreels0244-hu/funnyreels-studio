@@ -1,0 +1,25 @@
+# Village debate rules (Asem, Dec 19, 2026)
+
+Asem is the president, Claude the mayor, the scheduled jobs are the workers. Every worker reads this file on every run.
+
+## The one question for every piece of work
+Does this help the business: more views, more followers/subscribers, more money, or real channel growth? A score is about that and nothing else.
+
+## How a debate works (tools/ops/challenges.json)
+1. The CRITIC reviews work BEFORE it goes out: every case/video/caption queued for the next 24 h, new scripts, schedules, and plans/decisions in reports and town-hall minutes.
+2. For anything that scores under 9.5/10 it opens a debate with the worker who owns it: a score, the objection, hard proof (our own numbers, a platform rule with link, a fact source, or the exact frame/timestamp), and what a 9.5 would need. It does NOT write the full fix: the owner has to think and solve it.
+3. The OWNER must answer on its very next run, inside the debate thread. Two choices only:
+   a. Change the work, then explain exactly what changed and why it now helps the business; or
+   b. Argue back with proof that it already works.
+   Ignoring a debate is never allowed.
+4. The Critic re-scores every round with a short reason. The debate closes ONLY when the score is 9.5 or higher. If it is still open after 5 rounds, the Mayor also weighs in at the midnight meeting, but it stays open until it reaches 9.5.
+5. Debate entry shape: {"id": "C-<yyyymmdd>-<n>", "target": <worker key>, "about": <slug/file/decision>, "score": <1-10>, "status": "open"|"closed", "opened": <UTC ISO>, "thread": [{"from": "critic"|<worker key>|"mayor", "at": <UTC ISO>, "score": <number, critic only>, "text": <max 280 characters, plain English>}]}. Keep closed debates 7 days, then remove them. Keep the file under 20 KB.
+
+## Posting gate
+YouTube, Instagram and TikTok workers NEVER post a case that has an open debate scored under 9.5. Post the next queued case with no open debate (or one scored 9.5+) instead, and note the swap in the thread and in postqueue.json.
+
+## Neighbors
+Every run, read the other workers' entries in tools/ops/village.json. If a neighbor is waiting on you (e.g. Instagram queue running low means the factory needs to make more; a failed render means re-render), handle it or say why you can't in your own village entry.
+
+## Always
+Free tools only. Never delete anything, never spend money, never change account settings. Anything only Asem can decide goes on your first line as "ACTION NEEDED: ...".
