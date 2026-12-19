@@ -63,118 +63,87 @@ speaker_emotions_mect60k
 speaker_traits_mect60k
 studio_bundle_mect60k_x10.json
 voice_quality_mect60k_x10
-install_s=40
+install_s=32
 BUNDLE: {"name": "studio_mect60k_x10", "sets": {"identity": "speaker_attributes_mect60k_x10", "pitch": "pitch_mect60k_x10", "accents_en": "english_accents_mect60k_x10", "accents_l1": "speaker_accents_mect60k_x10", "mandarin": "mandarin_mect60k_x10", "mandarin_hidden": "mandarin_hidden_mect60k_x10", "texture": "voice_quality_mect60k_x10", "room": "channel_mect60k_x10", "delivery": "ears_styles_mect60k_x10", "expressive": "expressive_mect60k_x10", "disfluency": "disfluency_mect60k_x10", "mood": "emotion_directions_mect60k_axes_x10", "emotions": "ears_moods_mect60k_x10", "emphasis_nv_nodur": "emphasis_nv45_nodur"}, "timing": {"delivery.tempo": "list[7]", "delivery.conversational": "list[7]", "delivery.whisper": "list[4]", "delivery.loud": "list[4]", "disfluency.disfluent": "list[7]", "expressive.expressive": "list[7]"}, "rate_extension": {"direction": "delivery.tempo", "row_edges": "list[9]", "below": "list[8]", "above": "list[4]", "languages": {"en_us": "dict", "fr_fr": "dict", "de": "dict", "es": "dict", "it": "dict", "pt_br": "dict", "ja": "dict", "cmn": "dict", "ko": "dict"}, "reference_sides": "list[1]"}, "steer_release": {"onset_seconds": 4.0, "ramp_seconds": 1.0, "hold": 0.35, "exempt": "list[2]"}, "ui": {"groups": "list[6]", "controls": "list[25]", "accents": "list[15]", "presets": {"BBC newsreader": "dict", "Elderly Scottish narrator": "dict", "Young Australian": "dict", "Gravelly old man": "dict", "Soft-spoken Irish woman": "dict", "Indian English caller": "dict", "Chatty podcaster": "dict", "Late-night radio": "dict"}, "who": {"gender": "dict", "age": "dict", "landmarks": "dict", "note": "str"}, "moods": "list[6]", "preview_text": "str", "request_defaults": {"speaker_mode": "str", "stream_decode": "str"}, "identity_threshold": 0.8}}
 voices: ['AmericanFemale', 'AmericanMale', 'BritishFemale', 'Gaspard_fr_M_1', 'Ginevra_it_F_1', 'Haoran_zh-energetic_M_1', 'Liesel_de_F_1', 'Lorenzo_it_M_1', 'Morgana_en-witch_F_1', 'Savannah_en-American_F_1', 'Thaddeus_en-announcervoice_M_1', 'Wolfgang_de_M_1']
-ct00 attempt 0 rc 1 9.5s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+embeddings: ['AmericanFemale', 'AmericanMale', 'Ananya_hi_F_1', 'Arjun_hi_M_1', 'BritishFemale', 'Chaitanya_te_M_1', 'Cillian_en-Irish_M_1', 'Gaspard_fr_M_1', 'Ginevra_it_F_1', 'Haoran_zh-energetic_M_1', 'Imogen_en-British_F_1', 'Jett_en-energetic_M_1', 'Leonor_pt_F_1', 'Liesel_de_F_1', 'Lorenzo_it_M_1', 'Meilin_zh-energetic_F_1', 'Minjun_ko_M_1', 'Morgana_en-witch_F_1', 'Rodrigo_es_M_1', 'Rupert_en-British_M_1', 'Sakura_en-anime_F_1', 'Savannah_en-American_F_1', 'Seoyeon_ko_F_1', 'Sravya_te_F_1', 'Thaddeus_en-announcervoice_M_1', 'Thiago_pt_M_1', 'Willow_en-asrm_F_1', 'Wolfgang_de_M_1', 'Wyatt_en-American_M_1', 'Ximena_es_F_1']
+ct00 attempt 0 rc 1 11.0s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-ct00 attempt 1 rc 1 2.9s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-ct00 attempt 2 rc 0 57.5s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+ct00 attempt 1 rc 0 54.1s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-ct01 attempt 0 rc 1 4.5s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+ct01 attempt 0 rc 1 7.3s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-ct01 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-ct01 attempt 2 rc 0 31.3s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+ct01 attempt 1 rc 0 46.5s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-ct06 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+ct06 attempt 0 rc 1 3.5s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-ct06 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-ct06 attempt 2 rc 0 29.3s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+ct06 attempt 1 rc 0 37.9s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-ct11 attempt 0 rc 1 3.1s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+ct11 attempt 0 rc 1 5.4s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-ct11 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-ct11 attempt 2 rc 0 29.9s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+ct11 attempt 1 rc 0 37.4s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-bc00 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+bc00 attempt 0 rc 1 4.1s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-bc00 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-bc00 attempt 2 rc 0 35.6s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+bc00 attempt 1 rc 0 51.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-bc03 attempt 0 rc 1 4.6s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+bc03 attempt 0 rc 1 5.3s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-bc03 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-bc03 attempt 2 rc 0 24.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+bc03 attempt 1 rc 0 30.5s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-bc07 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+bc07 attempt 0 rc 1 4.0s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-bc07 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-bc07 attempt 2 rc 0 26.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+bc07 attempt 1 rc 0 38.5s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-bc09 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
+bc09 attempt 0 rc 1 4.1s  request_rules(
+            ^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/tts/plan.py", line 515, in request_rules
+    raise ValueError(no_steering_message(ctx.steer_hint, field="controls"))
+ValueError: This server has no steering bundle (start it with --steer-bundle); `controls` are unavailable.
 
-bc09 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
-    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
-ValueError: encoding reference audio with the dual codec needs a CUDA device
-
-bc09 attempt 2 rc 0 29.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+bc09 attempt 1 rc 0 40.0s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
@@ -184,64 +153,64 @@ bc09 attempt 2 rc 0 29.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144
    "key": "ct00",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 57.5,
+   "attempt": 1,
+   "wall_s": 54.1,
    "gen": null
   },
   {
    "key": "ct01",
    "voice": "AmericanFemale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 31.3,
+   "attempt": 1,
+   "wall_s": 46.5,
    "gen": null
   },
   {
    "key": "ct06",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 29.3,
+   "attempt": 1,
+   "wall_s": 37.9,
    "gen": null
   },
   {
    "key": "ct11",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 29.9,
+   "attempt": 1,
+   "wall_s": 37.4,
    "gen": null
   },
   {
    "key": "bc00",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 35.6,
+   "attempt": 1,
+   "wall_s": 51.8,
    "gen": null
   },
   {
    "key": "bc03",
    "voice": "AmericanFemale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 24.8,
+   "attempt": 1,
+   "wall_s": 30.5,
    "gen": null
   },
   {
    "key": "bc07",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 26.8,
+   "attempt": 1,
+   "wall_s": 38.5,
    "gen": null
   },
   {
    "key": "bc09",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 29.8,
+   "attempt": 1,
+   "wall_s": 40.0,
    "gen": null
   }
  ]

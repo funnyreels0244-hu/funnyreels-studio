@@ -4,64 +4,64 @@
    "key": "ct00",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 57.5,
+   "attempt": 1,
+   "wall_s": 54.1,
    "gen": null
   },
   {
    "key": "ct01",
    "voice": "AmericanFemale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 31.3,
+   "attempt": 1,
+   "wall_s": 46.5,
    "gen": null
   },
   {
    "key": "ct06",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 29.3,
+   "attempt": 1,
+   "wall_s": 37.9,
    "gen": null
   },
   {
    "key": "ct11",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 29.9,
+   "attempt": 1,
+   "wall_s": 37.4,
    "gen": null
   },
   {
    "key": "bc00",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 35.6,
+   "attempt": 1,
+   "wall_s": 51.8,
    "gen": null
   },
   {
    "key": "bc03",
    "voice": "AmericanFemale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 24.8,
+   "attempt": 1,
+   "wall_s": 30.5,
    "gen": null
   },
   {
    "key": "bc07",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 26.8,
+   "attempt": 1,
+   "wall_s": 38.5,
    "gen": null
   },
   {
    "key": "bc09",
    "voice": "AmericanMale",
    "controls": null,
-   "attempt": 2,
-   "wall_s": 29.8,
+   "attempt": 1,
+   "wall_s": 40.0,
    "gen": null
   }
  ]
