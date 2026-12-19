@@ -1,14 +1,14 @@
 # Voice bake-off round 2 (auto): bestcars2 + christmastree2, all lines
 
-| cand | n | mean WER | lines WER<=0.1 | liveliness | pitch range st | words/s | judge words/s | LUFS | s/line | distinct pairs | >=3st pairs | f0 L/R/3rd/J Hz | reel s |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| bake2_cbfactory | 18 | 0.08 | 14 | 8.25 | 15.39 | 2.78 | 2.98 | -27.47 | None | 8/9 | 6/9 | 119.3/132.1/112.6/93.6 | 29.1 |
-| bake2_cbtags | 18 | 0.11 | 12 | 7.22 | 12.96 | 2.69 | 2.72 | -27.73 | 7.98 | 7/9 | 5/9 | 126.4/116.6/109.3/92.0 | 30.7 |
-| bake2_gemduo | 18 | 0.05 | 14 | 8.46 | 14.08 | 2.14 | 2.01 | -16.96 | 0.96 | 7/9 | 6/9 | 225.2/214.8/120.4/129.0 | 38.4 |
-| bake2_gemini | 18 | 0.33 | 7 | 8.42 | 14.54 | 2.74 | 3.42 | -18.86 | 1.67 | 6/9 | 6/9 | 245.6/195.1/190.4/157.9 | 40.1 |
-| bake2_kokoro | 18 | 0.04 | 15 | 7.73 | 8.74 | 3.11 | 2.67 | -20.29 | 0.96 | 9/9 | 6/9 | 139.4/123.0/118.1/87.3 | 27.9 |
-| bake2_qwen | 18 | 0.04 | 16 | 8.18 | 11.62 | 2.46 | 2.05 | -21.35 | 25.73 | 6/9 | 6/9 | 349.4/198.1/276.6/177.2 | 32.8 |
-| bake2_zonos | 18 | 0.34 | 12 | 7.94 | 11.29 | 2.04 | 1.86 | -19.02 | 37.09 | 7/9 | 7/9 | 385.4/83.7/187.5/89.4 | 46.5 |
+| cand | n | mean WER | lines WER<=0.1 | liveliness | pitch range st | words/s | judge words/s | LUFS | s/line | distinct pairs | >=3st pairs | f0 L/R/3rd/J Hz | reel s | MOS (reel lines) | MOS<2.8 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| bake2_cbfactory | 18 | 0.08 | 14 | 8.25 | 15.39 | 2.78 | 2.98 | -27.47 | None | 8/9 | 6/9 | 119.3/132.1/112.6/93.6 | 29.1 | 3.54 | 1 |
+| bake2_cbtags | 18 | 0.1 | 13 | 7.22 | 12.96 | 2.69 | 2.72 | -27.73 | 7.98 | 7/9 | 5/9 | 126.4/116.6/109.3/92.0 | 30.7 | 3.55 | 0 |
+| bake2_gemduo | 18 | 0.03 | 15 | 8.46 | 14.08 | 2.14 | 2.01 | -16.96 | 0.96 | 7/9 | 6/9 | 225.2/214.8/120.4/129.0 | 38.4 | 3.19 | 2 |
+| bake2_gemini | 18 | 0.33 | 7 | 8.42 | 14.54 | 2.74 | 3.42 | -18.86 | 1.67 | 6/9 | 6/9 | 245.6/195.1/190.4/157.9 | 40.1 | 3.09 | 4 |
+| bake2_kokoro | 18 | 0.04 | 15 | 7.73 | 8.74 | 3.11 | 2.67 | -20.29 | 0.96 | 9/9 | 6/9 | 139.4/123.0/118.1/87.3 | 27.9 | 3.57 | 0 |
+| bake2_qwen | 18 | 0.02 | 17 | 8.18 | 11.62 | 2.46 | 2.05 | -21.35 | 25.73 | 6/9 | 6/9 | 349.4/198.1/276.6/177.2 | 32.8 | 3.31 | 3 |
+| bake2_zonos | 18 | 0.34 | 12 | 7.94 | 11.29 | 2.04 | 1.86 | -19.02 | 37.09 | 7/9 | 7/9 | 385.4/83.7/187.5/89.4 | 46.5 | 3.22 | 2 |
 
 | cand | slug | pair | semitones | timbre dist | same-char spread | distinct |
 |---|---|---|---|---|---|---|
@@ -76,131 +76,131 @@
 | bake2_zonos | christmastree2 | left-judge | 25.3 | 84.4 | 29.2 | True |
 | bake2_zonos | christmastree2 | right-judge | 1.15 | 34.4 | 29.2 | False |
 
-| cand | key | role | WER | dur | words/s | f0 med Hz | range st | LUFS | live | s | heard |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| bake2_cbfactory | bc00 | right | 0.0 | 2.9 | 2.67 | 90.9 | 8.9 | -29.4 | 7.0 | None | Your car's in the shop. Again. |
-| bake2_cbfactory | bc01 | left | 0.25 | 4.02 | 2.09 | 167.8 | 6.78 | -25.2 | 6.9 | None | Bro, W.E. Invented the Car, 1886 |
-| bake2_cbfactory | bc02 | right | 0.0 | 2.98 | 2.54 | 127.9 | 10.32 | -25.7 | 10.0 | None | Toyota sells the most, six years straight. |
-| bake2_cbfactory | bc03 | judge | 0.333 | 2.6 | 2.67 | 112.0 | 13.96 | -22.7 | 8.7 | None | Order. Nobody's going to mention Italy. |
-| bake2_cbfactory | bc04 | third | 0.0 | 3.06 | 2.14 | 124.2 | 9.22 | -25.8 | 9.2 | None | Ferrari, 16 F1 team titles. |
-| bake2_cbfactory | bc05 | left | 0.0 | 1.9 | 2.56 | 119.3 | 10.3 | -29.0 | 9.0 | None | Okay, and the last one? |
-| bake2_cbfactory | bc06 | third | 0.0 | 1.14 | 3.49 | 100.9 | 7.66 | -28.9 | 7.1 | None | 2008. |
-| bake2_cbfactory | bc07 | judge | 0.0 | 3.64 | 3.2 | 93.6 | 11.46 | -28.8 | 7.4 | None | Ruling Japan wins. Germany, your car's still in the shop. |
-| bake2_cbfactory | ct00 | left | 0.083 | 4.34 | 2.99 | 110.4 | 12.89 | -27.7 | 9.1 | None | Yes, we burned it. We had it first. Tallon, 1441. |
-| bake2_cbfactory | ct01 | right | 0.0 | 3.18 | 2.69 | 208.9 | 28.7 | -27.6 | 9.4 | None | Riga, 1510.  We have a plaque bro. |
-| bake2_cbfactory | ct02 | left | 0.0 | 3.26 | 2.63 | 126.4 | 8.97 | -26.2 | 8.2 | None | A plaque? We are 69 years ahead. |
-| bake2_cbfactory | ct03 | judge | 0.0 | 2.16 | 3.08 | 137.5 | 25.0 | -25.2 | 9.4 | None | Order. Who put these trees up? |
-| bake2_cbfactory | ct04 | right | 0.0 | 2.62 | 2.9 | 136.3 | 30.3 | -27.3 | 9.4 | None | a guild of single merchants, the Blackheads. |
-| bake2_cbfactory | ct05 | judge | 0.0 | 1.68 | 3.47 | 80.3 | 6.15 | -29.9 | 6.1 | None | That's a skincare problem. |
-| bake2_cbfactory | ct06 | left | 0.5 | 1.9 | 2.4 | 110.0 | 7.3 | -25.7 | 8.8 | None | W.E. had blackheads too. |
-| bake2_cbfactory | ct07 | judge | 0.0 | 3.72 | 3.49 | 82.0 | 9.0 | -31.5 | 6.8 | None | Not the flex, and neither of you has a receipt that says tree. |
-| bake2_cbfactory | ct08 | judge | 0.083 | 4.28 | 2.96 | 88.4 | 36.26 | -30.3 | 6.6 | None | Hausace, 1521. They paid a guard to watch the trees. |
-| bake2_cbfactory | ct09 | judge | 0.143 | 3.72 | 2.01 | 97.2 | 33.77 | -27.6 | 9.4 | None | Ruling Alsace Wins, U2, Fire Extinguisher. |
-| bake2_cbtags | bc00 | right | 0.0 | 4.22 | 1.83 | 102.7 | 4.8 | -28.6 | 7.0 | 19.4 | Your car's in the shop.  Again. |
-| bake2_cbtags | bc01 | left | 0.25 | 3.54 | 2.4 | 149.0 | 12.09 | -27.6 | 10.0 | 8.0 | Bro, W.E. Invented the Car, 1886 |
-| bake2_cbtags | bc02 | right | 0.0 | 3.18 | 2.45 | 115.9 | 9.16 | -25.5 | 8.0 | 7.8 | Toyota sells the most, six years straight. |
-| bake2_cbtags | bc03 | judge | 0.333 | 2.52 | 2.69 | 103.9 | 9.48 | -24.6 | 6.4 | 6.5 | Order. Nobody's going to mention Italy. |
-| bake2_cbtags | bc04 | third | 0.0 | 2.7 | 2.35 | 118.3 | 5.58 | -26.9 | 7.0 | 7.1 | Ferrari, 16 F1 team titles. |
-| bake2_cbtags | bc05 | left | 0.25 | 1.78 | 2.5 | 155.2 | 13.21 | -28.5 | 9.4 | 5.2 | Ok, and the last one? |
-| bake2_cbtags | bc06 | third | 0.0 | 0.98 | 4.48 | 100.3 | 4.8 | -27.4 | 2.9 | 4.1 | 2008. |
-| bake2_cbtags | bc07 | judge | 0.0 | 4.08 | 2.87 | 99.7 | 5.2 | -26.6 | 4.9 | 9.0 | ruling japan wins germany your car's still in the shop |
-| bake2_cbtags | ct00 | left | 0.0 | 4.46 | 2.81 | 112.0 | 15.1 | -28.5 | 8.5 | 10.0 | Yes, we burned it. We had it first. Tallinn, 1441. |
-| bake2_cbtags | ct01 | right | 0.0 | 2.54 | 3.38 | 117.3 | 4.93 | -27.7 | 6.9 | 6.1 | Riga 1510, we have a plaque bro. |
-| bake2_cbtags | ct02 | left | 0.0 | 3.3 | 2.65 | 102.1 | 7.83 | -26.3 | 6.0 | 7.8 | A plaque? We are 69 years ahead. |
-| bake2_cbtags | ct03 | judge | 0.0 | 2.32 | 2.9 | 82.4 | 11.52 | -28.6 | 7.7 | 5.9 | Order. Who put these trees up? |
-| bake2_cbtags | ct04 | right | 0.0 | 2.66 | 2.79 | 126.4 | 30.6 | -27.5 | 6.8 | 6.2 | a guild of single merchants, the Blackheads. |
-| bake2_cbtags | ct05 | judge | 0.4 | 2.28 | 2.45 | 74.7 | 6.26 | -34.9 | 4.9 | 5.9 | That's a skin care problem. |
-| bake2_cbtags | ct06 | left | 0.5 | 2.46 | 1.79 | 126.4 | 14.9 | -26.0 | 8.8 | 6.3 | W.E. had blackheads too. |
-| bake2_cbtags | ct07 | judge | 0.083 | 3.76 | 3.45 | 94.2 | 35.96 | -25.9 | 8.6 | 8.5 | not the flex, and neither of you has a receipt that says, try. |
-| bake2_cbtags | ct08 | judge | 0.0 | 4.0 | 3.17 | 92.0 | 7.04 | -29.7 | 7.4 | 9.0 | Alsace, 1521. They paid a guard to watch the trees. |
-| bake2_cbtags | ct09 | judge | 0.143 | 5.0 | 1.49 | 89.4 | 34.8 | -28.3 | 8.8 | 10.8 | ruling Alsace wins. You too, Fire Extinguisher. |
-| bake2_gemduo | bc00 | right | 0.143 | 3.53 | 2.01 | 175.7 | 21.88 | -16.4 | 8.8 | 0.9 | Your car is in the shop. Again. |
-| bake2_gemduo | bc01 | left | 0.0 | 3.95 | 2.06 | 178.8 | 15.67 | -17.0 | 9.4 | 0.9 | Bro, we invented the car. 1886. |
-| bake2_gemduo | bc02 | right | 0.0 | 3.45 | 2.08 | 214.4 | 26.8 | -16.5 | 9.9 | 0.9 | Toyota sells the most.  Six years straight. |
-| bake2_gemduo | bc03 | judge | 0.0 | 3.34 | 1.83 | 218.8 | 18.38 | -15.6 | 9.3 | 0.9 | Order. Nobody's gonna mention Italy? |
-| bake2_gemduo | bc04 | third | 0.0 | 4.21 | 1.44 | 136.3 | 7.0 | -15.7 | 7.3 | 0.9 | Ferrari, 16 F1 team titles. |
-| bake2_gemduo | bc05 | left | 0.0 | 1.9 | 2.13 | 124.2 | 10.16 | -18.7 | 9.4 | 0.9 | Okay, and the last one. |
-| bake2_gemduo | bc06 | third | 0.0 | 0.76 | 4.29 | 104.5 | 4.48 | -19.3 | 5.4 | 0.9 | 2008. |
-| bake2_gemduo | bc07 | judge | 0.0 | 6.51 | 1.69 | 110.0 | 22.72 | -16.1 | 9.3 | 0.9 | RULING. Japan wins.  Germany? Your car's still in the shop. |
-| bake2_gemduo | ct00 | left | 0.0 | 6.16 | 1.96 | 244.2 | 14.42 | -16.4 | 9.1 | 1.0 | Yes, we burned it. We had it first. Tallinn, 1441. |
-| bake2_gemduo | ct01 | right | 0.0 | 4.25 | 1.91 | 215.1 | 5.0 | -14.2 | 6.7 | 1.0 | Riga 1510, we have a plaque bro |
-| bake2_gemduo | ct02 | left | 0.125 | 3.98 | 2.05 | 225.2 | 16.74 | -18.0 | 9.4 | 1.0 | plaque? We are 69 years ahead. |
-| bake2_gemduo | ct03 | judge | 0.0 | 3.05 | 2.0 | 435.1 | 15.0 | -17.0 | 9.4 | 1.0 | Order! Who put these trees up? |
-| bake2_gemduo | ct04 | right | 0.0 | 3.42 | 2.1 | 233.2 | 5.25 | -14.2 | 6.8 | 1.0 | a guild of single merchants, the Blackheads. |
-| bake2_gemduo | ct05 | judge | 0.4 | 1.83 | 2.84 | 114.6 | 5.6 | -21.0 | 4.6 | 1.0 | That's a skin care problem. |
-| bake2_gemduo | ct06 | left | 0.0 | 1.62 | 2.5 | 335.5 | 9.76 | -14.6 | 9.2 | 1.0 | We had blackheads too! |
-| bake2_gemduo | ct07 | judge | 0.0 | 6.21 | 1.95 | 129.0 | 24.29 | -19.3 | 9.4 | 1.0 | Not the flex.  And neither of you has a receipt that says tree. |
-| bake2_gemduo | ct08 | judge | 0.0 | 5.5 | 2.2 | 110.7 | 16.02 | -17.6 | 9.4 | 1.0 | Alsace 1521, they paid a guard to watch the trees. |
-| bake2_gemduo | ct09 | judge | 0.143 | 4.56 | 1.55 | 161.1 | 14.3 | -17.6 | 9.4 | 1.0 | Ruling. Alsace wins. You too. Fire Extinguisher. |
-| bake2_gemini | bc00 | right | 0.143 | 3.45 | 2.06 | 158.3 | 15.69 | -16.6 | 6.1 | 2.1 | Your car is in the shop again. |
-| bake2_gemini | bc01 | left | 0.125 | 3.64 | 2.23 | 257.2 | 9.6 | -17.4 | 8.5 | 2.1 | we invented the car, 1886. |
-| bake2_gemini | bc02 | right | 0.286 | 3.51 | 2.02 | 233.2 | 6.7 | -15.3 | 6.6 | 2.1 | Toy Nota sells the most. Six years straight. |
-| bake2_gemini | bc03 | judge | 0.0 | 4.14 | 1.47 | 157.9 | 13.5 | -15.2 | 9.4 | 2.9 | Order! Nobody's gonna mention Italy. |
-| bake2_gemini | bc04 | third | 0.0 | 5.21 | 1.16 | 181.9 | 22.69 | -17.3 | 8.9 | 2.1 | Ferrari. 16 F1 team titles. |
-| bake2_gemini | bc05 | left | 0.0 | 2.15 | 1.88 | 147.3 | 14.32 | -19.8 | 9.2 | 2.1 | Okay, and the last one? |
-| bake2_gemini | bc06 | third | 0.0 | 1.15 | 2.65 | 198.9 | 13.21 | -27.6 | 9.4 | 2.1 | 2008. |
-| bake2_gemini | bc07 | judge | 0.091 | 6.37 | 1.75 | 159.3 | 25.35 | -16.8 | 9.4 | 2.9 | Ruling, Japan wins.  Germany, your car is still in the shop. |
-| bake2_gemini | ct00 | left | 0.0 | 4.41 | 2.76 | 260.2 | 12.53 | -17.6 | 8.1 | 1.3 | Yes, we burned it. We had it first. Tallinn, 1441. |
-| bake2_gemini | ct01 | right | 0.625 | 2.04 | 4.06 | 187.2 | 3.84 | -16.4 | 5.4 | 1.6 | Riga 1510 |
-| bake2_gemini | ct02 | left | 0.25 | 3.42 | 2.4 | 238.6 | 13.18 | -19.2 | 8.1 | 1.3 | The plaque? We were 69 years ahead. |
-| bake2_gemini | ct03 | judge | 0.833 | 0.61 | 10.71 | 159.8 | 11.83 | -20.1 | 9.4 | 0.9 | Order. |
-| bake2_gemini | ct04 | right | 0.714 | 5.51 | 1.28 | 203.0 | 5.57 | -18.9 | 5.8 | 1.6 | We have a plaque, bro.  A guild of single merchants.  The Blackheads. |
-| bake2_gemini | ct05 | judge | 1.0 | 1.58 | 3.31 | 124.2 | 17.85 | -20.8 | 10.0 | 0.9 | Who put these trees up? |
-| bake2_gemini | ct06 | left | 0.0 | 1.39 | 2.92 | 245.6 | 15.16 | -18.2 | 10.0 | 1.3 | We had blackheads too! |
-| bake2_gemini | ct07 | judge | 0.75 | 10.21 | 1.19 | 92.8 | 16.18 | -20.4 | 9.1 | 0.9 | That's a skincare problem. Not the flex, and neither of you has a receipt that s |
-| bake2_gemini | ct08 | judge | 0.583 | 5.07 | 2.4 | 137.8 | 20.95 | -20.6 | 9.4 | 0.9 | They paid a guard to watch the trees, ruling Alsace winds. |
-| bake2_gemini | ct09 | judge | 0.571 | 2.29 | 3.08 | 172.7 | 23.54 | -21.2 | 8.8 | 0.9 | You too? Fire Extinguisher. |
-| bake2_kokoro | bc00 | right | 0.143 | 1.64 | 4.58 | 117.9 | 8.9 | -17.5 | 8.1 | 0.67 | Your car is in the shop, again. |
-| bake2_kokoro | bc01 | left | 0.0 | 2.5 | 3.25 | 146.5 | 10.55 | -19.0 | 8.9 | 0.91 | Bro we invented the car, 1886 |
-| bake2_kokoro | bc02 | right | 0.0 | 2.37 | 3.17 | 130.1 | 7.3 | -18.0 | 7.6 | 1.06 | Toyota sells the most six years straight. |
-| bake2_kokoro | bc03 | judge | 0.0 | 3.03 | 2.14 | 84.4 | 10.66 | -21.4 | 6.6 | 1.03 | Order, nobody's gonna mention Italy. |
-| bake2_kokoro | bc04 | third | 0.0 | 2.77 | 2.21 | 116.2 | 6.67 | -23.6 | 8.4 | 1.04 | Ferrari, 16 F1 team titles. |
-| bake2_kokoro | bc05 | left | 0.25 | 1.24 | 3.31 | 139.4 | 13.92 | -17.4 | 8.5 | 0.55 | Okay in the last one. |
-| bake2_kokoro | bc06 | third | 0.0 | 1.34 | 2.88 | 120.0 | 6.94 | -20.8 | 8.6 | 0.55 | 2008 |
-| bake2_kokoro | bc07 | judge | 0.091 | 4.07 | 2.78 | 85.8 | 6.48 | -23.0 | 6.2 | 1.36 | Ruling Japan wins Germany, your car is still in the shop. |
-| bake2_kokoro | ct00 | left | 0.083 | 3.58 | 3.45 | 116.6 | 9.92 | -18.8 | 8.5 | 1.29 | Yes we burned it, we had it first, Talon 1441. |
-| bake2_kokoro | ct01 | right | 0.0 | 2.26 | 3.67 | 126.8 | 12.95 | -21.0 | 9.8 | 0.94 | Riga 1510, we have a plaque bro. |
-| bake2_kokoro | ct02 | left | 0.0 | 1.92 | 4.42 | 114.6 | 8.52 | -17.7 | 7.1 | 0.75 | A plaque we are 69 years ahead. |
-| bake2_kokoro | ct03 | judge | 0.0 | 2.26 | 2.78 | 90.9 | 6.8 | -21.0 | 6.7 | 0.79 | Order who put these trees up. |
-| bake2_kokoro | ct04 | right | 0.0 | 2.5 | 2.87 | 119.3 | 13.56 | -20.9 | 9.6 | 0.91 | A guild of single merchants, the Blackheads. |
-| bake2_kokoro | ct05 | judge | 0.0 | 2.28 | 2.34 | 87.8 | 8.45 | -21.2 | 7.9 | 0.8 | That's a skincare problem. |
-| bake2_kokoro | ct06 | left | 0.0 | 1.28 | 3.39 | 140.3 | 3.82 | -16.6 | 6.6 | 0.56 | We had blackheads too. |
-| bake2_kokoro | ct07 | judge | 0.0 | 3.93 | 3.59 | 87.3 | 5.45 | -22.3 | 6.5 | 1.31 | Not the flex, and neither of you has a receipt that says tree. |
-| bake2_kokoro | ct08 | judge | 0.0 | 4.42 | 3.17 | 88.4 | 6.28 | -22.7 | 6.6 | 1.46 | Alsace 1521, they paid a guard to watch the trees. |
-| bake2_kokoro | ct09 | judge | 0.143 | 3.84 | 1.9 | 84.9 | 10.24 | -22.4 | 6.9 | 1.3 | Ruling Alsace wins, you too, Fire Extinguisher. |
-| bake2_qwen | bc00 | right | 0.0 | 2.24 | 4.02 | 192.7 | 14.6 | -23.5 | 7.9 | 17.1 | Your car's in the shop again? |
-| bake2_qwen | bc01 | left | 0.0 | 3.6 | 2.48 | 298.9 | 13.44 | -22.7 | 9.0 | 23.9 | Bro, we invented the car! 1886? |
-| bake2_qwen | bc02 | right | 0.0 | 2.88 | 2.75 | 203.6 | 11.55 | -22.3 | 8.4 | 20.8 | Toyota sells the most, six years straight. |
-| bake2_qwen | bc03 | judge | 0.0 | 3.12 | 2.0 | 226.5 | 9.8 | -18.2 | 8.8 | 23.5 | Order! Nobody's gonna mention Italy! |
-| bake2_qwen | bc04 | third | 0.0 | 3.04 | 2.07 | 271.0 | 3.85 | -21.3 | 6.0 | 22.4 | Ferrari 16 f1 team titles |
-| bake2_qwen | bc05 | left | 0.0 | 2.32 | 2.5 | 349.4 | 17.6 | -26.1 | 9.4 | 17.3 | Okay, and the last one? |
-| bake2_qwen | bc06 | third | 0.0 | 1.44 | 2.88 | 282.1 | 3.2 | -20.8 | 5.3 | 13.7 | 2008! |
-| bake2_qwen | bc07 | judge | 0.091 | 6.72 | 1.79 | 156.1 | 11.6 | -19.2 | 9.1 | 43.1 | ruling Japan wins Germany your car is still in the shop |
-| bake2_qwen | ct00 | left | 0.0 | 5.12 | 2.61 | 394.4 | 10.5 | -21.8 | 8.1 | 32.1 | Yes, we burned it. We had it first. Tallinn 1441. |
-| bake2_qwen | ct01 | right | 0.0 | 3.76 | 2.61 | 151.2 | 18.4 | -25.5 | 9.2 | 26.2 | Riga1510, we have a plaque, bro. |
-| bake2_qwen | ct02 | left | 0.0 | 3.28 | 3.02 | 374.4 | 11.1 | -21.3 | 6.4 | 22.9 | A plaque? We are 69 years ahead! |
-| bake2_qwen | ct03 | judge | 0.0 | 2.72 | 2.25 | 234.5 | 14.64 | -19.0 | 9.4 | 21.7 | Order! Who put these trees up? |
-| bake2_qwen | ct04 | right | 0.286 | 2.96 | 2.77 | 220.1 | 2.99 | -22.3 | 5.5 | 21.8 | A guild of single merchants, the Black Heads? |
-| bake2_qwen | ct05 | judge | 0.4 | 2.72 | 2.34 | 147.7 | 18.56 | -20.2 | 8.6 | 21.6 | That's a skin care problem. |
-| bake2_qwen | ct06 | left | 0.0 | 2.24 | 2.34 | 276.5 | 13.62 | -22.8 | 9.4 | 16.9 | We had blackheads too! |
-| bake2_qwen | ct07 | judge | 0.0 | 5.28 | 2.53 | 177.2 | 13.24 | -19.0 | 9.2 | 36.2 | Not the flex and neither of you has a receipt that says tree |
-| bake2_qwen | ct08 | judge | 0.0 | 6.56 | 2.03 | 179.8 | 10.9 | -18.6 | 8.6 | 43.1 | Alsace, 1521. They paid a guard to watch the trees. |
-| bake2_qwen | ct09 | judge | 0.0 | 5.76 | 1.38 | 150.8 | 9.6 | -19.7 | 9.0 | 38.9 | Ruling, Alsace wins, you two.  Fire extinguisher! |
-| bake2_zonos | bc00 | right | 0.286 | 3.73 | 2.2 | 77.8 | 6.9 | -19.3 | 6.2 | 81.7 | Your cars in the shop, again. |
-| bake2_zonos | bc01 | left | 4.125 | 11.47 | 0.75 | 466.3 | 9.3 | -24.8 | 9.1 | 41.8 | Bro, W.E. invented the car! 1886!  Oh, Mac! What's up with the six in his series |
-| bake2_zonos | bc02 | right | 0.0 | 5.0 | 1.53 | 91.5 | 9.4 | -16.9 | 6.8 | 34.2 | Toyota sells the most, six years straight. |
-| bake2_zonos | bc03 | judge | 0.0 | 3.93 | 1.74 | 94.2 | 11.34 | -18.6 | 8.6 | 50.8 | Order. Nobody's gonna mention Italy. |
-| bake2_zonos | bc04 | third | 0.0 | 3.27 | 2.17 | 205.3 | 9.05 | -22.9 | 8.2 | 27.5 | Ferrari, 16 F1 team titles. |
-| bake2_zonos | bc05 | left | 0.0 | 1.6 | 3.74 | 267.8 | 9.72 | -20.3 | 8.5 | 32.2 | Okay, and the last one? |
-| bake2_zonos | bc06 | third | 0.0 | 1.8 | 2.75 | 169.7 | 16.51 | -24.2 | 8.9 | 32.1 | 2008 |
-| bake2_zonos | bc07 | judge | 0.182 | 7.27 | 1.64 | 84.6 | 15.5 | -15.7 | 8.5 | 34.7 | Ruling Japan wins Germany your cars still in the shop |
-| bake2_zonos | ct00 | left | 0.083 | 5.07 | 2.64 | 435.1 | 8.0 | -16.0 | 6.7 | 33.6 | Yes, we burned it! We had it first! Talon, 1441! |
-| bake2_zonos | ct01 | right | 0.0 | 5.4 | 1.63 | 83.9 | 4.7 | -18.4 | 5.4 | 33.7 | Riga, 15-10. We have a plaque, bro. |
-| bake2_zonos | ct02 | left | 0.0 | 3.33 | 3.05 | 385.4 | 10.17 | -13.8 | 7.7 | 32.8 | A plaque! We are 69 years ahead! |
-| bake2_zonos | ct03 | judge | 0.0 | 3.33 | 2.12 | 101.8 | 19.5 | -20.0 | 9.4 | 32.5 | Order. Who put these trees up? |
-| bake2_zonos | ct04 | right | 0.0 | 5.13 | 1.48 | 83.4 | 11.1 | -16.9 | 7.3 | 33.3 | A guild of single merchants, the Blackheads. |
-| bake2_zonos | ct05 | judge | 0.4 | 3.0 | 2.22 | 89.4 | 9.68 | -23.8 | 7.4 | 32.4 | That's a skin care problem. |
-| bake2_zonos | ct06 | left | 0.75 | 3.27 | 1.67 | 322.2 | 13.74 | -14.2 | 9.0 | 32.5 | I had blackheads too! Blackheads too! |
-| bake2_zonos | ct07 | judge | 0.083 | 6.67 | 1.91 | 87.3 | 15.84 | -18.7 | 8.8 | 34.2 | Not the flex, and neither of you has a receipt that says T. |
-| bake2_zonos | ct08 | judge | 0.0 | 6.8 | 1.99 | 98.9 | 10.4 | -19.3 | 7.9 | 34.0 | Alsace, 1521. They paid a guard to watch the trees. |
-| bake2_zonos | ct09 | judge | 0.143 | 5.47 | 1.41 | 86.8 | 12.4 | -18.5 | 8.5 | 33.6 | Ruling, Alsace wins. U2 Fire Extinguisher |
+| cand | key | role | WER | dur | words/s | f0 med Hz | range st | LUFS | live | MOS | s | heard |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| bake2_cbfactory | bc00 | right | 0.0 | 2.9 | 2.67 | 90.9 | 8.9 | -29.4 | 7.0 | 3.23 | None | Your car's in the shop, again. |
+| bake2_cbfactory | bc01 | left | 0.25 | 4.02 | 2.09 | 167.8 | 6.78 | -25.2 | 6.9 | 3.39 | None | Bro, W.E. Invented the Car, 1886 |
+| bake2_cbfactory | bc02 | right | 0.0 | 2.98 | 2.54 | 127.9 | 10.32 | -25.7 | 10.0 | 3.89 | None | Toyota sells the most, six years straight. |
+| bake2_cbfactory | bc03 | judge | 0.333 | 2.6 | 2.67 | 112.0 | 13.96 | -22.7 | 8.7 | 3.59 | None | Order. Nobody's going to mention Italy. |
+| bake2_cbfactory | bc04 | third | 0.0 | 3.06 | 2.14 | 124.2 | 9.22 | -25.8 | 9.2 | 3.96 | None | Ferrari, 16 F1 team titles. |
+| bake2_cbfactory | bc05 | left | 0.0 | 1.9 | 2.56 | 119.3 | 10.3 | -29.0 | 9.0 | 3.44 | None | Okay, and the last one? |
+| bake2_cbfactory | bc06 | third | 0.0 | 1.14 | 3.49 | 100.9 | 7.66 | -28.9 | 7.1 | 3.53 | None | 2008. |
+| bake2_cbfactory | bc07 | judge | 0.0 | 3.64 | 3.2 | 93.6 | 11.46 | -28.8 | 7.4 | 3.87 | None | Ruling Japan wins. Germany, your car's still in the shop. |
+| bake2_cbfactory | ct00 | left | 0.083 | 4.34 | 2.99 | 110.4 | 12.89 | -27.7 | 9.1 | None | None | Yes, we burned it. We had it first. Tallon, 1441. |
+| bake2_cbfactory | ct01 | right | 0.0 | 3.18 | 2.69 | 208.9 | 28.7 | -27.6 | 9.4 | None | None | Riga, 1510.  We have a plaque bro. |
+| bake2_cbfactory | ct02 | left | 0.0 | 3.26 | 2.63 | 126.4 | 8.97 | -26.2 | 8.2 | None | None | A plaque? We are 69 years ahead. |
+| bake2_cbfactory | ct03 | judge | 0.0 | 2.16 | 3.08 | 137.5 | 25.0 | -25.2 | 9.4 | 2.67 | None | Order. Who put these trees up? |
+| bake2_cbfactory | ct04 | right | 0.0 | 2.62 | 2.9 | 136.3 | 30.3 | -27.3 | 9.4 | 3.56 | None | a guild of single merchants, the Blackheads. |
+| bake2_cbfactory | ct05 | judge | 0.0 | 1.68 | 3.47 | 80.3 | 6.15 | -29.9 | 6.1 | 3.81 | None | That's a skincare problem. |
+| bake2_cbfactory | ct06 | left | 0.5 | 1.9 | 2.4 | 110.0 | 7.3 | -25.7 | 8.8 | None | None | W.E. had blackheads too. |
+| bake2_cbfactory | ct07 | judge | 0.0 | 3.72 | 3.49 | 82.0 | 9.0 | -31.5 | 6.8 | None | None | Not the flex, and neither of you has a receipt that says tree. |
+| bake2_cbfactory | ct08 | judge | 0.083 | 4.28 | 2.96 | 88.4 | 36.26 | -30.3 | 6.6 | None | None | Howsace, 1521. They paid a guard to watch the trees. |
+| bake2_cbfactory | ct09 | judge | 0.143 | 3.72 | 2.01 | 97.2 | 33.77 | -27.6 | 9.4 | None | None | Ruling Alsace Wins, U2, Fire Extinguisher. |
+| bake2_cbtags | bc00 | right | 0.0 | 4.22 | 1.83 | 102.7 | 4.8 | -28.6 | 7.0 | 2.81 | 19.4 | Your car's in the shop.  Again. |
+| bake2_cbtags | bc01 | left | 0.25 | 3.54 | 2.4 | 149.0 | 12.09 | -27.6 | 10.0 | 3.25 | 8.0 | Bro, W.E. Invented the Car, 1886 |
+| bake2_cbtags | bc02 | right | 0.0 | 3.18 | 2.45 | 115.9 | 9.16 | -25.5 | 8.0 | 4.07 | 7.8 | Toyota sells the most, six years straight. |
+| bake2_cbtags | bc03 | judge | 0.5 | 2.52 | 2.69 | 103.9 | 9.48 | -24.6 | 6.4 | 4.13 | 6.5 | Order nobody's going to mention idly |
+| bake2_cbtags | bc04 | third | 0.0 | 2.7 | 2.35 | 118.3 | 5.58 | -26.9 | 7.0 | 3.57 | 7.1 | Ferrari, 16 F1 team titles. |
+| bake2_cbtags | bc05 | left | 0.25 | 1.78 | 2.5 | 155.2 | 13.21 | -28.5 | 9.4 | 3.64 | 5.2 | Ok, and the last one? |
+| bake2_cbtags | bc06 | third | 0.0 | 0.98 | 4.48 | 100.3 | 4.8 | -27.4 | 2.9 | 3.48 | 4.1 | 2008. |
+| bake2_cbtags | bc07 | judge | 0.0 | 4.08 | 2.87 | 99.7 | 5.2 | -26.6 | 4.9 | 3.0 | 9.0 | ruling japan wins germany your car's still in the shop |
+| bake2_cbtags | ct00 | left | 0.0 | 4.46 | 2.81 | 112.0 | 15.1 | -28.5 | 8.5 | None | 10.0 | Yes, we burned it. We had it first. Tallinn, 1441. |
+| bake2_cbtags | ct01 | right | 0.0 | 2.54 | 3.38 | 117.3 | 4.93 | -27.7 | 6.9 | None | 6.1 | Riga 1510, we have a plaque bro. |
+| bake2_cbtags | ct02 | left | 0.0 | 3.3 | 2.65 | 102.1 | 7.83 | -26.3 | 6.0 | None | 7.8 | A plaque? We are 69 years ahead. |
+| bake2_cbtags | ct03 | judge | 0.0 | 2.32 | 2.9 | 82.4 | 11.52 | -28.6 | 7.7 | 4.18 | 5.9 | Order. Who put these trees up? |
+| bake2_cbtags | ct04 | right | 0.0 | 2.66 | 2.79 | 126.4 | 30.6 | -27.5 | 6.8 | 3.49 | 6.2 | a guild of single merchants, the Blackheads. |
+| bake2_cbtags | ct05 | judge | 0.0 | 2.28 | 2.45 | 74.7 | 6.26 | -34.9 | 4.9 | 3.4 | 5.9 | That's a skincare problem. |
+| bake2_cbtags | ct06 | left | 0.5 | 2.46 | 1.79 | 126.4 | 14.9 | -26.0 | 8.8 | None | 6.3 | W.E. had blackheads too. |
+| bake2_cbtags | ct07 | judge | 0.083 | 3.76 | 3.45 | 94.2 | 35.96 | -25.9 | 8.6 | None | 8.5 | Not the flex, and neither of you has a receipt that says, try. |
+| bake2_cbtags | ct08 | judge | 0.0 | 4.0 | 3.17 | 92.0 | 7.04 | -29.7 | 7.4 | None | 9.0 | Alsace, 1521. They paid a guard to watch the trees. |
+| bake2_cbtags | ct09 | judge | 0.143 | 5.0 | 1.49 | 89.4 | 34.8 | -28.3 | 8.8 | None | 10.8 | ruling Alsace wins. You too, Fire Extinguisher. |
+| bake2_gemduo | bc00 | right | 0.143 | 3.53 | 2.01 | 175.7 | 21.88 | -16.4 | 8.8 | 3.69 | 0.9 | Your car is in the shop again. |
+| bake2_gemduo | bc01 | left | 0.0 | 3.95 | 2.06 | 178.8 | 15.67 | -17.0 | 9.4 | 3.32 | 0.9 | Bro, we invented the car. 1886. |
+| bake2_gemduo | bc02 | right | 0.0 | 3.45 | 2.08 | 214.4 | 26.8 | -16.5 | 9.9 | 3.18 | 0.9 | Toyota sells the most.  Six years straight. |
+| bake2_gemduo | bc03 | judge | 0.0 | 3.34 | 1.83 | 218.8 | 18.38 | -15.6 | 9.3 | 3.44 | 0.9 | Order. Nobody's gonna mention Italy. |
+| bake2_gemduo | bc04 | third | 0.0 | 4.21 | 1.44 | 136.3 | 7.0 | -15.7 | 7.3 | 2.6 | 0.9 | Ferrari, 16 F1 team titles. |
+| bake2_gemduo | bc05 | left | 0.0 | 1.9 | 2.13 | 124.2 | 10.16 | -18.7 | 9.4 | 2.79 | 0.9 | Okay, and the last one. |
+| bake2_gemduo | bc06 | third | 0.0 | 0.76 | 4.29 | 104.5 | 4.48 | -19.3 | 5.4 | 3.01 | 0.9 | 2008. |
+| bake2_gemduo | bc07 | judge | 0.091 | 6.51 | 1.69 | 110.0 | 22.72 | -16.1 | 9.3 | 3.42 | 0.9 | RULING. Japan wins.  Germany? Your car is still in the shop. |
+| bake2_gemduo | ct00 | left | 0.0 | 6.16 | 1.96 | 244.2 | 14.42 | -16.4 | 9.1 | None | 1.0 | Yes, we burned it. We had it first. Tallinn, 1441. |
+| bake2_gemduo | ct01 | right | 0.0 | 4.25 | 1.91 | 215.1 | 5.0 | -14.2 | 6.7 | None | 1.0 | Riga 1510, we have a plaque bro |
+| bake2_gemduo | ct02 | left | 0.125 | 3.98 | 2.05 | 225.2 | 16.74 | -18.0 | 9.4 | None | 1.0 | plaque? We are 69 years ahead. |
+| bake2_gemduo | ct03 | judge | 0.0 | 3.05 | 2.0 | 435.1 | 15.0 | -17.0 | 9.4 | 3.27 | 1.0 | Order! Who put these trees up? |
+| bake2_gemduo | ct04 | right | 0.0 | 3.42 | 2.1 | 233.2 | 5.25 | -14.2 | 6.8 | 3.58 | 1.0 | a guild of single merchants, the Blackheads. |
+| bake2_gemduo | ct05 | judge | 0.0 | 1.83 | 2.84 | 114.6 | 5.6 | -21.0 | 4.6 | 2.83 | 1.0 | That's a skincare problem. |
+| bake2_gemduo | ct06 | left | 0.0 | 1.62 | 2.5 | 335.5 | 9.76 | -14.6 | 9.2 | None | 1.0 | We had blackheads too! |
+| bake2_gemduo | ct07 | judge | 0.0 | 6.21 | 1.95 | 129.0 | 24.29 | -19.3 | 9.4 | None | 1.0 | not the flex. And neither of you has a receipt that says tree. |
+| bake2_gemduo | ct08 | judge | 0.0 | 5.5 | 2.2 | 110.7 | 16.02 | -17.6 | 9.4 | None | 1.0 | Alsace 1521. They paid a guard to watch the trees. |
+| bake2_gemduo | ct09 | judge | 0.143 | 4.56 | 1.55 | 161.1 | 14.3 | -17.6 | 9.4 | None | 1.0 | RULING! Alsace wins! You too? Fire Extinguisher! |
+| bake2_gemini | bc00 | right | 0.143 | 3.45 | 2.06 | 158.3 | 15.69 | -16.6 | 6.1 | 3.93 | 2.1 | Your car is in the shop again. |
+| bake2_gemini | bc01 | left | 0.125 | 3.64 | 2.23 | 257.2 | 9.6 | -17.4 | 8.5 | 3.63 | 2.1 | we invented the car, 1886. |
+| bake2_gemini | bc02 | right | 0.286 | 3.51 | 2.02 | 233.2 | 6.7 | -15.3 | 6.6 | 2.66 | 2.1 | Toy Nota sells the most.  Six years straight. |
+| bake2_gemini | bc03 | judge | 0.0 | 4.14 | 1.47 | 157.9 | 13.5 | -15.2 | 9.4 | 2.73 | 2.9 | Order. Nobody's gonna mention Italy. |
+| bake2_gemini | bc04 | third | 0.0 | 5.21 | 1.16 | 181.9 | 22.69 | -17.3 | 8.9 | 3.09 | 2.1 | Ferrari. 16 F1 team titles. |
+| bake2_gemini | bc05 | left | 0.0 | 2.15 | 1.88 | 147.3 | 14.32 | -19.8 | 9.2 | 3.11 | 2.1 | Okay, and the last one? |
+| bake2_gemini | bc06 | third | 0.0 | 1.15 | 2.65 | 198.9 | 13.21 | -27.6 | 9.4 | 2.15 | 2.1 | 2008. |
+| bake2_gemini | bc07 | judge | 0.091 | 6.37 | 1.75 | 159.3 | 25.35 | -16.8 | 9.4 | 3.45 | 2.9 | Ruling, Japan wins.  Germany, your car is still in the shop. |
+| bake2_gemini | ct00 | left | 0.0 | 4.41 | 2.76 | 260.2 | 12.53 | -17.6 | 8.1 | None | 1.3 | Yes, we burned it.  We had it first.  Tallinn, 1441. |
+| bake2_gemini | ct01 | right | 0.625 | 2.04 | 4.06 | 187.2 | 3.84 | -16.4 | 5.4 | None | 1.6 | Riga 1510 |
+| bake2_gemini | ct02 | left | 0.25 | 3.42 | 2.4 | 238.6 | 13.18 | -19.2 | 8.1 | None | 1.3 | The plaque? We were 69 years ahead. |
+| bake2_gemini | ct03 | judge | 0.833 | 0.61 | 10.71 | 159.8 | 11.83 | -20.1 | 9.4 | 2.53 | 0.9 | Order. |
+| bake2_gemini | ct04 | right | 0.714 | 5.51 | 1.28 | 203.0 | 5.57 | -18.9 | 5.8 | 3.49 | 1.6 | We have a plaque, bro.  A guild of single merchants.  The Blackheads. |
+| bake2_gemini | ct05 | judge | 1.0 | 1.58 | 3.31 | 124.2 | 17.85 | -20.8 | 10.0 | 3.21 | 0.9 | Who put these trees up? |
+| bake2_gemini | ct06 | left | 0.0 | 1.39 | 2.92 | 245.6 | 15.16 | -18.2 | 10.0 | None | 1.3 | We had blackheads too! |
+| bake2_gemini | ct07 | judge | 0.75 | 10.21 | 1.19 | 92.8 | 16.18 | -20.4 | 9.1 | None | 0.9 | That's a skincare problem. Not the flex, and neither of you has a receipt that s |
+| bake2_gemini | ct08 | judge | 0.583 | 5.07 | 2.4 | 137.8 | 20.95 | -20.6 | 9.4 | None | 0.9 | They paid a guard to watch the trees, ruling Alsace winds. |
+| bake2_gemini | ct09 | judge | 0.571 | 2.29 | 3.08 | 172.7 | 23.54 | -21.2 | 8.8 | None | 0.9 | You too? Fire Extinguisher. |
+| bake2_kokoro | bc00 | right | 0.143 | 1.64 | 4.58 | 117.9 | 8.9 | -17.5 | 8.1 | 3.43 | 0.67 | Your car is in the shop, again. |
+| bake2_kokoro | bc01 | left | 0.0 | 2.5 | 3.25 | 146.5 | 10.55 | -19.0 | 8.9 | 3.77 | 0.91 | Bro we invented the car, 1886 |
+| bake2_kokoro | bc02 | right | 0.0 | 2.37 | 3.17 | 130.1 | 7.3 | -18.0 | 7.6 | 3.13 | 1.06 | Toyota sells the most six years straight. |
+| bake2_kokoro | bc03 | judge | 0.0 | 3.03 | 2.14 | 84.4 | 10.66 | -21.4 | 6.6 | 3.71 | 1.03 | Order, nobody's gonna mention Italy. |
+| bake2_kokoro | bc04 | third | 0.0 | 2.77 | 2.21 | 116.2 | 6.67 | -23.6 | 8.4 | 3.64 | 1.04 | Ferrari, 16 F1 team titles. |
+| bake2_kokoro | bc05 | left | 0.25 | 1.24 | 3.31 | 139.4 | 13.92 | -17.4 | 8.5 | 3.36 | 0.55 | Okay in the last one. |
+| bake2_kokoro | bc06 | third | 0.0 | 1.34 | 2.88 | 120.0 | 6.94 | -20.8 | 8.6 | 3.67 | 0.55 | 2008 |
+| bake2_kokoro | bc07 | judge | 0.091 | 4.07 | 2.78 | 85.8 | 6.48 | -23.0 | 6.2 | 3.67 | 1.36 | Ruling Japan wins Germany, your car is still in the shop. |
+| bake2_kokoro | ct00 | left | 0.083 | 3.58 | 3.45 | 116.6 | 9.92 | -18.8 | 8.5 | None | 1.29 | Yes we burned it, we had it first, Talon 1441. |
+| bake2_kokoro | ct01 | right | 0.0 | 2.26 | 3.67 | 126.8 | 12.95 | -21.0 | 9.8 | None | 0.94 | Riga 1510, we have a plaque bro. |
+| bake2_kokoro | ct02 | left | 0.0 | 1.92 | 4.42 | 114.6 | 8.52 | -17.7 | 7.1 | None | 0.75 | A plaque we are 69 years ahead. |
+| bake2_kokoro | ct03 | judge | 0.0 | 2.26 | 2.78 | 90.9 | 6.8 | -21.0 | 6.7 | 3.46 | 0.79 | Order who put these trees up. |
+| bake2_kokoro | ct04 | right | 0.0 | 2.5 | 2.87 | 119.3 | 13.56 | -20.9 | 9.6 | 3.93 | 0.91 | A guild of single merchants, the Blackheads. |
+| bake2_kokoro | ct05 | judge | 0.0 | 2.28 | 2.34 | 87.8 | 8.45 | -21.2 | 7.9 | 3.55 | 0.8 | That's a skincare problem. |
+| bake2_kokoro | ct06 | left | 0.0 | 1.28 | 3.39 | 140.3 | 3.82 | -16.6 | 6.6 | None | 0.56 | We had blackheads too. |
+| bake2_kokoro | ct07 | judge | 0.0 | 3.93 | 3.59 | 87.3 | 5.45 | -22.3 | 6.5 | None | 1.31 | Not the flex and neither of you has a receipt that says tree. |
+| bake2_kokoro | ct08 | judge | 0.0 | 4.42 | 3.17 | 88.4 | 6.28 | -22.7 | 6.6 | None | 1.46 | Alsace 1521, they paid a guard to watch the trees. |
+| bake2_kokoro | ct09 | judge | 0.143 | 3.84 | 1.9 | 84.9 | 10.24 | -22.4 | 6.9 | None | 1.3 | Ruling Alsace wins, you too, Fire Extinguisher. |
+| bake2_qwen | bc00 | right | 0.0 | 2.24 | 4.02 | 192.7 | 14.6 | -23.5 | 7.9 | 3.75 | 17.1 | Your car's in the shop again? |
+| bake2_qwen | bc01 | left | 0.0 | 3.6 | 2.48 | 298.9 | 13.44 | -22.7 | 9.0 | 3.86 | 23.9 | Bro, we invented the car! 1886? |
+| bake2_qwen | bc02 | right | 0.0 | 2.88 | 2.75 | 203.6 | 11.55 | -22.3 | 8.4 | 3.83 | 20.8 | Toyota sells the most, six years straight. |
+| bake2_qwen | bc03 | judge | 0.0 | 3.12 | 2.0 | 226.5 | 9.8 | -18.2 | 8.8 | 3.44 | 23.5 | Order! Nobody's gonna mention Italy! |
+| bake2_qwen | bc04 | third | 0.0 | 3.04 | 2.07 | 271.0 | 3.85 | -21.3 | 6.0 | 3.84 | 22.4 | Ferrari 16 f1 team titles |
+| bake2_qwen | bc05 | left | 0.0 | 2.32 | 2.5 | 349.4 | 17.6 | -26.1 | 9.4 | 2.61 | 17.3 | Okay, and the last one? |
+| bake2_qwen | bc06 | third | 0.0 | 1.44 | 2.88 | 282.1 | 3.2 | -20.8 | 5.3 | 3.11 | 13.7 | 2008. |
+| bake2_qwen | bc07 | judge | 0.0 | 6.72 | 1.79 | 156.1 | 11.6 | -19.2 | 9.1 | 3.58 | 43.1 | Ruling. Japan wins. Germany? Your car's still in the shop. |
+| bake2_qwen | ct00 | left | 0.0 | 5.12 | 2.61 | 394.4 | 10.5 | -21.8 | 8.1 | None | 32.1 | Yes, we burned it. We had it first. Tallinn 1441. |
+| bake2_qwen | ct01 | right | 0.0 | 3.76 | 2.61 | 151.2 | 18.4 | -25.5 | 9.2 | None | 26.2 | Riga1510, we have a plaque, bro. |
+| bake2_qwen | ct02 | left | 0.0 | 3.28 | 3.02 | 374.4 | 11.1 | -21.3 | 6.4 | None | 22.9 | A plaque? We are 69 years ahead! |
+| bake2_qwen | ct03 | judge | 0.0 | 2.72 | 2.25 | 234.5 | 14.64 | -19.0 | 9.4 | 2.77 | 21.7 | Order! Who put these trees up? |
+| bake2_qwen | ct04 | right | 0.0 | 2.96 | 2.77 | 220.1 | 2.99 | -22.3 | 5.5 | 2.97 | 21.8 | A guild of single merchants, the Blackheads? |
+| bake2_qwen | ct05 | judge | 0.4 | 2.72 | 2.34 | 147.7 | 18.56 | -20.2 | 8.6 | 2.6 | 21.6 | That's a skin care problem. |
+| bake2_qwen | ct06 | left | 0.0 | 2.24 | 2.34 | 276.5 | 13.62 | -22.8 | 9.4 | None | 16.9 | We had blackheads too! |
+| bake2_qwen | ct07 | judge | 0.0 | 5.28 | 2.53 | 177.2 | 13.24 | -19.0 | 9.2 | None | 36.2 | Not the flex and neither of you has a receipt that says tree |
+| bake2_qwen | ct08 | judge | 0.0 | 6.56 | 2.03 | 179.8 | 10.9 | -18.6 | 8.6 | None | 43.1 | Alsace, 1521. They paid a guard to watch the trees. |
+| bake2_qwen | ct09 | judge | 0.0 | 5.76 | 1.38 | 150.8 | 9.6 | -19.7 | 9.0 | None | 38.9 | Ruling, Alsace wins, you two.  Fire Extinguisher! |
+| bake2_zonos | bc00 | right | 0.286 | 3.73 | 2.2 | 77.8 | 6.9 | -19.3 | 6.2 | 3.61 | 81.7 | Your cars in the shop, again. |
+| bake2_zonos | bc01 | left | 4.25 | 11.47 | 0.75 | 466.3 | 9.3 | -24.8 | 9.1 | 2.57 | 41.8 | Bro, W.E. invented the car! 1886!  Oh, Mac! What's up with the six in his series |
+| bake2_zonos | bc02 | right | 0.0 | 5.0 | 1.53 | 91.5 | 9.4 | -16.9 | 6.8 | 2.46 | 34.2 | Toyota sells the most, six years straight. |
+| bake2_zonos | bc03 | judge | 0.0 | 3.93 | 1.74 | 94.2 | 11.34 | -18.6 | 8.6 | 3.59 | 50.8 | Order. Nobody's gonna mention Italy. |
+| bake2_zonos | bc04 | third | 0.0 | 3.27 | 2.17 | 205.3 | 9.05 | -22.9 | 8.2 | 3.46 | 27.5 | Ferrari, 16 F1 team titles. |
+| bake2_zonos | bc05 | left | 0.0 | 1.6 | 3.74 | 267.8 | 9.72 | -20.3 | 8.5 | 3.02 | 32.2 | Okay, and the last one? |
+| bake2_zonos | bc06 | third | 0.0 | 1.8 | 2.75 | 169.7 | 16.51 | -24.2 | 8.9 | 3.11 | 32.1 | 2008 |
+| bake2_zonos | bc07 | judge | 0.182 | 7.27 | 1.64 | 84.6 | 15.5 | -15.7 | 8.5 | 3.65 | 34.7 | ruling Japan wins Germany your cars still in the shop |
+| bake2_zonos | ct00 | left | 0.083 | 5.07 | 2.64 | 435.1 | 8.0 | -16.0 | 6.7 | None | 33.6 | Yes, we burned it! We had it first! Talon, 1441! |
+| bake2_zonos | ct01 | right | 0.0 | 5.4 | 1.63 | 83.9 | 4.7 | -18.4 | 5.4 | None | 33.7 | Riga, 15-10. We have a plaque, bro. |
+| bake2_zonos | ct02 | left | 0.0 | 3.33 | 3.05 | 385.4 | 10.17 | -13.8 | 7.7 | None | 32.8 | A plaque! We are 69 years ahead! |
+| bake2_zonos | ct03 | judge | 0.0 | 3.33 | 2.12 | 101.8 | 19.5 | -20.0 | 9.4 | 3.24 | 32.5 | Order! Who put these trees up? |
+| bake2_zonos | ct04 | right | 0.0 | 5.13 | 1.48 | 83.4 | 11.1 | -16.9 | 7.3 | 3.26 | 33.3 | A guild of single merchants, the Blackheads. |
+| bake2_zonos | ct05 | judge | 0.4 | 3.0 | 2.22 | 89.4 | 9.68 | -23.8 | 7.4 | 3.4 | 32.4 | That's a skin care problem. |
+| bake2_zonos | ct06 | left | 0.75 | 3.27 | 1.67 | 322.2 | 13.74 | -14.2 | 9.0 | None | 32.5 | I had blackheads too! Blackheads too! |
+| bake2_zonos | ct07 | judge | 0.083 | 6.67 | 1.91 | 87.3 | 15.84 | -18.7 | 8.8 | None | 34.2 | Not the flex, and neither of you has a receipt that says T. |
+| bake2_zonos | ct08 | judge | 0.0 | 6.8 | 1.99 | 98.9 | 10.4 | -19.3 | 7.9 | None | 34.0 | Alsace, 1521. They paid a guard to watch the trees. |
+| bake2_zonos | ct09 | judge | 0.143 | 5.47 | 1.41 | 86.8 | 12.4 | -18.5 | 8.5 | None | 33.6 | Ruling, Alsace wins. U2, Fire Extinguisher. |
