@@ -1,0 +1,132 @@
+{
+ "title": "GERMANY INVENTED IT.\nJAPAN SELLS IT.",
+ "badge": "COUNTRY COURT · BATTLE DAY",
+ "theme": {
+  "seed": 52,
+  "sky": [
+   [
+    90,
+    140,
+    210
+   ],
+   [
+    200,
+    220,
+    245
+   ]
+  ],
+  "hill": [
+   150,
+   160,
+   130
+  ],
+  "ground": [
+   120,
+   130,
+   100
+  ]
+ },
+ "cast": {
+  "de": {
+   "voice": "am_michael",
+   "slot": "left",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_fenrir",
+   "name": "GERMANY"
+  },
+  "jp": {
+   "voice": "am_adam",
+   "slot": "right",
+   "speed": 1.0,
+   "phonon": "Hugh",
+   "kokoro": "am_puck",
+   "name": "JAPAN"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.0,
+   "phonon": "Sir Bramwell",
+   "kokoro": "am_onyx",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  },
+  "it": {
+   "voice": "am_eric",
+   "slot": "third",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_michael",
+   "name": "ITALY"
+  }
+ },
+ "v2": {
+  "length_target": 22,
+  "open_both_on_screen": true,
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "jp",
+   "text": "Your car's in the shop. AGAIN.",
+   "tts": "[chuckle] Your car's in the shop. AGAIN.",
+   "mood": "smug",
+   "react": {
+    "de": "angry"
+   },
+   "prop": "brokencar"
+  },
+  {
+   "who": "de",
+   "text": "Bro, WE invented the car! 1886!",
+   "say": "Bro, WE invented the car! Eighteen eighty six!",
+   "mood": "angry",
+   "prop": "benz1886"
+  },
+  {
+   "who": "jp",
+   "text": "Toyota sells the most. Six years straight.",
+   "mood": "smug",
+   "react": {
+    "de": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Nobody's gonna mention Italy?",
+   "mood": "neutral",
+   "enter": "it"
+  },
+  {
+   "who": "it",
+   "text": "Ferrari. Sixteen F1 team titles.",
+   "tts": "Ferrari. Sixteen F one team titles.",
+   "mood": "smug",
+   "prop": "trophy2008"
+  },
+  {
+   "who": "de",
+   "text": "...okay, and the last one?",
+   "mood": "smug"
+  },
+  {
+   "who": "it",
+   "text": "...2008.",
+   "say": "two thousand eight.",
+   "tts": "...two thousand eight.",
+   "mood": "sad",
+   "sfx": "boom"
+  },
+  {
+   "who": "un",
+   "text": "Ruling: Japan wins. Germany? Your car's still in the shop.",
+   "mood": "happy",
+   "react": {
+    "de": "shock",
+    "jp": "happy",
+    "it": "sad"
+   }
+  }
+ ]
+}
