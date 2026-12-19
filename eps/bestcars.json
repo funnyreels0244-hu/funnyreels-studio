@@ -30,7 +30,7 @@
   "de": {
    "voice": "am_michael",
    "slot": "left",
-   "speed": 1.1,
+   "speed": 1.05,
    "phonon": "Teddy",
    "kokoro": "am_fenrir",
    "name": "GERMANY"
@@ -38,7 +38,7 @@
   "jp": {
    "voice": "am_adam",
    "slot": "right",
-   "speed": 1.1,
+   "speed": 1.05,
    "phonon": "Hugh",
    "kokoro": "am_puck",
    "name": "JAPAN"
@@ -46,7 +46,7 @@
   "un": {
    "voice": "bm_george",
    "slot": "judge",
-   "speed": 1.06,
+   "speed": 1.02,
    "phonon": "Sir Bramwell",
    "kokoro": "am_onyx",
    "name": "JUDGE EARTH",
@@ -63,8 +63,8 @@
   },
   {
    "who": "jp",
-   "text": "Respectfully... we sell the most. Six years straight. 11 million cars.",
-   "say": "Respectfully... we sell the most. Six years straight. Eleven million cars.",
+   "text": "Respectfully... Toyota sells the most. Six years straight. 11 million cars.",
+   "say": "Respectfully... Toyota sells the most. Six years straight. Eleven million cars.",
    "mood": "smug",
    "react": {
     "de": "shock"
@@ -134,7 +134,7 @@
   },
   {
    "who": "un",
-   "text": "Ruling: Germany built it first. Japan built it to last. Italy built the poster on your wall.",
+   "text": "Ruling: Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
    "mood": "happy",
    "react": {
     "de": "smug",
