@@ -20,7 +20,8 @@ jobs:
         with: { python-version: '3.11' }
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
-          pip install -q chatterbox-tts "kokoro-onnx>=0.4,<0.5" soundfile faster-whisper librosa
+          python3 -m venv /tmp/kv && /tmp/kv/bin/pip install -q "kokoro-onnx>=0.4,<0.5" soundfile
+          pip install -q chatterbox-tts soundfile faster-whisper librosa
           curl -sfL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           curl -sfL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
           ls -la kokoro-v1.0.onnx voices-v1.0.bin
@@ -29,7 +30,9 @@ jobs:
           TAKES: ${{ inputs.takes }}
           ENGINE: ${{ inputs.engine }}
           VOICES: ${{ inputs.voices }}
-        run: python3 tools/cb/voice_cx.py
+        run: |
+          /tmp/kv/bin/python tools/cb/make_refs.py
+          python3 tools/cb/voice_cx.py
       - run: |
           git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
           dest=cbaudio_cx; [ "${{ inputs.write_main }}" = "true" ] && dest=cbaudio
