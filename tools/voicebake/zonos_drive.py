@@ -16,21 +16,24 @@ except Exception as e:
     print("bundle read fail", e)
 voices = {os.path.basename(p)[:-4]: p for p in glob.glob("assets/default_voices/**/*.mp3", recursive=True)}
 print("voices:", sorted(voices)[:40])
+emb = {os.path.basename(p)[:-len(".embedding.npy")]: p for p in glob.glob("assets/default_voices/**/*.embedding.npy", recursive=True)}
+print("embeddings:", sorted(emb))
+# original characters steered from Zyphra's stock American voices (calibrated control names from the studio bundle)
 WANT = {
-    "left": ("AmericanMale", {"pitch.pitch": 2.0, "mood.arousal": 3.0, "mood.tempo": 2.0, "mood.dominance": 2.0, "emotions.happy": 2.0}),
-    "right": ("AmericanFemale", {"mood.arousal": 1.5, "mood.valence": -1.0, "mood.tempo": 1.5, "mood.dominance": 2.0, "delivery.conversational": 2.0}),
-    "judge": ("AmericanMale", {"texture.deep": 3.0, "texture.authoritative": 2.5, "pitch.pitch": -2.5, "mood.tempo": -2.0, "mood.dominance": 3.0}),
+    "left": ("AmericanMale", {"identity.age": -2.5, "pitch.pitch": 1.5, "texture.shrill": 1.0, "expressive.expressive": 6.0,
+                              "delivery.tempo": 1.0, "delivery.loud": 1.0, "emotions.happy": 3.0, "mood.arousal": 3.0}),
+    "right": ("AmericanFemale", {"identity.age": -1.0, "pitch.pitch": -1.0, "mood.valence": -2.0, "mood.arousal": 1.5,
+                                 "delivery.conversational": 3.0, "delivery.tempo": 0.8, "expressive.expressive": 4.0}),
+    "judge": ("AmericanMale", {"texture.deep": 3.0, "texture.authoritative": 3.0, "pitch.pitch": -1.5, "expressive.expressive": 4.0,
+                               "delivery.loud": 1.0, "mood.arousal": 1.0}),
 }
-def ok_controls(c):
-    return {k: v for k, v in c.items() if not keys or k in keys}
 times, log = {}, {"lines": []}
 for ln in L:
     vname, ctl = WANT[ln["role"]]
-    ctl = ok_controls(ctl)
-    vp = voices.get(vname)
+    e64 = base64.b64encode(open(emb[vname], "rb").read()).decode() if vname in emb else None
     attempts = [
-        dict(text=ln["text"], speaker_audio_base64=base64.b64encode(open(vp, "rb").read()).decode() if vp else None, controls=ctl),
-        dict(text=ln["text"], speaker_audio_base64=base64.b64encode(open(vp, "rb").read()).decode() if vp else None),
+        dict(text=ln["text"], speaker_mode="embedding", speaker_embedding_base64=e64, speaker_embedding_name=f"{vname}.embedding.npy", controls=ctl),
+        dict(text=ln["text"], speaker_mode="embedding", speaker_embedding_base64=e64, speaker_embedding_name=f"{vname}.embedding.npy"),
         dict(text=ln["text"]),
     ]
     for n, req in enumerate(attempts):
