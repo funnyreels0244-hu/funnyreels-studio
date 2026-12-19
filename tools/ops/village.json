@@ -1,0 +1,87 @@
+{
+ "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
+ "updated": "2026-12-19T17:56:41Z",
+ "workers": {
+  "factory": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Voicing the 4 waiting cases (basketball, caesar, pavlova, tikka). GitHub minutes are free again since the repo went public.",
+   "last": "Dec 19: blocked a 4th night by GitHub billing, so nothing rendered.",
+   "needs_asem": null,
+   "screen": [
+    "cbvoice: running again (was refused Dec 16-19)",
+    "written + fact-checked, waiting: bagel, swedish massage, algebra appeal, speed names",
+    "next run: tonight 1:23 AM renders + queues them"
+   ]
+  },
+  "youtube": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Waiting for new renders.",
+   "last": "Dec 19: ketchup goes public 1 PM ET, turkey bird 6 PM ET. caesar and pavlova slots were missed (never rendered).",
+   "needs_asem": null,
+   "screen": [
+    "14 Shorts public Dec 13-18: 14,814 views",
+    "best: noodles 1,750, meatballs 1,634",
+    "worst: panama hat 255"
+   ]
+  },
+  "instagram": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Posting today's slots from the queue.",
+   "last": "Dec 18: posted 4 of 4 (meatballs, ketchup, turkey bird, pasta appeal).",
+   "needs_asem": null,
+   "screen": [
+    "queue runs dry after Dec 20 10 AM unless tonight's factory refills it",
+    "best ever comments: meatballs, 8 real comments",
+    "followers: 33"
+   ]
+  },
+  "tiktok": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Nothing to post: no new videos rendered.",
+   "last": "Dec 19: 0 of 4 scheduled, 2nd day in a row.",
+   "needs_asem": "Open the TikTok app: are the Dec 15-16 posts live? They show 0 views.",
+   "screen": [
+    "last post: Dec 16",
+    "last 4 posts: 0 views after 3+ days",
+    "Metricool free plan = 20 posts a month"
+   ]
+  },
+  "comments": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Next check 2:34 PM.",
+   "last": "Dec 19 11:34 AM: replied to 2 new meatball comments on Instagram, 0 new on YouTube.",
+   "needs_asem": null,
+   "screen": [
+    "meatballs thread still active",
+    "no shoutout saved (IG hid usernames)"
+   ]
+  },
+  "analyst": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Next report 6:37 AM.",
+   "last": "Dec 19: best IG meatballs 1,870 views + 8 real comments. Worst YT panama hat 215.",
+   "needs_asem": null,
+   "screen": [
+    "STOP: cases named after a place (5 of 6 flopped on IG)",
+    "TRY: open captions with a receipt line",
+    "YouTube subs: 33"
+   ]
+  },
+  "strategist": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Next check 10:43 PM. Now sends ACTION NEEDED alerts.",
+   "last": "Dec 18: flagged GitHub billing (night 4), YT 1 of 3 posted, TikTok 0.",
+   "needs_asem": null,
+   "screen": [
+    "new rule: blockers go to Asem's phone the same day"
+   ]
+  },
+  "mayor": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Not hired yet.",
+   "last": "",
+   "needs_asem": null,
+   "screen": []
+  }
+ }
+}
