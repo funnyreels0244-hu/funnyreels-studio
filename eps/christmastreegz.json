@@ -77,7 +77,8 @@
    "react": {
     "lv": "shock"
    },
-   "gap": 0.12
+   "gap": 0.12,
+   "tts": "A plaque? Bro, we are sixty nine years ahead. Sit down."
   },
   {
    "who": "un",
@@ -128,7 +129,8 @@
     "lv": "shock",
     "ee": "happy"
    },
-   "gap": 0.03
+   "gap": 0.03,
+   "tts": "And REE-gah's tree? Low-key, it might have been a wooden pyramid."
   },
   {
    "who": "lv",
@@ -165,7 +167,8 @@
     "ee": "shock",
     "lv": "shock"
    },
-   "gap": 0.08
+   "gap": 0.08,
+   "tts": "Al-sass. Fifteen twenty one. They paid a guard to watch the trees. Receipts."
   },
   {
    "who": "un",
@@ -174,7 +177,8 @@
    "react": {
     "ee": "sad",
     "lv": "angry"
-   }
+   },
+   "tts": "Al-sass wins. You two? Fire extinguisher. Case closed."
   }
  ]
 }
