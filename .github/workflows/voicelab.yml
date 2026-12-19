@@ -44,8 +44,8 @@ jobs:
           sudo apt-get -qq update && sudo apt-get -qq install -y libportaudio2 unzip jq >/dev/null
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch snac sounddevice requests numpy
           git clone -q --depth 1 https://github.com/isaiahbjork/orpheus-tts-local /tmp/otl
-          URL=$(curl -s https://api.github.com/repos/ggml-org/llama.cpp/releases/latest | jq -r '.assets[].browser_download_url' | grep -E 'bin-ubuntu-x64\.zip$' | head -1)
-          echo "llama.cpp: $URL"; curl -sfL -o /tmp/lc.zip "$URL" && unzip -q /tmp/lc.zip -d /tmp/lc
+          URL=$(curl -s "https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=3" | jq -r '.[].assets[].browser_download_url' | grep -E 'bin-ubuntu-x64\.tar\.gz$' | head -1)
+          echo "llama.cpp: $URL"; mkdir -p /tmp/lc; curl -sfL "$URL" | tar -xz -C /tmp/lc
           SRV=$(find /tmp/lc -name llama-server -type f | head -1); chmod +x $SRV; echo "SRV=$SRV" >> $GITHUB_ENV
           curl -sfL -o /tmp/orpheus.gguf https://huggingface.co/isaiahbjork/orpheus-3b-0.1-ft-Q4_K_M-GGUF/resolve/main/orpheus-3b-0.1-ft-q4_k_m.gguf
           ls -la /tmp/orpheus.gguf
@@ -87,7 +87,9 @@ jobs:
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip install -q librosa faster-whisper num2words soundfile
-          git fetch -q origin media; mkdir -p /tmp/vl/current
+          git fetch -q origin media; mkdir -p /tmp/vl/current /tmp/vlprev
+          (git archive origin/media voicelab | tar -x -C /tmp/vlprev) || true
+          [ -d /tmp/vlprev/voicelab ] && for x in /tmp/vlprev/voicelab/*/; do n=$(basename $x); [ -d /tmp/vl/$n ] || cp -r $x /tmp/vl/$n; done || true
           for n in 00 01 06; do git show origin/media:cbaudio/christmastreegz/line$n.wav > /tmp/vl/current/line$n.wav || true; done
           ls -R /tmp/vl | head -60
           python3 tools/voicelab/score.py
