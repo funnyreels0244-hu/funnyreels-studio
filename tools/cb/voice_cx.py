@@ -16,6 +16,9 @@ sys.path.insert(0, HERE)
 OUT = "/tmp/cbaudio_cx"
 ONLY = [s for s in os.environ.get("ONLY", "christmastreegz").split(",") if s]
 TAKES = int(os.environ.get("TAKES", "2"))
+# REDO="slug:5,6,7;slug2:1,9" re-voices only those lines and keeps the rest from media:cbaudio (fetched to /tmp/prev/<slug>/)
+REDO = {k: {int(x) for x in v.split(",") if x.strip()} for k, v in
+        (p.split(":", 1) for p in os.environ.get("REDO", "").split(";") if ":" in p)}
 ENGINE = os.environ.get("ENGINE", "auto")
 SLOT_DEFAULT = {"left": "am_puck", "right": "am_liam", "judge": "am_onyx", "third": "am_fenrir"}
 OVR = dict(kv.split("=") for kv in os.environ.get("VOICES", "").split(",") if "=" in kv)
@@ -26,8 +29,18 @@ REF_TEXT = {
 TAG = re.compile(r"\[(laugh|chuckle|gasp|sigh|cough|groan|sniff|clear throat|shush)\]", re.I)
 
 
+def _num(m):  # Dec 19 review: Whisper writes "1441", scripts say "fourteen forty one"; compare words to words
+    try:
+        from num2words import num2words
+        n = int(m.group(0).replace(",", ""))
+        return " " + num2words(n, to="year" if 1000 <= n <= 2099 else "cardinal") + " "
+    except Exception:
+        return m.group(0)
+
+
 def norm(t):
-    return re.sub(r"[^a-z0-9 ]", " ", t.lower()).split()
+    t = re.sub(r"\d[\d,]*", _num, t.lower()).replace("-", " ")
+    return [w for w in re.sub(r"[^a-z0-9 ]", " ", t).split() if w != "and"]
 
 
 def wer(ref, hyp):
@@ -72,7 +85,18 @@ def main():
             sf.write(p, a, sr)
             refs[who] = (p, vmeta.get(who))
         rep = {"engine": kind, "voices": {k: v for k, (p, v) in refs.items()}, "lines": []}
+        prev_rep = {}
+        if slug in REDO and os.path.exists(f"/tmp/prev/{slug}/report.json"):
+            prev_rep = {l["i"]: l for l in json.load(open(f"/tmp/prev/{slug}/report.json"))["lines"]}
         for i, ln in enumerate(ep["lines"]):
+            if slug in REDO and i not in REDO[slug] and os.path.exists(f"/tmp/prev/{slug}/line{i:02d}.wav"):
+                a, sr = sf.read(f"/tmp/prev/{slug}/line{i:02d}.wav", dtype="float32")
+                sf.write(f"{OUT}/{slug}/line{i:02d}.wav", a, sr)
+                old = dict(prev_rep.get(i, {"i": i, "who": ln["who"], "wer": 0.0}))
+                old["kept"] = True
+                rep["lines"].append(old)
+                print(f"{slug} {i} kept from media")
+                continue
             raw = ln.get("tts") or ln.get("say") or ln["text"]
             spoken = raw if kind == "turbo" else TAG.sub("", raw).strip()
             check = TAG.sub("", ln.get("say") or ln["text"]).strip()
@@ -93,8 +117,13 @@ def main():
                 segs, _ = asr.transcribe(tp, language="en", beam_size=1)
                 hyp = " ".join(s.text for s in segs).strip()
                 e = wer(check, hyp)
-                live = ear.analyse(tp)["liveliness"] if ear else None
+                an = ear.analyse(tp) if ear else None
+                live = an["liveliness"] if an else None
+                secs_a = len(a) / model.sr
+                wps = len(norm(check)) / max(0.3, secs_a)
                 score = e - (live or 0) * 0.01  # words first, then liveliness breaks ties
+                if len(norm(hyp)) > 1.5 * max(1, len(norm(check))) or wps > 6.5 or wps < 1.2:
+                    score += 1.0  # hallucinated repeats / wrong length: avoid this take
                 print(f"{slug} {i} take{k} wer={e:.3f} live={live} rtf={secs / max(0.1, len(a) / model.sr):.2f} | {hyp}")
                 if best is None or score < best[0]:
                     best = (score, tp, e, live, hyp, secs, len(a) / model.sr)
@@ -102,6 +131,7 @@ def main():
             sf.write(f"{OUT}/{slug}/line{i:02d}.wav", a, sr)
             rep["lines"].append({"i": i, "who": ln["who"], "text": check, "heard": best[4], "wer": round(best[2], 3),
                                  "liveliness": best[3], "cpu_s": round(best[5], 1), "audio_s": round(best[6], 2)})
+        rep["flagged"] = [l["i"] for l in rep["lines"] if not l.get("kept") and l["wer"] > 0.15]  # lines a human/agent must re-check
         json.dump(rep, open(f"{OUT}/{slug}/report.json", "w"), indent=1)
         print(slug, "done", json.dumps({"engine": kind, "mean_wer": round(float(np.mean([l["wer"] for l in rep["lines"]])), 3)}))
 
