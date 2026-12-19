@@ -1,0 +1,18 @@
+{"note": "Dec 19 voice lab: 3 lines from eps/christmastreegz.json (0, 1, 6). 'check' is what Whisper should hear.",
+ "lines": [
+  {"i": 0, "who": "ee", "role": "arguer A (smug)",
+   "check": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
+   "orpheus": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. <chuckle> No cap.",
+   "dia": "[S1] First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
+   "turbo": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. [chuckle] No cap."},
+  {"i": 1, "who": "lv", "role": "arguer B (angry)",
+   "check": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
+   "orpheus": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
+   "dia": "[S2] Nah nah nah. That's straight CAP! Riga, fifteen ten. We got a plaque, bro!",
+   "turbo": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!"},
+  {"i": 6, "who": "un", "role": "judge (deadpan roast)",
+   "check": "Two guilds. Same name. Same idea. Both trees? Burned. It's giving arson.",
+   "orpheus": "Two guilds. Same name. Same idea. Both trees? Burned. <laugh> It's giving arson.",
+   "dia": "[S1] Two guilds. Same name. Same idea. Both trees? Burned. (laughs) It's giving arson.",
+   "turbo": "Two guilds. Same name. Same idea. Both trees? Burned. [laugh] It's giving arson."}
+ ]}
