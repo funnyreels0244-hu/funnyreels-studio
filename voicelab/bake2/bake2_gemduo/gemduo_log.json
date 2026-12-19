@@ -1,0 +1,271 @@
+{
+ "voices": {
+  "left": "Fenrir",
+  "right": "Leda",
+  "third": "Sadachbia",
+  "judge": "Algenib"
+ },
+ "models_pref": [
+  "gemini-3.8-flash-lite-tts",
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "attempts": [
+  {
+   "group": [
+    "bc00",
+    "bc01",
+    "bc02",
+    "bc05"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "status": 200,
+   "msg": "ok",
+   "secs": 3.5
+  },
+  {
+   "group": [
+    "bc03",
+    "bc04",
+    "bc06",
+    "bc07"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "status": 200,
+   "msg": "ok",
+   "secs": 3.8
+  },
+  {
+   "group": [
+    "ct00",
+    "ct01",
+    "ct02",
+    "ct04",
+    "ct06"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.9
+  },
+  {
+   "group": [
+    "ct03",
+    "ct05",
+    "ct07",
+    "ct08",
+    "ct09"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.9
+  }
+ ],
+ "groups": [
+  {
+   "group": [
+    "bc00",
+    "bc01",
+    "bc02",
+    "bc05"
+   ],
+   "roles": [
+    "right",
+    "left"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "split": "silence",
+   "secs": 3.5
+  },
+  {
+   "group": [
+    "bc03",
+    "bc04",
+    "bc06",
+    "bc07"
+   ],
+   "roles": [
+    "judge",
+    "third"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "split": "silence",
+   "secs": 3.8
+  },
+  {
+   "group": [
+    "ct00",
+    "ct01",
+    "ct02",
+    "ct04",
+    "ct06"
+   ],
+   "roles": [
+    "left",
+    "right"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "split": "silence",
+   "secs": 4.9
+  },
+  {
+   "group": [
+    "ct03",
+    "ct05",
+    "ct07",
+    "ct08",
+    "ct09"
+   ],
+   "roles": [
+    "judge"
+   ],
+   "model": "gemini-3.8-flash-lite-tts",
+   "ep": "interactions",
+   "fmt": "meta_speaker",
+   "split": "silence",
+   "secs": 4.9
+  }
+ ],
+ "per_line": {
+  "bc00": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Leda",
+   "scene_request": "bc00",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc01": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Fenrir",
+   "scene_request": "bc00",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc02": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Leda",
+   "scene_request": "bc00",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc05": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Fenrir",
+   "scene_request": "bc00",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc03": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "bc03",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc04": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Sadachbia",
+   "scene_request": "bc03",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc06": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Sadachbia",
+   "scene_request": "bc03",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "bc07": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "bc03",
+   "api_s": 0.9,
+   "split": "silence"
+  },
+  "ct00": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Fenrir",
+   "scene_request": "ct00",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct01": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Leda",
+   "scene_request": "ct00",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct02": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Fenrir",
+   "scene_request": "ct00",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct04": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Leda",
+   "scene_request": "ct00",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct06": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Fenrir",
+   "scene_request": "ct00",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct03": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "ct03",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct05": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "ct03",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct07": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "ct03",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct08": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "ct03",
+   "api_s": 1.0,
+   "split": "silence"
+  },
+  "ct09": {
+   "model": "gemini-3.8-flash-lite-tts",
+   "voice": "Algenib",
+   "scene_request": "ct03",
+   "api_s": 1.0,
+   "split": "silence"
+  }
+ }
+}
