@@ -1,6 +1,6 @@
 {
  "title": "ESTONIA SET THE FIRST\nCHRISTMAS TREE ON FIRE",
- "badge": "COUNTRY COURT · CASE 37",
+ "badge": "",
  "theme": {
   "seed": 31,
   "sky": [
@@ -58,23 +58,25 @@
    "speed": 1.0,
    "phonon": "Teddy",
    "kokoro": "am_fenrir",
-   "name": "ALSACE (FRANCE)"
+   "name": "ALSACE",
+   "flag_note": "historic Alsace red-over-white bicolor, not the French tricolor (in 1521 Sélestat was a free city of the Holy Roman Empire)"
   }
  },
  "v2": {
   "length_target": 26,
   "open_both_on_screen": true,
   "opening_visual": "tree burning behind Estonia",
-  "loop_to_start": true
+  "loop_to_start": true,
+  "hide_series_chip_at_frame0": true,
+  "background_gag": "at the very end a tiny Germany ball pops into the corner: 'technically that was the Holy Roman Emp—' and gets cut off by the loop (silent text, comment bait)"
  },
  "lines": [
   {
    "who": "ee",
-   "text": "Yes, we burned it. We had it FIRST. Tallinn, 1441.",
-   "say": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
-   "tts": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
+   "text": "Yes, we burned it. We had it FIRST.",
    "mood": "smug",
-   "prop": "burningtree"
+   "prop": "burningtree",
+   "place": "TALLINN · 1441"
   },
   {
    "who": "lv",
@@ -91,13 +93,8 @@
    "mood": "smug"
   },
   {
-   "who": "un",
-   "text": "ORDER! Who put these trees up?",
-   "mood": "neutral"
-  },
-  {
    "who": "lv",
-   "text": "A guild of single merchants. The Blackheads.",
+   "text": "Our tree guys were the Blackheads. Single merchants.",
    "mood": "happy"
   },
   {
@@ -115,9 +112,13 @@
    "mood": "angry"
   },
   {
-   "who": "un",
-   "text": "Not the flex. And neither of you has a receipt that says TREE.",
+   "who": "fr",
+   "text": "Uh... Sélestat, 1521. We paid a guy to WATCH the trees. Receipt's right here.",
+   "say": "Uh... Sélestat, fifteen twenty one. We paid a guy to watch the trees. Receipt's right here.",
+   "tts": "Uh... Selestat, fifteen twenty one. We paid a guy to WATCH the trees. Receipt's right here.",
    "mood": "smug",
+   "enter": "fr",
+   "prop": "receipt",
    "react": {
     "ee": "shock",
     "lv": "shock"
@@ -125,17 +126,7 @@
   },
   {
    "who": "un",
-   "text": "Alsace, 1521. They paid a guard to watch the trees.",
-   "say": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
-   "tts": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
-   "mood": "neutral",
-   "enter": "fr",
-   "scene": "oldtown",
-   "place": "SÉLESTAT · 1521"
-  },
-  {
-   "who": "un",
-   "text": "Ruling: Alsace wins. You two? Fire extinguisher.",
+   "text": "Ruling: Alsace wins. Estonia? You weren't first. Just first on fire.",
    "mood": "happy",
    "react": {
     "ee": "sad",
@@ -143,6 +134,15 @@
     "fr": "happy"
    },
    "prop": "extinguisher"
+  },
+  {
+   "who": "ee",
+   "text": "...we're doing it again.",
+   "say": "we are doing it again.",
+   "tts": "...we're doing it again.",
+   "mood": "smug",
+   "scene": "oldtown",
+   "note": "back in the burning square, Estonia relights the tree; matches frame 0 so it loops into line 0"
   }
  ]
 }
