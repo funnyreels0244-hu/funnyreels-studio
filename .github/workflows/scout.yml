@@ -17,6 +17,9 @@ jobs:
         with: { python-version: '3.11' }
       - run: pip install -q requests mwviews
       - run: python3 tools/topics/scout.py
+        env:  # optional, free: Reddit blocks anonymous requests from GitHub's IPs
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
       - name: commit topic_ideas.json
         run: |
           git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
