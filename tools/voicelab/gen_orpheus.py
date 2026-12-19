@@ -2,6 +2,8 @@
 Named stock voices recorded for the model (leo, zac, dan), emotion tags <chuckle> <laugh>. out: /tmp/vl/orpheus/lineNN.wav"""
 import json, os, sys, time
 sys.path.insert(0, "/tmp/otl")
+import types
+sys.modules["sounddevice"] = types.ModuleType("sounddevice")  # no sound card on runners; we only write wav files
 import gguf_orpheus as go
 L = json.load(open("tools/voicelab/lines.json"))["lines"]
 V = {"ee": "leo", "lv": "zac", "un": "dan"}
