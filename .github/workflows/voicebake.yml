@@ -5,7 +5,7 @@ name: voicebake
 on:
   workflow_dispatch:
     inputs:
-      cands: { description: "comma list: gemini,cbturbo,qwen,zonos,kokoro", required: false, default: "gemini,cbturbo,qwen,zonos,kokoro" }
+      cands: { description: "comma list: gemini,cbturbo,qwen,zonos,kokoro,gfast,qclone", required: false, default: "gemini,cbturbo,qwen,zonos,kokoro,gfast,qclone" }
 permissions: { contents: write }
 jobs:
   gemini:
@@ -83,8 +83,38 @@ jobs:
       - run: python3 tools/voicebake/gen_kokoro.py
       - uses: actions/upload-artifact@v4
         with: { name: vb-kokoro, path: /tmp/vb, retention-days: 3 }
+  gfast:
+    if: contains(inputs.cands, 'gfast')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q requests
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEM_OUT: bake_gfast, GEM_STYLE: style2 }
+        run: python3 tools/voicebake/gen_gemini.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb-gfast, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  qclone:
+    if: contains(inputs.cands, 'qclone')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y sox libsox-fmt-all ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+      - run: python3 tools/voicebake/gen_qclone.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb-qclone, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
   score:
-    needs: [gemini, cbturbo, qwen, zonos, kokoro]
+    needs: [gemini, cbturbo, qwen, zonos, kokoro, gfast, qclone]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 40

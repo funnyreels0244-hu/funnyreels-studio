@@ -7,7 +7,8 @@ KEY = os.environ.get("GEMINI_API_KEY", "")
 B = "https://generativelanguage.googleapis.com/v1beta"
 H = {"x-goog-api-key": KEY, "Content-Type": "application/json"}
 LJ = json.load(open("tools/voicebake/lines.json")); L = LJ["lines"]; VOICE = LJ["gemini_voices"]
-OUT = "/tmp/vb/bake_gemini"; os.makedirs(OUT, exist_ok=True)
+CAND = os.environ.get("GEM_OUT", "bake_gemini"); SKEY = os.environ.get("GEM_STYLE", "style")
+OUT = f"/tmp/vb/{CAND}"; os.makedirs(OUT, exist_ok=True)
 log = {"voices": VOICE, "attempts": [], "models": [], "per_line": {}}
 times = {}
 def safe(t):
@@ -63,7 +64,7 @@ for ln in L:
         for attempt in range(3):
             t = time.time()
             try:
-                raw, st, msg = (call_interactions if ep == "interactions" else call_gc)(m, ln["gem_text"], ln["style"], voice)
+                raw, st, msg = (call_interactions if ep == "interactions" else call_gc)(m, ln["gem_text"], ln[SKEY], voice)
             except Exception as e:
                 raw, st, msg = None, -1, safe(repr(e))
             dt = time.time() - t
@@ -77,9 +78,9 @@ for ln in L:
             break
         if raw:
             open(f"{OUT}/{ln['key']}.wav", "wb").write(raw)
-            times[f"bake_gemini/{ln['key']}"] = round(dt, 1); chosen = (m, ep)
+            times[f"{CAND}/{ln['key']}"] = round(dt, 1); chosen = (m, ep)
             log["per_line"][ln["key"]] = {"model": m, "endpoint": ep, "voice": voice, "secs": round(dt, 1)}
             break
     time.sleep(6)
 json.dump(log, open(f"{OUT}/gemini_log.json", "w"), indent=1)
-json.dump(times, open("/tmp/vb/times_gemini.json", "w")); print(json.dumps(log["per_line"], indent=1))
+json.dump(times, open(f"/tmp/vb/times_{CAND}.json", "w")); print(json.dumps(log["per_line"], indent=1))

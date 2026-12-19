@@ -33,7 +33,8 @@
    "cb_text": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. [chuckle] No cap.",
    "gem_text": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
    "style": "like a cocky teenage show-off who thinks he just won the argument: fast, loud, smug, hyped",
-   "qwen_instruct": "A cocky teenage boy around 16, bright energetic tenor voice, American accent, fast talker, smug and bragging, very animated cartoon energy. Hyped and smug."
+   "qwen_instruct": "A cocky teenage boy around 16, bright energetic tenor voice, American accent, fast talker, smug and bragging, very animated cartoon energy. Hyped and smug.",
+   "style2": "like a cocky teenage show-off: rapid-fire and loud, a smug grin in the voice, hyped"
   },
   {
    "key": "ct01",
@@ -49,7 +50,8 @@
    "cb_text": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
    "gem_text": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
    "style": "like a sarcastic, annoyed teen cutting him off: fast, scoffing, eye-roll energy, mocking",
-   "qwen_instruct": "A sarcastic young man around 20, dry slightly nasal baritone voice, American accent, unimpressed and mocking, eye-rolling delivery. Annoyed and scoffing."
+   "qwen_instruct": "A sarcastic young man around 20, dry slightly nasal baritone voice, American accent, unimpressed and mocking, eye-rolling delivery. Annoyed and scoffing.",
+   "style2": "like a sarcastic teen cutting in: rapid-fire, scoffing and mocking, eye-roll energy"
   },
   {
    "key": "ct06",
@@ -65,7 +67,8 @@
    "cb_text": "Two guilds. Same name. Same idea. Both trees? Burned. [laugh] It's giving arson.",
    "gem_text": "Two guilds. Same name. Same idea. Both trees? Burned. It's giving arson.",
    "style": "like a deep-voiced courtroom judge doing a deadpan roast: slow, dramatic, dry comic pauses between each short sentence",
-   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Deadpan roast."
+   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Deadpan roast.",
+   "style2": "like a deep-voiced TV judge roasting them: punchy, quick comic timing, short beats, dry and smug. Brisk, not slow"
   },
   {
    "key": "ct11",
@@ -81,7 +84,8 @@
    "cb_text": "Al-sass. Fifteen twenty one. They paid a guard to watch the trees. Receipts.",
    "gem_text": "Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts.",
    "style": "like a deep-voiced dramatic judge revealing a plot twist: slow build, then triumphant and smug on the last word",
-   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Building to a triumphant reveal."
+   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Building to a triumphant reveal.",
+   "style2": "like a deep-voiced TV judge dropping a plot twist: brisk and punchy, building up, smug and triumphant on the last word"
   },
   {
    "key": "bc00",
@@ -97,7 +101,8 @@
    "cb_text": "Best cars? Bro, we INVENTED the car. Karl Benz, eighteen eighty six. Sit down.",
    "gem_text": "Best cars? Bro, we INVENTED the car. Karl Benz, eighteen eighty six. Sit down.",
    "style": "like a cocky, loud teenager bragging: fast, smug, hyped, a bit offended",
-   "qwen_instruct": "A cocky teenage boy around 16, bright energetic tenor voice, American accent, fast talker, smug and bragging, very animated cartoon energy. Loud and offended bragging."
+   "qwen_instruct": "A cocky teenage boy around 16, bright energetic tenor voice, American accent, fast talker, smug and bragging, very animated cartoon energy. Loud and offended bragging.",
+   "style2": "like a cocky, loud teenager bragging: rapid-fire, offended and smug"
   },
   {
    "key": "bc03",
@@ -113,7 +118,8 @@
    "cb_text": "[chuckle] Your car's in the shop again. Mine started this morning.",
    "gem_text": "<laugh> Your car's in the shop again. Mine started this morning.",
    "style": "like a sarcastic, smug teen delivering a calm burn with a little chuckle",
-   "qwen_instruct": "A sarcastic young man around 20, dry slightly nasal baritone voice, American accent, unimpressed and mocking, eye-rolling delivery. Calm smug burn with a chuckle."
+   "qwen_instruct": "A sarcastic young man around 20, dry slightly nasal baritone voice, American accent, unimpressed and mocking, eye-rolling delivery. Calm smug burn with a chuckle.",
+   "style2": "like a sarcastic, smug teen: a quick, calm burn with a little chuckle"
   },
   {
    "key": "bc07",
@@ -129,7 +135,8 @@
    "cb_text": "[chuckle] ...two thousand eight.",
    "gem_text": "...two thousand eight.",
    "style": "like a deep-voiced judge making an embarrassed, reluctant admission: slow, awkward hesitation before it",
-   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Embarrassed and reluctant."
+   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Embarrassed and reluctant.",
+   "style2": "like a deep-voiced judge making a short, awkward, embarrassed admission. Quick"
   },
   {
    "key": "bc09",
@@ -145,7 +152,22 @@
    "cb_text": "Ruling: Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
    "gem_text": "Ruling: Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
    "style": "like a deep-voiced judge reading the final ruling: slow, booming and dramatic, landing the punchline at the end",
-   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Grand final ruling."
+   "qwen_instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Grand final ruling.",
+   "style2": "like a deep-voiced TV judge reading the final ruling: confident, punchy and brisk, landing the punchline at the end"
   }
- ]
+ ],
+ "qwen_ref": {
+  "left": {
+   "text": "Yo, okay, listen. I'm not even playing right now. This is literally ours, and everybody knows it!",
+   "instruct": "A cocky teenage boy around 16, bright energetic tenor voice, American accent, fast talker, smug and bragging, very animated cartoon energy. Excited, smug and fast."
+  },
+  "right": {
+   "text": "Oh wow. Okay. That's cute. Did you come up with that all by yourself? Because nobody asked.",
+   "instruct": "A sarcastic young man around 20, dry slightly nasal baritone voice, American accent, unimpressed and mocking, eye-rolling delivery. Sarcastic and dry, quick."
+  },
+  "judge": {
+   "text": "Order! Order in this court. I have seen a lot of nonsense, but this? This is a brand new record.",
+   "instruct": "A deep booming middle-aged male judge with a rich bass voice, American accent, slow and theatrical, dramatic pauses, comedic gravitas. Dramatic but brisk."
+  }
+ }
 }
