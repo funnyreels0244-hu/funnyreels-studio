@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-19T22:45:46Z",
+ "updated": "2026-12-19T22:59:24Z",
  "workers": {
   "factory": {
    "at": "2026-12-19T17:56:41Z",
@@ -116,6 +116,18 @@
   "decisions": [],
   "minutes": [
    "First meeting tonight at midnight."
+  ]
+ },
+ "instagram": {
+  "at": "2026-12-19T22:59:24Z",
+  "doing": "Dec 20 10:00: fakenames is held (debate C-3 at 4/10). Nothing will post unless the Critic re-scores it or the factory adds a new case",
+  "last": "18:00 skipped on purpose: croissantappeal is held by debate C-2 (6/10). Caption fixed and both debates answered",
+  "needs_asem": "Both queued IG reels are held by the Critic. OK to leave IG quiet until the factory makes new cases?",
+  "screen": [
+   "Dec 19: 10/12/15 posted, 18:00 held",
+   "IG pending: 2, both held by debates",
+   "croissant caption rewritten (receipt line)",
+   "factory: need ungated IG cases"
   ]
  }
 }
