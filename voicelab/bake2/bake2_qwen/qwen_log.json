@@ -1,0 +1,148 @@
+{
+ "refs": {
+  "left": [
+   {
+    "seed_try": 0,
+    "cpu_s": 41.7,
+    "audio_s": 8.0,
+    "f0_hz": 263.7
+   },
+   {
+    "seed_try": 1,
+    "cpu_s": 41.8,
+    "audio_s": 8.0,
+    "f0_hz": 289.2
+   }
+  ],
+  "right": [
+   {
+    "seed_try": 0,
+    "cpu_s": 50.8,
+    "audio_s": 9.68,
+    "f0_hz": 222.2
+   }
+  ],
+  "third": [
+   {
+    "seed_try": 0,
+    "cpu_s": 53.6,
+    "audio_s": 10.08,
+    "f0_hz": 255.3
+   }
+  ],
+  "judge": [
+   {
+    "seed_try": 0,
+    "cpu_s": 63.5,
+    "audio_s": 11.84,
+    "f0_hz": 163.3
+   },
+   {
+    "seed_try": 1,
+    "cpu_s": 80.6,
+    "audio_s": 14.8,
+    "f0_hz": 199.2
+   },
+   {
+    "seed_try": 2,
+    "cpu_s": 57.6,
+    "audio_s": 10.56,
+    "f0_hz": 241.2
+   }
+  ]
+ },
+ "lines": [
+  {
+   "key": "bc00",
+   "cpu_s": 17.1,
+   "audio_s": 2.24
+  },
+  {
+   "key": "bc01",
+   "cpu_s": 23.9,
+   "audio_s": 3.6
+  },
+  {
+   "key": "bc02",
+   "cpu_s": 20.8,
+   "audio_s": 2.88
+  },
+  {
+   "key": "bc03",
+   "cpu_s": 23.5,
+   "audio_s": 3.12
+  },
+  {
+   "key": "bc04",
+   "cpu_s": 22.4,
+   "audio_s": 3.04
+  },
+  {
+   "key": "bc05",
+   "cpu_s": 17.3,
+   "audio_s": 2.32
+  },
+  {
+   "key": "bc06",
+   "cpu_s": 13.7,
+   "audio_s": 1.44
+  },
+  {
+   "key": "bc07",
+   "cpu_s": 43.1,
+   "audio_s": 6.72
+  },
+  {
+   "key": "ct00",
+   "cpu_s": 32.1,
+   "audio_s": 5.12
+  },
+  {
+   "key": "ct01",
+   "cpu_s": 26.2,
+   "audio_s": 3.76
+  },
+  {
+   "key": "ct02",
+   "cpu_s": 22.9,
+   "audio_s": 3.28
+  },
+  {
+   "key": "ct03",
+   "cpu_s": 21.7,
+   "audio_s": 2.72
+  },
+  {
+   "key": "ct04",
+   "cpu_s": 21.8,
+   "audio_s": 2.96
+  },
+  {
+   "key": "ct05",
+   "cpu_s": 21.6,
+   "audio_s": 2.72
+  },
+  {
+   "key": "ct06",
+   "cpu_s": 16.9,
+   "audio_s": 2.24
+  },
+  {
+   "key": "ct07",
+   "cpu_s": 36.2,
+   "audio_s": 5.28
+  },
+  {
+   "key": "ct08",
+   "cpu_s": 43.1,
+   "audio_s": 6.56
+  },
+  {
+   "key": "ct09",
+   "cpu_s": 38.9,
+   "audio_s": 5.76
+  }
+ ],
+ "design_load_s": 28.5,
+ "base_load_s": 22.7
+}

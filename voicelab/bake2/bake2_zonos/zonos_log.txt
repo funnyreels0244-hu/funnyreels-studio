@@ -1,0 +1,185 @@
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/runner/.local/bin
+  uv
+  uvx
+everything's installed!
+install_s=50
+usage: python -m zonos3.reference [-h] --model MODEL
+                                  (--text TEXT | --request REQUEST) [-o OUT]
+                                  [--device DEVICE] [--dtype {f32,bf16}]
+                                  [--steer-bundle STEER_BUNDLE]
+                                  [--accent-adapters ACCENT_ADAPTERS]
+                                  [--phoneme-rows PHONEME_ROWS]
+                                  [--laci-heads LANG=PATH]
+                                  [--dump-prompt IDS_NPY]
+
+python -m zonos3.reference --model <dir|hf://...> (--text T | --request req.json) -o out.wav [options]
+
+Synthesizes one v2 GenerateRequest with the plain-PyTorch reference and writes 16-bit mono 44.1 kHz WAV.
+``--dump-prompt ids.npy`` writes the prompt rows (float32 [rows, n_codebooks + 1]) and the ``ids.cond.json`` sidecar of
+``zonos3-cli --build-prompt``; a CFG twin's rows go to ``ids.twin.npy`` / ``ids.twin.cond.json``. With
+``--dump-prompt`` alone nothing is generated.
+
+options:
+  -h, --help            show this help message and exit
+  --model MODEL         LM checkpoint directory or hf:// folder
+  --text TEXT
+  --request REQUEST     v2 GenerateRequest JSON file
+  -o OUT, --out OUT     output WAV
+  --device DEVICE
+  --dtype {f32,bf16}
+  --steer-bundle STEER_BUNDLE
+  --accent-adapters ACCENT_ADAPTERS
+  --phoneme-rows PHONEME_ROWS
+                        zonos-text-extra/1 rows (phoneme / start / pause
+                        tokens; a path or hf://) appended at load, after the
+                        vocabulary a speech-edit adapter grows (default: the
+                        release text rows with the release LM; '' loads none)
+  --laci-heads LANG=PATH
+  --dump-prompt IDS_NPY
+model/src/zonos3/reference/__main__.py:44:    parser.add_argument("--steer-bundle")
+model/src/zonos3/reference/__main__.py:71:        steer_bundle=args.steer_bundle, accent_adapters=args.accent_adapters, laci_heads=heads
+model/src/zonos3/reference/synth.py:56:    steer_bundle: SteeringBundle | None = None
+model/src/zonos3/reference/synth.py:64:    def load(cls, *, steer_bundle=None, accent_adapters=None, laci_heads: dict | None = None) -> "ReferenceAssets":
+model/src/zonos3/reference/synth.py:70:            steer_bundle=load_bundle(steer_bundle) if steer_bundle else None,
+model/src/zonos3/reference/synth.py:77:        return () if self.steer_bundle is None else tuple(self.steer_bundle.hidden_sources)
+model/src/zonos3/reference/synth.py:241:    steer_hint = "start it with --steer-bundle"
+model/src/zonos3/reference/synth.py:259:        self.steer_bundle, self.steering_sources = assets.steer_bundle, assets.steering_sources()
+embeddings: ['AmericanFemale', 'AmericanMale', 'Ananya_hi_F_1', 'Arjun_hi_M_1', 'BritishFemale', 'Chaitanya_te_M_1', 'Cillian_en-Irish_M_1', 'Gaspard_fr_M_1', 'Ginevra_it_F_1', 'Haoran_zh-energetic_M_1', 'Imogen_en-British_F_1', 'Jett_en-energetic_M_1', 'Leonor_pt_F_1', 'Liesel_de_F_1', 'Lorenzo_it_M_1', 'Meilin_zh-energetic_F_1', 'Minjun_ko_M_1', 'Morgana_en-witch_F_1', 'Rodrigo_es_M_1', 'Rupert_en-British_M_1', 'Sakura_en-anime_F_1', 'Savannah_en-American_F_1', 'Seoyeon_ko_F_1', 'Sravya_te_F_1', 'Thaddeus_en-announcervoice_M_1', 'Thiago_pt_M_1', 'Willow_en-asrm_F_1', 'Wolfgang_de_M_1', 'Wyatt_en-American_M_1', 'Ximena_es_F_1']
+cast: {'left': 'Jett_en-energetic_M_1', 'right': 'Wyatt_en-American_M_1', 'third': 'Lorenzo_it_M_1', 'judge': 'Thaddeus_en-announcervoice_M_1'}
+bc00 flag rc 0 81.7s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc01 flag rc 0 41.8s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc02 flag rc 0 34.2s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc03 flag rc 0 50.8s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc04 flag rc 0 27.5s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc05 flag rc 0 32.2s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc06 flag rc 0 32.1s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+bc07 flag rc 0 34.7s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct00 flag rc 0 33.6s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct01 flag rc 0 33.7s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct02 flag rc 0 32.8s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct03 flag rc 0 32.5s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct04 flag rc 0 33.3s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct05 flag rc 0 32.4s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct06 flag rc 0 32.5s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct07 flag rc 0 34.2s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct08 flag rc 0 34.0s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+ct09 flag rc 0 33.6s :144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`. |   WeightNorm.apply(module, name, dim) | [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt | 
+{
+ "cast": {
+  "left": "Jett_en-energetic_M_1",
+  "right": "Wyatt_en-American_M_1",
+  "third": "Lorenzo_it_M_1",
+  "judge": "Thaddeus_en-announcervoice_M_1"
+ },
+ "lines": [
+  {
+   "key": "bc00",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 81.7
+  },
+  {
+   "key": "bc01",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 41.8
+  },
+  {
+   "key": "bc02",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.2
+  },
+  {
+   "key": "bc03",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 50.8
+  },
+  {
+   "key": "bc04",
+   "voice": "Lorenzo_it_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 27.5
+  },
+  {
+   "key": "bc05",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.2
+  },
+  {
+   "key": "bc06",
+   "voice": "Lorenzo_it_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.1
+  },
+  {
+   "key": "bc07",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.7
+  },
+  {
+   "key": "ct00",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.6
+  },
+  {
+   "key": "ct01",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.7
+  },
+  {
+   "key": "ct02",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.8
+  },
+  {
+   "key": "ct03",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.5
+  },
+  {
+   "key": "ct04",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.3
+  },
+  {
+   "key": "ct05",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.4
+  },
+  {
+   "key": "ct06",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.5
+  },
+  {
+   "key": "ct07",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.2
+  },
+  {
+   "key": "ct08",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.0
+  },
+  {
+   "key": "ct09",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.6
+  }
+ ]
+}

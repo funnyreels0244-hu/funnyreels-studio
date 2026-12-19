@@ -1,0 +1,332 @@
+{
+ "info": {
+  "signature": "(text, repetition_penalty=1.2, min_p=0.0, top_p=0.95, audio_prompt_path=None, exaggeration=0.0, cfg_weight=0.0, temperature=0.8, top_k=1000, norm_loudness=True)",
+  "exaggeration_ignored_by_turbo": true
+ },
+ "lines": [
+  {
+   "key": "bc00",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "Your car's in the shop. Again.",
+   "cpu_s": 19.4
+  },
+  {
+   "key": "bc00",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.143,
+   "heard": "Your car is in the shop. Again.",
+   "cpu_s": 8.7
+  },
+  {
+   "key": "bc01",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.25,
+   "heard": "Bro, W.E. invented the car, 1886.",
+   "cpu_s": 8.0
+  },
+  {
+   "key": "bc01",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.25,
+   "heard": "Bro, W.E. invented the car 1886.",
+   "cpu_s": 8.6
+  },
+  {
+   "key": "bc02",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.143,
+   "heard": "Hah, Toyota sells the most, 6 years straight.",
+   "cpu_s": 8.0
+  },
+  {
+   "key": "bc02",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.0,
+   "heard": "Toyota sells the most, six years straight.",
+   "cpu_s": 7.8
+  },
+  {
+   "key": "bc03",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.333,
+   "heard": "Order. Nobody's going to mention Italy?",
+   "cpu_s": 6.1
+  },
+  {
+   "key": "bc03",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.0,
+   "heard": "Order. Nobody's gonna mention Italy.",
+   "cpu_s": 6.5
+  },
+  {
+   "key": "bc04",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "Ferrari 16 F1 team titles.",
+   "cpu_s": 7.1
+  },
+  {
+   "key": "bc04",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.167,
+   "heard": "Ferrari 16 F1 Teen Titles",
+   "cpu_s": 7.6
+  },
+  {
+   "key": "bc05",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "Okay, and the last one.",
+   "cpu_s": 5.2
+  },
+  {
+   "key": "bc05",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.0,
+   "heard": "Okay, and the last one?",
+   "cpu_s": 5.1
+  },
+  {
+   "key": "bc06",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "2008.",
+   "cpu_s": 4.1
+  },
+  {
+   "key": "bc06",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.0,
+   "heard": "2008.",
+   "cpu_s": 4.0
+  },
+  {
+   "key": "bc07",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.182,
+   "heard": "ruling Japan wins.  Huh, Germany, your car is still in the shop.",
+   "cpu_s": 10.7
+  },
+  {
+   "key": "bc07",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.091,
+   "heard": "ruling Japan wins. Germany, your car's still in a shop.",
+   "cpu_s": 9.0
+  },
+  {
+   "key": "ct00",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.083,
+   "heard": "Yes, we burned it. We had it first. Talin, 1441.",
+   "cpu_s": 10.0
+  },
+  {
+   "key": "ct00",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.083,
+   "heard": "Yes, we burned it. We had it first. Talon. 1441.",
+   "cpu_s": 9.5
+  },
+  {
+   "key": "ct01",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "Riga 1510. We have a plaque, bro.",
+   "cpu_s": 6.1
+  },
+  {
+   "key": "ct01",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.0,
+   "heard": "Riga 1510. We have a plaque bro.",
+   "cpu_s": 6.7
+  },
+  {
+   "key": "ct02",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "A plaque? We are 69 years ahead.",
+   "cpu_s": 7.8
+  },
+  {
+   "key": "ct02",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.25,
+   "heard": "A plaque? Huh, we're 69 years ahead.",
+   "cpu_s": 8.0
+  },
+  {
+   "key": "ct03",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.0,
+   "heard": "Order. Who put these trees up?",
+   "cpu_s": 5.9
+  },
+  {
+   "key": "ct03",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.0,
+   "heard": "Order. Who put these trees up?",
+   "cpu_s": 5.7
+  },
+  {
+   "key": "ct04",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.0,
+   "heard": "a guild of single merchants, the blackheads.",
+   "cpu_s": 6.2
+  },
+  {
+   "key": "ct04",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.429,
+   "heard": "Agill the single merchants, the blackheads,",
+   "cpu_s": 6.7
+  },
+  {
+   "key": "ct05",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.0,
+   "heard": "That's a skincare problem.",
+   "cpu_s": 5.9
+  },
+  {
+   "key": "ct05",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.0,
+   "heard": "That's a skincare problem.",
+   "cpu_s": 5.7
+  },
+  {
+   "key": "ct06",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.25,
+   "heard": "W we had blackheads too.",
+   "cpu_s": 6.3
+  },
+  {
+   "key": "ct06",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.25,
+   "heard": "Ah, WE had blackheads too.",
+   "cpu_s": 6.4
+  },
+  {
+   "key": "ct07",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.25,
+   "heard": "Not the flex, and neither of you has receipt this as tree.",
+   "cpu_s": 7.8
+  },
+  {
+   "key": "ct07",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.083,
+   "heard": "Not the flex, and neither of you has a receipt that says, try.",
+   "cpu_s": 8.5
+  },
+  {
+   "key": "ct08",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.083,
+   "heard": "Assis, 1521. They paid a guard to watch the trees.",
+   "cpu_s": 9.5
+  },
+  {
+   "key": "ct08",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.0,
+   "heard": "Alsace, 1521. They paid a guard to watch the trees.",
+   "cpu_s": 9.0
+  },
+  {
+   "key": "ct09",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.143,
+   "heard": "ruling Alsace wins. You too? Fire extinguisher.",
+   "cpu_s": 10.8
+  },
+  {
+   "key": "ct09",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.286,
+   "heard": "Ruling LSAS wins. You too, fire extinguisher.",
+   "cpu_s": 9.7
+  }
+ ]
+}

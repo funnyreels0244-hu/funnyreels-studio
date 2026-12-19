@@ -1,0 +1,118 @@
+{
+ "cast": {
+  "left": "Jett_en-energetic_M_1",
+  "right": "Wyatt_en-American_M_1",
+  "third": "Lorenzo_it_M_1",
+  "judge": "Thaddeus_en-announcervoice_M_1"
+ },
+ "lines": [
+  {
+   "key": "bc00",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 81.7
+  },
+  {
+   "key": "bc01",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 41.8
+  },
+  {
+   "key": "bc02",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.2
+  },
+  {
+   "key": "bc03",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 50.8
+  },
+  {
+   "key": "bc04",
+   "voice": "Lorenzo_it_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 27.5
+  },
+  {
+   "key": "bc05",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.2
+  },
+  {
+   "key": "bc06",
+   "voice": "Lorenzo_it_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.1
+  },
+  {
+   "key": "bc07",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.7
+  },
+  {
+   "key": "ct00",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.6
+  },
+  {
+   "key": "ct01",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.7
+  },
+  {
+   "key": "ct02",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.8
+  },
+  {
+   "key": "ct03",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.5
+  },
+  {
+   "key": "ct04",
+   "voice": "Wyatt_en-American_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.3
+  },
+  {
+   "key": "ct05",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.4
+  },
+  {
+   "key": "ct06",
+   "voice": "Jett_en-energetic_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 32.5
+  },
+  {
+   "key": "ct07",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.2
+  },
+  {
+   "key": "ct08",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 34.0
+  },
+  {
+   "key": "ct09",
+   "voice": "Thaddeus_en-announcervoice_M_1",
+   "mode": "flag",
+   "wall_s_incl_model_load": 33.6
+  }
+ ]
+}
