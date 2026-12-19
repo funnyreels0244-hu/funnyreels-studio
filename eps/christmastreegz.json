@@ -30,7 +30,7 @@
   "ee": {
    "voice": "bf_emma",
    "slot": "left",
-   "speed": 1.05,
+   "speed": 1.0,
    "phonon": "Pippa",
    "name": "ESTONIA",
    "kokoro": "am_puck"
@@ -38,7 +38,7 @@
   "lv": {
    "voice": "bf_emma",
    "slot": "right",
-   "speed": 1.05,
+   "speed": 1.0,
    "phonon": "Maeve",
    "name": "LATVIA",
    "kokoro": "am_liam"
@@ -46,7 +46,7 @@
   "un": {
    "voice": "bm_george",
    "slot": "judge",
-   "speed": 1.02,
+   "speed": 1.0,
    "phonon": "Sir Bramwell",
    "name": "JUDGE EARTH",
    "flag": "earth",
@@ -58,7 +58,7 @@
    "who": "ee",
    "text": "First Christmas tree EVER? Tallinn, 1441. Then we lit it on fire. No cap.",
    "say": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
-   "mood": "smug",
+   "mood": "angry",
    "prop": "tree",
    "gap": 0.06
   },
