@@ -15,8 +15,8 @@
   {"who": "un", "text": "ORDER! Turkey. Your claim.", "mood": "angry", "react": {"tr": "neutral", "it": "neutral"}},
   {"who": "tr", "text": "He was bishop of Myra. That's Turkey today. We asked for him back in 2009.", "say": "He was bishop of Myra. That's Turkey today. We asked for him back in two thousand nine.", "mood": "smug", "react": {"it": "sad"}},
   {"who": "it", "text": "And we said... no.", "mood": "smug"},
-  {"who": "un", "text": "Funny thing. Italy doesn't even have all of him.", "mood": "smug", "react": {"it": "shock", "tr": "shock"}},
+  {"who": "un", "text": "Funny thing. Bari doesn't even have all of him.", "mood": "smug", "react": {"it": "shock", "tr": "shock"}},
   {"who": "un", "text": "The story goes Venice grabbed the leftovers. And Switzerland? A thigh bone. Since 1506.", "say": "The story goes Venice grabbed the leftovers. And Switzerland? A thigh bone. Since fifteen oh six.", "mood": "happy", "react": {"it": "shock", "tr": "shock"}},
-  {"who": "un", "text": "Ruling: Santa is in three countries. Nobody gets presents.", "mood": "happy", "react": {"tr": "sad", "it": "sad"}}
+  {"who": "un", "text": "Ruling: Italy has most of him. Switzerland has a thigh. Turkey has the empty tomb. Nobody gets presents.", "mood": "happy", "react": {"tr": "sad", "it": "sad"}}
  ]
 }
