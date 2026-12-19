@@ -1,0 +1,60 @@
+{
+ "refs": {
+  "left": {
+   "cpu_s": 40.1,
+   "audio_s": 6.08
+  },
+  "right": {
+   "cpu_s": 52.2,
+   "audio_s": 8.16
+  },
+  "judge": {
+   "cpu_s": 45.4,
+   "audio_s": 7.36
+  }
+ },
+ "lines": [
+  {
+   "key": "ct00",
+   "cpu_s": 40.2,
+   "audio_s": 5.6
+  },
+  {
+   "key": "ct01",
+   "cpu_s": 44.4,
+   "audio_s": 6.0
+  },
+  {
+   "key": "ct06",
+   "cpu_s": 45.4,
+   "audio_s": 6.24
+  },
+  {
+   "key": "ct11",
+   "cpu_s": 49.7,
+   "audio_s": 6.64
+  },
+  {
+   "key": "bc00",
+   "cpu_s": 45.3,
+   "audio_s": 6.08
+  },
+  {
+   "key": "bc03",
+   "cpu_s": 30.4,
+   "audio_s": 3.68
+  },
+  {
+   "key": "bc07",
+   "cpu_s": 13.2,
+   "audio_s": 1.2
+  },
+  {
+   "key": "bc09",
+   "cpu_s": 60.4,
+   "audio_s": 8.4
+  }
+ ],
+ "design_load_s": 33.0,
+ "base_load_s": 27.6
+}

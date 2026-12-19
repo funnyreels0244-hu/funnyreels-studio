@@ -1,0 +1,194 @@
+{
+ "voices": {
+  "left": "Fenrir",
+  "right": "Leda",
+  "judge": "Algenib"
+ },
+ "attempts": [
+  {
+   "key": "ct00",
+   "model": "gemini-3.8-flash-tts",
+   "ep": "interactions",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.0
+  },
+  {
+   "key": "ct01",
+   "model": "gemini-3.8-flash-tts",
+   "ep": "interactions",
+   "status": 429,
+   "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 10h6m1s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}",
+   "secs": 0.1
+  },
+  {
+   "key": "ct01",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "interactions",
+   "status": 400,
+   "msg": "{\"error\":{\"message\":\"Speech metadata is not supported for this model.\",\"code\":\"invalid_request\"}}",
+   "secs": 0.2
+  },
+  {
+   "key": "ct01",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.3
+  },
+  {
+   "key": "ct06",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.9
+  },
+  {
+   "key": "ct11",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.9
+  },
+  {
+   "key": "bc00",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 429,
+   "msg": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 3, model: gemini-3.1-flash-tts, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 29.369878225s.\",\n",
+   "secs": 0.1
+  },
+  {
+   "key": "bc00",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.1
+  },
+  {
+   "key": "bc03",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 4.0
+  },
+  {
+   "key": "bc07",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 2.6
+  },
+  {
+   "key": "bc09",
+   "model": "gemini-3.1-flash-tts-preview",
+   "ep": "gc",
+   "status": 200,
+   "msg": "ok",
+   "secs": 5.0
+  }
+ ],
+ "models": [
+  {
+   "name": "models/gemini-2.5-flash-preview-tts",
+   "methods": [
+    "countTokens",
+    "generateContent"
+   ],
+   "display": "Gemini 2.5 Flash Preview TTS"
+  },
+  {
+   "name": "models/gemini-2.5-pro-preview-tts",
+   "methods": [
+    "countTokens",
+    "generateContent",
+    "batchGenerateContent"
+   ],
+   "display": "Gemini 2.5 Pro Preview TTS"
+  },
+  {
+   "name": "models/gemini-3.1-flash-tts-preview",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ],
+   "display": "Gemini 3.1 Flash TTS Preview"
+  },
+  {
+   "name": "models/gemini-3.8-flash-tts",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ],
+   "display": "Gemini 3.8 Flash TTS"
+  },
+  {
+   "name": "models/gemini-3.8-flash-lite-tts",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ],
+   "display": "Gemini 3.8 Flash Lite TTS"
+  }
+ ],
+ "per_line": {
+  "ct00": {
+   "model": "gemini-3.8-flash-tts",
+   "endpoint": "interactions",
+   "voice": "Fenrir",
+   "secs": 4.0
+  },
+  "ct01": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Leda",
+   "secs": 4.3
+  },
+  "ct06": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Algenib",
+   "secs": 4.9
+  },
+  "ct11": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Algenib",
+   "secs": 4.9
+  },
+  "bc00": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Fenrir",
+   "secs": 4.1
+  },
+  "bc03": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Leda",
+   "secs": 4.0
+  },
+  "bc07": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Algenib",
+   "secs": 2.6
+  },
+  "bc09": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "endpoint": "gc",
+   "voice": "Algenib",
+   "secs": 5.0
+  }
+ },
+ "list_status": 200
+}
