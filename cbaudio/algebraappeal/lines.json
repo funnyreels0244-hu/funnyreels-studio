@@ -1,0 +1,85 @@
+[
+ {
+  "i": 0,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "Appeal! Case six. Fine, you got the digits. But I'm BACK.",
+  "options": [
+   "Appeal! Case six. Fine, you got the digits. But I'm BACK."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "Back for what, bro? You already lost.",
+  "options": [
+   "Back for what, bro? You already lost."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Enough! Iraq, one shot. Make it count.",
+  "options": [
+   "Enough! Iraq, one shot. Make it count."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "Algebra. From al jabr. A Baghdad book, around eight thirty.",
+  "options": [
+   "Algebra. From al jabr. A Baghdad book, around eight thirty."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "And algorithm? That's his name. Al Khwarizmi. Every app on your phone.",
+  "options": [
+   "And algorithm? That's his name. Al Khwarizmi. Every app on your phone.",
+   "And algorithm? That's his name. Al Kwa-riz-mee. Every app on your phone."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "in",
+  "voice": "Trevor",
+  "text": "WHAT?! My phone runs on your guy?!",
+  "options": [
+   "WHAT?! My phone runs on your guy?!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Small problem. Al Khwarizmi means from Khwarazm. That's around Uzbekistan today.",
+  "options": [
+   "Small problem. Al Khwarizmi means from Khwarazm. That's around Uzbekistan today.",
+   "Small problem. Al Kwa-riz-mee means from Kwa-razm. That's around Uzbekistan today."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "iq",
+  "voice": "Miles",
+  "text": "...He WORKED in Baghdad though!",
+  "options": [
+   "...He WORKED in Baghdad though!"
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Iraq or India?",
+  "options": [
+   "Your verdict? Iraq or India?"
+  ]
+ }
+]

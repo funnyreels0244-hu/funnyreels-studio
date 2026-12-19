@@ -1,0 +1,84 @@
+[
+ {
+  "i": 0,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Court is in session. On a canal. Because SOMEONE lied about a massage.",
+  "options": [
+   "Court is in session. On a canal. Because SOMEONE lied about a massage."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "se",
+  "voice": "Zoey",
+  "text": "Lied?! Swedish massage. Sweden's gift to sore backs. You're welcome.",
+  "options": [
+   "Lied?! Swedish massage. Sweden's gift to sore backs. You're welcome."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "nl",
+  "voice": "Delia",
+  "text": "Funny. Ask a Swede what they call it.",
+  "options": [
+   "Funny. Ask a Swede what they call it."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "se",
+  "voice": "Zoey",
+  "text": "...Classic massage. WAIT. Why does that matter?",
+  "options": [
+   "...Classic massage. WAIT. Why does that matter?"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "nl",
+  "voice": "Delia",
+  "text": "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+  "options": [
+   "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+   "A Dutch doctor. Yo-hahn Mets-ger. He named the strokes. Ef-fluh-rahzh. Pet-ree-sahzh."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "se",
+  "voice": "Zoey",
+  "text": "French words?! From a Dutch guy?! In MY massage?!",
+  "options": [
+   "French words?! From a Dutch guy?! In MY massage?!"
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up.",
+  "options": [
+   "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "nl",
+  "voice": "Delia",
+  "text": "Sweden. You've been taking credit for my backrub.",
+  "options": [
+   "Sweden. You've been taking credit for my backrub."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? Sweden or Netherlands?",
+  "options": [
+   "Your verdict? Sweden or Netherlands?"
+  ]
+ }
+]

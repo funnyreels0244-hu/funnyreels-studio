@@ -1,0 +1,1627 @@
+{
+ "algebraappeal": [
+  {
+   "i": 0,
+   "who": "iq",
+   "voice": "Miles",
+   "text": "Appeal! Case six. Fine, you got the digits. But I'm BACK.",
+   "options": [
+    "Appeal! Case six. Fine, you got the digits. But I'm BACK."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Appeal. Case six. Fine. You got the digits. But I'm back.",
+   "take": "line00_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Appeal. Case six. Fine. You got the digits. But I'm back."
+    ],
+    [
+     [
+      0.083,
+      0.073
+     ],
+     "line00_o0_s4242.wav",
+     "Appeal. Case 6. Fine, you got the digits. But I'm back."
+    ],
+    [
+     [
+      0.083,
+      0.073
+     ],
+     "line00_o0_s7.wav",
+     "Appeal. Case 6. Fine. You got the digits. But I'm back."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Back for what, bro? You already lost.",
+   "options": [
+    "Back for what, bro? You already lost."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Back for what, bro? You already lost.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s4242.wav",
+     "Back for what, bro? You already lost."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "Back for what, bro? You already lost."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "Back for what, bro? You already lost."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Enough! Iraq, one shot. Make it count.",
+   "options": [
+    "Enough! Iraq, one shot. Make it count."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Enough! Iraq, one shot. Make it count.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Enough! Iraq, one shot. Make it count."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Enough. Iraq, one shot. Make it count."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Enough! Iraq, one shot. Make it count."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "iq",
+   "voice": "Miles",
+   "text": "Algebra. From al jabr. A Baghdad book, around eight thirty.",
+   "options": [
+    "Algebra. From al jabr. A Baghdad book, around eight thirty."
+   ],
+   "wer": [
+    0.2,
+    0.239
+   ],
+   "heard": "Algebra from Al-Jabr, a Baghdad book around 8.30.",
+   "take": "line03_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.2,
+      0.239
+     ],
+     "line03_o0_s99.wav",
+     "Algebra from Al-Jabr, a Baghdad book around 8.30."
+    ],
+    [
+     [
+      0.3,
+      0.283
+     ],
+     "line03_o0_s4242.wav",
+     "Algebra, from Al-Jabbar, a Baghdad book around 830."
+    ],
+    [
+     [
+      0.4,
+      0.283
+     ],
+     "line03_o0_s7.wav",
+     "Algebra from Aljabbar, a Baghdad book around 830."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "iq",
+   "voice": "Miles",
+   "text": "And algorithm? That's his name. Al Khwarizmi. Every app on your phone.",
+   "options": [
+    "And algorithm? That's his name. Al Khwarizmi. Every app on your phone.",
+    "And algorithm? That's his name. Al Kwa-riz-mee. Every app on your phone."
+   ],
+   "wer": [
+    0.231,
+    0.074
+   ],
+   "heard": "an algorithm? That's his name. Al Qua Rizmi. Every app on your phone.",
+   "take": "line04_o1_s4242.wav",
+   "all": [
+    [
+     [
+      0.231,
+      0.074
+     ],
+     "line04_o1_s4242.wav",
+     "an algorithm? That's his name. Al Qua Rizmi. Every app on your phone."
+    ],
+    [
+     [
+      0.231,
+      0.074
+     ],
+     "line04_o1_s7.wav",
+     "An algorithm? That's his name. Alcoa Rizmi. Every app on your phone."
+    ],
+    [
+     [
+      0.308,
+      0.111
+     ],
+     "line04_o1_s99.wav",
+     "An algorithm? That's his name. Al Quar is me. Every app on your phone."
+    ],
+    [
+     [
+      0.308,
+      0.13
+     ],
+     "line04_o0_s4242.wav",
+     "An algorithm? That's his name. Alcor is me. Every app on your phone."
+    ],
+    [
+     [
+      0.308,
+      0.13
+     ],
+     "line04_o0_s7.wav",
+     "An algorithm? That's his name. Alcor is me. Every app on your phone."
+    ],
+    [
+     [
+      0.308,
+      0.13
+     ],
+     "line04_o0_s99.wav",
+     "An algorithm? That's his name. Alcor is me. Every app on your phone."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "WHAT?! My phone runs on your guy?!",
+   "options": [
+    "WHAT?! My phone runs on your guy?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "What? My phone runs on your guy.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "What? My phone runs on your guy."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "What? My phone runs on your guy?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "What? My phone runs on your guy?"
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Small problem. Al Khwarizmi means from Khwarazm. That's around Uzbekistan today.",
+   "options": [
+    "Small problem. Al Khwarizmi means from Khwarazm. That's around Uzbekistan today.",
+    "Small problem. Al Kwa-riz-mee means from Kwa-razm. That's around Uzbekistan today."
+   ],
+   "wer": [
+    0.333,
+    0.045
+   ],
+   "heard": "Small problem. All Khwari's me means from Khwarazm. That's around Uzbekistan today.",
+   "take": "line06_o1_s7.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.045
+     ],
+     "line06_o1_s7.wav",
+     "Small problem. All Khwari's me means from Khwarazm. That's around Uzbekistan today."
+    ],
+    [
+     [
+      0.333,
+      0.121
+     ],
+     "line06_o1_s99.wav",
+     "Small problem. Al-Qa-Rizmi means from Qa-Razmin. That's around Uzbekistan today."
+    ],
+    [
+     [
+      0.417,
+      0.076
+     ],
+     "line06_o1_s4242.wav",
+     "small problem. All Khwari's me means from Khwarazman. That's around Uzbekistan today."
+    ],
+    [
+     [
+      0.417,
+      0.121
+     ],
+     "line06_o0_s4242.wav",
+     "small problem. All Chor-Rizmi means from Chor-Razma. That's around Uzbekistan today."
+    ],
+    [
+     [
+      0.417,
+      0.152
+     ],
+     "line06_o0_s7.wav",
+     "small problem. All Chor-Rizmi means from Chor-Rasmum. That's around Uzbekistan today."
+    ],
+    [
+     [
+      0.5,
+      0.258
+     ],
+     "line06_o0_s99.wav",
+     "small problem. Our core is me means from core asthma. That's around Uzbekistan today."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "iq",
+   "voice": "Miles",
+   "text": "...He WORKED in Baghdad though!",
+   "options": [
+    "...He WORKED in Baghdad though!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "He worked in Baghdad though.",
+   "take": "line07_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "He worked in Baghdad though."
+    ],
+    [
+     [
+      0.2,
+      0.087
+     ],
+     "line07_o0_s4242.wav",
+     "He worked it in Baghdad though."
+    ],
+    [
+     [
+      0.2,
+      0.087
+     ],
+     "line07_o0_s7.wav",
+     "He worked it in Baghdad though."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Iraq or India?",
+   "options": [
+    "Your verdict? Iraq or India?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Iraq or India?",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Your verdict? Iraq or India?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Your verdict? Iraq or India?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Your verdict? Iraq or India?"
+    ]
+   ]
+  }
+ ],
+ "bagel": [
+  {
+   "i": 0,
+   "who": "us",
+   "voice": "Easton",
+   "text": "New York bagel. Best bread on Earth. Invented right here, bro.",
+   "options": [
+    "New York bagel. Best bread on Earth. Invented right here, bro."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "New York bagel best bread on earth invented right here, bro",
+   "take": "line00_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "New York bagel best bread on earth invented right here, bro"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "New York bagel best bread on earth invented right here, bro"
+    ],
+    [
+     [
+      0.182,
+      0.083
+     ],
+     "line00_o0_s4242.wav",
+     "New York Bagel. S-bred on Earth. Invented right here, bro."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "pl",
+   "voice": "Teddy",
+   "text": "Invented?! WHAT?! It came over on a boat. From us!",
+   "options": [
+    "Invented?! WHAT?! It came over on a boat. From us!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Invented? What? It came over on a boat. From us.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s4242.wav",
+     "Invented? What? It came over on a boat. From us."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "invented? What? It came over on a boat. From us."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "invented? What? It came over on a boat. From us."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Order! Order! Poland. Receipts. Now.",
+   "options": [
+    "Order! Order! Poland. Receipts. Now."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Order. Poland. Receipts. Now.",
+   "take": "line02_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Order. Order. Poland. Receipts. Now."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Order. Order. Poland. Receipts. Now."
+    ],
+    [
+     [
+      0.2,
+      0.074
+     ],
+     "line02_o0_s4242.wav",
+     "Order! Order! Holland. Receipts. Now."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "pl",
+   "voice": "Teddy",
+   "text": "Krakow, sixteen ten. Bagels in the city rules. Gifts for new moms.",
+   "options": [
+    "Krakow, sixteen ten. Bagels in the city rules. Gifts for new moms."
+   ],
+   "wer": [
+    0.25,
+    0.255
+   ],
+   "heard": "Cracko 1610. Bagels in the City Rules. Gifts for new moms.",
+   "take": "line03_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.255
+     ],
+     "line03_o0_s7.wav",
+     "Cracko 1610. Bagels in the City Rules. Gifts for new moms."
+    ],
+    [
+     [
+      0.417,
+      0.314
+     ],
+     "line03_o0_s99.wav",
+     "Cracow, 1610, Bejels and the City Rules. Gifts for new moms."
+    ],
+    [
+     [
+      0.417,
+      0.333
+     ],
+     "line03_o0_s4242.wav",
+     "Cracko 1610, Eagles and the City Rules, Gifts for New Moms."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "voice": "Easton",
+   "text": "Sixteen ten?! That's before... okay, that's before me.",
+   "options": [
+    "Sixteen ten?! That's before... okay, that's before me."
+   ],
+   "wer": [
+    0.2,
+    0.263
+   ],
+   "heard": "1610? That's before. Okay, that's before me.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.2,
+      0.263
+     ],
+     "line04_o0_s4242.wav",
+     "1610? That's before. Okay, that's before me."
+    ],
+    [
+     [
+      0.2,
+      0.263
+     ],
+     "line04_o0_s7.wav",
+     "1610? That's before. Okay, that's before me."
+    ],
+    [
+     [
+      0.2,
+      0.263
+     ],
+     "line04_o0_s99.wav",
+     "1610? That's before. Okay, that's before me."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "It gets worse. An older ring bread. Obwarzanek. Thirteen ninety four. Bought for the queen.",
+   "options": [
+    "It gets worse. An older ring bread. Obwarzanek. Thirteen ninety four. Bought for the queen.",
+    "It gets worse. An older ring bread. Ob-va-zhah-nek. Thirteen ninety four. Bought for the queen."
+   ],
+   "wer": [
+    0.267,
+    0.278
+   ],
+   "heard": "It gets worse. An older ring bread. Abwarzanik, 1394. Bought for the Queen.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.267,
+      0.278
+     ],
+     "line05_o0_s4242.wav",
+     "It gets worse. An older ring bread. Abwarzanik, 1394. Bought for the Queen."
+    ],
+    [
+     [
+      0.267,
+      0.278
+     ],
+     "line05_o0_s99.wav",
+     "It gets worse. An older ring bread. Abwarzanic, 1394. Bought for the Queen."
+    ],
+    [
+     [
+      0.333,
+      0.278
+     ],
+     "line05_o1_s7.wav",
+     "It gets worse. An older ring bread, ob-vav-zah-nek, 1394. Bought for the Queen."
+    ],
+    [
+     [
+      0.333,
+      0.292
+     ],
+     "line05_o0_s7.wav",
+     "It gets worse. An older ring bread. A war's attic. 1394. Bought for the Queen."
+    ],
+    [
+     [
+      0.333,
+      0.292
+     ],
+     "line05_o1_s4242.wav",
+     "It gets worse. An older ring bread. Ob-va-zaj-nek. 1394. Bought for the Queen."
+    ],
+    [
+     [
+      0.4,
+      0.278
+     ],
+     "line05_o1_s99.wav",
+     "It gets worse. An older ring bread. Ob-va-za-de-neck. 1394. Bought for the Queen."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "pl",
+   "voice": "Teddy",
+   "text": "Six hundred years, bro. You added cream cheese.",
+   "options": [
+    "Six hundred years, bro. You added cream cheese."
+   ],
+   "wer": [
+    0.25,
+    0.27
+   ],
+   "heard": "600 years, bro. You added cream cheese.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.27
+     ],
+     "line06_o0_s4242.wav",
+     "600 years, bro. You added cream cheese."
+    ],
+    [
+     [
+      0.25,
+      0.27
+     ],
+     "line06_o0_s7.wav",
+     "600 years, bro. You added cream cheese."
+    ],
+    [
+     [
+      0.25,
+      0.27
+     ],
+     "line06_o0_s99.wav",
+     "600 years, bro. You added cream cheese."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "voice": "Easton",
+   "text": "Honestly? Cream cheese was a big deal.",
+   "options": [
+    "Honestly? Cream cheese was a big deal."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Honestly, cream cheese was a big deal.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Honestly, cream cheese was a big deal."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Honestly, cream cheese was a big deal."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Honestly, cream cheese was a big deal."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? USA or Poland?",
+   "options": [
+    "Your verdict? USA or Poland?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? USA or Poland?",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Your verdict? USA or Poland?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Your verdict? USA or Poland?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Your verdict? USA or Poland?"
+    ]
+   ]
+  }
+ ],
+ "speednames": [
+  {
+   "i": 0,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "Canadian bacon. Ours. It's literally in the name, eh?",
+   "options": [
+    "Canadian bacon. Ours. It's literally in the name, eh?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Canadian Bacon. Ours. It's literally in the name, eh?",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Canadian Bacon. Ours. It's literally in the name, eh?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Canadian Bacon. Ours. It's literally in the name, eh?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Canadian Bacon. Ours. It's literally in the name, eh?"
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Speed trial! Three claims. Clock's running.",
+   "options": [
+    "Speed trial! Three claims. Clock's running."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Speed Trial. Three Claims. Clock's Running.",
+   "take": "line01_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line01_o0_s99.wav",
+     "Speed Trial. Three Claims. Clock's Running."
+    ],
+    [
+     [
+      0.286,
+      0.0
+     ],
+     "line01_o0_s7.wav",
+     "speed trial, three claims, clocks running."
+    ],
+    [
+     [
+      0.429,
+      0.059
+     ],
+     "line01_o0_s4242.wav",
+     "speed trial, free claims, clocks running."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Bro, Canadians don't even call it that! It's back bacon!",
+   "options": [
+    "Bro, Canadians don't even call it that! It's back bacon!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Bro, Canadians don't even call it that. It's back bacon.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Bro, Canadians don't even call it that. It's back bacon."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Bro, Canadians don't even call it that. It's back bacon."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Bro, Canadians don't even call it that. It's back bacon."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "...Americans named it. Okay. Next.",
+   "options": [
+    "...Americans named it. Okay. Next."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Americans named it. Okay, next.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Americans named it. Okay, next."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Americans named it. Okay, next."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Americans named it. Okay, next."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "Easy. Bombay duck. Mumbai's famous duck.",
+   "options": [
+    "Easy. Bombay duck. Mumbai's famous duck."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Easy, Bombay Duck, Mumbai's famous duck.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "Easy, Bombay Duck, Mumbai's famous duck."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "Easy. Bombay Duck. Mumbai's famous duck."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "Easy. Bombay Duck. Mumbai's famous duck."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "It's a fish. A lizardfish. The story goes 'duck' came from 'dak'. Mail.",
+   "options": [
+    "It's a fish. A lizardfish. The story goes 'duck' came from 'dak'. Mail."
+   ],
+   "wer": [
+    0.143,
+    0.08
+   ],
+   "heard": "It's a fish, a lizardfish. The story goes duck came from duck, male.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.143,
+      0.08
+     ],
+     "line05_o0_s4242.wav",
+     "It's a fish, a lizardfish. The story goes duck came from duck, male."
+    ],
+    [
+     [
+      0.143,
+      0.08
+     ],
+     "line05_o0_s7.wav",
+     "It's a fish. A lizardfish. The story goes duck came from duck, male."
+    ],
+    [
+     [
+      0.143,
+      0.08
+     ],
+     "line05_o0_s99.wav",
+     "It's a fish, a lizardfish. The story goes duck came from duck, male."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "in",
+   "voice": "Trevor",
+   "text": "FINE. India ink. That one's definitely mine.",
+   "options": [
+    "FINE. India ink. That one's definitely mine."
+   ],
+   "wer": [
+    0.125,
+    0.029
+   ],
+   "heard": "fine. India Inc. That one's definitely mine.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.029
+     ],
+     "line06_o0_s4242.wav",
+     "fine. India Inc. That one's definitely mine."
+    ],
+    [
+     [
+      0.125,
+      0.029
+     ],
+     "line06_o0_s7.wav",
+     "Fine. India Inc. That one's definitely mine."
+    ],
+    [
+     [
+      0.125,
+      0.029
+     ],
+     "line06_o0_s99.wav",
+     "Fine. India Inc. That one's definitely mine."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Made in China first. It just came to Europe through India trade.",
+   "options": [
+    "Made in China first. It just came to Europe through India trade."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Made in China first. It just came to Europe through India trade.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Made in China first. It just came to Europe through India trade."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Made in China first. It just came to Europe through India trade."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Made in China first, it just came to Europe through India trade."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "ca",
+   "voice": "Pippa",
+   "text": "So nobody here owns anything? Love that for us.",
+   "options": [
+    "So nobody here owns anything? Love that for us."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "So nobody here owns anything. Love that for us.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "So nobody here owns anything. Love that for us."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "So nobody here owns anything. Love that for us."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "So nobody here owns anything. Love that for us."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Canada or India?",
+   "options": [
+    "Your verdict? Canada or India?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Canada or India?",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Your verdict? Canada or India?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Your verdict? Canada or India?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Your verdict, Canada or India."
+    ]
+   ]
+  }
+ ],
+ "swedishmassage": [
+  {
+   "i": 0,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Court is in session. On a canal. Because SOMEONE lied about a massage.",
+   "options": [
+    "Court is in session. On a canal. Because SOMEONE lied about a massage."
+   ],
+   "wer": [
+    0.077,
+    0.018
+   ],
+   "heard": "Court is in session on a canal because Somone lied about a massage.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.077,
+      0.018
+     ],
+     "line00_o0_s4242.wav",
+     "Court is in session on a canal because Somone lied about a massage."
+    ],
+    [
+     [
+      0.231,
+      0.055
+     ],
+     "line00_o0_s7.wav",
+     "Court is in session on a canal, because so my own lied about a massage."
+    ],
+    [
+     [
+      0.231,
+      0.055
+     ],
+     "line00_o0_s99.wav",
+     "Court is in session, on a canal, because so my own lied about a massage."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "se",
+   "voice": "Zoey",
+   "text": "Lied?! Swedish massage. Sweden's gift to sore backs. You're welcome.",
+   "options": [
+    "Lied?! Swedish massage. Sweden's gift to sore backs. You're welcome."
+   ],
+   "wer": [
+    0.083,
+    0.019
+   ],
+   "heard": "Lid, Swedish massage, Sweden's gift to sore backs, you're welcome.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.083,
+      0.019
+     ],
+     "line01_o0_s4242.wav",
+     "Lid, Swedish massage, Sweden's gift to sore backs, you're welcome."
+    ],
+    [
+     [
+      0.083,
+      0.058
+     ],
+     "line01_o0_s7.wav",
+     "Lyde, Swedish massage, Sweden's gift to sore backs. You're welcome."
+    ],
+    [
+     [
+      0.083,
+      0.058
+     ],
+     "line01_o0_s99.wav",
+     "Lyde, Swedish massage, Sweden's gift to sore backs. You're welcome."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "nl",
+   "voice": "Delia",
+   "text": "Funny. Ask a Swede what they call it.",
+   "options": [
+    "Funny. Ask a Swede what they call it."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Funny. Ask a Swede what they call it.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s4242.wav",
+     "Funny. Ask a Swede what they call it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s7.wav",
+     "Funny. Ask a Swede what they call it."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line02_o0_s99.wav",
+     "Funny. Ask a Swede what they call it."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "se",
+   "voice": "Zoey",
+   "text": "...Classic massage. WAIT. Why does that matter?",
+   "options": [
+    "...Classic massage. WAIT. Why does that matter?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Classic massage. Wait. Why does that matter?",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Classic massage. Wait. Why does that matter?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Classic massage. Wait. Why does that matter?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Classic massage. Wait. Why does that matter?"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "nl",
+   "voice": "Delia",
+   "text": "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+   "options": [
+    "A Dutch doctor. Johann Mezger. He named the strokes. Effleurage. Petrissage.",
+    "A Dutch doctor. Yo-hahn Mets-ger. He named the strokes. Ef-fluh-rahzh. Pet-ree-sahzh."
+   ],
+   "wer": [
+    0.273,
+    0.066
+   ],
+   "heard": "A Dutch doctor, Johan Mezger, he named the strokes, efflerage, petrosage.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.273,
+      0.066
+     ],
+     "line04_o0_s4242.wav",
+     "A Dutch doctor, Johan Mezger, he named the strokes, efflerage, petrosage."
+    ],
+    [
+     [
+      0.273,
+      0.098
+     ],
+     "line04_o0_s99.wav",
+     "A Dutch doctor, Johan Mezger, he named the strokes. Effleridge, Petrusage."
+    ],
+    [
+     [
+      0.273,
+      0.148
+     ],
+     "line04_o0_s7.wav",
+     "a Dutch doctor, Johan Mezger. He named the strokes, efflurage, pitchersedge."
+    ],
+    [
+     [
+      0.818,
+      0.295
+     ],
+     "line04_o1_s99.wav",
+     "A Dutch doctor, Johan Metzger, he named the strokes. F flu, roach, het resaag, het resaag."
+    ],
+    [
+     [
+      0.818,
+      0.311
+     ],
+     "line04_o1_s4242.wav",
+     "A Dutch doctor, Johan Metzger. He named the strokes. F flu roach, petri saach. Petri saach."
+    ],
+    [
+     [
+      0.818,
+      0.344
+     ],
+     "line04_o1_s7.wav",
+     "A Dutch doctor, Johan Metzger, he named the strokes. F flew roach, het resaach. Het resaach."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "se",
+   "voice": "Zoey",
+   "text": "French words?! From a Dutch guy?! In MY massage?!",
+   "options": [
+    "French words?! From a Dutch guy?! In MY massage?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "French words? From a Dutch guy? In my massage?",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "French words? From a Dutch guy? In my massage?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "French words from a Dutch guy in my massage?"
+    ],
+    [
+     [
+      0.111,
+      0.057
+     ],
+     "line05_o0_s7.wav",
+     "French words from a Dutch guy in 9 Massage?"
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up.",
+   "options": [
+    "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Sweden's Ling gave us gymnastics. The massage got his country's name by mix-up."
+    ],
+    [
+     [
+      0.062,
+      0.016
+     ],
+     "line06_o0_s7.wav",
+     "Sweden's Linn gave us gymnastics. The massage got his country's name by mix-up."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "nl",
+   "voice": "Delia",
+   "text": "Sweden. You've been taking credit for my backrub.",
+   "options": [
+    "Sweden. You've been taking credit for my backrub."
+   ],
+   "wer": [
+    0.222,
+    0.0
+   ],
+   "heard": "Sweden. You've been taking credit for my back rub.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.222,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Sweden. You've been taking credit for my back rub."
+    ],
+    [
+     [
+      0.222,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Sweden. You've been taking credit for my back rub."
+    ],
+    [
+     [
+      0.222,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Sweden you've been taking credit for my back rub"
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Your verdict? Sweden or Netherlands?",
+   "options": [
+    "Your verdict? Sweden or Netherlands?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Your verdict? Sweden or Netherlands?",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "Your verdict? Sweden or Netherlands?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "Your verdict? Sweden or Netherlands?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "Your verdict? Sweden or Netherlands?"
+    ]
+   ]
+  }
+ ]
+}

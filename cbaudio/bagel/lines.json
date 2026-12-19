@@ -1,0 +1,84 @@
+[
+ {
+  "i": 0,
+  "who": "us",
+  "voice": "Easton",
+  "text": "New York bagel. Best bread on Earth. Invented right here, bro.",
+  "options": [
+   "New York bagel. Best bread on Earth. Invented right here, bro."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "pl",
+  "voice": "Teddy",
+  "text": "Invented?! WHAT?! It came over on a boat. From us!",
+  "options": [
+   "Invented?! WHAT?! It came over on a boat. From us!"
+  ]
+ },
+ {
+  "i": 2,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Order! Order! Poland. Receipts. Now.",
+  "options": [
+   "Order! Order! Poland. Receipts. Now."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "pl",
+  "voice": "Teddy",
+  "text": "Krakow, sixteen ten. Bagels in the city rules. Gifts for new moms.",
+  "options": [
+   "Krakow, sixteen ten. Bagels in the city rules. Gifts for new moms."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "us",
+  "voice": "Easton",
+  "text": "Sixteen ten?! That's before... okay, that's before me.",
+  "options": [
+   "Sixteen ten?! That's before... okay, that's before me."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "It gets worse. An older ring bread. Obwarzanek. Thirteen ninety four. Bought for the queen.",
+  "options": [
+   "It gets worse. An older ring bread. Obwarzanek. Thirteen ninety four. Bought for the queen.",
+   "It gets worse. An older ring bread. Ob-va-zhah-nek. Thirteen ninety four. Bought for the queen."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "pl",
+  "voice": "Teddy",
+  "text": "Six hundred years, bro. You added cream cheese.",
+  "options": [
+   "Six hundred years, bro. You added cream cheese."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "us",
+  "voice": "Easton",
+  "text": "Honestly? Cream cheese was a big deal.",
+  "options": [
+   "Honestly? Cream cheese was a big deal."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Your verdict? USA or Poland?",
+  "options": [
+   "Your verdict? USA or Poland?"
+  ]
+ }
+]
