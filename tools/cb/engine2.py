@@ -206,6 +206,7 @@ def body3d(code, size, box):
 
 @lru_cache(maxsize=1024)
 def ball_sprite(code, r, mood, look, blink, openq, wig=False):
+    global INK
     SS = 2
     R = r * SS
     bw, bh = int(R * 2.08), int(R * 1.94)
@@ -235,7 +236,14 @@ def ball_sprite(code, r, mood, look, blink, openq, wig=False):
     if STYLE != "3d":
         d.ellipse(box, outline=INK, width=ow)
     cx, cy = pad + bw / 2 + look * bw * 0.12, pad + bh * 0.4
-    ew, eh = bw * 0.17, bh * 0.24
+    ew, eh = bw * 0.19, bh * 0.27  # Dec 19: bigger eyes so emotions read on a phone
+    _ink0 = INK
+    _lum = np.asarray(layer.convert("RGB").convert("L"), dtype=np.float32)
+    def _dark_at(x0_, y0_, x1_, y1_):  # Dec 19: face lines vanished on dark flag bands (Estonia's black stripe)
+        reg = _lum[max(0, int(y0_)):max(1, int(y1_)), max(0, int(x0_)):max(1, int(x1_))]
+        return reg.size > 0 and float(np.median(reg)) < 75
+    if _dark_at(cx - ew * 1.6, cy - eh, cx + ew * 1.6, cy + eh * 0.6):
+        INK = (246, 244, 238, 255)
     gap = ew * 0.5
     lw = max(2, int(ow * 0.75))
     for side in (-1, 1):
@@ -285,7 +293,9 @@ def ball_sprite(code, r, mood, look, blink, openq, wig=False):
             cd.ellipse((hx - ew * 0.42, hy - eh * 0.16, hx + ew * 0.42, hy + eh * 0.16), fill=(255, 120, 130, 80))
         im.alpha_composite(ck.filter(ImageFilter.GaussianBlur(R * 0.03)))
         d = ImageDraw.Draw(im)
-    draw_mouth(d, cx, pad + bh * 0.7, bw * 0.5, mood, openq, lw)
+    INK = (246, 244, 238, 255) if _dark_at(cx - bw * 0.18, pad + bh * 0.64, cx + bw * 0.18, pad + bh * 0.78) else _ink0
+    draw_mouth(d, cx, pad + bh * 0.71, bw * 0.68, mood, openq, int(lw * 1.25))  # Dec 19: bigger mouths, emotions read on a phone
+    INK = _ink0
     if code != "earth" or mood in ("angry", "shock"):
         emotion_marks(im, mood, pad, bw, bh, cx, cy, ew, eh, lw)
     if wig:
@@ -424,7 +434,7 @@ def make_layers(ep):
     fy0 = oy + 1760
     strip = fg.crop((0, fy0, LW, LH))
     layers = {"back": (back, BACKF), "fg": (strip, 1.3, fy0)}
-    blurred = {"back": (back.filter(ImageFilter.GaussianBlur(9)), BACKF)}
+    blurred = {"back": (back.filter(ImageFilter.GaussianBlur(4)), BACKF)}  # Dec 19: less mush behind the judge
     return layers, blurred
 
 
@@ -1044,7 +1054,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
     nframes = int(total * FPS)
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-         "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+         "-i", wav, "-c:v", "libx264", "-preset", os.environ.get("CB_PRESET", "medium"), "-tune", "animation", "-crf", "15", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", "-movflags", "+faststart", out_path],
         stdin=subprocess.PIPE)
     rnd = random.Random(7)
