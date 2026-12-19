@@ -366,5 +366,29 @@
    "ct08",
    "ct09"
   ]
- ]
+ ],
+ "qwen_ref2": {
+  "left": {
+   "instruct": "A cocky young man in his early twenties with a bright, energetic tenor voice and an American accent. Fast, loud and bragging, a smug grin in every word, animated cartoon energy.",
+   "text": "Oh come on, you seriously thought you could beat me? I did it first, I did it better, and honestly, I'm kind of a legend."
+  },
+  "right": {
+   "instruct": "A sarcastic man around thirty with a dry, low, slightly nasal baritone voice and an American accent. Deadpan and unimpressed, calm, mocking, eye-rolling delivery.",
+   "text": "Wow. Amazing. Truly incredible. Anyway, mine still works and yours is broken again, so, you know, good luck with that."
+  },
+  "third": {
+   "instruct": "A proud, theatrical man in his forties with a warm, rich, resonant baritone voice and a light Italian flair. Dramatic and operatic, grand and passionate, chest-out pride.",
+   "text": "Magnificent! Look at this beauty, the finest in the whole world! Nobody, and I mean nobody, does it with more style than me."
+  },
+  "judge": {
+   "instruct": "A sixty-year-old man with an extremely deep, very low-pitched bass voice, like a movie trailer narrator. Booming and gravelly, slow and authoritative, American accent, comedic gravitas.",
+   "text": "Order in the court. I have heard enough nonsense for one day. Sit down, be quiet, and listen very carefully to my ruling."
+  }
+ },
+ "qwen_target_hz": {
+  "left": 200,
+  "right": 135,
+  "third": 165,
+  "judge": 100
+ }
 }

@@ -56,6 +56,23 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: vb2-duosplit, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  gemsplit:
+    if: contains(inputs.cands, 'gemsplit')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          pip install -q numpy faster-whisper num2words
+          git fetch -q origin media; mkdir -p /tmp/vb/bake2_gemini
+          for f in $(git ls-tree --name-only origin/media voicelab/bake2/bake2_gemini/ | grep -E '\.wav$|gemini_log'); do git show origin/media:$f > /tmp/vb/bake2_gemini/$(basename $f); done
+          ls -la /tmp/vb/bake2_gemini
+          RS_CAND=bake2_gemini python3 tools/voicebake2/resplit_duo.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb2-gemsplit, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
   cbtags:
     if: contains(inputs.cands, 'cbtags')
     runs-on: ubuntu-latest
@@ -75,7 +92,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with: { name: vb2-cbtags, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
   qwen:
-    if: contains(inputs.cands, 'qwen')
+    if: contains(format(',{0},', inputs.cands), ',qwen,')
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
@@ -91,6 +108,24 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: vb2-qwen, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  qwen2:
+    if: contains(inputs.cands, 'qwen2')
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y sox libsox-fmt-all ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+          nproc; free -g
+      - env: { QWEN_OUT: bake2_qwen2, QWEN_REFS: qwen_ref2, QWEN_TRIES: '{"judge": 4, "left": 2, "right": 2, "third": 2}' }
+        run: python3 tools/voicebake2/gen_qwen.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb2-qwen2, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
   zonos:
     if: contains(inputs.cands, 'zonos')
     runs-on: ubuntu-latest
@@ -118,7 +153,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: vb2-kokoro, path: /tmp/vb, retention-days: 3 }
   score:
-    needs: [gemini, gemduo, duosplit, cbtags, qwen, zonos, kokoro]
+    needs: [gemini, gemduo, duosplit, gemsplit, cbtags, qwen, qwen2, zonos, kokoro]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 45

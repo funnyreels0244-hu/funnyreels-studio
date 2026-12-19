@@ -6,7 +6,12 @@ import numpy as np
 from faster_whisper import WhisperModel
 from num2words import num2words
 LJ = json.load(open("tools/voicebake2/lines.json")); L = {l["key"]: l for l in LJ["lines"]}
-D = "/tmp/vb/bake2_gemduo"
+D = "/tmp/vb/" + os.environ.get("RS_CAND", "bake2_gemduo")
+if os.environ.get("RS_CAND") == "bake2_gemini":   # per-character batches: rebuild each batch from its (mis-split) pieces
+    GROUPS = {}
+    for l in LJ["lines"]: GROUPS.setdefault((l["slug"], l["role"]), []).append(l["key"])
+    GROUPS = list(GROUPS.values())
+else: GROUPS = LJ["duo_groups"]
 def _num(m):
     n = int(m.group(0).replace(",", "")); return " " + num2words(n, to="year" if 1000 <= n <= 2099 else "cardinal") + " "
 def norm(t):
@@ -23,9 +28,12 @@ def trim(a, sr):
     return a if len(nz) == 0 else a[max(0, (nz[0] - 6) * hop): min(len(a), (nz[-1] + 12) * hop)]
 asr = WhisperModel("small.en", device="cpu", compute_type="int8")
 log = {}
-for G in LJ["duo_groups"]:
+for G in GROUPS:
     p = f"{D}/scene_{G[0]}.wav"
-    if not os.path.exists(p): print("missing", p); continue
+    if not os.path.exists(p):
+        if not all(os.path.exists(f"{D}/{k}.wav") for k in G): print("missing", p); continue
+        pcs = [load(f"{D}/{k}.wav") for k in G]; sr = pcs[0][1]; gap = np.zeros(int(0.35 * sr), dtype=np.int16)
+        save(p, np.concatenate([x for a_, _ in pcs for x in (a_, gap)]), sr)
     a, sr = load(p)
     segs, _ = asr.transcribe(p, language="en", word_timestamps=True, beam_size=5)
     hw = []  # (normalized token, start, end)
