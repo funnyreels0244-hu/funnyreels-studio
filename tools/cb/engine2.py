@@ -487,6 +487,14 @@ def draw_prop(img, name, cx, cy, s):
             sx = x0 + k * (0.18 + 0.17 * i)
             d.arc((sx - k * 0.06, y0 - k * 0.42, sx + k * 0.06, y0 - k * 0.22), 90, 270, fill=(255, 255, 255), width=lw)
             d.arc((sx - k * 0.06, y0 - k * 0.24, sx + k * 0.06, y0 - k * 0.06), 270, 90, fill=(255, 255, 255), width=lw)
+    elif name == "tree":  # small decorated fir (Christmas cases)
+        d.rectangle((cx - k * 0.07, cy + k * 0.2, cx + k * 0.07, cy + k * 0.4), fill=(110, 70, 40), outline=INK, width=lw)
+        for j in range(3):
+            yy = cy + k * (0.25 - j * 0.22)
+            d.polygon([(cx - k * (0.42 - j * 0.1), yy), (cx, yy - k * 0.36), (cx + k * (0.42 - j * 0.1), yy)], fill=(40, 120, 65), outline=INK)
+        for j, (dx, dy, c) in enumerate([(-0.18, 0.12, (230, 60, 60)), (0.15, 0.02, (250, 210, 80)), (-0.06, -0.12, (240, 240, 240)), (0.1, -0.28, (230, 60, 60))]):
+            d.ellipse((cx + k * dx - k * 0.05, cy + k * dy - k * 0.05, cx + k * dx + k * 0.05, cy + k * dy + k * 0.05), fill=c, outline=INK, width=max(1, lw // 2))
+        d.polygon([(cx - k * 0.07, cy - k * 0.55), (cx, cy - k * 0.66), (cx + k * 0.07, cy - k * 0.55), (cx, cy - k * 0.5)], fill=(250, 215, 80), outline=INK)
     elif name == "plant":
         d.line((cx, cy + k * 0.45, cx, cy - k * 0.4), fill=(70, 120, 40), width=max(3, int(k * 0.07)))
         for dx, dy in [(-1, -0.25), (1, -0.05), (-1, 0.15), (1, 0.3)]:
