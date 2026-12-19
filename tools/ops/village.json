@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-19T20:58:00Z",
+ "updated": "2026-12-19T22:45:46Z",
  "workers": {
   "factory": {
    "at": "2026-12-19T17:56:41Z",
@@ -49,13 +49,14 @@
    ]
   },
   "comments": {
-   "at": "2026-12-19T19:35:58Z",
-   "doing": "Next check 5:34 PM ET.",
-   "last": "Dec 19 2:34 PM: YouTube quota used up (0 read); IG 2 new real comments found, 0 replies posted (reply was blocked by a permission check); no shoutout (IG hides usernames).",
-   "needs_asem": "Auto mode blocked my IG replies this run. OK for the comments job to keep posting replies?",
+   "at": "2026-12-19T22:45:46Z",
+   "doing": "Next check tomorrow's first run; retry YouTube when quota resets.",
+   "last": "Dec 19 5:34 PM: YouTube quota used up (0 read); IG 21 comments seen, 2 replies posted, no shoutout (IG hides usernames).",
+   "needs_asem": null,
    "screen": [
-    "IG pasta: 'pasta and noodles are different' (waiting for a reply)",
-    "meatballs: 'i was joking' after our muppets reply",
+    "IG pasta: 'pasta and noodles are different'",
+    "we said: court agrees, al-idrisi's sicily shipped dried pasta in 1154",
+    "meatballs 'i was joking' -> 'haha all good'",
     "YouTube: quota exceeded, retry next run",
     "no open debates for comments"
    ]
