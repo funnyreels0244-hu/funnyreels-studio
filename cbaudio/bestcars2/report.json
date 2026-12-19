@@ -1,0 +1,94 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "de": "am_fenrir",
+  "jp": "am_puck",
+  "un": "am_onyx",
+  "it": "am_michael"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "jp",
+   "text": "Your car's in the shop. AGAIN.",
+   "heard": "Your car's in the shop again.",
+   "wer": 0.0,
+   "liveliness": 7.0,
+   "cpu_s": 21.6,
+   "audio_s": 2.9
+  },
+  {
+   "i": 1,
+   "who": "de",
+   "text": "Bro, WE invented the car! Eighteen eighty six!",
+   "heard": "Bro, we invented the car 1886.",
+   "wer": 0.0,
+   "liveliness": 6.9,
+   "cpu_s": 12.0,
+   "audio_s": 4.02
+  },
+  {
+   "i": 2,
+   "who": "jp",
+   "text": "Toyota sells the most. Six years straight.",
+   "heard": "Toyota sells the most, six years straight.",
+   "wer": 0.0,
+   "liveliness": 10.0,
+   "cpu_s": 9.4,
+   "audio_s": 2.98
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "text": "ORDER! Nobody's gonna mention Italy?",
+   "heard": "Order. Nobody's going to mention Italy.",
+   "wer": 0.333,
+   "liveliness": 8.7,
+   "cpu_s": 8.7,
+   "audio_s": 2.6
+  },
+  {
+   "i": 4,
+   "who": "it",
+   "text": "Ferrari. Sixteen F1 team titles.",
+   "heard": "Ferrari 16 F1 Team titles.",
+   "wer": 0.0,
+   "liveliness": 9.2,
+   "cpu_s": 10.2,
+   "audio_s": 3.06
+  },
+  {
+   "i": 5,
+   "who": "de",
+   "text": "...okay, and the last one?",
+   "heard": "Okay, and the last one.",
+   "wer": 0.0,
+   "liveliness": 9.0,
+   "cpu_s": 7.1,
+   "audio_s": 1.9
+  },
+  {
+   "i": 6,
+   "who": "it",
+   "text": "two thousand eight.",
+   "heard": "2008.",
+   "wer": 0.0,
+   "liveliness": 7.1,
+   "cpu_s": 5.6,
+   "audio_s": 1.14
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "text": "Ruling: Japan wins. Germany? Your car's still in the shop.",
+   "heard": "Ruling Japan wins. Germany, your car is still in the shop.",
+   "wer": 0.091,
+   "liveliness": 7.4,
+   "cpu_s": 11.2,
+   "audio_s": 3.64
+  }
+ ],
+ "flagged": [
+  3
+ ]
+}
