@@ -1,0 +1,105 @@
+name: voicelab
+# Dec 19 voice lab: same 3 christmastreegz lines through several FREE open-source voices, scored by ear.py + Whisper.
+# Writes only media:voicelab/<engine>/lineNN.wav + report.md/json. Never touches cbaudio/ or posting.
+on:
+  workflow_dispatch:
+    inputs:
+      engines: { description: "comma list: cb,dia,orpheus,kokoro", required: false, default: "cb,dia,orpheus,kokoro" }
+permissions: { contents: write }
+jobs:
+  cb:
+    if: contains(inputs.engines, 'cb')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q chatterbox-tts soundfile
+      - run: python3 tools/voicelab/gen_cb.py
+      - uses: actions/upload-artifact@v4
+        with: { name: vl-cb, path: /tmp/vl, retention-days: 3 }
+  dia:
+    if: contains(inputs.engines, 'dia')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio "transformers>=4.54" descript-audio-codec soundfile accelerate
+      - run: python3 tools/voicelab/gen_dia.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vl-dia, path: /tmp/vl, retention-days: 3, if-no-files-found: ignore }
+  orpheus:
+    if: contains(inputs.engines, 'orpheus')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y libportaudio2 unzip jq >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch snac sounddevice requests numpy
+          git clone -q --depth 1 https://github.com/isaiahbjork/orpheus-tts-local /tmp/otl
+          URL=$(curl -s https://api.github.com/repos/ggml-org/llama.cpp/releases/latest | jq -r '.assets[].browser_download_url' | grep -E 'bin-ubuntu-x64\.zip$' | head -1)
+          echo "llama.cpp: $URL"; curl -sfL -o /tmp/lc.zip "$URL" && unzip -q /tmp/lc.zip -d /tmp/lc
+          SRV=$(find /tmp/lc -name llama-server -type f | head -1); chmod +x $SRV; echo "SRV=$SRV" >> $GITHUB_ENV
+          curl -sfL -o /tmp/orpheus.gguf https://huggingface.co/isaiahbjork/orpheus-3b-0.1-ft-Q4_K_M-GGUF/resolve/main/orpheus-3b-0.1-ft-q4_k_m.gguf
+          ls -la /tmp/orpheus.gguf
+      - run: |
+          export LD_LIBRARY_PATH=$(dirname $SRV):$LD_LIBRARY_PATH
+          nohup $SRV -m /tmp/orpheus.gguf --port 1234 -c 4096 -t $(nproc) > /tmp/srv.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:1234/health && break; sleep 3; done; tail -5 /tmp/srv.log
+          python3 tools/voicelab/gen_orpheus.py; tail -20 /tmp/srv.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vl-orpheus, path: /tmp/vl, retention-days: 3, if-no-files-found: ignore }
+  kokoro:
+    if: contains(inputs.engines, 'kokoro')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
+          pip install -q "kokoro-onnx>=0.4,<0.5" soundfile
+          curl -sfL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sfL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - run: python3 tools/voicelab/gen_kokoro.py
+      - uses: actions/upload-artifact@v4
+        with: { name: vl-kokoro, path: /tmp/vl, retention-days: 3 }
+  score:
+    needs: [cb, dia, orpheus, kokoro]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: vl-*, path: /tmp/vl, merge-multiple: true }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q librosa faster-whisper num2words soundfile
+          git fetch -q origin media; mkdir -p /tmp/vl/current
+          for n in 00 01 06; do git show origin/media:cbaudio/christmastreegz/line$n.wav > /tmp/vl/current/line$n.wav || true; done
+          ls -R /tmp/vl | head -60
+          python3 tools/voicelab/score.py
+          cat /tmp/vl/report.md >> $GITHUB_STEP_SUMMARY
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p voicelab && cp -r /tmp/vl/* voicelab/ && rm -f voicelab/times_*.json
+            git add voicelab && git commit -qm "voicelab: free voice comparison (christmastreegz lines 0,1,6)" || { echo nothing; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1
