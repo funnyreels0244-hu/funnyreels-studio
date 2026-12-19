@@ -141,6 +141,12 @@ jobs:
             for f in $(git ls-tree --name-only origin/media cbaudio/$slug/ | grep -E 'line[0-9]+\.wav$'); do n=$(basename $f .wav); n=${n#line}
               git show origin/media:$f > /tmp/vb/bake2_cbfactory/$p$n.wav; done; done
           ls -R /tmp/vb | head -150
+      - name: UTMOSv2 naturalness floor (best effort)
+        continue-on-error: true
+        timeout-minutes: 25
+        run: |
+          pip install -q git+https://github.com/sarulab-speech/UTMOSv2.git && python3 tools/voicebake2/mos.py || echo "MOS step failed"
+      - run: |
           python3 tools/voicebake2/score.py
           python3 -c "import json,glob;d={};[d.update(json.load(open(f))) for f in sorted(glob.glob('/tmp/vb/times_*.json'))];json.dump(d,open('/tmp/vb/times.json','w'),indent=1)"
           cat /tmp/vb/bake2_report.md >> $GITHUB_STEP_SUMMARY

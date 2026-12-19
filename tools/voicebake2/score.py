@@ -24,6 +24,7 @@ def wer(r, h):
 asr = WhisperModel("small.en", device="cpu", compute_type="int8")
 times = {}
 for f in glob.glob("/tmp/vb/times_*.json"): times.update(json.load(open(f)))
+MOS = json.load(open("/tmp/vb/mos.json")) if os.path.exists("/tmp/vb/mos.json") else {}
 SR = 22050; meter = pyln.Meter(SR)
 def feats(p):
     y, _ = librosa.load(p, sr=SR, mono=True)
@@ -49,7 +50,7 @@ for cand in CANDS:
         segs, _ = asr.transcribe(w, language="en", beam_size=5); hyp = " ".join(s.text for s in segs).strip()
         nw = len(norm(ln["check"]))
         rows.append(dict(cand=cand, key=key, slug=ln["slug"], role=ln["role"], wer=round(wer(ln["check"], hyp), 3), heard=hyp,
-                         wps=round(nw / max(0.3, ft["speech_s"]), 2), cpu_s=times.get(f"{cand}/{key}"),
+                         wps=round(nw / max(0.3, ft["speech_s"]), 2), cpu_s=times.get(f"{cand}/{key}"), mos=MOS.get(f"{cand}/{key}"),
                          liveliness=an.get("liveliness"), pitch_move_st=an.get("pitch_move_st"), loud_range_db=an.get("loud_range_db"), **ft))
         mf[(cand, key)] = m
         print(cand, key, rows[-1]["wer"], ft, "|", hyp, flush=True)
@@ -78,7 +79,7 @@ for cand in CANDS:
     agg[cand] = dict(n=len(R), mean_wer=f("wer"), lines_wer_le_0_1=sum(r["wer"] <= 0.1 for r in R), mean_liveliness=f("liveliness"),
                      mean_f0_range_st=f("f0_range_st"), mean_wps=f("wps"), judge_wps=f("wps", [r for r in R if r["role"] == "judge"]),
                      mean_cpu_s=f("cpu_s"), mean_lufs=f("lufs"), role_f0_med_hz=rolemed,
-                     distinct_pairs=f"{sum(x['distinct'] for x in D)}/{len(D)}", pitch3st_pairs=f"{sum((x['semitones'] or 0) >= 3 for x in D)}/{len(D)}")
+                     distinct_pairs=f"{sum(x['distinct'] for x in D)}/{len(D)}", mean_mos=f("mos"), lines_mos_lt_2_8=sum(1 for r in R if r.get("mos") is not None and r["mos"] < 2.8), pitch3st_pairs=f"{sum((x['semitones'] or 0) >= 3 for x in D)}/{len(D)}")
 os.makedirs("/tmp/vb/bake2_reels", exist_ok=True); reels = {}
 for cand in agg:
     parts = []; miss = []
@@ -95,13 +96,13 @@ for cand in agg:
     os.remove(wp); reels[cand] = dict(secs=round(len(a) / 24000, 1), missing=miss)
 json.dump(dict(rows=rows, distinct=dist, agg=agg, reels=reels, reel_lines=LJ["reel"]), open("/tmp/vb/bake2_report.json", "w"), indent=1)
 md = ["# Voice bake-off round 2 (auto): bestcars2 + christmastree2, all lines", "",
-      "| cand | n | mean WER | lines WER<=0.1 | liveliness | pitch range st | words/s | judge words/s | LUFS | s/line | distinct pairs | >=3st pairs | f0 L/R/3rd/J Hz | reel s |",
-      "|" + "---|" * 14]
+      "| cand | n | mean WER | lines WER<=0.1 | liveliness | pitch range st | words/s | judge words/s | LUFS | s/line | distinct pairs | >=3st pairs | f0 L/R/3rd/J Hz | reel s | MOS (reel lines) | MOS<2.8 |",
+      "|" + "---|" * 16]
 for c, a in agg.items():
     rm = a["role_f0_med_hz"]
-    md.append(f"| {c} | {a['n']} | {a['mean_wer']} | {a['lines_wer_le_0_1']} | {a['mean_liveliness']} | {a['mean_f0_range_st']} | {a['mean_wps']} | {a['judge_wps']} | {a['mean_lufs']} | {a['mean_cpu_s']} | {a['distinct_pairs']} | {a['pitch3st_pairs']} | {rm['left']}/{rm['right']}/{rm['third']}/{rm['judge']} | {reels.get(c, {}).get('secs')} |")
+    md.append(f"| {c} | {a['n']} | {a['mean_wer']} | {a['lines_wer_le_0_1']} | {a['mean_liveliness']} | {a['mean_f0_range_st']} | {a['mean_wps']} | {a['judge_wps']} | {a['mean_lufs']} | {a['mean_cpu_s']} | {a['distinct_pairs']} | {a['pitch3st_pairs']} | {rm['left']}/{rm['right']}/{rm['third']}/{rm['judge']} | {reels.get(c, {}).get('secs')} | {a['mean_mos']} | {a['lines_mos_lt_2_8']} |")
 md += ["", "| cand | slug | pair | semitones | timbre dist | same-char spread | distinct |", "|---|---|---|---|---|---|---|"]
 md += [f"| {x['cand']} | {x['slug']} | {x['pair']} | {x['semitones']} | {x['timbre_dist']} | {x['same_char_spread']} | {x['distinct']} |" for x in dist]
-md += ["", "| cand | key | role | WER | dur | words/s | f0 med Hz | range st | LUFS | live | s | heard |", "|" + "---|" * 12]
-md += [f"| {r['cand']} | {r['key']} | {r['role']} | {r['wer']} | {r['dur']} | {r['wps']} | {r['f0_med_hz']} | {r['f0_range_st']} | {r['lufs']} | {r['liveliness']} | {r['cpu_s']} | {r['heard'][:80]} |" for r in rows]
+md += ["", "| cand | key | role | WER | dur | words/s | f0 med Hz | range st | LUFS | live | MOS | s | heard |", "|" + "---|" * 13]
+md += [f"| {r['cand']} | {r['key']} | {r['role']} | {r['wer']} | {r['dur']} | {r['wps']} | {r['f0_med_hz']} | {r['f0_range_st']} | {r['lufs']} | {r['liveliness']} | {r.get('mos')} | {r['cpu_s']} | {r['heard'][:80]} |" for r in rows]
 open("/tmp/vb/bake2_report.md", "w").write("\n".join(md) + "\n"); print("\n".join(md[:14]))
