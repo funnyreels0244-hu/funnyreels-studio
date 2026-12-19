@@ -894,6 +894,23 @@ def humanize_voice(a, slot, outdoors=False):
     return a.astype(np.float32)
 
 
+
+# Dec 19 color grade (Asem: "colors, everything"): gentle S-curve contrast + vibrance, applied to every frame.
+_GRADE_LUT = None
+def grade(frame_rgba):
+    global _GRADE_LUT
+    import cv2
+    a = np.asarray(frame_rgba.convert("RGB"))
+    if _GRADE_LUT is None:
+        x = np.arange(256, dtype=np.float32) / 255.0
+        y = x + 0.10 * np.sin(2 * np.pi * (x - 0.5)) * 0.5 * (1 - np.abs(2 * x - 1)) * 2  # soft S-curve
+        _GRADE_LUT = np.clip(y * 255, 0, 255).astype(np.uint8)
+    a = cv2.LUT(a, _GRADE_LUT)
+    gray = cv2.cvtColor(a, cv2.COLOR_RGB2GRAY)
+    gray3 = cv2.cvtColor(gray, cv2.COLOR_GRAY2RGB)
+    a = cv2.addWeighted(a, 1.14, gray3, -0.14, 0)  # vibrance +14%
+    return a.tobytes()
+
 def load_line_audio(path, tempo):
     """Load a line wav, resample to SR and speed it up without changing pitch (ffmpeg atempo)."""
     tmp = path + f".t{tempo}.wav"
@@ -1089,7 +1106,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             draw_bubble(frame, ln["text"], max(1, shown), ax, ay, 0, pop=clamp((ti + 0.02) / 0.12), min_y=hdr_bottom)
             d = ImageDraw.Draw(frame)
             d.text((W / 2, H - 52), "@funnyreels · ai voices", font=font(F_BODY, 28), fill=(255, 255, 255, 210), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0))
-            ff.stdin.write(frame.convert("RGB").tobytes())
+            ff.stdin.write(grade(frame))
             if fi % FPS == 0:
                 log.append((round(tt, 1), li, "location:" + ln["scene"]))
             continue
@@ -1305,7 +1322,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
                 if pe > 0.85:
                     cd_.text((W / 2, y0_), "YOUR VERDICT? COMMENT BELOW", font=font(F_HEAD, 52), fill=(28, 26, 22), anchor="mm")
                 frame.alpha_composite(card)
-        ff.stdin.write(frame.convert("RGB").tobytes())
+        ff.stdin.write(grade(frame))
         if fi % FPS == 0:
             log.append((round(tt, 1), li, kind))
     ff.stdin.close()
