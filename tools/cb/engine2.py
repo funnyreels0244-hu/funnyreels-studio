@@ -174,7 +174,7 @@ def draw_wig(im, box, s):
             d.ellipse((px - r * 1.05, py - r * 0.8, px + r * 1.05, py + r * 0.8), fill=curl, outline=edge, width=lw)
 
 
-STYLE = "3d"  # Dec 19: Asem picked the 3D look ("the 3D looks better"); an episode can set "style": "2d"
+STYLE = "2d"  # Dec 19 pm: outside critic + Asem ("looks worse than before"): flat outlined balls read as countryballs; 3D gloss warped flags. An episode can still set "style": "3d"
 
 
 @lru_cache(maxsize=64)
@@ -434,7 +434,7 @@ def make_layers(ep):
     fy0 = oy + 1760
     strip = fg.crop((0, fy0, LW, LH))
     layers = {"back": (back, BACKF), "fg": (strip, 1.3, fy0)}
-    blurred = {"back": (back.filter(ImageFilter.GaussianBlur(4)), BACKF)}  # Dec 19: less mush behind the judge
+    blurred = {"back": (back.filter(ImageFilter.GaussianBlur(14)), BACKF)}  # Dec 19 pm: critic measured the sharp court sign fighting the title; heavy blur on close shots again
     return layers, blurred
 
 
@@ -839,25 +839,33 @@ def music(dur):
     return out
 
 
+_LAST = {"line": None}
+def src_last_is(nxt):
+    return nxt is _LAST["line"]
+
+
 def turn_gap(ln, nxt, cast, rng):
     """Dec 13: human turn-taking instead of one fixed 0.12 s gap (Asem: voices not fluent)."""
     if nxt is None:
         return 0.12
+    # Dec 19 pm critic: lines were stepping on each other (0.03-0.12 s gaps); punchlines need a beat
+    if src_last_is(nxt):
+        return rng.uniform(0.6, 0.8)             # beat before the final ruling/punchline
     words = len(nxt["text"].split())
     same = nxt["who"] == ln["who"]
     if nxt["text"].startswith("..."):
         return rng.uniform(0.45, 0.6)          # hesitation
     if ln["text"].rstrip().endswith("!") and not same and (nxt.get("mood") in ("angry", "shock") or words <= 4):
-        return -rng.uniform(0.08, 0.15)        # cuts in / talks over
+        return rng.uniform(0.04, 0.1)          # snaps back fast, no overlap
     if words <= 4 and not same:
-        return rng.uniform(0.03, 0.1)          # quick comeback
+        return rng.uniform(0.18, 0.28)         # quick comeback, still lets the joke land
     if cast[nxt["who"]]["slot"] == "judge" and cast[ln["who"]]["slot"] != "judge":
-        return rng.uniform(0.28, 0.4)          # judge takes a beat
+        return rng.uniform(0.45, 0.6)          # judge takes a beat
     if ln["text"].rstrip().endswith("?"):
-        return rng.uniform(0.2, 0.3)
+        return rng.uniform(0.3, 0.4)
     if same:
-        return rng.uniform(0.25, 0.35)
-    return rng.uniform(0.1, 0.22)
+        return rng.uniform(0.3, 0.4)
+    return rng.uniform(0.25, 0.35)
 
 
 _IR = {}
@@ -978,7 +986,7 @@ def plan_shots(ep, lines, enter, cast, slots):
 # ------------------------------------------------------------------ main
 def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
     global STYLE
-    STYLE = ep.get("style", "3d")
+    STYLE = ep.get("style", "2d")
     os.makedirs(work, exist_ok=True)
     cast = ep["cast"]
     for _ln in ep["lines"]:
@@ -998,6 +1006,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
     vrng = random.Random(ep.get("theme", {}).get("seed", 1))
     LOUD = {"angry": 1.0, "shock": 0.95, "happy": 0.88, "smug": 0.84, "neutral": 0.86, "sad": 0.68}
     src = ep["lines"]
+    _LAST["line"] = src[-1] if src else None
     for i, (ln, a) in enumerate(zip(src, clips)):
         mood = ln.get("mood") or auto_mood(ln, cast)
         a = humanize_voice(a, cast[ln["who"]]["slot"], outdoors=bool(ln.get("scene")))
@@ -1005,7 +1014,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
         dur = len(a) / SR
         lines.append(dict(ln, start=t, end=t + dur, audio=a))
         t += dur + (ln["gap"] if "gap" in ln else turn_gap(ln, src[i + 1] if i + 1 < len(src) else None, cast, vrng))
-    total = t + ep.get("tail", 0.6)  # Dec 19: last word always finishes, then a quick cut back to frame 1 so the Short loops (critic: a dead-air card kills rewatches)
+    total = t + ep.get("tail", 0.9)  # Dec 19: last word always finishes, then a quick cut back to frame 1 so the Short loops (critic: a dead-air card kills rewatches)
     for i, ln in enumerate(lines):
         ln["until"] = lines[i + 1]["start"] if i + 1 < len(lines) else total
         # mouth envelope (per video frame)
@@ -1317,7 +1326,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             bw_, bh_ = int(700 * pe), int(96 * pe)
             if bw_ > 20:
                 card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd_ = ImageDraw.Draw(card)
-                y0_ = H * 0.78  # Dec 19 review: 0.905 sat under the apps' caption/UI band
+                y0_ = H * 0.72  # Dec 19 critic: keep it clear of the bottom app UI (y 1350-1450)
                 cd_.rounded_rectangle((W / 2 - bw_ / 2, y0_ - bh_ / 2, W / 2 + bw_ / 2, y0_ + bh_ / 2), radius=28, fill=(255, 205, 40, 240), outline=(28, 26, 22, 255), width=6)
                 if pe > 0.85:
                     cd_.text((W / 2, y0_), "YOUR VERDICT? COMMENT BELOW", font=font(F_HEAD, 52), fill=(28, 26, 22), anchor="mm")
