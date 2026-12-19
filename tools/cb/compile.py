@@ -19,7 +19,7 @@ for i in range(1, len(clips)):
     v, a = nv, na
 fc.append(f"{a}loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
 cmd = ["ffmpeg", "-y", "-loglevel", "error"] + args + ["-filter_complex", ";".join(fc), "-map", v, "-map", "[aout]",
-       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+       "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", "16", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
        "-movflags", "+faststart", out]
 subprocess.run(cmd, check=True)
 print(out, round(sum(dur) - T * (len(clips) - 1), 2), "s")
