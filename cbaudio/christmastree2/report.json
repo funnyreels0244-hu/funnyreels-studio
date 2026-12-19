@@ -10,12 +10,12 @@
   {
    "i": 0,
    "who": "ee",
-   "text": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
-   "heard": "Yes we burned it, we had it first, Talon 1441.",
-   "wer": 0.083,
-   "liveliness": 9.1,
-   "cpu_s": 13.1,
-   "audio_s": 4.34
+   "text": "Yes, we burned it. We had it FIRST.",
+   "heard": "Yes we burned it, we had it first.",
+   "wer": 0.0,
+   "liveliness": 8.7,
+   "cpu_s": 8.4,
+   "audio_s": 2.5
   },
   {
    "i": 1,
@@ -24,7 +24,7 @@
    "heard": "Riga 1510. We have a plaque bro.",
    "wer": 0.0,
    "liveliness": 9.4,
-   "cpu_s": 9.7,
+   "cpu_s": 9.5,
    "audio_s": 3.18
   },
   {
@@ -34,81 +34,73 @@
    "heard": "A plaque? We are 69 years ahead.",
    "wer": 0.0,
    "liveliness": 8.2,
-   "cpu_s": 10.3,
+   "cpu_s": 10.2,
    "audio_s": 3.26
   },
   {
    "i": 3,
-   "who": "un",
-   "text": "ORDER! Who put these trees up?",
-   "heard": "Order. Who put these trees up?",
+   "who": "lv",
+   "text": "Our tree guys were the Blackheads. Single merchants.",
+   "heard": "Our tree guys were the blackheads, single merchants.",
    "wer": 0.0,
    "liveliness": 9.4,
-   "cpu_s": 7.5,
-   "audio_s": 2.16
+   "cpu_s": 9.2,
+   "audio_s": 3.1
   },
   {
    "i": 4,
-   "who": "lv",
-   "text": "A guild of single merchants. The Blackheads.",
-   "heard": "a guild of single merchants, the Blackheads.",
-   "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 8.4,
-   "audio_s": 2.62
-  },
-  {
-   "i": 5,
    "who": "un",
    "text": "...that's a skincare problem.",
    "heard": "That's a skincare problem.",
    "wer": 0.0,
    "liveliness": 6.1,
-   "cpu_s": 6.5,
+   "cpu_s": 6.3,
    "audio_s": 1.68
   },
   {
-   "i": 6,
+   "i": 5,
    "who": "ee",
    "text": "WE had Blackheads too!",
    "heard": "W.E. had blackheads too.",
    "wer": 0.5,
-   "liveliness": 8.8,
-   "cpu_s": 6.8,
-   "audio_s": 1.9
+   "liveliness": 8.0,
+   "cpu_s": 7.4,
+   "audio_s": 2.1
+  },
+  {
+   "i": 6,
+   "who": "fr",
+   "text": "Uh... S\u00e9lestat, fifteen twenty one. We paid a guy to watch the trees. Receipt's right here.",
+   "heard": "Uh, Silla stat, 1521. We paid a guy to watch the trees. Receipts right here.",
+   "wer": 0.222,
+   "liveliness": 9.4,
+   "cpu_s": 17.2,
+   "audio_s": 6.22
   },
   {
    "i": 7,
    "who": "un",
-   "text": "Not the flex. And neither of you has a receipt that says TREE.",
-   "heard": "Not the flex, and neither of you has a receipt that says tree.",
+   "text": "Ruling: Alsace wins. Estonia? You weren't first. Just first on fire.",
+   "heard": "ruling Alsace wins. Estonia, you weren't first, just first on fire.  //",
    "wer": 0.0,
-   "liveliness": 6.8,
-   "cpu_s": 10.9,
-   "audio_s": 3.72
+   "liveliness": 9.4,
+   "cpu_s": 16.0,
+   "audio_s": 5.76
   },
   {
    "i": 8,
-   "who": "un",
-   "text": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
-   "heard": "Howsace 1521. They paid a guard to watch the trees.",
-   "wer": 0.083,
-   "liveliness": 6.6,
-   "cpu_s": 12.4,
-   "audio_s": 4.28
-  },
-  {
-   "i": 9,
-   "who": "un",
-   "text": "Ruling: Alsace wins. You two? Fire extinguisher.",
-   "heard": "Ruling Alsace wins U2 Fire Extinguisher",
-   "wer": 0.143,
-   "liveliness": 9.4,
-   "cpu_s": 10.6,
-   "audio_s": 3.72
+   "who": "ee",
+   "text": "we are doing it again.",
+   "heard": "We're doing it again.",
+   "wer": 0.2,
+   "liveliness": 7.7,
+   "cpu_s": 6.0,
+   "audio_s": 1.38
   }
  ],
  "flagged": [
-  6
+  5,
+  6,
+  8
  ]
 }

@@ -9,53 +9,53 @@
  "lines": [
   {
    "i": 0,
-   "who": "jp",
-   "text": "Your car's in the shop. AGAIN.",
-   "heard": "Your car's in the shop again.",
+   "who": "de",
+   "text": "It's fine. German engineering.",
+   "heard": "It's fine, German engineering.",
    "wer": 0.0,
-   "liveliness": 7.0,
-   "cpu_s": 21.6,
-   "audio_s": 2.9
+   "liveliness": 9.3,
+   "cpu_s": 7.7,
+   "audio_s": 2.18
   },
   {
    "i": 1,
-   "who": "de",
-   "text": "Bro, WE invented the car! Eighteen eighty six!",
-   "heard": "Bro, we invented the car 1886.",
+   "who": "jp",
+   "text": "It's on fire.",
+   "heard": "It's on fire.",
    "wer": 0.0,
-   "liveliness": 6.9,
-   "cpu_s": 12.0,
-   "audio_s": 4.02
+   "liveliness": 8.7,
+   "cpu_s": 5.4,
+   "audio_s": 1.14
   },
   {
    "i": 2,
-   "who": "jp",
-   "text": "Toyota sells the most. Six years straight.",
-   "heard": "Toyota sells the most, six years straight.",
+   "who": "de",
+   "text": "We INVENTED the car!",
+   "heard": "We invented the car.",
    "wer": 0.0,
-   "liveliness": 10.0,
-   "cpu_s": 9.4,
-   "audio_s": 2.98
+   "liveliness": 8.1,
+   "cpu_s": 6.4,
+   "audio_s": 1.62
   },
   {
    "i": 3,
-   "who": "un",
-   "text": "ORDER! Nobody's gonna mention Italy?",
-   "heard": "Order. Nobody's going to mention Italy.",
-   "wer": 0.333,
-   "liveliness": 8.7,
-   "cpu_s": 8.7,
-   "audio_s": 2.6
+   "who": "jp",
+   "text": "Cool. We fixed it. Toyota, number one, six years straight.",
+   "heard": "Cool, we fixed it. Toyota number one. Six years straight.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 12.7,
+   "audio_s": 4.34
   },
   {
    "i": 4,
    "who": "it",
-   "text": "Ferrari. Sixteen F1 team titles.",
-   "heard": "Ferrari 16 F1 Team titles.",
+   "text": "FERRARI! Sixteen F1 team titles!",
+   "heard": "Ferrari 16 F1 team titles.",
    "wer": 0.0,
-   "liveliness": 9.2,
-   "cpu_s": 10.2,
-   "audio_s": 3.06
+   "liveliness": 9.3,
+   "cpu_s": 10.3,
+   "audio_s": 3.1
   },
   {
    "i": 5,
@@ -74,7 +74,7 @@
    "heard": "2008.",
    "wer": 0.0,
    "liveliness": 7.1,
-   "cpu_s": 5.6,
+   "cpu_s": 5.7,
    "audio_s": 1.14
   },
   {
@@ -88,7 +88,5 @@
    "audio_s": 3.64
   }
  ],
- "flagged": [
-  3
- ]
+ "flagged": []
 }
