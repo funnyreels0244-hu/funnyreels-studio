@@ -1,5 +1,5 @@
 {
- "note": "Funnyreels posting queue (Dec 13). Times are America/New_York. pf: yt/ig/tt. Slots from Metricool best-time data: YT 10,13,(18); IG 10,12,15,18; TT 10,12,16,18. TikTok runs are scheduled in TikTok Studio by a separate daily task. The nightly factory adds 4 new cases/day and appends to plan. Every video must have faces v3 (engine 0aa9ef7+) and a verdict line, and its contact sheet checked, before posting.",
+ "note": "Funnyreels posting queue (Dec 13). Times are America/New_York. pf: yt/ig/tt. Slots from Metricool best-time data: YT 10,13,(18); IG 10,12,15,18; TT 10,12,16,18. TikTok runs are scheduled in TikTok Studio by a separate daily task. The nightly factory adds 4 new cases/day and appends to plan. Every video must have faces v3 (engine 0aa9ef7+) and a verdict line, and its contact sheet checked, before posting. | Dec 19: from Dec 21 nothing posts past tools/ops/approval.json approved_through (Asem checks first). Old-look entries dated Dec 21+ are status held_old_look: re-render them with the current engine (3D + verdict overlay) and rewrite to the Dec 19 rules before re-queueing as pending. New slots from Dec 21: yt 12:00+18:00, ig 12:00+18:00.",
  "cases": {
   "telephone": {
    "yt_title": "Who Invented the Telephone: USA or Italy? ☎️ | Country Court",
@@ -156,6 +156,22 @@
    "yt_desc": "1892, germany. a game company puts halma on a star board. america renames it chinese checkers. speed trial. who's actually right? 🇩🇪 or 🇺🇸 👇\nai voices\n\n#shorts #countryballs #history #chinesecheckers",
    "ig_cap": "1892, germany. a game company puts halma on a star board and america calls it chinese checkers 😭 country court speed trial. pick a side 🇩🇪 or 🇺🇸 👇 ai voices\n\n#countryballs #history #chinesecheckers",
    "tt_cap": "germany vs usa speed trial in country court 😭 who's right 👇 #countryballs #history #chinesecheckers #storytime"
+  },
+  "christmastree": {
+   "yt_title": "Who Had the First Christmas Tree? Estonia vs Latvia 🎄 | Country Court",
+   "yt_desc": "tallinn says 1441. riga says 1510. same party guild set up both trees, then set them on fire. the oldest written record is somewhere else entirely. who should get it? 🇪🇪 or 🇱🇻 👇\nai voices\n\n#shorts #countryballs #history #christmas",
+   "ig_cap": "tallinn says 1441, riga says 1510, and the same guild of party merchants set up both trees then burned them 🎄 the oldest written record isn't from either. who gets it? 🇪🇪 or 🇱🇻 👇 ai voices\n\n#countryballs #history #christmas #christmastree",
+   "tt_cap": "the first christmas tree got set on fire. twice. estonia vs latvia in country court 🎄 #countryballs #history #christmas #storytime",
+   "len_band": "30",
+   "rules": "dec19"
+  },
+  "santabones": {
+   "yt_title": "Who Owns Santa's Bones? Turkey vs Italy 🎅 | Country Court",
+   "yt_desc": "in 1087, 47 sailors from bari took st nicholas's bones from myra, which is in turkey today. turkey asked for them back in 2009. and italy doesn't even have all of him. who should keep santa? 🇹🇷 or 🇮🇹 👇\nai voices\n\n#shorts #countryballs #history #santa",
+   "ig_cap": "in 1087, 47 sailors from bari took st nicholas's bones from myra (turkey today). turkey asked for them back in 2009 🎅 plot twist, italy doesn't even have all of him. who keeps santa? 🇹🇷 or 🇮🇹 👇 ai voices\n\n#countryballs #history #santa #christmas",
+   "tt_cap": "italy literally has santa's bones. turkey wants them back 🎅 country court #countryballs #history #santa #storytime",
+   "len_band": "30",
+   "rules": "dec19"
   }
  },
  "plan": [
@@ -535,28 +551,28 @@
    "time": "10:00",
    "pf": "yt",
    "slug": "kiwi",
-   "status": "pending"
+   "status": "held_old_look"
   },
   {
    "date": "2026-12-21",
    "time": "13:00",
    "pf": "yt",
    "slug": "tempura",
-   "status": "pending"
+   "status": "held_old_look"
   },
   {
    "date": "2026-12-21",
    "time": "18:00",
    "pf": "yt",
    "slug": "croissantappeal",
-   "status": "pending"
+   "status": "held_old_look"
   },
   {
    "date": "2026-12-22",
    "time": "10:00",
    "pf": "yt",
    "slug": "fakenames",
-   "status": "pending"
+   "status": "held_old_look"
   },
   {
    "date": "2026-12-19",
@@ -641,6 +657,34 @@
    "time": "18:00",
    "slug": "tikka",
    "status": "scheduled_tt:tikka metricool:476155290"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "pf": "yt",
+   "slug": "christmastree",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "christmastree",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "12:00",
+   "pf": "yt",
+   "slug": "santabones",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "santabones",
+   "status": "pending"
   }
  ],
  "tt_used": [
