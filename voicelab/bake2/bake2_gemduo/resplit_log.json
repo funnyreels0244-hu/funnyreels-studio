@@ -1,0 +1,48 @@
+{
+ "bc00": {
+  "heard": "your car is in the shop again bro we invented the car eighteen eighty six toyota sells the most six years straight okay and the last one",
+  "cuts_s": [
+   3.71,
+   7.99,
+   12.13
+  ],
+  "ok": true,
+  "edit_dist": 2,
+  "ref_words": 26
+ },
+ "bc03": {
+  "heard": "order nobodys gonna mention italy ferrari sixteen f one team titles two thousand and eight ruling japan wins germany your cars still in the shop",
+  "cuts_s": [
+   3.56,
+   8.15,
+   10.77
+  ],
+  "ok": true,
+  "edit_dist": 1,
+  "ref_words": 24
+ },
+ "ct00": {
+  "heard": "yes we burned it we had it first talon fourteen forty one riga fifteen ten we have a plaque bro plaque we are sixty nine years ahead a guild of single merchants the blackheads we had blackheads too",
+  "cuts_s": [
+   6.45,
+   10.99,
+   15.59,
+   19.24
+  ],
+  "ok": true,
+  "edit_dist": 2,
+  "ref_words": 39
+ },
+ "ct03": {
+  "heard": "order who put these trees up thats a skincare problem not the flex and neither of you has a receipt that says tree alsace fifteen twenty one they paid a guard to watch the trees ruling alsace wins you too fire extinguisher",
+  "cuts_s": [
+   3.23,
+   5.14,
+   11.63,
+   17.66
+  ],
+  "ok": true,
+  "edit_dist": 1,
+  "ref_words": 42
+ }
+}
