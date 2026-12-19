@@ -30,7 +30,7 @@
   "de": {
    "voice": "am_michael",
    "slot": "left",
-   "speed": 1.05,
+   "speed": 1.0,
    "phonon": "Teddy",
    "kokoro": "am_fenrir",
    "name": "GERMANY"
@@ -38,7 +38,7 @@
   "jp": {
    "voice": "am_adam",
    "slot": "right",
-   "speed": 1.05,
+   "speed": 1.0,
    "phonon": "Hugh",
    "kokoro": "am_puck",
    "name": "JAPAN"
@@ -46,7 +46,7 @@
   "un": {
    "voice": "bm_george",
    "slot": "judge",
-   "speed": 1.02,
+   "speed": 1.0,
    "phonon": "Sir Bramwell",
    "kokoro": "am_onyx",
    "name": "JUDGE EARTH",
@@ -58,7 +58,7 @@
    "who": "de",
    "text": "Best cars? Bro, we INVENTED the car. Karl Benz, 1886. Sit down.",
    "say": "Best cars? Bro, we INVENTED the car. Karl Benz, eighteen eighty six. Sit down.",
-   "mood": "smug",
+   "mood": "angry",
    "gap": 0.06
   },
   {
