@@ -1,0 +1,119 @@
+[
+ {
+  "i": 0,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
+  "options": [
+   "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "lv",
+  "voice": "Maeve",
+  "text": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
+  "options": [
+   "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!"
+  ]
+ },
+ {
+  "i": 2,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "A plaque? We're sixty nine years ahead. Sit down.",
+  "options": [
+   "A plaque? We're sixty nine years ahead. Sit down."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! Okay but... who actually put these trees up?",
+  "options": [
+   "ORDER! Okay but... who actually put these trees up?"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "lv",
+  "voice": "Maeve",
+  "text": "...some guild of single merchants. The Blackheads.",
+  "options": [
+   "...some guild of single merchants. The Blackheads."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "Wait. Those are OUR guys too.",
+  "options": [
+   "Wait. Those are OUR guys too."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Same party boys. Two cities. Both trees? Burned. It's giving arson.",
+  "options": [
+   "Same party boys. Two cities. Both trees? Burned. It's giving arson."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "And Riga's tree? Lowkey might have been a wooden pyramid.",
+  "options": [
+   "And Riga's tree? Lowkey might have been a wooden pyramid."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "lv",
+  "voice": "Maeve",
+  "text": "It was FESTIVE wood, bro!",
+  "options": [
+   "It was FESTIVE wood, bro!"
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "But you know what's crazier? NEITHER of you has the oldest receipt.",
+  "options": [
+   "But you know what's crazier? NEITHER of you has the oldest receipt."
+  ]
+ },
+ {
+  "i": 10,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "Then WHO?!",
+  "options": [
+   "Then WHO?!"
+  ]
+ },
+ {
+  "i": 11,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts.",
+  "options": [
+   "Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts."
+  ]
+ },
+ {
+  "i": 12,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Alsace wins. You two? Fire extinguisher. Case closed.",
+  "options": [
+   "Alsace wins. You two? Fire extinguisher. Case closed."
+  ]
+ }
+]

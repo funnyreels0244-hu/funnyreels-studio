@@ -1,0 +1,537 @@
+{
+ "christmastreegz": [
+  {
+   "i": 0,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
+   "options": [
+    "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap."
+   ],
+   "wer": [
+    0.25,
+    0.254
+   ],
+   "heard": "First Christmas Tree Aver, Tallinn, 1441. Then we lit it on fire. No cap.",
+   "take": "line00_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.25,
+      0.254
+     ],
+     "line00_o0_s7.wav",
+     "First Christmas Tree Aver, Tallinn, 1441. Then we lit it on fire. No cap."
+    ],
+    [
+     [
+      0.25,
+      0.254
+     ],
+     "line00_o0_s99.wav",
+     "First Christmas tree Iver, Tallinn, 1441. Then we lit it on fire. No cap."
+    ],
+    [
+     [
+      0.25,
+      0.269
+     ],
+     "line00_o0_s4242.wav",
+     "First Christmas tree ever. Talon, 1441. Then we lit it on fire. No cap."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "lv",
+   "voice": "Maeve",
+   "text": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
+   "options": [
+    "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!"
+   ],
+   "wer": [
+    0.333,
+    0.241
+   ],
+   "heard": "Na, na, na. That's straight cap. Riga, 1510. We got a plaque, bro.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.333,
+      0.241
+     ],
+     "line01_o0_s4242.wav",
+     "Na, na, na. That's straight cap. Riga, 1510. We got a plaque, bro."
+    ],
+    [
+     [
+      0.333,
+      0.241
+     ],
+     "line01_o0_s7.wav",
+     "Na, na, na. That's straight cap. Riga, 1510. We got a plaque, bro."
+    ],
+    [
+     [
+      0.333,
+      0.241
+     ],
+     "line01_o0_s99.wav",
+     "Na, na, na. That's straight cap. Riga, 15-10. We got a plaque, bro."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "A plaque? We're sixty nine years ahead. Sit down.",
+   "options": [
+    "A plaque? We're sixty nine years ahead. Sit down."
+   ],
+   "wer": [
+    0.2,
+    0.243
+   ],
+   "heard": "a plaque we're 69 years ahead. Sit down.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.2,
+      0.243
+     ],
+     "line02_o0_s4242.wav",
+     "a plaque we're 69 years ahead. Sit down."
+    ],
+    [
+     [
+      0.2,
+      0.243
+     ],
+     "line02_o0_s7.wav",
+     "a plaque we're 69 years ahead. Sit down."
+    ],
+    [
+     [
+      0.4,
+      0.27
+     ],
+     "line02_o0_s99.wav",
+     "a plaque where 69 years ahead, sit down."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "ORDER! Okay but... who actually put these trees up?",
+   "options": [
+    "ORDER! Okay but... who actually put these trees up?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order. Okay, but who actually put these trees up?",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order. Okay, but who actually put these trees up?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order okay, but who actually put these trees up?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "order. Okay, but who actually put these trees up?"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "lv",
+   "voice": "Maeve",
+   "text": "...some guild of single merchants. The Blackheads.",
+   "options": [
+    "...some guild of single merchants. The Blackheads."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Some Guild of Single Merchants. The Blackheads.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "Some Guild of Single Merchants. The Blackheads."
+    ],
+    [
+     [
+      0.286,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "Some Guild of Single Merchants. The Black Heads."
+    ],
+    [
+     [
+      0.286,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "Some Guild of Single Merchants. The Black Heads."
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "Wait. Those are OUR guys too.",
+   "options": [
+    "Wait. Those are OUR guys too."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Wait, those are our guys, too.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "Wait, those are our guys, too."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "Wait, those are our guys too."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "Wait, those are our guys too."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Same party boys. Two cities. Both trees? Burned. It's giving arson.",
+   "options": [
+    "Same party boys. Two cities. Both trees? Burned. It's giving arson."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "same party boys, two cities, both trees, burned. It's giving arson.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "same party boys, two cities, both trees, burned. It's giving arson."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Same party boys, two cities, both trees, burned. It's giving arson."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "Same party boys, two cities, both trees burned. It's giving arson."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "And Riga's tree? Lowkey might have been a wooden pyramid.",
+   "options": [
+    "And Riga's tree? Lowkey might have been a wooden pyramid."
+   ],
+   "wer": [
+    0.091,
+    0.067
+   ],
+   "heard": "And Riga's tree? Loki might have been a wooden pyramid.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.091,
+      0.067
+     ],
+     "line07_o0_s4242.wav",
+     "And Riga's tree? Loki might have been a wooden pyramid."
+    ],
+    [
+     [
+      0.091,
+      0.067
+     ],
+     "line07_o0_s7.wav",
+     "And Riga's tree? Loki might have been a wooden pyramid."
+    ],
+    [
+     [
+      0.091,
+      0.067
+     ],
+     "line07_o0_s99.wav",
+     "and Riga's tree? Loki might have been a wooden pyramid."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "lv",
+   "voice": "Maeve",
+   "text": "It was FESTIVE wood, bro!",
+   "options": [
+    "It was FESTIVE wood, bro!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "It was festive wood, bro.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "It was festive wood, bro."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "It was festive wood, bro."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "It was festive wood, bro."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "But you know what's crazier? NEITHER of you has the oldest receipt.",
+   "options": [
+    "But you know what's crazier? NEITHER of you has the oldest receipt."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "But you know what's crazier, neither of you has the oldest receipt.",
+   "take": "line09_o0_s7.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "But you know what's crazier, neither of you has the oldest receipt."
+    ],
+    [
+     [
+      0.077,
+      0.019
+     ],
+     "line09_o0_s4242.wav",
+     "But you know what's crazier. Neether of you has the oldest receipt."
+    ],
+    [
+     [
+      0.077,
+      0.057
+     ],
+     "line09_o0_s99.wav",
+     "But you know what's crazier. Nithra of you has the oldest receipt."
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "Then WHO?!",
+   "options": [
+    "Then WHO?!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Then WHO.",
+   "take": "line10_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s4242.wav",
+     "Then WHO."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s7.wav",
+     "Then WHO."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s99.wav",
+     "Then WHO."
+    ]
+   ]
+  },
+  {
+   "i": 11,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts.",
+   "options": [
+    "Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts."
+   ],
+   "wer": [
+    0.231,
+    0.271
+   ],
+   "heard": "Alsace. 1521. They paid a guard to watch the trees. Receipts.",
+   "take": "line11_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.231,
+      0.271
+     ],
+     "line11_o0_s4242.wav",
+     "Alsace. 1521. They paid a guard to watch the trees. Receipts."
+    ],
+    [
+     [
+      0.231,
+      0.271
+     ],
+     "line11_o0_s7.wav",
+     "Alsace. 1521. They paid a guard to watch the trees. Receipts."
+    ],
+    [
+     [
+      0.231,
+      0.271
+     ],
+     "line11_o0_s99.wav",
+     "Alsace. 1521. They paid a guard to watch the trees. Receipts."
+    ]
+   ]
+  },
+  {
+   "i": 12,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Alsace wins. You two? Fire extinguisher. Case closed.",
+   "options": [
+    "Alsace wins. You two? Fire extinguisher. Case closed."
+   ],
+   "wer": [
+    0.125,
+    0.024
+   ],
+   "heard": "Alsace wins. You too? Fire extinguisher. Case closed.",
+   "take": "line12_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.125,
+      0.024
+     ],
+     "line12_o0_s4242.wav",
+     "Alsace wins. You too? Fire extinguisher. Case closed."
+    ],
+    [
+     [
+      0.125,
+      0.024
+     ],
+     "line12_o0_s7.wav",
+     "Alsace wins. You too? Fire extinguisher. Case closed."
+    ],
+    [
+     [
+      0.25,
+      0.119
+     ],
+     "line12_o0_s99.wav",
+     "ULSUS wins. You too? Fire extinguisher. Case closed."
+    ]
+   ]
+  }
+ ]
+}
