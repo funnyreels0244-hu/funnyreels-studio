@@ -6,8 +6,9 @@ name: voicebake2
 on:
   workflow_dispatch:
     inputs:
-      cands: { description: "comma list: gemini,cbtags,qwen,zonos,kokoro", required: false, default: "gemini,cbtags,qwen,zonos,kokoro" }
+      cands: { description: "comma list: gemini,gemduo,cbtags,qwen,zonos,kokoro", required: false, default: "gemini,cbtags,qwen,zonos,kokoro" }
       gem_models: { description: "Gemini model preference order", required: false, default: "gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts,gemini-2.5-flash-preview-tts,gemini-3.1-flash-tts-preview" }
+      gem_voices: { description: "JSON role->voice override for gemduo", required: false, default: "" }
 permissions: { contents: write }
 jobs:
   gemini:
@@ -24,6 +25,20 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: vb2-gemini, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  gemduo:
+    if: contains(inputs.cands, 'gemduo')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q requests numpy faster-whisper
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEM_MODELS: "${{ inputs.gem_models }}", GEM_VOICES: "${{ inputs.gem_voices }}" }
+        run: python3 tools/voicebake2/gen_gemduo.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb2-gemduo, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
   cbtags:
     if: contains(inputs.cands, 'cbtags')
     runs-on: ubuntu-latest
@@ -86,7 +101,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: vb2-kokoro, path: /tmp/vb, retention-days: 3 }
   score:
-    needs: [gemini, cbtags, qwen, zonos, kokoro]
+    needs: [gemini, gemduo, cbtags, qwen, zonos, kokoro]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 45

@@ -63,7 +63,8 @@
    "cb_text": "[chuckle] Your car's in the shop. AGAIN.",
    "cbtags_text": "[chuckle] Your car's in the shop. [laugh] AGAIN.",
    "gem_text": "<laugh> Your car's in the shop. AGAIN.",
-   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: smug little laugh, then a calm, mocking burn; hit 'AGAIN' hard"
+   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: smug little laugh, then a calm, mocking burn; hit 'AGAIN' hard",
+   "style_short": "sarcastic deadpan; smug, chuckling, mocking"
   },
   {
    "key": "bc01",
@@ -78,7 +79,8 @@
    "cb_text": "Bro, WE invented the car! Eighteen eighty six!",
    "cbtags_text": "Bro, WE invented the car! Eighteen eighty six!",
    "gem_text": "Bro, WE invented the car! Eighteen eighty six!",
-   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: offended and loud, almost yelling, bragging"
+   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: offended and loud, almost yelling, bragging",
+   "style_short": "cocky hyped teen; offended, loud, bragging"
   },
   {
    "key": "bc02",
@@ -93,7 +95,8 @@
    "cb_text": "Toyota sells the most. Six years straight.",
    "cbtags_text": "[chuckle] Toyota sells the most. Six years straight.",
    "gem_text": "Toyota sells the most. Six years straight.",
-   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: smug and calm, rubbing it in"
+   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: smug and calm, rubbing it in",
+   "style_short": "sarcastic deadpan; smug, calm, rubbing it in"
   },
   {
    "key": "bc03",
@@ -108,7 +111,8 @@
    "cb_text": "ORDER! Nobody's gonna mention Italy?",
    "cbtags_text": "ORDER! Nobody's gonna mention Italy?",
    "gem_text": "ORDER! Nobody's gonna mention Italy?",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: bangs the gavel: shouts ORDER, then curious and teasing"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: bangs the gavel: shouts ORDER, then curious and teasing",
+   "style_short": "deep booming judge, a bit slow; booming gavel shout, then teasing"
   },
   {
    "key": "bc04",
@@ -123,7 +127,8 @@
    "cb_text": "Ferrari. Sixteen F one team titles.",
    "cbtags_text": "Ferrari. Sixteen F one team titles.",
    "gem_text": "Ferrari. Sixteen F one team titles.",
-   "style": "like a proud, dramatic diva: theatrical, chest-out pride, big swings of emotion, operatic flair. This line: proud and grand, savoring every word"
+   "style": "like a proud, dramatic diva: theatrical, chest-out pride, big swings of emotion, operatic flair. This line: proud and grand, savoring every word",
+   "style_short": "proud dramatic diva; proud, grand, savoring it"
   },
   {
    "key": "bc05",
@@ -138,7 +143,8 @@
    "cb_text": "...okay, and the last one?",
    "cbtags_text": "...okay, and the last one?",
    "gem_text": "...okay, and the last one?",
-   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: suspicious, slow, smug, setting a trap"
+   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: suspicious, slow, smug, setting a trap",
+   "style_short": "cocky hyped teen; suspicious, slow, smug"
   },
   {
    "key": "bc06",
@@ -153,7 +159,8 @@
    "cb_text": "...two thousand eight.",
    "cbtags_text": "...two thousand eight.",
    "gem_text": "...two thousand eight.",
-   "style": "like a proud, dramatic diva: theatrical, chest-out pride, big swings of emotion, operatic flair. This line: deflated, tiny embarrassed voice, long hesitation"
+   "style": "like a proud, dramatic diva: theatrical, chest-out pride, big swings of emotion, operatic flair. This line: deflated, tiny embarrassed voice, long hesitation",
+   "style_short": "proud dramatic diva; deflated, tiny, embarrassed"
   },
   {
    "key": "bc07",
@@ -168,7 +175,8 @@
    "cb_text": "Ruling: Japan wins. Germany? Your car's still in the shop.",
    "cbtags_text": "Ruling: Japan wins. [chuckle] Germany? Your car's still in the shop.",
    "gem_text": "Ruling: Japan wins. Germany? Your car's still in the shop.",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: triumphant ruling, then a dry roast on the last sentence"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: triumphant ruling, then a dry roast on the last sentence",
+   "style_short": "deep booming judge, a bit slow; triumphant, then dry roast"
   },
   {
    "key": "ct00",
@@ -183,7 +191,8 @@
    "cb_text": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
    "cbtags_text": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
    "gem_text": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
-   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: proud and cocky, not sorry at all; punch the word FIRST"
+   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: proud and cocky, not sorry at all; punch the word FIRST",
+   "style_short": "cocky hyped teen; cocky, not sorry, punchy"
   },
   {
    "key": "ct01",
@@ -198,7 +207,8 @@
    "cb_text": "Riga, fifteen ten. We have a plaque, bro.",
    "cbtags_text": "Riga, fifteen ten. We have a plaque, bro.",
    "gem_text": "Riga, fifteen ten. We have a plaque, bro.",
-   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: annoyed and offended, flexing"
+   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: annoyed and offended, flexing",
+   "style_short": "sarcastic deadpan; annoyed, flexing"
   },
   {
    "key": "ct02",
@@ -213,7 +223,8 @@
    "cb_text": "A plaque? [chuckle] We are sixty nine years ahead.",
    "cbtags_text": "A plaque? [laugh] We are sixty nine years ahead.",
    "gem_text": "A plaque? <laugh> We are sixty nine years ahead.",
-   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: mocking laugh, then smug"
+   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: mocking laugh, then smug",
+   "style_short": "cocky hyped teen; mocking laugh, smug"
   },
   {
    "key": "ct03",
@@ -228,7 +239,8 @@
    "cb_text": "ORDER! Who put these trees up?",
    "cbtags_text": "ORDER! Who put these trees up?",
    "gem_text": "ORDER! Who put these trees up?",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: bangs the gavel: shouts ORDER, then stern"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: bangs the gavel: shouts ORDER, then stern",
+   "style_short": "deep booming judge, a bit slow; booming gavel shout, stern"
   },
   {
    "key": "ct04",
@@ -243,7 +255,8 @@
    "cb_text": "A guild of single merchants. The Blackheads.",
    "cbtags_text": "A guild of single merchants. The Blackheads.",
    "gem_text": "A guild of single merchants. The Blackheads.",
-   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: proud and happy, totally innocent"
+   "style": "like a sarcastic, deadpan smart-aleck: dry, scoffing, eye-roll energy, quick calm burns. This line: proud and happy, totally innocent",
+   "style_short": "sarcastic deadpan; proud, innocent, happy"
   },
   {
    "key": "ct05",
@@ -258,7 +271,8 @@
    "cb_text": "...that's a skincare problem.",
    "cbtags_text": "[chuckle] ...that's a skincare problem.",
    "gem_text": "...that's a skincare problem.",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: dry deadpan roast, tiny pause first"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: dry deadpan roast, tiny pause first",
+   "style_short": "deep booming judge, a bit slow; dry deadpan roast"
   },
   {
    "key": "ct06",
@@ -273,7 +287,8 @@
    "cb_text": "WE had Blackheads too!",
    "cbtags_text": "[gasp] WE had Blackheads too!",
    "gem_text": "WE had Blackheads too!",
-   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: offended, loud, defensive"
+   "style": "like a cocky, hyped teenage show-off: fast, loud, smug grin in the voice, bragging, cartoon energy. This line: offended, loud, defensive",
+   "style_short": "cocky hyped teen; offended, loud, defensive"
   },
   {
    "key": "ct07",
@@ -288,7 +303,8 @@
    "cb_text": "Not the flex. And neither of you has a receipt that says TREE.",
    "cbtags_text": "Not the flex. And neither of you has a receipt that says TREE.",
    "gem_text": "Not the flex. And neither of you has a receipt that says TREE.",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: dry, smug roast, emphasize TREE"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: dry, smug roast, emphasize TREE",
+   "style_short": "deep booming judge, a bit slow; dry smug roast"
   },
   {
    "key": "ct08",
@@ -303,7 +319,8 @@
    "cb_text": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
    "cbtags_text": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
    "gem_text": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: building to a dramatic plot-twist reveal"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: building to a dramatic plot-twist reveal",
+   "style_short": "deep booming judge, a bit slow; dramatic plot-twist reveal"
   },
   {
    "key": "ct09",
@@ -318,7 +335,36 @@
    "cb_text": "Ruling: Alsace wins. You two? Fire extinguisher.",
    "cbtags_text": "Ruling: Alsace wins. [chuckle] You two? Fire extinguisher.",
    "gem_text": "Ruling: Alsace wins. You two? Fire extinguisher.",
-   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: triumphant ruling, then a dry roast"
+   "style": "like a deep-voiced dramatic TV courtroom judge: low, booming, a bit slower than normal and deliberate, smug comic timing, but keep it moving with no long silences. This line: triumphant ruling, then a dry roast",
+   "style_short": "deep booming judge, a bit slow; triumphant, then dry roast"
   }
+ ],
+ "duo_groups": [
+  [
+   "bc00",
+   "bc01",
+   "bc02",
+   "bc05"
+  ],
+  [
+   "bc03",
+   "bc04",
+   "bc06",
+   "bc07"
+  ],
+  [
+   "ct00",
+   "ct01",
+   "ct02",
+   "ct04",
+   "ct06"
+  ],
+  [
+   "ct03",
+   "ct05",
+   "ct07",
+   "ct08",
+   "ct09"
+  ]
  ]
 }
