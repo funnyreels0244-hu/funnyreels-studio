@@ -1317,7 +1317,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             bw_, bh_ = int(700 * pe), int(96 * pe)
             if bw_ > 20:
                 card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd_ = ImageDraw.Draw(card)
-                y0_ = H * 0.905
+                y0_ = H * 0.78  # Dec 19 review: 0.905 sat under the apps' caption/UI band
                 cd_.rounded_rectangle((W / 2 - bw_ / 2, y0_ - bh_ / 2, W / 2 + bw_ / 2, y0_ + bh_ / 2), radius=28, fill=(255, 205, 40, 240), outline=(28, 26, 22, 255), width=6)
                 if pe > 0.85:
                     cd_.text((W / 2, y0_), "YOUR VERDICT? COMMENT BELOW", font=font(F_HEAD, 52), fill=(28, 26, 22), anchor="mm")
