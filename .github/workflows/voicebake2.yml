@@ -39,6 +39,23 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: vb2-gemduo, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  duosplit:
+    if: contains(inputs.cands, 'duosplit')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          pip install -q numpy faster-whisper num2words
+          git fetch -q origin media; mkdir -p /tmp/vb/bake2_gemduo
+          for f in $(git ls-tree --name-only origin/media voicelab/bake2/bake2_gemduo/ | grep -E 'scene_|gemduo_log'); do git show origin/media:$f > /tmp/vb/bake2_gemduo/$(basename $f); done
+          ls -la /tmp/vb/bake2_gemduo
+          python3 tools/voicebake2/resplit_duo.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb2-duosplit, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
   cbtags:
     if: contains(inputs.cands, 'cbtags')
     runs-on: ubuntu-latest
@@ -101,7 +118,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: vb2-kokoro, path: /tmp/vb, retention-days: 3 }
   score:
-    needs: [gemini, gemduo, cbtags, qwen, zonos, kokoro]
+    needs: [gemini, gemduo, duosplit, cbtags, qwen, zonos, kokoro]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 45
