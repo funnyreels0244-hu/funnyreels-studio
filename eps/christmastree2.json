@@ -1,0 +1,148 @@
+{
+ "title": "ESTONIA SET THE FIRST\nCHRISTMAS TREE ON FIRE",
+ "badge": "COUNTRY COURT · CASE 37",
+ "theme": {
+  "seed": 31,
+  "sky": [
+   [
+    30,
+    45,
+    95
+   ],
+   [
+    110,
+    120,
+    170
+   ]
+  ],
+  "hill": [
+   215,
+   222,
+   238
+  ],
+  "ground": [
+   190,
+   200,
+   220
+  ]
+ },
+ "cast": {
+  "ee": {
+   "voice": "bf_emma",
+   "slot": "left",
+   "speed": 1.0,
+   "phonon": "Pippa",
+   "name": "ESTONIA",
+   "kokoro": "am_puck"
+  },
+  "lv": {
+   "voice": "bf_emma",
+   "slot": "right",
+   "speed": 1.0,
+   "phonon": "Maeve",
+   "name": "LATVIA",
+   "kokoro": "am_liam"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.0,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "kokoro": "am_onyx"
+  },
+  "fr": {
+   "voice": "am_eric",
+   "slot": "third",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_fenrir",
+   "name": "ALSACE (FRANCE)"
+  }
+ },
+ "v2": {
+  "length_target": 26,
+  "open_both_on_screen": true,
+  "opening_visual": "tree burning behind Estonia",
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "ee",
+   "text": "Yes, we burned it. We had it FIRST. Tallinn, 1441.",
+   "say": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
+   "tts": "Yes, we burned it. We had it FIRST. Tallinn, fourteen forty one.",
+   "mood": "smug",
+   "prop": "burningtree"
+  },
+  {
+   "who": "lv",
+   "text": "Riga, 1510. We have a plaque, bro.",
+   "say": "Riga, fifteen ten. We have a plaque, bro.",
+   "tts": "Riga, fifteen ten. We have a plaque, bro.",
+   "mood": "angry"
+  },
+  {
+   "who": "ee",
+   "text": "A plaque? We're 69 years ahead.",
+   "say": "A plaque? We are sixty nine years ahead.",
+   "tts": "A plaque? [chuckle] We are sixty nine years ahead.",
+   "mood": "smug"
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Who put these trees up?",
+   "mood": "neutral"
+  },
+  {
+   "who": "lv",
+   "text": "A guild of single merchants. The Blackheads.",
+   "mood": "happy"
+  },
+  {
+   "who": "un",
+   "text": "...that's a skincare problem.",
+   "mood": "smug",
+   "react": {
+    "lv": "shock",
+    "ee": "happy"
+   }
+  },
+  {
+   "who": "ee",
+   "text": "WE had Blackheads too!",
+   "mood": "angry"
+  },
+  {
+   "who": "un",
+   "text": "Not the flex. And neither of you has a receipt that says TREE.",
+   "mood": "smug",
+   "react": {
+    "ee": "shock",
+    "lv": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Alsace, 1521. They paid a guard to watch the trees.",
+   "say": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
+   "tts": "Alsace, fifteen twenty one. They paid a guard to watch the trees.",
+   "mood": "neutral",
+   "enter": "fr",
+   "scene": "oldtown",
+   "place": "SÉLESTAT · 1521"
+  },
+  {
+   "who": "un",
+   "text": "Ruling: Alsace wins. You two? Fire extinguisher.",
+   "mood": "happy",
+   "react": {
+    "ee": "sad",
+    "lv": "sad",
+    "fr": "happy"
+   },
+   "prop": "extinguisher"
+  }
+ ]
+}
