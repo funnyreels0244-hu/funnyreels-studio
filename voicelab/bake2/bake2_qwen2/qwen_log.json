@@ -1,0 +1,166 @@
+{
+ "refs": {
+  "left": [
+   {
+    "seed_try": 0,
+    "cpu_s": 54.6,
+    "audio_s": 8.64,
+    "f0_hz": 226.4
+   },
+   {
+    "seed_try": 1,
+    "cpu_s": 51.0,
+    "audio_s": 7.92,
+    "f0_hz": 279.1
+   }
+  ],
+  "right": [
+   {
+    "seed_try": 0,
+    "cpu_s": 70.7,
+    "audio_s": 11.04,
+    "f0_hz": 114.8
+   },
+   {
+    "seed_try": 1,
+    "cpu_s": 74.6,
+    "audio_s": 11.68,
+    "f0_hz": 142.0
+   }
+  ],
+  "third": [
+   {
+    "seed_try": 0,
+    "cpu_s": 76.4,
+    "audio_s": 11.92,
+    "f0_hz": 272.7
+   },
+   {
+    "seed_try": 1,
+    "cpu_s": 60.8,
+    "audio_s": 9.68,
+    "f0_hz": 247.4
+   }
+  ],
+  "judge": [
+   {
+    "seed_try": 0,
+    "cpu_s": 67.6,
+    "audio_s": 10.64,
+    "f0_hz": 125.0
+   },
+   {
+    "seed_try": 1,
+    "cpu_s": 68.4,
+    "audio_s": 10.48,
+    "f0_hz": 163.8
+   },
+   {
+    "seed_try": 2,
+    "cpu_s": 56.6,
+    "audio_s": 8.64,
+    "f0_hz": 189.0
+   },
+   {
+    "seed_try": 3,
+    "cpu_s": 68.1,
+    "audio_s": 10.56,
+    "f0_hz": 126.3
+   }
+  ]
+ },
+ "lines": [
+  {
+   "key": "bc00",
+   "cpu_s": 24.4,
+   "audio_s": 2.48
+  },
+  {
+   "key": "bc01",
+   "cpu_s": 32.6,
+   "audio_s": 4.0
+  },
+  {
+   "key": "bc02",
+   "cpu_s": 31.3,
+   "audio_s": 3.52
+  },
+  {
+   "key": "bc03",
+   "cpu_s": 28.1,
+   "audio_s": 3.12
+  },
+  {
+   "key": "bc04",
+   "cpu_s": 30.9,
+   "audio_s": 3.6
+  },
+  {
+   "key": "bc05",
+   "cpu_s": 19.5,
+   "audio_s": 2.0
+  },
+  {
+   "key": "bc06",
+   "cpu_s": 17.1,
+   "audio_s": 1.44
+  },
+  {
+   "key": "bc07",
+   "cpu_s": 50.0,
+   "audio_s": 6.16
+  },
+  {
+   "key": "ct00",
+   "cpu_s": 39.2,
+   "audio_s": 4.8
+  },
+  {
+   "key": "ct01",
+   "cpu_s": 37.6,
+   "audio_s": 4.32
+  },
+  {
+   "key": "ct02",
+   "cpu_s": 27.7,
+   "audio_s": 3.12
+  },
+  {
+   "key": "ct03",
+   "cpu_s": 28.8,
+   "audio_s": 3.12
+  },
+  {
+   "key": "ct04",
+   "cpu_s": 28.7,
+   "audio_s": 2.96
+  },
+  {
+   "key": "ct05",
+   "cpu_s": 25.3,
+   "audio_s": 2.56
+  },
+  {
+   "key": "ct06",
+   "cpu_s": 19.4,
+   "audio_s": 1.92
+  },
+  {
+   "key": "ct07",
+   "cpu_s": 38.6,
+   "audio_s": 4.48
+  },
+  {
+   "key": "ct08",
+   "cpu_s": 51.5,
+   "audio_s": 6.24
+  },
+  {
+   "key": "ct09",
+   "cpu_s": 41.6,
+   "audio_s": 4.88
+  }
+ ],
+ "design_load_s": 35.0,
+ "base_load_s": 28.6
+}
