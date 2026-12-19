@@ -1,0 +1,47 @@
+name: voicecx
+# Expressive voice lab: Kokoro (Apache-2.0) American reference timbres -> Chatterbox (MIT) performs each line.
+# Writes to media:cbaudio_cx/<slug>/ for A/B listening; set write_main=true to make it the episode's real audio (media:cbaudio/<slug>/).
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "episodes (comma list)", required: false, default: "christmastreegz" }
+      takes: { description: "takes per line (Whisper picks)", required: false, default: "2" }
+      engine: { description: "auto | turbo | original", required: false, default: "auto" }
+      voices: { description: "optional overrides, e.g. ee=am_puck,lv=am_liam,un=am_onyx", required: false, default: "" }
+      write_main: { description: "true = replace the episode's real audio", required: false, default: "false" }
+permissions: { contents: write }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
+          pip install -q chatterbox-tts kokoro-onnx soundfile faster-whisper librosa
+          curl -sfL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sfL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          ls -la kokoro-v1.0.onnx voices-v1.0.bin
+      - env:
+          ONLY: ${{ inputs.only }}
+          TAKES: ${{ inputs.takes }}
+          ENGINE: ${{ inputs.engine }}
+          VOICES: ${{ inputs.voices }}
+        run: python3 tools/cb/voice_cx.py
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          dest=cbaudio_cx; [ "${{ inputs.write_main }}" = "true" ] && dest=cbaudio
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media
+          cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            for s in $(echo "${{ inputs.only }}" | tr ',' ' '); do
+              mkdir -p $dest/$s && cp /tmp/cbaudio_cx/$s/line*.wav /tmp/cbaudio_cx/$s/report.json /tmp/cbaudio_cx/$s/ref_*.wav $dest/$s/
+            done
+            git add $dest && git commit -qm "voicecx: expressive voices (${{ inputs.only }})" || { echo "nothing to commit"; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push to media failed after 6 tries"; exit 1
