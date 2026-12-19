@@ -1,0 +1,110 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "de": "am_fenrir",
+  "jp": "am_puck",
+  "un": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "de",
+   "text": "Best cars? Bro, we INVENTED the car. Karl Benz, eighteen eighty six. Sit down.",
+   "heard": "Best cars, bro, we invented the car.  Carl Benz 1886, sit down.",
+   "wer": 0.286,
+   "liveliness": 9.4,
+   "cpu_s": 16.8,
+   "audio_s": 5.9
+  },
+  {
+   "i": 1,
+   "who": "jp",
+   "text": "Respectfully... we sell the most. Six years straight. Eleven million cars.",
+   "heard": "Respectfully, we sell the most. Six years straight, 11 million cars.",
+   "wer": 0.091,
+   "liveliness": 8.8,
+   "cpu_s": 13.7,
+   "audio_s": 4.54
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "text": "Selling the most isn't being the BEST, bro!",
+   "heard": "Selling the most isn't being the best, bro.",
+   "wer": 0.0,
+   "liveliness": 10.0,
+   "cpu_s": 9.0,
+   "audio_s": 2.82
+  },
+  {
+   "i": 3,
+   "who": "jp",
+   "text": "Your car's in the shop again. Mine started this morning.",
+   "heard": "Ha, your car's in the shop again. Mine started this morning.",
+   "wer": 0.091,
+   "liveliness": 7.9,
+   "cpu_s": 10.9,
+   "audio_s": 3.46
+  },
+  {
+   "i": 4,
+   "who": "un",
+   "text": "ORDER! Okay but... nobody's gonna mention Italy?",
+   "heard": "Order. Okay, but nobody's gonna mention Italy?",
+   "wer": 0.0,
+   "liveliness": 8.3,
+   "cpu_s": 9.6,
+   "audio_s": 3.0
+  },
+  {
+   "i": 5,
+   "who": "un",
+   "text": "Ferrari. Sixteen Formula One team titles. Most EVER.",
+   "heard": "Ferrari. 16 Formula One team titles, most ever.",
+   "wer": 0.125,
+   "liveliness": 7.3,
+   "cpu_s": 11.9,
+   "audio_s": 4.12
+  },
+  {
+   "i": 6,
+   "who": "de",
+   "text": "...okay, and when was the last one?",
+   "heard": "Okay, and when was the last one?",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 7.3,
+   "audio_s": 2.1
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "text": "...two thousand eight.",
+   "heard": "2008.",
+   "wer": 1.0,
+   "liveliness": 8.8,
+   "cpu_s": 6.5,
+   "audio_s": 1.72
+  },
+  {
+   "i": 8,
+   "who": "jp",
+   "text": "It's giving vintage.",
+   "heard": "It's giving vintage.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 5.9,
+   "audio_s": 1.38
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "text": "Ruling: Germany built it first. Japan built it to last. Italy built the poster on your wall.",
+   "heard": "Ruling, Germany built it first. Japan built it to last. Italy built the poster on your wall.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 17.2,
+   "audio_s": 6.16
+  }
+ ]
+}

@@ -10,51 +10,51 @@
    "i": 0,
    "who": "ee",
    "text": "First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.",
-   "heard": "First Christmas tree ever, Tallinn, 1441. Then we lit it on fire. No cap.",
+   "heard": "First Christmas tree ever, Tallinn, 1441, then we lit it on fire. No cap.  //",
    "wer": 0.188,
-   "liveliness": 8.5,
-   "cpu_s": 18.2,
-   "audio_s": 6.5
+   "liveliness": 8.0,
+   "cpu_s": 28.1,
+   "audio_s": 5.62
   },
   {
    "i": 1,
    "who": "lv",
    "text": "Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!",
-   "heard": "nah nah nah nah. That's straight CAP. Riga 1510. We got a plaque, bro.",
-   "wer": 0.2,
-   "liveliness": 8.7,
-   "cpu_s": 14.8,
-   "audio_s": 5.3
+   "heard": "Nah, nah, nah, that's straight CAP.  Riga, 1510.  We got a plaque, bro.",
+   "wer": 0.133,
+   "liveliness": 8.8,
+   "cpu_s": 15.6,
+   "audio_s": 5.94
   },
   {
    "i": 2,
    "who": "ee",
    "text": "A plaque? We're sixty nine years ahead. Sit down.",
-   "heard": "A plaque, where 69 years ahead, sit down.",
+   "heard": "A plaque? Bro, we are 69 years ahead. Sit down.",
    "wer": 0.4,
-   "liveliness": 9.4,
-   "cpu_s": 10.5,
-   "audio_s": 3.18
+   "liveliness": 9.2,
+   "cpu_s": 10.7,
+   "audio_s": 3.5
   },
   {
    "i": 3,
    "who": "un",
    "text": "ORDER! Okay but... who actually put these trees up?",
-   "heard": "Order. Okay, but who actually put these trees up?",
+   "heard": "order, okay, but who actually put these trees up?",
    "wer": 0.0,
    "liveliness": 8.1,
-   "cpu_s": 10.8,
-   "audio_s": 3.4
+   "cpu_s": 10.0,
+   "audio_s": 3.36
   },
   {
    "i": 4,
    "who": "lv",
    "text": "...some guild of single merchants. The Blackheads.",
-   "heard": "Some guild of single merchants, the blackheads.",
+   "heard": "some guild of single merchants. The Blackheads.",
    "wer": 0.0,
    "liveliness": 9.4,
-   "cpu_s": 9.4,
-   "audio_s": 2.9
+   "cpu_s": 9.3,
+   "audio_s": 3.06
   },
   {
    "i": 5,
@@ -62,29 +62,29 @@
    "text": "Wait. Those are OUR guys too.",
    "heard": "Wait, those are OUR guys too.",
    "wer": 0.0,
-   "liveliness": 8.0,
-   "cpu_s": 10.3,
+   "liveliness": 8.1,
+   "cpu_s": 10.0,
    "audio_s": 3.18
   },
   {
    "i": 6,
    "who": "un",
    "text": "Same party boys. Two cities. Both trees? Burned. It's giving arson.",
-   "heard": "same party boys, two cities. Both trees burned. It's giving arson.",
+   "heard": "same party boys, two cities, both trees, burned, it's giving arson.",
    "wer": 0.0,
-   "liveliness": 7.7,
-   "cpu_s": 13.7,
-   "audio_s": 4.68
+   "liveliness": 9.4,
+   "cpu_s": 16.0,
+   "audio_s": 5.8
   },
   {
    "i": 7,
    "who": "un",
    "text": "And Riga's tree? Lowkey might have been a wooden pyramid.",
-   "heard": "Enrigous tree, Loki might have been a wooden pyramid.  //",
-   "wer": 0.364,
-   "liveliness": 6.1,
-   "cpu_s": 10.1,
-   "audio_s": 3.16
+   "heard": "an RE-GOS tree low key might have been a wooden pyramid.",
+   "wer": 0.455,
+   "liveliness": 9.4,
+   "cpu_s": 12.3,
+   "audio_s": 4.12
   },
   {
    "i": 8,
@@ -92,8 +92,8 @@
    "text": "It was FESTIVE wood, bro!",
    "heard": "It was festive wood bro.",
    "wer": 0.0,
-   "liveliness": 8.6,
-   "cpu_s": 7.4,
+   "liveliness": 9.2,
+   "cpu_s": 7.1,
    "audio_s": 2.06
   },
   {
@@ -102,9 +102,9 @@
    "text": "But you know what's crazier? NEITHER of you has the oldest receipt.",
    "heard": "But you know what's crazier?  Neither of you has the oldest receipt.",
    "wer": 0.0,
-   "liveliness": 4.6,
-   "cpu_s": 11.4,
-   "audio_s": 3.56
+   "liveliness": 6.2,
+   "cpu_s": 10.5,
+   "audio_s": 3.44
   },
   {
    "i": 10,
@@ -113,26 +113,26 @@
    "heard": "Then WHO?",
    "wer": 0.0,
    "liveliness": 9.4,
-   "cpu_s": 7.7,
-   "audio_s": 2.06
+   "cpu_s": 7.1,
+   "audio_s": 1.86
   },
   {
    "i": 11,
    "who": "un",
    "text": "Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts.",
-   "heard": "Allysys, 1521. They paid a guard to watch the trees. Receipts.",
-   "wer": 0.308,
+   "heard": "Alsace 1521 they paid a guard to watch the trees receipts",
+   "wer": 0.231,
    "liveliness": 9.4,
-   "cpu_s": 16.7,
-   "audio_s": 5.92
+   "cpu_s": 16.2,
+   "audio_s": 5.84
   },
   {
    "i": 12,
    "who": "un",
    "text": "Alsace wins. You two? Fire extinguisher. Case closed.",
-   "heard": "Alsace wins U2, fire extinguisher case closed.",
+   "heard": "Alsace wins, U2, fire extinguisher, case closed.",
    "wer": 0.25,
-   "liveliness": 8.2,
+   "liveliness": 6.8,
    "cpu_s": 12.7,
    "audio_s": 4.2
   }
