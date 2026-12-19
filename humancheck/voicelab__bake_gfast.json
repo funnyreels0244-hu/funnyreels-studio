@@ -1,0 +1,23 @@
+{
+ "folder": "media/voicelab/bake_gfast",
+ "n": 8,
+ "mean": 3.24,
+ "min": 2.241,
+ "below_3_5": [
+  "bc00.wav",
+  "bc03.wav",
+  "bc07.wav",
+  "ct00.wav",
+  "ct01.wav"
+ ],
+ "scores": {
+  "bc00.wav": 2.241,
+  "bc03.wav": 2.766,
+  "bc07.wav": 2.543,
+  "bc09.wav": 3.991,
+  "ct00.wav": 3.032,
+  "ct01.wav": 3.098,
+  "ct06.wav": 4.036,
+  "ct11.wav": 4.21
+ }
+}

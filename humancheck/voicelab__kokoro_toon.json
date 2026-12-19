@@ -1,0 +1,12 @@
+{
+ "folder": "media/voicelab/kokoro_toon",
+ "n": 3,
+ "mean": 4.353,
+ "min": 4.319,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.402,
+  "line01.wav": 4.319,
+  "line06.wav": 4.339
+ }
+}

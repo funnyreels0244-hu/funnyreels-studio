@@ -1,0 +1,17 @@
+{
+ "folder": "media/voicelab/bake_qclone",
+ "n": 8,
+ "mean": 4.44,
+ "min": 4.362,
+ "below_3_5": [],
+ "scores": {
+  "bc00.wav": 4.362,
+  "bc03.wav": 4.483,
+  "bc07.wav": 4.368,
+  "bc09.wav": 4.504,
+  "ct00.wav": 4.38,
+  "ct01.wav": 4.478,
+  "ct06.wav": 4.464,
+  "ct11.wav": 4.478
+ }
+}

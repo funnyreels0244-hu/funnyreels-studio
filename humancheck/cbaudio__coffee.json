@@ -1,0 +1,19 @@
+{
+ "folder": "media/cbaudio/coffee",
+ "n": 10,
+ "mean": 4.334,
+ "min": 3.971,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.316,
+  "line01.wav": 4.408,
+  "line02.wav": 3.971,
+  "line03.wav": 4.476,
+  "line04.wav": 4.458,
+  "line05.wav": 4.112,
+  "line06.wav": 4.45,
+  "line07.wav": 4.43,
+  "line08.wav": 4.352,
+  "line09.wav": 4.363
+ }
+}

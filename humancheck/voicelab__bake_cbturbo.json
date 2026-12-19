@@ -1,0 +1,17 @@
+{
+ "folder": "media/voicelab/bake_cbturbo",
+ "n": 8,
+ "mean": 4.223,
+ "min": 3.667,
+ "below_3_5": [],
+ "scores": {
+  "bc00.wav": 4.421,
+  "bc03.wav": 4.283,
+  "bc07.wav": 3.667,
+  "bc09.wav": 4.35,
+  "ct00.wav": 4.364,
+  "ct01.wav": 4.452,
+  "ct06.wav": 3.808,
+  "ct11.wav": 4.436
+ }
+}

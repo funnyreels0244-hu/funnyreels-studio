@@ -1,0 +1,17 @@
+{
+ "folder": "media/voicelab/bake_kokoro",
+ "n": 8,
+ "mean": 4.405,
+ "min": 4.272,
+ "below_3_5": [],
+ "scores": {
+  "bc00.wav": 4.471,
+  "bc03.wav": 4.455,
+  "bc07.wav": 4.272,
+  "bc09.wav": 4.366,
+  "ct00.wav": 4.471,
+  "ct01.wav": 4.393,
+  "ct06.wav": 4.363,
+  "ct11.wav": 4.446
+ }
+}

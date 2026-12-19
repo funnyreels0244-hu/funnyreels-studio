@@ -1,0 +1,20 @@
+{
+ "folder": "media/voicelab/bake_qwen",
+ "n": 8,
+ "mean": 3.91,
+ "min": 2.526,
+ "below_3_5": [
+  "bc03.wav",
+  "ct00.wav"
+ ],
+ "scores": {
+  "bc00.wav": 4.042,
+  "bc03.wav": 3.145,
+  "bc07.wav": 4.365,
+  "bc09.wav": 4.361,
+  "ct00.wav": 2.526,
+  "ct01.wav": 4.273,
+  "ct06.wav": 4.286,
+  "ct11.wav": 4.281
+ }
+}

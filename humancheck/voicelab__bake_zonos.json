@@ -1,0 +1,17 @@
+{
+ "folder": "media/voicelab/bake_zonos",
+ "n": 8,
+ "mean": 4.195,
+ "min": 3.674,
+ "below_3_5": [],
+ "scores": {
+  "bc00.wav": 3.674,
+  "bc03.wav": 4.518,
+  "bc07.wav": 4.032,
+  "bc09.wav": 4.236,
+  "ct00.wav": 3.931,
+  "ct01.wav": 4.459,
+  "ct06.wav": 4.376,
+  "ct11.wav": 4.337
+ }
+}

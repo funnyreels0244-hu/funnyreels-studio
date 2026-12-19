@@ -1,0 +1,16 @@
+{
+ "folder": "media/voicelab/dia",
+ "n": 3,
+ "mean": 2.909,
+ "min": 2.528,
+ "below_3_5": [
+  "line00.wav",
+  "line01.wav",
+  "line06.wav"
+ ],
+ "scores": {
+  "line00.wav": 3.493,
+  "line01.wav": 2.528,
+  "line06.wav": 2.707
+ }
+}

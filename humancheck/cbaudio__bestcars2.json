@@ -1,0 +1,17 @@
+{
+ "folder": "media/cbaudio/bestcars2",
+ "n": 8,
+ "mean": 4.318,
+ "min": 4.041,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.041,
+  "line01.wav": 4.499,
+  "line02.wav": 4.496,
+  "line03.wav": 4.428,
+  "line04.wav": 4.193,
+  "line05.wav": 4.417,
+  "line06.wav": 4.133,
+  "line07.wav": 4.335
+ }
+}

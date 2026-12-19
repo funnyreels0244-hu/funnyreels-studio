@@ -1,0 +1,20 @@
+{
+ "folder": "media/voicelab/bake_gemini",
+ "n": 8,
+ "mean": 3.736,
+ "min": 2.864,
+ "below_3_5": [
+  "bc00.wav",
+  "ct00.wav"
+ ],
+ "scores": {
+  "bc00.wav": 2.864,
+  "bc03.wav": 3.575,
+  "bc07.wav": 3.915,
+  "bc09.wav": 3.789,
+  "ct00.wav": 3.391,
+  "ct01.wav": 4.124,
+  "ct06.wav": 3.889,
+  "ct11.wav": 4.341
+ }
+}

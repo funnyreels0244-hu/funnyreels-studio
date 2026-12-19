@@ -1,0 +1,19 @@
+{
+ "folder": "media/cbaudio/christmastree2",
+ "n": 10,
+ "mean": 4.399,
+ "min": 4.201,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.517,
+  "line01.wav": 4.428,
+  "line02.wav": 4.432,
+  "line03.wav": 4.364,
+  "line04.wav": 4.282,
+  "line05.wav": 4.201,
+  "line06.wav": 4.476,
+  "line07.wav": 4.402,
+  "line08.wav": 4.424,
+  "line09.wav": 4.464
+ }
+}
