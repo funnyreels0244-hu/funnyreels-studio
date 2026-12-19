@@ -42,8 +42,6 @@ def wer(ref, hyp):
 
 
 def main():
-    from kokoro_onnx import Kokoro
-    kok = Kokoro(os.environ.get("KOKORO_MODEL", "kokoro-v1.0.onnx"), os.environ.get("KOKORO_VOICES", "voices-v1.0.bin"))
     import torch
     torch.set_num_threads(os.cpu_count() or 4)
     model, kind = None, None
@@ -66,14 +64,13 @@ def main():
     for slug in ONLY:
         ep = json.load(open(f"eps/{slug}.json"))
         os.makedirs(f"{OUT}/{slug}/takes", exist_ok=True)
-        refs = {}
-        for who, c in ep["cast"].items():
-            v = OVR.get(who) or c.get("kokoro") or SLOT_DEFAULT.get(c.get("slot"), "am_michael")
-            txt = REF_TEXT["judge" if c.get("slot") == "judge" else "other"]
-            a, sr = kok.create(txt, voice=v, speed=1.05 if c.get("slot") != "judge" else 0.98, lang="en-us")
+        refs = {}  # reference clips come from make_refs.py (Kokoro runs in its own venv so the installs never clash)
+        vmeta = json.load(open(f"/tmp/cbrefs/{slug}/voices.json"))
+        for who in ep["cast"]:
             p = f"{OUT}/{slug}/ref_{who}.wav"
+            a, sr = sf.read(f"/tmp/cbrefs/{slug}/ref_{who}.wav", dtype="float32")
             sf.write(p, a, sr)
-            refs[who] = (p, v)
+            refs[who] = (p, vmeta.get(who))
         rep = {"engine": kind, "voices": {k: v for k, (p, v) in refs.items()}, "lines": []}
         for i, ln in enumerate(ep["lines"]):
             raw = ln.get("tts") or ln.get("say") or ln["text"]
