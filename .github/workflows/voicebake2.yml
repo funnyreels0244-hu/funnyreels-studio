@@ -176,6 +176,11 @@ jobs:
             for f in $(git ls-tree --name-only origin/media cbaudio/$slug/ | grep -E 'line[0-9]+\.wav$'); do n=$(basename $f .wav); n=${n#line}
               git show origin/media:$f > /tmp/vb/bake2_cbfactory/$p$n.wav; done; done
           ls -R /tmp/vb | head -150
+      - name: post variant (rubberband pitch shift, best effort)
+        continue-on-error: true
+        run: |
+          ffmpeg -hide_banner -filters 2>/dev/null | grep -i rubberband || echo "NO RUBBERBAND IN FFMPEG"
+          rm -rf /tmp/vb/*_post; python3 tools/voicebake2/post.py
       - name: UTMOSv2 naturalness floor (best effort)
         continue-on-error: true
         timeout-minutes: 25
