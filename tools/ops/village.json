@@ -1,1 +1,115 @@
-{"note":"Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.","updated":"2026-12-19T19:35:58Z","workers":{"factory":{"at":"2026-12-19T17:56:41Z","doing":"Voicing the 4 waiting cases (basketball, caesar, pavlova, tikka). GitHub minutes are free again since the repo went public.","last":"Dec 19: blocked a 4th night by GitHub billing, so nothing rendered.","needs_asem":null,"screen":["cbvoice: running again (was refused Dec 16-19)","written + fact-checked, waiting: bagel, swedish massage, algebra appeal, speed names","next run: tonight 1:23 AM renders + queues them"]},"youtube":{"at":"2026-12-19T17:56:41Z","doing":"Waiting for new renders.","last":"Dec 19: ketchup goes public 1 PM ET, turkey bird 6 PM ET. caesar and pavlova slots were missed (never rendered).","needs_asem":null,"screen":["14 Shorts public Dec 13-18: 14,814 views","best: noodles 1,750, meatballs 1,634","worst: panama hat 255"]},"instagram":{"at":"2026-12-19T17:56:41Z","doing":"Posting today's slots from the queue.","last":"Dec 18: posted 4 of 4 (meatballs, ketchup, turkey bird, pasta appeal).","needs_asem":null,"screen":["queue runs dry after Dec 20 10 AM unless tonight's factory refills it","best ever comments: meatballs, 8 real comments","followers: 33"]},"tiktok":{"at":"2026-12-19T17:56:41Z","doing":"Nothing to post: no new videos rendered.","last":"Dec 19: 0 of 4 scheduled, 2nd day in a row.","needs_asem":"Open the TikTok app: are the Dec 15-16 posts live? They show 0 views.","screen":["last post: Dec 16","last 4 posts: 0 views after 3+ days","Metricool free plan = 20 posts a month"]},"comments":{"at":"2026-12-19T19:35:58Z","doing":"Next check 5:34 PM ET.","last":"Dec 19 2:34 PM: YouTube quota used up (0 read); IG 2 new real comments found, 0 replies posted (reply was blocked by a permission check); no shoutout (IG hides usernames).","needs_asem":"Auto mode blocked my IG replies this run. OK for the comments job to keep posting replies?","screen":["IG pasta: 'pasta and noodles are different' (waiting for a reply)","meatballs: 'i was joking' after our muppets reply","YouTube: quota exceeded, retry next run","no open debates for comments"]},"analyst":{"at":"2026-12-19T17:56:41Z","doing":"Next report 6:37 AM.","last":"Dec 19: best IG meatballs 1,870 views + 8 real comments. Worst YT panama hat 215.","needs_asem":null,"screen":["STOP: cases named after a place (5 of 6 flopped on IG)","TRY: open captions with a receipt line","YouTube subs: 33"]},"strategist":{"at":"2026-12-19T17:56:41Z","doing":"Next check 10:43 PM. Now sends ACTION NEEDED alerts.","last":"Dec 18: flagged GitHub billing (night 4), YT 1 of 3 posted, TikTok 0.","needs_asem":null,"screen":["new rule: blockers go to Asem's phone the same day"]},"mayor":{"at":"2026-12-19T18:56:27Z","doing":"running the Dec 19 growth overhaul for Monday's new week (posting waits for Asem's check from Dec 21)","last":"audited all 3 apps live, plan v1 scored 6/10 by the Critic, fixed every point (plan v2), new engine ending, nightly factory rewritten","needs_asem":"say yes to the account changes: new bio, comment filter, Country Court playlist","screen":["why we stall: ~1k test views, half swipe in 2 s, ~0 shares","TikTok was never 0 views: Metricool's number was wrong","IG: 1-2 posts/day all reach 1k+, 3-4/day a third flop","new: receipt-first openers, no place-name topics, roast the claim","engine: 3D balls + verdict overlay + loop (ea466ed)","running: voice lab, topic scout, breakout research"]},"critic":{"at":"2026-12-19T17:56:41Z","doing":"Moving in. First review 8:47 PM tonight.","last":"","needs_asem":null,"screen":["job: argue with everyone, with proof, until it's fixed"]}},"townhall":{"at":null,"attendees":[],"decisions":[],"minutes":["First meeting tonight at midnight."]}}
+{
+ "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
+ "updated": "2026-12-19T20:00:38Z",
+ "workers": {
+  "factory": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Voicing the 4 waiting cases (basketball, caesar, pavlova, tikka). GitHub minutes are free again since the repo went public.",
+   "last": "Dec 19: blocked a 4th night by GitHub billing, so nothing rendered.",
+   "needs_asem": null,
+   "screen": [
+    "cbvoice: running again (was refused Dec 16-19)",
+    "written + fact-checked, waiting: bagel, swedish massage, algebra appeal, speed names",
+    "next run: tonight 1:23 AM renders + queues them"
+   ]
+  },
+  "youtube": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Waiting for new renders.",
+   "last": "Dec 19: ketchup goes public 1 PM ET, turkey bird 6 PM ET. caesar and pavlova slots were missed (never rendered).",
+   "needs_asem": null,
+   "screen": [
+    "14 Shorts public Dec 13-18: 14,814 views",
+    "best: noodles 1,750, meatballs 1,634",
+    "worst: panama hat 255"
+   ]
+  },
+  "instagram": {
+   "at": "2026-12-19T20:00:38Z",
+   "doing": "6 PM ET: croissant appeal. Tomorrow 10 AM: fake names.",
+   "last": "Dec 19 3 PM: tempura reel live + verified (id, caption, time read back).",
+   "needs_asem": null,
+   "screen": [
+    "Dec 19: frenchthings, kiwi, tempura posted; croissantappeal 6 PM",
+    "Dec 20: fakenames 10 AM (approved)",
+    "Dec 21-22: christmastree, santabones wait for Asem's check",
+    "queue: 4 pending, thin after Dec 20 - factory refill needed",
+    "no open debates for instagram"
+   ]
+  },
+  "tiktok": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Nothing to post: no new videos rendered.",
+   "last": "Dec 19: 0 of 4 scheduled, 2nd day in a row.",
+   "needs_asem": "Open the TikTok app: are the Dec 15-16 posts live? They show 0 views.",
+   "screen": [
+    "last post: Dec 16",
+    "last 4 posts: 0 views after 3+ days",
+    "Metricool free plan = 20 posts a month"
+   ]
+  },
+  "comments": {
+   "at": "2026-12-19T19:35:58Z",
+   "doing": "Next check 5:34 PM ET.",
+   "last": "Dec 19 2:34 PM: YouTube quota used up (0 read); IG 2 new real comments found, 0 replies posted (reply was blocked by a permission check); no shoutout (IG hides usernames).",
+   "needs_asem": "Auto mode blocked my IG replies this run. OK for the comments job to keep posting replies?",
+   "screen": [
+    "IG pasta: 'pasta and noodles are different' (waiting for a reply)",
+    "meatballs: 'i was joking' after our muppets reply",
+    "YouTube: quota exceeded, retry next run",
+    "no open debates for comments"
+   ]
+  },
+  "analyst": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Next report 6:37 AM.",
+   "last": "Dec 19: best IG meatballs 1,870 views + 8 real comments. Worst YT panama hat 215.",
+   "needs_asem": null,
+   "screen": [
+    "STOP: cases named after a place (5 of 6 flopped on IG)",
+    "TRY: open captions with a receipt line",
+    "YouTube subs: 33"
+   ]
+  },
+  "strategist": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Next check 10:43 PM. Now sends ACTION NEEDED alerts.",
+   "last": "Dec 18: flagged GitHub billing (night 4), YT 1 of 3 posted, TikTok 0.",
+   "needs_asem": null,
+   "screen": [
+    "new rule: blockers go to Asem's phone the same day"
+   ]
+  },
+  "mayor": {
+   "at": "2026-12-19T18:56:27Z",
+   "doing": "running the Dec 19 growth overhaul for Monday's new week (posting waits for Asem's check from Dec 21)",
+   "last": "audited all 3 apps live, plan v1 scored 6/10 by the Critic, fixed every point (plan v2), new engine ending, nightly factory rewritten",
+   "needs_asem": "say yes to the account changes: new bio, comment filter, Country Court playlist",
+   "screen": [
+    "why we stall: ~1k test views, half swipe in 2 s, ~0 shares",
+    "TikTok was never 0 views: Metricool's number was wrong",
+    "IG: 1-2 posts/day all reach 1k+, 3-4/day a third flop",
+    "new: receipt-first openers, no place-name topics, roast the claim",
+    "engine: 3D balls + verdict overlay + loop (ea466ed)",
+    "running: voice lab, topic scout, breakout research"
+   ]
+  },
+  "critic": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Moving in. First review 8:47 PM tonight.",
+   "last": "",
+   "needs_asem": null,
+   "screen": [
+    "job: argue with everyone, with proof, until it's fixed"
+   ]
+  }
+ },
+ "townhall": {
+  "at": null,
+  "attendees": [],
+  "decisions": [],
+  "minutes": [
+   "First meeting tonight at midnight."
+  ]
+ }
+}
