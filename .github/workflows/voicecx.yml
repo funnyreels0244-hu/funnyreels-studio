@@ -9,6 +9,7 @@ on:
       engine: { description: "auto | turbo | original", required: false, default: "auto" }
       voices: { description: "optional overrides, e.g. ee=am_puck,lv=am_liam,un=am_onyx", required: false, default: "" }
       write_main: { description: "true = replace the episode's real audio", required: false, default: "false" }
+      redo: { description: "only re-voice these lines, keep the rest, e.g. christmastreegz:5,6;bestcars:1", required: false, default: "" }
 permissions: { contents: write }
 jobs:
   voice:
@@ -21,11 +22,20 @@ jobs:
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
           python3 -m venv /tmp/kv && /tmp/kv/bin/pip install -q "kokoro-onnx>=0.4,<0.5" soundfile
-          pip install -q chatterbox-tts soundfile faster-whisper librosa
+          pip install -q chatterbox-tts soundfile faster-whisper librosa num2words
           curl -sfL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           curl -sfL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
           ls -la kokoro-v1.0.onnx voices-v1.0.bin
+      - if: ${{ inputs.redo != '' }}
+        run: |
+          git fetch -q origin media
+          for s in $(echo "${{ inputs.only }}" | tr ',' ' '); do
+            mkdir -p /tmp/prev/$s
+            for f in $(git ls-tree --name-only origin/media cbaudio/$s/); do git show origin/media:$f > /tmp/prev/$s/$(basename $f); done
+          done
+          ls -R /tmp/prev | head -40
       - env:
+          REDO: ${{ inputs.redo }}
           ONLY: ${{ inputs.only }}
           TAKES: ${{ inputs.takes }}
           ENGINE: ${{ inputs.engine }}
