@@ -1,0 +1,1385 @@
+{
+ "generated_utc": "2026-12-19T19:14:56Z",
+ "scout_date": "2026-12-19",
+ "how_to_use": "Pick from 'ideas' top-down. Skip anything with flags unless the evidence is huge. Fact-check hook+twist first.",
+ "sources_status": {
+  "wikipedia": "55/57 topics got pageviews",
+  "wikipedia_client": "mwviews (plain-requests fallback for 8 titles)",
+  "reddit": "blocked/unavailable (signal skipped, weight 0)",
+  "reddit_feeds": {
+   "todayilearned/top.json": 403,
+   "todayilearned/search.json": 403,
+   "AskHistorians/top.json": 403,
+   "etymology/top.json": 403,
+   "food/search.json": 403,
+   "2westerneurope4u/top.json": 403,
+   "europe/top.json": 403
+  },
+  "youtube_rss": {
+   "MrSpherical": "ok",
+   "Canvas CountryBalls": "ok",
+   "Animated History": "empty feed",
+   "Polandball": "empty feed",
+   "History Matters": "ok",
+   "Tasting History": "ok",
+   "Weird History Food": "ok",
+   "History Hit": "ok",
+   "OverSimplified": "ok"
+  }
+ },
+ "upcoming_events": [
+  {
+   "tag": "christmas",
+   "name": "Christmas",
+   "date": "2026-12-25",
+   "days_away": 6
+  },
+  {
+   "tag": "new_year",
+   "name": "New Year's Eve",
+   "date": "2026-12-31",
+   "days_away": 12
+  },
+  {
+   "tag": "epiphany",
+   "name": "Epiphany / Three Kings",
+   "date": "2027-01-06",
+   "days_away": 18
+  },
+  {
+   "tag": "christmas",
+   "name": "Orthodox Christmas",
+   "date": "2027-01-07",
+   "days_away": 19
+  }
+ ],
+ "ideas": [
+  {
+   "topic": "Mulled wine",
+   "countries": [
+    "GERMANY",
+    "SWEDEN"
+   ],
+   "hook": "Germany's Gluehwein vs Sweden's glogg - the Romans were heating spiced wine first",
+   "twist": "Romans were heating spiced wine 2,000 years ago",
+   "category": "drink",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Mulled_wine",
+      "last30": 39303,
+      "prev30": 15691,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mulled_wine&range=latest-60"
+     },
+     "de": {
+      "title": "Glühwein",
+      "last30": 10340,
+      "prev30": 3814,
+      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Gl%C3%BChwein&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 49643,
+    "wiki_growth_vs_prev30": 2.55,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": {
+     "tag": "christmas",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "days_away": 6
+    }
+   },
+   "score": 69.4,
+   "score_parts": {
+    "interest_wiki": 20.4,
+    "interest_reddit": 0.0,
+    "rivalry": 14.0,
+    "twist": 10.0,
+    "rising": 5.0,
+    "season": 15.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Gingerbread",
+   "countries": [
+    "GERMANY",
+    "UK"
+   ],
+   "hook": "Queen Elizabeth I is credited with the first gingerbread men, made to look like her guests",
+   "twist": "Spice routes from the Middle East made it possible",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "de": {
+      "title": "Lebkuchen",
+      "last30": 16681,
+      "prev30": 9094,
+      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Lebkuchen&range=latest-60"
+     },
+     "en": {
+      "title": "Gingerbread",
+      "last30": 20243,
+      "prev30": 9306,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Gingerbread&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 36924,
+    "wiki_growth_vs_prev30": 2.01,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": {
+     "tag": "christmas",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "days_away": 6
+    }
+   },
+   "score": 68.2,
+   "score_parts": {
+    "interest_wiki": 18.8,
+    "interest_reddit": 0.0,
+    "rivalry": 14.4,
+    "twist": 10.0,
+    "rising": 5.0,
+    "season": 15.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Eggnog",
+   "countries": [
+    "UK",
+    "USA"
+   ],
+   "hook": "Americans think eggnog is theirs, but it grew out of a medieval British drink called posset",
+   "twist": "It comes from a medieval British drink called posset",
+   "category": "drink",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Eggnog",
+      "last30": 78114,
+      "prev30": 30766,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Eggnog&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 78114,
+    "wiki_growth_vs_prev30": 2.54,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": {
+     "tag": "christmas",
+     "name": "Christmas",
+     "date": "2026-12-25",
+     "days_away": 6
+    }
+   },
+   "score": 66.5,
+   "score_parts": {
+    "interest_wiki": 22.7,
+    "interest_reddit": 0.0,
+    "rivalry": 8.8,
+    "twist": 10.0,
+    "rising": 5.0,
+    "season": 15.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Couscous",
+   "countries": [
+    "MOROCCO",
+    "ALGERIA"
+   ],
+   "hook": "Morocco, Algeria, Tunisia and Mauritania put couscous on UNESCO's list together",
+   "twist": "Four countries put it on UNESCO's list together in 2020",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Couscous",
+      "last30": 24017,
+      "prev30": 28292,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Couscous&range=latest-60"
+     },
+     "ar": {
+      "title": "كسكس",
+      "last30": 29204,
+      "prev30": 24289,
+      "link": "https://pageviews.wmcloud.org/?project=ar.wikipedia.org&pages=%D9%83%D8%B3%D9%83%D8%B3&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 53221,
+    "wiki_growth_vs_prev30": 1.01,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 55.9,
+   "score_parts": {
+    "interest_wiki": 20.7,
+    "interest_reddit": 0.0,
+    "rivalry": 19.9,
+    "twist": 10.0,
+    "rising": 0.3,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "King cake",
+   "countries": [
+    "FRANCE",
+    "SPAIN"
+   ],
+   "hook": "France's galette des rois vs Spain's roscon de reyes - and the hidden-bean trick goes back to the Romans",
+   "twist": "The hidden-bean trick goes back to Roman Saturnalia",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "King_cake",
+      "last30": 12629,
+      "prev30": 8541,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=King_cake&range=latest-60"
+     },
+     "fr": {
+      "title": "Galette_des_rois",
+      "last30": 6280,
+      "prev30": 2418,
+      "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Galette_des_rois&range=latest-60"
+     },
+     "es": {
+      "title": "Galette_des_Rois",
+      "last30": 605,
+      "prev30": 189,
+      "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Galette_des_Rois&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 19514,
+    "wiki_growth_vs_prev30": 1.75,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": {
+     "tag": "epiphany",
+     "name": "Epiphany / Three Kings",
+     "date": "2027-01-06",
+     "days_away": 18
+    }
+   },
+   "score": 54.1,
+   "score_parts": {
+    "interest_wiki": 15.5,
+    "interest_reddit": 0.0,
+    "rivalry": 11.6,
+    "twist": 10.0,
+    "rising": 5.0,
+    "season": 7.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "World Wide Web",
+   "countries": [
+    "USA",
+    "UK"
+   ],
+   "hook": "The web was invented in Switzerland - by a Brit",
+   "twist": "It was built in Switzerland, at CERN",
+   "category": "invention",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "World_Wide_Web",
+      "last30": 158771,
+      "prev30": 155995,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=World_Wide_Web&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 158771,
+    "wiki_growth_vs_prev30": 1.02,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 53.2,
+   "score_parts": {
+    "interest_wiki": 26.4,
+    "interest_reddit": 0.0,
+    "rivalry": 14.4,
+    "twist": 10.0,
+    "rising": 0.4,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 2.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Tomato sauce",
+   "countries": [
+    "ITALY",
+    "MEXICO"
+   ],
+   "hook": "Italian food had no tomatoes until they came over from the Americas",
+   "twist": "Some Europeans thought tomatoes were poisonous at first",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Tomato",
+      "last30": 40990,
+      "prev30": 45141,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tomato&range=latest-60"
+     },
+     "it": {
+      "title": "Solanum_lycopersicum",
+      "last30": 1546,
+      "prev30": 2450,
+      "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Solanum_lycopersicum&range=latest-60"
+     },
+     "es": {
+      "title": "Solanum_lycopersicum",
+      "last30": 3869,
+      "prev30": 5858,
+      "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Solanum_lycopersicum&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 46405,
+    "wiki_growth_vs_prev30": 0.87,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 52.4,
+   "score_parts": {
+    "interest_wiki": 20.0,
+    "interest_reddit": 0.0,
+    "rivalry": 17.4,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Vodka",
+   "countries": [
+    "POLAND",
+    "RUSSIA"
+   ],
+   "hook": "Poland points to court records from the 1400s that use the word for vodka",
+   "twist": "The distilling know-how came from Arab and Persian alchemists",
+   "category": "drink",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Vodka",
+      "last30": 27962,
+      "prev30": 28801,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Vodka&range=latest-60"
+     },
+     "pl": {
+      "title": "Wódka",
+      "last30": 2181,
+      "prev30": 2221,
+      "link": "https://pageviews.wmcloud.org/?project=pl.wikipedia.org&pages=W%C3%B3dka&range=latest-60"
+     },
+     "ru": {
+      "title": "Водка",
+      "last30": 8203,
+      "prev30": 8508,
+      "link": "https://pageviews.wmcloud.org/?project=ru.wikipedia.org&pages=%D0%92%D0%BE%D0%B4%D0%BA%D0%B0&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 38346,
+    "wiki_growth_vs_prev30": 0.97,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 51.7,
+   "score_parts": {
+    "interest_wiki": 19.0,
+    "interest_reddit": 0.0,
+    "rivalry": 17.7,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Fireworks",
+   "countries": [
+    "CHINA",
+    "ITALY"
+   ],
+   "hook": "China invented fireworks, but Italians get credit for adding the colors in the 1830s",
+   "twist": "The colors came much later, in the 1800s",
+   "category": "invention",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Fireworks",
+      "last30": 10205,
+      "prev30": 18764,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Fireworks&range=latest-60"
+     },
+     "zh": {
+      "title": "烟火",
+      "last30": 591,
+      "prev30": 743,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E7%83%9F%E7%81%AB&range=latest-60"
+     },
+     "it": {
+      "title": "Fuochi_d'artificio",
+      "last30": 1198,
+      "prev30": 1493,
+      "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Fuochi_d%27artificio&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 11994,
+    "wiki_growth_vs_prev30": 0.57,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": {
+     "tag": "new_year",
+     "name": "New Year's Eve",
+     "date": "2026-12-31",
+     "days_away": 12
+    }
+   },
+   "score": 51.4,
+   "score_parts": {
+    "interest_wiki": 12.9,
+    "interest_reddit": 0.0,
+    "rivalry": 11.5,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 15.0,
+    "yt_proof": 0.0,
+    "format_fit": 2.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Sushi",
+   "countries": [
+    "JAPAN",
+    "CHINA"
+   ],
+   "hook": "The first sushi was fish fermented in rice for months - and people threw the rice away",
+   "twist": "It started as fermented fish in rice along the Mekong, in Southeast Asia",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Sushi",
+      "last30": 51500,
+      "prev30": 46671,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sushi&range=latest-60"
+     },
+     "ja": {
+      "title": "寿司",
+      "last30": 26841,
+      "prev30": 29447,
+      "link": "https://pageviews.wmcloud.org/?project=ja.wikipedia.org&pages=%E5%AF%BF%E5%8F%B8&range=latest-60"
+     },
+     "zh": {
+      "title": "寿司",
+      "last30": 1562,
+      "prev30": 1634,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E5%AF%BF%E5%8F%B8&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 79903,
+    "wiki_growth_vs_prev30": 1.03,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 50.9,
+   "score_parts": {
+    "interest_wiki": 22.8,
+    "interest_reddit": 0.0,
+    "rivalry": 12.4,
+    "twist": 10.0,
+    "rising": 0.7,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Doner kebab",
+   "countries": [
+    "TURKEY",
+    "GERMANY"
+   ],
+   "hook": "The doner sandwich as most of Europe knows it is usually credited to Berlin in the 1970s",
+   "twist": "Turkey's Bursa had vertical-spit Iskender kebab in the 1800s",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Doner_kebab",
+      "last30": 24057,
+      "prev30": 28878,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Doner_kebab&range=latest-60"
+     },
+     "tr": {
+      "title": "Döner",
+      "last30": 1273,
+      "prev30": 1285,
+      "link": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org&pages=D%C3%B6ner&range=latest-60"
+     },
+     "de": {
+      "title": "Döner_Kebab",
+      "last30": 9293,
+      "prev30": 10566,
+      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=D%C3%B6ner_Kebab&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 34623,
+    "wiki_growth_vs_prev30": 0.85,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 50.7,
+   "score_parts": {
+    "interest_wiki": 18.5,
+    "interest_reddit": 0.0,
+    "rivalry": 17.2,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Kimchi",
+   "countries": [
+    "KOREA",
+    "CHINA"
+   ],
+   "hook": "In 2020 Korea and China had a full online fight over kimchi after China's pickled-veg 'pao cai' got an ISO standard",
+   "twist": "Chili peppers only reached Korea in the 1500s, from the Americas, so the first kimchi wasn't even red",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Kimchi",
+      "last30": 26992,
+      "prev30": 30527,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Kimchi&range=latest-60"
+     },
+     "ko": {
+      "title": "김치",
+      "last30": 1821,
+      "prev30": 1574,
+      "link": "https://pageviews.wmcloud.org/?project=ko.wikipedia.org&pages=%EA%B9%80%EC%B9%98&range=latest-60"
+     },
+     "zh": {
+      "title": "韓式泡菜",
+      "last30": 1424,
+      "prev30": 1619,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E9%9F%93%E5%BC%8F%E6%B3%A1%E8%8F%9C&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 30237,
+    "wiki_growth_vs_prev30": 0.9,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 50.1,
+   "score_parts": {
+    "interest_wiki": 17.8,
+    "interest_reddit": 0.0,
+    "rivalry": 17.3,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Haggis",
+   "countries": [
+    "SCOTLAND",
+    "ENGLAND"
+   ],
+   "hook": "One of the earliest known haggis recipes comes from an English cookbook, around 1430",
+   "twist": "Ancient Greeks wrote about stuffed stomach dishes",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Haggis",
+      "last30": 26611,
+      "prev30": 32665,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Haggis&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 26611,
+    "wiki_growth_vs_prev30": 0.81,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 50.0,
+   "score_parts": {
+    "interest_wiki": 17.1,
+    "interest_reddit": 0.0,
+    "rivalry": 17.9,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Potato",
+   "countries": [
+    "PERU",
+    "IRELAND"
+   ],
+   "hook": "Ireland's most famous food comes from Peru, which has thousands of potato varieties",
+   "twist": "Chile's Chiloe island claims potatoes too",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "es": {
+      "title": "Solanum_tuberosum",
+      "last30": 4724,
+      "prev30": 6663,
+      "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Solanum_tuberosum&range=latest-60"
+     },
+     "en": {
+      "title": "Potato",
+      "last30": 50192,
+      "prev30": 50412,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Potato&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 54916,
+    "wiki_growth_vs_prev30": 0.96,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 49.2,
+   "score_parts": {
+    "interest_wiki": 20.9,
+    "interest_reddit": 0.0,
+    "rivalry": 13.3,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Tea",
+   "countries": [
+    "CHINA",
+    "UK"
+   ],
+   "hook": "Britain got so hooked on Chinese tea it sent a botanist to sneak tea plants out of China",
+   "twist": "India's Assam tea plant was growing wild the whole time",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "zh": {
+      "title": "茶",
+      "last30": 2880,
+      "prev30": 3447,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E8%8C%B6&range=latest-60"
+     },
+     "en": {
+      "title": "Tea",
+      "last30": 50188,
+      "prev30": 54205,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tea&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 53068,
+    "wiki_growth_vs_prev30": 0.92,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 48.6,
+   "score_parts": {
+    "interest_wiki": 20.7,
+    "interest_reddit": 0.0,
+    "rivalry": 12.9,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Pho",
+   "countries": [
+    "VIETNAM",
+    "FRANCE"
+   ],
+   "hook": "One theory says the name pho comes from French 'pot-au-feu'",
+   "twist": "Chinese rice noodles are in there too",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Pho",
+      "last30": 30766,
+      "prev30": 29502,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pho&range=latest-60"
+     },
+     "vi": {
+      "title": "Phở",
+      "last30": 2997,
+      "prev30": 2615,
+      "link": "https://pageviews.wmcloud.org/?project=vi.wikipedia.org&pages=Ph%E1%BB%9F&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 33763,
+    "wiki_growth_vs_prev30": 1.05,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 47.6,
+   "score_parts": {
+    "interest_wiki": 18.3,
+    "interest_reddit": 0.0,
+    "rivalry": 13.0,
+    "twist": 10.0,
+    "rising": 1.3,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Pizza",
+   "countries": [
+    "ITALY",
+    "USA"
+   ],
+   "hook": "Order 'peperoni' in Italy and you get bell peppers. Pepperoni is Italian-American",
+   "twist": "Ancient flatbreads with toppings were around long before Naples, and the tomato is from the Americas",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "it": {
+      "title": "Pizza",
+      "last30": 8202,
+      "prev30": 8006,
+      "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Pizza&range=latest-60"
+     },
+     "en": {
+      "title": "Pizza",
+      "last30": 49403,
+      "prev30": 48407,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pizza&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 57605,
+    "wiki_growth_vs_prev30": 1.02,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 47.4,
+   "score_parts": {
+    "interest_wiki": 21.1,
+    "interest_reddit": 0.0,
+    "rivalry": 18.8,
+    "twist": 10.0,
+    "rising": 0.5,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -8.0
+   },
+   "flags": [
+    "close to covered ep 'hawaiian'"
+   ],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Ice cream",
+   "countries": [
+    "ITALY",
+    "CHINA"
+   ],
+   "hook": "The 'Marco Polo brought ice cream from China' story? Historians call it a myth",
+   "twist": "Persia was chilling sweet drinks with snow ages ago",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Ice_cream",
+      "last30": 43006,
+      "prev30": 59027,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ice_cream&range=latest-60"
+     },
+     "it": {
+      "title": "Gelato",
+      "last30": 2208,
+      "prev30": 2085,
+      "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Gelato&range=latest-60"
+     },
+     "zh": {
+      "title": "冰淇淋",
+      "last30": 1416,
+      "prev30": 1346,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E5%86%B0%E6%B7%87%E6%B7%8B&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 46630,
+    "wiki_growth_vs_prev30": 0.75,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 47.3,
+   "score_parts": {
+    "interest_wiki": 20.0,
+    "interest_reddit": 0.0,
+    "rivalry": 12.3,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Schnitzel",
+   "countries": [
+    "AUSTRIA",
+    "ITALY"
+   ],
+   "hook": "The 'Austria stole schnitzel from Milan' story is probably a 19th-century myth",
+   "twist": "Breaded fried meat shows up in Byzantine and Spanish cooking too",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Schnitzel",
+      "last30": 17263,
+      "prev30": 20094,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Schnitzel&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 17263,
+    "wiki_growth_vs_prev30": 0.86,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 47.3,
+   "score_parts": {
+    "interest_wiki": 14.8,
+    "interest_reddit": 0.0,
+    "rivalry": 17.5,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Car",
+   "countries": [
+    "GERMANY",
+    "FRANCE"
+   ],
+   "hook": "Germany says Benz 1886, but a French steam wagon was rolling in 1769",
+   "twist": "A French steam wagon rolled in 1769",
+   "category": "invention",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Car",
+      "last30": 43138,
+      "prev30": 50016,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Car&range=latest-60"
+     },
+     "de": {
+      "title": "Automobil",
+      "last30": 4161,
+      "prev30": 4645,
+      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Automobil&range=latest-60"
+     },
+     "fr": {
+      "title": "Automobile",
+      "last30": 4644,
+      "prev30": 5029,
+      "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Automobile&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 51943,
+    "wiki_growth_vs_prev30": 0.87,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 45.8,
+   "score_parts": {
+    "interest_wiki": 20.6,
+    "interest_reddit": 0.0,
+    "rivalry": 13.2,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 2.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Beer",
+   "countries": [
+    "GERMANY",
+    "BELGIUM"
+   ],
+   "hook": "One of the oldest beer recipes is hidden inside a 3,800-year-old Sumerian hymn to a beer goddess",
+   "twist": "Ancient Mesopotamia (today's Iraq) beat both by thousands of years",
+   "category": "drink",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Beer",
+      "last30": 21309,
+      "prev30": 23186,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Beer&range=latest-60"
+     },
+     "de": {
+      "title": "Bier",
+      "last30": 4740,
+      "prev30": 5463,
+      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Bier&range=latest-60"
+     },
+     "fr": {
+      "title": "Bière",
+      "last30": 2735,
+      "prev30": 3288,
+      "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Bi%C3%A8re&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 28784,
+    "wiki_growth_vs_prev30": 0.9,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 45.4,
+   "score_parts": {
+    "interest_wiki": 17.5,
+    "interest_reddit": 0.0,
+    "rivalry": 12.9,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Jollof rice",
+   "countries": [
+    "NIGERIA",
+    "GHANA"
+   ],
+   "hook": "Nigeria and Ghana fight over jollof, but the name points to Senegal",
+   "twist": "It's named after the Wolof empire, in Senegal",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Jollof_rice",
+      "last30": 12564,
+      "prev30": 15110,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Jollof_rice&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 12564,
+    "wiki_growth_vs_prev30": 0.83,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 45.4,
+   "score_parts": {
+    "interest_wiki": 13.2,
+    "interest_reddit": 0.0,
+    "rivalry": 17.2,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Olympics",
+   "countries": [
+    "GREECE",
+    "FRANCE"
+   ],
+   "hook": "The modern Olympics were restarted by a Frenchman, not a Greek",
+   "twist": "England's Much Wenlock games inspired the reboot",
+   "category": "sport",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Olympic_Games",
+      "last30": 51929,
+      "prev30": 57172,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Olympic_Games&range=latest-60"
+     },
+     "el": {
+      "title": "Ολυμπιακοί_Αγώνες",
+      "last30": 1043,
+      "prev30": 1362,
+      "link": "https://pageviews.wmcloud.org/?project=el.wikipedia.org&pages=%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CE%BF%CE%AF_%CE%91%CE%B3%CF%8E%CE%BD%CE%B5%CF%82&range=latest-60"
+     },
+     "fr": {
+      "title": "Jeux_olympiques",
+      "last30": 7476,
+      "prev30": 9318,
+      "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Jeux_olympiques&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 60448,
+    "wiki_growth_vs_prev30": 0.89,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 45.4,
+   "score_parts": {
+    "interest_wiki": 21.4,
+    "interest_reddit": 0.0,
+    "rivalry": 12.0,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 2.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Yogurt",
+   "countries": [
+    "TURKEY",
+    "BULGARIA"
+   ],
+   "hook": "The bacteria in yogurt is literally named after Bulgaria - Lactobacillus bulgaricus",
+   "twist": "Central Asian nomads were fermenting milk long before either",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Yogurt",
+      "last30": 16516,
+      "prev30": 21012,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Yogurt&range=latest-60"
+     },
+     "tr": {
+      "title": "Yoğurt",
+      "last30": 904,
+      "prev30": 1057,
+      "link": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org&pages=Yo%C4%9Furt&range=latest-60"
+     },
+     "bg": {
+      "title": "Йогурт",
+      "last30": 121,
+      "prev30": 135,
+      "link": "https://pageviews.wmcloud.org/?project=bg.wikipedia.org&pages=%D0%99%D0%BE%D0%B3%D1%83%D1%80%D1%82&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 17541,
+    "wiki_growth_vs_prev30": 0.79,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 45.1,
+   "score_parts": {
+    "interest_wiki": 14.9,
+    "interest_reddit": 0.0,
+    "rivalry": 15.2,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Wine",
+   "countries": [
+    "FRANCE",
+    "ITALY"
+   ],
+   "hook": "France and Italy fight over wine but Georgia has 8,000-year-old wine jars",
+   "twist": "Georgia has wine jars around 8,000 years old",
+   "category": "drink",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Wine",
+      "last30": 19757,
+      "prev30": 19297,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Wine&range=latest-60"
+     },
+     "fr": {
+      "title": "Vin",
+      "last30": 1980,
+      "prev30": 2240,
+      "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Vin&range=latest-60"
+     },
+     "it": {
+      "title": "Vino",
+      "last30": 1461,
+      "prev30": 1612,
+      "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Vino&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 23198,
+    "wiki_growth_vs_prev30": 1.0,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 43.8,
+   "score_parts": {
+    "interest_wiki": 16.4,
+    "interest_reddit": 0.0,
+    "rivalry": 12.3,
+    "twist": 10.0,
+    "rising": 0.1,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  }
+ ],
+ "format_outliers": [
+  {
+   "channel": "Canvas CountryBalls",
+   "title": "Countries Past vs Then #countryballs #history #usa #brazil #germany",
+   "views": 94515,
+   "channel_median": 5561,
+   "ratio": 17.0,
+   "published": "2026-09-29",
+   "link": "https://www.youtube.com/shorts/1IgUdSEqNHo"
+  },
+  {
+   "channel": "Canvas CountryBalls",
+   "title": "History of Antarctica 🇦🇶 #countryballs #history  #antarctica  #usa",
+   "views": 77663,
+   "channel_median": 5561,
+   "ratio": 13.97,
+   "published": "2026-11-28",
+   "link": "https://www.youtube.com/shorts/VvCbHuY4NKM"
+  },
+  {
+   "channel": "MrSpherical",
+   "title": "British Empire Collapse SPEEDRUN",
+   "views": 4091448,
+   "channel_median": 374742,
+   "ratio": 10.92,
+   "published": "2026-12-06",
+   "link": "https://www.youtube.com/shorts/hmyIxvcA-aY"
+  },
+  {
+   "channel": "MrSpherical",
+   "title": "World War 1 Begins",
+   "views": 2908933,
+   "channel_median": 374742,
+   "ratio": 7.76,
+   "published": "2026-11-14",
+   "link": "https://www.youtube.com/shorts/W6jmvfBNAjY"
+  },
+  {
+   "channel": "MrSpherical",
+   "title": "Everyone Invades Poland SPEEDRUN",
+   "views": 2892089,
+   "channel_median": 374742,
+   "ratio": 7.72,
+   "published": "2026-12-13",
+   "link": "https://www.youtube.com/shorts/5nY4hChqWzM"
+  },
+  {
+   "channel": "History Hit",
+   "title": "WW2 Expert Answers Nazi Questions",
+   "views": 591550,
+   "channel_median": 149262,
+   "ratio": 3.96,
+   "published": "2026-11-23",
+   "link": "https://www.youtube.com/watch?v=C7dSEWgdMTw"
+  },
+  {
+   "channel": "History Hit",
+   "title": "Historian Guided Tour of the Houses of Parliament",
+   "views": 522710,
+   "channel_median": 149262,
+   "ratio": 3.5,
+   "published": "2026-11-02",
+   "link": "https://www.youtube.com/watch?v=hqi7T1DKXlA"
+  },
+  {
+   "channel": "History Hit",
+   "title": "Bismarck: Secret Files Reveal What The Allies Discovered",
+   "views": 492382,
+   "channel_median": 149262,
+   "ratio": 3.3,
+   "published": "2026-11-10",
+   "link": "https://www.youtube.com/watch?v=bRt2GN1nn_8"
+  },
+  {
+   "channel": "Tasting History",
+   "title": "Salt Pork - The Ration of Soldiers, Sailors, & Pioneers",
+   "views": 2389283,
+   "channel_median": 762262,
+   "ratio": 3.13,
+   "published": "2026-12-08",
+   "link": "https://www.youtube.com/watch?v=AgKn_LrZ2Yc"
+  }
+ ],
+ "new_leads_from_reddit": [],
+ "excluded": [
+  {
+   "topic": "Christmas tree",
+   "why": "already covered in eps/"
+  },
+  {
+   "topic": "Santa Claus",
+   "why": "already covered in eps/"
+  },
+  {
+   "topic": "Baklava",
+   "why": "flashpoint pair"
+  },
+  {
+   "topic": "Borscht",
+   "why": "flashpoint pair"
+  }
+ ]
+}
