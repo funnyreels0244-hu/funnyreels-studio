@@ -1,100 +1,8 @@
-+ curl -LsSf https://astral.sh/uv/install.sh
-+ sh
 downloading uv 0.14.0 x86_64-unknown-linux-gnu
 installing to /home/runner/.local/bin
   uv
   uvx
 everything's installed!
-+ export PATH=/home/runner/.local/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
-+ PATH=/home/runner/.local/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
-+ git clone -q --depth 1 --recurse-submodules --shallow-submodules https://github.com/Zyphra/ZONOS3-Mini.git /tmp/z3
-+ cd /tmp/z3
-+ ls
-LICENSE
-NOTICE
-README.md
-assets
-constraints.txt
-docs
-model
-package.json
-pnpm-lock.yaml
-pnpm-workspace.yaml
-pyproject.toml
-servers
-studio
-third_party
-tools
-uv.lock
-+ head -80 pyproject.toml
-# Virtual uv workspace: the model package (zonos3), the mini-SGL server (zonos3-sgl), the MLX server (zonos3-mlx), the
-# GGUF tools and the API conformance suite. The ggml server (servers/ggml) and the studio (studio/) build outside uv.
-
-[tool.uv.workspace]
-members = ["model", "servers/sgl", "servers/mlx", "tools", "servers/api"]
-
-[tool.uv]
-# tilelang 0.1.14 declares apache-tvm-ffi>=0.1.11,<0.1.13; the qualified runtime runs it against 0.1.8.post2.
-override-dependencies = ["apache-tvm-ffi==0.1.8.post2"]
-
-[tool.uv.sources]
-flashinfer-jit-cache = { url = "https://github.com/flashinfer-ai/flashinfer/releases/download/v0.5.3/flashinfer_jit_cache-0.5.3+cu128-cp39-abi3-manylinux_2_28_x86_64.whl" }
-zonos3 = { workspace = true }
-zonos3-sgl = { workspace = true }
-zonos3-mlx = { workspace = true }
-fusealign-hub = { path = "third_party/fusealign-multilingual", editable = true }
-
-[dependency-groups]
-dev = [
-    "pytest>=6.0",
-    "pytest-cov>=2.0",
-    "pre-commit>=3.0.0",
-    "ruff>=0.11.0",
-    "matplotlib>=3.10.5",
-]
-# Opt-in: espeak-ng guesses pronunciations the gold lexicon lacks (/v2/phonemize).
-# espeak-ng is GPL-3.0, so it stays out of the default install.
-phonemize = [
-    "espeakng-loader>=0.2.4",
-]
-
-[tool.pytest.ini_options]
-testpaths = ["model/tests", "servers/sgl/tests", "servers/mlx/tests", "tools/tests", "servers/api/tests/test_spec.py"]
-pythonpath = ["tools"]
-python_files = ["test_*.py", "*_test.py"]
-python_classes = ["Test*"]
-python_functions = ["test_*"]
-addopts = [
-    "--strict-markers",
-    "--strict-config",
-    "--cov=zonos3",
-    "--cov=zonos3_sgl",
-    "--cov=zonos3_mlx",
-    "--cov-report=term-missing",
-    "--cov-report=html",
-]
-markers = [
-    "gpu: test loads model weights and requires a GPU (set ZONOS3_TEST_MODEL to run)",
-]
-
-[tool.ruff]
-target-version = "py312"
-line-length = 120
-extend-exclude = [
-    "model/src/zonos3/models/third_party",
-    "third_party",
-    "servers/ggml/ggml",
-    "servers/ggml/vendor",
-    ".avsync",
-]
-lint.select = [
-    "W",  # pycodestyle warnings
-    "F",  # pyflakes
-    "I",  # isort
-    "C4", # flake8-comprehensions
-]
-+ head -60
-+ ls packages servers assets/default_voices
 assets/default_voices:
 AmericanFemale.codes.npy
 AmericanFemale.embedding.npy
@@ -117,452 +25,224 @@ README.md
 Spanish
 Telugu
 
-servers:
-api
-ggml
-mlx
-serve-common.sh
-sgl
-space
-web
-+ cat LICENSE
-+ head -5
-MIT License
+assets/default_voices/English:
+Cillian_en-Irish_M_1.codes.npy
+Cillian_en-Irish_M_1.embedding.npy
+Cillian_en-Irish_M_1.wav
+Imogen_en-British_F_1.codes.npy
+Imogen_en-British_F_1.embedding.npy
+Imogen_en-British_F_1.wav
+Jett_en-energetic_M_1.codes.npy
+Jett_en-energetic_M_1.embedding.npy
+Jett_en-energetic_M_1.wav
+Morgana_en-witch_F_1.codes.npy
+Morgana_en-witch_F_1.embedding.npy
+Morgana_en-witch_F_1.mp3
+Rupert_en-British_M_1.codes.npy
+Rupert_en-British_M_1.embedding.npy
+Rupert_en-British_M_1.wav
+Sakura_en-anime_F_1.codes.npy
+Sakura_en-anime_F_1.embedding.npy
+accent_directions_mect60k
+channel_mect60k_x10
+disfluency_mect60k_x10
+ears_emotions_mect60k
+ears_moods_mect60k_x10
+ears_styles_mect60k_x10
+emotion_directions_mect60k_axes_x10
+emphasis_nv45_nodur
+english_accents_mect60k_x10
+expressive_mect60k_x10
+hidden_attributes_mect60k
+mandarin_hidden_mect60k_x10
+mandarin_mect60k_x10
+pitch_mect60k_x10
+speaker_accents_mect60k_x10
+speaker_attributes_mect60k_x10
+speaker_emotions_mect60k
+speaker_traits_mect60k
+studio_bundle_mect60k_x10.json
+voice_quality_mect60k_x10
+install_s=40
+BUNDLE: {"name": "studio_mect60k_x10", "sets": {"identity": "speaker_attributes_mect60k_x10", "pitch": "pitch_mect60k_x10", "accents_en": "english_accents_mect60k_x10", "accents_l1": "speaker_accents_mect60k_x10", "mandarin": "mandarin_mect60k_x10", "mandarin_hidden": "mandarin_hidden_mect60k_x10", "texture": "voice_quality_mect60k_x10", "room": "channel_mect60k_x10", "delivery": "ears_styles_mect60k_x10", "expressive": "expressive_mect60k_x10", "disfluency": "disfluency_mect60k_x10", "mood": "emotion_directions_mect60k_axes_x10", "emotions": "ears_moods_mect60k_x10", "emphasis_nv_nodur": "emphasis_nv45_nodur"}, "timing": {"delivery.tempo": "list[7]", "delivery.conversational": "list[7]", "delivery.whisper": "list[4]", "delivery.loud": "list[4]", "disfluency.disfluent": "list[7]", "expressive.expressive": "list[7]"}, "rate_extension": {"direction": "delivery.tempo", "row_edges": "list[9]", "below": "list[8]", "above": "list[4]", "languages": {"en_us": "dict", "fr_fr": "dict", "de": "dict", "es": "dict", "it": "dict", "pt_br": "dict", "ja": "dict", "cmn": "dict", "ko": "dict"}, "reference_sides": "list[1]"}, "steer_release": {"onset_seconds": 4.0, "ramp_seconds": 1.0, "hold": 0.35, "exempt": "list[2]"}, "ui": {"groups": "list[6]", "controls": "list[25]", "accents": "list[15]", "presets": {"BBC newsreader": "dict", "Elderly Scottish narrator": "dict", "Young Australian": "dict", "Gravelly old man": "dict", "Soft-spoken Irish woman": "dict", "Indian English caller": "dict", "Chatty podcaster": "dict", "Late-night radio": "dict"}, "who": {"gender": "dict", "age": "dict", "landmarks": "dict", "note": "str"}, "moods": "list[6]", "preview_text": "str", "request_defaults": {"speaker_mode": "str", "stream_decode": "str"}, "identity_threshold": 0.8}}
+voices: ['AmericanFemale', 'AmericanMale', 'BritishFemale', 'Gaspard_fr_M_1', 'Ginevra_it_F_1', 'Haoran_zh-energetic_M_1', 'Liesel_de_F_1', 'Lorenzo_it_M_1', 'Morgana_en-witch_F_1', 'Savannah_en-American_F_1', 'Thaddeus_en-announcervoice_M_1', 'Wolfgang_de_M_1']
+ct00 attempt 0 rc 1 9.5s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
 
-Copyright (c) 2026 Zyphra, Inc.
+ct00 attempt 1 rc 1 2.9s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-++ date +%s
-+ T0=1797716144
-+ timeout 1500 uv sync --locked --package zonos3
-Downloading cpython-3.12.16-linux-x86_64-gnu (download) (29.6MiB)
- Downloaded cpython-3.12.16-linux-x86_64-gnu (download)
-Using CPython 3.12.16
-Creating virtual environment at: .venv
-Resolved 192 packages in 9.77s
-   Building zonos3 @ file:///tmp/z3/model
-   Building fusealign-hub @ file:///tmp/z3/third_party/fusealign-multilingual
-Downloading grpcio (6.5MiB)
-Downloading sympy (6.0MiB)
-Downloading jedi (4.7MiB)
-Downloading tokenizers (3.1MiB)
-Downloading pydantic-core (2.0MiB)
-Downloading networkx (2.0MiB)
-Downloading kiwisolver (1.4MiB)
-Downloading soundfile (1.3MiB)
-Downloading nvidia-cusolver-cu12 (255.1MiB)
-Downloading tensorboard-data-server (6.3MiB)
-Downloading hf-xet (3.2MiB)
-Downloading nvidia-cufile-cu12 (1.1MiB)
-Downloading numba (3.6MiB)
-Downloading scikit-learn (8.5MiB)
-Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
-Downloading pygments (1.2MiB)
-Downloading scipy (33.6MiB)
-Downloading matplotlib (8.3MiB)
-Downloading fonttools (4.7MiB)
-Downloading triton (162.6MiB)
-Downloading llvmlite (53.7MiB)
-Downloading setuptools (1.1MiB)
-Downloading nvidia-cufft-cu12 (184.2MiB)
-Downloading nvidia-cudnn-cu12 (674.0MiB)
-Downloading nvidia-cusparse-cu12 (274.9MiB)
-Downloading nvidia-curand-cu12 (60.7MiB)
-Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
-Downloading nvidia-cublas-cu12 (566.8MiB)
-Downloading nvidia-cusparselt-cu12 (273.9MiB)
-Downloading torch (858.1MiB)
-Downloading pyicu-wheels (16.4MiB)
-Downloading silero-vad (10.8MiB)
-Downloading transformers (11.4MiB)
-Downloading torchaudio (2.0MiB)
-Downloading nvidia-nvjitlink-cu12 (37.4MiB)
-Downloading nvidia-nccl-cu12 (307.4MiB)
-Downloading tensorboard (5.3MiB)
-Downloading zyphra-textnorm (10.3MiB)
-Downloading nvidia-nvshmem-cu12 (118.9MiB)
-Downloading numpy (15.6MiB)
-Downloading pillow (6.7MiB)
- Downloaded pygments
- Downloaded setuptools
- Downloaded nvidia-cufile-cu12
- Downloaded soundfile
- Downloaded kiwisolver
- Downloaded networkx
- Downloaded pydantic-core
- Downloaded torchaudio
-   Building argbind==0.3.9
-   Building julius==0.2.7
- Downloaded tokenizers
- Downloaded hf-xet
-   Building randomname==0.2.1
- Downloaded numba
- Downloaded fonttools
- Downloaded jedi
- Downloaded tensorboard
- Downloaded sympy
- Downloaded tensorboard-data-server
- Downloaded grpcio
- Downloaded pillow
- Downloaded matplotlib
- Downloaded scikit-learn
- Downloaded zyphra-textnorm
- Downloaded nvidia-cuda-cupti-cu12
- Downloaded silero-vad
- Downloaded transformers
- Downloaded numpy
- Downloaded pyicu-wheels
-      Built julius==0.2.7
-      Built argbind==0.3.9
-      Built fusealign-hub @ file:///tmp/z3/third_party/fusealign-multilingual
- Downloaded scipy
- Downloaded nvidia-nvjitlink-cu12
-      Built zonos3 @ file:///tmp/z3/model
-      Built randomname==0.2.1
- Downloaded llvmlite
- Downloaded nvidia-curand-cu12
- Downloaded nvidia-cuda-nvrtc-cu12
- Downloaded nvidia-nvshmem-cu12
- Downloaded triton
- Downloaded nvidia-cufft-cu12
- Downloaded nvidia-cusolver-cu12
- Downloaded nvidia-cusparselt-cu12
- Downloaded nvidia-cusparse-cu12
- Downloaded nvidia-nccl-cu12
- Downloaded nvidia-cublas-cu12
- Downloaded nvidia-cudnn-cu12
- Downloaded torch
-Prepared 126 packages in 17.59s
-Installed 126 packages in 2.81s
- + absl-py==2.4.0
- + annotated-doc==0.0.4
- + annotated-types==0.7.0
- + anyio==4.12.1
- + argbind==0.3.9
- + asttokens==3.0.1
- + audioread==3.1.0
- + certifi==2026.1.4
- + cffi==2.0.0
- + charset-normalizer==3.4.4
- + contourpy==1.3.3
- + cycler==0.12.1
- + decorator==5.3.1
- + descript-audio-codec==1.0.0
- + descript-audiotools==0.7.2
- + docstring-parser==0.18.0
- + einops==0.8.2
- + executing==2.2.1
- + fastapi==0.128.0
- + ffmpy==1.0.0
- + filelock==3.20.3
- + fire==0.7.1
- + flatten-dict==0.5.0
- + fonttools==4.61.1
- + fsspec==2026.1.0
- + fusealign-hub==0.1.0 (from file:///tmp/z3/third_party/fusealign-multilingual)
- + grpcio==1.80.0
- + hf-xet==1.2.0
- + huggingface-hub==0.36.0
- + idna==3.11
- + importlib-resources==7.1.0
- + ipython==9.13.0
- + ipython-pygments-lexers==1.1.1
- + jedi==0.20.0
- + jinja2==3.1.6
- + joblib==1.5.3
- + julius==0.2.7
- + kernels==0.12.1
- + kiwisolver==1.4.9
- + lazy-loader==0.5
- + librosa==0.11.0
- + llvmlite==0.47.0
- + lmdb==3.0.0
- + markdown==3.10.2
- + markdown-it-py==4.2.0
- + markdown2==2.5.5
- + markupsafe==3.0.3
- + matplotlib==3.10.8
- + matplotlib-inline==0.2.2
- + mdurl==0.1.2
- + mpmath==1.3.0
- + msgpack==1.1.2
- + networkx==3.6.1
- + numba==0.65.1
- + numpy==2.4.1
- + nvidia-cublas-cu12==12.8.4.1
- + nvidia-cuda-cupti-cu12==12.8.90
- + nvidia-cuda-nvrtc-cu12==12.8.93
- + nvidia-cuda-runtime-cu12==12.8.90
- + nvidia-cudnn-cu12==9.10.2.21
- + nvidia-cufft-cu12==11.3.3.83
- + nvidia-cufile-cu12==1.13.1.3
- + nvidia-curand-cu12==10.3.9.90
- + nvidia-cusolver-cu12==11.7.3.90
- + nvidia-cusparse-cu12==12.5.8.93
- + nvidia-cusparselt-cu12==0.7.1
- + nvidia-nccl-cu12==2.27.5
- + nvidia-nvjitlink-cu12==12.8.93
- + nvidia-nvshmem-cu12==3.3.20
- + nvidia-nvtx-cu12==12.8.90
- + omegaconf==2.4.0
- + packaging==25.0
- + parso==0.8.7
- + pexpect==4.9.0
- + pillow==12.1.0
- + platformdirs==4.5.1
- + pooch==1.9.0
- + prompt-toolkit==3.0.52
- + protobuf==3.19.6
- + psutil==7.2.1
- + ptyprocess==0.7.0
- + pure-eval==0.2.3
- + pycparser==2.23
- + pydantic==2.12.5
- + pydantic-core==2.41.5
- + pygments==2.19.2
- + pyicu-wheels==2.14
- + pyloudnorm==0.2.0
- + pyparsing==3.3.1
- + pystoi==0.4.1
- + python-dateutil==2.9.0.post0
- + pyyaml==6.0.3
- + randomname==0.2.1
- + regex==2025.11.3
- + requests==2.32.5
- + rich==15.0.0
- + safetensors==0.7.0
- + scikit-learn==1.8.0
- + scipy==1.17.1
- + setuptools==80.9.0
- + silero-vad==6.2.3
- + six==1.17.0
- + soundfile==0.13.1
- + soxr==1.1.0
- + stack-data==0.6.3
- + starlette==0.50.0
- + sympy==1.14.0
- + tensorboard==2.20.0
- + tensorboard-data-server==0.7.2
- + termcolor==3.3.0
- + threadpoolctl==3.6.0
- + tokenizers==0.22.2
- + torch==2.9.1
- + torch-stoi==0.2.3
- + torchaudio==2.9.1
- + tqdm==4.67.1
- + traitlets==5.15.0
- + transformers==4.57.3
- + triton==3.5.1
- + typing-extensions==4.15.0
- + typing-inspection==0.4.2
- + urllib3==2.6.3
- + wcwidth==0.7.0
- + werkzeug==3.1.8
- + zonos3==0.1.0 (from file:///tmp/z3/model)
- + zyphra-textnorm==0.3.2
-++ date +%s
-+ echo install_s=31
-install_s=31
-+ uv run --package zonos3 python -m zonos3.reference --help
-usage: python -m zonos3.reference [-h] --model MODEL
-                                  (--text TEXT | --request REQUEST) [-o OUT]
-                                  [--device DEVICE] [--dtype {f32,bf16}]
-                                  [--steer-bundle STEER_BUNDLE]
-                                  [--accent-adapters ACCENT_ADAPTERS]
-                                  [--phoneme-rows PHONEME_ROWS]
-                                  [--laci-heads LANG=PATH]
-                                  [--dump-prompt IDS_NPY]
+ct00 attempt 2 rc 0 57.5s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
 
-python -m zonos3.reference --model <dir|hf://...> (--text T | --request req.json) -o out.wav [options]
+ct01 attempt 0 rc 1 4.5s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
 
-Synthesizes one v2 GenerateRequest with the plain-PyTorch reference and writes 16-bit mono 44.1 kHz WAV.
-``--dump-prompt ids.npy`` writes the prompt rows (float32 [rows, n_codebooks + 1]) and the ``ids.cond.json`` sidecar of
-``zonos3-cli --build-prompt``; a CFG twin's rows go to ``ids.twin.npy`` / ``ids.twin.cond.json``. With
-``--dump-prompt`` alone nothing is generated.
+ct01 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
 
-options:
-  -h, --help            show this help message and exit
-  --model MODEL         LM checkpoint directory or hf:// folder
-  --text TEXT
-  --request REQUEST     v2 GenerateRequest JSON file
-  -o OUT, --out OUT     output WAV
-  --device DEVICE
-  --dtype {f32,bf16}
-  --steer-bundle STEER_BUNDLE
-  --accent-adapters ACCENT_ADAPTERS
-  --phoneme-rows PHONEME_ROWS
-                        zonos-text-extra/1 rows (phoneme / start / pause
-                        tokens; a path or hf://) appended at load, after the
-                        vocabulary a speech-edit adapter grows (default: the
-                        release text rows with the release LM; '' loads none)
-  --laci-heads LANG=PATH
-  --dump-prompt IDS_NPY
-++ uv run --package zonos3 python -m zonos3.reference --help
-+ HELP=$'usage: python -m zonos3.reference [-h] --model MODEL\n                                  (--text TEXT | --request REQUEST) [-o OUT]\n                                  [--device DEVICE] [--dtype {f32,bf16}]\n                                  [--steer-bundle STEER_BUNDLE]\n                                  [--accent-adapters ACCENT_ADAPTERS]\n                                  [--phoneme-rows PHONEME_ROWS]\n                                  [--laci-heads LANG=PATH]\n                                  [--dump-prompt IDS_NPY]\n\npython -m zonos3.reference --model <dir|hf://...> (--text T | --request req.json) -o out.wav [options]\n\nSynthesizes one v2 GenerateRequest with the plain-PyTorch reference and writes 16-bit mono 44.1 kHz WAV.\n``--dump-prompt ids.npy`` writes the prompt rows (float32 [rows, n_codebooks + 1]) and the ``ids.cond.json`` sidecar of\n``zonos3-cli --build-prompt``; a CFG twin\'s rows go to ``ids.twin.npy`` / ``ids.twin.cond.json``. With\n``--dump-prompt`` alone nothing is generated.\n\noptions:\n  -h, --help            show this help message and exit\n  --model MODEL         LM checkpoint directory or hf:// folder\n  --text TEXT\n  --request REQUEST     v2 GenerateRequest JSON file\n  -o OUT, --out OUT     output WAV\n  --device DEVICE\n  --dtype {f32,bf16}\n  --steer-bundle STEER_BUNDLE\n  --accent-adapters ACCENT_ADAPTERS\n  --phoneme-rows PHONEME_ROWS\n                        zonos-text-extra/1 rows (phoneme / start / pause\n                        tokens; a path or hf://) appended at load, after the\n                        vocabulary a speech-edit adapter grows (default: the\n                        release text rows with the release LM; \'\' loads none)\n  --laci-heads LANG=PATH\n  --dump-prompt IDS_NPY'
-++ echo $'usage: python -m zonos3.reference [-h] --model MODEL\n                                  (--text TEXT | --request REQUEST) [-o OUT]\n                                  [--device DEVICE] [--dtype {f32,bf16}]\n                                  [--steer-bundle STEER_BUNDLE]\n                                  [--accent-adapters ACCENT_ADAPTERS]\n                                  [--phoneme-rows PHONEME_ROWS]\n                                  [--laci-heads LANG=PATH]\n                                  [--dump-prompt IDS_NPY]\n\npython -m zonos3.reference --model <dir|hf://...> (--text T | --request req.json) -o out.wav [options]\n\nSynthesizes one v2 GenerateRequest with the plain-PyTorch reference and writes 16-bit mono 44.1 kHz WAV.\n``--dump-prompt ids.npy`` writes the prompt rows (float32 [rows, n_codebooks + 1]) and the ``ids.cond.json`` sidecar of\n``zonos3-cli --build-prompt``; a CFG twin\'s rows go to ``ids.twin.npy`` / ``ids.twin.cond.json``. With\n``--dump-prompt`` alone nothing is generated.\n\noptions:\n  -h, --help            show this help message and exit\n  --model MODEL         LM checkpoint directory or hf:// folder\n  --text TEXT\n  --request REQUEST     v2 GenerateRequest JSON file\n  -o OUT, --out OUT     output WAV\n  --device DEVICE\n  --dtype {f32,bf16}\n  --steer-bundle STEER_BUNDLE\n  --accent-adapters ACCENT_ADAPTERS\n  --phoneme-rows PHONEME_ROWS\n                        zonos-text-extra/1 rows (phoneme / start / pause\n                        tokens; a path or hf://) appended at load, after the\n                        vocabulary a speech-edit adapter grows (default: the\n                        release text rows with the release LM; \'\' loads none)\n  --laci-heads LANG=PATH\n  --dump-prompt IDS_NPY'
-++ grep -oE -- '--(speaker[-_a-z]*|voice[-_a-z]*|reference[-_a-z]*)'
-++ head -1
-+ VFLAG=
-+ echo 'voice flag: '
-voice flag: 
-+ python3 -
-+ cat /tmp/zjobs.txt
-ct00	/tmp/z3/assets/default_voices/AmericanMale.codes.npy	First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.
-ct01	/tmp/z3/assets/default_voices/AmericanFemale.codes.npy	Nah nah nah. That's straight CAP. Riga, fifteen ten. We got a plaque, bro!
-ct06	/tmp/z3/assets/default_voices/AmericanMale.embedding.npy	Two guilds. Same name. Same idea. Both trees? Burned. It's giving arson.
-ct11	/tmp/z3/assets/default_voices/AmericanMale.embedding.npy	Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts.
-bc00	/tmp/z3/assets/default_voices/AmericanMale.codes.npy	Best cars? Bro, we INVENTED the car. Karl Benz, eighteen eighty six. Sit down.
-bc03	/tmp/z3/assets/default_voices/AmericanFemale.codes.npy	Your car's in the shop again. Mine started this morning.
-bc07	/tmp/z3/assets/default_voices/AmericanMale.embedding.npy	...two thousand eight.
-bc09	/tmp/z3/assets/default_voices/AmericanMale.embedding.npy	Ruling: Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716180.654393403
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'First Christmas tree EVER? Tallinn, fourteen forty one. Then we lit it on fire. No cap.' -o /tmp/vb/bake_zonos/ct00.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:02<00:12,  2.49s/it]Fetching 6 files:  33%|███▎      | 2/6 [00:03<00:05,  1.44s/it]Fetching 6 files: 100%|██████████| 6/6 [00:03<00:00,  1.88it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-/tmp/z3/.venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:44: SyntaxWarning: invalid escape sequence '\_'
-  Type of window to use, by default ``sqrt\_hann``.
-/tmp/z3/.venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1014: SyntaxWarning: invalid escape sequence '\_'
-  using functools.lru\_cache.
-/tmp/z3/.venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1092: SyntaxWarning: invalid escape sequence '\_'
-  """Compute how the STFT should be padded, based on match\_stride.
-/tmp/z3/.venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1141: SyntaxWarning: invalid escape sequence '\_'
-  Type of window to use, by default ``sqrt\_hann``.
-/tmp/z3/.venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1222: SyntaxWarning: invalid escape sequence '\_'
-  """Computes inverse STFT and sets it to audio\_data.
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+ct01 attempt 2 rc 0 31.3s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-8.07 s, seed 857466865, 129 rows, eos frame 118 -> /tmp/vb/bake_zonos/ct00.wav
-++ python3 -c 'import time;print(round(time.time()-1797716180.654393403,1))'
-+ echo '{"bake_zonos/ct00": 59.6}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716240.288999470
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'Nah nah nah. That'\''s straight CAP. Riga, fifteen ten. We got a plaque, bro!' -o /tmp/vb/bake_zonos/ct01.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 80919.05it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+
+ct06 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+ct06 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+ct06 attempt 2 rc 0 29.3s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-8.13 s, seed 2134822198, 130 rows, eos frame 119 -> /tmp/vb/bake_zonos/ct01.wav
-++ python3 -c 'import time;print(round(time.time()-1797716240.288999470,1))'
-+ echo '{"bake_zonos/ct01": 46.3}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716286.547340361
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'Two guilds. Same name. Same idea. Both trees? Burned. It'\''s giving arson.' -o /tmp/vb/bake_zonos/ct06.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 84166.64it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+
+ct11 attempt 0 rc 1 3.1s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+ct11 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+ct11 attempt 2 rc 0 29.9s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-8.73 s, seed 1556020274, 139 rows, eos frame 128 -> /tmp/vb/bake_zonos/ct06.wav
-++ python3 -c 'import time;print(round(time.time()-1797716286.547340361,1))'
-+ echo '{"bake_zonos/ct06": 43.2}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716329.755328948
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'Alsace. Fifteen twenty one. They paid a guard to watch the trees. Receipts.' -o /tmp/vb/bake_zonos/ct11.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 45262.27it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+
+bc00 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc00 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc00 attempt 2 rc 0 35.6s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-8.40 s, seed 1638832712, 134 rows, eos frame 123 -> /tmp/vb/bake_zonos/ct11.wav
-++ python3 -c 'import time;print(round(time.time()-1797716329.755328948,1))'
-+ echo '{"bake_zonos/ct11": 42.7}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716372.425289455
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'Best cars? Bro, we INVENTED the car. Karl Benz, eighteen eighty six. Sit down.' -o /tmp/vb/bake_zonos/bc00.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 98304.00it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+
+bc03 attempt 0 rc 1 4.6s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc03 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc03 attempt 2 rc 0 24.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-7.20 s, seed 453914074, 116 rows, eos frame 105 -> /tmp/vb/bake_zonos/bc00.wav
-++ python3 -c 'import time;print(round(time.time()-1797716372.425289455,1))'
-+ echo '{"bake_zonos/bc00": 41.9}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716414.378643039
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'Your car'\''s in the shop again. Mine started this morning.' -o /tmp/vb/bake_zonos/bc03.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 82510.90it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+
+bc07 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc07 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc07 attempt 2 rc 0 26.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-8.13 s, seed 5813447, 130 rows, eos frame 119 -> /tmp/vb/bake_zonos/bc03.wav
-++ python3 -c 'import time;print(round(time.time()-1797716414.378643039,1))'
-+ echo '{"bake_zonos/bc03": 41.5}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716455.854250998
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text '...two thousand eight.' -o /tmp/vb/bake_zonos/bc07.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 83607.39it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+
+bc09 attempt 0 rc 1 3.0s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc09 attempt 1 rc 1 2.8s                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/z3/model/src/zonos3/reference/synth.py", line 311, in _reference_codes
+    raise ValueError("encoding reference audio with the dual codec needs a CUDA device")
+ValueError: encoding reference audio with the dual codec needs a CUDA device
+
+bc09 attempt 2 rc 0 29.8s on3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 [release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-1.40 s, seed 1661835324, 29 rows, eos frame 18 -> /tmp/vb/bake_zonos/bc07.wav
-++ python3 -c 'import time;print(round(time.time()-1797716455.854250998,1))'
-+ echo '{"bake_zonos/bc07": 37.2}'
-+ IFS=$'\t'
-+ read -r key voice text
-++ date +%s.%N
-+ t=1797716493.026218188
-+ '[' -n '' ']'
-+ timeout 600 uv run --package zonos3 python -m zonos3.reference --model hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini --text 'Ruling: Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.' -o /tmp/vb/bake_zonos/bc09.wav --device cpu
-[release] fetching folder hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 90524.55it/s]
-[release] fetching hf://Zyphra/ZONOS3-Mini/lm/zonos3_mini/text_rows/pause_tokens_s5000.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/generator.pt
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/config_full_unfreezeall_mr_drop30_4x10.json
-/tmp/z3/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-[release] fetching hf://Zyphra/ZONOS3-Mini/autoencoder/heads/keep2_plain/step_0050000.pt
-7.93 s, seed 2134197600, 127 rows, eos frame 116 -> /tmp/vb/bake_zonos/bc09.wav
-++ python3 -c 'import time;print(round(time.time()-1797716493.026218188,1))'
-+ echo '{"bake_zonos/bc09": 41.8}'
-+ IFS=$'\t'
-+ read -r key voice text
-+ python3 -c $'\nimport json;d={}\nfor l in open(\'/tmp/vb/zonos_times.jsonl\'): d.update(json.loads(l))\njson.dump(d,open(\'/tmp/vb/times_zonos.json\',\'w\'));print(d)'
-{'bake_zonos/ct00': 59.6, 'bake_zonos/ct01': 46.3, 'bake_zonos/ct06': 43.2, 'bake_zonos/ct11': 42.7, 'bake_zonos/bc00': 41.9, 'bake_zonos/bc03': 41.5, 'bake_zonos/bc07': 37.2, 'bake_zonos/bc09': 41.8}
-+ exit 0
+
+{
+ "lines": [
+  {
+   "key": "ct00",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 57.5,
+   "gen": null
+  },
+  {
+   "key": "ct01",
+   "voice": "AmericanFemale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 31.3,
+   "gen": null
+  },
+  {
+   "key": "ct06",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 29.3,
+   "gen": null
+  },
+  {
+   "key": "ct11",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 29.9,
+   "gen": null
+  },
+  {
+   "key": "bc00",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 35.6,
+   "gen": null
+  },
+  {
+   "key": "bc03",
+   "voice": "AmericanFemale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 24.8,
+   "gen": null
+  },
+  {
+   "key": "bc07",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 26.8,
+   "gen": null
+  },
+  {
+   "key": "bc09",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 29.8,
+   "gen": null
+  }
+ ]
+}

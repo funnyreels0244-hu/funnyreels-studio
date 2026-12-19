@@ -1,0 +1,68 @@
+{
+ "lines": [
+  {
+   "key": "ct00",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 57.5,
+   "gen": null
+  },
+  {
+   "key": "ct01",
+   "voice": "AmericanFemale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 31.3,
+   "gen": null
+  },
+  {
+   "key": "ct06",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 29.3,
+   "gen": null
+  },
+  {
+   "key": "ct11",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 29.9,
+   "gen": null
+  },
+  {
+   "key": "bc00",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 35.6,
+   "gen": null
+  },
+  {
+   "key": "bc03",
+   "voice": "AmericanFemale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 24.8,
+   "gen": null
+  },
+  {
+   "key": "bc07",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 26.8,
+   "gen": null
+  },
+  {
+   "key": "bc09",
+   "voice": "AmericanMale",
+   "controls": null,
+   "attempt": 2,
+   "wall_s": 29.8,
+   "gen": null
+  }
+ ]
+}
