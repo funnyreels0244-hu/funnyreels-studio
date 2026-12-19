@@ -78,10 +78,29 @@
   },
   "mayor": {
    "at": "2026-12-19T17:56:41Z",
-   "doing": "Not hired yet.",
+   "doing": "First town meeting tonight at 12:00 AM.",
    "last": "",
    "needs_asem": null,
-   "screen": []
+   "screen": [
+    "every night: roll call, review the week, 5 options per problem, pick the best"
+   ]
+  },
+  "critic": {
+   "at": "2026-12-19T17:56:41Z",
+   "doing": "Moving in. First review 8:47 PM tonight.",
+   "last": "",
+   "needs_asem": null,
+   "screen": [
+    "job: argue with everyone, with proof, until it's fixed"
+   ]
   }
+ },
+ "townhall": {
+  "at": null,
+  "attendees": [],
+  "decisions": [],
+  "minutes": [
+   "First meeting tonight at midnight."
+  ]
  }
 }
