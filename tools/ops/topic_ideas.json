@@ -1,12 +1,13 @@
 {
- "generated_utc": "2026-12-19T19:14:56Z",
+ "generated_utc": "2026-12-19T19:18:08Z",
  "scout_date": "2026-12-19",
  "how_to_use": "Pick from 'ideas' top-down. Skip anything with flags unless the evidence is huge. Fact-check hook+twist first.",
  "sources_status": {
-  "wikipedia": "55/57 topics got pageviews",
+  "wikipedia": "56/57 topics got pageviews",
   "wikipedia_client": "mwviews (plain-requests fallback for 8 titles)",
   "reddit": "blocked/unavailable (signal skipped, weight 0)",
   "reddit_feeds": {
+   "_mode": "anonymous",
    "todayilearned/top.json": 403,
    "todayilearned/search.json": 403,
    "AskHistorians/top.json": 403,
@@ -794,52 +795,6 @@
    "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
   },
   {
-   "topic": "Pho",
-   "countries": [
-    "VIETNAM",
-    "FRANCE"
-   ],
-   "hook": "One theory says the name pho comes from French 'pot-au-feu'",
-   "twist": "Chinese rice noodles are in there too",
-   "category": "food",
-   "evidence": {
-    "wikipedia": {
-     "en": {
-      "title": "Pho",
-      "last30": 30766,
-      "prev30": 29502,
-      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pho&range=latest-60"
-     },
-     "vi": {
-      "title": "Phở",
-      "last30": 2997,
-      "prev30": 2615,
-      "link": "https://pageviews.wmcloud.org/?project=vi.wikipedia.org&pages=Ph%E1%BB%9F&range=latest-60"
-     }
-    },
-    "wiki_total_last30": 33763,
-    "wiki_growth_vs_prev30": 1.05,
-    "reddit": [],
-    "youtube_outliers": [],
-    "youtube_mentions": 0,
-    "upcoming_event": null
-   },
-   "score": 47.6,
-   "score_parts": {
-    "interest_wiki": 18.3,
-    "interest_reddit": 0.0,
-    "rivalry": 13.0,
-    "twist": 10.0,
-    "rising": 1.3,
-    "season": 0.0,
-    "yt_proof": 0.0,
-    "format_fit": 5.0,
-    "penalty": -0.0
-   },
-   "flags": [],
-   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
-  },
-  {
    "topic": "Pizza",
    "countries": [
     "ITALY",
@@ -969,6 +924,52 @@
     "interest_wiki": 14.8,
     "interest_reddit": 0.0,
     "rivalry": 17.5,
+    "twist": 10.0,
+    "rising": 0.0,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Pho",
+   "countries": [
+    "VIETNAM",
+    "FRANCE"
+   ],
+   "hook": "One theory says the name pho comes from French 'pot-au-feu'",
+   "twist": "Chinese rice noodles are in there too",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Pho",
+      "last30": 30766,
+      "prev30": 29502,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pho&range=latest-60"
+     },
+     "fr": {
+      "title": "Phở",
+      "last30": 4166,
+      "prev30": 5777,
+      "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Ph%E1%BB%9F&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 34932,
+    "wiki_growth_vs_prev30": 0.99,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 46.7,
+   "score_parts": {
+    "interest_wiki": 18.5,
+    "interest_reddit": 0.0,
+    "rivalry": 13.2,
     "twist": 10.0,
     "rising": 0.0,
     "season": 0.0,
@@ -1285,8 +1286,8 @@
    "channel": "Canvas CountryBalls",
    "title": "Countries Past vs Then #countryballs #history #usa #brazil #germany",
    "views": 94515,
-   "channel_median": 5561,
-   "ratio": 17.0,
+   "channel_median": 5564,
+   "ratio": 16.99,
    "published": "2026-09-29",
    "link": "https://www.youtube.com/shorts/1IgUdSEqNHo"
   },
@@ -1294,16 +1295,16 @@
    "channel": "Canvas CountryBalls",
    "title": "History of Antarctica 🇦🇶 #countryballs #history  #antarctica  #usa",
    "views": 77663,
-   "channel_median": 5561,
-   "ratio": 13.97,
+   "channel_median": 5564,
+   "ratio": 13.96,
    "published": "2026-11-28",
    "link": "https://www.youtube.com/shorts/VvCbHuY4NKM"
   },
   {
    "channel": "MrSpherical",
    "title": "British Empire Collapse SPEEDRUN",
-   "views": 4091448,
-   "channel_median": 374742,
+   "views": 4091099,
+   "channel_median": 374734,
    "ratio": 10.92,
    "published": "2026-12-06",
    "link": "https://www.youtube.com/shorts/hmyIxvcA-aY"
@@ -1311,8 +1312,8 @@
   {
    "channel": "MrSpherical",
    "title": "World War 1 Begins",
-   "views": 2908933,
-   "channel_median": 374742,
+   "views": 2908916,
+   "channel_median": 374734,
    "ratio": 7.76,
    "published": "2026-11-14",
    "link": "https://www.youtube.com/shorts/W6jmvfBNAjY"
@@ -1320,9 +1321,9 @@
   {
    "channel": "MrSpherical",
    "title": "Everyone Invades Poland SPEEDRUN",
-   "views": 2892089,
-   "channel_median": 374742,
-   "ratio": 7.72,
+   "views": 2889930,
+   "channel_median": 374734,
+   "ratio": 7.71,
    "published": "2026-12-13",
    "link": "https://www.youtube.com/shorts/5nY4hChqWzM"
   },
@@ -1330,7 +1331,7 @@
    "channel": "History Hit",
    "title": "WW2 Expert Answers Nazi Questions",
    "views": 591550,
-   "channel_median": 149262,
+   "channel_median": 149249,
    "ratio": 3.96,
    "published": "2026-11-23",
    "link": "https://www.youtube.com/watch?v=C7dSEWgdMTw"
@@ -1339,7 +1340,7 @@
    "channel": "History Hit",
    "title": "Historian Guided Tour of the Houses of Parliament",
    "views": 522710,
-   "channel_median": 149262,
+   "channel_median": 149249,
    "ratio": 3.5,
    "published": "2026-11-02",
    "link": "https://www.youtube.com/watch?v=hqi7T1DKXlA"
@@ -1348,7 +1349,7 @@
    "channel": "History Hit",
    "title": "Bismarck: Secret Files Reveal What The Allies Discovered",
    "views": 492382,
-   "channel_median": 149262,
+   "channel_median": 149249,
    "ratio": 3.3,
    "published": "2026-11-10",
    "link": "https://www.youtube.com/watch?v=bRt2GN1nn_8"
@@ -1356,7 +1357,7 @@
   {
    "channel": "Tasting History",
    "title": "Salt Pork - The Ration of Soldiers, Sailors, & Pioneers",
-   "views": 2389283,
+   "views": 2389078,
    "channel_median": 762262,
    "ratio": 3.13,
    "published": "2026-12-08",
