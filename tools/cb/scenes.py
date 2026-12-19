@@ -316,8 +316,73 @@ def scene_battlefield(rnd):
     return sky, [(far, 2.4), (mid, 1.1), (hero, 0.0), (near, -0.35)], "THE BATTLEFIELD"
 
 
+def scene_oldtown(rnd):
+    """Medieval Baltic town square at night in winter, with a decorated tree on fire (Riga/Tallinn guild party)."""
+    sky = _base((20, 30, 70), (70, 80, 130), sun=(PW * 0.78, 260, 70, (245, 245, 225)))
+    far = _plane(); d = ImageDraw.Draw(far)
+    for i, x in enumerate(range(60, PW, 420)):  # church spires
+        d.rectangle((x, HORIZON - 260, x + 70, HORIZON + 60), fill=(50, 55, 85, 255))
+        d.polygon([(x - 10, HORIZON - 260), (x + 35, HORIZON - 470 - (i % 2) * 80), (x + 80, HORIZON - 260)], fill=(40, 70, 70, 255))
+    mid = _plane(); d = ImageDraw.Draw(mid)
+    cols = [(180, 90, 70), (210, 170, 90), (120, 140, 170), (200, 190, 160), (150, 100, 80)]
+    for i, x in enumerate(range(0, PW, 170)):
+        house(d, x, HORIZON + 260, 160, 300 + (i % 3) * 50, cols[i % 5], (55, 50, 60), "flat" if i % 3 == 1 else "gable")
+    hero = _ground((235, 238, 248), (205, 212, 230))
+    d = ImageDraw.Draw(hero)
+    x, base = PW / 2, GROUND + 40
+    tree(d, x, base, 760, (35, 100, 60), kind="pine")
+    for k, (dx, dy) in enumerate([(-120, -230), (90, -300), (-60, -420), (130, -480), (-150, -340), (40, -560), (0, -380)]):
+        c = [(230, 60, 60), (250, 210, 80), (240, 240, 240), (230, 130, 40)][k % 4]
+        d.ellipse((x + dx - 16, base + dy - 16, x + dx + 16, base + dy + 16), fill=c, outline=INK, width=3)
+    d.polygon([(x - 30, base - 740), (x, base - 800), (x + 30, base - 740), (x, base - 760)], fill=(250, 215, 80), outline=INK)
+    fire = Image.new("RGBA", hero.size, (0, 0, 0, 0)); fd = ImageDraw.Draw(fire)
+    for k in range(14):
+        fx, fy, r = x + rnd.uniform(-170, 170), base - rnd.uniform(40, 330), rnd.uniform(40, 95)
+        fd.ellipse((fx - r, fy - r * 1.5, fx + r, fy + r), fill=(255, 140 + rnd.randint(0, 80), 30, 170))
+    hero.alpha_composite(fire.filter(ImageFilter.GaussianBlur(14)))
+    near = _plane()
+    rr = random.Random(7); dd = ImageDraw.Draw(near)
+    for _ in range(160):
+        a, b, r = rr.uniform(0, PW), rr.uniform(0, H), rr.uniform(4, 10)
+        dd.ellipse((a - r, b - r, a + r, b + r), fill=(255, 255, 255, 210))
+    return sky, [(far, 2.4), (mid, 1.1), (hero, 0.0), (near, -0.3)], "OLD TOWN · 1400s"
+
+
+def scene_port(rnd):
+    """Old Mediterranean harbour with a stone church and sailing ships (Myra / Bari, 1000s)."""
+    sky = _base((110, 175, 235), (230, 240, 250), sun=(PW * 0.72, 480, 85, (255, 245, 210)))
+    far = _plane(); d = ImageDraw.Draw(far)
+    _ridge(d, rnd, HORIZON - 30, 180, (150, 140, 110, 255), 160)
+    mid = _plane(); d = ImageDraw.Draw(mid)
+    d.rectangle((0, HORIZON + 60, PW, HORIZON + 250), fill=(40, 120, 170, 255))
+    for x in range(0, PW, 80):
+        d.line((x, HORIZON + 110 + (x % 4) * 30, x + 36, HORIZON + 110 + (x % 4) * 30), fill=(170, 215, 235), width=4)
+    for sx in (PW * 0.12, PW * 0.62):  # sailing ships
+        d.polygon([(sx, HORIZON + 170), (sx + 380, HORIZON + 170), (sx + 320, HORIZON + 230), (sx + 50, HORIZON + 230)], fill=(110, 70, 40), outline=INK)
+        d.line((sx + 190, HORIZON + 170, sx + 190, HORIZON - 160), fill=(90, 60, 35), width=10)
+        d.polygon([(sx + 200, HORIZON - 150), (sx + 330, HORIZON + 120), (sx + 200, HORIZON + 140)], fill=(240, 232, 210), outline=INK)
+    d.rectangle((0, HORIZON + 240, PW, HORIZON + 300), fill=(200, 185, 150), outline=INK, width=5)
+    cx_ = PW * 0.42  # stone church with round arches
+    d.rectangle((cx_, HORIZON - 220, cx_ + 420, HORIZON + 240), fill=(222, 205, 170), outline=INK, width=5)
+    d.polygon([(cx_ - 20, HORIZON - 220), (cx_ + 210, HORIZON - 330), (cx_ + 440, HORIZON - 220)], fill=(180, 90, 60), outline=INK)
+    d.rectangle((cx_ + 440, HORIZON - 420, cx_ + 540, HORIZON + 240), fill=(215, 198, 160), outline=INK, width=5)
+    for k in range(3):
+        ax = cx_ + 60 + k * 120
+        d.rectangle((ax, HORIZON + 60, ax + 70, HORIZON + 240), fill=(70, 50, 40))
+        d.pieslice((ax, HORIZON + 25, ax + 70, HORIZON + 95), 180, 360, fill=(70, 50, 40))
+    d.ellipse((cx_ + 170, HORIZON - 170, cx_ + 250, HORIZON - 90), fill=(90, 130, 170), outline=INK, width=4)
+    hero = _ground((205, 185, 140), (175, 150, 110))
+    d = ImageDraw.Draw(hero)
+    for x in (PW / 2 - 820, PW / 2 + 660):
+        tree(d, x, GROUND + 40, 640, (70, 120, 60), kind="round")
+    near = _plane(); d = ImageDraw.Draw(near)
+    for x in range(0, PW, 560):
+        d.rectangle((x, H - 360, x + 46, H), fill=(140, 120, 90), outline=INK, width=5)
+    return sky, [(far, 2.4), (mid, 1.1), (hero, 0.0), (near, -0.3)], "OLD HARBOUR"
+
+
 SCENES = {"kyoto": scene_kyoto, "canal": scene_canal, "ecuador": scene_ecuador, "ottoman": scene_ottoman,
-          "stockholm": scene_stockholm, "diner": scene_diner, "battlefield": scene_battlefield}
+          "stockholm": scene_stockholm, "diner": scene_diner, "battlefield": scene_battlefield, "oldtown": scene_oldtown, "port": scene_port}
 
 
 @lru_cache(maxsize=8)
