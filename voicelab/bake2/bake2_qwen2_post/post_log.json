@@ -1,0 +1,41 @@
+{
+ "bestcars2": {
+  "right": {
+   "f0_before_hz": 156.1,
+   "shift_st": 0.0,
+   "f0_target_hz": 156.1
+  },
+  "left": {
+   "f0_before_hz": 262.0,
+   "shift_st": 0.0,
+   "f0_target_hz": 262.0
+  },
+  "judge": {
+   "f0_before_hz": 163.4,
+   "shift_st": -6.54,
+   "f0_target_hz": 112.0
+  },
+  "third": {
+   "f0_before_hz": 216.3,
+   "shift_st": 0.0,
+   "f0_target_hz": 216.3
+  }
+ },
+ "christmastree2": {
+  "left": {
+   "f0_before_hz": 192.7,
+   "shift_st": 0.15,
+   "f0_target_hz": 194.4
+  },
+  "right": {
+   "f0_before_hz": 163.0,
+   "shift_st": -0.15,
+   "f0_target_hz": 161.6
+  },
+  "judge": {
+   "f0_before_hz": 127.9,
+   "shift_st": -2.29,
+   "f0_target_hz": 112.0
+  }
+ }
+}
