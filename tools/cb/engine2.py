@@ -174,6 +174,36 @@ def draw_wig(im, box, s):
             d.ellipse((px - r * 1.05, py - r * 0.8, px + r * 1.05, py + r * 0.8), fill=curl, outline=edge, width=lw)
 
 
+STYLE = "3d"  # Dec 19: Asem picked the 3D look ("the 3D looks better"); an episode can set "style": "2d"
+
+
+@lru_cache(maxsize=64)
+def body3d(code, size, box):
+    """Flag wrapped on a lit sphere: diffuse + specular + soft rim, baked once per ball size."""
+    flat = np.asarray(body_layer(code, size, box).convert("RGB"), dtype=np.float32) / 255.0
+    W_, H_ = size
+    x0, y0, x1, y1 = box
+    cxb, cyb, rx, ry = (x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2, (y1 - y0) / 2
+    yy, xx = np.mgrid[0:H_, 0:W_].astype(np.float32)
+    nx, ny = (xx + 0.5 - cxb) / rx, (yy + 0.5 - cyb) / ry
+    rr = np.sqrt(nx ** 2 + ny ** 2)
+    nz = np.sqrt(np.clip(1 - rr ** 2, 0, 1))
+    lon = np.arctan2(nx, np.maximum(nz, 1e-4)) / (np.pi / 2)        # -1..1 across the visible half
+    lat = np.arcsin(np.clip(ny, -1, 1)) / (np.pi / 2)
+    u = np.clip(cxb + lon * rx * 0.98, x0, x1 - 1).astype(np.int32)
+    v = np.clip(cyb + lat * ry * 0.98, y0, y1 - 1).astype(np.int32)
+    col = flat[v, u]
+    L = np.array([-0.45, -0.6, 0.66], np.float32); L /= np.linalg.norm(L)
+    diff = np.clip(nx * L[0] + ny * L[1] + nz * L[2], 0, 1)
+    hv = L + np.array([0, 0, 1], np.float32); hv /= np.linalg.norm(hv)
+    spec = np.clip(nx * hv[0] + ny * hv[1] + nz * hv[2], 0, 1) ** 36
+    rim = (1 - nz) ** 3 * 0.2
+    out = col * (0.34 + 0.78 * diff)[..., None] + spec[..., None] * 0.5 + rim[..., None] * np.array([0.6, 0.7, 1.0], np.float32)
+    a = np.clip((1 - rr) * min(rx, ry) + 0.5, 0, 1)
+    rgba = np.dstack([np.clip(out * 255, 0, 255), a * 255]).astype(np.uint8)
+    return Image.fromarray(rgba, "RGBA")
+
+
 @lru_cache(maxsize=1024)
 def ball_sprite(code, r, mood, look, blink, openq, wig=False):
     SS = 2
@@ -183,22 +213,27 @@ def ball_sprite(code, r, mood, look, blink, openq, wig=False):
     size = (bw + 2 * pad, bh + 2 * pad)
     im = Image.new("RGBA", size, (0, 0, 0, 0))
     box = (pad, pad, pad + bw, pad + bh)
-    layer = body_layer(code, size, box)
+    layer = body3d(code, size, box) if STYLE == "3d" else body_layer(code, size, box)
     mask = Image.new("L", size, 0)
     ImageDraw.Draw(mask).ellipse(box, fill=255)
-    im.paste(layer, (0, 0), mask)
+    if STYLE == "3d":
+        im.alpha_composite(layer)
+    else:
+        im.paste(layer, (0, 0), mask)
     # shading + rim light for a rounder, more 3D look
     shade = Image.new("L", size, 0)
     ImageDraw.Draw(shade).ellipse((pad + bw * 0.22, pad + bh * 0.3, pad + bw * 1.3, pad + bh * 1.4), fill=70)
-    shade = ImageChops.multiply(shade.filter(ImageFilter.GaussianBlur(R * 0.08)), mask)
-    im.paste((0, 0, 0, 255), (0, 0), shade)
-    hl = Image.new("L", size, 0)
-    ImageDraw.Draw(hl).ellipse((pad + bw * 0.16, pad + bh * 0.1, pad + bw * 0.42, pad + bh * 0.3), fill=95)
-    hl = ImageChops.multiply(hl.filter(ImageFilter.GaussianBlur(R * 0.05)), mask)
-    im.paste((255, 255, 255, 255), (0, 0), hl)
+    if STYLE != "3d":
+        shade = ImageChops.multiply(shade.filter(ImageFilter.GaussianBlur(R * 0.08)), mask)
+        im.paste((0, 0, 0, 255), (0, 0), shade)
+        hl = Image.new("L", size, 0)
+        ImageDraw.Draw(hl).ellipse((pad + bw * 0.16, pad + bh * 0.1, pad + bw * 0.42, pad + bh * 0.3), fill=95)
+        hl = ImageChops.multiply(hl.filter(ImageFilter.GaussianBlur(R * 0.05)), mask)
+        im.paste((255, 255, 255, 255), (0, 0), hl)
     d = ImageDraw.Draw(im)
     ow = max(2, int(bw * 0.045))
-    d.ellipse(box, outline=INK, width=ow)
+    if STYLE != "3d":
+        d.ellipse(box, outline=INK, width=ow)
     cx, cy = pad + bw / 2 + look * bw * 0.12, pad + bh * 0.4
     ew, eh = bw * 0.17, bh * 0.24
     gap = ew * 0.5
@@ -906,6 +941,8 @@ def plan_shots(ep, lines, enter, cast, slots):
 
 # ------------------------------------------------------------------ main
 def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
+    global STYLE
+    STYLE = ep.get("style", "3d")
     os.makedirs(work, exist_ok=True)
     cast = ep["cast"]
     for _ln in ep["lines"]:
@@ -929,7 +966,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
         dur = len(a) / SR
         lines.append(dict(ln, start=t, end=t + dur, audio=a))
         t += dur + (ln["gap"] if "gap" in ln else turn_gap(ln, src[i + 1] if i + 1 < len(src) else None, cast, vrng))
-    total = t + ep.get("tail", 0.5)
+    total = t + ep.get("tail", 1.4)  # Dec 19: room for a real ending card (Asem: videos ended without an ending)
     for i, ln in enumerate(lines):
         ln["until"] = lines[i + 1]["start"] if i + 1 < len(lines) else total
         # mouth envelope (per video frame)
@@ -1235,6 +1272,18 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             draw_bubble(frame, ln["text"], max(1, shown), ax, ay, side, pop=pop, min_y=hdr_bottom)
         d = ImageDraw.Draw(frame)
         d.text((W / 2, H - 52), "@funnyreels · ai voices", font=font(F_BODY, 28), fill=(255, 255, 255, 210), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0))
+        end_in = tt - (lines[-1]["end"] + 0.15)
+        if end_in > 0:  # ending card: the case closes with a clear call to vote, then loops
+            pe = back_out(clamp(end_in / 0.3))
+            bw_, bh_ = int(820 * pe), int(190 * pe)
+            if bw_ > 20:
+                card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd_ = ImageDraw.Draw(card)
+                y0_ = H * 0.885
+                cd_.rounded_rectangle((W / 2 - bw_ / 2, y0_ - bh_ / 2, W / 2 + bw_ / 2, y0_ + bh_ / 2), radius=36, fill=(255, 205, 40, 245), outline=(28, 26, 22, 255), width=8)
+                if pe > 0.85:
+                    cd_.text((W / 2, y0_ - 32), "CASE CLOSED?", font=font(F_HEAD, 74), fill=(28, 26, 22), anchor="mm")
+                    cd_.text((W / 2, y0_ + 44), "comment your verdict below", font=font(F_BODY, 40), fill=(28, 26, 22), anchor="mm")
+                frame.alpha_composite(card)
         ff.stdin.write(frame.convert("RGB").tobytes())
         if fi % FPS == 0:
             log.append((round(tt, 1), li, kind))
