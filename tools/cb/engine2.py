@@ -727,7 +727,13 @@ def draw_bubble(img, text, shown, ax, ay, side, pop=1.0, min_y=300):
     lines = wrap(text, f, 860)
     lh = 76
     tw = max(f.getlength(l) for l in lines)
-    bw, bh = tw + 70, lh * len(lines) + 46
+    # Dec 19 pm critic: the box grows line by line with the typed words instead of sitting 2/3 empty
+    seen, vis = 0, 1
+    for k_, l_ in enumerate(lines):
+        if seen < shown:
+            vis = k_ + 1
+        seen += len(l_.split())
+    bw, bh = tw + 70, lh * vis + 46
     bx = clamp(ax - bw / 2 + side * 60, 36, W - 36 - bw)
     by = max(min_y, min(ay - 60 - bh, H - 420 - bh))
     if pop < 1:
@@ -1304,7 +1310,9 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             k = max(3, int(60 * whip)) | 1
             ker = np.zeros((1, k), np.float32); ker[0, :] = 1.0 / k
             frame = Image.fromarray(cv2.filter2D(arr, -1, ker)).convert("RGBA")
-        draw_header(frame, ep["title"], tt, ep["badge"])
+        v_in = tt - (lines[-1]["start"] + 0.35)
+        # Dec 19 pm: the verdict card covered the balls' faces; on the final line the title itself becomes the ask
+        draw_header(frame, "YOUR VERDICT?\nCOMMENT BELOW" if v_in > 0 else ep["title"], tt, ep["badge"])
         if ln["who"] in anchors:
             ax, ay = anchors[ln["who"]]
             if tilt:
@@ -1320,17 +1328,6 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             draw_bubble(frame, ln["text"], max(1, shown), ax, ay, side, pop=pop, min_y=hdr_bottom)
         d = ImageDraw.Draw(frame)
         d.text((W / 2, H - 52), "@funnyreels · ai voices", font=font(F_BODY, 28), fill=(255, 255, 255, 210), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0))
-        v_in = tt - (lines[-1]["start"] + 0.35)
-        if v_in > 0:  # verdict overlay rides on the final line (no separate end card, so the loop stays tight)
-            pe = back_out(clamp(v_in / 0.25))
-            bw_, bh_ = int(700 * pe), int(96 * pe)
-            if bw_ > 20:
-                card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd_ = ImageDraw.Draw(card)
-                y0_ = H * 0.72  # Dec 19 critic: keep it clear of the bottom app UI (y 1350-1450)
-                cd_.rounded_rectangle((W / 2 - bw_ / 2, y0_ - bh_ / 2, W / 2 + bw_ / 2, y0_ + bh_ / 2), radius=28, fill=(255, 205, 40, 240), outline=(28, 26, 22, 255), width=6)
-                if pe > 0.85:
-                    cd_.text((W / 2, y0_), "YOUR VERDICT? COMMENT BELOW", font=font(F_HEAD, 52), fill=(28, 26, 22), anchor="mm")
-                frame.alpha_composite(card)
         ff.stdin.write(grade(frame))
         if fi % FPS == 0:
             log.append((round(tt, 1), li, kind))
