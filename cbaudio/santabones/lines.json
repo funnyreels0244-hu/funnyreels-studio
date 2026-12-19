@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "who": "tr",
+  "voice": "Teddy",
+  "text": "Italy stole Santa Claus. Like, his actual bones.",
+  "options": [
+   "Italy stole Santa Claus. Like, his actual bones."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "it",
+  "voice": "Hugh",
+  "text": "Borrowed. Nine hundred years ago.",
+  "options": [
+   "Borrowed. Nine hundred years ago."
+  ]
+ },
+ {
+  "i": 2,
+  "who": "tr",
+  "voice": "Teddy",
+  "text": "Forty seven sailors from Bari broke into his church in ten eighty seven!",
+  "options": [
+   "Forty seven sailors from Bari broke into his church in ten eighty seven!"
+  ]
+ },
+ {
+  "i": 3,
+  "who": "it",
+  "voice": "Hugh",
+  "text": "And we built him a gorgeous basilica. You're welcome.",
+  "options": [
+   "And we built him a gorgeous basilica. You're welcome."
+  ]
+ },
+ {
+  "i": 4,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! Turkey. Your claim.",
+  "options": [
+   "ORDER! Turkey. Your claim."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "tr",
+  "voice": "Teddy",
+  "text": "He was bishop of Myra. That's Turkey today. We asked for him back in two thousand nine.",
+  "options": [
+   "He was bishop of Myra. That's Turkey today. We asked for him back in two thousand nine."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "it",
+  "voice": "Hugh",
+  "text": "And we said... no.",
+  "options": [
+   "And we said... no."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Funny thing. Italy doesn't even have all of him.",
+  "options": [
+   "Funny thing. Italy doesn't even have all of him."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "The story goes Venice grabbed the leftovers. And Switzerland? A thigh bone. Since fifteen oh six.",
+  "options": [
+   "The story goes Venice grabbed the leftovers. And Switzerland? A thigh bone. Since fifteen oh six."
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Ruling: Santa is in three countries. Nobody gets presents.",
+  "options": [
+   "Ruling: Santa is in three countries. Nobody gets presents."
+  ]
+ }
+]

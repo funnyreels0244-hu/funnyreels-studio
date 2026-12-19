@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "The world's first Christmas tree? Tallinn, fourteen forty one. Then we set it on fire.",
+  "options": [
+   "The world's first Christmas tree? Tallinn, fourteen forty one. Then we set it on fire."
+  ]
+ },
+ {
+  "i": 1,
+  "who": "lv",
+  "voice": "Maeve",
+  "text": "WHAT?! Riga, fifteen ten! We have a plaque in EIGHT languages!",
+  "options": [
+   "WHAT?! Riga, fifteen ten! We have a plaque in EIGHT languages!"
+  ]
+ },
+ {
+  "i": 2,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "A plaque. Cute. We have sixty nine more years.",
+  "options": [
+   "A plaque. Cute. We have sixty nine more years."
+  ]
+ },
+ {
+  "i": 3,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "ORDER! Who put these trees up?",
+  "options": [
+   "ORDER! Who put these trees up?"
+  ]
+ },
+ {
+  "i": 4,
+  "who": "lv",
+  "voice": "Maeve",
+  "text": "...a guild of single merchants. The Blackheads.",
+  "options": [
+   "...a guild of single merchants. The Blackheads."
+  ]
+ },
+ {
+  "i": 5,
+  "who": "ee",
+  "voice": "Pippa",
+  "text": "...wait. Same guys.",
+  "options": [
+   "...wait. Same guys."
+  ]
+ },
+ {
+  "i": 6,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Same party guild. Two cities. Two bonfires.",
+  "options": [
+   "Same party guild. Two cities. Two bonfires."
+  ]
+ },
+ {
+  "i": 7,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "And Riga's tree might have been a wooden pyramid.",
+  "options": [
+   "And Riga's tree might have been a wooden pyramid."
+  ]
+ },
+ {
+  "i": 8,
+  "who": "lv",
+  "voice": "Maeve",
+  "text": "It was FESTIVE wood!",
+  "options": [
+   "It was FESTIVE wood!"
+  ]
+ },
+ {
+  "i": 9,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Oldest written record? S\u00e9lestat, Alsace, fifteen twenty one. They paid a guard to watch the trees.",
+  "options": [
+   "Oldest written record? S\u00e9lestat, Alsace, fifteen twenty one. They paid a guard to watch the trees."
+  ]
+ },
+ {
+  "i": 10,
+  "who": "un",
+  "voice": "Sir Bramwell",
+  "text": "Alsace wins. You two get a fire extinguisher.",
+  "options": [
+   "Alsace wins. You two get a fire extinguisher."
+  ]
+ }
+]

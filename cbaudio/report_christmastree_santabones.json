@@ -1,0 +1,867 @@
+{
+ "christmastree": [
+  {
+   "i": 0,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "The world's first Christmas tree? Tallinn, fourteen forty one. Then we set it on fire.",
+   "options": [
+    "The world's first Christmas tree? Tallinn, fourteen forty one. Then we set it on fire."
+   ],
+   "wer": [
+    0.188,
+    0.239
+   ],
+   "heard": "The world's first Christmas tree, Tallinn, 1441. Then we set it on fire.",
+   "take": "line00_o0_s99.wav",
+   "all": [
+    [
+     [
+      0.188,
+      0.239
+     ],
+     "line00_o0_s99.wav",
+     "The world's first Christmas tree, Tallinn, 1441. Then we set it on fire."
+    ],
+    [
+     [
+      0.25,
+      0.284
+     ],
+     "line00_o0_s4242.wav",
+     "The world's first Christmas tree, Talyn 1441. Then we set it on fire."
+    ],
+    [
+     [
+      0.25,
+      0.284
+     ],
+     "line00_o0_s7.wav",
+     "The world's first Christmas tree, Talyn 1441. Then we set it on fire."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "lv",
+   "voice": "Maeve",
+   "text": "WHAT?! Riga, fifteen ten! We have a plaque in EIGHT languages!",
+   "options": [
+    "WHAT?! Riga, fifteen ten! We have a plaque in EIGHT languages!"
+   ],
+   "wer": [
+    0.273,
+    0.255
+   ],
+   "heard": "What? Riga, 1510. We have a plaque in EIG languages.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.273,
+      0.255
+     ],
+     "line01_o0_s4242.wav",
+     "What? Riga, 1510. We have a plaque in EIG languages."
+    ],
+    [
+     [
+      0.364,
+      0.255
+     ],
+     "line01_o0_s7.wav",
+     "What? Riga, 1510. We have a plaque in EIG to languages."
+    ],
+    [
+     [
+      0.364,
+      0.255
+     ],
+     "line01_o0_s99.wav",
+     "What? Riga, 1510. We have a plaque in EIG to languages."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "A plaque. Cute. We have sixty nine more years.",
+   "options": [
+    "A plaque. Cute. We have sixty nine more years."
+   ],
+   "wer": [
+    0.222,
+    0.257
+   ],
+   "heard": "A plaque. Cute. We have 69 more years.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.222,
+      0.257
+     ],
+     "line02_o0_s4242.wav",
+     "A plaque. Cute. We have 69 more years."
+    ],
+    [
+     [
+      0.222,
+      0.257
+     ],
+     "line02_o0_s7.wav",
+     "A plaque. Cute. We have 69 more years."
+    ],
+    [
+     [
+      0.222,
+      0.257
+     ],
+     "line02_o0_s99.wav",
+     "A plaque. Cute. We have 69 more years."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "ORDER! Who put these trees up?",
+   "options": [
+    "ORDER! Who put these trees up?"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Order who put these trees up?",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "Order who put these trees up?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "Order who put these trees up?"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "Order who put these trees up?"
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "lv",
+   "voice": "Maeve",
+   "text": "...a guild of single merchants. The Blackheads.",
+   "options": [
+    "...a guild of single merchants. The Blackheads."
+   ],
+   "wer": [
+    0.286,
+    0.0
+   ],
+   "heard": "A Guild of Single Merchants. The Black Heads.",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.286,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "A Guild of Single Merchants. The Black Heads."
+    ],
+    [
+     [
+      0.286,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "A Guild of Single Merchants. The Black Heads."
+    ],
+    [
+     [
+      0.286,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "A Guild of Single Merchants, The Black Heads"
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ee",
+   "voice": "Pippa",
+   "text": "...wait. Same guys.",
+   "options": [
+    "...wait. Same guys."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Wait. Same guys.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s4242.wav",
+     "Wait. Same guys."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s7.wav",
+     "Wait, same guys."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line05_o0_s99.wav",
+     "Wait. Same guys."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Same party guild. Two cities. Two bonfires.",
+   "options": [
+    "Same party guild. Two cities. Two bonfires."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "same party guild, two cities, two bonfires.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "same party guild, two cities, two bonfires."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "Same party guild, two cities, two bonfires."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "same party guild, two cities, two bonfires."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "And Riga's tree might have been a wooden pyramid.",
+   "options": [
+    "And Riga's tree might have been a wooden pyramid."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "and Riga's tree might have been a wooden pyramid.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "and Riga's tree might have been a wooden pyramid."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "and Riga's tree might have been a wooden pyramid."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "and Riga's tree might have been a wooden pyramid."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "lv",
+   "voice": "Maeve",
+   "text": "It was FESTIVE wood!",
+   "options": [
+    "It was FESTIVE wood!"
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "It was festive wood.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s4242.wav",
+     "It was festive wood."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s7.wav",
+     "It was festive wood."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line08_o0_s99.wav",
+     "It was festive wood."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Oldest written record? S\u00e9lestat, Alsace, fifteen twenty one. They paid a guard to watch the trees.",
+   "options": [
+    "Oldest written record? S\u00e9lestat, Alsace, fifteen twenty one. They paid a guard to watch the trees."
+   ],
+   "wer": [
+    0.294,
+    0.234
+   ],
+   "heard": "oldest written record, Celestat, Alsace, 1521. They paid a guard to watch the trees.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.294,
+      0.234
+     ],
+     "line09_o0_s4242.wav",
+     "oldest written record, Celestat, Alsace, 1521. They paid a guard to watch the trees."
+    ],
+    [
+     [
+      0.294,
+      0.234
+     ],
+     "line09_o0_s7.wav",
+     "oldest written record, Celestat, Alsace, 1521. They paid a guard to watch the trees."
+    ],
+    [
+     [
+      0.294,
+      0.234
+     ],
+     "line09_o0_s99.wav",
+     "oldest written record? Celestat, Alsace, 1521. They paid a guard to watch the trees."
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Alsace wins. You two get a fire extinguisher.",
+   "options": [
+    "Alsace wins. You two get a fire extinguisher."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Alsace wins. You two get a fire extinguisher.",
+   "take": "line10_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s4242.wav",
+     "Alsace wins. You two get a fire extinguisher."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line10_o0_s99.wav",
+     "Alsace wins. You two get a fire extinguisher."
+    ],
+    [
+     [
+      0.125,
+      0.139
+     ],
+     "line10_o0_s7.wav",
+     "Osses wins. You two get a fire extinguisher."
+    ]
+   ]
+  }
+ ],
+ "santabones": [
+  {
+   "i": 0,
+   "who": "tr",
+   "voice": "Teddy",
+   "text": "Italy stole Santa Claus. Like, his actual bones.",
+   "options": [
+    "Italy stole Santa Claus. Like, his actual bones."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Italy stole Santa Claus, like his actual bones.",
+   "take": "line00_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s4242.wav",
+     "Italy stole Santa Claus, like his actual bones."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s7.wav",
+     "Italy stole Santa Claus, like his actual bones."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line00_o0_s99.wav",
+     "Italy stole Santa Claus, like his actual bones."
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "who": "it",
+   "voice": "Hugh",
+   "text": "Borrowed. Nine hundred years ago.",
+   "options": [
+    "Borrowed. Nine hundred years ago."
+   ],
+   "wer": [
+    0.4,
+    0.407
+   ],
+   "heard": "Borrowed 900 years ago.",
+   "take": "line01_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.4,
+      0.407
+     ],
+     "line01_o0_s4242.wav",
+     "Borrowed 900 years ago."
+    ],
+    [
+     [
+      0.6,
+      0.444
+     ],
+     "line01_o0_s7.wav",
+     "Burrowed. 900 years ago."
+    ],
+    [
+     [
+      0.6,
+      0.444
+     ],
+     "line01_o0_s99.wav",
+     "Burrowed. 900 years ago."
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "who": "tr",
+   "voice": "Teddy",
+   "text": "Forty seven sailors from Bari broke into his church in ten eighty seven!",
+   "options": [
+    "Forty seven sailors from Bari broke into his church in ten eighty seven!"
+   ],
+   "wer": [
+    0.462,
+    0.441
+   ],
+   "heard": "47 sailors from Barrie broke into his church in 1087.",
+   "take": "line02_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.462,
+      0.441
+     ],
+     "line02_o0_s4242.wav",
+     "47 sailors from Barrie broke into his church in 1087."
+    ],
+    [
+     [
+      0.462,
+      0.441
+     ],
+     "line02_o0_s7.wav",
+     "47 sailors from Barry broke into his church in 1087."
+    ],
+    [
+     [
+      0.462,
+      0.441
+     ],
+     "line02_o0_s99.wav",
+     "47 sailors from Barry broke into his church in 1087."
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "who": "it",
+   "voice": "Hugh",
+   "text": "And we built him a gorgeous basilica. You're welcome.",
+   "options": [
+    "And we built him a gorgeous basilica. You're welcome."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "and we built him a gorgeous basilica. You're welcome.",
+   "take": "line03_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s4242.wav",
+     "and we built him a gorgeous basilica. You're welcome."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s7.wav",
+     "and we built him a gorgeous basilica. You're welcome."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line03_o0_s99.wav",
+     "and we built him a gorgeous basilica. You're welcome."
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "ORDER! Turkey. Your claim.",
+   "options": [
+    "ORDER! Turkey. Your claim."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "order turkey your claim",
+   "take": "line04_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s4242.wav",
+     "order turkey your claim"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s7.wav",
+     "Order turkey your claim"
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line04_o0_s99.wav",
+     "Order turkey your claim"
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "who": "tr",
+   "voice": "Teddy",
+   "text": "He was bishop of Myra. That's Turkey today. We asked for him back in two thousand nine.",
+   "options": [
+    "He was bishop of Myra. That's Turkey today. We asked for him back in two thousand nine."
+   ],
+   "wer": [
+    0.167,
+    0.224
+   ],
+   "heard": "He was Bishop of Myra. That's Turkey today. We asked for him back in 2009.",
+   "take": "line05_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.167,
+      0.224
+     ],
+     "line05_o0_s4242.wav",
+     "He was Bishop of Myra. That's Turkey today. We asked for him back in 2009."
+    ],
+    [
+     [
+      0.167,
+      0.224
+     ],
+     "line05_o0_s7.wav",
+     "He was Bishop of Myra. That's Turkey today. We asked for him back in 2009."
+    ],
+    [
+     [
+      0.167,
+      0.224
+     ],
+     "line05_o0_s99.wav",
+     "He was Bishop of Myra. That's Turkey today. We asked for him back in 2009."
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "who": "it",
+   "voice": "Hugh",
+   "text": "And we said... no.",
+   "options": [
+    "And we said... no."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "And we said, no.",
+   "take": "line06_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s4242.wav",
+     "And we said, no."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s7.wav",
+     "And we said, no."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line06_o0_s99.wav",
+     "And we said, no."
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Funny thing. Italy doesn't even have all of him.",
+   "options": [
+    "Funny thing. Italy doesn't even have all of him."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Funny thing, Italy doesn't even have all of him.",
+   "take": "line07_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s4242.wav",
+     "Funny thing, Italy doesn't even have all of him."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s7.wav",
+     "Funny thing, Italy doesn't even have all of him."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line07_o0_s99.wav",
+     "Funny thing, Italy doesn't even have all of him."
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "The story goes Venice grabbed the leftovers. And Switzerland? A thigh bone. Since fifteen oh six.",
+   "options": [
+    "The story goes Venice grabbed the leftovers. And Switzerland? A thigh bone. Since fifteen oh six."
+   ],
+   "wer": [
+    0.188,
+    0.154
+   ],
+   "heard": "The story goes Venice grabbed the leftovers and Switzerland a thigh bone since 1506.",
+   "take": "line08_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.188,
+      0.154
+     ],
+     "line08_o0_s4242.wav",
+     "The story goes Venice grabbed the leftovers and Switzerland a thigh bone since 1506."
+    ],
+    [
+     [
+      0.188,
+      0.154
+     ],
+     "line08_o0_s7.wav",
+     "The story goes Venice grabbed the leftovers and Switzerland a thigh bone since 1506."
+    ],
+    [
+     [
+      0.188,
+      0.154
+     ],
+     "line08_o0_s99.wav",
+     "The story goes Venice grabbed the leftovers and Switzerland a thigh bone since 1506."
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "voice": "Sir Bramwell",
+   "text": "Ruling: Santa is in three countries. Nobody gets presents.",
+   "options": [
+    "Ruling: Santa is in three countries. Nobody gets presents."
+   ],
+   "wer": [
+    0.0,
+    0.0
+   ],
+   "heard": "Ruling. Santa is in three countries. Nobody gets presents.",
+   "take": "line09_o0_s4242.wav",
+   "all": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s4242.wav",
+     "Ruling. Santa is in three countries. Nobody gets presents."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s7.wav",
+     "Ruling. Santa is in three countries. Nobody gets presents."
+    ],
+    [
+     [
+      0.0,
+      0.0
+     ],
+     "line09_o0_s99.wav",
+     "Ruling. Santa is in three countries. Nobody gets presents."
+    ]
+   ]
+  }
+ ]
+}
