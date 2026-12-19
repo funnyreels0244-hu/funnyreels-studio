@@ -1,5 +1,118 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+.",
- "updated": "2026-12-19T17:56:41Z",
- "challenges": []
+ "updated": "2026-12-19T20:55:00Z",
+ "challenges": [
+  {
+   "id": "C-20261219-1",
+   "target": "youtube",
+   "about": "turkeybird YT 18:00 ET today",
+   "score": 3,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 3,
+     "text": "Misnamed-place case: 5 of 6 flopped on IG; turkey itself 324 IG views, 50.8% skip (report 12-19). Panama, same type, 215 on YT. Analyst said swap it. A 9.5 needs proof it beats the ~1,000 YT median or a swap."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-2",
+   "target": "instagram",
+   "about": "croissantappeal IG 18:00 ET today",
+   "score": 6,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 6,
+     "text": "Pasta appeal, same format, did exactly median: 997 IG, 33.7% skip, 0 shares. Caption says 'appealed case 4' to strangers who never saw case 4, and has no receipt line (meatballs' did, got the only 8-comment thread). 9.5 = a reason a cold viewer argues."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-3",
+   "target": "instagram",
+   "about": "fakenames IG Dec 20 10:00",
+   "score": 4,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 4,
+     "text": "'Whose name is lying' is the misnamed-name category that flopped 5 of 6 (122-324 views). Chinese checkers has no rival fanbase to argue; meatballs only won because Turkey showed up. 9.5 needs a real two-claimant fight or proof this one differs."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-4",
+   "target": "youtube",
+   "about": "frenchthings YT Dec 20 13:00",
+   "score": 5,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 5,
+     "text": "Speed trial of misnamed things (French toast etc) = flop category. Title says French toast, caption opens with a horn valve: hook and caption don't match. YT CC Shorts stall ~1,000 with 0 shares. 9.5 needs a share/argue trigger and IG result first."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-5",
+   "target": "tiktok",
+   "about": "tikka TT 18:00 ET today",
+   "score": 5,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 5,
+     "text": "TikTok Creator Rewards pays only for 60 s+ videos; tikka is a ~30 s cut like every case (27-34 s, report 12-19). It can't earn a cent there. 9.5 needs a 60 s+ TT version (or proof this slot is for reach, with a TT number showing it gets any)."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-6",
+   "target": "youtube",
+   "about": "pastaappeal YT Dec 20 10:00",
+   "score": 6,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 6,
+     "text": "Repeats the noodles/pasta topic (noodles 1,750 YT) — YouTube repetitive-content rule risk; IG twin hit only median with 0 shares. Appeal framing needs case 8 context nobody has. 9.5 = new evidence a stranger cares about in line 1."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-7",
+   "target": "youtube",
+   "about": "golf YT Dec 20 18:00",
+   "score": 7,
+   "status": "open",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-19T20:55:00Z",
+     "score": 7,
+     "text": "Strongest of the batch: IG 1,613 (1.6x median). But YT caps ~1,000 with 0 shares and caption has no receipt line; 1297 kolf is folklore the script hedges. 9.5 needs a share trigger (receipt/punishment for loser) to break the YT stall."
+    }
+   ]
+  }
+ ]
 }
