@@ -30,7 +30,7 @@
   "ee": {
    "voice": "bf_emma",
    "slot": "left",
-   "speed": 1.1,
+   "speed": 1.05,
    "phonon": "Pippa",
    "name": "ESTONIA",
    "kokoro": "am_puck"
@@ -38,7 +38,7 @@
   "lv": {
    "voice": "bf_emma",
    "slot": "right",
-   "speed": 1.1,
+   "speed": 1.05,
    "phonon": "Maeve",
    "name": "LATVIA",
    "kokoro": "am_liam"
@@ -46,7 +46,7 @@
   "un": {
    "voice": "bm_george",
    "slot": "judge",
-   "speed": 1.06,
+   "speed": 1.02,
    "phonon": "Sir Bramwell",
    "name": "JUDGE EARTH",
    "flag": "earth",
@@ -74,7 +74,7 @@
   },
   {
    "who": "ee",
-   "text": "A plaque? We're 69 years ahead. Sit down.",
+   "text": "A plaque? Bro, we are 69 years ahead. Sit down.",
    "say": "A plaque? We're sixty nine years ahead. Sit down.",
    "mood": "smug",
    "react": {
@@ -103,20 +103,20 @@
   },
   {
    "who": "ee",
-   "text": "Wait. Those are OUR guys too.",
-   "tts": "[gasp] Wait. Those are OUR guys too.",
+   "text": "Wait. WE had Blackheads too. Ours did it first.",
    "mood": "shock",
    "react": {
     "lv": "shock"
    },
-   "gap": 0.1
+   "gap": 0.1,
+   "scene": "oldtown",
+   "place": "TALLINN · 1441",
+   "tts": "[gasp] Wait. WE had Blackheads too. Ours did it first."
   },
   {
    "who": "un",
-   "text": "Same party boys. Two cities. Both trees? Burned. It's giving arson.",
+   "text": "Two guilds. Same name. Same idea. Both trees? Burned. It's giving arson.",
    "mood": "smug",
-   "scene": "oldtown",
-   "place": "TALLINN · 1441",
    "react": {
     "ee": "sad",
     "lv": "sad"
@@ -125,15 +125,15 @@
   },
   {
    "who": "un",
-   "text": "And Riga's 'tree'? Lowkey might've been a wooden pyramid.",
-   "say": "And Riga's tree? Lowkey might have been a wooden pyramid.",
+   "text": "And YOUR 'tree'? Lowkey might've been a wooden candle stand.",
+   "say": "And YOUR tree? Lowkey might have been a wooden candle stand.",
    "mood": "smug",
    "react": {
     "lv": "shock",
     "ee": "happy"
    },
    "gap": 0.03,
-   "tts": "And REE-gah's tree? Low-key, it might have been a wooden pyramid."
+   "tts": "And YOUR tree? Low-key, it might have been a wooden candle stand."
   },
   {
    "who": "lv",
