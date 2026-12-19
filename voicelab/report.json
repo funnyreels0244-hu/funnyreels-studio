@@ -1,0 +1,50 @@
+[
+ {
+  "engine": "current",
+  "i": 0,
+  "who": "ee",
+  "wer": 0.0,
+  "heard": "First Christmas tree ever, Tallinn, 1441, then we lit it on fire. No cap.",
+  "wps": 2.85,
+  "cpu_s": null,
+  "dur": 5.62,
+  "pitch_range_st": 8.0,
+  "pitch_move_st": 1.41,
+  "rate_sps": 5.11,
+  "pause_ratio": 0.13,
+  "loud_range_db": 18.9,
+  "liveliness": 8.0
+ },
+ {
+  "engine": "current",
+  "i": 1,
+  "who": "lv",
+  "wer": 0.0,
+  "heard": "Nah, nah, nah, that's straight CAP.  Riga, 1510.  We got a plaque, bro.",
+  "wps": 2.53,
+  "cpu_s": null,
+  "dur": 5.94,
+  "pitch_range_st": 8.8,
+  "pitch_move_st": 2.34,
+  "rate_sps": 5.21,
+  "pause_ratio": 0.26,
+  "loud_range_db": 20.8,
+  "liveliness": 8.8
+ },
+ {
+  "engine": "current",
+  "i": 6,
+  "who": "un",
+  "wer": 0.0,
+  "heard": "two guilds, same name, same idea, both trees burned. It's giving arson.",
+  "wps": 1.9,
+  "cpu_s": null,
+  "dur": 6.84,
+  "pitch_range_st": 30.88,
+  "pitch_move_st": 2.1,
+  "rate_sps": 5.25,
+  "pause_ratio": 0.33,
+  "loud_range_db": 21.1,
+  "liveliness": 8.9
+ }
+]
