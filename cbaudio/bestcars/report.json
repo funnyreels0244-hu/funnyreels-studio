@@ -1,0 +1,79 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "de": "am_fenrir",
+  "jp": "am_puck",
+  "un": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "de",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 1,
+   "who": "jp",
+   "text": "Respectfully... Toyota sells the most. Six years straight. Eleven million cars.",
+   "heard": "Respectfully, Toyota sells the most. Six years straight, 11 million cars.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 11.4,
+   "audio_s": 5.74
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 3,
+   "who": "jp",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 4,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 5,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 6,
+   "who": "de",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 8,
+   "who": "jp",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "text": "Ruling: Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
+   "heard": "Ruling, Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
+   "wer": 0.0,
+   "liveliness": 6.8,
+   "cpu_s": 11.9,
+   "audio_s": 6.16
+  }
+ ],
+ "flagged": []
+}

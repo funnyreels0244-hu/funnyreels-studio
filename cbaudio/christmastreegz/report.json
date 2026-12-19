@@ -1,0 +1,108 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "ee": "am_puck",
+  "lv": "am_liam",
+  "un": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "ee",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 1,
+   "who": "lv",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 2,
+   "who": "ee",
+   "text": "A plaque? We're sixty nine years ahead. Sit down.",
+   "heard": "A plaque? Bro, we are 69 years ahead. Sit down.",
+   "wer": 0.2,
+   "liveliness": 9.2,
+   "cpu_s": 7.5,
+   "audio_s": 3.5
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 4,
+   "who": "lv",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 5,
+   "who": "ee",
+   "text": "Wait. WE had Blackheads too. Ours did it first.",
+   "heard": "Wait, WE had blackheads too, ours did it first.",
+   "wer": 0.0,
+   "liveliness": 7.4,
+   "cpu_s": 8.3,
+   "audio_s": 4.06
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "text": "Two guilds. Same name. Same idea. Both trees? Burned. It's giving arson.",
+   "heard": "two guilds, same name, same idea, both trees burned. It's giving arson.",
+   "wer": 0.0,
+   "liveliness": 8.9,
+   "cpu_s": 13.0,
+   "audio_s": 6.84
+  },
+  {
+   "i": 7,
+   "who": "un",
+   "text": "And YOUR tree? Lowkey might have been a wooden candle stand.",
+   "heard": "And your tree, low key, it might have been a wooden candle stand.",
+   "wer": 0.3,
+   "liveliness": 7.1,
+   "cpu_s": 7.5,
+   "audio_s": 3.56
+  },
+  {
+   "i": 8,
+   "who": "lv",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 9,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 10,
+   "who": "ee",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 11,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  },
+  {
+   "i": 12,
+   "who": "un",
+   "wer": 0.0,
+   "kept": true
+  }
+ ],
+ "flagged": [
+  2,
+  7
+ ]
+}
