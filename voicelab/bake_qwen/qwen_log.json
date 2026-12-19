@@ -1,0 +1,45 @@
+{
+ "load_s": 49.3,
+ "lines": [
+  {
+   "key": "ct00",
+   "cpu_s": 58.4,
+   "audio_s": 6.4
+  },
+  {
+   "key": "ct01",
+   "cpu_s": 56.0,
+   "audio_s": 6.16
+  },
+  {
+   "key": "ct06",
+   "cpu_s": 92.4,
+   "audio_s": 10.32
+  },
+  {
+   "key": "ct11",
+   "cpu_s": 58.3,
+   "audio_s": 6.48
+  },
+  {
+   "key": "bc00",
+   "cpu_s": 61.5,
+   "audio_s": 6.8
+  },
+  {
+   "key": "bc03",
+   "cpu_s": 38.9,
+   "audio_s": 4.24
+  },
+  {
+   "key": "bc07",
+   "cpu_s": 21.0,
+   "audio_s": 2.24
+  },
+  {
+   "key": "bc09",
+   "cpu_s": 83.0,
+   "audio_s": 9.12
+  }
+ ]
+}

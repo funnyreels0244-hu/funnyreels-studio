@@ -1,0 +1,152 @@
+{
+ "info": {
+  "signature": "(text, repetition_penalty=1.2, min_p=0.0, top_p=0.95, audio_prompt_path=None, exaggeration=0.0, cfg_weight=0.0, temperature=0.8, top_k=1000, norm_loudness=True)",
+  "exaggeration_ignored_by_turbo": true
+ },
+ "lines": [
+  {
+   "key": "ct00",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.062,
+   "heard": "First Christmas tree ever, tollen1441, then we lit it on fire.  No cap.",
+   "cpu_s": 32.4
+  },
+  {
+   "key": "ct00",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.062,
+   "heard": "First Christmas tree ever, Talon 1441, then we lit it on fire. No cap.",
+   "cpu_s": 18.5
+  },
+  {
+   "key": "ct01",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.4,
+   "heard": "nanana that street cap rega 1510 we got a plaque bro",
+   "cpu_s": 17.9
+  },
+  {
+   "key": "ct01",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.4,
+   "heard": "nana now that's straight c.a.p. Riga 15 10. We got a plaque bro.",
+   "cpu_s": 15.9
+  },
+  {
+   "key": "ct06",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.0,
+   "heard": "Two guilds, same name, same idea. Both trees burned. It's giving arson.",
+   "cpu_s": 18.4
+  },
+  {
+   "key": "ct06",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.0,
+   "heard": "Two guilds. Same name. Same idea. Both trees burned. It's giving arson.",
+   "cpu_s": 16.6
+  },
+  {
+   "key": "ct11",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.0,
+   "heard": "Alsace 1521 they paid a guard to watch the trees receipts",
+   "cpu_s": 16.0
+  },
+  {
+   "key": "ct11",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.077,
+   "heard": "Alsace 1521 they paid a guard to watch the trees recites",
+   "cpu_s": 15.9
+  },
+  {
+   "key": "bc00",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.071,
+   "heard": "Best cars, bro, we invented the car.  Carl Benz 1886, sit down.",
+   "cpu_s": 16.5
+  },
+  {
+   "key": "bc00",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.071,
+   "heard": "Best cars, bro, we invented the car.  Carl Benz 1886, sit down.",
+   "cpu_s": 16.0
+  },
+  {
+   "key": "bc03",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.8,
+   "wer": 0.182,
+   "heard": "Ha, your car is in the shop again.  Mine started this morning.",
+   "cpu_s": 11.1
+  },
+  {
+   "key": "bc03",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 1.0,
+   "wer": 0.091,
+   "heard": "Your car is in the shop again, mine started this morning.",
+   "cpu_s": 10.4
+  },
+  {
+   "key": "bc07",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.0,
+   "heard": "2008.",
+   "cpu_s": 6.4
+  },
+  {
+   "key": "bc07",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.333,
+   "heard": "2000 E",
+   "cpu_s": 6.0
+  },
+  {
+   "key": "bc09",
+   "take": 0,
+   "temperature": 0.8,
+   "exaggeration": 0.5,
+   "wer": 0.0,
+   "heard": "ruling, Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
+   "cpu_s": 16.8
+  },
+  {
+   "key": "bc09",
+   "take": 1,
+   "temperature": 1.0,
+   "exaggeration": 0.6,
+   "wer": 0.0,
+   "heard": "ruling, Germany built the first gas car. Japan built it to last. Italy built the poster on your wall.",
+   "cpu_s": 19.1
+  }
+ ]
+}
