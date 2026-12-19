@@ -1,0 +1,124 @@
+name: voicebake
+# Dec 19 voice bake-off: 8 lines (christmastreegz 0,1,6,11 + bestcars 0,3,7,9) through Gemini TTS (free tier),
+# Chatterbox Turbo + tags, Qwen3-TTS VoiceDesign, ZONOS3-Mini (best effort) and Kokoro. Scored + 6-line A/B reels.
+# Writes ONLY media:voicelab/bake_*/ and voicelab/bake_report.*. Never touches cbaudio/, the factory, queue or posting.
+on:
+  workflow_dispatch:
+    inputs:
+      cands: { description: "comma list: gemini,cbturbo,qwen,zonos,kokoro", required: false, default: "gemini,cbturbo,qwen,zonos,kokoro" }
+permissions: { contents: write }
+jobs:
+  gemini:
+    if: contains(inputs.cands, 'gemini')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q requests
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: python3 tools/voicebake/gen_gemini.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb-gemini, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  cbturbo:
+    if: contains(inputs.cands, 'cbturbo')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          pip install -q chatterbox-tts soundfile faster-whisper librosa num2words
+          git fetch -q origin media
+          for s in christmastreegz bestcars; do mkdir -p /tmp/refs/$s
+            for f in $(git ls-tree --name-only origin/media cbaudio/$s/ | grep ref_); do git show origin/media:$f > /tmp/refs/$s/$(basename $f); done; done
+          ls -la /tmp/refs/*
+      - run: python3 tools/voicebake/gen_cbturbo.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb-cbturbo, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  qwen:
+    if: contains(inputs.cands, 'qwen')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y sox libsox-fmt-all ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+          pip list 2>/dev/null | grep -iE "torch|transformers|qwen" ; nproc; free -g
+      - run: python3 tools/voicebake/gen_qwen.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb-qwen, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  zonos:
+    if: contains(inputs.cands, 'zonos')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/voicebake/gen_zonos.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vb-zonos, path: /tmp/vb, retention-days: 3, if-no-files-found: ignore }
+  kokoro:
+    if: contains(inputs.cands, 'kokoro')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y espeak-ng >/dev/null
+          pip install -q "kokoro-onnx>=0.4,<0.5" soundfile
+          curl -sfL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sfL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - run: python3 tools/voicebake/gen_kokoro.py
+      - uses: actions/upload-artifact@v4
+        with: { name: vb-kokoro, path: /tmp/vb, retention-days: 3 }
+  score:
+    needs: [gemini, cbturbo, qwen, zonos, kokoro]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: vb-*, path: /tmp/vb, merge-multiple: true }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q librosa faster-whisper num2words soundfile pyloudnorm
+          mkdir -p /tmp/vb /tmp/vbprev; git fetch -q origin media
+          (git archive origin/media voicelab | tar -x -C /tmp/vbprev) || true
+          for x in /tmp/vbprev/voicelab/bake_*/; do [ -d "$x" ] || continue; n=$(basename $x); [ "$n" = bake_reels ] && continue
+            ls /tmp/vb/$n/*.wav >/dev/null 2>&1 || { rm -rf /tmp/vb/$n; cp -r $x /tmp/vb/$n; echo "kept previous $n"; }; done
+          [ -f /tmp/vbprev/voicelab/bake_times.json ] && cp /tmp/vbprev/voicelab/bake_times.json /tmp/vb/times_prev.json || true
+          mkdir -p /tmp/vb/bake_current
+          for k in ct:christmastreegz:00 ct:christmastreegz:01 ct:christmastreegz:06 ct:christmastreegz:11 bc:bestcars:00 bc:bestcars:03 bc:bestcars:07 bc:bestcars:09; do
+            IFS=: read p s n <<< "$k"; git show origin/media:cbaudio/$s/line$n.wav > /tmp/vb/bake_current/$p$n.wav; done
+          ls -R /tmp/vb | head -120
+          python3 tools/voicebake/score.py
+          python3 -c "import json,glob;d={};[d.update(json.load(open(f))) for f in glob.glob('/tmp/vb/times_*.json')];json.dump(d,open('/tmp/vb/bake_times.json','w'),indent=1)"
+          cat /tmp/vb/bake_report.md >> $GITHUB_STEP_SUMMARY
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p voicelab
+            for d in /tmp/vb/bake_*/; do n=$(basename $d); [ "$n" = bake_current ] && continue; rm -rf voicelab/$n; cp -r $d voicelab/$n; rm -rf voicelab/$n/takes; done
+            cp /tmp/vb/bake_report.md /tmp/vb/bake_report.json /tmp/vb/bake_times.json voicelab/
+            git add voicelab && git commit -qm "voicebake: voice bake-off (gemini, cbturbo, qwen, zonos, kokoro)" || { echo nothing; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1
