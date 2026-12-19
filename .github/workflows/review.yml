@@ -1,0 +1,42 @@
+name: review
+# Outside critic: Gemini (free AI Studio key, no billing) watches each finished video with sound and scores it.
+# Needs repo secret GEMINI_API_KEY. Writes media:review/<slug>.json. Never posts anything.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: { description: "episodes (space list)", required: true, default: "christmastreegz bestcars" }
+  workflow_run:
+    workflows: [cbrender]
+    types: [completed]
+permissions: { contents: write }
+jobs:
+  review:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: get videos
+        run: |
+          git fetch -q origin media && git worktree add -q media origin/media
+          S="${{ inputs.slugs }}"
+          if [ -z "$S" ]; then S=$(cd media && git log -1 --name-only --format= -- cc/ | grep -o 'cc_[a-z0-9]*\.mp4' | sed 's/cc_//;s/\.mp4//' | sort -u | tr '\n' ' '); fi
+          echo "SLUGS=$S" >> $GITHUB_ENV; echo "reviewing: $S"
+      - name: review
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "::error::ACTION NEEDED: add the free GEMINI_API_KEY repo secret"; exit 1; fi
+          python3 tools/cb/review.py | tee review_log.txt
+      - name: save
+        run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          cp -r review /tmp/rv
+          cd media
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p review && cp /tmp/rv/*.json review/
+            git add review && git commit -qm "review: $SLUGS" || { echo "nothing to commit"; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1
