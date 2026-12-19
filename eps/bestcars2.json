@@ -1,6 +1,6 @@
 {
- "title": "GERMANY INVENTED IT.\nJAPAN SELLS IT.",
- "badge": "COUNTRY COURT · BATTLE DAY",
+ "title": "GERMANY INVENTED THE CAR.\nJAPAN FIXED IT.",
+ "badge": "",
  "theme": {
   "seed": 52,
   "sky": [
@@ -64,46 +64,54 @@
  "v2": {
   "length_target": 22,
   "open_both_on_screen": true,
-  "loop_to_start": true
+  "loop_to_start": true,
+  "background_gag": "a tiny France ball in the garage background holding a sign '1769' (Cugnot) - silent, comment bait",
+  "hide_series_chip_at_frame0": true
  },
  "lines": [
   {
+   "who": "de",
+   "text": "It's fine. German engineering.",
+   "mood": "smug",
+   "prop": "brokencar",
+   "note": "car is visibly smoking/on fire while he says it"
+  },
+  {
    "who": "jp",
-   "text": "Your car's in the shop. AGAIN.",
-   "tts": "[chuckle] Your car's in the shop. AGAIN.",
+   "text": "It's on fire.",
    "mood": "smug",
    "react": {
     "de": "angry"
-   },
-   "prop": "brokencar"
+   }
   },
   {
    "who": "de",
-   "text": "Bro, WE invented the car! 1886!",
-   "say": "Bro, WE invented the car! Eighteen eighty six!",
+   "text": "We INVENTED the car!",
    "mood": "angry",
-   "prop": "benz1886"
+   "prop": "benz1886",
+   "place": "MANNHEIM · 1886"
   },
   {
    "who": "jp",
-   "text": "Toyota sells the most. Six years straight.",
+   "text": "Cool. We fixed it. Toyota, number one, six years straight.",
+   "tts": "Cool. We fixed it. Toyota. Number one. Six years straight.",
    "mood": "smug",
    "react": {
     "de": "shock"
    }
   },
   {
-   "who": "un",
-   "text": "ORDER! Nobody's gonna mention Italy?",
-   "mood": "neutral",
-   "enter": "it"
-  },
-  {
    "who": "it",
-   "text": "Ferrari. Sixteen F1 team titles.",
-   "tts": "Ferrari. Sixteen F one team titles.",
-   "mood": "smug",
-   "prop": "trophy2008"
+   "text": "FERRARI! Sixteen F1 team titles!",
+   "tts": "FERRARI! Sixteen F one team titles!",
+   "mood": "angry",
+   "enter": "it",
+   "prop": "trophy2008",
+   "prop_note": "year plate hidden until the 2008 line",
+   "react": {
+    "de": "shock",
+    "jp": "shock"
+   }
   },
   {
    "who": "de",
@@ -126,7 +134,8 @@
     "de": "shock",
     "jp": "happy",
     "it": "sad"
-   }
+   },
+   "note": "end back in the garage, same framing as frame 0, title returns for the last 0.5 s, Germany ends angry so the loop is seamless"
   }
  ]
 }
