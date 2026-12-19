@@ -1,0 +1,23 @@
+{
+ "title": "WHO HAD THE FIRST\nCHRISTMAS TREE?",
+ "badge": "COUNTRY COURT · CASE 37",
+ "theme": {"seed": 31, "sky": [[30, 45, 95], [110, 120, 170]], "hill": [215, 222, 238], "ground": [190, 200, 220]},
+ "cast": {
+  "ee": {"voice": "bf_emma", "slot": "left", "speed": 1.12, "phonon": "Pippa", "name": "ESTONIA"},
+  "lv": {"voice": "bf_emma", "slot": "right", "speed": 1.12, "phonon": "Maeve", "name": "LATVIA"},
+  "un": {"voice": "bm_george", "slot": "judge", "speed": 1.08, "phonon": "Sir Bramwell", "name": "JUDGE EARTH", "flag": "earth"}
+ },
+ "lines": [
+  {"who": "ee", "text": "The world's first Christmas tree? Tallinn, 1441. Then we set it on fire.", "say": "The world's first Christmas tree? Tallinn, fourteen forty one. Then we set it on fire.", "mood": "smug", "prop": "tree"},
+  {"who": "lv", "text": "WHAT?! Riga, 1510! We have a plaque in EIGHT languages!", "say": "WHAT?! Riga, fifteen ten! We have a plaque in EIGHT languages!", "mood": "angry", "react": {"ee": "smug"}},
+  {"who": "ee", "text": "A plaque. Cute. We have 69 more years.", "say": "A plaque. Cute. We have sixty nine more years.", "mood": "smug", "react": {"lv": "shock"}},
+  {"who": "un", "text": "ORDER! Who put these trees up?", "mood": "angry", "react": {"ee": "neutral", "lv": "neutral"}},
+  {"who": "lv", "text": "...a guild of single merchants. The Blackheads.", "mood": "sad", "scene": "oldtown", "place": "RIGA · 1510"},
+  {"who": "ee", "text": "...wait. Same guys.", "mood": "shock", "react": {"lv": "shock"}},
+  {"who": "un", "text": "Same party guild. Two cities. Two bonfires.", "mood": "smug", "scene": "oldtown", "place": "TALLINN · 1441", "react": {"ee": "sad", "lv": "sad"}},
+  {"who": "un", "text": "And Riga's 'tree' might've been a wooden pyramid.", "say": "And Riga's tree might have been a wooden pyramid.", "mood": "smug", "react": {"lv": "shock", "ee": "happy"}},
+  {"who": "lv", "text": "It was FESTIVE wood!", "mood": "angry"},
+  {"who": "un", "text": "Oldest written record? Sélestat, Alsace, 1521. They paid a guard to watch the trees.", "say": "Oldest written record? Sélestat, Alsace, fifteen twenty one. They paid a guard to watch the trees.", "mood": "happy", "react": {"ee": "shock", "lv": "shock"}},
+  {"who": "un", "text": "Alsace wins. You two get a fire extinguisher.", "mood": "happy", "react": {"ee": "sad", "lv": "angry"}}
+ ]
+}
