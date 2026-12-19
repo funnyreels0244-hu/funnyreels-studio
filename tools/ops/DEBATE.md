@@ -5,6 +5,8 @@ Asem is the president, Claude the mayor, the scheduled jobs are the workers. Eve
 ## ASEM'S APPROVAL GATE (highest priority, Dec 19)
 Read tools/ops/approval.json first. YouTube, Instagram and TikTok workers may ONLY post or schedule items whose post date (America/New_York) is on or before "approved_through". Anything later stays 'pending' and waits; write "waiting for Asem's check" in your village entry. Never move approved_through yourself; only Asem does (or Claude on his explicit say-so). Making, rendering and queueing videos is still fine; only publishing waits. The Mayor and Strategist must never fire or re-queue a post past this date either.
 
+Extra (Dec 19 evening, after the review): the gate covers each VIDEO, not just its date. A queue entry with status "held_for_asem" or "held_old_look" is never posted, swapped into another slot or re-dated by any worker. The swap rule above only uses entries whose status is exactly "pending". "Asem's say-so" means his own words in chat, logged in approval.json with a quote and time.
+
 ## The one question for every piece of work
 Does this help the business: more views, more followers/subscribers, more money, or real channel growth? A score is about that and nothing else.
 
