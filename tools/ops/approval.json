@@ -1,0 +1,5 @@
+{
+ "note": "Asem's posting approval gate (Dec 19). Posting workers may only post/schedule items whose post date (ET) is on or before approved_through. Only Asem (or Claude on his explicit say-so in chat) moves this date forward after he has checked the videos.",
+ "approved_through": "2026-12-20",
+ "approved_by": "Asem (voice, Dec 19 1:33 PM): today and tomorrow OK; from Mon Dec 21 nothing posts until he checks the new videos"
+}
