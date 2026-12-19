@@ -889,7 +889,8 @@ def load_line_audio(path, tempo):
     tmp = path + f".t{tempo}.wav"
     if not os.path.exists(tmp):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af",
-                        f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={tempo}",
+                        f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                        f"silenceremove=stop_periods=-1:stop_duration=0.16:stop_threshold=-42dB:stop_silence=0.1,atempo={tempo}",  # Dec 19: squeeze long mid-line pauses to ~0.1 s (energy)
                         "-ar", str(SR), "-ac", "1", tmp], check=True)
     a, sr = sf.read(tmp, dtype="float32")
     return a
@@ -960,7 +961,10 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
     radius = {"left": 205, "right": 205, "judge": 132}
     # ---- voices
     if audio_dir:
-        clips = [load_line_audio(os.path.join(audio_dir, f"line{i:02d}.wav"), tempo) for i in range(len(ep["lines"]))]
+        def _tempo(ln):  # Dec 19: per-character speed finally applies (Asem: delivery felt slow, "like reading a book")
+            c = ep["cast"].get(ln["who"], {})
+            return round(float(ln.get("tempo") or ep.get("tempo") or (c.get("speed") if c.get("speed", 0) >= 1.0 else 0) or tempo), 3)
+        clips = [load_line_audio(os.path.join(audio_dir, f"line{i:02d}.wav"), _tempo(ln)) for i, ln in enumerate(ep["lines"])]
     else:
         clips = kokoro_lines(ep)
     lines, t = [], 0.0
