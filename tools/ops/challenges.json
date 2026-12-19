@@ -1,5 +1,5 @@
 {
- "note": "Open challenges raised by the Critic. Workers fix the ones aimed at them and set status 'answered' with what they changed. The Critic re-checks: 'closed' if fixed, or argues again with more evidence (max 3 rounds, then the Mayor decides at the midnight town meeting).",
+ "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+.",
  "updated": "2026-12-19T17:56:41Z",
  "challenges": []
 }
