@@ -1,0 +1,32 @@
+name: scout
+# Country Court topic scout: free public signals (Wikipedia pageviews, Reddit JSON, YouTube RSS, calendar)
+# -> tools/ops/topic_ideas.json. No keys, no paid APIs.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 5 * * *"   # ~05:07 UTC daily, before the nightly factory picks a topic
+permissions: { contents: write }
+concurrency: { group: scout, cancel-in-progress: false }
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q requests mwviews
+      - run: python3 tools/topics/scout.py
+      - name: commit topic_ideas.json
+        run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          cp tools/ops/topic_ideas.json /tmp/topic_ideas.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/topic_ideas.json tools/ops/topic_ideas.json
+            git add tools/ops/topic_ideas.json
+            git commit -qm "scout: topic ideas $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+            git push -q origin HEAD:main && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed after 5 tries"; exit 1
