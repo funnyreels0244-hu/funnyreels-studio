@@ -627,6 +627,20 @@
    "time": "18:00",
    "slug": "fakenames",
    "status": "metricool:470812944"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "slug": "tt_basketball_caesar_pavlova",
+   "status": "scheduled_tt:tt_basketball_caesar_pavlova metricool:476155273"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "slug": "tikka",
+   "status": "scheduled_tt:tikka metricool:476155290"
   }
  ],
  "tt_used": [
@@ -651,6 +665,10 @@
   "frenchthings",
   "tempura",
   "croissantappeal",
-  "fakenames"
+  "fakenames",
+  "basketball",
+  "caesar",
+  "pavlova",
+  "tikka"
  ]
 }
