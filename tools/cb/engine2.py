@@ -966,7 +966,7 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
         dur = len(a) / SR
         lines.append(dict(ln, start=t, end=t + dur, audio=a))
         t += dur + (ln["gap"] if "gap" in ln else turn_gap(ln, src[i + 1] if i + 1 < len(src) else None, cast, vrng))
-    total = t + ep.get("tail", 1.4)  # Dec 19: room for a real ending card (Asem: videos ended without an ending)
+    total = t + ep.get("tail", 0.6)  # Dec 19: last word always finishes, then a quick cut back to frame 1 so the Short loops (critic: a dead-air card kills rewatches)
     for i, ln in enumerate(lines):
         ln["until"] = lines[i + 1]["start"] if i + 1 < len(lines) else total
         # mouth envelope (per video frame)
@@ -1272,17 +1272,16 @@ def render(ep, out_path, audio_dir=None, tempo=1.05, work="work"):
             draw_bubble(frame, ln["text"], max(1, shown), ax, ay, side, pop=pop, min_y=hdr_bottom)
         d = ImageDraw.Draw(frame)
         d.text((W / 2, H - 52), "@funnyreels · ai voices", font=font(F_BODY, 28), fill=(255, 255, 255, 210), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0))
-        end_in = tt - (lines[-1]["end"] + 0.15)
-        if end_in > 0:  # ending card: the case closes with a clear call to vote, then loops
-            pe = back_out(clamp(end_in / 0.3))
-            bw_, bh_ = int(820 * pe), int(190 * pe)
+        v_in = tt - (lines[-1]["start"] + 0.35)
+        if v_in > 0:  # verdict overlay rides on the final line (no separate end card, so the loop stays tight)
+            pe = back_out(clamp(v_in / 0.25))
+            bw_, bh_ = int(700 * pe), int(96 * pe)
             if bw_ > 20:
                 card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd_ = ImageDraw.Draw(card)
-                y0_ = H * 0.885
-                cd_.rounded_rectangle((W / 2 - bw_ / 2, y0_ - bh_ / 2, W / 2 + bw_ / 2, y0_ + bh_ / 2), radius=36, fill=(255, 205, 40, 245), outline=(28, 26, 22, 255), width=8)
+                y0_ = H * 0.905
+                cd_.rounded_rectangle((W / 2 - bw_ / 2, y0_ - bh_ / 2, W / 2 + bw_ / 2, y0_ + bh_ / 2), radius=28, fill=(255, 205, 40, 240), outline=(28, 26, 22, 255), width=6)
                 if pe > 0.85:
-                    cd_.text((W / 2, y0_ - 32), "CASE CLOSED?", font=font(F_HEAD, 74), fill=(28, 26, 22), anchor="mm")
-                    cd_.text((W / 2, y0_ + 44), "comment your verdict below", font=font(F_BODY, 40), fill=(28, 26, 22), anchor="mm")
+                    cd_.text((W / 2, y0_), "YOUR VERDICT? COMMENT BELOW", font=font(F_HEAD, 52), fill=(28, 26, 22), anchor="mm")
                 frame.alpha_composite(card)
         ff.stdin.write(frame.convert("RGB").tobytes())
         if fi % FPS == 0:
