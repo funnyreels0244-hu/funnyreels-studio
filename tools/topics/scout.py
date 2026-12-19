@@ -299,10 +299,30 @@ def wiki_signal(seed):
 
 
 # ---------- b) Reddit ----------
+def reddit_auth():
+    """Optional: Reddit's official free app-only OAuth. Anonymous JSON is 403 from cloud IPs (GitHub Actions).
+    Set repo secrets REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET (free 'script' app at reddit.com/prefs/apps)."""
+    cid, sec = os.environ.get("REDDIT_CLIENT_ID"), os.environ.get("REDDIT_CLIENT_SECRET")
+    if not (cid and sec):
+        return "https://www.reddit.com/r/", {}, "anonymous"
+    r = None
+    try:
+        r = S.post("https://www.reddit.com/api/v1/access_token", auth=(cid, sec),
+                   data={"grant_type": "client_credentials"}, timeout=25)
+        tok = r.json().get("access_token") if r.status_code == 200 else None
+    except Exception:
+        tok = None
+    if not tok:
+        return "https://www.reddit.com/r/", {}, f"oauth failed (HTTP {getattr(r, 'status_code', '?')}), anonymous"
+    return "https://oauth.reddit.com/r/", {"Authorization": "bearer " + tok}, "oauth app-only"
+
+
 def reddit_posts():
     posts, status = [], {}
+    base, auth, mode = reddit_auth()
+    status["_mode"] = mode
     for feed in REDDIT_FEEDS:
-        r = get("https://www.reddit.com/r/" + feed, headers={"Accept": "application/json"})
+        r = get(base + feed, headers={"Accept": "application/json", **auth})
         code = r.status_code if r is not None else "error"
         status[feed.split("?")[0]] = code
         if r is not None and r.status_code == 200:
