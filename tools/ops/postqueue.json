@@ -739,7 +739,7 @@
    "time": "18:00",
    "pf": "yt",
    "slug": "mulledwine",
-   "status": "pending",
+   "status": "held_old_look",
    "by": "factory 2026-12-20"
   },
   {
@@ -747,7 +747,7 @@
    "time": "18:00",
    "pf": "ig",
    "slug": "mulledwine",
-   "status": "pending",
+   "status": "held_old_look",
    "by": "factory 2026-12-20"
   },
   {
@@ -755,7 +755,7 @@
    "time": "18:00",
    "pf": "yt",
    "slug": "eggnog",
-   "status": "pending",
+   "status": "held_old_look",
    "by": "factory 2026-12-20"
   },
   {
@@ -763,7 +763,7 @@
    "time": "18:00",
    "pf": "ig",
    "slug": "eggnog",
-   "status": "pending",
+   "status": "held_old_look",
    "by": "factory 2026-12-20"
   },
   {
@@ -771,7 +771,7 @@
    "time": "12:00",
    "pf": "yt",
    "slug": "kingcake",
-   "status": "pending",
+   "status": "held_old_look",
    "by": "factory 2026-12-20"
   },
   {
@@ -779,7 +779,7 @@
    "time": "12:00",
    "pf": "ig",
    "slug": "kingcake",
-   "status": "pending",
+   "status": "held_old_look",
    "by": "factory 2026-12-20"
   },
   {
@@ -789,6 +789,78 @@
    "slug": "none",
    "status": "held_gate",
    "note": "tiktok 2026-12-20T09:19:09Z: 0 of 4. No unused case passes: christmastree/santabones marked dont-post, christmastreegz/bestcars held_for_asem, mulledwine/eggnog/kingcake open debates 6-7."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-21",
+   "time": "10:00",
+   "slug": "xmas_tree",
+   "status": "metricool:477359426",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-21",
+   "time": "12:00",
+   "slug": "xmas_tree",
+   "status": "metricool:477360049",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-21",
+   "time": "12:00",
+   "slug": "xmas_tree",
+   "status": "metricool:477360064",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-21",
+   "time": "13:00",
+   "slug": "xmas_santabones",
+   "status": "metricool:477359484",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-21",
+   "time": "15:00",
+   "slug": "xmas_santabones",
+   "status": "metricool:477360077",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "slug": "xmas_whatif_rudolph",
+   "status": "metricool:477359512",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "slug": "xmas_whatif_rudolph",
+   "status": "metricool:477360094",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "slug": "xmas_whatif_rudolph",
+   "status": "metricool:477360111",
+   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
+  },
+  {
+   "pf": "all",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "slug": "xmas_teaser",
+   "status": "metricool:477354823+story:477354837",
+   "note": "teaser approved by Asem Dec 20 1:48 PM"
   }
  ],
  "tt_used": [
