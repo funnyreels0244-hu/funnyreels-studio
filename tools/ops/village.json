@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-20T00:58:10Z",
+ "updated": "2026-12-20T01:35:17Z",
  "workers": {
   "factory": {
    "at": "2026-12-19T17:56:41Z",
@@ -48,15 +48,14 @@
    ]
   },
   "comments": {
-   "at": "2026-12-19T22:45:46Z",
-   "doing": "Next check tomorrow's first run; retry YouTube when quota resets.",
-   "last": "Dec 19 5:34 PM: YouTube quota used up (0 read); IG 21 comments seen, 2 replies posted, no shoutout (IG hides usernames).",
+   "at": "2026-12-20T01:35:17Z",
+   "doing": "Next check on tomorrow's first run; retry YouTube after the quota resets (midnight PT).",
+   "last": "Dec 19 8:34 PM: YT quota used up (0 read); IG 25 comments checked, 0 new, 0 replies needed, no shoutout.",
    "needs_asem": null,
    "screen": [
-    "IG pasta: 'pasta and noodles are different'",
-    "we said: court agrees, al-idrisi's sicily shipped dried pasta in 1154",
-    "meatballs 'i was joking' -> 'haha all good'",
-    "YouTube: quota exceeded, retry next run",
+    "IG: every real comment already has 1 reply",
+    "tempura, kiwi, horn reels: 0 comments yet",
+    "YouTube: quota exceeded, retry tomorrow",
     "no open debates for comments"
    ]
   },
