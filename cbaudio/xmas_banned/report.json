@@ -1,0 +1,110 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "eng": "bm_lewis",
+  "ma": "am_liam"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "eng",
+   "text": "Christmas is now ILLEGAL.",
+   "heard": "Christmas is now illegal.",
+   "wer": 0.0,
+   "liveliness": 7.8,
+   "cpu_s": 5.5,
+   "audio_s": 1.74
+  },
+  {
+   "i": 1,
+   "who": "ma",
+   "text": "Canterbury's rioting. People call it the Plum Pudding Riots.",
+   "heard": "Canterbury's rioting. People call it the plum pudding riots.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 9.4,
+   "audio_s": 4.1
+  },
+  {
+   "i": 2,
+   "who": "eng",
+   "text": "...that sounds delicious.",
+   "heard": "That sounds delicious.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 5.9,
+   "audio_s": 1.86
+  },
+  {
+   "i": 3,
+   "who": "ma",
+   "text": "Amateur. Watch me ban it harder.",
+   "heard": "Amateur. Watch me ban it harder.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 6.1,
+   "audio_s": 2.3
+  },
+  {
+   "i": 4,
+   "who": "ma",
+   "text": "Massachusetts, 1659. Christmas? Five shilling fine.",
+   "heard": "Massachusetts 1659 Christmas five shilling fine.",
+   "wer": 0.0,
+   "liveliness": 8.2,
+   "cpu_s": 8.8,
+   "audio_s": 3.9
+  },
+  {
+   "i": 5,
+   "who": "eng",
+   "text": "Nice. How many people paid?",
+   "heard": "Nice. How many people paid?",
+   "wer": 0.0,
+   "liveliness": 5.6,
+   "cpu_s": 6.0,
+   "audio_s": 2.02
+  },
+  {
+   "i": 6,
+   "who": "ma",
+   "text": "...historians found no record of anyone.",
+   "heard": "Historians found no record of anyone.",
+   "wer": 0.0,
+   "liveliness": 9.6,
+   "cpu_s": 6.1,
+   "audio_s": 2.5
+  },
+  {
+   "i": 7,
+   "who": "eng",
+   "text": "1660. King's back. So is Christmas!",
+   "heard": "1660. King's back, so is Christmas.",
+   "wer": 0.0,
+   "liveliness": 6.9,
+   "cpu_s": 8.9,
+   "audio_s": 3.66
+  },
+  {
+   "i": 8,
+   "who": "eng",
+   "text": "1681. Massachusetts, drop your ban.",
+   "heard": "1681, Massachusetts, drop your ban.",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 8.2,
+   "audio_s": 3.26
+  },
+  {
+   "i": 9,
+   "who": "ma",
+   "text": "Fine. 1856. Christmas is now a legal holiday.",
+   "heard": "Fine, 1856, Christmas is now a legal holiday.",
+   "wer": 0.0,
+   "liveliness": 9.8,
+   "cpu_s": 8.7,
+   "audio_s": 3.82
+  }
+ ],
+ "flagged": []
+}
