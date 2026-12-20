@@ -545,14 +545,16 @@
    "time": "10:00",
    "pf": "yt",
    "slug": "pastaappeal",
-   "status": "pending"
+   "status": "held_debate",
+   "note": "youtube 2026-12-20T08:42:10Z: not uploaded, open debate C-20261219-6 under 9.5; no ungated swap (all other YT entries held or after approved_through 12-20)"
   },
   {
    "date": "2026-12-20",
    "time": "13:00",
    "pf": "yt",
    "slug": "frenchthings",
-   "status": "pending"
+   "status": "held_debate",
+   "note": "youtube 2026-12-20T08:42:10Z: not uploaded, open debate C-20261219-4 under 9.5; no ungated swap (all other YT entries held or after approved_through 12-20)"
   },
   {
    "pf": "tt",
@@ -587,7 +589,8 @@
    "time": "18:00",
    "pf": "yt",
    "slug": "golf",
-   "status": "pending"
+   "status": "held_debate",
+   "note": "youtube 2026-12-20T08:42:10Z: not uploaded, open debate C-20261219-7 under 9.5; no ungated swap (all other YT entries held or after approved_through 12-20)"
   },
   {
    "date": "2026-12-21",
