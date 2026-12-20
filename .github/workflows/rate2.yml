@@ -1,0 +1,31 @@
+name: rate2
+# Several free Gemini models rate two videos (personal + predicted human score). Writes media:rate2/. Never posts.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "A=<drive id> B=<drive id>", required: true }
+      models: { description: "space list", required: false, default: "gemini-3.5-flash gemini-3.8-flash gemini-3.5-flash-lite" }
+permissions: { contents: write }
+jobs:
+  rate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IDS: ${{ inputs.ids }}
+          MODELS: ${{ inputs.models }}
+        run: python3 tools/qa/rate2.py | tee rate2_log.txt
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          mkdir -p /tmp/r2 && cp rate2/*.json rate2_log.txt /tmp/r2/
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p rate2 && cp /tmp/r2/* rate2/
+            git add rate2 && git commit -qm "rate2" || exit 0
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          exit 1
