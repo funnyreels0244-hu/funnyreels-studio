@@ -97,7 +97,7 @@
   },
   {
    "who": "ca",
-   "text": "No red nose? Free presents!",
+   "text": "No red nose? Santa's lost. I get the gifts!",
    "mood": "happy",
    "place": "CHRISTMAS EVE · NO RUDOLPH",
    "note": "thick fog, sleigh lost; presents raining into Canada"
@@ -105,6 +105,7 @@
   {
    "who": "us",
    "text": "I got a SNOW SHOVEL.",
+   "tts": "I got a snow shovel.",
    "mood": "angry",
    "prop": "shovel"
   },
