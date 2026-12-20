@@ -1,0 +1,113 @@
+{
+ "model": "mistralai/Voxtral-Mini-3B-2507",
+ "results": {
+  "tree_1": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": null,
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 120.5
+  },
+  "tree_2": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": null,
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 120.1
+  },
+  "tree_3": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": null,
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 120.5
+  },
+  "tree_4": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": null,
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 120.7
+  },
+  "tree_5": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": null,
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 121.0
+  },
+  "reel_1": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": "...",
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 121.0
+  },
+  "reel_2": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 7,
+   "music_sfx_never_cover_words": 7,
+   "overall_audio": 8,
+   "swipe_second": "...",
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 120.8
+  },
+  "reel_3": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": null,
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 121.1
+  },
+  "reel_4": {
+   "sounds_human_not_ai": 9,
+   "characters_distinct": 8,
+   "energy_fits_line": 8,
+   "punchlines_land": 8,
+   "music_sfx_never_cover_words": 8,
+   "overall_audio": 8,
+   "swipe_second": "...",
+   "most_robotic_moment": "...",
+   "best_moment": "...",
+   "cpu_s": 121.5
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3.5-flash-lite",
+  null
+ ],
+ "personas": [
+  "scroller",
+  "animator",
+  "director"
+ ],
+ "items": {
+  "tree_1": {
+   "real_people_acting": 4.63,
+   "characters_distinct": 6.93,
+   "energy_fits_line": 6.65,
+   "punchlines_land": 6.08,
+   "music_sfx_never_cover_words": 7.95,
+   "glitch_free": 7.23,
+   "sounds_human_not_ai": 4.52,
+   "overall_audio": 5.88,
+   "predicted_average_viewer_rating": 6.37,
+   "watched_to_end_share": 0.83,
+   "median_swipe_second": 12.0,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.65,
+    "gemini-3.6-flash": 8.0,
+    "gemini-3.5-flash-lite": 5.33
+   },
+   "model_spread": 2.67,
+   "disagree": true,
+   "n": 6
+  },
+  "tree_2": {
+   "real_people_acting": 4.0,
+   "characters_distinct": 6.08,
+   "energy_fits_line": 6.13,
+   "punchlines_land": 5.58,
+   "music_sfx_never_cover_words": 7.43,
+   "glitch_free": 6.25,
+   "sounds_human_not_ai": 3.2,
+   "overall_audio": 4.9,
+   "predicted_average_viewer_rating": 5.68,
+   "watched_to_end_share": 1.0,
+   "median_swipe_second": null,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.6,
+    "gemini-3.6-flash": 5.0,
+    "gemini-3.5-flash-lite": 4.6
+   },
+   "model_spread": 1.0,
+   "disagree": false,
+   "n": 6
+  },
+  "tree_3": {
+   "real_people_acting": 3.85,
+   "characters_distinct": 6.62,
+   "energy_fits_line": 6.32,
+   "punchlines_land": 5.97,
+   "music_sfx_never_cover_words": 8.0,
+   "glitch_free": 7.4,
+   "sounds_human_not_ai": 3.6,
+   "overall_audio": 5.32,
+   "predicted_average_viewer_rating": 6.18,
+   "watched_to_end_share": 1.0,
+   "median_swipe_second": null,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.15,
+    "gemini-3.6-flash": 7.0,
+    "gemini-3.5-flash-lite": 4.87
+   },
+   "model_spread": 2.13,
+   "disagree": true,
+   "n": 6
+  },
+  "tree_4": {
+   "real_people_acting": 4.3,
+   "characters_distinct": 6.68,
+   "energy_fits_line": 6.7,
+   "punchlines_land": 6.17,
+   "music_sfx_never_cover_words": 8.3,
+   "glitch_free": 7.38,
+   "sounds_human_not_ai": 3.73,
+   "overall_audio": 5.53,
+   "predicted_average_viewer_rating": 6.55,
+   "watched_to_end_share": 1.0,
+   "median_swipe_second": null,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.35,
+    "gemini-3.6-flash": 7.2,
+    "gemini-3.5-flash-lite": 5.1
+   },
+   "model_spread": 2.1,
+   "disagree": true,
+   "n": 6
+  },
+  "tree_5": {
+   "real_people_acting": 4.33,
+   "characters_distinct": 6.73,
+   "energy_fits_line": 6.5,
+   "punchlines_land": 6.13,
+   "music_sfx_never_cover_words": 7.93,
+   "glitch_free": 7.4,
+   "sounds_human_not_ai": 4.32,
+   "overall_audio": 5.77,
+   "predicted_average_viewer_rating": 6.57,
+   "watched_to_end_share": 1.0,
+   "median_swipe_second": null,
+   "overall_by_model": {
+    "gemini-3.6-flash": 6.0,
+    "gemini-3.5-flash-lite": 5.53
+   },
+   "model_spread": 0.47,
+   "disagree": false,
+   "n": 6
+  },
+  "reel_1": {
+   "real_people_acting": 3.25,
+   "characters_distinct": 6.0,
+   "energy_fits_line": 5.75,
+   "punchlines_land": 5.25,
+   "music_sfx_never_cover_words": 9.0,
+   "glitch_free": 9.0,
+   "sounds_human_not_ai": 2.75,
+   "overall_audio": 4.8,
+   "predicted_average_viewer_rating": 5.5,
+   "watched_to_end_share": 0.5,
+   "median_swipe_second": 14.0,
+   "overall_by_model": {
+    "gemini-3.6-flash": 5.5,
+    "gemini-3.5-flash-lite": 4.1
+   },
+   "model_spread": 1.4,
+   "disagree": false,
+   "n": 2
+  },
+  "reel_2": {
+   "real_people_acting": 2.75,
+   "characters_distinct": 4.75,
+   "energy_fits_line": 4.75,
+   "punchlines_land": 4.0,
+   "music_sfx_never_cover_words": 8.75,
+   "glitch_free": 7.0,
+   "sounds_human_not_ai": 2.75,
+   "overall_audio": 4.0,
+   "predicted_average_viewer_rating": 4.25,
+   "watched_to_end_share": 0.5,
+   "median_swipe_second": 11.0,
+   "overall_by_model": {
+    "gemini-3.6-flash": 5.5,
+    "gemini-3.5-flash-lite": 2.5
+   },
+   "model_spread": 3.0,
+   "disagree": true,
+   "n": 2
+  },
+  "reel_3": {
+   "real_people_acting": 4.65,
+   "characters_distinct": 5.1,
+   "energy_fits_line": 5.25,
+   "punchlines_land": 4.2,
+   "music_sfx_never_cover_words": 7.9,
+   "glitch_free": 5.25,
+   "sounds_human_not_ai": 4.0,
+   "overall_audio": 4.65,
+   "predicted_average_viewer_rating": 4.9,
+   "watched_to_end_share": 0.5,
+   "median_swipe_second": 12.0,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.8,
+    "gemini-3.5-flash-lite": 3.5
+   },
+   "model_spread": 2.3,
+   "disagree": true,
+   "n": 2
+  },
+  "reel_4": {
+   "real_people_acting": 3.45,
+   "characters_distinct": 5.1,
+   "energy_fits_line": 4.85,
+   "punchlines_land": 3.9,
+   "music_sfx_never_cover_words": 7.85,
+   "glitch_free": 7.95,
+   "sounds_human_not_ai": 3.05,
+   "overall_audio": 4.25,
+   "predicted_average_viewer_rating": 4.65,
+   "watched_to_end_share": 0.5,
+   "median_swipe_second": 9.0,
+   "overall_by_model": {
+    "gemini-3.8-flash": 4.7,
+    "gemini-3.5-flash-lite": 3.8
+   },
+   "model_spread": 0.9,
+   "disagree": false,
+   "n": 2
+  },
+  "ref_ai_2": {
+   "real_people_acting": 3.07,
+   "characters_distinct": 5.6,
+   "energy_fits_line": 6.12,
+   "punchlines_land": 4.47,
+   "music_sfx_never_cover_words": 6.45,
+   "glitch_free": 6.03,
+   "sounds_human_not_ai": 2.88,
+   "overall_audio": 4.43,
+   "predicted_average_viewer_rating": 4.93,
+   "watched_to_end_share": 0.17,
+   "median_swipe_second": 14.0,
+   "overall_by_model": {
+    "gemini-3.8-flash": 4.95,
+    "gemini-3.6-flash": 4.2,
+    "gemini-3.5-flash-lite": 4.17
+   },
+   "model_spread": 0.78,
+   "disagree": false,
+   "n": 6
+  },
+  "ref_human_1": {
+   "real_people_acting": 7.6,
+   "characters_distinct": 8.08,
+   "energy_fits_line": 7.75,
+   "punchlines_land": 7.25,
+   "music_sfx_never_cover_words": 8.32,
+   "glitch_free": 7.72,
+   "sounds_human_not_ai": 7.38,
+   "overall_audio": 7.5,
+   "predicted_average_viewer_rating": 7.37,
+   "watched_to_end_share": 0.83,
+   "median_swipe_second": 23.0,
+   "overall_by_model": {
+    "gemini-3.6-flash": 7.87,
+    "gemini-3.5-flash-lite": 7.13
+   },
+   "model_spread": 0.74,
+   "disagree": false,
+   "n": 6
+  }
+ },
+ "best_tree": "tree_1",
+ "monday": "tree_2",
+ "opponent": "ref_ai_1",
+ "head_to_head": {
+  "vs_monday/natural": {
+   "ours_votes": 4,
+   "other_votes": 0,
+   "ties_or_errors": 0,
+   "models_consistent_win": 2,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_monday/keep_watching": {
+   "ours_votes": 3,
+   "other_votes": 1,
+   "ties_or_errors": 0,
+   "models_consistent_win": 1,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_other_channel/natural": {
+   "ours_votes": 0,
+   "other_votes": 0,
+   "ties_or_errors": 4,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_other_channel/keep_watching": {
+   "ours_votes": 0,
+   "other_votes": 0,
+   "ties_or_errors": 4,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_other_channel/human": {
+   "ours_votes": 0,
+   "other_votes": 0,
+   "ties_or_errors": 4,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 2
+  }
+ },
+ "key": {
+  "reels": {
+   "reel_1": "D_design_cbx",
+   "reel_2": "A_control",
+   "reel_3": "B_design_turbo",
+   "reel_4": "C_design_qwen"
+  },
+  "tree": {
+   "tree_1": "B_design_turbo",
+   "tree_2": "M_monday",
+   "tree_3": "A_control",
+   "tree_4": "D_design_cbx",
+   "tree_5": "C_design_qwen"
+  }
+ },
+ "refs": [
+  {
+   "id": "ref_ai_1",
+   "url": "https://www.youtube.com/watch?v=1X_7Sx7-cj4",
+   "label": "other channel, countryballs, description credits ElevenLabs AI voice"
+  },
+  {
+   "id": "ref_ai_2",
+   "url": "https://www.youtube.com/watch?v=F5mCJ0z4he4",
+   "label": "other channel, countryballs, description credits ElevenLabs AI voice"
+  },
+  {
+   "id": "ref_human_1",
+   "url": "https://www.youtube.com/watch?v=5jMz8ue5MZQ",
+   "label": "other channel, animated comedy with a human voice cast (Chikn Nuggit)"
+  }
+ ]
+}

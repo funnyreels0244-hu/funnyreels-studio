@@ -1,0 +1,147 @@
+available: {"other": ["gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-4-helium", "gemini-3.5-transcribe", "gemini-helium", "gemini-transcribe-1"], "flash": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest", "gemini-omni-1.1-flash", "gemini-omni-1.2-flash", "gemini-omni-flash-preview"], "lite": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"], "pro": ["gemini-3.1-pro-preview", "gemini-3.1-pro-preview-customtools", "gemini-2.5-pro", "gemini-pro-latest"]}
+uploaded tree_1.mp4
+uploaded tree_2.mp4
+uploaded tree_3.mp4
+uploaded tree_4.mp4
+uploaded tree_5.mp4
+uploaded reel_1.mp3
+uploaded reel_2.mp3
+uploaded reel_3.mp3
+uploaded reel_4.mp3
+gemini-3.8-flash scroller ref_ai_1 {"error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"}
+gemini-3.5-flash-lite animator tree_2 {"real_people_acting": 6.5, "characters_distinct": 7.0, "energy_fits_line": 7.5, "punchlines_land": 7.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.0, "sounds_human_not_ai": 5.0, "overall_au
+gemini-3.5-flash-lite scroller ref_ai_1 {"error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"}
+gemini-3.5-flash-lite animator tree_3 {"real_people_acting": 4.5, "characters_distinct": 6.0, "energy_fits_line": 7.0, "punchlines_land": 6.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.5, "sounds_human_not_ai": 5.0, "overall_au
+gemini-3.5-flash-lite director reel_4 {"real_people_acting": 3.5, "characters_distinct": 4.0, "energy_fits_line": 4.5, "punchlines_land": 3.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.5, "sounds_human_not_ai": 3.0, "overall_au
+gemini-3.5-flash-lite director tree_1 {"real_people_acting": 3.0, "characters_distinct": 5.5, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 8.5, "glitch_free": 6.5, "sounds_human_not_ai": 3.0, "overall_au
+gemini-3.5-flash-lite animator ref_human_1 {"real_people_acting": 3.0, "characters_distinct": 5.0, "energy_fits_line": 4.0, "punchlines_land": 3.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 2.0, "sounds_human_not_ai": 1.0, "overall_au
+gemini-3.5-flash-lite scroller tree_3 {"real_people_acting": 2.5, "characters_distinct": 6.0, "energy_fits_line": 5.0, "punchlines_land": 5.5, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.5, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.5-flash-lite director tree_2 {"real_people_acting": 3.0, "characters_distinct": 5.0, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.5-flash-lite animator tree_4 {"real_people_acting": 7.5, "characters_distinct": 8.0, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.0, "sounds_human_not_ai": 6.5, "overall_au
+gemini-3.5-flash-lite director reel_1 {"real_people_acting": 3.5, "characters_distinct": 4.0, "energy_fits_line": 5.0, "punchlines_land": 4.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.5, "sounds_human_not_ai": 3.0, "overall_au
+gemini-3.5-flash-lite scroller ref_human_1 {"real_people_acting": 9.5, "characters_distinct": 9.8, "energy_fits_line": 9.6, "punchlines_land": 9.2, "music_sfx_never_cover_words": 9.5, "glitch_free": 10.0, "sounds_human_not_ai": 9.8, "overall_a
+gemini-3.5-flash-lite scroller tree_2 {"real_people_acting": 2.0, "characters_distinct": 5.0, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 4.0, "sounds_human_not_ai": 1.0, "overall_au
+gemini-3.5-flash-lite director ref_ai_1 {"error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"}
+[gemini-3.1-pro-preview] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3.5-flash-lite scroller tree_5 {"real_people_acting": 2.0, "characters_distinct": 6.0, "energy_fits_line": 5.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.5-flash-lite animator tree_5 {"real_people_acting": 7.5, "characters_distinct": 8.0, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.0, "sounds_human_not_ai": 7.0, "overall_au
+gemini-3.5-flash-lite director tree_3 {"real_people_acting": 2.5, "characters_distinct": 6.0, "energy_fits_line": 6.5, "punchlines_land": 5.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.5-flash-lite director tree_5 {"real_people_acting": 3.0, "characters_distinct": 5.5, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.0, "sounds_human_not_ai": 3.5, "overall_au
+gemini-3.8-flash director tree_4 {"real_people_acting": 4.2, "characters_distinct": 6.8, "energy_fits_line": 5.5, "punchlines_land": 5.2, "music_sfx_never_cover_words": 6.6, "glitch_free": 6.7, "sounds_human_not_ai": 4.0, "overall_au
+gemini-3.5-flash-lite scroller tree_4 {"real_people_acting": 3.0, "characters_distinct": 6.0, "energy_fits_line": 7.0, "punchlines_land": 6.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.0, "sounds_human_not_ai": 2.5, "overall_au
+gemini-3.5-flash-lite animator tree_1 {"real_people_acting": 7.5, "characters_distinct": 8.0, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.0, "sounds_human_not_ai": 7.5, "overall_au
+gemini-3.5-flash-lite scroller ref_ai_2 {"real_people_acting": 2.0, "characters_distinct": 4.0, "energy_fits_line": 6.0, "punchlines_land": 3.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 5.0, "sounds_human_not_ai": 1.5, "overall_au
+gemini-3.5-flash-lite director reel_3 {"real_people_acting": 3.5, "characters_distinct": 4.0, "energy_fits_line": 4.5, "punchlines_land": 3.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 4.0, "sounds_human_not_ai": 2.5, "overall_au
+gemini-3.5-flash-lite director tree_4 {"real_people_acting": 2.0, "characters_distinct": 4.0, "energy_fits_line": 5.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 6.5, "sounds_human_not_ai": 1.0, "overall_au
+gemini-3.5-flash-lite scroller tree_1 {"real_people_acting": 2.5, "characters_distinct": 6.0, "energy_fits_line": 5.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_au
+[gemini-3.1-pro-preview-customtools] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-2.5-pro] unusable (404) {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemi
+gemini-3.5-flash-lite director reel_2 {"real_people_acting": 2.0, "characters_distinct": 2.5, "energy_fits_line": 3.0, "punchlines_land": 2.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 6.5, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.8-flash director reel_3 {"real_people_acting": 5.8, "characters_distinct": 6.2, "energy_fits_line": 6.0, "punchlines_land": 5.4, "music_sfx_never_cover_words": 6.8, "glitch_free": 6.5, "sounds_human_not_ai": 5.5, "overall_au
+gemini-3.5-flash-lite director ref_ai_2 {"real_people_acting": 2.5, "characters_distinct": 5.0, "energy_fits_line": 6.5, "punchlines_land": 4.0, "music_sfx_never_cover_words": 6.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.5-flash-lite animator ref_ai_1 {"error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"}
+gemini-3.5-flash-lite director ref_human_1 {"real_people_acting": 9.5, "characters_distinct": 9.5, "energy_fits_line": 9.5, "punchlines_land": 9.0, "music_sfx_never_cover_words": 9.5, "glitch_free": 10.0, "sounds_human_not_ai": 9.5, "overall_a
+gemini-3.5-flash-lite animator ref_ai_2 {"real_people_acting": 3.0, "characters_distinct": 6.5, "energy_fits_line": 7.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.5, "sounds_human_not_ai": 3.5, "overall_au
+[gemini-pro-latest] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+None scroller ref_human_1 {"error": "no usable model left in family pro"}
+gemini-3.8-flash director tree_3 {"real_people_acting": 3.5, "characters_distinct": 6.8, "energy_fits_line": 5.6, "punchlines_land": 5.2, "music_sfx_never_cover_words": 7.2, "glitch_free": 7.0, "sounds_human_not_ai": 3.4, "overall_au
+gemini-3.8-flash director ref_ai_1 {"error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"}
+gemini-3.8-flash animator tree_2 {"real_people_acting": 5.2, "characters_distinct": 6.8, "energy_fits_line": 6.0, "punchlines_land": 5.8, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.8, "sounds_human_not_ai": 4.5, "overall_au
+gemini-3.8-flash director ref_ai_2 {"real_people_acting": 3.2, "characters_distinct": 5.8, "energy_fits_line": 5.2, "punchlines_land": 4.1, "music_sfx_never_cover_words": 6.2, "glitch_free": 6.5, "sounds_human_not_ai": 3.3, "overall_au
+gemini-3.8-flash director tree_1 {"real_people_acting": 3.8, "characters_distinct": 6.8, "energy_fits_line": 5.9, "punchlines_land": 5.7, "music_sfx_never_cover_words": 7.2, "glitch_free": 6.9, "sounds_human_not_ai": 3.9, "overall_au
+gemini-3.8-flash animator ref_ai_1 {"error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"}
+gemini-3.8-flash scroller tree_1 {"real_people_acting": 4.5, "characters_distinct": 6.8, "energy_fits_line": 6.0, "punchlines_land": 5.8, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.5, "sounds_human_not_ai": 4.2, "overall_au
+gemini-3.8-flash scroller tree_4 {"real_people_acting": 4.6, "characters_distinct": 6.8, "energy_fits_line": 6.2, "punchlines_land": 5.8, "music_sfx_never_cover_words": 7.2, "glitch_free": 6.6, "sounds_human_not_ai": 4.4, "overall_au
+gemini-3.8-flash scroller tree_3 {"real_people_acting": 4.6, "characters_distinct": 6.4, "energy_fits_line": 5.8, "punchlines_land": 5.6, "music_sfx_never_cover_words": 6.8, "glitch_free": 6.9, "sounds_human_not_ai": 4.2, "overall_au
+gemini-3.8-flash animator ref_ai_2 {"real_people_acting": 4.2, "characters_distinct": 6.8, "energy_fits_line": 6.0, "punchlines_land": 5.2, "music_sfx_never_cover_words": 6.5, "glitch_free": 6.2, "sounds_human_not_ai": 3.8, "overall_au
+gemini-3.8-flash director reel_4 {"real_people_acting": 3.4, "characters_distinct": 6.2, "energy_fits_line": 5.2, "punchlines_land": 4.8, "music_sfx_never_cover_words": 6.7, "glitch_free": 6.4, "sounds_human_not_ai": 3.1, "overall_au
+[gemini-3.8-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.7-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3.6-flash scroller ref_human_1 {"real_people_acting": 7.3, "characters_distinct": 7.5, "energy_fits_line": 7.2, "punchlines_land": 6.8, "music_sfx_never_cover_words": 7.4, "glitch_free": 7.5, "sounds_human_not_ai": 7.5, "overall_au
+gemini-3.6-flash director reel_1 {"real_people_acting": 3.0, "characters_distinct": 8.0, "energy_fits_line": 6.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 2.5, "overall_au
+gemini-3.6-flash animator tree_4 {"real_people_acting": 4.5, "characters_distinct": 8.5, "energy_fits_line": 8.0, "punchlines_land": 7.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 4.0, "overall_au
+gemini-3.6-flash scroller tree_5 {"real_people_acting": 3.8, "characters_distinct": 6.2, "energy_fits_line": 5.5, "punchlines_land": 5.8, "music_sfx_never_cover_words": 6.8, "glitch_free": 6.4, "sounds_human_not_ai": 3.9, "overall_au
+gemini-3.6-flash director tree_2 {"real_people_acting": 3.5, "characters_distinct": 6.2, "energy_fits_line": 5.8, "punchlines_land": 5.5, "music_sfx_never_cover_words": 6.8, "glitch_free": 6.5, "sounds_human_not_ai": 3.2, "overall_au
+gemini-3.6-flash director ref_human_1 {"real_people_acting": 6.5, "characters_distinct": 6.7, "energy_fits_line": 6.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 6.5, "glitch_free": 6.8, "sounds_human_not_ai": 6.5, "overall_au
+gemini-3.6-flash animator tree_1 {"real_people_acting": 6.5, "characters_distinct": 8.5, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 6.5, "overall_au
+gemini-3.6-flash animator ref_human_1 {"real_people_acting": 9.8, "characters_distinct": 10.0, "energy_fits_line": 9.7, "punchlines_land": 9.5, "music_sfx_never_cover_words": 10.0, "glitch_free": 10.0, "sounds_human_not_ai": 10.0, "overal
+gemini-3.6-flash scroller ref_ai_2 {"real_people_acting": 3.5, "characters_distinct": 5.5, "energy_fits_line": 5.5, "punchlines_land": 4.5, "music_sfx_never_cover_words": 6.0, "glitch_free": 6.0, "sounds_human_not_ai": 3.2, "overall_au
+gemini-3.6-flash animator tree_3 {"real_people_acting": 5.5, "characters_distinct": 8.5, "energy_fits_line": 8.0, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 5.0, "overall_au
+gemini-3.6-flash animator tree_5 {"real_people_acting": 6.5, "characters_distinct": 8.5, "energy_fits_line": 8.0, "punchlines_land": 7.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 6.0, "overall_au
+gemini-3.6-flash director reel_2 {"real_people_acting": 3.5, "characters_distinct": 7.0, "energy_fits_line": 6.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 8.5, "glitch_free": 7.5, "sounds_human_not_ai": 3.5, "overall_au
+gemini-3.6-flash scroller tree_2 {"real_people_acting": 3.8, "characters_distinct": 6.5, "energy_fits_line": 5.5, "punchlines_land": 5.2, "music_sfx_never_cover_words": 6.8, "glitch_free": 6.2, "sounds_human_not_ai": 3.5, "overall_au
+gemini-3.6-flash director tree_5 {"real_people_acting": 3.2, "characters_distinct": 6.2, "energy_fits_line": 6.0, "punchlines_land": 5.5, "music_sfx_never_cover_words": 6.8, "glitch_free": 6.5, "sounds_human_not_ai": 3.5, "overall_au
+gemini-3.5-flash-lite vs_other_channel natural ours_first None ours_won= None
+gemini-3.5-flash-lite vs_other_channel natural other_first None ours_won= None
+gemini-3.5-flash-lite vs_other_channel keep_watching ours_first None ours_won= None
+gemini-3.5-flash-lite vs_other_channel keep_watching other_first None ours_won= None
+gemini-3.5-flash-lite vs_other_channel human ours_first None ours_won= None
+gemini-3.5-flash-lite vs_other_channel human other_first None ours_won= None
+gemini-3.5-flash-lite vs_monday natural ours_first A ours_won= True
+gemini-3.5-flash-lite vs_monday natural other_first B ours_won= True
+gemini-3.5-flash-lite vs_monday keep_watching ours_first A ours_won= True
+gemini-3.5-flash-lite vs_monday keep_watching other_first B ours_won= True
+gemini-3.6-flash vs_other_channel natural ours_first None ours_won= None
+gemini-3.6-flash vs_other_channel natural other_first None ours_won= None
+[gemini-3.6-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.5-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3-flash-preview vs_other_channel keep_watching ours_first None ours_won= None
+gemini-3-flash-preview vs_other_channel keep_watching other_first None ours_won= None
+gemini-3-flash-preview vs_other_channel human ours_first None ours_won= None
+gemini-3-flash-preview vs_other_channel human other_first None ours_won= None
+gemini-3-flash-preview vs_monday natural ours_first A ours_won= True
+gemini-3-flash-preview vs_monday natural other_first B ours_won= True
+gemini-3-flash-preview vs_monday keep_watching ours_first A ours_won= True
+gemini-3-flash-preview vs_monday keep_watching other_first A ours_won= False
+# AI listening panel (Gemini, blind)
+models: gemini-3-flash-preview, gemini-3.5-flash-lite, pro; personas: scroller, animator, director
+
+| item | overall_audio | sounds_human_not_ai | real_people_acting | characters_distinct | energy_fits_line | punchlines_land | music_sfx_never_cover_words | glitch_free | predicted_average_viewer_rating | watched_to_end_share | median_swipe_second | model_spread | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ref_human_1 | 7.5 | 7.38 | 7.6 | 8.08 | 7.75 | 7.25 | 8.32 | 7.72 | 7.37 | 0.83 | 23.0 | 0.74 | 6 |
+| tree_1 | 5.88 | 4.52 | 4.63 | 6.93 | 6.65 | 6.08 | 7.95 | 7.23 | 6.37 | 0.83 | 12.0 | 2.67 | 6 |
+| tree_5 | 5.77 | 4.32 | 4.33 | 6.73 | 6.5 | 6.13 | 7.93 | 7.4 | 6.57 | 1.0 | None | 0.47 | 6 |
+| tree_4 | 5.53 | 3.73 | 4.3 | 6.68 | 6.7 | 6.17 | 8.3 | 7.38 | 6.55 | 1.0 | None | 2.1 | 6 |
+| tree_3 | 5.32 | 3.6 | 3.85 | 6.62 | 6.32 | 5.97 | 8.0 | 7.4 | 6.18 | 1.0 | None | 2.13 | 6 |
+| tree_2 | 4.9 | 3.2 | 4.0 | 6.08 | 6.13 | 5.58 | 7.43 | 6.25 | 5.68 | 1.0 | None | 1.0 | 6 |
+| reel_1 | 4.8 | 2.75 | 3.25 | 6.0 | 5.75 | 5.25 | 9.0 | 9.0 | 5.5 | 0.5 | 14.0 | 1.4 | 2 |
+| reel_3 | 4.65 | 4.0 | 4.65 | 5.1 | 5.25 | 4.2 | 7.9 | 5.25 | 4.9 | 0.5 | 12.0 | 2.3 | 2 |
+| ref_ai_2 | 4.43 | 2.88 | 3.07 | 5.6 | 6.12 | 4.47 | 6.45 | 6.03 | 4.93 | 0.17 | 14.0 | 0.78 | 6 |
+| reel_4 | 4.25 | 3.05 | 3.45 | 5.1 | 4.85 | 3.9 | 7.85 | 7.95 | 4.65 | 0.5 | 9.0 | 0.9 | 2 |
+| reel_2 | 4.0 | 2.75 | 2.75 | 4.75 | 4.75 | 4.0 | 8.75 | 7.0 | 4.25 | 0.5 | 11.0 | 3.0 | 2 |
+
+best tree (gates + panel): tree_1; Monday baseline: tree_2; opponent: ref_ai_1
+
+| head-to-head | ours votes | other votes | ties/errors | models winning in BOTH orders | models losing in both | models |
+|---|---|---|---|---|---|---|
+| vs_monday/natural | 4 | 0 | 0 | 2 | 0 | 2 |
+| vs_monday/keep_watching | 3 | 1 | 0 | 1 | 0 | 2 |
+| vs_other_channel/natural | 0 | 0 | 4 | 0 | 0 | 2 |
+| vs_other_channel/keep_watching | 0 | 0 | 4 | 0 | 0 | 2 |
+| vs_other_channel/human | 0 | 0 | 4 | 0 | 0 | 2 |
+
+Unblinded key (read after scoring): {"reels": {"reel_1": "D_design_cbx", "reel_2": "A_control", "reel_3": "B_design_turbo", "reel_4": "C_design_qwen"}, "tree": {"tree_1": "B_design_turbo", "tree_2": "M_monday", "tree_3": "A_control", "tree_4": "D_design_cbx", "tree_5": "C_design_qwen"}}
