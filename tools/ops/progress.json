@@ -1,0 +1,78 @@
+{
+ "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
+ "updated": "2026-12-20T17:29:40Z",
+ "tasks": [
+  {
+   "id": "teaser",
+   "name": "Christmas teaser for tonight 6pm",
+   "who": "Claude",
+   "state": "waiting",
+   "pct": 95,
+   "note": "Voices added, music lowered. Waiting for Asem's yes to post at 6pm."
+  },
+  {
+   "id": "preview",
+   "name": "Remake the 18-video preview (sound, hook, loop)",
+   "who": "Builder",
+   "state": "doing",
+   "pct": 60,
+   "note": "Voices on every shot, day stickers, loop back to the start."
+  },
+  {
+   "id": "mon_full",
+   "name": "Monday's 3 full 3D videos up to 8.5",
+   "who": "Finisher",
+   "state": "doing",
+   "pct": 55,
+   "note": "Tree, Santa's remains, What-if Rudolph: better acting, camera angles, props."
+  },
+  {
+   "id": "scenes_github",
+   "name": "Move the Christmas sets onto GitHub",
+   "who": "Finisher",
+   "state": "todo",
+   "pct": 0,
+   "note": "So the overnight factory can build with Asem's computer off."
+  },
+  {
+   "id": "tue_videos",
+   "name": "Tuesday's 3 videos (script, voice, 3D)",
+   "who": "Factory",
+   "state": "todo",
+   "pct": 0,
+   "note": "Overnight factory picks these up next."
+  },
+  {
+   "id": "week_plan",
+   "name": "Christmas week plan + 18 topics",
+   "who": "Claude",
+   "state": "done",
+   "pct": 100,
+   "note": "Approved by Asem 8:38 AM."
+  },
+  {
+   "id": "mon_scripts",
+   "name": "Monday's 3 scripts written + voiced",
+   "who": "Writer",
+   "state": "done",
+   "pct": 100,
+   "note": "Fact-checked, 0 flagged lines."
+  },
+  {
+   "id": "backup",
+   "name": "Backup House + emergency switch",
+   "who": "Claude",
+   "state": "done",
+   "pct": 100,
+   "note": "Checks every 3 hours."
+  },
+  {
+   "id": "village",
+   "name": "Village: Progress House + task bar",
+   "who": "Claude",
+   "state": "doing",
+   "pct": 80,
+   "note": "Adding it to the village page now."
+  }
+ ]
+}
