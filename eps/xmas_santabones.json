@@ -1,0 +1,169 @@
+{
+ "title": "TURKEY vs ITALY: SANTA",
+ "badge": "COUNTRY COURT",
+ "theme": {
+  "seed": 87,
+  "sky": [
+   [
+    90,
+    140,
+    210
+   ],
+   [
+    200,
+    220,
+    245
+   ]
+  ],
+  "hill": [
+   170,
+   160,
+   120
+  ],
+  "ground": [
+   150,
+   130,
+   95
+  ]
+ },
+ "cast": {
+  "tr": {
+   "voice": "am_eric",
+   "slot": "left",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_eric",
+   "name": "TURKEY"
+  },
+  "it": {
+   "voice": "am_michael",
+   "slot": "right",
+   "speed": 1.0,
+   "phonon": "Hugh",
+   "kokoro": "am_michael",
+   "name": "ITALY"
+  },
+  "fi": {
+   "voice": "am_onyx",
+   "slot": "judge",
+   "speed": 1.0,
+   "phonon": "Sir Bramwell",
+   "kokoro": "am_onyx",
+   "name": "JUDGE FINLAND",
+   "flag": "fi"
+  }
+ },
+ "v2": {
+  "length_target": 25,
+  "open_both_on_screen": true,
+  "loop_to_start": true,
+  "scene_note": "Courtroom (Country Court set). Judge = Finland ball in a Santa hat. Prop: an ornate CLOSED gold box for the relics - lid never opens, no bones or skeleton ever shown. Small sailing-ship model for 1087. A plain closed stone sarcophagus shape for Demre 2024.",
+  "respect_rule": "relics are sacred to Catholic and Orthodox Christians: the joke is the countries squabbling, never the saint, never bones",
+  "hide_series_chip_at_frame0": true
+ },
+ "lines": [
+  {
+   "who": "tr",
+   "text": "Italy. Give back Santa.",
+   "mood": "angry",
+   "react": {
+    "it": "smug"
+   },
+   "note": "frame 0: Italy is hugging the closed gold relic box, Turkey pointing at it, both already mid-argument"
+  },
+  {
+   "who": "it",
+   "text": "Give back? We RESCUED him. In 1087.",
+   "tts": "Give back? We RESCUED him. In ten eighty seven.",
+   "mood": "smug",
+   "place": "MYRA → BARI · 1087",
+   "prop": "ship"
+  },
+  {
+   "who": "tr",
+   "text": "He was bishop of Myra. That's TURKEY.",
+   "mood": "angry",
+   "place": "MYRA = DEMRE, TURKEY TODAY"
+  },
+  {
+   "who": "it",
+   "text": "And Bari built him a gorgeous basilica.",
+   "tts": "And Bah-ree built him a gorgeous basilica.",
+   "say": "And Bari built him a gorgeous basilica.",
+   "mood": "happy",
+   "place": "BARI, ITALY"
+  },
+  {
+   "who": "tr",
+   "text": "Our archaeologists say you maybe took the WRONG remains.",
+   "mood": "smug",
+   "stamp": "2017 CLAIM",
+   "react": {
+    "it": "shock"
+   },
+   "note": "re-hook ~11 s"
+  },
+  {
+   "who": "it",
+   "text": "The WHAT?",
+   "tts": "[gasp] The WHAT?",
+   "say": "The WHAT?",
+   "mood": "shock",
+   "note": "deadpan stare beat 0.5 s after the line, Italy unblinking"
+  },
+  {
+   "who": "tr",
+   "text": "And in 2024, we found maybe his original tomb.",
+   "tts": "And in twenty twenty four, we found maybe his original tomb.",
+   "mood": "smug",
+   "place": "DEMRE · 2024",
+   "prop": "sarcophagus",
+   "react": {
+    "it": "shock"
+   }
+  },
+  {
+   "who": "fi",
+   "text": "ORDER! Ruling: Santa's not Italian. Or Turkish.",
+   "mood": "angry",
+   "sfx": "gavel",
+   "react": {
+    "tr": "shock",
+    "it": "shock"
+   }
+  },
+  {
+   "who": "fi",
+   "text": "Official hometown? Finland. He's mine.",
+   "mood": "happy",
+   "stamp": "ROVANIEMI · \"OFFICIAL HOMETOWN OF SANTA\"",
+   "react": {
+    "tr": "angry",
+    "it": "angry"
+   },
+   "note": "Finland pulls the Santa hat down proudly"
+  },
+  {
+   "who": "it",
+   "text": "Finland. Give back Santa.",
+   "mood": "angry",
+   "react": {
+    "tr": "angry"
+   },
+   "note": "Italy and Turkey turn on the judge together; cut; frame 0 = Turkey 'Italy. Give back Santa.' (echo loop)"
+  }
+ ],
+ "captions": {
+  "youtube": "st nicholas, the real santa, has been in bari, italy since 1087. he was bishop of myra, which is turkey today\nai voices\n#countryballs #santa #history #shorts",
+  "instagram": "sailors from bari took st nicholas's remains from myra in 1087, and in 2024 archaeologists in turkey found what might be his original tomb. finland still found a way to win\nai voices\n#countryballs #santa #history",
+  "tiktok": "the real santa's relics left myra (turkey today) for italy in 1087 and somehow finland is the winner here. ai voices #countryballs #santa #history #storytime"
+ },
+ "facts": [
+  "St Nicholas, bishop of Myra = Demre, Turkey today (Smithsonian 2017; Live Science; Euronews 2024)",
+  "1087: men from Bari took most of his remains to Bari; basilica built (Smithsonian; Live Science; Mental Floss)",
+  "Italian side's story: taken to protect them (Mental Floss) - said as Italy's claim only",
+  "2017: Turkish archaeologists claim the Bari bones may be an unidentified priest's (Smithsonian; Greek Reporter) - hedged 'say... maybe'",
+  "Dec 2024: what is believed to be his original sarcophagus/burial spot found in St Nicholas Church, Demre (Euronews; Artnet; Live Science, which hedges 'likely')",
+  "Rovaniemi markets itself as 'The Official Hometown of Santa Claus' (visitrovaniemi.fi; Culture Trip)"
+ ]
+}
