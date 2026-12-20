@@ -12,7 +12,13 @@
    "at": "2026-12-20T18:49Z",
    "what": "Monday Dec 21 videos xmas_tree, xmas_santabones, xmas_whatif_rudolph, as they are",
    "quote": "We're just gonna release Monday as how it is right now... let's schedule Mondays"
+  },
+  {
+   "at": "2026-12-20T23:38Z",
+   "what": "Swap fixed tree video into Mon posts; make + schedule the rest of Christmas week (Tue-Sat) with the new voices once each video passes the 8.5 check",
+   "quote": "Yeah, swap everything, fix everything... I guess just go schedule for the whole week. Do what you gotta do today."
   }
  ],
- "note2": "Monday Dec 21 is scheduled directly in Metricool by Claude. approved_through stays 2026-12-20 so workers don't post any other Dec 21+ entry. Tue+ videos wait: Asem paused new videos until the audio research is done."
+ "note2": "Monday Dec 21 is scheduled directly in Metricool by Claude. approved_through stays 2026-12-20 so workers don't post any other Dec 21+ entry. Tue+ videos wait: Asem paused new videos until the audio research is done.",
+ "christmas_week_autoschedule": "Claude may schedule Christmas week videos (tools/ops/christmas_week.json) in Metricool once each passes the 8.5 check + Gemini listen + frame check. Asem, Dec 20 6:38 PM. approved_through stays 2026-12-20 for the old workers."
 }
