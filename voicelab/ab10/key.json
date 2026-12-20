@@ -1,0 +1,15 @@
+{
+ "reels": {
+  "reel_1": "D_design_cbx",
+  "reel_2": "A_control",
+  "reel_3": "B_design_turbo",
+  "reel_4": "C_design_qwen"
+ },
+ "tree": {
+  "tree_1": "B_design_turbo",
+  "tree_2": "M_monday",
+  "tree_3": "A_control",
+  "tree_4": "D_design_cbx",
+  "tree_5": "C_design_qwen"
+ }
+}

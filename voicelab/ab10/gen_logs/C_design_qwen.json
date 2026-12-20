@@ -1,0 +1,689 @@
+{
+ "var": "C_design_qwen",
+ "lines": [
+  {
+   "key": "ab01",
+   "who": "us",
+   "text": "Coca-Cola made Santa red. Nineteen thirty one.",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.13,
+     "cpu_s": 43.3,
+     "audio_s": 3.76,
+     "heard": "Coca-Cola made Santa red.  1931.  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.27,
+     "cpu_s": 36.3,
+     "audio_s": 3.52,
+     "heard": "Coca-Cola made Santa red, 1931.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.0,
+     "cpu_s": 40.5,
+     "audio_s": 4.0,
+     "heard": "Coca-Cola made Santa Red, 1931.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab02",
+   "who": "de",
+   "text": "Objection! A German-born cartoonist drew red Santa in the eighteen hundreds.",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.167,
+     "live": 9.3,
+     "wps": 2.27,
+     "cpu_s": 50.1,
+     "audio_s": 5.28,
+     "heard": "Objection, a German-born cartoonist, drew red Santa in the 1800s.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.167,
+     "live": 8.7,
+     "wps": 2.08,
+     "cpu_s": 52.9,
+     "audio_s": 5.76,
+     "heard": "Objection. A German-born cartoonist drew red Santa in the 1800s.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.167,
+     "live": 9.4,
+     "wps": 2.14,
+     "cpu_s": 52.6,
+     "audio_s": 5.6,
+     "heard": "Objection, a German-born cartoonist, drew red Santa in the 1800s.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab03",
+   "who": "us",
+   "text": "One guy. Doesn't count.",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 2.5,
+     "cpu_s": 24.4,
+     "audio_s": 2.0,
+     "heard": "One guy doesn't count.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.98,
+     "cpu_s": 22.2,
+     "audio_s": 1.68,
+     "heard": "One guy doesn't count.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.23,
+     "cpu_s": 26.6,
+     "audio_s": 2.24,
+     "heard": "One guy doesn't count",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab04",
+   "who": "us",
+   "text": "...candy is basically soda.",
+   "picked": 1,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 2.5,
+     "cpu_s": 21.4,
+     "audio_s": 1.6,
+     "heard": "Candy is basically soda.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 1.92,
+     "cpu_s": 25.0,
+     "audio_s": 2.08,
+     "heard": "Candy is basically soda.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.17,
+     "cpu_s": 22.8,
+     "audio_s": 1.84,
+     "heard": "Candy is basically soda.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab05",
+   "who": "uk",
+   "text": "Order! I have Coca-Cola's own website.",
+   "picked": 0,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.44,
+     "cpu_s": 33.1,
+     "audio_s": 3.28,
+     "heard": "Order. I have Coca-Cola's own website.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 2.7,
+     "cpu_s": 30.8,
+     "audio_s": 2.96,
+     "heard": "Order. I have Coca-Cola's own website.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.1,
+     "wps": 2.86,
+     "cpu_s": 29.3,
+     "audio_s": 2.8,
+     "heard": "Order, I have Coca-Cola's own website.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab06",
+   "who": "uk",
+   "text": "Coca-Cola did not create the legend of Santa Claus.",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 5.4,
+     "wps": 2.78,
+     "cpu_s": 35.8,
+     "audio_s": 3.6,
+     "heard": "Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.84,
+     "cpu_s": 35.1,
+     "audio_s": 3.52,
+     "heard": "Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 3.21,
+     "cpu_s": 32.3,
+     "audio_s": 3.12,
+     "heard": "Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab07",
+   "who": "us",
+   "text": "They snitched on themselves?!",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 4.7,
+     "wps": 2.5,
+     "cpu_s": 20.8,
+     "audio_s": 1.6,
+     "heard": "They snitched on themselves.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 4.5,
+     "wps": 2.17,
+     "cpu_s": 22.4,
+     "audio_s": 1.84,
+     "heard": "They snitched on themselves.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.3,
+     "wps": 2.78,
+     "cpu_s": 19.7,
+     "audio_s": 1.44,
+     "heard": "They snitched on themselves.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab08",
+   "who": "de",
+   "text": "Don't. Touch. That lever.",
+   "picked": 1,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 2.6,
+     "cpu_s": 22.7,
+     "audio_s": 1.92,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 6.1,
+     "wps": 2.72,
+     "cpu_s": 21.9,
+     "audio_s": 1.84,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 4.5,
+     "wps": 2.4,
+     "cpu_s": 24.3,
+     "audio_s": 2.08,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab09",
+   "who": "us",
+   "text": "My presents are under the rock!",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.167,
+     "live": 6.7,
+     "wps": 3.57,
+     "cpu_s": 21.4,
+     "audio_s": 1.68,
+     "heard": "My presence are under the rock.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.167,
+     "live": 6.8,
+     "wps": 2.88,
+     "cpu_s": 24.6,
+     "audio_s": 2.08,
+     "heard": "My presence are under the rock.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.167,
+     "live": 8.0,
+     "wps": 3.41,
+     "cpu_s": 22.4,
+     "audio_s": 1.76,
+     "heard": "My presence are under the rock.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "ab10",
+   "who": "tr",
+   "text": "At least nobody can take my saint.",
+   "picked": 0,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 3.5,
+     "cpu_s": 25.3,
+     "audio_s": 2.0,
+     "heard": "At least nobody can take my saint.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 6.4,
+     "wps": 3.37,
+     "cpu_s": 26.3,
+     "audio_s": 2.08,
+     "heard": "At least nobody can take my saint.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 3.37,
+     "cpu_s": 26.1,
+     "audio_s": 2.08,
+     "heard": "At least nobody can take my saint.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t00",
+   "who": "lv",
+   "text": "Me! Estonia, get off my tree!",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.03,
+     "cpu_s": 32.0,
+     "audio_s": 2.96,
+     "heard": "Me, Estonia, get off my tree!",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 1.92,
+     "cpu_s": 32.9,
+     "audio_s": 3.12,
+     "heard": "Me, Estonia, get off my tree!",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 2.59,
+     "cpu_s": 27.0,
+     "audio_s": 2.32,
+     "heard": "Me, Estonia, get off my tree!",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t01",
+   "who": "ee",
+   "text": "Your tree? Tallinn claims fourteen forty one. You're sixty nine years late.",
+   "picked": 1,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.077,
+     "live": 8.7,
+     "wps": 2.5,
+     "cpu_s": 48.4,
+     "audio_s": 5.2,
+     "heard": "Your tree? Talon claims 1441, you're 69 years late.  //  //",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.32,
+     "cpu_s": 52.0,
+     "audio_s": 5.6,
+     "heard": "Your tree, Tallinn claims 1441. You're 69 years late.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.5,
+     "wps": 2.58,
+     "cpu_s": 47.3,
+     "audio_s": 5.04,
+     "heard": "Your tree Tallinn claims 1441. You're 69 years late.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t02",
+   "who": "lv",
+   "text": "Riga claims fifteen ten. And we have a plaque!",
+   "picked": 1,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.3,
+     "wps": 2.56,
+     "cpu_s": 32.6,
+     "audio_s": 3.12,
+     "heard": "Riga claims 15-10 and we have a plaque.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.94,
+     "cpu_s": 29.9,
+     "audio_s": 2.72,
+     "heard": "Riga claims 15-10 and we have a plaque.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 3.12,
+     "cpu_s": 28.8,
+     "audio_s": 2.56,
+     "heard": "Riga claims 1510 and we have a plaque.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t03",
+   "who": "ee",
+   "text": "Cute. The story says you set it on fire.",
+   "picked": 0,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.81,
+     "cpu_s": 32.9,
+     "audio_s": 3.2,
+     "heard": "Cute? The story says you set it on fire.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 3.12,
+     "cpu_s": 30.7,
+     "audio_s": 2.88,
+     "heard": "Cute. The story says you set it on fire.  //",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.62,
+     "cpu_s": 34.7,
+     "audio_s": 3.44,
+     "heard": "Cute. The story says you set it on fire.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t04",
+   "who": "lv",
+   "text": "...it was a festive fire, bro.",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 5.5,
+     "wps": 3.75,
+     "cpu_s": 21.7,
+     "audio_s": 1.6,
+     "heard": "It was a festive fire, bro.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 2.88,
+     "cpu_s": 25.5,
+     "audio_s": 2.08,
+     "heard": "It was a festive fire, bro.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 3.0,
+     "cpu_s": 24.3,
+     "audio_s": 2.0,
+     "heard": "It was a festive fire, bro!",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t05",
+   "who": "de",
+   "text": "Latvia, even your historian says neither of you.",
+   "picked": 2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.56,
+     "cpu_s": 31.9,
+     "audio_s": 3.12,
+     "heard": "Latvia, even your historian says, neither of you.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.44,
+     "cpu_s": 33.0,
+     "audio_s": 3.28,
+     "heard": "Latvia, even your historian says neither of you.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.5,
+     "cpu_s": 32.2,
+     "audio_s": 3.2,
+     "heard": "Latvia, even your historian says neither of you.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t06",
+   "who": "ee",
+   "text": "Then who?!",
+   "picked": 0,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.92,
+     "cpu_s": 16.2,
+     "audio_s": 1.04,
+     "heard": "Then who?",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 1.79,
+     "cpu_s": 16.5,
+     "audio_s": 1.12,
+     "heard": "Then who?",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.67,
+     "cpu_s": 17.6,
+     "audio_s": 1.2,
+     "heard": "Then who?",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "key": "t07",
+   "who": "de",
+   "text": "Probably Germany. So this tree belongs to...",
+   "picked": 0,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.57,
+     "cpu_s": 28.8,
+     "audio_s": 2.72,
+     "heard": "probably Germany, so this tree belongs to",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 2.36,
+     "cpu_s": 30.9,
+     "audio_s": 2.96,
+     "heard": "Probably Germany, so this tree belongs to  //  //",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.3,
+     "cpu_s": 31.2,
+     "audio_s": 3.04,
+     "heard": "Probably Germany. So this tree belongs to...",
+     "bad": false
+    }
+   ]
+  }
+ ]
+}
