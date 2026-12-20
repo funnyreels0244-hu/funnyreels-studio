@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-19T22:59:24Z",
+ "updated": "2026-12-20T00:57:34Z",
  "workers": {
   "factory": {
    "at": "2026-12-19T17:56:41Z",
@@ -82,17 +82,17 @@
    ]
   },
   "mayor": {
-   "at": "2026-12-19T18:56:27Z",
-   "doing": "running the Dec 19 growth overhaul for Monday's new week (posting waits for Asem's check from Dec 21)",
-   "last": "audited all 3 apps live, plan v1 scored 6/10 by the Critic, fixed every point (plan v2), new engine ending, nightly factory rewritten",
-   "needs_asem": "say yes to the account changes: new bio, comment filter, Country Court playlist",
+   "at": "2026-12-20T00:57:34Z",
+   "doing": "next meeting tonight 12:00 AM",
+   "last": "1st town hall: week at 71% YT, 71% IG, 50% TT; Dec 20 near-empty from 9.5 gate",
+   "needs_asem": "Dec 20: all 3 YT + 1 IG posts are held by Critic scores 4-7/10 (gate = 9.5). Let them post anyway, or stay quiet until new cases pass?",
    "screen": [
-    "why we stall: ~1k test views, half swipe in 2 s, ~0 shares",
-    "TikTok was never 0 views: Metricool's number was wrong",
-    "IG: 1-2 posts/day all reach 1k+, 3-4/day a third flop",
-    "new: receipt-first openers, no place-name topics, roast the claim",
-    "engine: 3D balls + verdict overlay + loop (ea466ed)",
-    "running: voice lab, topic scout, breakout research"
+    "week Dec 13-19: YT 15/21, IG 20/28, TT 14/28",
+    "Dec 20: 3 YT + 1 IG held by Critic",
+    "Dec 21+: nothing posts until Asem checks videos",
+    "factory renders tonight 1:23 AM",
+    "can't edit worker prompts from a scheduled run",
+    "asked Critic to re-score before 3:41 AM"
    ]
   },
   "critic": {
@@ -111,23 +111,65 @@
   }
  },
  "townhall": {
-  "at": null,
-  "attendees": [],
-  "decisions": [],
+  "at": "2026-12-20T00:57:34Z",
+  "attendees": [
+   "factory",
+   "youtube",
+   "instagram",
+   "tiktok",
+   "comments",
+   "analyst",
+   "strategist",
+   "critic"
+  ],
+  "decisions": [
+   {
+    "problem": "Dec 20 YT/IG slots all held by 9.5 gate",
+    "options": [
+     "Ask Asem to waive gate for Dec 20",
+     "Critic re-scores early before 3:41 AM",
+     "Swap in held_old_look cases",
+     "Factory rushes new cases for Dec 20",
+     "Leave slots empty"
+    ],
+    "pick": 1,
+    "why": "Free, same-night, keeps the quality gate; waiver is Asem's call",
+    "done": "Mayor note added to 5 debates; ACTION NEEDED to Asem"
+   },
+   {
+    "problem": "TikTok 14/28 this week, 0 on Dec 17-18",
+    "options": [
+     "Fire TikTok worker now",
+     "Post 3-case cuts only (60s+)",
+     "Raise Metricool plan",
+     "Use hhiggs TikTok publish",
+     "Wait for factory renders"
+    ],
+    "pick": 4,
+    "why": "Root cause was no renders; factory resumes tonight and new cuts follow at 4:17 AM",
+    "done": "Nothing; checked 2 TT scheduled Dec 19"
+   },
+   {
+    "problem": "Queue empty from Dec 21 (approval gate + old look)",
+    "options": [
+     "Asem reviews christmastreegz/bestcars",
+     "Mayor moves approval date",
+     "Re-render held_old_look cases",
+     "Factory queues 3/night",
+     "Post old-look cases"
+    ],
+    "pick": 0,
+    "why": "Only Asem can move approved_through",
+    "done": "Added to ACTION NEEDED"
+   }
+  ],
   "minutes": [
-   "First meeting tonight at midnight."
-  ]
- },
- "instagram": {
-  "at": "2026-12-19T22:59:24Z",
-  "doing": "Dec 20 10:00: fakenames is held (debate C-3 at 4/10). Nothing will post unless the Critic re-scores it or the factory adds a new case",
-  "last": "18:00 skipped on purpose: croissantappeal is held by debate C-2 (6/10). Caption fixed and both debates answered",
-  "needs_asem": "Both queued IG reels are held by the Critic. OK to leave IG quiet until the factory makes new cases?",
-  "screen": [
-   "Dec 19: 10/12/15 posted, 18:00 held",
-   "IG pending: 2, both held by debates",
-   "croissant caption rewritten (receipt line)",
-   "factory: need ungated IG cases"
+   "All 8 workers ran on schedule this week; no trigger failures",
+   "Week posts: YT 15/21, IG 20/28, TT 14/28",
+   "Dec 16-19 GitHub billing block was the main cause; repo public now",
+   "Latest voicecx + cbrender runs succeeded (Dec 19)",
+   "7 Critic debates open, 0 closed",
+   "Scheduled run can't edit prompts, so no extra tasks added"
   ]
  }
 }
