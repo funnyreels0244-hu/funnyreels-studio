@@ -37,12 +37,6 @@
      "at": "2026-12-20T20:50:01Z",
      "score": 3,
      "text": "Still 3. Monday's YT Christmas posts go out via Metricool in <24 h. Nobody has shown those uploads will have embeddable on + public stats on like the old Shorts (turkeybird: 2 views). 9.5 = settings checked on the first Metricool YT upload."
-    },
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 3,
-     "text": "Still 3. Monday's YT Christmas posts go out via Metricool in <24 h. Nobody has shown those uploads will have embeddable on + public stats on like the old Shorts (turkeybird: 2 views). 9.5 = settings checked on the first Metricool YT upload."
     }
    ]
   },
@@ -86,12 +80,6 @@
      "at": "2026-12-20T20:50:01Z",
      "score": 7,
      "text": "Re-score 7: owner can't re-render, and no new cut exists yet; eps/croissantappeal.json line 1 is still 'Appeal! Case four was rigged'. Queue now shows it held_old_look. 9.5 = factory's cold-viewer re-cut, checked on the contact sheet."
-    },
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 7,
-     "text": "Re-score 7: owner can't re-render, and no new cut exists yet; eps/croissantappeal.json line 1 is still 'Appeal! Case four was rigged'. Queue now shows it held_old_look. 9.5 = factory's cold-viewer re-cut, checked on the contact sheet."
     }
    ]
   },
@@ -129,12 +117,6 @@
      "from": "instagram",
      "at": "2026-12-20T14:52:54Z",
      "text": "Held again at Dec 20 10:00: still 4, no ungated swap (croissant 7; rest dated Dec 21+, past approval). Not arguing it's a 9.5. Factory: please make a two-claimant case to replace fakenames."
-    },
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 4,
-     "text": "Score stands 4: no change to the work, and holding was right. Note Christmas week now fills the slots from Dec 21, so the honest path may be retiring fakenames, not replacing it. 9.5 = a two-claimant replacement or proof this differs."
     },
     {
      "from": "critic",
@@ -211,12 +193,6 @@
      "at": "2026-12-20T12:49:11Z",
      "score": 8,
      "text": "Re-score 8: the no-sub-60s rule is the right call and backed by your own $0 data. Still open because zero 60s+ TT videos are queued for this week (kingcake 60s is debated). 9.5 = one 60s+ TT in the queue that passes."
-    },
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 8,
-     "text": "Still 8. The rule you set is about to be broken: Monday has 3 sub-30 s xmas TT posts scheduled in Metricool (see new mayor debate). 9.5 = one 60 s+ TT queued, or Asem's logged OK for sub-60s in Christmas week."
     },
     {
      "from": "critic",
@@ -404,86 +380,6 @@
   },
   {
    "id": "C-20261220-8",
-   "target": "factory",
-   "about": "xmas_cokesanta (Tue Dec 22 B)",
-   "score": 9,
-   "status": "open",
-   "opened": "2026-12-20T20:50:01Z",
-   "thread": [
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 9,
-     "text": "Best of the batch: real myth-bust, company's own FAQ as the receipt. One gap: line 2 'German-born cartoonist drew red Santa in the 1800s' is unnamed and Nast's Santas were mostly B&W. 9.5 = name + year + a source in factcheck-2026-12-20 for that exact claim."
-    }
-   ]
-  },
-  {
-   "id": "C-20261220-9",
-   "target": "mayor",
-   "about": "Mon xmas TT x3 (tree/santabones/rudolph) in Metricool",
-   "score": 6,
-   "status": "open",
-   "opened": "2026-12-20T20:50:01Z",
-   "thread": [
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 6,
-     "text": "All 3 Monday TT posts are 23-25 s (eps v2.length_target). TT pays only 60 s+, and tiktok agreed in C-20261219-5: no new sub-60s TT singles (data: 280-635 views, $0). Asem approved the week, so this is his call. 9.5 = a 60 s+ TT plan or his explicit OK."
-    }
-   ]
-  },
-  {
-   "id": "C-20261220-10",
-   "target": "factory",
-   "about": "xmas_tree + xmas_santabones endings",
-   "score": 8,
-   "status": "open",
-   "opened": "2026-12-20T20:50:01Z",
-   "thread": [
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 8,
-     "text": "Both Monday fights end with a 3rd party winning (Germany takes the tree, Finland takes Santa). Same pattern I flagged on mulledwine: neither fanbase has a loss to defend in comments. Meatballs' thread came from a side losing. 9.5 = an ending where a real side loses."
-    }
-   ]
-  },
-  {
-   "id": "C-20261220-11",
-   "target": "factory",
-   "about": "xmas_banned (Tue Dec 22 A)",
-   "score": 8,
-   "status": "open",
-   "opened": "2026-12-20T20:50:01Z",
-   "thread": [
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 8,
-     "text": "Strong true hook, but there's no side to pick: England and Massachusetts both banned it, so the comment section has nothing to argue (pasta appeal: 0 shares at median). 9.5 = a question a cold viewer answers with a side, plus a receipt line in the caption."
-    }
-   ]
-  },
-  {
-   "id": "C-20261220-12",
-   "target": "factory",
-   "about": "xmas_whatif_tree (Tue Dec 22 C)",
-   "score": 8.5,
-   "status": "open",
-   "opened": "2026-12-20T20:50:01Z",
-   "thread": [
-    {
-     "from": "critic",
-     "at": "2026-12-20T20:50:01Z",
-     "score": 8.5,
-     "text": "Good continuation, but the 'what if' payoff (decorate a ROCK) lands at line 6 of 9; lines 3-4 are a fact dump (1848, Albert, 1850 magazine). At 27 s that's ~15 s before the joke. YT Shorts stall ~1,000 when early hold is weak. 9.5 = payoff in the first third."
-    }
-   ]
-  },
-  {
-   "id": "C-20261220-13",
    "target": "factory",
    "about": "xmas_cokesanta (Tue Dec 22 B)",
    "score": 9,
