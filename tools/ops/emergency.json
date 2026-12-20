@@ -1,0 +1,8 @@
+{
+ "halt": false,
+ "level": null,
+ "reason": null,
+ "since": null,
+ "by": null,
+ "note": "Backup house emergency switch (Asem, Dec 20). If halt is true, EVERY worker stops posting, scheduling and rendering, writes 'stopped: emergency' in its village entry and ends its run. Only the Backup house sets or clears this, and only for a MAJOR break; small problems never set it."
+}
