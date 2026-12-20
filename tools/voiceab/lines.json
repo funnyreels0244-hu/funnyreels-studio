@@ -1,0 +1,245 @@
+{
+ "note": "Dec 20 voice A/B (ab10 + Monday tree scene). Designed voices from TEXT DESCRIPTIONS ONLY - no real person named or cloned. Light, friendly accent for every country incl. USA/UK, never mocking. plain = today's factory text (A), say = Turbo text with tags (B; tags stripped for C/D), check = words Whisper must hear.",
+ "design": {
+  "us": {
+   "instruct": "A loud, overconfident American man in his late 20s, bright mid-high tenor voice, light friendly general American accent. Fast talker, cocky grin in the voice, big cartoon energy, gets outraged easily.",
+   "text": "Okay, listen up, because I'm only saying this once. We did it first, we did it bigger, and honestly? Nobody else even came close. Boom."
+  },
+  "de": {
+   "instruct": "A proud, precise German man in his 40s, firm medium-low baritone, light friendly German accent with crisp consonants. Fast, clipped delivery, gets loud and exasperated quickly, very sure he is right.",
+   "text": "No, no, no. This is wrong. I have the documents, I have the dates, and I have the proof. Sit down. I am not finished."
+  },
+  "uk": {
+   "instruct": "A tired, dry British judge in his 60s, deep low voice, light friendly British accent. Deliberate, deadpan, sarcastic comic timing, but keeps moving with no long silences.",
+   "text": "Order. Order in my court. I have heard quite enough nonsense for one morning, thank you. Now, sit down and listen to the ruling."
+  },
+  "tr": {
+   "instruct": "A warm, smug, cheerful Turkish man in his 30s, relaxed mid baritone, light friendly Turkish accent. Teasing and confident, a little laugh in the voice, medium-fast pace.",
+   "text": "Relax, my friend, relax. Everybody wants what I have, but nobody can take it. That is just how it is. Tea? No? Your loss."
+  },
+  "lv": {
+   "instruct": "An excitable, hot-headed Latvian man in his early 20s, bright high tenor voice, light friendly Latvian accent. Fast and loud, easily outraged, a bit whiny when he loses, big cartoon energy.",
+   "text": "Hey! Hey, that is mine! I was here first, I have proof, and you cannot just walk in and take it. Not fair! Not fair at all!"
+  },
+  "ee": {
+   "instruct": "A smug, quick-witted Estonian man in his late 20s, clear mid tenor voice, light friendly Estonian accent. Dry and teasing, confident little smirk in the voice, medium-fast pace.",
+   "text": "Oh, really? That is cute. You can shout all you want, my friend, but the dates are the dates. I checked. Twice. Sit down."
+  }
+ },
+ "seed": {
+  "us": 11,
+  "de": 22,
+  "uk": 33,
+  "tr": 44,
+  "lv": 55,
+  "ee": 66
+ },
+ "pitch_target_hz": {
+  "us": 165,
+  "de": 112,
+  "uk": 92,
+  "tr": 135,
+  "lv": 178,
+  "ee": 140
+ },
+ "kokoro_control": {
+  "us": "am_puck",
+  "de": "am_fenrir",
+  "uk": "bm_george",
+  "tr": "am_eric",
+  "lv": "am_liam",
+  "ee": "am_puck"
+ },
+ "judges": [
+  "uk"
+ ],
+ "scenes": {
+  "cokesanta": [
+   "us",
+   "de",
+   "uk"
+  ],
+  "whatif_tree": [
+   "us",
+   "de",
+   "tr"
+  ],
+  "tree": [
+   "lv",
+   "ee",
+   "de"
+  ]
+ },
+ "reel": [
+  "ab01",
+  "ab02",
+  "ab03",
+  "ab04",
+  "ab05",
+  "ab06",
+  "ab07",
+  "ab08",
+  "ab09",
+  "ab10"
+ ],
+ "punch": [
+  "ab04",
+  "ab06",
+  "ab09",
+  "t04",
+  "t06"
+ ],
+ "lines": [
+  {
+   "key": "ab01",
+   "scene": "cokesanta",
+   "who": "us",
+   "check": "Coca-Cola made Santa red. Nineteen thirty one.",
+   "plain": "Coca-Cola made Santa red. Nineteen thirty one.",
+   "say": "Coca-Cola made Santa red. Nineteen thirty one."
+  },
+  {
+   "key": "ab02",
+   "scene": "cokesanta",
+   "who": "de",
+   "check": "Objection! A German-born cartoonist drew red Santa in the eighteen hundreds.",
+   "plain": "Objection! A German-born cartoonist drew red Santa in the eighteen hundreds.",
+   "say": "[angry] Objection! A German-born cartoonist drew red Santa in the eighteen hundreds."
+  },
+  {
+   "key": "ab03",
+   "scene": "cokesanta",
+   "who": "us",
+   "check": "One guy. Doesn't count.",
+   "plain": "One guy. Doesn't count.",
+   "say": "One guy. Doesn't count."
+  },
+  {
+   "key": "ab04",
+   "scene": "cokesanta",
+   "who": "us",
+   "check": "candy is basically soda.",
+   "plain": "...candy is basically soda.",
+   "say": "[sigh] ...candy is basically soda."
+  },
+  {
+   "key": "ab05",
+   "scene": "cokesanta",
+   "who": "uk",
+   "check": "Order! I have Coca-Cola's own website.",
+   "plain": "Order! I have Coca-Cola's own website.",
+   "say": "Order! I have Coca-Cola's own website."
+  },
+  {
+   "key": "ab06",
+   "scene": "cokesanta",
+   "who": "uk",
+   "check": "Coca-Cola did not create the legend of Santa Claus.",
+   "plain": "Coca-Cola did not create the legend of Santa Claus.",
+   "say": "Coca-Cola did not create the legend of Santa Claus."
+  },
+  {
+   "key": "ab07",
+   "scene": "cokesanta",
+   "who": "us",
+   "check": "They snitched on themselves?!",
+   "plain": "They snitched on themselves?!",
+   "say": "[surprised] They snitched on themselves?!"
+  },
+  {
+   "key": "ab08",
+   "scene": "whatif_tree",
+   "who": "de",
+   "check": "Don't. Touch. That lever.",
+   "plain": "Don't. Touch. That lever.",
+   "say": "Don't. Touch. That lever."
+  },
+  {
+   "key": "ab09",
+   "scene": "whatif_tree",
+   "who": "us",
+   "check": "My presents are under the rock!",
+   "plain": "My presents are under the rock!",
+   "say": "My presents are under the rock!"
+  },
+  {
+   "key": "ab10",
+   "scene": "whatif_tree",
+   "who": "tr",
+   "check": "At least nobody can take my saint.",
+   "plain": "At least nobody can take my saint.",
+   "say": "[chuckle] At least nobody can take my saint."
+  },
+  {
+   "key": "t00",
+   "scene": "tree",
+   "who": "lv",
+   "check": "Me! Estonia, get off my tree!",
+   "plain": "Me! Estonia, get off my tree!",
+   "say": "[angry] Me! Estonia, get off my tree!"
+  },
+  {
+   "key": "t01",
+   "scene": "tree",
+   "who": "ee",
+   "check": "Your tree? Tallinn claims fourteen forty one. You're sixty nine years late.",
+   "plain": "Your tree? Tallinn claims fourteen forty one. You're sixty nine years late.",
+   "say": "[chuckle] Your tree? Tallinn claims fourteen forty one. You're sixty nine years late."
+  },
+  {
+   "key": "t02",
+   "scene": "tree",
+   "who": "lv",
+   "check": "Riga claims fifteen ten. And we have a plaque!",
+   "plain": "Riga claims fifteen ten. And we have a plaque!",
+   "say": "[angry] Riga claims fifteen ten. And we have a plaque!"
+  },
+  {
+   "key": "t03",
+   "scene": "tree",
+   "who": "ee",
+   "check": "Cute. The story says you set it on fire.",
+   "plain": "Cute. The story says you set it on fire.",
+   "say": "[sarcastic] Cute. The story says you set it on fire."
+  },
+  {
+   "key": "t04",
+   "scene": "tree",
+   "who": "lv",
+   "check": "it was a festive fire, bro.",
+   "plain": "...it was a festive fire, bro.",
+   "say": "[sigh] ...it was a festive fire, bro."
+  },
+  {
+   "key": "t05",
+   "scene": "tree",
+   "who": "de",
+   "check": "Latvia, even your historian says neither of you.",
+   "plain": "Latvia, even your historian says neither of you.",
+   "say": "Latvia, even your historian says neither of you."
+  },
+  {
+   "key": "t06",
+   "scene": "tree",
+   "who": "ee",
+   "check": "Then who?!",
+   "plain": "[gasp] Then who?!",
+   "say": "[gasp] Then who?!"
+  },
+  {
+   "key": "t07",
+   "scene": "tree",
+   "who": "de",
+   "check": "Probably Germany. So this tree belongs to...",
+   "plain": "Probably Germany. So this tree belongs to...",
+   "say": "Probably Germany. So this tree belongs to..."
+  }
+ ],
+ "variants": {
+  "A_control": "Kokoro ref -> Chatterbox Turbo, plain text, temp 0.8 (today's pipeline)",
+  "B_design_turbo": "Qwen3 VoiceDesign ref -> Chatterbox Turbo + tags, temp 0.85",
+  "C_design_qwen": "Qwen3 VoiceDesign ref -> Qwen3-TTS-12Hz-1.7B-Base clone",
+  "D_design_cbx": "Qwen3 VoiceDesign ref -> Chatterbox original, exaggeration 0.7, cfg 0.3, tags stripped"
+ },
+ "takes": 3
+}

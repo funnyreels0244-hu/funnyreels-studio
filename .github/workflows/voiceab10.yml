@@ -1,0 +1,202 @@
+name: voiceab10
+# Dec 20 voice A/B (audio research report section 4): the same 18 lines (10 test lines + Monday's 8 tree lines) voiced 4 ways,
+#   A today (Kokoro ref -> Chatterbox Turbo), B designed ref -> Turbo + tags (temp 0.85), C designed ref -> Qwen3 Base clone,
+#   D designed ref -> Chatterbox original (exaggeration 0.7, cfg 0.3). Designed voices come from text descriptions only.
+# Same post + mix chain for all, automatic gates, 4 blind reels, and Monday's tree episode re-rendered per variant
+# (plus the Monday pipeline as baseline). Writes ONLY media:voicelab/ab10/. Never touches cbaudio/, cc/, eps/, queue or accounts.
+on:
+  workflow_dispatch:
+    inputs:
+      takes: { description: "takes per line", required: false, default: "3" }
+permissions: { contents: write }
+concurrency: { group: voiceab10, cancel-in-progress: false }
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y sox libsox-fmt-all ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+          nproc; free -g
+      - run: python3 tools/voiceab/design.py
+      - uses: actions/upload-artifact@v4
+        with: { name: ab-refs, path: /tmp/ab/refs, retention-days: 3 }
+  cb:
+    needs: design
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: { mode: [turbo_kokoro, turbo_design, orig_design] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: ab-refs, path: /tmp/ab/refs }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null
+          pip install -q chatterbox-tts soundfile faster-whisper librosa num2words
+      - if: matrix.mode == 'turbo_kokoro'
+        run: |
+          python3 -m venv /tmp/kv && /tmp/kv/bin/pip install -q "kokoro-onnx>=0.4,<0.5" soundfile
+          curl -sfL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sfL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          /tmp/kv/bin/python tools/voiceab/make_krefs.py
+          mkdir -p /tmp/ab/out/A_control && cp /tmp/ab/krefs/*.wav /tmp/ab/out/A_control/
+      - env: { MODE: "${{ matrix.mode }}", TAKES: "${{ inputs.takes }}" }
+        run: python3 tools/voiceab/gen_cb.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "ab-out-${{ matrix.mode }}"
+          path: |
+            /tmp/ab/out
+            !/tmp/ab/out/**/takes
+          retention-days: 3
+          if-no-files-found: ignore
+  qwen:
+    needs: design
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { name: ab-refs, path: /tmp/ab/refs }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y sox libsox-fmt-all ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile faster-whisper librosa num2words
+      - env: { TAKES: "${{ inputs.takes }}" }
+        run: python3 tools/voiceab/gen_qwen.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ab-out-qwen
+          path: |
+            /tmp/ab/out
+            !/tmp/ab/out/**/takes
+          retention-days: 3
+          if-no-files-found: ignore
+  score:
+    needs: [cb, qwen]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: ab-out-*, path: /tmp/ab/out, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: ab-refs, path: /tmp/ab/refs }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q librosa faster-whisper num2words soundfile pyloudnorm numpy
+          ls -R /tmp/ab | head -120
+          python3 tools/voiceab/score.py post
+      - name: UTMOSv2 naturalness floor (best effort)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: pip install -q git+https://github.com/sarulab-speech/UTMOSv2.git && python3 tools/voiceab/mos_ab.py
+      - run: |
+          python3 tools/voiceab/score.py score
+          cat /tmp/ab/ab10_report.md >> $GITHUB_STEP_SUMMARY
+          mkdir -p /tmp/ab/gen_logs && for d in /tmp/ab/out/*/; do v=$(basename $d); cp $d/gen_log.json /tmp/ab/gen_logs/$v.json 2>/dev/null || true; done
+      - uses: actions/upload-artifact@v4
+        with: { name: ab-tree, path: /tmp/ab/tree, retention-days: 3 }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ab-scored
+          path: |
+            /tmp/ab/reels
+            /tmp/ab/clips
+            /tmp/ab/refs
+            /tmp/ab/gen_logs
+            /tmp/ab/key.json
+            /tmp/ab/mos.json
+            /tmp/ab/ab10_report.json
+            /tmp/ab/ab10_report.md
+          retention-days: 3
+          if-no-files-found: ignore
+  render:
+    needs: score
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: { var: [A_control, B_design_turbo, C_design_qwen, D_design_cbx, M_monday] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { name: ab-tree, path: /tmp/ab/tree }
+      - run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q numpy soundfile
+          (cd tools/cb3d && npm ci --no-audit --no-fund)
+          if [ "${{ matrix.var }}" = "M_monday" ]; then
+            git fetch -q origin media; mkdir -p /tmp/ab/tree/M_monday
+            for f in $(git ls-tree --name-only origin/media cbaudio/xmas_tree/ | grep -E 'line[0-9]+\.wav$'); do git show origin/media:$f > /tmp/ab/tree/M_monday/$(basename $f); done
+          fi
+          ls -la /tmp/ab/tree/${{ matrix.var }}
+          bash tools/voiceab/tree_render.sh "${{ matrix.var }}" "/tmp/ab/tree/${{ matrix.var }}" out
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "ab-vid-${{ matrix.var }}"
+          path: |
+            out/tree_*_720.mp4
+            out/work_*/plan.json
+            out/work_*/render.log
+          retention-days: 3
+          if-no-files-found: ignore
+  push:
+    needs: [score, render]
+    if: always() && needs.score.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: ab-scored, path: /tmp/ab }
+      - uses: actions/download-artifact@v4
+        with: { pattern: ab-vid-*, path: /tmp/abv, merge-multiple: true }
+        continue-on-error: true
+      - run: |
+          set -uo pipefail
+          mkdir -p /tmp/ab/vid
+          python3 - <<'EOF'
+          import json, os, shutil
+          key = json.load(open("/tmp/ab/key.json"))
+          for blind, var in key["tree"].items():
+              src = f"/tmp/abv/tree_{var}_720.mp4"
+              if os.path.exists(src):
+                  shutil.copy(src, f"/tmp/ab/vid/{blind}.mp4"); print(blind, "ok")
+              else:
+                  print(blind, "missing render")
+          EOF
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            rm -rf voicelab/ab10 && mkdir -p voicelab/ab10
+            for d in reels clips refs gen_logs vid; do [ -d /tmp/ab/$d ] && cp -r /tmp/ab/$d voicelab/ab10/; done
+            cp /tmp/ab/key.json /tmp/ab/ab10_report.json /tmp/ab/ab10_report.md voicelab/ab10/ 2>/dev/null; cp /tmp/ab/mos.json voicelab/ab10/ 2>/dev/null || true
+            git add voicelab/ab10 && git commit -qm "voiceab10: 4-way voice A/B, gates, blind reels, tree renders" || { echo nothing; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1

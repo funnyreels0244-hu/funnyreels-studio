@@ -1,0 +1,73 @@
+name: listen
+# AI listening panel for the voice A/B (no humans needed): free Gemini models x 3 personas listen to the blind reels and
+# re-voiced tree renders in media:voicelab/ab10, plus reference shorts from other channels by public YouTube URL (never
+# downloaded or re-uploaded), answer structured experiment questions, and run blind head-to-heads in both A/B orders.
+# Second judge family: Voxtral Mini 3B (open weights) on the CPU runner, best effort. Writes media:voicelab/ab10/listen/.
+on:
+  workflow_dispatch:
+    inputs:
+      models: { description: "optional comma list of Gemini models (default: auto-pick flash, flash-lite, pro)", required: false, default: "" }
+      voxtral: { description: "also run the Voxtral judge", required: false, default: "true" }
+  workflow_run:
+    workflows: [voiceab10]
+    types: [completed]
+permissions: { contents: write }
+concurrency: { group: listen-ab10, cancel-in-progress: false }
+jobs:
+  gemini:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: git fetch -q origin media && git worktree add -q media origin/media && ls -R media/voicelab/ab10 | head -60
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", MODELS: "${{ inputs.models }}" }
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "::error::GEMINI_API_KEY secret missing"; exit 1; fi
+          python3 tools/voiceab/listen.py | tee listen_log.txt
+          cat listen/summary.md >> $GITHUB_STEP_SUMMARY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: listen-gemini, path: "listen\nlisten_log.txt", retention-days: 5, if-no-files-found: ignore }
+  voxtral:
+    if: ${{ (github.event_name == 'workflow_dispatch' && inputs.voxtral == 'true') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install -q "transformers>=4.54" "mistral-common[audio]" accelerate soundfile librosa
+          git fetch -q origin media && git worktree add -q media origin/media
+          free -g; nproc
+      - run: python3 tools/voiceab/voxtral_judge.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: listen-voxtral, path: listen, retention-days: 5, if-no-files-found: ignore }
+  save:
+    needs: [gemini, voxtral]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: listen-*, path: /tmp/ls, merge-multiple: true }
+        continue-on-error: true
+      - run: |
+          ls -la /tmp/ls /tmp/ls/listen 2>/dev/null || true
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p voicelab/ab10/listen
+            cp -r /tmp/ls/* voicelab/ab10/listen/ 2>/dev/null || true
+            git add voicelab/ab10/listen && git commit -qm "listen: AI listening panel for voice A/B" || { echo nothing; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1
