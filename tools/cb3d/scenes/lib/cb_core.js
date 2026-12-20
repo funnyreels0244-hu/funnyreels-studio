@@ -1,0 +1,558 @@
+// cb_core.js — shared Funnyreels 3D core (renderer, toon look, outlines, flags, country balls, faces,
+// camera solver, 2D overlays). Ported from scenes/garage_court.js (the approved bestcars2 look) and made
+// generic so every new scene (Christmas week and later) imports it instead of copying 1300 lines.
+// Text safe zone for Shorts/Reels/Stories: keep text between y 290 and y 1530 (out of top 15% / bottom 20%).
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+export { THREE };
+
+export const W = 1080, H = 1920;
+export const SAFE_TOP = 290, SAFE_BOT = 1530;
+for (const [fam, url, wt] of [['Anton', '/web/Anton-Regular.ttf', '400'], ['Nunito', '/web/nunito-latin-900-normal.woff2', '900']]) {
+  const f = new FontFace(fam, `url(${url})`, { weight: wt }); await f.load(); document.fonts.add(f);
+}
+
+// ------------------------------------------------------------ renderer
+export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+export const out = document.createElement('canvas'); out.width = W; out.height = H;
+export const ctx = out.getContext('2d');
+document.body.appendChild(out);
+export const scene = new THREE.Scene();
+export const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 300);
+const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType });
+export const composer = new EffectComposer(renderer, rt); composer.setPixelRatio(1); composer.setSize(W, H);
+composer.addPass(new RenderPass(scene, camera));
+export const bokeh = new BokehPass(scene, camera, { focus: 10, aperture: 0.001, maxblur: 0.006 });
+composer.addPass(bokeh);
+composer.addPass(new OutputPass());
+export const hemi = new THREE.HemisphereLight(0xfff0dc, 0x5e4a5c, 1.55); scene.add(hemi);
+export const sun = new THREE.DirectionalLight(0xffdcb0, 2.45);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, near: 1, far: 60 });
+sun.shadow.bias = -0.0008; sun.shadow.normalBias = 0.03;
+scene.add(sun); scene.add(sun.target);
+export const warm = new THREE.PointLight(0xffa64a, 0, 12, 1.6); scene.add(warm);   // practical light (fireplace, lamps)
+
+// ------------------------------------------------------------ helpers
+export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+export const lerp = (a, b, k) => a + (b - a) * k;
+export const ease = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+export const easeOut = k => 1 - Math.pow(1 - k, 3);
+export const smooth = (a, b, x) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+export const nz = (t, s) => Math.sin(t * 1.7 + s) * 0.5 + Math.sin(t * 3.1 + s * 2.3) * 0.3 + Math.sin(t * 5.3 + s * 0.7) * 0.2;
+export const V = (x, y, z) => new THREE.Vector3(x, y, z);
+export const DEG = Math.PI / 180;
+export function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+export const bump = (t, t0, d = 0.3) => { const k = (t - t0) / d; return k > 0 && k < 1 ? Math.sin(Math.PI * k) : 0; };
+export const settle = (t, t0, f = 18, damp = 6) => { const a = t - t0; return a > 0 ? Math.exp(-a * damp) * Math.cos(a * f) : 0; };
+export const hex = c => '#' + c.toString(16).padStart(6, '0');
+
+const gradTex = (() => {
+  const N = 32, d = new Uint8Array(N * 4);
+  for (let i = 0; i < N; i++) { const x = i / (N - 1); const k = Math.min(1, Math.max(0, (x - 0.36) / 0.16)); const v = Math.round(255 * (0.64 + 0.36 * k * k * (3 - 2 * k))); d.set([v, v, v, 255], i * 4); }
+  const t = new THREE.DataTexture(d, N, 1); t.minFilter = t.magFilter = THREE.LinearFilter; t.needsUpdate = true; return t;
+})();
+const TOONC = {};
+export function toon(color, o = {}) {
+  const key = !o.map && !o.emissive && !o.transparent && !o.side ? String(color) : null;
+  if (key && TOONC[key]) return TOONC[key];
+  const m = new THREE.MeshToonMaterial({ color, map: o.map || null, gradientMap: gradTex });
+  if (o.emissive) { m.emissive = new THREE.Color(o.emissive); m.emissiveIntensity = o.ei ?? 1; }
+  if (o.transparent) { m.transparent = true; m.opacity = o.opacity ?? 1; }
+  if (o.side) m.side = o.side;
+  if (key) TOONC[key] = m;
+  return m;
+}
+export const glow = (color) => new THREE.MeshBasicMaterial({ color });
+const OLM = {}; const OLK = 1.3;
+function olMat(w, color = 0x17131a) {
+  const k = `${w}_${color}`; if (OLM[k]) return OLM[k];
+  return (OLM[k] = new THREE.ShaderMaterial({
+    uniforms: { c: { value: new THREE.Color(color) }, w: { value: w } }, side: THREE.BackSide,
+    vertexShader: `uniform float w; void main(){ vec3 p = position + normalize(normal) * w; gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }`,
+    fragmentShader: `uniform vec3 c; void main(){ gl_FragColor = vec4(c, 1.0);
+#include <colorspace_fragment>
+}`,
+  }));
+}
+export function ol(mesh, w = 0.03, color) {
+  const o = new THREE.Mesh(mesh.geometry, olMat(w * OLK, color)); o.castShadow = false; o.receiveShadow = false;
+  o.userData.isOutline = true; mesh.add(o); return mesh;
+}
+export function M(geo, mat, { cast = true, recv = true, outline = 0, olc } = {}) {
+  const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = recv; if (outline) ol(m, outline, olc); return m;
+}
+export const rbox = (x, y, z, r = 0.06, s = 3) => new RoundedBoxGeometry(x, y, z, s, Math.min(r, x / 2.01, y / 2.01, z / 2.01));
+export function canvasTex(w, h, draw, srgb = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); draw(x, w, h);
+  const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.userData.canvas = c; return t;
+}
+// flat printed board (sign, paper, screen): unlit by default so text always reads
+export function board(w, h, draw, { pw = 512, ph, lit = false, outline = 0.02, depth = 0, back = 0x3a2a1c } = {}) {
+  ph = ph || Math.round(pw * h / w);
+  const tex = canvasTex(pw, ph, draw);
+  const mat = lit ? toon(0xffffff, { map: tex }) : new THREE.MeshBasicMaterial({ map: tex });
+  const g = new THREE.Group();
+  if (depth > 0) { const b = M(rbox(w + 0.04, h + 0.04, depth, 0.02), toon(back), { outline }); b.position.z = -depth / 2 - 0.004; g.add(b); }
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat); g.add(p);
+  if (!depth && outline) { const fr = new THREE.Mesh(new THREE.PlaneGeometry(w + outline * 2.4, h + outline * 2.4), new THREE.MeshBasicMaterial({ color: 0x17131a })); fr.position.z = -0.004; g.add(fr); }
+  g.userData.tex = tex; g.userData.plane = p; return g;
+}
+export function redraw(boardG, draw) { const tex = boardG.userData.tex, c = tex.userData.canvas; const x = c.getContext('2d'); x.clearRect(0, 0, c.width, c.height); draw(x, c.width, c.height); tex.needsUpdate = true; }
+
+// ------------------------------------------------------------ flags
+export const WHITE = '#F7F5F0';
+export function starPath(x, cx, cy, r, rot = -Math.PI / 2, n = 5, inner = 0.42) {
+  x.beginPath(); for (let i = 0; i < n * 2; i++) { const rr = i % 2 ? r * inner : r; const a = rot + i * Math.PI / n; x.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } x.closePath(); x.fill();
+}
+function bands(x, cols, vert) { cols.forEach((col, i) => { x.fillStyle = col; const a = Math.round(i * 512 / cols.length), b = Math.round((i + 1) * 512 / cols.length); vert ? x.fillRect(a, 0, b - a, 512) : x.fillRect(0, a, 512, b - a); }); }
+function nordic(x, bg, c1, c2) {
+  x.fillStyle = bg; x.fillRect(0, 0, 512, 512);
+  x.fillStyle = c1; x.fillRect(150, 0, 100, 512); x.fillRect(0, 206, 512, 100);
+  if (c2) { x.fillStyle = c2; x.fillRect(175, 0, 50, 512); x.fillRect(0, 231, 512, 50); }
+}
+function diag(x) { x.beginPath(); x.moveTo(0, 0); x.lineTo(512, 512); x.moveTo(512, 0); x.lineTo(0, 512); x.stroke(); }
+function maple(x, cx, cy, s) {
+  const p = [[0, -1], [0.12, -0.72], [0.3, -0.8], [0.24, -0.38], [0.52, -0.6], [0.5, -0.46], [0.86, -0.52], [0.74, -0.3], [0.92, -0.16], [0.5, 0.18], [0.56, 0.34], [0.08, 0.26], [0.08, 0.7], [-0.08, 0.7], [-0.08, 0.26], [-0.56, 0.34], [-0.5, 0.18], [-0.92, -0.16], [-0.74, -0.3], [-0.86, -0.52], [-0.5, -0.46], [-0.52, -0.6], [-0.24, -0.38], [-0.3, -0.8], [-0.12, -0.72]];
+  x.fillStyle = '#D52B1E'; x.beginPath(); p.forEach(([a, b], i) => i ? x.lineTo(cx + a * s, cy + b * s) : x.moveTo(cx + a * s, cy + b * s)); x.closePath(); x.fill();
+}
+function beard(x) {
+  x.fillStyle = '#f2c9b0'; x.fillRect(90, 200, 332, 110);
+  x.fillStyle = WHITE; x.beginPath(); x.moveTo(0, 300);
+  for (let i = 0; i <= 8; i++) { const px = i * 64; x.quadraticCurveTo(px - 32, 340 + (i % 2) * 16, px, 312); }
+  x.lineTo(512, 512); x.lineTo(0, 512); x.closePath(); x.fill();
+  x.fillStyle = WHITE; x.fillRect(0, 150, 512, 52);   // fur band under the hat line
+}
+export const FLAG_DRAW = {
+  de: x => bands(x, ['#1B1B20', '#E0262E', '#F4C531']),
+  it: x => bands(x, ['#109A4F', WHITE, '#D72A3C'], true),
+  fr: x => bands(x, ['#2156B0', WHITE, '#EC3D33'], true),
+  jp: x => { x.fillStyle = WHITE; x.fillRect(0, 0, 512, 512); x.fillStyle = '#C8102E'; x.beginPath(); x.arc(256, 256, 154, 0, 7); x.fill(); },
+  lv: x => { x.fillStyle = '#9E3039'; x.fillRect(0, 0, 512, 512); x.fillStyle = WHITE; x.fillRect(0, 205, 512, 102); },
+  ee: x => bands(x, ['#0072CE', '#141414', WHITE]),
+  tr: x => { x.fillStyle = '#E30A17'; x.fillRect(0, 0, 512, 512); x.fillStyle = WHITE; x.beginPath(); x.arc(215, 256, 118, 0, 7); x.fill(); x.fillStyle = '#E30A17'; x.beginPath(); x.arc(245, 256, 95, 0, 7); x.fill(); x.fillStyle = WHITE; starPath(x, 345, 256, 48, Math.PI); },
+  fi: x => nordic(x, WHITE, '#003580'),
+  no: x => nordic(x, '#BA0C2F', WHITE, '#00205B'),
+  dk: x => nordic(x, '#C8102E', WHITE),
+  is: x => nordic(x, '#02529C', WHITE, '#DC1E35'),
+  se: x => nordic(x, '#006AA7', '#FECC02'),
+  ca: x => { x.fillStyle = WHITE; x.fillRect(0, 0, 512, 512); x.fillStyle = '#D52B1E'; x.fillRect(0, 0, 118, 512); x.fillRect(394, 0, 118, 512); maple(x, 256, 262, 112); },
+  us: x => { for (let i = 0; i < 13; i++) { x.fillStyle = i % 2 ? WHITE : '#B22234'; x.fillRect(0, i * 512 / 13, 512, 512 / 13 + 1); } x.fillStyle = '#3C3B6E'; x.fillRect(0, 0, 236, 276); x.fillStyle = WHITE; for (let r = 0; r < 5; r++) for (let c = 0; c < 6 - (r % 2); c++) starPath(x, 26 + c * 38 + (r % 2) * 19, 30 + r * 54, 13); },
+  en: x => { x.fillStyle = WHITE; x.fillRect(0, 0, 512, 512); x.fillStyle = '#CE1124'; x.fillRect(206, 0, 100, 512); x.fillRect(0, 206, 512, 100); },
+  uk: x => { x.fillStyle = '#012169'; x.fillRect(0, 0, 512, 512); x.strokeStyle = WHITE; x.lineWidth = 104; diag(x); x.strokeStyle = '#C8102E'; x.lineWidth = 34; diag(x);
+    x.fillStyle = WHITE; x.fillRect(196, 0, 120, 512); x.fillRect(0, 196, 512, 120); x.fillStyle = '#C8102E'; x.fillRect(222, 0, 68, 512); x.fillRect(0, 222, 512, 68); },
+  sco: x => { x.fillStyle = '#0065BD'; x.fillRect(0, 0, 512, 512); x.strokeStyle = WHITE; x.lineWidth = 96; diag(x); },
+  ua: x => bands(x, ['#0057B7', '#FFD700']),
+  pl: x => bands(x, [WHITE, '#DC143C']),
+  at: x => bands(x, ['#C8102E', WHITE, '#C8102E']),
+  es: x => { x.fillStyle = '#C60B1E'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#FFC400'; x.fillRect(0, 128, 512, 256); },
+  mx: x => { bands(x, ['#006847', WHITE, '#CE1126'], true); x.fillStyle = '#8a5a2b'; x.beginPath(); x.ellipse(256, 248, 40, 46, 0, 0, 7); x.fill(); x.strokeStyle = '#2e7d32'; x.lineWidth = 13; x.beginPath(); x.arc(256, 258, 62, 0.2 * Math.PI, 0.8 * Math.PI); x.stroke(); },
+  santa: x => { x.fillStyle = '#D6262E'; x.fillRect(0, 0, 512, 512); beard(x); },
+  santag: x => { x.fillStyle = '#2E8B3E'; x.fillRect(0, 0, 512, 512); beard(x); },
+  krampus: x => { x.fillStyle = '#80512e'; x.fillRect(0, 0, 512, 512); const r = rng(7); x.lineCap = 'round'; for (let i = 0; i < 700; i++) { const px = r() * 512, py = r() * 512; x.strokeStyle = r() < 0.5 ? 'rgba(70,40,20,0.5)' : 'rgba(170,114,70,0.45)'; x.lineWidth = 3 + r() * 4; x.beginPath(); x.moveTo(px, py); x.lineTo(px + (r() - 0.5) * 10, py + 12 + r() * 14); x.stroke(); } x.fillStyle = '#c99466'; x.beginPath(); x.ellipse(256, 345, 150, 100, 0, 0, 7); x.fill(); },
+  cat: x => { x.fillStyle = '#4a4858'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#d6d0de'; x.beginPath(); x.ellipse(256, 345, 125, 85, 0, 0, 7); x.fill(); x.fillStyle = '#e88aa0'; x.beginPath(); x.moveTo(236, 300); x.lineTo(276, 300); x.lineTo(256, 322); x.closePath(); x.fill(); x.fillStyle = '#383644'; for (let i = 0; i < 3; i++) { x.beginPath(); x.ellipse(256 + (i - 1) * 60, 40, 16, 60, (i - 1) * 0.3, 0, 7); x.fill(); } },
+  mouse: x => { x.fillStyle = '#a2a2ae'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#e2dfe6'; x.beginPath(); x.ellipse(256, 350, 120, 90, 0, 0, 7); x.fill(); x.fillStyle = '#e88aa0'; x.beginPath(); x.arc(256, 300, 22, 0, 7); x.fill(); },
+  swallow: x => { x.fillStyle = '#22336e'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#c4452f'; x.beginPath(); x.ellipse(256, 330, 120, 54, 0, 0, 7); x.fill(); x.fillStyle = WHITE; x.beginPath(); x.ellipse(256, 470, 210, 110, 0, 0, 7); x.fill(); },
+  jackdaw: x => { x.fillStyle = '#2a2a30'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#74747f'; x.beginPath(); x.ellipse(256, 110, 300, 110, 0, 0, 7); x.fill(); },
+  snow: x => { x.fillStyle = '#f4f8ff'; x.fillRect(0, 0, 512, 512); },
+};
+const FLAGC = {};
+export function flagCanvas(code) {
+  if (FLAGC[code]) return FLAGC[code];
+  const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
+  (FLAG_DRAW[code] || FLAG_DRAW.snow)(x); return (FLAGC[code] = c);
+}
+export const KEYC = { de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
+export const NAMES = { de: 'GERMANY', jp: 'JAPAN', it: 'ITALY', fr: 'FRANCE', lv: 'LATVIA', ee: 'ESTONIA', tr: 'TURKEY', fi: 'FINLAND', no: 'NORWAY', dk: 'DENMARK', is: 'ICELAND', se: 'SWEDEN', ca: 'CANADA', us: 'USA', en: 'ENGLAND', uk: 'UK', sco: 'SCOTLAND', ua: 'UKRAINE', pl: 'POLAND', at: 'AUSTRIA', es: 'SPAIN', mx: 'MEXICO', santa: 'SANTA', santag: 'SANTA', krampus: 'KRAMPUS', cat: 'YULE CAT', mouse: 'MOUSE', swallow: 'SWALLOW', jackdaw: 'JACKDAW' };
+
+// ------------------------------------------------------------ balls
+function ballGeo() { const g = new THREE.SphereGeometry(1, 72, 54); const p = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) * 0.5 + 0.5, p.getY(i) * 0.5 + 0.5); return g; }
+const BALLGEO = ballGeo();
+export const EYEGEO = new THREE.SphereGeometry(1, 40, 28);
+function eyeMat(lidC, side) {
+  return new THREE.ShaderMaterial({
+    uniforms: { lidT: { value: 0.2 }, lidTilt: { value: 0 }, lowT: { value: 0 }, lowArc: { value: 0 }, side: { value: side }, pup: { value: new THREE.Vector2() }, pupR: { value: 0.36 }, lidC: { value: new THREE.Color(lidC) } },
+    vertexShader: `varying vec3 vP; varying vec3 vN; void main(){ vP = position; vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+    fragmentShader: `uniform float lidT, lidTilt, lowT, lowArc, side, pupR; uniform vec2 pup; uniform vec3 lidC; varying vec3 vP; varying vec3 vN;
+      void main(){
+        vec2 q = vP.xy; float ox = q.x * side; float aa = 0.03;
+        vec3 ink = vec3(0.025, 0.02, 0.03); vec3 col = vec3(1.0);
+        float d = length((q - pup) * vec2(1.0, 0.92));
+        col = mix(col, vec3(0.03, 0.03, 0.045), 1.0 - smoothstep(pupR - aa, pupR + aa, d));
+        vec2 hl = q - pup - vec2(-0.38, 0.4) * pupR;
+        col = mix(col, vec3(1.0), 1.0 - smoothstep(0.3 * pupR - aa, 0.3 * pupR + aa, length(hl)));
+        float sh = 0.8 + 0.2 * clamp(vN.z, 0.0, 1.0); col *= sh;
+        float ly = 1.0 - 2.0 * lidT + lidTilt * ox;
+        float by = -1.0 + 2.0 * lowT + lowArc * (1.0 - ox * ox);
+        float lw = 0.17; float rr = length(q);
+        if (lidT > 0.01) { col = mix(col, ink, smoothstep(ly - lw - aa, ly - lw + aa, q.y)); col = mix(col, lidC * sh, smoothstep(ly - aa, ly + aa, q.y)); }
+        if (lowT > 0.01) { col = mix(col, ink, 1.0 - smoothstep(by + lw - aa, by + lw + aa, q.y)); col = mix(col, lidC * sh, 1.0 - smoothstep(by - aa, by + aa, q.y)); }
+        col = mix(col, ink, smoothstep(0.78 - aa, 0.78 + aa, rr));
+        gl_FragColor = vec4(col, 1.0);
+        #include <colorspace_fragment>
+      }`,
+  });
+}
+export const MOODS = {
+  neutral: { lidT: 0.1, lidTilt: 0.0, lowT: 0.0, lowArc: 0, pupR: 0.37, es: 1.0, mouth: 'line0' },
+  smug: { lidT: 0.36, lidTilt: -0.12, lowT: 0.14, lowArc: 0, pupR: 0.37, es: 1.0, mouth: 'smirk' },
+  angry: { lidT: 0.4, lidTilt: 0.62, lowT: 0.1, lowArc: 0, pupR: 0.34, es: 1.0, mouth: 'frown' },
+  shock: { lidT: 0.0, lidTilt: 0.0, lowT: 0.0, lowArc: 0, pupR: 0.2, es: 1.22, mouth: 'o' },
+  sad: { lidT: 0.34, lidTilt: -0.55, lowT: 0.0, lowArc: 0, pupR: 0.38, es: 1.0, mouth: 'frown' },
+  happy: { lidT: 0.04, lidTilt: 0.0, lowT: 0.2, lowArc: 0.32, pupR: 0.37, es: 1.0, mouth: 'smile' },
+  nervous: { lidT: 0.08, lidTilt: -0.35, lowT: 0.0, lowArc: 0, pupR: 0.24, es: 1.08, mouth: 'wavy' },
+  laugh: { lidT: 0.3, lidTilt: 0.0, lowT: 0.42, lowArc: 0.5, pupR: 0.3, es: 1.0, mouth: 'open' },
+  sleepy: { lidT: 0.55, lidTilt: 0.0, lowT: 0.1, lowArc: 0, pupR: 0.36, es: 1.0, mouth: 'line0' },
+};
+const MOUTH_SH = new THREE.ShaderMaterial({
+  vertexShader: `varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: `varying vec3 vP; void main(){ vec2 q = vP.xy; float aa = 0.05;
+    vec3 col = vec3(0.26, 0.04, 0.07);
+    col = mix(col, vec3(0.86, 0.36, 0.43), 1.0 - smoothstep(0.55 - aa, 0.55 + aa, length((q - vec2(0.0, -0.78)) * vec2(0.8, 1.0))));
+    col = mix(col, vec3(0.03, 0.02, 0.03), smoothstep(0.78 - aa, 0.78 + aa, length(q)));
+    gl_FragColor = vec4(col, 1.0);
+    #include <colorspace_fragment>
+  }`,
+});
+const INK = new THREE.MeshBasicMaterial({ color: 0x120e14 });
+const FLAGMAT = {};
+export function flagMat(code) { if (!FLAGMAT[code]) { const t = new THREE.CanvasTexture(flagCanvas(code)); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; FLAGMAT[code] = toon(0xffffff, { map: t }); } return FLAGMAT[code]; }
+export function makeBall(code, o = {}) {
+  const R = o.R || 1;
+  const root = new THREE.Group(), lean = new THREE.Group(); root.add(lean);
+  const sq = new THREE.Group(); lean.add(sq);
+  const body = new THREE.Group(); body.position.y = R; sq.add(body);
+  const flagC = flagCanvas(code);
+  const ball = M(BALLGEO, flagMat(code), { outline: 0.074 }); ball.scale.setScalar(R); body.add(ball);
+  const face = new THREE.Group(); face.scale.setScalar(R); body.add(face);
+  const fx = flagC.getContext('2d');
+  const sample = (u, v) => { const d = fx.getImageData(Math.floor(clamp(u) * 511), Math.floor((1 - clamp(v)) * 511), 1, 1).data; const k = 0.62; return `rgb(${d[0] * k | 0},${d[1] * k | 0},${d[2] * k | 0})`; };
+  const eyes = [];
+  const ey = o.eyeY ?? 0.16, es0 = o.eyeS ?? 1;
+  for (const s of [-1, 1]) {
+    const dir = V(s * 0.35, ey, 0.92).normalize(); const pos = dir.clone().multiplyScalar(0.975);
+    const em = eyeMat(o.lid || sample(pos.x * 0.5 + 0.5, pos.y * 0.5 + 0.5), s);
+    const eye = M(EYEGEO, em, { cast: false, recv: false }); const sx = 0.235 * es0, sy = 0.29 * es0, sz = 0.075; eye.scale.set(sx, sy, sz);
+    const holder = new THREE.Group(); holder.position.copy(pos); holder.lookAt(pos.clone().multiplyScalar(2)); holder.add(eye);
+    face.add(holder); eyes.push({ eye, em, holder, base: [sx, sy, sz] });
+  }
+  const mdir = V(0, o.mouthY ?? -0.34, 0.94).normalize(), mpos = mdir.clone().multiplyScalar(0.985);
+  const mh = new THREE.Group(); mh.position.copy(mpos); mh.lookAt(mpos.clone().multiplyScalar(2)); face.add(mh);
+  const mOpen = M(EYEGEO, MOUTH_SH, { cast: false, recv: false }); mOpen.scale.set(0.13, 0.08, 0.04); mh.add(mOpen);
+  const arc = 1.7; const lineGeo = new THREE.TorusGeometry(0.13, 0.024, 8, 24, arc);
+  const mkArc = (up) => { const g = new THREE.Group(); const m = new THREE.Mesh(lineGeo, INK); m.rotation.z = up ? (Math.PI / 2 - arc / 2) : (-Math.PI / 2 - arc / 2); m.position.y = up ? -0.11 : 0.11; g.add(m); mh.add(g); return g; };
+  const mSmile = mkArc(false), mFrown = mkArc(true);
+  const mFlat = new THREE.Mesh(new THREE.CapsuleGeometry(0.024, 0.16, 4, 8), INK); mFlat.rotation.z = Math.PI / 2; mh.add(mFlat);
+  const ch = { code, R, root, lean, sq, body, ball, face, eyes, mh, mOpen, mSmile, mFrown, mFlat, flagC, hats: {} };
+  (o.parent || scene).add(root);
+  return ch;
+}
+export function setFace(ch, moodA, moodB = moodA, k = 0, look = { x: 0, y: 0 }, talk = 0, blink = 0, t = 0) {
+  const A = MOODS[moodA] || MOODS.neutral, B = MOODS[moodB] || MOODS.neutral;
+  const mix = key => lerp(A[key], B[key], k);
+  const mood = k > 0.5 ? moodB : moodA;
+  for (const e of ch.eyes) {
+    const u = e.em.uniforms; let lidT = mix('lidT'); if (blink > 0) lidT = lerp(lidT, 1.0, blink);
+    u.lidT.value = lidT; u.lidTilt.value = mix('lidTilt'); u.lowT.value = mix('lowT'); u.lowArc.value = mix('lowArc'); u.pupR.value = mix('pupR');
+    let px = clamp(look.x, -1, 1) * 0.36, py = clamp(look.y, -1, 1) * 0.3;
+    if (mood === 'nervous') px += Math.sin(t * 31) * 0.04;
+    u.pup.value.set(px, py);
+    const es = mix('es'); e.eye.scale.set(e.base[0] * es, e.base[1] * es * (1 - 0.15 * blink), e.base[2]);
+  }
+  const mshape = (MOODS[mood] || MOODS.neutral).mouth;
+  let open = talk; if (mshape === 'open') open = Math.max(open, 0.55);
+  ch.mOpen.visible = open > 0.06 || mshape === 'o';
+  ch.mSmile.visible = !ch.mOpen.visible && (mshape === 'smile' || mshape === 'smirk');
+  ch.mFrown.visible = !ch.mOpen.visible && mshape === 'frown';
+  ch.mFlat.visible = !ch.mOpen.visible && (mshape === 'line0' || mshape === 'wavy');
+  if (ch.mSmile.visible && mshape === 'smirk') { ch.mSmile.rotation.z = 0.25; ch.mSmile.position.x = 0.03; } else { ch.mSmile.rotation.z = 0; ch.mSmile.position.x = 0; }
+  if (ch.mOpen.visible) {
+    const o2 = mshape === 'o' && open < 0.06 ? 0.55 : open;
+    const wide = mood === 'happy' || mood === 'angry' || mood === 'laugh' ? 1.15 : 1.0;
+    const vs = ch._vis && talk > 0.06 ? ch._vis : null;
+    if (vs) ch.mOpen.scale.set((0.12 + 0.03 * o2) * wide * vs.w, 0.018 + 0.14 * o2 * vs.h, 0.05);
+    else ch.mOpen.scale.set((mshape === 'o' && open < 0.06 ? 0.075 : 0.12 + 0.03 * o2) * wide, 0.02 + 0.13 * o2, 0.05);
+  }
+}
+// per-frame pose: position, hop, squash, lean (rad, + = toward screen right), yaw offset from facing the camera, face
+export function poseBall(ch, p) {
+  const { x = 0, z = 0, y = 0, hop = 0, sq = 0, lean = 0, yaw = 0, mood = 'neutral', mood2, mk = 0, look = { x: 0, y: 0 }, talk = 0, blink = 0, t = 0, scale = 1 } = p;
+  ch.root.position.set(x, y + hop, z);
+  const s = 1 + sq; ch.sq.scale.set(scale / Math.sqrt(s), scale * s, scale / Math.sqrt(s));
+  const wp = new THREE.Vector3(); ch.root.getWorldPosition(wp);
+  const camD = camera.position.clone().sub(wp); const camAng = Math.atan2(camD.x, camD.z);
+  let parentYaw = 0; if (ch.root.parent && ch.root.parent !== scene) { const q = new THREE.Quaternion(); ch.root.parent.getWorldQuaternion(q); parentYaw = new THREE.Euler().setFromQuaternion(q, 'YXZ').y; }
+  ch.body.rotation.y = camAng - parentYaw + yaw;
+  ch.lean.rotation.set(0, 0, 0); ch.lean.rotateOnWorldAxis(camD.setY(0).normalize(), -lean);
+  setFace(ch, mood, mood2 || mood, mk, look, talk, blink, t);
+}
+
+// ------------------------------------------------------------ hats & accessories (attach to ch.body, scaled by R)
+export function santaHat(ch, o = {}) {
+  const g = new THREE.Group(); const red = toon(o.color ?? 0xd6262e), wh = toon(0xf7f5f0);
+  const cone = M(new THREE.ConeGeometry(0.6, 1.1, 28), red, { outline: 0.03 }); cone.position.set(0.14, 0.5, 0); cone.rotation.z = -0.34; g.add(cone);
+  const rim = M(new THREE.TorusGeometry(0.62, 0.15, 12, 36), wh, { outline: 0.03 }); rim.rotation.x = Math.PI / 2; g.add(rim);
+  const pom = M(new THREE.SphereGeometry(0.17, 16, 12), wh, { outline: 0.025 }); pom.position.set(0.5, 0.98, 0); g.add(pom);
+  g.position.set(0, 0.8, -0.06); g.rotation.set(-0.25, 0, o.tilt ?? -0.12); g.scale.setScalar(ch.R * (o.s ?? 1)); ch.body.add(g); ch.hats.santa = g; return g;
+}
+export function pilgrimHat(ch) {
+  const g = new THREE.Group(); const bk = toon(0x1e1c22);
+  const brim = M(new THREE.CylinderGeometry(0.95, 0.95, 0.06, 36), bk, { outline: 0.025 }); g.add(brim);
+  const crown = M(new THREE.CylinderGeometry(0.46, 0.55, 0.78, 32), bk, { outline: 0.025 }); crown.position.y = 0.42; g.add(crown);
+  const band = M(new THREE.CylinderGeometry(0.556, 0.556, 0.14, 32), toon(0x3a3640)); band.position.y = 0.12; g.add(band);
+  const buck = M(rbox(0.26, 0.2, 0.05, 0.02), toon(0xe8c240), { outline: 0.012 }); buck.position.set(0, 0.12, 0.56); g.add(buck);
+  g.position.set(0, 0.84, -0.02); g.rotation.x = -0.18; g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.pilgrim = g; return g;
+}
+export function topHat(ch) {
+  const g = new THREE.Group(); const bk = toon(0x1c1a20);
+  const brim = M(new THREE.CylinderGeometry(0.78, 0.78, 0.06, 36), bk, { outline: 0.025 }); g.add(brim);
+  const crown = M(new THREE.CylinderGeometry(0.5, 0.5, 0.9, 32), bk, { outline: 0.025 }); crown.position.y = 0.48; g.add(crown);
+  const band = M(new THREE.CylinderGeometry(0.505, 0.505, 0.15, 32), toon(0xa0222c)); band.position.y = 0.12; g.add(band);
+  g.position.set(0.05, 0.86, -0.02); g.rotation.set(-0.15, 0, -0.1); g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.top = g; return g;
+}
+export function officerCap(ch) {
+  const g = new THREE.Group(); const c = toon(0x46553a);
+  const top = M(new THREE.CylinderGeometry(0.74, 0.6, 0.32, 32), c, { outline: 0.025 }); top.position.y = 0.16; g.add(top);
+  const visor = M(new THREE.CylinderGeometry(0.55, 0.55, 0.05, 24, 1, false, -Math.PI / 2, Math.PI), toon(0x18161a), { outline: 0.015 }); visor.position.set(0, 0.02, 0.3); visor.rotation.x = 0.25; g.add(visor);
+  const badge = M(new THREE.CylinderGeometry(0.11, 0.11, 0.04, 5), toon(0xe8c240), { outline: 0.01 }); badge.rotation.x = Math.PI / 2; badge.position.set(0, 0.18, 0.64); g.add(badge);
+  g.position.set(0, 0.86, 0); g.rotation.x = -0.14; g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.cap = g; return g;
+}
+export function judgeWig(ch) {
+  const g = new THREE.Group(); const wm = toon(0xf3efe4);
+  const cap = M(new THREE.SphereGeometry(1.05, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.3), wm, { outline: 0.035 }); cap.rotation.x = -0.32; g.add(cap);
+  const curl = new THREE.CapsuleGeometry(0.085, 0.36, 6, 12);
+  for (let row = 0; row < 3; row++) for (const s of [-1, 1]) for (let k = 0; k < 2; k++) {
+    const y = 0.5 - row * 0.24, rr = Math.sqrt(Math.max(0.1, 1 - y * y)) + 0.06;
+    const c = M(curl, wm, { outline: 0.03, cast: false }); const a = (s > 0 ? 0 : Math.PI) + s * (-0.3 + k * 0.45);
+    c.position.set(Math.cos(a) * rr, y, -Math.abs(Math.sin(a)) * rr * 0.8 - 0.05); g.add(c);
+  }
+  g.scale.setScalar(ch.R * 1.02); ch.body.add(g); ch.hats.wig = g; return g;
+}
+export function crownHat(ch) {
+  const g = new THREE.Group(); const gold = toon(0xf4bf2a);
+  const band = M(new THREE.CylinderGeometry(0.42, 0.46, 0.2, 40, 1, true), toon(0xf4bf2a, { side: THREE.DoubleSide }), { outline: 0.02 }); g.add(band);
+  for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; const sp = M(new THREE.ConeGeometry(0.11, 0.3, 4), gold, { outline: 0.015 }); sp.position.set(Math.sin(a) * 0.42, 0.24, Math.cos(a) * 0.42); g.add(sp); }
+  g.position.set(0.12, 0.98, -0.05); g.rotation.set(-0.12, 0, -0.22); g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.crown = g; return g;
+}
+export function scarf(ch, c1 = 0xc8202c, c2 = 0xf7f5f0) {
+  const g = new THREE.Group();
+  const tx = canvasTex(256, 64, (x, w, h) => { x.fillStyle = hex(c1); x.fillRect(0, 0, w, h); x.fillStyle = hex(c2); for (let i = 0; i < 16; i++) starPath(x, 8 + i * 16, h / 2, 8, -Math.PI / 2, 4, 0.4); x.fillRect(0, 5, w, 5); x.fillRect(0, h - 10, w, 5); });
+  tx.wrapS = THREE.RepeatWrapping; tx.repeat.set(4, 1);
+  const ring = M(new THREE.TorusGeometry(0.84, 0.18, 14, 48), toon(0xffffff, { map: tx }), { outline: 0.03 }); ring.rotation.x = Math.PI / 2; ring.position.y = -0.5; g.add(ring);
+  g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.scarf = g; return g;
+}
+export function horns(ch) {
+  const g = new THREE.Group(); const hm = toon(0xeadfc4);
+  for (const s of [-1, 1]) {
+    const pts = [V(0, 0, 0), V(s * 0.12, 0.3, 0), V(s * 0.38, 0.5, -0.05), V(s * 0.62, 0.42, -0.08), V(s * 0.72, 0.2, -0.05), V(s * 0.66, 0.02, 0.02)];
+    const crv = new THREE.CatmullRomCurve3(pts); const geo = new THREE.TubeGeometry(crv, 28, 0.12, 12, false);
+    const p = geo.attributes.position; const nseg = 29, nrad = 13;   // taper toward the tip
+    for (let i = 0; i < nseg; i++) { const k = 1 - 0.7 * (i / (nseg - 1)); const c0 = crv.getPointAt(i / (nseg - 1)); for (let j = 0; j < nrad; j++) { const idx = i * nrad + j; const v = V(p.getX(idx), p.getY(idx), p.getZ(idx)).sub(c0).multiplyScalar(k).add(c0); p.setXYZ(idx, v.x, v.y, v.z); } }
+    geo.computeVertexNormals();
+    const h = M(geo, hm, { outline: 0.02 }); h.position.set(s * 0.36, 0.78, 0.1); g.add(h);
+    const base = M(new THREE.SphereGeometry(0.13, 12, 8), hm, { outline: 0.02 }); base.position.copy(h.position); g.add(base);
+  }
+  const fur = toon(0x5a3418); for (let i = 0; i < 5; i++) { const tf = M(new THREE.ConeGeometry(0.1, 0.32, 6), fur, { outline: 0.015 }); tf.position.set((i - 2) * 0.12, 0.98, 0.1 - Math.abs(i - 2) * 0.04); tf.rotation.z = -(i - 2) * 0.3; g.add(tf); }
+  g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.horns = g; return g;
+}
+export function tongue(ch) {
+  const t = M(new THREE.CapsuleGeometry(0.06, 0.12, 6, 10), toon(0xe0566a), { outline: 0.012 });
+  t.position.set(0.05, -0.12, 0.04); t.rotation.z = 0.3; ch.mh.add(t); ch.hats.tongue = t; return t;
+}
+export function catEars(ch) {
+  const g = new THREE.Group(); const m = toon(0x4a4858), pk = toon(0xe8a0b0);
+  for (const s of [-1, 1]) { const e = M(new THREE.ConeGeometry(0.3, 0.55, 4), m, { outline: 0.025 }); e.position.set(s * 0.55, 0.8, 0); e.rotation.set(0, Math.PI / 4, s * -0.35); g.add(e); const ip = M(new THREE.ConeGeometry(0.15, 0.3, 3), pk); ip.position.set(s * 0.53, 0.78, 0.14); ip.rotation.z = s * -0.35; g.add(ip); }
+  for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.7, 6), INK); w.rotation.z = Math.PI / 2 + s * (i - 1) * 0.18; w.position.set(s * 0.55, -0.2 + (i - 1) * 0.07, 0.86); g.add(w); }
+  g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.ears = g; return g;
+}
+export function mouseEars(ch) {
+  const g = new THREE.Group(); for (const s of [-1, 1]) { const e = M(new THREE.CylinderGeometry(0.36, 0.36, 0.08, 24), toon(0xa2a2ae), { outline: 0.02 }); e.rotation.x = Math.PI / 2; e.position.set(s * 0.62, 0.74, -0.1); g.add(e); const ip = M(new THREE.CylinderGeometry(0.24, 0.24, 0.09, 20), toon(0xe8a0b0)); ip.rotation.x = Math.PI / 2; ip.position.set(s * 0.62, 0.74, -0.08); g.add(ip); }
+  g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.ears = g; return g;
+}
+export function birdBits(ch, beakC = 0xf2b632) {
+  const g = new THREE.Group();
+  const beak = M(new THREE.ConeGeometry(0.18, 0.42, 12), toon(beakC), { outline: 0.02 }); beak.rotation.x = Math.PI / 2; beak.position.set(0, -0.08, 1.05); g.add(beak);
+  const wings = [];
+  for (const s of [-1, 1]) { const w = M(new THREE.SphereGeometry(0.5, 16, 10), toon(0x1a1a24), { outline: 0.03 }); w.scale.set(0.22, 0.55, 0.85); const piv = new THREE.Group(); piv.position.set(s * 0.88, 0.15, -0.1); w.position.set(s * 0.12, -0.25, 0); piv.add(w); g.add(piv); wings.push(piv); }
+  const tail = M(new THREE.ConeGeometry(0.25, 0.7, 3), toon(0x1a1a22), { outline: 0.02 }); tail.rotation.x = -Math.PI / 2 - 0.5; tail.position.set(0, -0.2, -1.1); g.add(tail);
+  g.scale.setScalar(ch.R); ch.body.add(g); ch.hats.bird = g; ch.wings = wings; return g;
+}
+
+// ------------------------------------------------------------ contact shadows
+const blobTex = canvasTex(128, 128, (x) => { const g = x.createRadialGradient(64, 64, 4, 64, 64, 64); g.addColorStop(0, 'rgba(20,12,16,0.55)'); g.addColorStop(0.55, 'rgba(20,12,16,0.3)'); g.addColorStop(1, 'rgba(20,12,16,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); });
+export function blob(parent) { const b = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.MeshBasicMaterial({ map: blobTex, transparent: true, depthWrite: false })); b.rotation.x = -Math.PI / 2; b.renderOrder = 2; parent.add(b); return b; }
+export function blobUnder(b, ch, floorY = 0) { const p = ch.root.position; const h = Math.max(0, p.y - floorY); b.visible = ch.root.visible; b.position.set(p.x + 0.1, floorY + 0.012, p.z + 0.08); b.scale.setScalar(ch.R * 1.08 / (1 + h * 0.35)); b.material.opacity = 1 / (1 + h * 0.6); }
+
+// ------------------------------------------------------------ camera
+// framing: pivot (Vector3), az/el degrees, d distance, sx/sy where the pivot lands on screen, fov, roll, ap (DOF)
+export function solveCam(f) {
+  const tf = Math.tan(f.fov * DEG / 2), d = f.d, pv = f.pivot;
+  const dir = V(Math.sin(f.az * DEG) * Math.cos(f.el * DEG), Math.sin(f.el * DEG), Math.cos(f.az * DEG) * Math.cos(f.el * DEG));
+  const pos = pv.clone().add(dir.clone().multiplyScalar(d));
+  const fwd = dir.clone().negate();
+  const right = new THREE.Vector3().crossVectors(fwd, V(0, 1, 0)).normalize();
+  const up = new THREE.Vector3().crossVectors(right, fwd).normalize();
+  const nx = ((f.sx ?? 540) - W / 2) / (W / 2), ny = -((f.sy ?? 960) - H / 2) / (H / 2);
+  const look = pv.clone().sub(right.multiplyScalar(nx * d * tf * (W / H))).sub(up.multiplyScalar(ny * d * tf));
+  return { pos, look };
+}
+export function lerpFraming(a, b, k) {
+  const o = {}; for (const key of Object.keys(a)) { const x = a[key], y = b[key] ?? x; o[key] = x && x.isVector3 ? x.clone().lerp(y, k) : (typeof x === 'number' ? lerp(x, y, k) : x); } return o;
+}
+export function applyCam(F, shake = 0, t = 0) {
+  const c = solveCam(F); camera.fov = F.fov ?? 34; camera.updateProjectionMatrix();
+  camera.position.copy(c.pos).add(V(nz(t * 9, 1) * shake, nz(t * 9, 2) * shake, nz(t * 9, 3) * shake * 0.5));
+  camera.up.set(0, 1, 0); camera.lookAt(c.look); if (F.roll) camera.rotateZ(F.roll * DEG); camera.updateMatrixWorld();
+  bokeh.uniforms.focus.value = camera.position.distanceTo(F.focus || F.pivot);
+  bokeh.uniforms.aperture.value = F.ap ?? 0.0008; bokeh.uniforms.maxblur.value = 0.006; bokeh.enabled = (F.ap ?? 0.0008) > 0;
+}
+export function scr(v) { const p = v.clone().project(camera); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H, p.z]; }
+export function headInfo(ch) {
+  const c = new THREE.Vector3(); ch.body.getWorldPosition(c);
+  const right = V(1, 0, 0).applyQuaternion(camera.quaternion);
+  const R = ch.R * ch.sq.scale.y;
+  const [x, y] = scr(c), [x2] = scr(c.clone().add(right.multiplyScalar(ch.R))), [, yt] = scr(c.clone().add(V(0, R, 0)));
+  return { x, y, r: Math.abs(x2 - x), top: yt, world: c };
+}
+export const onScreen = hi => hi.x > -hi.r && hi.x < W + hi.r && hi.y > -hi.r && hi.y < H + hi.r;
+
+// ------------------------------------------------------------ 2D overlays
+export function drawGL(filter = 'saturate(1.06) contrast(1.03)') {
+  scene.updateMatrixWorld();
+  renderer.setClearColor(0x000000, 1); composer.render();
+  ctx.save(); ctx.filter = filter; ctx.drawImage(renderer.domElement, 0, 0); ctx.restore();
+}
+export function vignette(a = 0.28, col = '0,0,0') { const vg = ctx.createRadialGradient(W / 2, H * 0.48, H * 0.32, W / 2, H * 0.5, H * 0.74); vg.addColorStop(0, `rgba(${col},0)`); vg.addColorStop(1, `rgba(${col},${a})`); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); }
+const GRAIN = Array.from({ length: 4 }, (_, gi) => { const c = document.createElement('canvas'); c.width = 540; c.height = 960; const x = c.getContext('2d'); const im = x.createImageData(540, 960); const r = rng(101 + gi); for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (r() + r() + r() - 1.5) * 120; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } x.putImageData(im, 0, 0); return c; });
+export function grain(t, a = 0.07) { ctx.save(); ctx.globalCompositeOperation = 'overlay'; ctx.globalAlpha = a; ctx.drawImage(GRAIN[Math.round(t * 30) % 4], 0, 0, W, H); ctx.restore(); }
+const FLAKES = (() => { const r = rng(77); return Array.from({ length: 160 }, () => ({ x: r() * W, y: r() * H, s: 3 + r() * 9, v: 60 + r() * 140, ph: r() * 6 })); })();
+export function snow(t, a = 0.9, n = 140) {
+  ctx.save(); ctx.fillStyle = '#ffffff';
+  for (let i = 0; i < n; i++) { const f = FLAKES[i]; const y = (f.y + t * f.v) % (H + 40) - 20; const x = (f.x + Math.sin(t * 1.3 + f.ph) * 26 + W) % W; ctx.globalAlpha = a * (0.5 + 0.5 * (f.s / 12)); ctx.beginPath(); ctx.arc(x, y, f.s * 0.5 + 1, 0, 7); ctx.fill(); }
+  ctx.restore();
+}
+export function fitFont(text, maxW, size, fam = 'Anton', min = 36) { ctx.font = `${size}px ${fam}`; while (ctx.measureText(text).width > maxW && size > min) { size -= 2; ctx.font = `${size}px ${fam}`; } return size; }
+// hook text: up to 2 lines, Anton, white with thick ink stroke; words between *stars* are yellow
+export function hookText(lines, { y = 400, size = 100, a = 1, pop = 1, color = '#fff', hi = '#FFD23F', box = false, maxW = 960 } = {}) {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const L = Array.isArray(lines) ? lines : [lines];
+  let sz = size; for (const ln of L) sz = Math.min(sz, fitFont(ln.replace(/\*/g, ''), maxW, size));
+  ctx.font = `${sz}px Anton`;
+  const lh = sz * 1.1, cy = y + (L.length - 1) * lh / 2;
+  ctx.translate(W / 2, cy); ctx.scale(pop, pop); ctx.translate(-W / 2, -cy);
+  L.forEach((ln, i) => {
+    const parts = ln.split('*'); const tw = ctx.measureText(parts.join('')).width; let x = W / 2 - tw / 2; const yy = y + i * lh;
+    if (box) { ctx.fillStyle = 'rgba(20,14,24,0.8)'; ctx.beginPath(); ctx.roundRect(x - 26, yy - sz * 0.62, tw + 52, sz * 1.22, 18); ctx.fill(); }
+    ctx.lineWidth = Math.max(10, sz * 0.2); ctx.strokeStyle = '#111'; ctx.textAlign = 'left';
+    parts.forEach((p, j) => { ctx.strokeText(p, x, yy); ctx.fillStyle = j % 2 ? hi : color; ctx.fillText(p, x, yy); x += ctx.measureText(p).width; });
+  });
+  ctx.restore();
+}
+export const isKey = w => /\d/.test(w) || (w.replace(/\W/g, '').length > 1 && w.replace(/\W/g, '') === w.replace(/\W/g, '').toUpperCase());
+function wrap(words, maxW) { const lines = [[]]; let w = 0; const sp = ctx.measureText(' ').width; for (let i = 0; i < words.length; i++) { const ww = ctx.measureText(words[i]).width; if (lines[lines.length - 1].length && w + sp + ww > maxW) { lines.push([]); w = 0; } lines[lines.length - 1].push(i); w += (lines[lines.length - 1].length > 1 ? sp : 0) + ww; } return lines; }
+// speech bubble, subtitle style: the line is split into chunks of at most 2 lines (sentence breaks first);
+// the chunk holding the current word pops in at full size with ALL its words, the word being spoken does a small pop.
+export function bubbleChunks(words, size, maxW, maxLines = 2) {
+  ctx.font = `900 ${size}px Nunito`;
+  const fitsAt = (a, b, sz) => { ctx.font = `900 ${sz}px Nunito`; return wrap(words.slice(a, b), maxW).length <= maxLines; };
+  const fits = (a, b) => fitsAt(a, b, size) || fitsAt(a, b, 56) || fitsAt(a, b, 50);
+  const sent = []; let a = 0;
+  words.forEach((w, i) => { if (/[.!?]$|\.\.\.$/.test(w) && i < words.length - 1) { sent.push([a, i + 1]); a = i + 1; } });
+  sent.push([a, words.length]);
+  const out = [];
+  for (const [s0, s1] of sent) {
+    if (out.length && fits(out[out.length - 1][0], s1) && (s1 - out[out.length - 1][0]) <= 7) { out[out.length - 1][1] = s1; continue; }
+    if (fits(s0, s1)) { out.push([s0, s1]); continue; }
+    let k = s0; while (k < s1) { let e = k + 1; while (e < s1 && fits(k, e + 1)) e++; out.push([k, e]); k = e; }
+  }
+  return out;
+}
+// voice override: when a clip carries real voice timings (teaser / voiced preview), bubbles and mouths follow them
+export const VO = { list: null };
+export function voFind(text) { return VO.list ? VO.list.find(v => v.text === text) : null; }
+export const voStart = (text, d) => { const v = voFind(text); return v ? v.start : d; };
+export function bubble(text, ch, t, t0, o = {}) {
+  const vv = voFind(text); if (vv) { t0 = vv.start; o = { ...o, wt: vv.wt }; }
+  if (t < t0 - 0.05) return null;
+  const allWords = text.split(' '), wps = o.wps ?? 3.4;
+  const wt = o.wt || allWords.map((_, i) => t0 + i / wps);
+  const maxW = o.maxW ?? 820;
+  let size = o.size ?? 64;
+  const chunks = bubbleChunks(allWords, size, maxW, o.maxLines ?? 2);
+  let ci = 0; chunks.forEach((c, k) => { if (t + 0.02 >= wt[c[0]]) ci = k; });
+  const [c0, c1] = chunks[ci]; const words = allWords.slice(c0, c1); const tc = ci === 0 ? t0 : wt[c0];
+  let cur = -1; for (let i = c0; i < c1; i++) if (t + 0.02 >= wt[i]) cur = i - c0;
+  let lines; for (; size >= 48; size -= 2) { ctx.font = `900 ${size}px Nunito`; lines = wrap(words, maxW); if (lines.length <= (o.maxLines ?? 2)) break; }
+  ctx.font = `900 ${size}px Nunito`; const sp = ctx.measureText(' ').width, wW = words.map(w => ctx.measureText(w).width);
+  const lineW = lines.map(ln => ln.reduce((a, i, j) => a + wW[i] + (j ? sp : 0), 0));
+  const lh = Math.round(size * 1.16), padX = 36, padY = 24, bw = Math.max(240, Math.max(...lineW) + padX * 2), bh = lines.length * lh + padY * 2;
+  const hi = ch ? headInfo(ch) : null;
+  let cx = o.cx ?? (hi ? hi.x : 540), yb = o.yb ?? (hi ? hi.top - 64 : 700);
+  yb = clamp(yb, SAFE_TOP + 40 + bh, SAFE_BOT - 60);
+  cx = clamp(cx, 60 + bw / 2, 1020 - bw / 2); const x0 = cx - bw / 2, y0 = yb - bh;
+  const inK = tc < 0.15 ? 1 : smooth(tc - 0.05, tc + 0.08, t), sc = 0.82 + 0.18 * easeOut(inK) + 0.07 * Math.sin(Math.PI * inK);
+  ctx.save(); ctx.globalAlpha = inK * (o.a ?? 1); ctx.translate(cx, yb); ctx.scale(sc, sc); ctx.translate(-cx, -yb);
+  ctx.shadowColor = 'rgba(0,0,0,0.28)'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 8;
+  ctx.lineJoin = 'round'; ctx.lineWidth = 10; ctx.strokeStyle = '#1A1420'; const bg = o.bg || '#fff'; ctx.fillStyle = bg;
+  if (hi && o.tail !== false && onScreen(hi)) {
+    const below = hi.y > y0 + bh; const bx = clamp(hi.x, x0 + 60, x0 + bw - 60);
+    const base = below ? [bx, y0 + bh] : [hi.x < x0 ? x0 : x0 + bw, clamp(hi.y, y0 + 40, y0 + bh - 40)];
+    const dx = base[0] - hi.x, dy = base[1] - hi.y, dl = Math.hypot(dx, dy) || 1, rr = hi.r + 16;
+    const tip = [hi.x + dx / dl * rr, hi.y + dy / dl * rr]; if (below && tip[1] < base[1] + 22) tip[1] = base[1] + 22;
+    const horiz = !below, w2 = 28, ux = horiz ? 0 : 1, uy = horiz ? 1 : 0;
+    ctx.beginPath(); ctx.roundRect(x0, y0, bw, bh, 36); ctx.fill();
+    ctx.shadowColor = 'transparent';
+    ctx.beginPath(); ctx.moveTo(base[0] - ux * w2, base[1] - uy * w2); ctx.quadraticCurveTo((base[0] + tip[0]) / 2 - ux * 8, (base[1] + tip[1]) / 2 - uy * 8, tip[0], tip[1]);
+    ctx.quadraticCurveTo((base[0] + tip[0]) / 2 + ux * 12, (base[1] + tip[1]) / 2 + uy * 12, base[0] + ux * w2, base[1] + uy * w2); ctx.closePath(); ctx.stroke(); ctx.fill();
+    ctx.beginPath(); ctx.roundRect(x0, y0, bw, bh, 36); ctx.stroke(); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(base[0] - ux * (w2 - 3), base[1] - uy * (w2 - 3)); ctx.lineTo(base[0] + ux * (w2 - 3), base[1] + uy * (w2 - 3)); ctx.lineWidth = 14; ctx.strokeStyle = bg; ctx.stroke();
+  } else { ctx.beginPath(); ctx.roundRect(x0, y0, bw, bh, 36); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.stroke(); }
+  ctx.shadowColor = 'transparent';
+  const nm = o.name ?? (ch ? NAMES[ch.code] : null);
+  if (nm && o.chip !== false) { ctx.font = '36px Anton'; const nw = ctx.measureText(nm).width + 30; ctx.fillStyle = o.chipC || (ch && KEYC[ch.code]) || '#333'; ctx.strokeStyle = '#1A1420'; ctx.lineWidth = 5; ctx.beginPath(); ctx.roundRect(x0 + 24, y0 - 28, nw, 50, 12); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.fillText(nm, x0 + 39, y0 - 2); }
+  ctx.font = `900 ${size}px Nunito`; ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
+  lines.forEach((ln, r) => { let x = x0 + (bw - lineW[r]) / 2; const y = y0 + padY + lh * (r + 1) - lh * 0.24;
+    ln.forEach((i, j) => { if (j) x += sp; const wi = wt[c0 + i]; const said = i <= cur; const pk = Math.sin(Math.PI * clamp((t - wi + 0.03) / 0.18)), pop = 1 + 0.035 * pk;
+      ctx.fillStyle = isKey(words[i]) ? '#D2232A' : '#16131a'; ctx.globalAlpha = inK * (o.a ?? 1) * (said || o.flat ? 1 : 0.92);
+      ctx.save(); ctx.translate(x + wW[i] / 2, y - size * 0.35 - 9 * pk); ctx.scale(pop, pop); ctx.fillText(words[i], -wW[i] / 2, size * 0.35); ctx.restore(); x += wW[i]; }); });
+  ctx.restore();
+  return { x0, y0, bw, bh };
+}
+export const talkAmt = (t, t0, text, wps = 3.4) => { const v = voFind(text); if (v) { if (t < v.start || t > v.end) return 0; return clamp((v.env[Math.floor((t - v.start) * 30)] || 0) * 1.1); } const n = text.split(' ').length; return (t >= t0 && t < t0 + n / wps + 0.1) ? 0.25 + 0.6 * Math.abs(Math.sin((t - t0) * 17)) : 0; };
+export function drawAnger(x, y, s, t) { ctx.save(); ctx.translate(x, y); ctx.scale(s * (1 + 0.1 * Math.sin(t * 20)), s * (1 + 0.1 * Math.sin(t * 20))); ctx.strokeStyle = '#E0262E'; ctx.lineWidth = 9; ctx.lineCap = 'round'; for (let i = 0; i < 4; i++) { ctx.save(); ctx.rotate(i * Math.PI / 2); ctx.beginPath(); ctx.moveTo(10, 30); ctx.quadraticCurveTo(12, 12, 30, 10); ctx.stroke(); ctx.restore(); } ctx.restore(); }
+export function drawSweat(x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#8fd3ff'; ctx.strokeStyle = '#121014'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(0, -30); ctx.quadraticCurveTo(22, 2, 0, 18); ctx.quadraticCurveTo(-22, 2, 0, -30); ctx.fill(); ctx.stroke(); ctx.restore(); }
+export function drawStar(x, y, s, rot, col = '#FFD23F') { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.fillStyle = col; ctx.strokeStyle = '#121014'; ctx.lineWidth = 4; ctx.beginPath(); for (let i = 0; i < 8; i++) { const r = i % 2 ? 9 : 28; const a = i * Math.PI / 4; ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore(); }
+export function drawNote(x, y, s, rot = 0, col = '#1A1420') { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.fillStyle = col; ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.beginPath(); ctx.ellipse(0, 0, 18, 13, -0.4, 0, 7); ctx.stroke(); ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(15, -4); ctx.lineTo(15, -62); ctx.quadraticCurveTo(30, -50, 40, -34); ctx.stroke(); ctx.restore(); }
+export function burst(x, y, k, txt, { s = 1, col = '#FFD23F', tc = '#E0262E', fs = 70 } = {}) {
+  if (k < 0 || k > 1) return; ctx.save(); ctx.globalAlpha = 1 - smooth(0.8, 1, k); ctx.translate(x, y); const sc = s * (0.6 + 0.5 * easeOut(Math.min(1, k * 3))); ctx.scale(sc, sc);
+  ctx.fillStyle = col; ctx.strokeStyle = '#121014'; ctx.lineWidth = 7; ctx.beginPath(); for (let i = 0; i < 20; i++) { const r = i % 2 ? 62 : 122; const a = i * Math.PI / 10; ctx.lineTo(Math.cos(a) * r * 1.35, Math.sin(a) * r * 0.85); } ctx.closePath(); ctx.fill(); ctx.stroke();
+  if (txt) { ctx.fillStyle = tc; const fz = fitFont(txt, 280, fs); ctx.font = `${fz}px Anton`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 8; ctx.strokeStyle = '#121014'; ctx.strokeText(txt, 0, 4); ctx.fillText(txt, 0, 4); }
+  ctx.restore();
+}
+export function stamp(txt, t, t0, { x = 540, y = 700, size = 200, rot = -7, col = '#FFD23F', sub = null } = {}) {
+  if (t < t0) return; const k = clamp((t - t0) * 30 / 4); const s2 = lerp(2.4, 1, easeOut(k));
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot * DEG); ctx.scale(s2, s2); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const sz = fitFont(txt, 940, size); ctx.font = `${sz}px Anton`; ctx.lineWidth = sz * 0.12; ctx.strokeStyle = '#1A1420'; ctx.strokeText(txt, 0, 0); ctx.fillStyle = col; ctx.fillText(txt, 0, 0);
+  if (sub) { const s3 = fitFont(sub, 900, 56); ctx.font = `${s3}px Anton`; ctx.lineWidth = 13; ctx.strokeText(sub, 0, -sz * 0.66); ctx.fillStyle = '#fff'; ctx.fillText(sub, 0, -sz * 0.66); }
+  ctx.restore();
+}
+export function chip(txt, x, y, { bg = '#FFD23F', fg = '#1A1420', size = 46, a = 1, rot = 0, s = 1 } = {}) {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.font = `${size}px Anton`; const tw = ctx.measureText(txt).width, w = tw + size * 1.3, h = size * 1.55;
+  ctx.fillStyle = bg; ctx.strokeStyle = '#1A1420'; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, h / 2); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 3); ctx.restore();
+}
+export function symbolsFor(ch, mood, t) {
+  if (!ch.root.visible) return; const hi = headInfo(ch); if (hi.r < 45 || !onScreen(hi)) return;
+  if (mood === 'angry') drawAnger(hi.x + hi.r * 0.72, hi.y - hi.r * 0.78, hi.r / 160, t);
+  if (mood === 'nervous' || mood === 'shock') drawSweat(hi.x - hi.r * 0.92, hi.y - hi.r * 0.55 + ((t * 90) % 40), hi.r / 170);
+}
+export function toURL(fmt) { return fmt === 'none' ? null : out.toDataURL(fmt === 'png' ? 'image/png' : 'image/jpeg', 0.92); }
