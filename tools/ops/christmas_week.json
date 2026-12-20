@@ -8,7 +8,7 @@
   ],
   "ig": [
    "12:00",
-   "15:00",
+   null,
    "18:00"
   ],
   "tt": [
@@ -175,5 +175,6 @@
     }
    ]
   }
- ]
+ ],
+ "ig_rule": "Instagram max 2 posts a day (Asem, Dec 20 11:27): slot 1 (Christmas history) at 12:00 and slot 3 (What if) at 18:00. Slot 2 (courtroom) does NOT go on Instagram feed; null time = skip that platform."
 }
