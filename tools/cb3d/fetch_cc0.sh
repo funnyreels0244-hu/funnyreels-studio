@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Fetch the Kenney CC0 sounds used by sfx.py (impact hits + music jingles) from the public mirrors and convert
-# them exactly like the local copies (mono, 48 kHz, 16-bit WAV). Prints whether each file matches the local build.
+# them exactly like the local copies (mono, 48 kHz, 16-bit WAV). Prints whether each file's samples match the local build.
 set -euo pipefail
 D=$(cd "$(dirname "$0")" && pwd)/sfx_cc0; mkdir -p "$D"; cd "$D"
 IMP="https://raw.githubusercontent.com/Boyquotes/kenney-impact-sounds-for-godot/main/addons/kenney%20impact%20sounds"
@@ -10,20 +10,21 @@ while read -r name sha; do
   case $name in impact_*) u="$IMP/$name.ogg";; jingles_pizzi_*) u="$JIN/Pizzicato%20jingles/$name.ogg";; jingles_sax_*) u="$JIN/Sax%20jingles/$name.ogg";; esac
   curl -sfL --retry 3 </dev/null -o "$name.ogg" "$u" || { echo "::error::could not fetch $u"; exit 1; }
   ffmpeg -nostdin -v error -y -i "$name.ogg" -ac 1 -ar 48000 "$name.wav" && rm -f "$name.ogg"
-  got=$(sha256sum "$name.wav" | cut -c1-64)
-  [ "$got" = "$sha" ] && echo "cc0 $name ok" || echo "::warning::cc0 $name differs from the local build (ffmpeg version?)"
+  # compare the audio samples (the WAV header carries the ffmpeg version string)
+  got=$(ffmpeg -nostdin -v error -i "$name.wav" -f s16le - | sha256sum | cut -c1-64)
+  [ "$got" = "$sha" ] && echo "cc0 $name ok" || echo "::warning::cc0 $name samples differ from the local build (other ffmpeg/vorbis build)"
 done <<EOF
-impact_glass_light_002 af0d2e351f5e509ea2ac4d9c1d04daee5970f15214a3d943e188d3b90e416101
-impact_metal_heavy_002 39b3d6749ab062811615bab80319e2678ab14ef3b8194af00067884ce4ba13b8
-impact_plate_medium_001 3d8af713b93e4e72c7520e61ffbf80bb553d0a87c6d61b63c7cf2a962d4c4bd7
-impact_punch_heavy_001 d23451f9e54d09d9cec5de1ef8a1644eb36a3080e5413154ed7550ab20ce2d5e
-impact_punch_heavy_003 ca0d05af27a84c87a6f380bb512b7b1d09d9763dbb864ffe35462869f968460e
-impact_soft_heavy_001 a730a39288e0902bbf8416471f052e83cf57b8f0bd7f97ba219438ac7af6161c
-impact_soft_heavy_003 66629cb5410a38f02fb8a99356d529606867b93a895f3a676af96463d318cad0
-impact_wood_heavy_000 f492769cc4c5a0f4b013595b453ef8e8b9e5c28c9ef15170a6048f8ea09b31db
-impact_wood_heavy_002 452d426ff9bca8c8ac5c556242908eccb72db1d8e0d8f151aedd85afe352daec
-jingles_pizzi_1 f5c68708c91c1fc5a3f82ddc883af794c4228e2027b04fd7218a99561ae9af08
-jingles_pizzi_2 a2f473b104755f07955ddedd5188d2220d4a03a68e35669884cf041f6f119d5d
-jingles_sax_1 3c93e8cc5f468e9f05ecd2ba2ccdf6d062d1e732a40d440893fac10c0c8e28a9
-jingles_sax_5 efaa39c001bd5ea9ed1f31ac54cb4a61192955c4d0278389b4a15eb98f7d4e0d
+impact_glass_light_002 5b4f0ad01a669b066b0c2cbe3b22891ee3b295b1f96014a32526c55a7a1fb168
+impact_metal_heavy_002 13b02f902e3b13afe124be8acb7fc06184e43d40f52dda3a5aa3e8c9348fffaa
+impact_plate_medium_001 2e78c7a383299184673f4cec0cf48d67bbbf989a695df43d9bc5fc9c6077917f
+impact_punch_heavy_001 99401428bcb4d40e9df1fbd7b87aa349f3b4b2a0be94a39bfd411bd1be980e4e
+impact_punch_heavy_003 8dd7246e84572dc1d7eacd7539e2892fd047c2988a8e627604e6049778ca475f
+impact_soft_heavy_001 c1660f7c16cee223856c7b4146d11432217d78d381123d4a7f2ab72ea00dad52
+impact_soft_heavy_003 77503e0daf76b88451f2b69a69d03a734250052c63ca270ae540f98beae3548c
+impact_wood_heavy_000 1274c62426fcc1728d040a9ad0e5446e2fb2fcd973d5ec6b235d6bad200b0423
+impact_wood_heavy_002 9717030c245d4de34ccc3e130980fbff81d94ef99fdb7c1100ba0e3ec2630564
+jingles_pizzi_1 f5e8ed5b71e6accaf85ff61c187254c08d4db8e528b29a94b19f78e4dca4cbba
+jingles_pizzi_2 38ce8d464aeb34638b3536326164eac129df77e4adf28fe7d89ff7b467ef2a31
+jingles_sax_1 db52eda1210db4a24fefe884deacf58113ce872e269a4865c011d0ff01576006
+jingles_sax_5 840f4224bcffaaf0f409a8786d4c105c1d5b9cb69574dc723b0172444f873f94
 EOF

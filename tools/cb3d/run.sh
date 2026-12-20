@@ -19,12 +19,13 @@ export CHROME_PATH=${CHROME_PATH:-$(command -v google-chrome || command -v googl
 bash "$HERE/fetch_cc0.sh"
 echo "== plan ($SCENE, $NL lines)"
 python3 "$HERE/plan.py" "$EP" "$AUD" "$W"
+echo "mix.wav sha256 $(sha256sum "$W/mix.wav" | cut -c1-64)"
 echo "== render"
 T0=$(date +%s)
 node "$HERE/render.mjs" "$W" "$W/silent.mp4" 2>&1 | grep -v -E "Canvas2D|status of 404"
 echo "RENDER_SECONDS=$(( $(date +%s) - T0 ))"
 WANT=$(python3 -c "import json,sys;p=json.load(open(sys.argv[1]));print(round(p['total']*p['fps']))" "$W/plan.json")
-GOT=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 "$W/silent.mp4")
+GOT=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of default=nw=1:nk=1 "$W/silent.mp4" | head -1 | tr -cd 0-9)
 [ "$GOT" = "$WANT" ] || { echo "::error::render has $GOT frames, expected $WANT"; exit 1; }
 echo "== mux"
 python3 "$HERE/mux.py" "$W" "$OUT/cc_$SLUG.mp4"
