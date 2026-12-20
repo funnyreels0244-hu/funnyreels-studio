@@ -1,14 +1,22 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T18:54:28Z",
+ "updated": "2026-12-20T19:06:44Z",
  "tasks": [
   {
    "id": "audio",
    "name": "Audio research: voices, music, sound effects, volume",
    "who": "Researcher",
-   "state": "doing",
-   "pct": 10,
-   "note": "Better, happier, more natural voices; free music safe for money; SFX; loudness. No new videos until done."
+   "state": "done",
+   "pct": 100,
+   "note": "Report done (Project doc claude/audio-research-dec20.md). Next: free 10-line voice test, then Asem picks by ear."
+  },
+  {
+   "id": "ab10",
+   "name": "10-line voice test (4 voice setups) + new mix",
+   "who": "Claude",
+   "state": "waiting",
+   "pct": 0,
+   "note": "Waiting for Asem's go. Free on GitHub."
   },
   {
    "id": "teaser",
