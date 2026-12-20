@@ -1,0 +1,166 @@
+{
+ "title": "WHAT IF... NO RUDOLPH?",
+ "badge": "WHAT IF · EP 1",
+ "theme": {
+  "seed": 39,
+  "sky": [
+   [
+    20,
+    30,
+    70
+   ],
+   [
+    70,
+    80,
+    130
+   ]
+  ],
+  "hill": [
+   200,
+   210,
+   230
+  ],
+  "ground": [
+   170,
+   180,
+   200
+  ]
+ },
+ "cast": {
+  "us": {
+   "voice": "am_puck",
+   "slot": "left",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_puck",
+   "name": "USA"
+  },
+  "ca": {
+   "voice": "af_sarah",
+   "slot": "right",
+   "speed": 1.0,
+   "phonon": "Pippa",
+   "kokoro": "af_sarah",
+   "name": "CANADA"
+  },
+  "de": {
+   "voice": "am_fenrir",
+   "slot": "third",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_fenrir",
+   "name": "GERMANY"
+  },
+  "gps": {
+   "voice": "af_nicole",
+   "slot": "offscreen",
+   "speed": 1.0,
+   "phonon": "Pippa",
+   "kokoro": "af_nicole",
+   "name": "SANTA'S GPS",
+   "note": "off-screen sat-nav voice from a little GPS box on the sleigh"
+  }
+ },
+ "v2": {
+  "length_target": 25,
+  "open_both_on_screen": true,
+  "loop_to_start": true,
+  "scene_note": "Garage with the TIMELINE MACHINE lever (the recurring device for the whole What If series) + a simple foggy night-sky sleigh shot for the alternate world. Do NOT copy the 1964 stop-motion special's look, and no Rudolph song or melody anywhere. Rudolph shown only as a plain storybook booklet cover (no real cover art).",
+  "end_card": "NEXT: WHAT IF... NO CHRISTMAS TREE? (Ep 2, Germany)",
+  "hide_series_chip_at_frame0": true
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Rudolph was invented by a STORE?!",
+   "mood": "shock",
+   "prop": "booklet",
+   "note": "frame 0: USA staring at the booklet; lever clunk tail from the loop seam"
+  },
+  {
+   "who": "ca",
+   "text": "Yep. A Chicago store, 1939. Over two million booklets.",
+   "tts": "Yep. A Chicago store, nineteen thirty nine. Over two million booklets.",
+   "mood": "smug",
+   "stamp": "MONTGOMERY WARD BOOKLET · 1939",
+   "react": {
+    "us": "shock"
+   }
+  },
+  {
+   "who": "us",
+   "text": "So what if they never made him?",
+   "mood": "smug",
+   "prop": "lever",
+   "sfx": "lever",
+   "note": "USA pulls the Timeline Machine lever: wobble transition + 'WHAT IF...' card"
+  },
+  {
+   "who": "ca",
+   "text": "No red nose? Free presents!",
+   "mood": "happy",
+   "place": "CHRISTMAS EVE · NO RUDOLPH",
+   "note": "thick fog, sleigh lost; presents raining into Canada"
+  },
+  {
+   "who": "us",
+   "text": "I got a SNOW SHOVEL.",
+   "mood": "angry",
+   "prop": "shovel"
+  },
+  {
+   "who": "us",
+   "text": "Okay, backup reindeer. Reginald!",
+   "mood": "happy",
+   "stamp": "REAL BACKUP NAME",
+   "react": {
+    "ca": "smug"
+   }
+  },
+  {
+   "who": "ca",
+   "text": "Reginald sounds like a tax lawyer.",
+   "mood": "smug",
+   "react": {
+    "us": "sad"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Fine. Santa gets a GPS.",
+   "mood": "sad"
+  },
+  {
+   "who": "gps",
+   "text": "Turn left at the Christmas tree.",
+   "mood": "neutral"
+  },
+  {
+   "who": "us",
+   "text": "Wait. Who invented the Christmas tree?",
+   "mood": "shock",
+   "react": {
+    "ca": "shock"
+   }
+  },
+  {
+   "who": "de",
+   "text": "Don't. Touch. That lever.",
+   "mood": "shock",
+   "enter": "de",
+   "sfx": "lever",
+   "note": "Germany pops in, eyes wide, USA's hand already on the lever; lever CLUNK on the cut + end card 'NEXT: WHAT IF... NO CHRISTMAS TREE?'; loops to frame 0"
+  }
+ ],
+ "captions": {
+  "youtube": "rudolph was made up in 1939 by a chicago department store to sell more stuff at christmas. what if ep 1\nai voices\n#countryballs #rudolph #christmas #shorts",
+  "instagram": "rudolph started as a montgomery ward store booklet in 1939 and they handed out over 2 million copies the first year. what if ep 1, germany is next\nai voices\n#countryballs #rudolph #christmas",
+  "tiktok": "the guy who wrote rudolph almost named him reginald. what if ep 1, ep 2 is germany. ai voices #countryballs #rudolph #christmas #storytime"
+ },
+ "facts": [
+  "Rudolph created 1939 by Robert L. May, ad writer at Montgomery Ward department store, as a holiday promo booklet (Smithsonian; NPR 2013)",
+  "Montgomery Ward in Chicago (NPR 2013; Chicago History Museum)",
+  "2.4 million copies first year (Smithsonian) / 'more than 2 million' (NPR) -> said 'over two million'",
+  "Reginald among names May considered (Smithsonian: Romeo, Rodney, Reginald; NPR: Reginald, Rollo, Romeo)"
+ ]
+}
