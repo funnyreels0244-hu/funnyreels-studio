@@ -1,0 +1,204 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "fr": "am_liam",
+  "es": "am_puck",
+  "un": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "fr",
+   "text": "In Spain, find the bean in the king cake... and YOU pay for the cake.",
+   "heard": "In Spain, find the bean in the king cake and you pay for the cake.",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 9.2,
+   "audio_s": 4.02
+  },
+  {
+   "i": 1,
+   "who": "es",
+   "text": "WHAT?! That's tradition, bro! The little figurine is the LUCKY part!",
+   "heard": "What? That's tradition, bro. The little figurine is the luke part.  //",
+   "wer": 0.083,
+   "liveliness": 9.4,
+   "cpu_s": 10.7,
+   "audio_s": 4.54
+  },
+  {
+   "i": 2,
+   "who": "fr",
+   "text": "In France, the bean makes you KING. Paper crown. Very chic.",
+   "heard": "In France, the bean makes you king.  Paper crown.  Very chic.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 9.5,
+   "audio_s": 4.18
+  },
+  {
+   "i": 3,
+   "who": "es",
+   "text": "We have a paper crown too. Be so for real.",
+   "heard": "We have a paper crown too, be so for real.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 7.4,
+   "audio_s": 2.74
+  },
+  {
+   "i": 4,
+   "who": "un",
+   "text": "ORDER! Okay but... who made the king cake first?",
+   "heard": "Order. Okay, but who made the king cake first?",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 8.6,
+   "audio_s": 3.4
+  },
+  {
+   "i": 5,
+   "who": "fr",
+   "text": "Ours is puff pastry and almond cream. Refined. Elegant.",
+   "heard": "Ours' puff pastry and almond cream. Refined. Elegant.",
+   "wer": 0.125,
+   "liveliness": 8.7,
+   "cpu_s": 9.3,
+   "audio_s": 3.9
+  },
+  {
+   "i": 6,
+   "who": "es",
+   "text": "Yours is a flat pie. Ours is a CROWN. With candied fruit jewels.",
+   "heard": "Yours is a flat pie. Ours is a crown with candied fruit jewels.",
+   "wer": 0.0,
+   "liveliness": 8.6,
+   "cpu_s": 12.7,
+   "audio_s": 5.5
+  },
+  {
+   "i": 7,
+   "who": "fr",
+   "text": "It is called a galette. It is SUPPOSED to be flat.",
+   "heard": "It is called a gala.  It is supposed to be flat.",
+   "wer": 0.091,
+   "liveliness": 8.4,
+   "cpu_s": 7.7,
+   "audio_s": 3.1
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "text": "Okay but where did the hidden bean even come from?",
+   "heard": "Okay, but where did the hidden beam even come from?",
+   "wer": 0.1,
+   "liveliness": 8.2,
+   "cpu_s": 7.6,
+   "audio_s": 2.8
+  },
+  {
+   "i": 9,
+   "who": "es",
+   "text": "Obviously Spain.",
+   "heard": "Obviously Spain.",
+   "wer": 0.0,
+   "liveliness": 6.2,
+   "cpu_s": 4.8,
+   "audio_s": 1.3
+  },
+  {
+   "i": 10,
+   "who": "fr",
+   "text": "Obviously FRANCE.",
+   "heard": "Obviously, France.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 5.1,
+   "audio_s": 1.78
+  },
+  {
+   "i": 11,
+   "who": "un",
+   "text": "Nope. Older. WAY older.",
+   "heard": "nope older way older",
+   "wer": 0.0,
+   "liveliness": 7.0,
+   "cpu_s": 6.0,
+   "audio_s": 2.2
+  },
+  {
+   "i": 12,
+   "who": "es",
+   "text": "Then WHO?!",
+   "heard": "Then WHO?",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 6.3,
+   "audio_s": 2.14
+  },
+  {
+   "i": 13,
+   "who": "un",
+   "text": "Ancient Rome. Saturnalia. A bean hidden in a cake picked the 'king of the day'.",
+   "heard": "Ancient Rome. Satoran a lyre. A bean hidden in a cake picked the king of the day.",
+   "wer": 0.2,
+   "liveliness": 9.4,
+   "cpu_s": 15.2,
+   "audio_s": 6.88
+  },
+  {
+   "i": 14,
+   "who": "fr",
+   "text": "Rome... respectfully, we made it pretty.",
+   "heard": "Rome. Respectfully, we made it pretty.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 6.7,
+   "audio_s": 2.66
+  },
+  {
+   "i": 15,
+   "who": "es",
+   "text": "And we made it a party, bro!",
+   "heard": "And we made it a party bro.",
+   "wer": 0.0,
+   "liveliness": 8.4,
+   "cpu_s": 5.7,
+   "audio_s": 1.78
+  },
+  {
+   "i": 16,
+   "who": "un",
+   "text": "And today you BOTH eat it for Three Kings Day. January sixth.",
+   "heard": "And today, you both eat it for Three Kings Day.  January 6th.",
+   "wer": 0.182,
+   "liveliness": 6.8,
+   "cpu_s": 10.1,
+   "audio_s": 4.08
+  },
+  {
+   "i": 17,
+   "who": "es",
+   "text": "So who wins?!",
+   "heard": "So who wins?",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 4.8,
+   "audio_s": 1.18
+  },
+  {
+   "i": 18,
+   "who": "un",
+   "text": "Rome invented the bean. France gets the crown. Spain? You found the bean. You're paying. Case closed.",
+   "heard": "Rome invented the bean. France gets the crown. Spain, you found the bean. You're paying. Case closed.",
+   "wer": 0.0,
+   "liveliness": 7.5,
+   "cpu_s": 14.6,
+   "audio_s": 6.28
+  }
+ ],
+ "flagged": [
+  13,
+  16
+ ]
+}

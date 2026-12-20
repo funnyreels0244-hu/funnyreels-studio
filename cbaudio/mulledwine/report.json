@@ -1,0 +1,84 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "de": "am_fenrir",
+  "se": "af_nicole",
+  "un": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "de",
+   "text": "Oldest Gl\u00fchwein mug ever? A GERMAN count's. 1420. Technically ours.",
+   "heard": "oldest Gluvine mug ever, a german counts. 1420, technically ours.",
+   "wer": 0.308,
+   "liveliness": 9.4,
+   "cpu_s": 14.5,
+   "audio_s": 6.7
+  },
+  {
+   "i": 1,
+   "who": "se",
+   "text": "Nah nah nah. We put RAISINS and almonds in our gl\u00f6gg. It's giving dessert.",
+   "heard": "No, no, no.  We put racins and almonds in our glug.  It's giving dessert.",
+   "wer": 0.4,
+   "liveliness": 9.2,
+   "cpu_s": 15.0,
+   "audio_s": 6.24
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "text": "That is a snack. Not a drink.",
+   "heard": "That is a snack, not a drink.",
+   "wer": 0.0,
+   "liveliness": 9.3,
+   "cpu_s": 6.2,
+   "audio_s": 2.3
+  },
+  {
+   "i": 3,
+   "who": "un",
+   "text": "ORDER! Okay but... who heated wine FIRST?",
+   "heard": "Order. Okay, but who heated wine first?",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 7.9,
+   "audio_s": 3.12
+  },
+  {
+   "i": 4,
+   "who": "un",
+   "text": "Ancient Rome. Spiced wine is in their oldest cookbook.",
+   "heard": "Ancient Rome, Spiced Wine is in their oldest cookbook.",
+   "wer": 0.0,
+   "liveliness": 6.1,
+   "cpu_s": 9.3,
+   "audio_s": 3.84
+  },
+  {
+   "i": 5,
+   "who": "se",
+   "text": "ROME?! They're not even COLD!",
+   "heard": "Rome, they're not even cold.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 8.7,
+   "audio_s": 2.72
+  },
+  {
+   "i": 6,
+   "who": "un",
+   "text": "Rome wins. Germany, nice mug. Sweden, nice trail mix. Case closed.",
+   "heard": "Rome wins, Germany nice mug, Sweden nice trail mix, case closed.",
+   "wer": 0.0,
+   "liveliness": 9.3,
+   "cpu_s": 11.4,
+   "audio_s": 4.96
+  }
+ ],
+ "flagged": [
+  0,
+  1
+ ]
+}

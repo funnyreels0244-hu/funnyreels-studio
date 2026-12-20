@@ -1,0 +1,129 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "gb": "am_michael",
+  "us": "am_eric",
+  "un": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "gb",
+   "text": "Eggnog? Medieval British posset. Monks drank it with EGGS. Yours is a remix.",
+   "heard": "Eggnog, medieval British Posit, monks drank it with EGS, yours is a remix.",
+   "wer": 0.154,
+   "liveliness": 7.6,
+   "cpu_s": 14.1,
+   "audio_s": 6.18
+  },
+  {
+   "i": 1,
+   "who": "un",
+   "text": "Hold up. Viewer @JephthahGaba says: Eiffel built the Eiffel Tower, Ferris built the Ferris wheel... so USA wins.",
+   "heard": "Hold up. viewer Jeff the Gabba says Eiffel built the Eiffel Tower, Ferris built the Ferris wheel.  So USA wins.",
+   "wer": 0.167,
+   "liveliness": 7.9,
+   "cpu_s": 17.3,
+   "audio_s": 7.8
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "FACTS! Thank you, JEPHTHAH!",
+   "heard": "Facts. Thank you GFF. They got?",
+   "wer": 0.75,
+   "liveliness": 9.2,
+   "cpu_s": 6.8,
+   "audio_s": 2.66
+  },
+  {
+   "i": 3,
+   "who": "gb",
+   "text": "Lovely. Eggnog wasn't invented by a bloke named Egg.",
+   "heard": "Lovely. Eggnog was an invented by a bloke named Egg.",
+   "wer": 0.2,
+   "liveliness": 6.9,
+   "cpu_s": 9.8,
+   "audio_s": 3.74
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "Nah nah nah. We NAMED it. The word 'eggnog'? American. No cap.",
+   "heard": "Nah, nah, nah.  We namited the word eggnog American, no cap.",
+   "wer": 0.167,
+   "liveliness": 9.2,
+   "cpu_s": 11.2,
+   "audio_s": 5.1
+  },
+  {
+   "i": 5,
+   "who": "un",
+   "text": "But you know what's crazier? Posset was a COLD medicine.",
+   "heard": "But you know what's crazier?  Posit was a cold medicine.",
+   "wer": 0.091,
+   "liveliness": 8.8,
+   "cpu_s": 8.3,
+   "audio_s": 3.24
+  },
+  {
+   "i": 6,
+   "who": "gb",
+   "text": "...it worked, though.",
+   "heard": "It worked though.",
+   "wer": 0.0,
+   "liveliness": 8.3,
+   "cpu_s": 4.6,
+   "audio_s": 1.1
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "text": "Then we added RUM. Cheap Caribbean rum. That's an UPGRADE, bro.",
+   "heard": "then we added RUM.  Cheap Caribbean rum.  That's an UP draw day, bro.",
+   "wer": 0.25,
+   "liveliness": 9.4,
+   "cpu_s": 10.9,
+   "audio_s": 5.1
+  },
+  {
+   "i": 8,
+   "who": "un",
+   "text": "And West Point had a whole Eggnog RIOT in 1826.",
+   "heard": "And West Point had a whole eggnog R riot in 1826.",
+   "wer": 0.091,
+   "liveliness": 6.7,
+   "cpu_s": 9.5,
+   "audio_s": 3.92
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "text": "Lowkey iconic.",
+   "heard": "Low-key iconic.",
+   "wer": 1.0,
+   "liveliness": 8.4,
+   "cpu_s": 5.4,
+   "audio_s": 1.98
+  },
+  {
+   "i": 10,
+   "who": "un",
+   "text": "Ruling: Britain wrote the recipe. America threw the party. Somebody call West Point.",
+   "heard": "Ruling Britain wrote the recipe, America threw the party. Somebody called West Point.",
+   "wer": 0.077,
+   "liveliness": 6.7,
+   "cpu_s": 12.3,
+   "audio_s": 5.44
+  }
+ ],
+ "flagged": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  7,
+  9
+ ]
+}
