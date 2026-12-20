@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-20T01:35:17Z",
+ "updated": "2026-12-20T01:52:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-19T17:56:41Z",
@@ -91,17 +91,15 @@
    ]
   },
   "critic": {
-   "at": "2026-12-19T20:58:00Z",
-   "doing": "next review ~8:47 AM ET",
-   "last": "7 new debates, 0 closed at 9.5+, 7 still open",
+   "at": "2026-12-20T01:52:00Z",
+   "doing": "next review 2:47 AM",
+   "last": "0 new debates, 0 closed at 9.5+, 7 still open",
    "needs_asem": null,
    "screen": [
-    "youtube · turkeybird · 3/10: place-name case, 5 of 6 flopped",
-    "instagram · fakenames · 4/10: misnamed, no rival fans",
-    "youtube · frenchthings · 5/10: flop category, hook≠caption",
-    "tiktok · tikka · 5/10: 30 s, TT pays 60 s+",
-    "instagram/youtube · appeals · 6/10: assume viewer saw case 1",
-    "youtube · golf · 7/10: best of batch, no share trigger"
+    "instagram · croissantappeal · 7/10: caption fixed, video line 1 still says case 4",
+    "no ungated swap at 9.5 for Dec 20; golf closest at 7",
+    "youtube · golf · 7/10: no share trigger",
+    "instagram · fakenames · 4/10: flop category, unchanged"
    ]
   }
  },
