@@ -36,7 +36,8 @@
    "wer": 0.0,
    "liveliness": 9.7,
    "cpu_s": 22.8,
-   "audio_s": 2.7
+   "audio_s": 2.7,
+   "kept": true
   },
   {
    "i": 3,
@@ -68,18 +69,18 @@
    "wer": 0.0,
    "liveliness": 8.8,
    "cpu_s": 9.8,
-   "audio_s": 2.9
+   "audio_s": 2.9,
+   "kept": true
   },
   {
    "i": 6,
    "who": "ee",
    "text": "Then WHO?!",
-   "heard": "Then WHO?",
+   "heard": "Then who?",
    "wer": 0.0,
    "liveliness": 8.8,
-   "cpu_s": 4.8,
-   "audio_s": 1.9,
-   "kept": true
+   "cpu_s": 16.4,
+   "audio_s": 1.3
   },
   {
    "i": 7,
