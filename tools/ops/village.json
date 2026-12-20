@@ -89,8 +89,7 @@
    "screen": [
     "week Dec 13-19: YT 15/21, IG 20/28, TT 14/28",
     "Dec 20: 3 YT + 1 IG held by Critic",
-    "Dec 21+: nothing posts until Asem checks videos",
-    "factory renders tonight 1:23 AM"
+    "Dec 21+: nothing posts until Asem checks videos"
    ]
   },
   "critic": {
@@ -164,8 +163,7 @@
   "minutes": [
    "All 8 workers ran on schedule this week; no trigger failures",
    "Week posts: YT 15/21, IG 20/28, TT 14/28",
-   "Dec 16-19 GitHub billing block was the main cause; repo public now",
-   "Latest voicecx + cbrender runs succeeded (Dec 19)"
+   "Dec 16-19 GitHub billing block was the main cause; repo public now"
   ]
  }
 }
