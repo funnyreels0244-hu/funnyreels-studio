@@ -1,0 +1,131 @@
+[
+ {
+  "key": "t01",
+  "who": "ee",
+  "text": "[chuckle] Your tree? Tallinn claims... fourteen forty one. You're sixty nine years late.",
+  "picked": 0,
+  "takes": [
+   {
+    "k": 0,
+    "wer": 0.077,
+    "live": 9.4,
+    "heard": "Your tree? Talon claims. 1441. You're 69 years late.",
+    "cpu_s": 43.0
+   },
+   {
+    "k": 1,
+    "wer": 0.154,
+    "live": 7.3,
+    "heard": "Hm. Your tree, Talim claims. 1441. You're 69 years late.",
+    "cpu_s": 21.5
+   },
+   {
+    "k": 2,
+    "wer": 0.154,
+    "live": 7.6,
+    "heard": "Hmph.  Your tree, Talon claims, 1441, you're 69 years late.",
+    "cpu_s": 21.6
+   },
+   {
+    "k": 3,
+    "wer": 0.154,
+    "live": 9.4,
+    "heard": "Hmph. Your tree? Talon claims. 1441. You're 69 years late.",
+    "cpu_s": 25.3
+   },
+   {
+    "k": 4,
+    "wer": 0.154,
+    "live": 8.8,
+    "heard": "Haha. Your tree? Talon claims. 1441. You're 69 years late.",
+    "cpu_s": 21.4
+   }
+  ]
+ },
+ {
+  "key": "t05",
+  "who": "de",
+  "text": "[sarcastic] Latvia... even your historian says... neither of you.",
+  "picked": 1,
+  "takes": [
+   {
+    "k": 0,
+    "wer": 0.25,
+    "live": 8.7,
+    "heard": "Lot via even your historian says neither of you",
+    "cpu_s": 15.9
+   },
+   {
+    "k": 1,
+    "wer": 0.0,
+    "live": 9.4,
+    "heard": "Latvia, even your historian says, neither of you.",
+    "cpu_s": 15.7
+   },
+   {
+    "k": 2,
+    "wer": 0.0,
+    "live": 9.4,
+    "heard": "Latvia, even your historian says, neither of you.",
+    "cpu_s": 18.3
+   },
+   {
+    "k": 3,
+    "wer": 0.0,
+    "live": 8.5,
+    "heard": "Latvia, even your historian says, neither of you.",
+    "cpu_s": 16.6
+   },
+   {
+    "k": 4,
+    "wer": 0.0,
+    "live": 9.4,
+    "heard": "Latvia, even your historian says, neither of you.",
+    "cpu_s": 17.5
+   }
+  ]
+ },
+ {
+  "key": "t07",
+  "who": "de",
+  "text": "[chuckle] Probably... Germany. So this tree belongs to...",
+  "picked": 4,
+  "takes": [
+   {
+    "k": 0,
+    "wer": 0.0,
+    "live": 7.3,
+    "heard": "Probably Germany. So this tree belongs to...",
+    "cpu_s": 16.7
+   },
+   {
+    "k": 1,
+    "wer": 0.0,
+    "live": 8.2,
+    "heard": "probably Germany, so this tree belongs to",
+    "cpu_s": 15.8
+   },
+   {
+    "k": 2,
+    "wer": 0.0,
+    "live": 8.3,
+    "heard": "Probably Germany.  So this tree belongs to...",
+    "cpu_s": 17.1
+   },
+   {
+    "k": 3,
+    "wer": 0.0,
+    "live": 9.2,
+    "heard": "probably Germany so this tree belongs to",
+    "cpu_s": 18.1
+   },
+   {
+    "k": 4,
+    "wer": 0.0,
+    "live": 9.4,
+    "heard": "Probably Germany, so this tree belongs to-",
+    "cpu_s": 16.7
+   }
+  ]
+ }
+]

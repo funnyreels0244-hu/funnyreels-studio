@@ -1,0 +1,55 @@
+{
+ "var": "B_design_turbo",
+ "shifts": {},
+ "tempo": {},
+ "lines": [
+  {
+   "key": "t00",
+   "who": "lv",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t01",
+   "who": "ee",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t02",
+   "who": "lv",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t03",
+   "who": "ee",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t04",
+   "who": "lv",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t05",
+   "who": "de",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t06",
+   "who": "ee",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  },
+  {
+   "key": "t07",
+   "who": "de",
+   "shift_st": 0.0,
+   "tempo": 1.0
+  }
+ ]
+}
