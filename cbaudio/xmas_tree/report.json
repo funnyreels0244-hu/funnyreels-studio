@@ -1,0 +1,93 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "lv": "am_liam",
+  "ee": "am_puck",
+  "de": "am_fenrir"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "lv",
+   "text": "ME! Estonia, get off my tree!",
+   "heard": "Me, Estonia, get off my tree.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 14.6,
+   "audio_s": 2.86
+  },
+  {
+   "i": 1,
+   "who": "ee",
+   "text": "Your tree? Tallinn claims 1441. You're 69 years late.",
+   "heard": "Your tree, Tolling claims 1441, you're 69 years late.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+   "wer": 0.077,
+   "liveliness": 9.3,
+   "cpu_s": 10.1,
+   "audio_s": 4.86
+  },
+  {
+   "i": 2,
+   "who": "lv",
+   "text": "Riga claims 1510. And we have a PLAQUE!",
+   "heard": "Riga claims 1510 and we have a PLA QE.",
+   "wer": 0.25,
+   "liveliness": 9.6,
+   "cpu_s": 8.3,
+   "audio_s": 3.9
+  },
+  {
+   "i": 3,
+   "who": "ee",
+   "text": "Cute. The story says you set it on FIRE.",
+   "heard": "Cute. The story says you set it on fire.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 7.0,
+   "audio_s": 3.06
+  },
+  {
+   "i": 4,
+   "who": "lv",
+   "text": "...it was a festive fire, bro.",
+   "heard": "It was a festive fire, bro.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 4.7,
+   "audio_s": 1.9
+  },
+  {
+   "i": 5,
+   "who": "de",
+   "text": "Even Latvia's own historian says NEITHER of you.",
+   "heard": "Even Lotby's own historian says neither of you.",
+   "wer": 0.111,
+   "liveliness": 6.8,
+   "cpu_s": 7.3,
+   "audio_s": 3.26
+  },
+  {
+   "i": 6,
+   "who": "ee",
+   "text": "Then WHO?!",
+   "heard": "Then WHO?",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 4.8,
+   "audio_s": 1.9
+  },
+  {
+   "i": 7,
+   "who": "de",
+   "text": "Probably Germany. So this tree belongs to...",
+   "heard": "Probably Germany, so this tree belongs to",
+   "wer": 0.0,
+   "liveliness": 9.5,
+   "cpu_s": 6.5,
+   "audio_s": 2.9
+  }
+ ],
+ "flagged": [
+  2
+ ]
+}
