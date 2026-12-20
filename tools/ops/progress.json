@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T20:31:49Z",
+ "updated": "2026-12-20T23:12:57Z",
  "tasks": [
   {
    "id": "audio",
@@ -32,7 +32,7 @@
    "who": "Claude",
    "state": "done",
    "pct": 100,
-   "note": "Scheduled: 6pm today on YouTube, Instagram, TikTok + Instagram Story."
+   "note": "LIVE: IG reel DhMCnMBBMiH (confirmed on Instagram 6:06pm), TikTok 7721525920347065631, YouTube Short G4qziE7h8CA, IG story."
   },
   {
    "id": "preview",
