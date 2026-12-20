@@ -81,7 +81,7 @@
   {
    "who": "lv",
    "text": "Riga claims 1510. And we have a PLAQUE!",
-   "tts": "Riga claims fifteen ten. And we have a PLAQUE!",
+   "tts": "Riga claims fifteen ten. And we have a plaque!",
    "mood": "angry",
    "place": "RIGA · 1510 · CLAIM",
    "prop": "plaque",
@@ -105,7 +105,8 @@
   },
   {
    "who": "de",
-   "text": "Even Latvia's own historian says NEITHER of you.",
+   "text": "Latvia, even YOUR historian says NEITHER of you.",
+   "tts": "Latvia, even your historian says neither of you.",
    "mood": "smug",
    "enter": "de",
    "stamp": "LATVIAN HISTORIAN · NATIONAL LIBRARY OF LATVIA",
