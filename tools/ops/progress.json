@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T17:40:39Z",
+ "updated": "2026-12-20T17:48:23Z",
  "tasks": [
   {
    "id": "teaser",
@@ -14,9 +14,9 @@
    "id": "preview",
    "name": "Remake the 18-video preview (sound, hook, loop)",
    "who": "Builder",
-   "state": "doing",
-   "pct": 60,
-   "note": "Voices on every shot, day stickers, loop back to the start."
+   "state": "done",
+   "pct": 100,
+   "note": "62 s preview with voices, day stickers and a loop sent to Asem. Tue\u2013Sat shots get voices once those scripts are made."
   },
   {
    "id": "mon_full",
