@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T17:48:23Z",
+ "updated": "2026-12-20T18:30:31Z",
  "tasks": [
   {
    "id": "teaser",
@@ -22,17 +22,17 @@
    "id": "mon_full",
    "name": "Monday's 3 full 3D videos up to 8.5",
    "who": "Finisher",
-   "state": "doing",
-   "pct": 55,
-   "note": "Tree, Santa's remains, What-if Rudolph: better acting, camera angles, props."
+   "state": "waiting",
+   "pct": 95,
+   "note": "All 3 at 8.5 after polish. Sent to Asem to check before they're scheduled for Monday."
   },
   {
    "id": "scenes_github",
    "name": "Move the Christmas sets onto GitHub",
    "who": "Finisher",
-   "state": "todo",
-   "pct": 0,
-   "note": "So the overnight factory can build with Asem's computer off."
+   "state": "done",
+   "pct": 100,
+   "note": "18 scene files on GitHub; test build of the tree episode matched (about 41 min per episode on GitHub)."
   },
   {
    "id": "tue_videos",
