@@ -1,0 +1,127 @@
+{
+ "title": "WHO MADE\nMULLED WINE?",
+ "badge": "COUNTRY COURT · CASE 39 · SPEED TRIAL",
+ "theme": {
+  "seed": 39,
+  "sky": [
+   [
+    40,
+    30,
+    70
+   ],
+   [
+    150,
+    90,
+    110
+   ]
+  ],
+  "hill": [
+   220,
+   225,
+   240
+  ],
+  "ground": [
+   200,
+   205,
+   225
+  ]
+ },
+ "cast": {
+  "de": {
+   "voice": "am_michael",
+   "slot": "left",
+   "speed": 1.1,
+   "phonon": "Teddy",
+   "name": "GERMANY",
+   "kokoro": "am_fenrir"
+  },
+  "se": {
+   "voice": "am_adam",
+   "slot": "right",
+   "speed": 1.1,
+   "phonon": "Hugh",
+   "name": "SWEDEN",
+   "kokoro": "af_nicole"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.06,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "kokoro": "am_onyx"
+  }
+ },
+ "lines": [
+  {
+   "who": "de",
+   "text": "Oldest Glühwein mug ever? A GERMAN count's. 1420. Technically ours.",
+   "mood": "smug",
+   "gap": 0.05,
+   "prop": "cup",
+   "tts": "Oldest Glue-vine mug ever? A GERMAN count's. Fourteen twenty. Technically ours."
+  },
+  {
+   "who": "se",
+   "text": "Nah nah nah. We put RAISINS and almonds in our glögg. It's giving dessert.",
+   "mood": "angry",
+   "gap": 0.06,
+   "react": {
+    "de": "shock"
+   },
+   "scene": "stockholm",
+   "place": "STOCKHOLM",
+   "tts": "Nah nah nah. We put RAISINS and almonds in our glugg. It's giving dessert."
+  },
+  {
+   "who": "de",
+   "text": "That is a snack. Not a drink.",
+   "mood": "smug",
+   "gap": 0.04,
+   "react": {
+    "se": "angry"
+   }
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Okay but... who heated wine FIRST?",
+   "mood": "angry",
+   "gap": 0.1,
+   "react": {
+    "de": "neutral",
+    "se": "neutral"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Ancient Rome. Spiced wine is in their oldest cookbook.",
+   "mood": "smug",
+   "gap": 0.05,
+   "react": {
+    "de": "shock",
+    "se": "shock"
+   },
+   "tts": "[chuckle] Ancient Rome. Spiced wine is in their oldest cookbook."
+  },
+  {
+   "who": "se",
+   "text": "ROME?! They're not even COLD!",
+   "mood": "shock",
+   "gap": 0.06,
+   "react": {
+    "de": "shock"
+   },
+   "tts": "[gasp] ROME?! They're not even COLD!"
+  },
+  {
+   "who": "un",
+   "text": "Rome wins. Germany, nice mug. Sweden, nice trail mix. Case closed.",
+   "mood": "happy",
+   "react": {
+    "de": "sad",
+    "se": "angry"
+   }
+  }
+ ]
+}
