@@ -15,7 +15,8 @@
    "wer": 0.0,
    "liveliness": 10.0,
    "cpu_s": 6.9,
-   "audio_s": 2.34
+   "audio_s": 2.34,
+   "kept": true
   },
   {
    "i": 1,
@@ -25,7 +26,8 @@
    "wer": 0.0,
    "liveliness": 9.4,
    "cpu_s": 11.0,
-   "audio_s": 4.38
+   "audio_s": 4.38,
+   "kept": true
   },
   {
    "i": 2,
@@ -35,27 +37,28 @@
    "wer": 0.0,
    "liveliness": 10.0,
    "cpu_s": 5.9,
-   "audio_s": 1.82
+   "audio_s": 1.82,
+   "kept": true
   },
   {
    "i": 3,
    "who": "ca",
-   "text": "No red nose? Free presents!",
-   "heard": "No red nose, free presence.",
-   "wer": 0.2,
-   "liveliness": 8.5,
-   "cpu_s": 6.3,
-   "audio_s": 2.1
+   "text": "No red nose? Santa's lost. I get the gifts!",
+   "heard": "No red nose, Santa's lost, I get the gifts.  //  //",
+   "wer": 0.0,
+   "liveliness": 9.1,
+   "cpu_s": 11.0,
+   "audio_s": 3.66
   },
   {
    "i": 4,
    "who": "us",
    "text": "I got a SNOW SHOVEL.",
-   "heard": "I got a snow shoble.",
-   "wer": 0.2,
+   "heard": "I got a snow shovel.",
+   "wer": 0.0,
    "liveliness": 9.0,
-   "cpu_s": 5.6,
-   "audio_s": 1.7
+   "cpu_s": 6.9,
+   "audio_s": 1.62
   },
   {
    "i": 5,
@@ -65,7 +68,8 @@
    "wer": 0.0,
    "liveliness": 6.3,
    "cpu_s": 6.5,
-   "audio_s": 2.3
+   "audio_s": 2.3,
+   "kept": true
   },
   {
    "i": 6,
@@ -75,7 +79,8 @@
    "wer": 0.0,
    "liveliness": 8.8,
    "cpu_s": 6.8,
-   "audio_s": 2.26
+   "audio_s": 2.26,
+   "kept": true
   },
   {
    "i": 7,
@@ -85,7 +90,8 @@
    "wer": 0.0,
    "liveliness": 8.8,
    "cpu_s": 6.8,
-   "audio_s": 2.18
+   "audio_s": 2.18,
+   "kept": true
   },
   {
    "i": 8,
@@ -95,7 +101,8 @@
    "wer": 0.0,
    "liveliness": 5.6,
    "cpu_s": 8.2,
-   "audio_s": 2.16
+   "audio_s": 2.16,
+   "kept": true
   },
   {
    "i": 9,
@@ -105,7 +112,8 @@
    "wer": 0.0,
    "liveliness": 8.8,
    "cpu_s": 7.1,
-   "audio_s": 2.42
+   "audio_s": 2.42,
+   "kept": true
   },
   {
    "i": 10,
@@ -115,11 +123,9 @@
    "wer": 0.0,
    "liveliness": 9.0,
    "cpu_s": 6.5,
-   "audio_s": 2.06
+   "audio_s": 2.06,
+   "kept": true
   }
  ],
- "flagged": [
-  3,
-  4
- ]
+ "flagged": []
 }
