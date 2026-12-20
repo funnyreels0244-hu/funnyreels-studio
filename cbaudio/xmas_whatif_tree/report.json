@@ -1,0 +1,104 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "us": "am_puck",
+  "de": "am_fenrir",
+  "uk": "bm_george",
+  "tr": "am_eric"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "de",
+   "text": "Don't. Touch. That lever.",
+   "heard": "Don't touch that lever.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 7.4,
+   "audio_s": 1.82
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "text": "Relax. What's so special about your tree?",
+   "heard": "Relax. What's so special about your tree?  //",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 10.1,
+   "audio_s": 2.98
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "text": "1848. London paper. Prince Albert. Christmas tree. Britain copies.",
+   "heard": "1848 London Paper Prince Albert Christmas Tree Britain Copies",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 16.6,
+   "audio_s": 5.74
+  },
+  {
+   "i": 3,
+   "who": "de",
+   "text": "Even YOU copied it in 1850, and erased his mustache!",
+   "heard": "Even you copied it in 1850 and erased his mustache.",
+   "wer": 0.0,
+   "liveliness": 10.0,
+   "cpu_s": 11.5,
+   "audio_s": 3.54
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "It was a weird mustache.",
+   "heard": "It was a weird mustache.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 7.3,
+   "audio_s": 1.62
+  },
+  {
+   "i": 5,
+   "who": "uk",
+   "text": "No German tree? Fine. Everybody, decorate a ROCK.",
+   "heard": "No German tree, fine. Everybody decorate a rock.",
+   "wer": 0.0,
+   "liveliness": 9.3,
+   "cpu_s": 13.9,
+   "audio_s": 4.22
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "My presents are UNDER the rock!",
+   "heard": "My presence are under the rock.",
+   "wer": 0.167,
+   "liveliness": 8.8,
+   "cpu_s": 7.4,
+   "audio_s": 1.74
+  },
+  {
+   "i": 7,
+   "who": "tr",
+   "text": "At least nobody can take MY saint.",
+   "heard": "At least nobody can take my saint.",
+   "wer": 0.0,
+   "liveliness": 8.9,
+   "cpu_s": 7.8,
+   "audio_s": 2.26
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "...Turkey. You shouldn't have said that.",
+   "heard": "Turkey. You shouldn't have said that.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 8.3,
+   "audio_s": 2.1
+  }
+ ],
+ "flagged": [
+  6
+ ]
+}
