@@ -1,7 +1,15 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T23:12:57Z",
+ "updated": "2026-12-20T23:33:30Z",
  "tasks": [
+  {
+   "id": "fix_who",
+   "name": "Fix 'Then WHO?!' in Monday's tree video",
+   "who": "Claude",
+   "state": "waiting",
+   "pct": 90,
+   "note": "Old voice spelled W-H-O. Fixed version ready (only that word changed). Waiting on Asem: swap it into the 10am/noon posts?"
+  },
   {
    "id": "audio",
    "name": "Audio research: voices, music, sound effects, volume",
@@ -14,9 +22,9 @@
    "id": "ab10",
    "name": "10-line voice test (4 voice setups) + new mix",
    "who": "Audio lead",
-   "state": "doing",
-   "pct": 40,
-   "note": "Voices designed for 6 countries; versions A and B done, C and D generating. Next: scoring, re-voiced tree videos (~40 min on GitHub), then the Gemini panel."
+   "state": "done",
+   "pct": 100,
+   "note": "Winner B (designed voices + current voice engine) ~ tied with C. Beat Monday's voices 4-0 and another channel's AI countryball short 3-1. Nothing near 9.5 by AI judges (even a human-voiced cartoon got 7.5)."
   },
   {
    "id": "voice_research2",
