@@ -1,0 +1,21 @@
+{
+ "title": "CHRISTMAS WEEK TEASER LINES",
+ "badge": "",
+ "cast": {
+  "dk": {"voice": "am_onyx", "slot": "judge", "speed": 1.0, "kokoro": "am_onyx", "name": "DENMARK"},
+  "us": {"voice": "am_michael", "slot": "left", "speed": 1.0, "kokoro": "am_michael", "name": "USA"},
+  "kid": {"voice": "af_sky", "slot": "right", "speed": 1.0, "kokoro": "af_sky", "name": "KID ON THE PHONE"},
+  "sco": {"voice": "am_liam", "slot": "left", "speed": 1.0, "kokoro": "am_liam", "name": "SCOTLAND"},
+  "se": {"voice": "am_eric", "slot": "right", "speed": 1.0, "kokoro": "am_eric", "name": "SWEDEN"},
+  "at": {"voice": "am_adam", "slot": "left", "speed": 1.0, "kokoro": "am_adam", "name": "AUSTRIA"}
+ },
+ "v2": {"note": "Teaser-only lines (Dec 20): the hook line of WED-B, THU-A, FRI-A, SAT-A, SAT-B openings. Not an episode; used by the Christmas week teaser."},
+ "lines": [
+  {"who": "dk", "text": "Iceland doesn't have Santa. It has 13 of them.", "tts": "Iceland doesn't have Santa. It has thirteen of them.", "mood": "neutral"},
+  {"who": "us", "text": "This is the US military.", "tts": "This is the U.S. military.", "mood": "smug"},
+  {"who": "kid", "text": "...Is this Santa?", "tts": "Is this Santa?", "mood": "happy"},
+  {"who": "sco", "text": "Merry Christmas, England. Where's your rock?", "tts": "Merry Christmas, England. Where's your rock?", "mood": "smug"},
+  {"who": "se", "text": "Not THIS year!", "tts": "Not this year!", "mood": "nervous"},
+  {"who": "at", "text": "Your Honor, Krampus is an evil man.", "tts": "Your Honor, Krampus is an evil man.", "mood": "angry"}
+ ]
+}
