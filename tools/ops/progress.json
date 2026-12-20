@@ -1,14 +1,46 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T23:33:30Z",
+ "updated": "2026-12-20T23:41:14Z",
  "tasks": [
   {
    "id": "fix_who",
    "name": "Fix 'Then WHO?!' in Monday's tree video",
    "who": "Claude",
-   "state": "waiting",
-   "pct": 90,
-   "note": "Old voice spelled W-H-O. Fixed version ready (only that word changed). Waiting on Asem: swap it into the 10am/noon posts?"
+   "state": "done",
+   "pct": 100,
+   "note": "Fixed video swapped into the 10am YouTube + noon Instagram/TikTok posts."
+  },
+  {
+   "id": "voices_prod",
+   "name": "Make the winning voices the default (designed voice per country)",
+   "who": "Production",
+   "state": "doing",
+   "pct": 5,
+   "note": "Plus an automatic check that blocks capital letters in voice text."
+  },
+  {
+   "id": "tue_videos",
+   "name": "Tuesday's 3 videos (England bans Christmas, red Santa court, What if Ep 2)",
+   "who": "Production",
+   "state": "doing",
+   "pct": 5,
+   "note": "New voices + new rules. Target done ~2am, then scheduled for Tue 10am onward."
+  },
+  {
+   "id": "wed_sat",
+   "name": "Wed-Sat 12 videos",
+   "who": "Factory",
+   "state": "todo",
+   "pct": 0,
+   "note": "Overnight factory switches back on with the new voices once Tuesday proves the pipeline."
+  },
+  {
+   "id": "schedule_week",
+   "name": "Schedule each day as it passes the check",
+   "who": "Claude",
+   "state": "todo",
+   "pct": 10,
+   "note": "Mon done (8 posts). Asem approved scheduling the whole week."
   },
   {
    "id": "audio",
@@ -65,14 +97,6 @@
    "state": "done",
    "pct": 100,
    "note": "18 scene files on GitHub; test build of the tree episode matched (about 41 min per episode on GitHub)."
-  },
-  {
-   "id": "tue_videos",
-   "name": "Tuesday's 3 videos (script, voice, 3D)",
-   "who": "Factory",
-   "state": "todo",
-   "pct": 0,
-   "note": "On hold until the audio research is done (Asem, Dec 20)."
   },
   {
    "id": "week_plan",
