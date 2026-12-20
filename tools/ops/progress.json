@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T17:29:40Z",
+ "updated": "2026-12-20T17:30:34Z",
  "tasks": [
   {
    "id": "teaser",
@@ -70,9 +70,9 @@
    "id": "village",
    "name": "Village: Progress House + task bar",
    "who": "Claude",
-   "state": "doing",
-   "pct": 80,
-   "note": "Adding it to the village page now."
+   "state": "done",
+   "pct": 100,
+   "note": "Progress House + task bar live on the village page."
   }
  ]
 }
