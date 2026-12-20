@@ -1,0 +1,116 @@
+available: {"other": ["gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-4-helium", "gemini-3.5-transcribe", "gemini-helium", "gemini-transcribe-1"], "flash": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest", "gemini-omni-1.1-flash", "gemini-omni-1.2-flash", "gemini-omni-flash-preview"], "lite": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"], "pro": ["gemini-3.1-pro-preview", "gemini-3.1-pro-preview-customtools", "gemini-2.5-pro", "gemini-pro-latest"]}
+uploaded tree_1.mp4
+uploaded tree_2.mp4
+gemini-3.5-flash-lite director tree_2 {"real_people_acting": 3.0, "characters_distinct": 5.0, "energy_fits_line": 5.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.0, "sounds_human_not_ai": 3.0, "overall_au
+gemini-3.5-flash-lite scroller tree_1 {"real_people_acting": 2.0, "characters_distinct": 4.0, "energy_fits_line": 5.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 5.0, "sounds_human_not_ai": 2.0, "overall_au
+gemini-3.5-flash-lite scroller tree_2 {"real_people_acting": 2.0, "characters_distinct": 4.0, "energy_fits_line": 5.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.0, "sounds_human_not_ai": 1.0, "overall_au
+gemini-3.5-flash-lite director tree_1 {"real_people_acting": 5.0, "characters_distinct": 6.0, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 10.0, "sounds_human_not_ai": 4.0, "overall_a
+gemini-3.5-flash-lite animator tree_2 {"real_people_acting": 3.0, "characters_distinct": 7.5, "energy_fits_line": 8.0, "punchlines_land": 7.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.5, "sounds_human_not_ai": 4.5, "overall_au
+gemini-3.5-flash-lite animator tree_1 {"real_people_acting": 7.5, "characters_distinct": 8.0, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 7.0, "overall_au
+gemini-3.8-flash animator tree_1 {"real_people_acting": 4.5, "characters_distinct": 6.8, "energy_fits_line": 6.2, "punchlines_land": 5.8, "music_sfx_never_cover_words": 6.9, "glitch_free": 6.7, "sounds_human_not_ai": 4.2, "overall_au
+[gemini-3.1-pro-preview] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3.8-flash scroller tree_2 {"real_people_acting": 4.2, "characters_distinct": 6.8, "energy_fits_line": 5.8, "punchlines_land": 5.5, "music_sfx_never_cover_words": 6.5, "glitch_free": 6.2, "sounds_human_not_ai": 4.0, "overall_au
+[gemini-3.1-pro-preview-customtools] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-2.5-pro] unusable (404) {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemi
+gemini-3.8-flash director tree_2 {"error": "retries exhausted"}
+[gemini-pro-latest] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+None animator tree_1 {"error": "no usable model left in family pro"}
+gemini-3.8-flash animator tree_2 {"real_people_acting": 4.8, "characters_distinct": 6.8, "energy_fits_line": 6.2, "punchlines_land": 5.9, "music_sfx_never_cover_words": 7.1, "glitch_free": 6.8, "sounds_human_not_ai": 4.6, "overall_au
+gemini-3.8-flash director tree_1 {"real_people_acting": 3.4, "characters_distinct": 6.2, "energy_fits_line": 5.0, "punchlines_land": 4.8, "music_sfx_never_cover_words": 6.5, "glitch_free": 6.2, "sounds_human_not_ai": 3.2, "overall_au
+[gemini-3.8-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.7-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3.6-flash scroller tree_1 {"real_people_acting": 5.2, "characters_distinct": 6.8, "energy_fits_line": 6.3, "punchlines_land": 6.1, "music_sfx_never_cover_words": 6.7, "glitch_free": 6.5, "sounds_human_not_ai": 4.1, "overall_au
+gemini-3.5-flash-lite vs_other_channel natural ours_first A ours_won= True
+gemini-3.5-flash-lite vs_other_channel natural other_first B ours_won= True
+gemini-3.5-flash-lite vs_other_channel keep_watching ours_first A ours_won= True
+gemini-3.5-flash-lite vs_other_channel keep_watching other_first B ours_won= True
+gemini-3.5-flash-lite vs_other_channel human ours_first A ours_won= True
+gemini-3.5-flash-lite vs_other_channel human other_first A ours_won= False
+gemini-3.5-flash-lite vs_B_design_turbo natural ours_first tie ours_won= None
+gemini-3.6-flash vs_other_channel natural ours_first A ours_won= True
+gemini-3.5-flash-lite vs_B_design_turbo natural other_first tie ours_won= None
+gemini-3.5-flash-lite vs_B_design_turbo keep_watching ours_first tie ours_won= None
+gemini-3.5-flash-lite vs_B_design_turbo keep_watching other_first tie ours_won= None
+gemini-3.5-flash-lite vs_B_design_turbo human ours_first tie ours_won= None
+gemini-3.5-flash-lite vs_B_design_turbo human other_first tie ours_won= None
+[gemini-3.6-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.5-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3-flash-preview vs_other_channel natural other_first A ours_won= False
+gemini-3-flash-preview vs_other_channel keep_watching ours_first A ours_won= True
+gemini-3-flash-preview vs_other_channel keep_watching other_first A ours_won= False
+gemini-3-flash-preview vs_other_channel human ours_first A ours_won= True
+gemini-3-flash-preview vs_other_channel human other_first A ours_won= False
+gemini-3-flash-preview vs_B_design_turbo natural ours_first B ours_won= False
+gemini-3-flash-preview vs_B_design_turbo natural other_first tie ours_won= None
+gemini-3-flash-preview vs_B_design_turbo keep_watching ours_first tie ours_won= None
+gemini-3-flash-preview vs_B_design_turbo keep_watching other_first A ours_won= False
+gemini-3-flash-preview vs_B_design_turbo human ours_first A ours_won= True
+[gemini-3-flash-preview] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-2.5-flash] unusable (404) {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/ge
+[gemini-flash-latest] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-omni-1.1-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-omni-1.2-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-omni-flash-preview] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+None vs_B_design_turbo human other_first None ours_won= None
+# AI listening panel (Gemini, blind)
+models: flash, gemini-3.5-flash-lite, pro; personas: scroller, animator, director
+
+| item | overall_audio | sounds_human_not_ai | real_people_acting | characters_distinct | energy_fits_line | punchlines_land | music_sfx_never_cover_words | glitch_free | predicted_average_viewer_rating | watched_to_end_share | median_swipe_second | model_spread | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| tree_1 | 5.42 | 4.08 | 4.6 | 6.3 | 6.17 | 5.62 | 7.52 | 7.15 | 5.95 | 1.0 | None | 0.7 | 6 |
+| tree_2 | 4.78 | 3.42 | 3.4 | 6.02 | 6.0 | 5.58 | 7.72 | 6.9 | 5.66 | 1.0 | None | 1.12 | 5 |
+
+best tree (gates + panel): tree_2; Monday baseline: tree_1; opponent: ref_ai_2
+
+| head-to-head | ours votes | other votes | ties/errors | models winning in BOTH orders | models losing in both | models |
+|---|---|---|---|---|---|---|
+| vs_B_design_turbo/natural | 0 | 1 | 3 | 0 | 0 | 2 |
+| vs_B_design_turbo/keep_watching | 0 | 1 | 3 | 0 | 0 | 2 |
+| vs_B_design_turbo/human | 1 | 0 | 3 | 0 | 0 | 3 |
+| vs_other_channel/natural | 3 | 1 | 0 | 1 | 0 | 3 |
+| vs_other_channel/keep_watching | 3 | 1 | 0 | 1 | 0 | 2 |
+| vs_other_channel/human | 2 | 2 | 0 | 0 | 0 | 2 |
+
+Unblinded key (read after scoring): {"tree": {"tree_2": "FIX_fix1", "tree_1": "B_design_turbo"}}

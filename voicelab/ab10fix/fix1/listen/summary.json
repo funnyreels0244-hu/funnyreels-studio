@@ -1,0 +1,131 @@
+{
+ "models": [
+  null,
+  "gemini-3.5-flash-lite",
+  null
+ ],
+ "personas": [
+  "scroller",
+  "animator",
+  "director"
+ ],
+ "items": {
+  "tree_1": {
+   "real_people_acting": 4.6,
+   "characters_distinct": 6.3,
+   "energy_fits_line": 6.17,
+   "punchlines_land": 5.62,
+   "music_sfx_never_cover_words": 7.52,
+   "glitch_free": 7.15,
+   "sounds_human_not_ai": 4.08,
+   "overall_audio": 5.42,
+   "predicted_average_viewer_rating": 5.95,
+   "watched_to_end_share": 1.0,
+   "median_swipe_second": null,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.1,
+    "gemini-3.6-flash": 5.8,
+    "gemini-3.5-flash-lite": 5.5
+   },
+   "model_spread": 0.7,
+   "disagree": false,
+   "n": 6
+  },
+  "tree_2": {
+   "real_people_acting": 3.4,
+   "characters_distinct": 6.02,
+   "energy_fits_line": 6.0,
+   "punchlines_land": 5.58,
+   "music_sfx_never_cover_words": 7.72,
+   "glitch_free": 6.9,
+   "sounds_human_not_ai": 3.42,
+   "overall_audio": 4.78,
+   "predicted_average_viewer_rating": 5.66,
+   "watched_to_end_share": 1.0,
+   "median_swipe_second": null,
+   "overall_by_model": {
+    "gemini-3.8-flash": 5.45,
+    "gemini-3.5-flash-lite": 4.33
+   },
+   "model_spread": 1.12,
+   "disagree": false,
+   "n": 5
+  }
+ },
+ "best_tree": "tree_2",
+ "monday": "tree_1",
+ "opponent": "ref_ai_2",
+ "head_to_head": {
+  "vs_B_design_turbo/natural": {
+   "ours_votes": 0,
+   "other_votes": 1,
+   "ties_or_errors": 3,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_B_design_turbo/keep_watching": {
+   "ours_votes": 0,
+   "other_votes": 1,
+   "ties_or_errors": 3,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_B_design_turbo/human": {
+   "ours_votes": 1,
+   "other_votes": 0,
+   "ties_or_errors": 3,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 3
+  },
+  "vs_other_channel/natural": {
+   "ours_votes": 3,
+   "other_votes": 1,
+   "ties_or_errors": 0,
+   "models_consistent_win": 1,
+   "models_consistent_loss": 0,
+   "models": 3
+  },
+  "vs_other_channel/keep_watching": {
+   "ours_votes": 3,
+   "other_votes": 1,
+   "ties_or_errors": 0,
+   "models_consistent_win": 1,
+   "models_consistent_loss": 0,
+   "models": 2
+  },
+  "vs_other_channel/human": {
+   "ours_votes": 2,
+   "other_votes": 2,
+   "ties_or_errors": 0,
+   "models_consistent_win": 0,
+   "models_consistent_loss": 0,
+   "models": 2
+  }
+ },
+ "key": {
+  "tree": {
+   "tree_2": "FIX_fix1",
+   "tree_1": "B_design_turbo"
+  }
+ },
+ "refs": [
+  {
+   "id": "ref_ai_1",
+   "url": "https://www.youtube.com/watch?v=1X_7Sx7-cj4",
+   "label": "other channel, countryballs, description credits ElevenLabs AI voice"
+  },
+  {
+   "id": "ref_ai_2",
+   "url": "https://www.youtube.com/watch?v=F5mCJ0z4he4",
+   "label": "other channel, countryballs, description credits ElevenLabs AI voice"
+  },
+  {
+   "id": "ref_human_1",
+   "url": "https://www.youtube.com/watch?v=5jMz8ue5MZQ",
+   "label": "other channel, animated comedy with a human voice cast (Chikn Nuggit)"
+  }
+ ]
+}
