@@ -75,14 +75,14 @@
   },
   {
    "who": "us",
-   "text": "FACTS! Thank you, JEPHTHAH!",
+   "text": "FACTS! Thank you, bro!",
    "mood": "happy",
    "gap": 0.04,
-   "tts": "[laugh] FACTS! Thank you, JEFF-THAH!"
+   "tts": "[laugh] FACTS! Thank you, bro!"
   },
   {
    "who": "gb",
-   "text": "Lovely. Eggnog wasn't invented by a bloke named Egg.",
+   "text": "Lovely. But eggnog was NOT invented by a bloke named Egg.",
    "mood": "smug",
    "gap": 0.08,
    "react": {
@@ -96,7 +96,8 @@
    "gap": 0.05,
    "react": {
     "gb": "shock"
-   }
+   },
+   "tts": "Nah, nah, nah. We NAMED it. The word eggnog? American. No cap."
   },
   {
    "who": "un",
@@ -123,7 +124,8 @@
    "place": "USA · 1800",
    "react": {
     "gb": "angry"
-   }
+   },
+   "tts": "Then we added RUM. Cheap Caribbean rum. That's an up-grade, bro."
   },
   {
    "who": "un",
