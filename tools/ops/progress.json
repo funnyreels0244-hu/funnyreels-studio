@@ -1,14 +1,14 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T17:30:34Z",
+ "updated": "2026-12-20T17:40:39Z",
  "tasks": [
   {
    "id": "teaser",
    "name": "Christmas teaser for tonight 6pm",
    "who": "Claude",
    "state": "waiting",
-   "pct": 95,
-   "note": "Voices added, music lowered. Waiting for Asem's yes to post at 6pm."
+   "pct": 98,
+   "note": "Set up in Metricool for 6pm as drafts (reel+TikTok+YouTube Short id 477275219, IG story id 477275518). Goes live only when Asem says go."
   },
   {
    "id": "preview",
