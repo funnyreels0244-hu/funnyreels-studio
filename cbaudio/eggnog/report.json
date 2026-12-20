@@ -14,7 +14,8 @@
    "wer": 0.154,
    "liveliness": 7.6,
    "cpu_s": 14.1,
-   "audio_s": 6.18
+   "audio_s": 6.18,
+   "kept": true
   },
   {
    "i": 1,
@@ -24,37 +25,38 @@
    "wer": 0.167,
    "liveliness": 7.9,
    "cpu_s": 17.3,
-   "audio_s": 7.8
+   "audio_s": 7.8,
+   "kept": true
   },
   {
    "i": 2,
    "who": "us",
-   "text": "FACTS! Thank you, JEPHTHAH!",
-   "heard": "Facts. Thank you GFF. They got?",
-   "wer": 0.75,
-   "liveliness": 9.2,
-   "cpu_s": 6.8,
-   "audio_s": 2.66
+   "text": "FACTS! Thank you, bro!",
+   "heard": "Facts. Thank you, bro.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 4.9,
+   "audio_s": 2.1
   },
   {
    "i": 3,
    "who": "gb",
-   "text": "Lovely. Eggnog wasn't invented by a bloke named Egg.",
-   "heard": "Lovely. Eggnog was an invented by a bloke named Egg.",
-   "wer": 0.2,
-   "liveliness": 6.9,
-   "cpu_s": 9.8,
-   "audio_s": 3.74
+   "text": "Lovely. But eggnog was NOT invented by a bloke named Egg.",
+   "heard": "Lovely, but eggnog was not invented by a bloke named egg.",
+   "wer": 0.0,
+   "liveliness": 7.5,
+   "cpu_s": 8.9,
+   "audio_s": 4.1
   },
   {
    "i": 4,
    "who": "us",
    "text": "Nah nah nah. We NAMED it. The word 'eggnog'? American. No cap.",
-   "heard": "Nah, nah, nah.  We namited the word eggnog American, no cap.",
-   "wer": 0.167,
-   "liveliness": 9.2,
-   "cpu_s": 11.2,
-   "audio_s": 5.1
+   "heard": "Nah, nah, nah.  We nam it.  The word eggnog?  American.  No cap.",
+   "wer": 0.083,
+   "liveliness": 8.8,
+   "cpu_s": 9.7,
+   "audio_s": 5.06
   },
   {
    "i": 5,
@@ -64,7 +66,8 @@
    "wer": 0.091,
    "liveliness": 8.8,
    "cpu_s": 8.3,
-   "audio_s": 3.24
+   "audio_s": 3.24,
+   "kept": true
   },
   {
    "i": 6,
@@ -74,17 +77,18 @@
    "wer": 0.0,
    "liveliness": 8.3,
    "cpu_s": 4.6,
-   "audio_s": 1.1
+   "audio_s": 1.1,
+   "kept": true
   },
   {
    "i": 7,
    "who": "us",
    "text": "Then we added RUM. Cheap Caribbean rum. That's an UPGRADE, bro.",
-   "heard": "then we added RUM.  Cheap Caribbean rum.  That's an UP draw day, bro.",
-   "wer": 0.25,
+   "heard": "Then we added RUM, cheap Caribbean rum.  That's an upgrade bro.",
+   "wer": 0.0,
    "liveliness": 9.4,
-   "cpu_s": 10.9,
-   "audio_s": 5.1
+   "cpu_s": 8.5,
+   "audio_s": 4.22
   },
   {
    "i": 8,
@@ -94,7 +98,8 @@
    "wer": 0.091,
    "liveliness": 6.7,
    "cpu_s": 9.5,
-   "audio_s": 3.92
+   "audio_s": 3.92,
+   "kept": true
   },
   {
    "i": 9,
@@ -104,7 +109,8 @@
    "wer": 1.0,
    "liveliness": 8.4,
    "cpu_s": 5.4,
-   "audio_s": 1.98
+   "audio_s": 1.98,
+   "kept": true
   },
   {
    "i": 10,
@@ -114,16 +120,9 @@
    "wer": 0.077,
    "liveliness": 6.7,
    "cpu_s": 12.3,
-   "audio_s": 5.44
+   "audio_s": 5.44,
+   "kept": true
   }
  ],
- "flagged": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  7,
-  9
- ]
+ "flagged": []
 }

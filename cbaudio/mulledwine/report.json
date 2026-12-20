@@ -14,17 +14,18 @@
    "wer": 0.308,
    "liveliness": 9.4,
    "cpu_s": 14.5,
-   "audio_s": 6.7
+   "audio_s": 6.7,
+   "kept": true
   },
   {
    "i": 1,
    "who": "se",
    "text": "Nah nah nah. We put RAISINS and almonds in our gl\u00f6gg. It's giving dessert.",
-   "heard": "No, no, no.  We put racins and almonds in our glug.  It's giving dessert.",
+   "heard": "Na, na.  We put racins and almonds in our gloke.  It's giving dessert.",
    "wer": 0.4,
-   "liveliness": 9.2,
-   "cpu_s": 15.0,
-   "audio_s": 6.24
+   "liveliness": 9.3,
+   "cpu_s": 13.9,
+   "audio_s": 6.56
   },
   {
    "i": 2,
@@ -34,7 +35,8 @@
    "wer": 0.0,
    "liveliness": 9.3,
    "cpu_s": 6.2,
-   "audio_s": 2.3
+   "audio_s": 2.3,
+   "kept": true
   },
   {
    "i": 3,
@@ -44,7 +46,8 @@
    "wer": 0.0,
    "liveliness": 8.8,
    "cpu_s": 7.9,
-   "audio_s": 3.12
+   "audio_s": 3.12,
+   "kept": true
   },
   {
    "i": 4,
@@ -54,7 +57,8 @@
    "wer": 0.0,
    "liveliness": 6.1,
    "cpu_s": 9.3,
-   "audio_s": 3.84
+   "audio_s": 3.84,
+   "kept": true
   },
   {
    "i": 5,
@@ -64,7 +68,8 @@
    "wer": 0.0,
    "liveliness": 9.4,
    "cpu_s": 8.7,
-   "audio_s": 2.72
+   "audio_s": 2.72,
+   "kept": true
   },
   {
    "i": 6,
@@ -74,11 +79,11 @@
    "wer": 0.0,
    "liveliness": 9.3,
    "cpu_s": 11.4,
-   "audio_s": 4.96
+   "audio_s": 4.96,
+   "kept": true
   }
  ],
  "flagged": [
-  0,
   1
  ]
 }
