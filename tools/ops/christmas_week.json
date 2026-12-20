@@ -1,0 +1,179 @@
+{
+ "note": "Christmas week plan (Asem approved the list Dec 20, 8:38 AM voice: 'they all look good'). All 3D. Each video still needs Asem's check of the finished video before it posts (approval.json gate). Build order: Monday today; then stay ahead so each day's videos are rendered and checked 2 days before posting. Research + sources: Project doc claude/christmas-week-research.md. Pass bar 8.5 (Asem, Dec 20).",
+ "times_et": {
+  "yt": [
+   "10:00",
+   "13:00",
+   "18:00"
+  ],
+  "ig": [
+   "12:00",
+   "15:00",
+   "18:00"
+  ],
+  "tt": [
+   "12:00",
+   "15:00",
+   "18:00"
+  ]
+ },
+ "hashtags": "#countryballs + 2 topic tags; YouTube adds #shorts; TikTok adds #storytime; never #fyp",
+ "days": [
+  {
+   "date": "2026-12-21",
+   "videos": [
+    {
+     "slot": 1,
+     "slug": "xmas_tree",
+     "title": "Who invented the Christmas tree? Latvia v Estonia v Germany",
+     "scene": "courtroom",
+     "status": "todo"
+    },
+    {
+     "slot": 2,
+     "slug": "xmas_santabones",
+     "title": "Italy v Turkey: who gets Santa's remains? judge Finland",
+     "scene": "courtroom",
+     "status": "todo"
+    },
+    {
+     "slot": 3,
+     "slug": "xmas_whatif_rudolph",
+     "title": "What if Ep1: USA never had Rudolph",
+     "scene": "garage+night sky",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "videos": [
+    {
+     "slot": 1,
+     "slug": "xmas_banned",
+     "title": "The year England cancelled Christmas (+Boston fine)",
+     "scene": "street+garage",
+     "status": "todo"
+    },
+    {
+     "slot": 2,
+     "slug": "xmas_cokesanta",
+     "title": "Did a soda company make Santa red? USA v Germany, judge UK",
+     "scene": "courtroom",
+     "status": "todo"
+    },
+    {
+     "slot": 3,
+     "slug": "xmas_whatif_tree",
+     "title": "What if Ep2: Germany never had the Christmas tree",
+     "scene": "garage+street",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "videos": [
+    {
+     "slot": 1,
+     "slug": "xmas_kfc",
+     "title": "How Japan got KFC for Christmas",
+     "scene": "street",
+     "status": "todo"
+    },
+    {
+     "slot": 2,
+     "slug": "xmas_yulelads",
+     "title": "Iceland's 13 Santas on trial, judge Denmark",
+     "scene": "courtroom",
+     "status": "todo"
+    },
+    {
+     "slot": 3,
+     "slug": "xmas_whatif_nicholas",
+     "title": "What if Ep3: Turkey never had Saint Nicholas",
+     "scene": "garage",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "videos": [
+    {
+     "slot": 1,
+     "slug": "xmas_norad",
+     "title": "Wrong number made the military track Santa (1955)",
+     "scene": "1950s command room",
+     "status": "todo"
+    },
+    {
+     "slot": 2,
+     "slug": "xmas_carolbells",
+     "title": "Carol of the Bells is a Ukrainian bird song",
+     "scene": "courtroom",
+     "status": "todo"
+    },
+    {
+     "slot": 3,
+     "slug": "xmas_whatif_kfc",
+     "title": "What if Ep4: Japan never had KFC Christmas",
+     "scene": "garage kitchen",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "videos": [
+    {
+     "slot": 1,
+     "slug": "xmas_scone",
+     "title": "Scotland's Christmas heist: Stone of Scone 1950",
+     "scene": "street at night",
+     "status": "todo"
+    },
+    {
+     "slot": 2,
+     "slug": "xmas_poinsettia",
+     "title": "Mexico v USA: who owns the Christmas flower? judge Spain",
+     "scene": "courtroom",
+     "status": "todo"
+    },
+    {
+     "slot": 3,
+     "slug": "xmas_whatif_silentnight",
+     "title": "What if Ep5: Austria never had Silent Night",
+     "scene": "street+church",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "videos": [
+    {
+     "slot": 1,
+     "slug": "xmas_goat",
+     "title": "Sweden's straw goat that keeps getting destroyed",
+     "scene": "street+goat",
+     "status": "todo"
+    },
+    {
+     "slot": 2,
+     "slug": "xmas_krampus",
+     "title": "Krampus on trial in Vienna, judge Germany",
+     "scene": "courtroom+street",
+     "status": "todo"
+    },
+    {
+     "slot": 3,
+     "slug": "xmas_whatif_carol",
+     "title": "What if Ep6 finale: England never had A Christmas Carol",
+     "scene": "garage+street party",
+     "status": "todo"
+    }
+   ]
+  }
+ ]
+}
