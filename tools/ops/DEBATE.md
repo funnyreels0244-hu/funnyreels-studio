@@ -31,3 +31,6 @@ Every run, read the other workers' entries in tools/ops/village.json. If a neigh
 
 ## Always
 Free tools only. Never delete anything, never spend money, never change account settings. Anything only Asem can decide goes on your first line as "ACTION NEEDED: ...".
+
+## PROGRESS BOARD (Asem, Dec 20)
+The village page shows tools/ops/progress.json as a task bar. When you start, advance or finish a multi-step job, update your own task there (read-modify-write with sha): {"id","name","who","state": doing|done|waiting|blocked|todo,"pct": 0-100,"note"} and set "updated". Keep it honest: pct = real share of the steps done. Keep at most ~12 tasks; drop done tasks older than 2 days.
