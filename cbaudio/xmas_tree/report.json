@@ -14,7 +14,8 @@
    "wer": 0.0,
    "liveliness": 9.4,
    "cpu_s": 14.6,
-   "audio_s": 2.86
+   "audio_s": 2.86,
+   "kept": true
   },
   {
    "i": 1,
@@ -24,17 +25,18 @@
    "wer": 0.077,
    "liveliness": 9.3,
    "cpu_s": 10.1,
-   "audio_s": 4.86
+   "audio_s": 4.86,
+   "kept": true
   },
   {
    "i": 2,
    "who": "lv",
    "text": "Riga claims 1510. And we have a PLAQUE!",
-   "heard": "Riga claims 1510 and we have a PLA QE.",
-   "wer": 0.25,
-   "liveliness": 9.6,
-   "cpu_s": 8.3,
-   "audio_s": 3.9
+   "heard": "Riga claims 15-10 and we have a plaque.",
+   "wer": 0.0,
+   "liveliness": 9.7,
+   "cpu_s": 22.8,
+   "audio_s": 2.7
   },
   {
    "i": 3,
@@ -44,7 +46,8 @@
    "wer": 0.0,
    "liveliness": 8.5,
    "cpu_s": 7.0,
-   "audio_s": 3.06
+   "audio_s": 3.06,
+   "kept": true
   },
   {
    "i": 4,
@@ -54,17 +57,18 @@
    "wer": 0.0,
    "liveliness": 8.5,
    "cpu_s": 4.7,
-   "audio_s": 1.9
+   "audio_s": 1.9,
+   "kept": true
   },
   {
    "i": 5,
    "who": "de",
-   "text": "Even Latvia's own historian says NEITHER of you.",
-   "heard": "Even Lotby's own historian says neither of you.",
-   "wer": 0.111,
-   "liveliness": 6.8,
-   "cpu_s": 7.3,
-   "audio_s": 3.26
+   "text": "Latvia, even YOUR historian says NEITHER of you.",
+   "heard": "Latvia, even your historian says neither of you.",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 9.8,
+   "audio_s": 2.9
   },
   {
    "i": 6,
@@ -74,7 +78,8 @@
    "wer": 0.0,
    "liveliness": 8.8,
    "cpu_s": 4.8,
-   "audio_s": 1.9
+   "audio_s": 1.9,
+   "kept": true
   },
   {
    "i": 7,
@@ -84,10 +89,9 @@
    "wer": 0.0,
    "liveliness": 9.5,
    "cpu_s": 6.5,
-   "audio_s": 2.9
+   "audio_s": 2.9,
+   "kept": true
   }
  ],
- "flagged": [
-  2
- ]
+ "flagged": []
 }
