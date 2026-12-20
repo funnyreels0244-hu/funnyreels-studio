@@ -1,0 +1,125 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "us": "am_puck",
+  "ca": "af_sarah",
+  "de": "am_fenrir",
+  "gps": "af_nicole"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "text": "Rudolph was invented by a STORE?!",
+   "heard": "Rudolph was invented by a store.",
+   "wer": 0.0,
+   "liveliness": 10.0,
+   "cpu_s": 6.9,
+   "audio_s": 2.34
+  },
+  {
+   "i": 1,
+   "who": "ca",
+   "text": "Yep. A Chicago store, 1939. Over two million booklets.",
+   "heard": "Yep, a Chicago store, 1939. Over two million booklets.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 11.0,
+   "audio_s": 4.38
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "So what if they never made him?",
+   "heard": "So what if they never made him?",
+   "wer": 0.0,
+   "liveliness": 10.0,
+   "cpu_s": 5.9,
+   "audio_s": 1.82
+  },
+  {
+   "i": 3,
+   "who": "ca",
+   "text": "No red nose? Free presents!",
+   "heard": "No red nose, free presence.",
+   "wer": 0.2,
+   "liveliness": 8.5,
+   "cpu_s": 6.3,
+   "audio_s": 2.1
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "I got a SNOW SHOVEL.",
+   "heard": "I got a snow shoble.",
+   "wer": 0.2,
+   "liveliness": 9.0,
+   "cpu_s": 5.6,
+   "audio_s": 1.7
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "text": "Okay, backup reindeer. Reginald!",
+   "heard": "Okay, backup reindeer, Reginald.",
+   "wer": 0.0,
+   "liveliness": 6.3,
+   "cpu_s": 6.5,
+   "audio_s": 2.3
+  },
+  {
+   "i": 6,
+   "who": "ca",
+   "text": "Reginald sounds like a tax lawyer.",
+   "heard": "Reginald sounds like a tax lawyer.",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 6.8,
+   "audio_s": 2.26
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "text": "Fine. Santa gets a GPS.",
+   "heard": "Fine, Santa gets a GPS.",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 6.8,
+   "audio_s": 2.18
+  },
+  {
+   "i": 8,
+   "who": "gps",
+   "text": "Turn left at the Christmas tree.",
+   "heard": "Turn left at the Christmas tree.",
+   "wer": 0.0,
+   "liveliness": 5.6,
+   "cpu_s": 8.2,
+   "audio_s": 2.16
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "text": "Wait. Who invented the Christmas tree?",
+   "heard": "Wait, who invented the Christmas tree?",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 7.1,
+   "audio_s": 2.42
+  },
+  {
+   "i": 10,
+   "who": "de",
+   "text": "Don't. Touch. That lever.",
+   "heard": "Don't touch that lever.",
+   "wer": 0.0,
+   "liveliness": 9.0,
+   "cpu_s": 6.5,
+   "audio_s": 2.06
+  }
+ ],
+ "flagged": [
+  3,
+  4
+ ]
+}
