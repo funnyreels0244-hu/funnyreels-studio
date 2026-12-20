@@ -15,10 +15,16 @@ else
 import json, sys
 d = json.load(open("eps/xmas_tree.3d.json")); A = d["audio"]
 A["preproc"] = True
-A["gap_before"] = {"0": 0.05, "4": 0.5, "5": 0.35, "6": 0.4}
-A["music"] = {"fn": "music2", "level": 0.07, "duck": 0.035, "flat_level": 0.06,
+import os
+A["gap_before"] = json.loads(os.environ.get("AB_GAPS") or '{"0": 0.05, "4": 0.5, "5": 0.35, "6": 0.4}')
+A["music"] = {"fn": "music2", "level": 0.07, "duck": 0.035, "flat_level": float(os.environ.get("AB_MUSIC") or 0.06),
               "mutes": [["S(4) - 0.4", "E(4) + 0.3"], ["S(6) - 0.35", "E(6) + 0.2"]]}
-A["room_tone"] = [["S(4) - 0.5", "S(4)"], ["S(6) - 0.4", "S(6)"]]
+A["room_tone"] = [["0", "total"]] if os.environ.get("AB_ROOMTONE") == "full" else [["S(4) - 0.5", "S(4)"], ["S(6) - 0.4", "S(6)"]]
+if os.environ.get("AB_FX_DROP"):
+    drop = set(os.environ["AB_FX_DROP"].split(","))
+    A["fx"] = [f for f in A["fx"] if f[1] not in drop]
+for f in json.loads(os.environ.get("AB_FX_GAIN") or "{}").items():
+    A["fx"] = [[a, n, g * f[1] if n == f[0] else g] for a, n, g in A["fx"]]
 json.dump(d, open(sys.argv[1], "w"), indent=1)
 EOF
   python3 tools/cb3d/plan.py eps/xmas_tree.json "$AUD" "$W" --d3="$W/d3.json" --preproc

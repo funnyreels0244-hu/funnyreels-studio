@@ -1,0 +1,114 @@
+name: voiceab10fix
+# Fix pass after the AI listening panel: take one A/B variant's tree clips from media:voicelab/ab10/clips, apply the fixes
+# the judges asked for (pitch separation, tempo, beats, music level, room tone, SFX drops/gains), re-render Monday's tree
+# episode, then run the same blind Gemini panel: fixed vs the original variant, and fixed vs the other channel's short.
+# Writes ONLY media:voicelab/ab10fix/<tag>/. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      var: { description: "source variant", required: true, default: "C_design_qwen" }
+      tag: { description: "name of this fix pass", required: true, default: "fix1" }
+      shifts: { description: "JSON who->semitones", required: false, default: "{}" }
+      tempo: { description: "JSON line key->tempo factor (<=1.10)", required: false, default: "{}" }
+      gaps: { description: "JSON tree gap_before override", required: false, default: "" }
+      music: { description: "flat music level (default 0.06)", required: false, default: "" }
+      roomtone: { description: "full = room tone under the whole episode", required: false, default: "" }
+      fx_drop: { description: "comma list of SFX names to drop", required: false, default: "" }
+      fx_gain: { description: "JSON sfx name->gain factor", required: false, default: "{}" }
+permissions: { contents: write }
+concurrency: { group: "voiceab10fix-${{ inputs.tag }}", cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - env:
+          VAR: ${{ inputs.var }}
+          SHIFTS: ${{ inputs.shifts }}
+          TEMPO: ${{ inputs.tempo }}
+          AB_GAPS: ${{ inputs.gaps }}
+          AB_MUSIC: ${{ inputs.music }}
+          AB_ROOMTONE: ${{ inputs.roomtone }}
+          AB_FX_DROP: ${{ inputs.fx_drop }}
+          AB_FX_GAIN: ${{ inputs.fx_gain }}
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q numpy soundfile pyloudnorm
+          (cd tools/cb3d && npm ci --no-audit --no-fund)
+          git fetch -q origin media && git worktree add -q media origin/media
+          OUT=/tmp/ab/tree/FIX python3 tools/voiceab/fix_clips.py
+          bash tools/voiceab/tree_render.sh FIX /tmp/ab/tree/FIX out
+          cp /tmp/ab/tree/fix_log.json out/ || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: abfix-vid
+          path: |
+            out/tree_FIX_720.mp4
+            out/fix_log.json
+            out/work_FIX/plan.json
+          retention-days: 3
+          if-no-files-found: ignore
+  push:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: abfix-vid, path: /tmp/fx }
+      - run: |
+          set -uo pipefail
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          T=voicelab/ab10fix/${{ inputs.tag }}
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            rm -rf $T && mkdir -p $T/vid
+            python3 - "$T" "${{ inputs.var }}" "${{ inputs.tag }}" <<'EOF'
+          import json, random, shutil, sys
+          T, var, tag = sys.argv[1:4]
+          k = json.load(open("voicelab/ab10/key.json"))
+          orig = next(b for b, v in k["tree"].items() if v == var)
+          names = ["tree_1", "tree_2"]; random.SystemRandom().shuffle(names)
+          shutil.copy("/tmp/fx/tree_FIX_720.mp4", f"{T}/vid/{names[0]}.mp4")
+          shutil.copy(f"voicelab/ab10/vid/{orig}.mp4", f"{T}/vid/{names[1]}.mp4")
+          json.dump({"tree": {names[0]: "FIX_" + tag, names[1]: var}}, open(f"{T}/key.json", "w"), indent=1)
+          shutil.copy("/tmp/fx/fix_log.json", f"{T}/fix_log.json")
+          EOF
+            git add $T && git commit -qm "voiceab10fix: ${{ inputs.tag }} (${{ inputs.var }})" || { echo nothing; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1
+  listen:
+    needs: push
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: git fetch -q origin media && git worktree add -q media origin/media && ls -R media/voicelab/ab10fix/${{ inputs.tag }}
+      - env:
+          GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"
+          MEDIA: "media/voicelab/ab10fix/${{ inputs.tag }}"
+          BASELINE_VAR: "${{ inputs.var }}"
+          REF_PAIRS_ONLY: "1"
+        run: |
+          python3 tools/voiceab/listen.py | tee listen_log.txt
+          cat listen/summary.md >> $GITHUB_STEP_SUMMARY
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          cp -r listen /tmp/lsn; cp listen_log.txt /tmp/lsn/
+          cd media
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p voicelab/ab10fix/${{ inputs.tag }}/listen && cp -r /tmp/lsn/* voicelab/ab10fix/${{ inputs.tag }}/listen/
+            git add voicelab/ab10fix && git commit -qm "listen: fix pass ${{ inputs.tag }}" || { echo nothing; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done

@@ -164,6 +164,8 @@ def main():
     def run_model(m):
         res = []
         jobs = [(it, p) for it in items for p in PERSONAS if it["id"].startswith(("tree_", "ref_")) or p == "director"]
+        if os.environ.get("REF_PAIRS_ONLY"):
+            jobs = [(it, p) for it, p in jobs if it["kind"] != "ref"]
         random.Random(hash(m.fam)).shuffle(jobs)
         for it, p in jobs:
             if m.dead:
@@ -202,18 +204,20 @@ def main():
         summ[it["id"]] = s
     key = json.load(open(f"{MEDIA}/key.json")) if os.path.exists(f"{MEDIA}/key.json") else {}
     gates = json.load(open(f"{MEDIA}/ab10_report.json"))["agg"] if os.path.exists(f"{MEDIA}/ab10_report.json") else {}
-    tree_ours = [i for i in summ if i.startswith("tree_") and key.get("tree", {}).get(i) != "M_monday"]
+    BASE = os.environ.get("BASELINE_VAR", "M_monday")
+    tree_ours = [i for i in summ if i.startswith("tree_") and key.get("tree", {}).get(i) != BASE]
     passing = [i for i in tree_ours if gates.get(key.get("tree", {}).get(i), {}).get("gates_passed", 0) >= max(1, gates.get(key.get("tree", {}).get(i), {}).get("gates_total", 1) - 1)]
     pool = passing or tree_ours
     best = max(pool, key=lambda i: (summ[i].get("overall_audio") or 0)) if pool else None
-    monday = next((b for b, v in key.get("tree", {}).items() if v == "M_monday"), None)
+    monday = next((b for b, v in key.get("tree", {}).items() if v == BASE), None)
     # ---- part 2: blind head-to-heads, both orders
     byid = {it["id"]: it for it in items}
     pairs = []
     if best and OPPONENT in byid:
         pairs += [("vs_other_channel", best, OPPONENT, e) for e in PAIR_EXP]
     if best and monday in byid:
-        pairs += [("vs_monday", best, monday, "natural"), ("vs_monday", best, monday, "keep_watching")]
+        tagb = "vs_monday" if BASE == "M_monday" else "vs_" + BASE
+        pairs += [(tagb, best, monday, "natural"), (tagb, best, monday, "keep_watching"), (tagb, best, monday, "human")]
 
     def run_pairs(m):
         out = []
