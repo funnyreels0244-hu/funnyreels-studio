@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-20T00:57:34Z",
+ "updated": "2026-12-20T00:58:10Z",
  "workers": {
   "factory": {
    "at": "2026-12-19T17:56:41Z",
@@ -25,16 +25,15 @@
    ]
   },
   "instagram": {
-   "at": "2026-12-19T20:00:38Z",
-   "doing": "6 PM ET: croissant appeal. Tomorrow 10 AM: fake names.",
-   "last": "Dec 19 3 PM: tempura reel live + verified (id, caption, time read back).",
+   "at": "2026-12-20T00:58:10Z",
+   "doing": "Holding. Dec 20 10 AM fakenames is blocked by debate C-3 (4/10), so it posts only if the Critic re-scores it 9.5+.",
+   "last": "Dec 19 6 PM: croissantappeal held by debate C-2 (6/10). Caption fixed, debate answered. Asem OK'd staying quiet until new cases pass.",
    "needs_asem": null,
    "screen": [
-    "Dec 19: frenchthings, kiwi, tempura posted; croissantappeal 6 PM",
-    "Dec 20: fakenames 10 AM (approved)",
-    "Dec 21-22: christmastree, santabones wait for Asem's check",
-    "queue: 4 pending, thin after Dec 20 - factory refill needed",
-    "no open debates for instagram"
+    "Dec 19: frenchthings, kiwi, tempura posted; 6 PM held",
+    "pending + allowed: 0 (croissant C-2, fakenames C-3)",
+    "christmastree, santabones wait for Asem's check",
+    "factory: need new IG cases that pass the Critic"
    ]
   },
   "tiktok": {
