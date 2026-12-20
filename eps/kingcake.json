@@ -1,0 +1,218 @@
+{
+ "title": "WHO MADE THE\nKING CAKE?",
+ "badge": "COUNTRY COURT · CASE 41",
+ "theme": {
+  "seed": 41,
+  "sky": [
+   [
+    70,
+    40,
+    20
+   ],
+   [
+    220,
+    170,
+    90
+   ]
+  ],
+  "hill": [
+   235,
+   220,
+   190
+  ],
+  "ground": [
+   210,
+   190,
+   150
+  ]
+ },
+ "cast": {
+  "fr": {
+   "voice": "am_michael",
+   "slot": "left",
+   "speed": 1.1,
+   "phonon": "Teddy",
+   "name": "FRANCE",
+   "kokoro": "am_liam"
+  },
+  "es": {
+   "voice": "am_adam",
+   "slot": "right",
+   "speed": 1.1,
+   "phonon": "Hugh",
+   "name": "SPAIN",
+   "kokoro": "am_puck"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.06,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "kokoro": "am_onyx"
+  }
+ },
+ "lines": [
+  {
+   "who": "fr",
+   "text": "In Spain, find the bean in the king cake... and YOU pay for the cake.",
+   "mood": "smug",
+   "gap": 0.05,
+   "tts": "In Spain, find the bean in the king cake... and YOU pay for the cake."
+  },
+  {
+   "who": "es",
+   "text": "WHAT?! That's tradition, bro! The little figurine is the LUCKY part!",
+   "mood": "angry",
+   "gap": 0.06,
+   "react": {
+    "fr": "smug"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "In France, the bean makes you KING. Paper crown. Very chic.",
+   "mood": "smug",
+   "gap": 0.06,
+   "scene": "oldtown",
+   "place": "PARIS",
+   "react": {
+    "es": "angry"
+   }
+  },
+  {
+   "who": "es",
+   "text": "We have a paper crown too. Be so for real.",
+   "mood": "angry",
+   "gap": 0.08
+  },
+  {
+   "who": "un",
+   "text": "ORDER! Okay but... who made the king cake first?",
+   "mood": "angry",
+   "gap": 0.1,
+   "react": {
+    "fr": "neutral",
+    "es": "neutral"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "Ours is puff pastry and almond cream. Refined. Elegant.",
+   "mood": "smug",
+   "gap": 0.05,
+   "react": {
+    "es": "angry"
+   }
+  },
+  {
+   "who": "es",
+   "text": "Yours is a flat pie. Ours is a CROWN. With candied fruit jewels.",
+   "mood": "angry",
+   "gap": 0.05,
+   "scene": "oldtown",
+   "place": "MADRID",
+   "react": {
+    "fr": "shock"
+   }
+  },
+  {
+   "who": "fr",
+   "text": "It is called a galette. It is SUPPOSED to be flat.",
+   "mood": "angry",
+   "gap": 0.08,
+   "tts": "It is called a gah-LET. It is SUPPOSED to be flat."
+  },
+  {
+   "who": "un",
+   "text": "Okay but where did the hidden bean even come from?",
+   "mood": "smug",
+   "gap": 0.06,
+   "react": {
+    "fr": "neutral",
+    "es": "neutral"
+   }
+  },
+  {
+   "who": "es",
+   "text": "Obviously Spain.",
+   "mood": "smug",
+   "gap": 0.04
+  },
+  {
+   "who": "fr",
+   "text": "Obviously FRANCE.",
+   "mood": "smug",
+   "gap": 0.04,
+   "react": {
+    "es": "angry"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Nope. Older. WAY older.",
+   "mood": "smug",
+   "gap": 0.1,
+   "react": {
+    "fr": "shock",
+    "es": "shock"
+   }
+  },
+  {
+   "who": "es",
+   "text": "Then WHO?!",
+   "mood": "shock",
+   "gap": 0.06,
+   "tts": "[gasp] Then WHO?!"
+  },
+  {
+   "who": "un",
+   "text": "Ancient Rome. Saturnalia. A bean hidden in a cake picked the 'king of the day'.",
+   "mood": "happy",
+   "gap": 0.06,
+   "react": {
+    "fr": "shock",
+    "es": "shock"
+   },
+   "tts": "Ancient Rome. Satur-NAY-lia. A bean hidden in a cake picked the king of the day."
+  },
+  {
+   "who": "fr",
+   "text": "Rome... respectfully, we made it pretty.",
+   "mood": "sad",
+   "gap": 0.08
+  },
+  {
+   "who": "es",
+   "text": "And we made it a party, bro!",
+   "mood": "happy",
+   "gap": 0.06
+  },
+  {
+   "who": "un",
+   "text": "And today you BOTH eat it for Three Kings Day. January sixth.",
+   "mood": "neutral",
+   "gap": 0.06,
+   "react": {
+    "fr": "happy",
+    "es": "happy"
+   }
+  },
+  {
+   "who": "es",
+   "text": "So who wins?!",
+   "mood": "shock",
+   "gap": 0.06
+  },
+  {
+   "who": "un",
+   "text": "Rome invented the bean. France gets the crown. Spain? You found the bean. You're paying. Case closed.",
+   "mood": "happy",
+   "react": {
+    "fr": "smug",
+    "es": "angry"
+   }
+  }
+ ]
+}
