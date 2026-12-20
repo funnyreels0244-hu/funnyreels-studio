@@ -1,0 +1,2 @@
+Kenney Impact Sounds (kenney.nl), CC0 1.0. Mirror: github.com/Boyquotes/kenney-impact-sounds-for-godot
+Kenney Music Jingles (kenney.nl), CC0 1.0. Mirror: github.com/Boyquotes/kenney-music-jingles-for-godot (jingles_sax_1, sax_5, pizzi_1, pizzi_2)

@@ -1,0 +1,64 @@
+name: cb3drender
+# Country Court 3D (Three.js + headless Chrome/SwiftShader): render one episode on GitHub and put
+# cc/cc_<slug>.mp4 + cc/cc_<slug>.jpg on the media branch. Needs eps/<slug>.json, eps/<slug>.3d.json,
+# tools/cb3d/scenes/<scene>.js on main and media:cbaudio/<audio>/lineNN.wav (or an audio_from recipe in the
+# 3d.json). Renders only, posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "episode slug (eps/<slug>.json + eps/<slug>.3d.json)", required: true }
+      audio: { description: "folder under media:cbaudio (default = slug)", required: false, default: "" }
+permissions: { contents: write }
+concurrency: { group: "cb3d-${{ inputs.slug }}", cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: deps
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q numpy soundfile
+          cd tools/cb3d && npm ci --no-audit --no-fund
+          command -v google-chrome && google-chrome --version
+          ffmpeg -version | head -1
+          git -C $GITHUB_WORKSPACE fetch -q origin media && git -C $GITHUB_WORKSPACE worktree add -q /tmp/mw origin/media
+      - name: render
+        run: |
+          set -euo pipefail
+          S="${{ inputs.slug }}"; A="${{ inputs.audio }}"; [ -n "$A" ] || A="$S"
+          T0=$(date +%s)
+          if [ -d /tmp/mw/cbaudio/$A ]; then AUD=/tmp/mw/cbaudio/$A
+          elif [ -f eps/$S.3d.json ] && grep -q '"audio_from"' eps/$S.3d.json; then
+            # clips cut/reordered from another episode's voices: rebuild them (also saved to media:cbaudio/<slug>)
+            python3 tools/cb3d/derive_audio.py eps/$S.3d.json /tmp/mw/cbaudio out/cbaudio/$S; AUD=out/cbaudio/$S
+          else echo "::error::media:cbaudio/$A not found and eps/$S.3d.json has no audio_from"; exit 1; fi
+          tools/cb3d/run.sh "$S" "$AUD" out
+          echo "TOTAL_SECONDS=$(( $(date +%s) - T0 ))"
+          { echo "### cb3d ${{ inputs.slug }}"; echo "total $(( $(date +%s) - T0 )) s"; echo '```'; cat out/qa_${{ inputs.slug }}.txt; echo '```'; } >> $GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "cb3d-${{ inputs.slug }}-logs", path: "out/qa_*.txt\nout/work_*/plan.json", if-no-files-found: ignore }
+      - name: push to media
+        run: |
+          set -uo pipefail
+          S="${{ inputs.slug }}"
+          [ -s out/cc_$S.mp4 ] && [ -s out/cc_$S.jpg ] || { echo "::error::outputs missing"; exit 1; }
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          cd /tmp/mw
+          # each try starts from the newest media branch, so two jobs never conflict (L-20261212-1)
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p cc && cp $GITHUB_WORKSPACE/out/cc_$S.mp4 $GITHUB_WORKSPACE/out/cc_$S.jpg cc/ && git add cc
+            if [ -d $GITHUB_WORKSPACE/out/cbaudio/$S ] && [ ! -d cbaudio/$S ]; then mkdir -p cbaudio/$S && cp $GITHUB_WORKSPACE/out/cbaudio/$S/*.wav cbaudio/$S/ && git add cbaudio/$S; fi
+            git commit -qm "cb3d render $S" || { echo "nothing to commit"; exit 0; }
+            git push -q origin media && echo PUSHED && git log -1 --format=%H && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push to media failed after 6 tries"; exit 1

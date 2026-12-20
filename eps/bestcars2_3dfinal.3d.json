@@ -1,0 +1,1387 @@
+{
+ "scene": "garage_court",
+ "audio_from": {
+  "_doc": "how media:cbaudio/bestcars2_3dfinal was made from media:cbaudio/bestcars2: each source clip goes through plan.py's load_clip trim (48 kHz), then is cut [a:b]; head/tail are the first/last samples after the 20 ms cut fades (int16, zlib, base64). derive_audio.py rebuilds the clips and checks sha256.",
+  "source": "bestcars2",
+  "lines": [
+   {
+    "src": 0,
+    "sha256": "45f49c00fb146e1a95ec5155faa1cfdf17e50071924d4d11bf3af0a9128b0020"
+   },
+   {
+    "src": 1,
+    "sha256": "cb153705c6db38366c145f7320df0e03f3c3b0f1decd9df2fede36c3b27c0f01"
+   },
+   {
+    "src": 2,
+    "sha256": "0822fe7af51e5c50f3a0c9995d758892e37ceffb97bb24e0b3976881a79bd1a0"
+   },
+   {
+    "src": 3,
+    "a": 0,
+    "b": 58560,
+    "head": 383,
+    "tail": 719,
+    "patch": "eNrFU21olmUUvs79bpXYUgu1FJ3Gq+KgYslsw8ra+li21BQqIkTNQVja+qL1YVOziESirDUlFhnM/kRU+6FkH8PSijFWohW5FawWZTpDy0bPc67Ou/fjud9nr7Z/3Yeb5zz3uc/XdZ0bGORJHucxDtg3YDFKMBEzUI5KXI2FqEcj1qMJ6/AYHsRqLMcSzEcZLkQxfuWn3MHn+SiX8Tpexukcz7G2SzmTl7CG9/MN7mc/x+AmbEAbPsR3gFwsFTJfaqVOrpVZMkoG8LXZ7kOVxRxkBx/mXE5iEQ/oVm3QJ7VFW01r0T36i57NGbyVz/A99nACbscWvI0vcAJJuV5ukRqLnJQSOYZOvGU1L8Y0/MG9fIX1rOQYDuhhPaQHtVM/1g+0W09pKa/hSm7mbv7MEqtgNZrRjr34HPuwC69b5/VYhAqci0Ns5RpWczKpf2ugJy3SLt2tPTqasy36Yj7HbzgO45FAqWHWjT58YrF6MVr+sc6b0Yqd2ISbkcRYnOJBtvNFrmIVk5zKCTzfOlvIh7iRL5jlKEsxD3diO45jjiyQakNsiTwgm2SDNMhdUikhPrKI27AZa7ACDViLufiN+9jNw/zWovdZjD4eMK2fJ6y326yiGmmSl+RN2SNd0iuDMtHNdmVukuuXjUI8bXV/xWbDqsywX6m/h4+Ho8LXgkVBRVAVzAvKg8uD6uCG4KpgadAWXBSuD3vCBdqhSWO/ydDp4mQ8iz9xh+yUH+WItMtyY+VlGefq3Cx3RL6UV2WKrMM56Oa7bOFWbuMTvJQ/WIzPDMkW3aLva6/26/fG9AWsNesOvmPSxenWYaNN3j34CSvkbqu2A39hqdwrN8ocuULOkzbUodY4346nsAyr8IihUo6ZpnViilxplayV/TLVVblpLukaXa876pqdwEGQXoL0X1ycMVpk28XOEvYlU34pW7TSVjck4p2ldDLlgZzmPE8ysqb+NHZ3+FKGmSgpPbovmVya55UfUZn1EO9+lCd7hkw3UQYZ6j3h4eBykshhle0/i0X6dlGeNfJJo5CyF9v2bfn3JXPq5y3GWbZdrppELqPzeMtyITnmot7FYyuLRoQBgAJTIbmufC0ewZ8KZDBMS2iS4odDehrZODsRp2kdBXjyPaI/P2+2qjP3cfo+kYdf/nT4GEoux/Aq8qdbYqgA8XrlP+r1X5fEuPPvRG8a3uwMZ88VzHRmGckq/G5H5jsckzieI8l/OhZ8Pvg/rEJZ49X/C9xEnLk=",
+    "sha256": "1219282f35b5c39a75f56fc2a1230d8fbfe04b2ba015f8eac73dc5e21bff8149"
+   },
+   {
+    "src": 4,
+    "sha256": "52f15332ae520795a5a5746b97c0f4b8211bf4d6e20b165e4285e474670bb95a"
+   },
+   {
+    "src": 5,
+    "sha256": "06d5ba7ab35b2e0068b4902c9efdfbb859b817f4c7767d6bb11c48b806e1c4d6"
+   },
+   {
+    "src": 6,
+    "sha256": "919a14ad64f8d73c3dd39a3540b58a966119e13f3f36fe29bbe7b9bdfc7386bf"
+   },
+   {
+    "src": 3,
+    "a": 58560,
+    "b": 191692,
+    "head": 345,
+    "tail": 719,
+    "patch": "eNqdVGtQVlUU3fsqYaiJ5AiarwZNx/KVaWogZqZmaiqVPVDKR42ig4I0n6aomVO+09RJncpxyrfWVP6IUiTTJt/vR4YCIcigguGDx3f3an2fyIhoP7xr7p1z9tln333WXvuI3PsB7p4/2GN48J33R1WP//e/Dfe+8PpR2VJGeKvg9pr3HhHcO7yqRvShcjZevwV3nMrKfVDuYZUYrFqlW1YlHKnG9/aomn/mlFt8j94Fp8JHK3zkrigO/+DyD9UkoGJ8K5bj/7tB/N6oOLePF9/jopQoq8RHWTlKUYJiosSPYtz0o6TcfoPwza9XwDf32a9xfBNR0llKsQJP45hNsYa2wW3rbvdO9sZ7V3ozvG3cmW6WG217LRJrcBVhzHMT2mKbDbeWVuqmubPcoW60m+yecWMs30biB1xGO5kue+WGFEmaxEtjyUYqVmM6YhCJFmiK7liEIFkqITpZd+o5PaG/6JeaqB30lHiktZQwhhf1pBn3hkq49Jdlck36apxG62NaJFdFNUAvyrcSIal4DU0QgjA0xhOIwAgswW6eLFSaSg1Jx49Yiql4F91QHTst0dpYoD1i7e0VG2ajbYZtthP2r9VESzxHPImG9MuwDZZgL1krC7Iit8RtYSNthe2yPKuHHhiDBdiIX4l1mI8EvIPBtHZEO3RBX8RiGpnag1wESCtm/p5MlASZIHESy1mEdKC1gTzMOleXhyRIwiRKkslWPR2kHl2oy3WxTtcYbaE5slFmyngZywgzZJXsEZMIru1SVxs5zZwQp0zP6Bb9RD/QBI3VLhpKdiL0LR2t8Yy0Q69omNPTGeMkOx5nmNPVqeNk63ZdrYt0NuPM1Pn6lX6naXpU0zVTL2iBqlPXqe/UdAppS9F19IjVthqkpazlJckl8wH8RzvtxQzjdJQO4DhYC2W/fMOaj5BoGUL0kU6sYnuJlF7ygvSVoVwZxtP3kOc57yh1JBMpWIVZSEQ8PJhLxlJxnqquS27qs26X8Adtc5CMyUgiPFTPPO7Yit9wFOdwEYXUruvvnhLk428cwQHsI/bjGNfzUAQlt51kgLwpb8jr8ra8zzokkcuxMlJimGkffz79ZDAxiD5xrMMcWShL5HOZJ9NYszEyivuGMEY/6S0v8iT9mP8z0pLKbCC1/V3riIsryEIGMnGaWW/DWnzhz3wKs07CREwgxlGXQ9EfUVRJEwRTY8V22S5Yhv1lJ+2Upds/lmsXiWzLJLIty87aUTtoh+wwv/v5HiEO0XaWOrxhDmohFM3RHp3xLNGNvRXJb1d+e6I3BrLbJuAjLGbnbWFWKdhB7lLZD5vwPce7kcb5cRTwNqpB1JJgqcmzFFC52USun+Fi8ljoRx7S6X2YLO/l3l3c64uWwn7fgK+xnB09h3+byjN7WDMPJiGOGfRBBzzO3nwUtREAIZTX3E0r4Omv8hQl5pqSDQelPNUBW2OTLNpetoE2wHrbq7bMAvEZb4JPqb1wDdcsViWfHVhs622urbNSS+St+TF12Y1KHU/dj9MROphd0FobaR2FXJFMOS1HZB977Dg1HKxRmqRbqfdAp5HTkBf2YV2gPbVYtstK3klrZbfkiMNeCtfm1HotLZN8OS8n5SA7MIU9uUw+lOHSnfdLoBTzTiwgrlNtIbyp2lD1T0lzalglj0pMw0/YjPXkaAuZ/5mM/Y4/qdFDXDtNRjPJdA65ziEuEDlUdj7jFZF5L0T+A31S9aM=",
+    "sha256": "9eaca7b6a2b031be5bbd55a37bc62d550fc900a4e7edbbb90c2bcfa4bb0fe9ef"
+   },
+   {
+    "src": 7,
+    "a": 0,
+    "b": 123600,
+    "head": 383,
+    "tail": 718,
+    "patch": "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",
+    "sha256": "b68b01a2dd529532d081a24669edfe55627e62af71f47a5293a58bbad4ce2628"
+   }
+  ]
+ },
+ "audio": {
+  "preproc": true,
+  "_note": "line clips are already trimmed (reordered/cut from the bestcars2 voices), so no silence trim",
+  "gap_before": {
+   "0": 0.1,
+   "1": 0.22,
+   "2": 0.24,
+   "3": 0.5,
+   "4": 0.78,
+   "5": 0.34,
+   "6": 0.5,
+   "7": 0.92,
+   "8": 0.32
+  },
+  "gap_default": 0.25,
+  "tail": 0.45,
+  "words": {
+   "k_your": [
+    8,
+    "your",
+    4
+   ],
+   "k_one": [
+    7,
+    "number",
+    1
+   ],
+   "k_still": [
+    8,
+    "still",
+    6
+   ]
+  },
+  "ev": {
+   "crash": "round(S(4) - 0.4, 3)",
+   "crash_start": "round(S(4) - 0.8, 3)",
+   "t_back": "round(W(8, k_your) - 0.08, 3)",
+   "number_one": "round(W(7, k_one), 3)",
+   "reveal": "round(S(6) + 0.05, 3)",
+   "tip": "round(S(6) + 0.6, 3)",
+   "gavel": "round(S(8) + 0.02, 3)",
+   "benz": "round(S(2) - 0.12, 3)",
+   "court": "round(E(2) + 0.06, 3)",
+   "fire_flare": 0.0,
+   "title_end": 1.45,
+   "title_back": "round(total - 0.3, 3)",
+   "blast_end": "round(total - 2 / FPS, 4)"
+  },
+  "fx": [
+   [
+    "ev['benz'] - 0.1",
+    "whoosh",
+    0.8
+   ],
+   [
+    "ev['court'] - 0.02",
+    "gavel",
+    0.9
+   ],
+   [
+    "ev['number_one']",
+    "sparkle",
+    0.9
+   ],
+   [
+    "ev['number_one'] - 0.05",
+    "pop",
+    0.5
+   ],
+   [
+    "ev['crash_start']",
+    "swish",
+    0.6
+   ],
+   [
+    "ev['crash']",
+    "crash",
+    1.0
+   ],
+   [
+    "ev['crash'] + 0.02",
+    "thud",
+    0.7
+   ],
+   [
+    "ev['crash'] + 0.18",
+    "ding",
+    0.35
+   ],
+   [
+    "ev['crash'] + 0.34",
+    "thud",
+    0.5
+   ],
+   [
+    "S(5) - 0.05",
+    "pop",
+    0.35
+   ],
+   [
+    "ev['reveal']",
+    "vineboom",
+    1.0
+   ],
+   [
+    "ev['reveal']",
+    "crash",
+    0.55
+   ],
+   [
+    "ev['tip'] + 0.32",
+    "thud",
+    0.8
+   ],
+   [
+    "ev['tip'] + 0.42",
+    "boing",
+    0.45
+   ],
+   [
+    "ev['tip'] + 0.8",
+    "boing",
+    0.35
+   ],
+   [
+    "E(6) + 0.05",
+    "deflate",
+    0.7
+   ],
+   [
+    "ev['gavel']",
+    "gavel",
+    1.0
+   ],
+   [
+    "ev['gavel'] + 0.33",
+    "gavel",
+    0.8
+   ],
+   [
+    "ev['t_back'] - 0.1",
+    "whoosh",
+    0.7
+   ],
+   [
+    "E(1) + 0.02",
+    "boing",
+    0.6
+   ],
+   [
+    1.0,
+    "ding",
+    0.55
+   ],
+   [
+    1.67,
+    "thud",
+    0.35
+   ],
+   [
+    1.82,
+    "ding",
+    0.25
+   ],
+   [
+    1.95,
+    "ding",
+    0.18
+   ],
+   [
+    "W(8, k_still) + 0.25",
+    "fwoosh",
+    0.35
+   ]
+  ],
+  "seam_blast": 0.75,
+  "beds": [
+   [
+    "fire",
+    0,
+    "ev['benz']",
+    0.2
+   ],
+   [
+    "putt",
+    "ev['benz']",
+    "ev['court']",
+    0.18
+   ],
+   [
+    "fire",
+    "ev['t_back']",
+    "total",
+    0.2
+   ]
+  ],
+  "room_tone": [
+   [
+    "ev['court']",
+    "ev['t_back']"
+   ]
+  ],
+  "music": {
+   "fn": "music2",
+   "mutes": [
+    [
+     "E(5) + 0.02",
+     "ev['reveal'] + 0.05"
+    ],
+    [
+     "W(8, k_your) - 0.05",
+     "total"
+    ]
+   ],
+   "level": 0.075,
+   "duck": 0.04
+  }
+ },
+ "d3": {
+  "marks": {
+   "T_WINS": "WT(8, wIdx(8, /^japan/i))",
+   "T_GER": "WT(8, wIdx(8, /^germany/i))",
+   "T_INV": "WT(2, wIdx(2, /INVENTED/))",
+   "T_TITLES": "WT(4, wIdx(4, /titles/i))",
+   "T_FERRARI": "S(4)",
+   "T_STILL": "WT(8, wIdx(8, /^still/i))",
+   "T_YOUR": "WT(8, wIdx(8, /^your/i))",
+   "T_TOYOTA": "S(7)",
+   "T_FRHOP": "E.t_back + 0.32",
+   "T_SIX": "WT(7, wIdx(7, /^six/i))",
+   "T_SIXTEEN": "WT(4, wIdx(4, /^sixteen/i))",
+   "T_TIP": "E.tip ?? (E.reveal + 0.55)",
+   "T_LAND": "E.crash"
+  },
+  "pos": {
+   "garage": {
+    "de": [
+     -1.05,
+     0,
+     1.5
+    ],
+    "jp": [
+     1.1,
+     0,
+     1.6
+    ]
+   },
+   "benz": {
+    "de": [
+     -1.35,
+     0,
+     0.9
+    ]
+   },
+   "court": {
+    "de": [
+     -1.45,
+     0,
+     0.9
+    ],
+    "jp": [
+     1.45,
+     0,
+     0.9
+    ],
+    "it": [
+     0,
+     0,
+     2.6
+    ],
+    "un": [
+     0,
+     3.22,
+     -4.35
+    ]
+   }
+  },
+  "pos2": {
+   "de": [
+    -1.85,
+    0,
+    0.3
+   ],
+   "jp": [
+    1.85,
+    0,
+    0.3
+   ]
+  },
+  "mood": {
+   "de": [
+    [
+     0,
+     "smug"
+    ],
+    [
+     "S(1) + 0.35",
+     "angry"
+    ],
+    [
+     "E.court",
+     "angry"
+    ],
+    [
+     "S(3) + 0.3",
+     "angry"
+    ],
+    [
+     "E.crash_start + 0.1",
+     "shock"
+    ],
+    [
+     "E.crash + 0.9",
+     "nervous"
+    ],
+    [
+     "S(5) - 0.25",
+     "smug"
+    ],
+    [
+     "T_TIP + 0.2",
+     "happy"
+    ],
+    [
+     "S(7) + 0.25",
+     "angry"
+    ],
+    [
+     "T_SIX + 0.1",
+     "shock"
+    ],
+    [
+     "S(8) + 0.1",
+     "smug"
+    ],
+    [
+     "T_WINS + 0.05",
+     "shock"
+    ],
+    [
+     "T_GER - 0.05",
+     "nervous"
+    ],
+    [
+     "T_STILL + 0.12",
+     "smug"
+    ]
+   ],
+   "jp": [
+    [
+     0,
+     "smug"
+    ],
+    [
+     "S(3)",
+     "smug"
+    ],
+    [
+     "E.crash_start + 0.15",
+     "shock"
+    ],
+    [
+     "E.crash + 1.0",
+     "nervous"
+    ],
+    [
+     "S(5) - 0.2",
+     "neutral"
+    ],
+    [
+     "T_TIP + 0.2",
+     "happy"
+    ],
+    [
+     "S(7) - 0.05",
+     "smug"
+    ],
+    [
+     "E.number_one",
+     "happy"
+    ],
+    [
+     "T_SIX + 0.4",
+     "smug"
+    ],
+    [
+     "T_WINS",
+     "happy"
+    ],
+    [
+     "E.t_back + 0.05",
+     "smug"
+    ]
+   ],
+   "it": [
+    [
+     0,
+     "angry"
+    ],
+    [
+     "S(5) + 0.4",
+     "nervous"
+    ],
+    [
+     "E.reveal + 0.12",
+     "sad"
+    ]
+   ],
+   "un": [
+    [
+     0,
+     "neutral"
+    ],
+    [
+     "S(8) - 0.1",
+     "angry"
+    ],
+    [
+     "T_WINS",
+     "happy"
+    ],
+    [
+     "T_GER",
+     "smug"
+    ]
+   ]
+  },
+  "acts": [
+   [
+    0.1,
+    "de",
+    "puff",
+    1.4,
+    1
+   ],
+   [
+    0.95,
+    "de",
+    "nod",
+    0.5,
+    1
+   ],
+   [
+    0.2,
+    "jp",
+    "lean",
+    1.5,
+    0.4
+   ],
+   [
+    "S(1) - 0.08",
+    "jp",
+    "jab",
+    0.75,
+    1
+   ],
+   [
+    "S(1) + 0.32",
+    "de",
+    "recoil",
+    0.4,
+    0.6
+   ],
+   [
+    "EN(1) - 0.04",
+    "de",
+    "hop",
+    0.3,
+    1
+   ],
+   [
+    "EN(1) - 0.04",
+    "de",
+    "shake",
+    0.3,
+    1
+   ],
+   [
+    "S(2) - 0.05",
+    "de",
+    "hop",
+    0.35,
+    0.6
+   ],
+   [
+    "T_INV - 0.1",
+    "de",
+    "invent",
+    0.7,
+    1
+   ],
+   [
+    "S(3)",
+    "jp",
+    "puff",
+    0.8,
+    0.8
+   ],
+   [
+    "T_FERRARI",
+    "it",
+    "puff",
+    0.8,
+    1.3
+   ],
+   [
+    "T_TITLES",
+    "it",
+    "hop",
+    0.4,
+    0.4
+   ],
+   [
+    "T_SIXTEEN + 0.2",
+    "de",
+    "recoil",
+    0.5,
+    0.6
+   ],
+   [
+    "T_SIXTEEN + 0.3",
+    "jp",
+    "recoil",
+    0.5,
+    0.6
+   ],
+   [
+    "S(5)",
+    "de",
+    "jab",
+    1.1,
+    1
+   ],
+   [
+    "S(5) + 0.4",
+    "it",
+    "shrink",
+    1.0,
+    0.6
+   ],
+   [
+    "E.reveal + 0.1",
+    "it",
+    "deflateHold",
+    "S(8) - E.reveal - 0.1",
+    1
+   ],
+   [
+    "T_TIP + 0.38",
+    "jp",
+    "laugh",
+    0.75,
+    1.0
+   ],
+   [
+    "T_TIP + 0.44",
+    "de",
+    "laugh",
+    0.75,
+    1.0
+   ],
+   [
+    "T_TIP + 0.42",
+    "jp",
+    "hop",
+    0.3,
+    0.55
+   ],
+   [
+    "T_TIP + 0.5",
+    "de",
+    "hop",
+    0.3,
+    0.55
+   ],
+   [
+    "T_TIP + 0.78",
+    "jp",
+    "hop",
+    0.28,
+    0.45
+   ],
+   [
+    "T_TIP + 0.86",
+    "de",
+    "hop",
+    0.28,
+    0.45
+   ],
+   [
+    "S(7)",
+    "jp",
+    "puff",
+    0.8,
+    0.8
+   ],
+   [
+    "E.number_one",
+    "jp",
+    "hop",
+    0.42,
+    0.6
+   ],
+   [
+    "T_SIX + 0.3",
+    "de",
+    "recoil",
+    0.6,
+    1
+   ],
+   [
+    "T_SIX + 0.3",
+    "de",
+    "shake",
+    0.9,
+    0.6
+   ],
+   [
+    "S(8)",
+    "un",
+    "nod",
+    0.4,
+    1
+   ],
+   [
+    "E.gavel - 0.02",
+    "de",
+    "hop",
+    0.22,
+    0.4
+   ],
+   [
+    "E.gavel + 0.33",
+    "jp",
+    "hop",
+    0.22,
+    0.4
+   ],
+   [
+    "T_WINS + 0.15",
+    "jp",
+    "hop",
+    0.4,
+    0.65
+   ],
+   [
+    "T_GER",
+    "de",
+    "recoil",
+    0.5,
+    1
+   ],
+   [
+    "E.t_back + 0.05",
+    "jp",
+    "laugh",
+    0.9,
+    0.5
+   ],
+   [
+    "T_STILL - 0.12",
+    "de",
+    "take",
+    0.35,
+    1
+   ],
+   [
+    "T_STILL + 0.3",
+    "de",
+    "shake",
+    "T - T_STILL - 0.45",
+    0.35
+   ]
+  ],
+  "blink": {
+   "de": [
+    1.5,
+    3.9,
+    8.0,
+    10.9,
+    15.0,
+    18.9
+   ],
+   "jp": [
+    1.1,
+    5.2,
+    9.1,
+    13.6,
+    17.9
+   ],
+   "it": [
+    7.9,
+    10.4
+   ],
+   "un": [
+    5.6,
+    8.6,
+    17.4
+   ]
+  },
+  "split": {
+   "4": [
+    1
+   ],
+   "8": [
+    3,
+    4
+   ]
+  },
+  "no_bubble": [
+   6
+  ],
+  "_doc": "3D shot data for scene garage_court. Time strings are JS expressions over S(i)/EN(i) line start/end, WT(i,k) word time, wIdx(i,/re/), E.<event> (from audio.ev), T (total) and the marks above. Pivots: at=[set,x,y,z] set-local point, ball=[set,code(,dy)] head of a ball at its POS, ball2=code head at POS2. A shot moves from framing A to framing B (B inherits A); a framing may name a base under framings with '$'.",
+  "framings": {
+   "GW0": {
+    "pivot": {
+     "at": [
+      "garage",
+      0.0,
+      1.35,
+      0.9
+     ]
+    },
+    "d": 10.6,
+    "az": -8,
+    "el": 17,
+    "sx": 540,
+    "sy": 1150,
+    "fov": 44,
+    "focus": 9.6,
+    "ap": 0.0007
+   },
+   "GW1": {
+    "$": "GW0",
+    "d": 10.0,
+    "az": -3
+   },
+   "tri": {
+    "pivot": {
+     "at": [
+      "court",
+      0,
+      1.2,
+      1.4
+     ]
+    },
+    "d": 14.2,
+    "az": -2,
+    "el": 27,
+    "sx": 540,
+    "sy": 1020,
+    "fov": 46,
+    "focus": 11.8,
+    "ap": 0.0007
+   }
+  },
+  "shots": [
+   {
+    "note": "1 garage two-shot, tight: the hood blast peaks on frame 0 (frame 0 == last frame)",
+    "t0": 0,
+    "t1": "S(1) - 0.05",
+    "set": "garage",
+    "A": "GW0",
+    "B": "GW1"
+   },
+   {
+    "note": "2 Japan deadpan, the fire behind him; the hubcap wobbles flat in the bottom of frame",
+    "t0": "S(1) - 0.05",
+    "t1": "EN(1) - 0.05",
+    "set": "garage",
+    "A": {
+     "pivot": {
+      "ball": [
+       "garage",
+       "jp"
+      ]
+     },
+     "dia": 680,
+     "az": -12,
+     "el": 8,
+     "sx": 530,
+     "sy": 1000,
+     "ap": 0.0016
+    },
+    "B": {
+     "dia": 710,
+     "az": -10
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "de": [
+       -1.6,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "note": "3 Germany's twitch",
+    "t0": "EN(1) - 0.05",
+    "t1": "E.benz",
+    "set": "garage",
+    "A": {
+     "pivot": {
+      "ball": [
+       "garage",
+       "de"
+      ]
+     },
+     "dia": 720,
+     "az": 12,
+     "el": 6,
+     "sx": 550,
+     "sy": 1010,
+     "ap": 0.002
+    },
+    "B": {
+     "dia": 760,
+     "az": 10
+    },
+    "o": {
+     "snap": true,
+     "hideFr": true,
+     "cheat": {
+      "jp": [
+       1.6,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "note": "4 Mannheim 1886 insert (1.3 s)",
+    "t0": "E.benz",
+    "t1": "E.court",
+    "set": "benz",
+    "A": {
+     "pivot": {
+      "at": [
+       "benz",
+       -0.65,
+       1.1,
+       -0.1
+      ]
+     },
+     "d": 11.6,
+     "az": -14,
+     "el": 9,
+     "sx": 540,
+     "sy": 1060,
+     "fov": 40,
+     "focus": 10.6,
+     "ap": 0.001
+    },
+    "B": {
+     "d": 10.4,
+     "az": -5,
+     "el": 7
+    }
+   },
+   {
+    "note": "5 gavel CRACK: Judge Earth glares (re-hook before the 4.6 s drop)",
+    "t0": "E.court",
+    "t1": "S(3) - 0.02",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball": [
+       "court",
+       "un"
+      ]
+     },
+     "R": 1.25,
+     "dia": 600,
+     "az": -6,
+     "el": 4,
+     "sx": 520,
+     "sy": 1000,
+     "roll": 5,
+     "ap": 0.0016
+    },
+    "B": {
+     "dia": 640,
+     "az": -4,
+     "roll": 6
+    },
+    "o": {
+     "snap": true,
+     "gavelTxt": "ORDER!",
+     "cheat": {
+      "de": "hide",
+      "jp": "hide"
+     }
+    }
+   },
+   {
+    "note": "6 court two-shot: 'Cool. We fixed it.'",
+    "t0": "S(3) - 0.02",
+    "t1": "E.crash_start - 0.1",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "at": [
+       "court",
+       0,
+       1.6,
+       0.7
+      ]
+     },
+     "d": 11.8,
+     "az": -4,
+     "el": 12,
+     "sx": 540,
+     "sy": 1020,
+     "fov": 44,
+     "focus": 10.6,
+     "ap": 0.0009
+    },
+    "B": {
+     "d": 11.2,
+     "az": 2
+    },
+    "o": {
+     "snap": true
+    }
+   },
+   {
+    "note": "7 crash: wide, Italy falls through the roof and knocks them aside",
+    "t0": "E.crash_start - 0.1",
+    "t1": "S(4) - 0.06",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "at": [
+       "court",
+       0,
+       1.9,
+       1.1
+      ]
+     },
+     "d": 15.0,
+     "az": 0,
+     "el": 6,
+     "sx": 540,
+     "sy": 960,
+     "fov": 46,
+     "focus": 13.6,
+     "ap": 0.0005
+    },
+    "B": {
+     "d": 16.6,
+     "el": 8
+    },
+    "o": {
+     "noLinger": true
+    }
+   },
+   {
+    "note": "8 'FERRARI!' eats the camera",
+    "t0": "S(4) - 0.06",
+    "t1": "T_SIXTEEN - 0.05",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball": [
+       "court",
+       "it"
+      ]
+     },
+     "dia": 680,
+     "az": 40,
+     "el": 10,
+     "sx": 540,
+     "sy": 1000,
+     "ap": 0.0024
+    },
+    "B": {
+     "dia": 790
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "jp": "hide",
+      "de": "hide"
+     }
+    }
+   },
+   {
+    "note": "9 triangle three-shot: Italy in front, rivals wide behind, covered trophy front-left",
+    "t0": "T_SIXTEEN - 0.05",
+    "t1": "EN(4) + 0.3",
+    "set": "court",
+    "A": "tri",
+    "B": {
+     "d": 13.6,
+     "az": 2
+    }
+   },
+   {
+    "note": "10 Germany: '...okay, and the last one?'",
+    "t0": "EN(4) + 0.3",
+    "t1": "EN(5) + 0.05",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball2": "de"
+     },
+     "dia": 640,
+     "az": -18,
+     "el": 9,
+     "sx": 520,
+     "sy": 1040,
+     "ap": 0.002
+    },
+    "B": {
+     "dia": 690,
+     "az": -14
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "it": "hide",
+      "jp": "hide",
+      "un": "hide"
+     }
+    }
+   },
+   {
+    "note": "11 Italy sweats in the silence (~0.5 s)",
+    "t0": "EN(5) + 0.05",
+    "t1": "E.reveal - 0.02",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball": [
+       "court",
+       "it"
+      ]
+     },
+     "dia": 720,
+     "az": 24,
+     "el": 8,
+     "sx": 540,
+     "sy": 1080,
+     "ap": 0.0024
+    },
+    "B": {
+     "dia": 770
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "jp": "hide",
+      "de": "hide",
+      "un": "hide"
+     }
+    }
+   },
+   {
+    "note": "12 '2008': clean side angle on Italy + the trophy, stamp, trophy tips over",
+    "t0": "E.reveal - 0.02",
+    "t1": "T_TIP + 0.42",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "at": [
+       "court",
+       -0.55,
+       0.95,
+       3.05
+      ]
+     },
+     "d": 7.6,
+     "az": 62,
+     "el": 9,
+     "sx": 470,
+     "sy": 1150,
+     "fov": 40,
+     "focusOn": "italy",
+     "ap": 0.0016
+    },
+    "B": {
+     "d": 7.2,
+     "az": 60
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "jp": "hide",
+      "de": "hide"
+     }
+    }
+   },
+   {
+    "note": "13 the other two laugh (~0.6 s)",
+    "t0": "T_TIP + 0.42",
+    "t1": "S(7) - 0.06",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "at": [
+       "court",
+       0,
+       1.0,
+       0.3
+      ]
+     },
+     "d": 11.4,
+     "az": 0,
+     "el": 9,
+     "sx": 540,
+     "sy": 1060,
+     "fov": 44,
+     "focus": 11.2,
+     "ap": 0.0012
+    },
+    "B": {
+     "d": 11.0
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "de": [
+       0.55,
+       0
+      ],
+      "jp": [
+       -0.55,
+       0
+      ],
+      "it": "hide"
+     }
+    }
+   },
+   {
+    "note": "14 Japan: 'Toyota,'",
+    "t0": "S(7) - 0.06",
+    "t1": "E.number_one - 0.06",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball2": "jp"
+     },
+     "dia": 640,
+     "az": -30,
+     "el": 12,
+     "sx": 540,
+     "sy": 1040,
+     "ap": 0.0016
+    },
+    "B": {
+     "dia": 670,
+     "az": -27
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "de": "hide",
+      "it": "hide"
+     }
+    }
+   },
+   {
+    "note": "15 punch-in on 'number one': the crown drops",
+    "t0": "E.number_one - 0.06",
+    "t1": "T_SIX + 0.22",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball2": "jp"
+     },
+     "dia": 700,
+     "az": -22,
+     "el": 10,
+     "sx": 540,
+     "sy": 1070,
+     "ap": 0.0022
+    },
+    "B": {
+     "dia": 740
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "de": "hide",
+      "it": "hide"
+     }
+    }
+   },
+   {
+    "note": "16 Germany reacts to 'six years straight'",
+    "t0": "T_SIX + 0.22",
+    "t1": "S(8) - 0.1",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball2": "de"
+     },
+     "dia": 680,
+     "az": 26,
+     "el": 6,
+     "sx": 540,
+     "sy": 1060,
+     "ap": 0.002
+    },
+    "B": {
+     "dia": 720,
+     "el": 4
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "jp": "hide",
+      "it": "hide"
+     }
+    }
+   },
+   {
+    "note": "17 Judge Earth: low angle, dutch tilt, gavel x2",
+    "t0": "S(8) - 0.1",
+    "t1": "WT(8, 2) + 0.06",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball": [
+       "court",
+       "un"
+      ]
+     },
+     "R": 1.25,
+     "dia": 560,
+     "az": 8,
+     "el": 3,
+     "sx": 560,
+     "sy": 1000,
+     "roll": -6,
+     "ap": 0.0016
+    },
+    "B": {
+     "dia": 600,
+     "az": 5,
+     "roll": -7
+    },
+    "o": {
+     "gavelTxt": "ORDER!",
+     "cheat": {
+      "de": "hide",
+      "jp": "hide",
+      "it": "hide"
+     }
+    }
+   },
+   {
+    "note": "18 Japan wins (happy hop, crown on)",
+    "t0": "WT(8, 2) + 0.06",
+    "t1": "WT(8, 3) - 0.04",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball2": "jp"
+     },
+     "dia": 600,
+     "az": 22,
+     "el": 12,
+     "sx": 560,
+     "sy": 1150,
+     "ap": 0.0018
+    },
+    "B": {
+     "dia": 620
+    },
+    "o": {
+     "snap": true,
+     "faceCam": "jp",
+     "cheat": {
+      "de": "hide",
+      "it": "hide",
+      "un": "hide"
+     }
+    }
+   },
+   {
+    "note": "19 'Germany?'",
+    "t0": "WT(8, 3) - 0.04",
+    "t1": "E.t_back",
+    "set": "court",
+    "A": {
+     "pivot": {
+      "ball2": "de"
+     },
+     "dia": 680,
+     "az": -22,
+     "el": 22,
+     "sx": 520,
+     "sy": 1060,
+     "ap": 0.002
+    },
+    "B": {
+     "dia": 710
+    },
+    "o": {
+     "snap": true,
+     "cheat": {
+      "jp": "hide",
+      "it": "hide",
+      "un": "hide"
+     }
+    }
+   },
+   {
+    "note": "20 back to the garage on 'Your car's still...': ends on the frame-0 framing, hood about to blow",
+    "t0": "E.t_back",
+    "t1": "T + 0.01",
+    "set": "garage",
+    "A": {
+     "$": "GW1",
+     "d": 10.0,
+     "az": 2
+    },
+    "B": "GW0",
+    "o": {
+     "endEase": true
+    }
+   }
+  ]
+ }
+}

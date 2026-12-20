@@ -1,0 +1,149 @@
+{
+ "title": "INVENTED IT. CAN'T FIX IT.",
+ "badge": "",
+ "theme": {
+  "seed": 52,
+  "sky": [
+   [
+    90,
+    140,
+    210
+   ],
+   [
+    200,
+    220,
+    245
+   ]
+  ],
+  "hill": [
+   150,
+   160,
+   130
+  ],
+  "ground": [
+   120,
+   130,
+   100
+  ]
+ },
+ "cast": {
+  "de": {
+   "voice": "am_michael",
+   "slot": "left",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_fenrir",
+   "name": "GERMANY"
+  },
+  "jp": {
+   "voice": "am_adam",
+   "slot": "right",
+   "speed": 1.0,
+   "phonon": "Hugh",
+   "kokoro": "am_puck",
+   "name": "JAPAN"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.0,
+   "phonon": "Sir Bramwell",
+   "kokoro": "am_onyx",
+   "name": "JUDGE EARTH",
+   "flag": "earth"
+  },
+  "it": {
+   "voice": "am_eric",
+   "slot": "third",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_michael",
+   "name": "ITALY"
+  }
+ },
+ "v2": {
+  "length_target": 22,
+  "open_both_on_screen": true,
+  "loop_to_start": true,
+  "background_gag": "a tiny France ball in the garage background holding a sign '1769' (Cugnot) - silent, comment bait",
+  "hide_series_chip_at_frame0": true
+ },
+ "lines": [
+  {
+   "who": "de",
+   "text": "It's fine. German engineering.",
+   "mood": "smug",
+   "prop": "brokencar",
+   "note": "car is visibly smoking/on fire while he says it"
+  },
+  {
+   "who": "jp",
+   "text": "It's on fire.",
+   "mood": "smug",
+   "react": {
+    "de": "angry"
+   }
+  },
+  {
+   "who": "de",
+   "text": "We INVENTED the car!",
+   "mood": "angry",
+   "prop": "benz1886",
+   "place": "MANNHEIM \u00b7 1886"
+  },
+  {
+   "who": "jp",
+   "text": "Cool. We fixed it.",
+   "mood": "smug",
+   "react": {
+    "de": "shock"
+   }
+  },
+  {
+   "who": "it",
+   "text": "FERRARI! Sixteen F1 team titles!",
+   "tts": "FERRARI! Sixteen F one team titles!",
+   "mood": "angry",
+   "enter": "it",
+   "prop": "trophy2008",
+   "prop_note": "year plate hidden until the 2008 line",
+   "react": {
+    "de": "shock",
+    "jp": "shock"
+   }
+  },
+  {
+   "who": "de",
+   "text": "...okay, and the last one?",
+   "mood": "smug"
+  },
+  {
+   "who": "it",
+   "text": "...2008.",
+   "say": "two thousand eight.",
+   "tts": "...two thousand eight.",
+   "mood": "sad",
+   "sfx": "boom"
+  },
+  {
+   "who": "jp",
+   "text": "Toyota, number one, six years straight.",
+   "mood": "smug",
+   "react": {
+    "de": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "Ruling: Japan wins. Germany? Your car's still...",
+   "mood": "happy",
+   "react": {
+    "de": "shock",
+    "jp": "happy",
+    "it": "sad"
+   },
+   "note": "end back in the garage, same framing as frame 0, title returns for the last 0.5 s, Germany ends angry so the loop is seamless"
+  }
+ ],
+ "derived_note": "3D final: lines reordered/cut from the original bestcars2 voice clips (no re-voicing). line03 split at the pause after 'it.'; ruling cut after 'still' for the split-sentence loop."
+}
