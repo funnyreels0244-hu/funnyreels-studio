@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-20T22:53:25Z",
+ "updated": "2026-12-20T23:23:25Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -107,16 +107,16 @@
    ]
   },
   "backup": {
-   "at": "2026-12-20T20:23:28Z",
-   "doing": "next check 6:22 PM ET",
+   "at": "2026-12-20T23:23:25Z",
+   "doing": "next check 9:22 PM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "all workers on schedule",
-    "factory off (Asem's pause)",
-    "teaser 6pm + Mon 9 posts in Metricool",
-    "no fails, no dupes",
-    "Tue+ waits for Asem"
+    "teaser 6pm posted YT/IG/TT+story",
+    "Mon Dec 21: 8 Metricool posts pending, media ok",
+    "renders/voices: last runs green",
+    "Dec 22+ none approved (Asem paused)",
+    "workers all ran on schedule"
    ]
   }
  },
