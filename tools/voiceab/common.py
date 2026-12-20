@@ -26,3 +26,11 @@ def wer(r, h):
         for j in range(1, len(h) + 1):
             p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (r[i - 1] != h[j - 1]))
     return d[len(h)] / max(1, len(r))
+
+
+def transcribe(asr, path, beam_size=1):
+    """faster-whisper on a decoded 16 kHz array (avoids PyAV version clashes when passing a path)."""
+    import librosa
+    y, _ = librosa.load(path, sr=16000, mono=True)
+    segs, _ = asr.transcribe(y.astype("float32"), language="en", beam_size=beam_size)
+    return " ".join(s.text for s in segs).strip()

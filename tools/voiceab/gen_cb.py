@@ -5,7 +5,7 @@ liveliness breaks ties, wrong-length takes are avoided. out: /tmp/ab/out/<VAR>/<
 import inspect, json, os, sys, time
 import numpy as np, soundfile as sf, torch
 sys.path.insert(0, "tools/voiceab"); sys.path.insert(0, "tools/cb")
-from common import strip_tags, norm, wer
+from common import strip_tags, norm, wer, transcribe
 import ear
 torch.set_num_threads(os.cpu_count() or 4)
 MODE = os.environ["MODE"]
@@ -41,7 +41,7 @@ for i, ln in enumerate(LJ["lines"]):
         w = model.generate(text, audio_prompt_path=ref, **g)
         a = w.squeeze().cpu().numpy().astype(np.float32); secs = time.time() - t0
         tp = f"{OUT}/takes/{ln['key']}_t{k}.wav"; sf.write(tp, a, model.sr)
-        segs, _ = asr.transcribe(tp, language="en", beam_size=1); hyp = " ".join(s.text for s in segs).strip()
+        hyp = transcribe(asr, tp, 1)
         e = wer(check, hyp); an = ear.analyse(tp) or {}; live = an.get("liveliness") or 0
         dur = len(a) / model.sr; wps = len(norm(check)) / max(0.3, dur)
         bad = len(norm(hyp)) > 1.6 * max(1, len(norm(check))) or wps > 6.5 or wps < 1.2

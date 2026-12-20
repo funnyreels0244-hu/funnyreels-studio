@@ -5,7 +5,7 @@ usage: score.py post   -> /tmp/ab/clips/<VAR>/<key>.wav (trim -45 dB, 8 ms fades
 import glob, itertools, json, os, random, re, subprocess, sys
 import numpy as np, soundfile as sf, pyloudnorm as pyln
 sys.path.insert(0, "tools/voiceab"); sys.path.insert(0, "tools/cb"); sys.path.insert(0, "tools/cb3d")
-from common import norm, wer
+from common import norm, wer, transcribe
 SR = 48000; meter = pyln.Meter(SR)
 LJ = json.load(open("tools/voiceab/lines.json")); LINES = {l["key"]: l for l in LJ["lines"]}
 VARS = [v for v in LJ["variants"] if os.path.isdir(f"/tmp/ab/out/{v}")]
@@ -54,7 +54,7 @@ def score():
     MOS = json.load(open("/tmp/ab/mos.json")) if os.path.exists("/tmp/ab/mos.json") else {}
 
     def hear(p):
-        segs, _ = asr.transcribe(p, language="en", beam_size=5); return " ".join(s.text for s in segs).strip()
+        return transcribe(asr, p, 5)
 
     def phone(p):
         q = p[:-4] + ".phone.wav"

@@ -241,5 +241,9 @@
   "C_design_qwen": "Qwen3 VoiceDesign ref -> Qwen3-TTS-12Hz-1.7B-Base clone",
   "D_design_cbx": "Qwen3 VoiceDesign ref -> Chatterbox original, exaggeration 0.7, cfg 0.3, tags stripped"
  },
- "takes": 3
+ "takes": 3,
+ "ref_shift_st": {
+  "de": -4.0
+ },
+ "note_ref_shift": "Qwen VoiceDesign made the German voice 144 Hz (asked for low baritone) - 0.2-0.7 st from ee/tr. Formant-preserving pitch shift of the designed ref so every scene pair is >= 3 st."
 }
