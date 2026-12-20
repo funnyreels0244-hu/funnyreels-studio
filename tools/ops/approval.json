@@ -1,5 +1,18 @@
 {
  "note": "Asem's posting approval gate (Dec 19). Posting workers may only post/schedule items whose post date (ET) is on or before approved_through. Only Asem (or Claude on his explicit say-so in chat) moves this date forward after he has checked the videos.",
  "approved_through": "2026-12-20",
- "approved_by": "Asem (voice, Dec 19 1:33 PM): today and tomorrow OK; from Mon Dec 21 nothing posts until he checks the new videos"
+ "approved_by": "Asem (voice, Dec 19 1:33 PM): today and tomorrow OK; from Mon Dec 21 nothing posts until he checks the new videos",
+ "log": [
+  {
+   "at": "2026-12-20T18:48Z",
+   "what": "xmas_teaser 6pm Dec 20 (YT/IG/TT + IG story)",
+   "quote": "Definitely put it on for 6 p.m. Let's go ahead."
+  },
+  {
+   "at": "2026-12-20T18:49Z",
+   "what": "Monday Dec 21 videos xmas_tree, xmas_santabones, xmas_whatif_rudolph, as they are",
+   "quote": "We're just gonna release Monday as how it is right now... let's schedule Mondays"
+  }
+ ],
+ "note2": "Monday Dec 21 is scheduled directly in Metricool by Claude. approved_through stays 2026-12-20 so workers don't post any other Dec 21+ entry. Tue+ videos wait: Asem paused new videos until the audio research is done."
 }
