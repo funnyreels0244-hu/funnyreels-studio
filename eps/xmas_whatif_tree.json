@@ -27,143 +27,123 @@
   ]
  },
  "cast": {
-  "us": {
-   "voice": "am_puck",
-   "slot": "left",
-   "speed": 1.0,
-   "phonon": "Teddy",
-   "kokoro": "am_puck",
-   "name": "USA"
-  },
   "de": {
-   "voice": "am_fenrir",
+   "ref": "de",
+   "flag": "de",
    "slot": "right",
-   "speed": 1.0,
-   "phonon": "Teddy",
-   "kokoro": "am_fenrir",
-   "name": "GERMANY"
+   "name": "GERMANY",
+   "voice": "designed:de"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "slot": "left",
+   "name": "USA",
+   "voice": "designed:us"
   },
   "uk": {
-   "voice": "bm_george",
+   "ref": "uk",
+   "flag": "uk",
    "slot": "third",
-   "speed": 1.0,
-   "phonon": "Sir Bramwell",
-   "kokoro": "bm_george",
    "name": "UK",
-   "note": "appears only in the alternate-world street shot (1848), small crown"
+   "voice": "designed:uk"
   },
   "tr": {
-   "voice": "am_eric",
+   "ref": "tr",
+   "flag": "tr",
    "slot": "third",
-   "speed": 1.0,
-   "phonon": "Teddy",
-   "kokoro": "am_eric",
    "name": "TURKEY",
-   "note": "appears only at the end, by a fireplace; same Turkey voice as Mon santabones"
+   "voice": "designed:tr"
   }
  },
  "v2": {
-  "length_target": 27,
+  "length_target": 23,
   "open_both_on_screen": true,
   "loop_to_start": true,
   "scene_note": "GARAGE with the same TIMELINE MACHINE lever as Ep 1 (identical set and framing, so it plays as a direct continuation). Frame 0 = Ep 1's last frame: USA's hand on the lever, Germany wide-eyed. Inserts: a plain 1848 newspaper prop with a drawing of a family around a tree (our own drawing), then the same drawing with the moustache scrubbed out ('1850 US MAGAZINE'). Alternate world = STREET set, 1848 London, snow, every house has a big ROCK in the window wrapped in tinsel and lights, presents piled under/behind rocks. End: Turkey by a cozy fireplace insert.",
   "respect_rule": "Saint Nicholas is a saint: Turkey's last line is a jinx about the series, no joke about the saint himself. No Ireland/potato gag (cut per research).",
   "end_card": "NEXT: WHAT IF... NO SAINT NICHOLAS? (Ep 3, Turkey)",
-  "hide_series_chip_at_frame0": true
+  "hide_series_chip_at_frame0": true,
+  "rules": "Dec 20 voice rules: one number per line said as its own beat; punchlines start with '...' and end on a casual tail; pause only before punchlines; no 2+ capital words in tts (caps only in bubble text); designed voice per country (media:voicerefs)."
  },
  "lines": [
   {
    "who": "de",
    "text": "Don't. Touch. That lever.",
+   "tts": "Don't. Touch. That lever.",
    "mood": "shock",
-   "prop": "lever",
-   "note": "frame 0 = Ep 1's last frame (USA hand on lever, Germany eyes wide). Also the loop seam: the last line's lever clunk lands here"
+   "note": "continues Ep 1's last line"
   },
   {
    "who": "us",
    "text": "Relax. What's so special about your tree?",
-   "mood": "smug",
+   "mood": "smug"
+  },
+  {
+   "who": "de",
+   "text": "1848. Prince Albert's tree hits a London paper.",
+   "tts": "Eighteen forty eight. Prince Albert's tree hits a London paper.",
+   "mood": "angry",
+   "stamp": "ILLUSTRATED LONDON NEWS · 1848",
+   "note": "Albert = German-born; Britain copies"
+  },
+  {
+   "who": "de",
+   "text": "Then YOUR magazine copied it. And erased his mustache!",
+   "tts": "Then your magazine copied it. And erased his mustache!",
+   "mood": "angry",
+   "stamp": "GODEY'S LADY'S BOOK · 1850",
    "react": {
-    "de": "angry"
+    "us": "shock"
    }
   },
   {
-   "who": "de",
-   "text": "1848. London paper. Prince Albert. Christmas tree. Britain copies.",
-   "tts": "Eighteen forty eight. London paper. Prince Albert. Christmas tree. Britain copies.",
-   "mood": "angry",
-   "stamp": "ILLUSTRATED LONDON NEWS · 1848 · PRINCE ALBERT (GERMAN-BORN)",
-   "prop": "newspaper",
-   "note": "newspaper prop slaps onto the lever; Germany says it staccato, proud (Albert was German-born)"
-  },
-  {
-   "who": "de",
-   "text": "Even YOU copied it in 1850, and erased his mustache!",
-   "tts": "Even you copied it in eighteen fifty, and erased his mustache!",
-   "mood": "angry",
-   "stamp": "GODEY'S LADY'S BOOK · 1850 · US MAGAZINE",
-   "react": {
-    "us": "shock"
-   },
-   "note": "the reveal: same drawing, moustache (and Victoria's tiara) scrubbed out with an eraser swipe"
-  },
-  {
    "who": "us",
-   "text": "It was a weird mustache.",
+   "text": "...it was a weird mustache, bro.",
    "mood": "smug",
-   "prop": "lever",
-   "sfx": "lever",
-   "note": "USA pulls the lever mid-line: wobble transition + 'WHAT IF... NO GERMAN TREE' card (~12 s rehook)"
+   "punch": true,
+   "sfx": "lever"
   },
   {
    "who": "uk",
-   "text": "No German tree? Fine. Everybody, decorate a ROCK.",
-   "tts": "No German tree? Fine. Everybody, decorate a rock.",
+   "text": "No German tree? Right then. Everybody, decorate a ROCK.",
+   "tts": "[sarcastic] No German tree? Right then. Everybody, decorate a rock.",
    "mood": "happy",
-   "place": "LONDON · 1848 · NO TREE",
-   "prop": "rock",
-   "note": "alternate street: UK wraps tinsel around a big rock; cut to rocks in every window"
+   "place": "LONDON · 1848 · NO TREE"
   },
   {
    "who": "us",
-   "text": "My presents are UNDER the rock!",
-   "tts": "My presents are under the rock!",
+   "text": "...my presents are UNDER the rock, man.",
+   "tts": "...my presents are under the rock, man.",
    "mood": "angry",
-   "prop": "rock",
-   "note": "USA straining to lift a giant decorated rock, gift ribbon sticking out underneath"
+   "punch": true
   },
   {
    "who": "tr",
-   "text": "At least nobody can take MY saint.",
-   "tts": "At least nobody can take my saint.",
-   "mood": "smug",
-   "enter": "tr",
-   "place": "TURKEY",
-   "note": "Turkey by a fireplace, smug, sipping tea; ~22 s"
+   "text": "At least nobody can take MY saint, my friend.",
+   "tts": "[chuckle] At least nobody can take my saint, my friend.",
+   "mood": "smug"
   },
   {
    "who": "us",
    "text": "...Turkey. You shouldn't have said that.",
-   "tts": "Turkey. You shouldn't have said that.",
+   "tts": "...Turkey. You shouldn't have said that.",
    "mood": "smug",
-   "prop": "lever",
+   "punch": true,
    "sfx": "lever",
-   "react": {
-    "de": "shock",
-    "tr": "shock"
-   },
-   "note": "jinx ending: back in the garage, USA slowly turns to the lever with a grin, hand on it; Germany's face = frame 0. Lever CLUNK on the cut + end card 'NEXT: WHAT IF... NO SAINT NICHOLAS?' then loops to frame 0 'Don't. Touch. That lever.'"
+   "note": "USA grabs the lever, CLUNK, NEXT card; loops to \"Don't. Touch. That lever.\""
   }
  ],
  "captions": {
-  "youtube": "a london paper drew prince albert with a christmas tree in 1848 and an american magazine reprinted it in 1850 with his mustache erased. what if ep 2\nai voices\n#countryballs #christmastree #christmas #shorts",
-  "instagram": "the christmas tree craze in britain took off after an 1848 drawing of victoria and german-born prince albert around one. without it we'd all be decorating rocks. what if ep 2, turkey is next\nai voices\n#countryballs #christmastree #christmas",
-  "tiktok": "in 1850 an american magazine copied the royal christmas tree picture and erased prince albert's mustache so it looked american. what if ep 2, ep 3 is turkey. ai voices #countryballs #christmastree #christmas"
+  "youtube": "britain's christmas tree craze took off after an 1848 london paper showed prince albert's tree, and a us magazine copied it in 1850 with his mustache erased\nai voices\n#countryballs #christmas #whatif #shorts",
+  "instagram": "what if ep 2. the 1848 illustrated london news printed german-born prince albert's christmas tree and britain copied it. in 1850 an american magazine reprinted it and erased his mustache\nai voices\n#countryballs #christmas #whatif",
+  "tiktok": "an american magazine really erased prince albert's mustache in 1850 to sell the christmas tree. what if ep 2. ai voices #countryballs #christmas #whatif #storytime"
  },
  "facts": [
   "Decorated Christmas tree custom comes from German lands (Royal Collection Trust 'A Royal Christmas'; Snopes quoting historian Strenga: most likely a German invention)",
   "1848 Illustrated London News printed Victoria, German-born Prince Albert and family around a Christmas tree, inspiring households across Britain (Royal Collection Trust; Findmypast; New England Historical Society)",
   "1850 Godey's Lady's Book (US) reprinted it with Albert's moustache and sash and Victoria's tiara removed to look American (Findmypast; New England Historical Society)",
   "Ep 3 tease: Turkey / St Nicholas of Myra (facts checked in WED-C research, not stated here)"
- ]
+ ],
+ "yt_title": "What If Germany Never Had the Christmas Tree? (What If Ep 2)"
 }

@@ -1,0 +1,15 @@
+{
+ "note": "Production voices (Dec 20 A/B winner = variant B). One designed reference per country, made by Qwen3-TTS VoiceDesign from a TEXT DESCRIPTION ONLY (nobody real), stored at media:voicerefs/<code>.wav and reused every episode so each country keeps the same voice all week. 'from_ab10' copies media:voicelab/ab10/refs/ref_<code>.wav (run 50672865325; de there is already -4 st). shift_st = formant-preserving pitch shift applied once when the ref is first stored (pitch gap >= 3 st per scene). Once media:voicerefs/<code>.wav exists it is used as is and never redesigned.",
+ "refs": {
+  "us": {"from_ab10": true},
+  "de": {"from_ab10": true},
+  "uk": {"from_ab10": true},
+  "tr": {"from_ab10": true, "shift_st": 2.5, "why": "designed tr (126 Hz) sat 1.25 st from de (118 Hz); +2.5 st -> ~146 Hz so Germany/Turkey are >= 3 st apart in What If"},
+  "lv": {"from_ab10": true},
+  "ee": {"from_ab10": true},
+  "ma": {"design": {
+     "instruct": "A prim, uptight, rule-obsessed New England man in his 30s, crisp clear mid-high tenor voice, light friendly old-fashioned Boston accent. Quick and proper, very pleased with himself when he makes a new rule, sulky and grudging when he loses. Big cartoon energy.",
+     "text": "Rules are rules, and I wrote all of them. No exceptions, no excuses, and absolutely no fun on my watch. Is that clear? Good. Next rule."},
+   "seed": 77, "pitch_target_hz": 160, "why": "Massachusetts (colony) for xmas_banned; England uses uk"}
+ }
+}
