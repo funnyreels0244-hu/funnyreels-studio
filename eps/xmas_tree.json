@@ -1,0 +1,151 @@
+{
+ "title": "WHO HAD THE FIRST TREE?",
+ "badge": "",
+ "theme": {
+  "seed": 61,
+  "sky": [
+   [
+    30,
+    45,
+    95
+   ],
+   [
+    110,
+    120,
+    170
+   ]
+  ],
+  "hill": [
+   215,
+   222,
+   238
+  ],
+  "ground": [
+   190,
+   200,
+   220
+  ]
+ },
+ "cast": {
+  "lv": {
+   "voice": "am_liam",
+   "slot": "left",
+   "speed": 1.0,
+   "phonon": "Hugh",
+   "kokoro": "am_liam",
+   "name": "LATVIA"
+  },
+  "ee": {
+   "voice": "am_puck",
+   "slot": "right",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_puck",
+   "name": "ESTONIA"
+  },
+  "de": {
+   "voice": "am_fenrir",
+   "slot": "third",
+   "speed": 1.0,
+   "phonon": "Teddy",
+   "kokoro": "am_fenrir",
+   "name": "GERMANY"
+  }
+ },
+ "v2": {
+  "length_target": 23,
+  "open_both_on_screen": true,
+  "loop_to_start": true,
+  "scene_note": "NOT the courtroom (Asem Dec 20: only Country Court uses the courtroom). Snowy medieval old-town square at night, one big decorated fir in the middle. Latvia is hugging the tree at frame 0, Estonia pulling him off.",
+  "background_gag": "a tiny France ball in the background holding a sign 'SÉLESTAT 1521' (real 1521 town record of guards protecting fir trees) - silent, never mentioned, comment bait",
+  "hide_series_chip_at_frame0": true
+ },
+ "lines": [
+  {
+   "who": "lv",
+   "text": "ME! Estonia, get off my tree!",
+   "mood": "angry",
+   "prop": "tree",
+   "note": "frame 0: Latvia already hugging the tree, Estonia tugging. This line also completes Germany's last line ('belongs to...') on the loop."
+  },
+  {
+   "who": "ee",
+   "text": "Your tree? Tallinn claims 1441. You're 69 years late.",
+   "tts": "Your tree? Tallinn claims fourteen forty one. You're sixty nine years late.",
+   "mood": "smug",
+   "place": "TALLINN · 1441 · CLAIM",
+   "react": {
+    "lv": "shock"
+   }
+  },
+  {
+   "who": "lv",
+   "text": "Riga claims 1510. And we have a PLAQUE!",
+   "tts": "Riga claims fifteen ten. And we have a PLAQUE!",
+   "mood": "angry",
+   "place": "RIGA · 1510 · CLAIM",
+   "prop": "plaque",
+   "react": {
+    "ee": "smug"
+   }
+  },
+  {
+   "who": "ee",
+   "text": "Cute. The story says you set it on FIRE.",
+   "mood": "smug",
+   "react": {
+    "lv": "shock"
+   },
+   "note": "tiny cartoon bonfire insert, no character near the fire"
+  },
+  {
+   "who": "lv",
+   "text": "...it was a festive fire, bro.",
+   "mood": "sad"
+  },
+  {
+   "who": "de",
+   "text": "Even Latvia's own historian says NEITHER of you.",
+   "mood": "smug",
+   "enter": "de",
+   "stamp": "LATVIAN HISTORIAN · NATIONAL LIBRARY OF LATVIA",
+   "react": {
+    "lv": "shock",
+    "ee": "shock"
+   },
+   "note": "re-hook at ~13 s: Germany crashes in"
+  },
+  {
+   "who": "ee",
+   "text": "Then WHO?!",
+   "tts": "[gasp] Then WHO?!",
+   "say": "Then WHO?!",
+   "mood": "shock",
+   "react": {
+    "lv": "shock"
+   }
+  },
+  {
+   "who": "de",
+   "text": "Probably Germany. So this tree belongs to...",
+   "mood": "smug",
+   "react": {
+    "lv": "angry",
+    "ee": "angry"
+   },
+   "note": "Germany reaches for the tree; hard cut before he finishes; frame 0 = Latvia hugging the tree shouting 'ME!' (split-sentence loop)"
+  }
+ ],
+ "captions": {
+  "youtube": "tallinn claims the first christmas tree in 1441, riga says 1510, and a latvian historian says it was neither of them\nai voices\n#countryballs #christmastree #history #shorts",
+  "instagram": "estonia and latvia have been fighting over the first christmas tree for years. the plot twist is that latvia's own historian thinks it's probably german\nai voices\n#countryballs #christmastree #history",
+  "tiktok": "riga has a plaque for its 1510 tree, tallinn says 1441, and germany just walked in like he owns the place. ai voices #countryballs #christmastree #history #storytime"
+ },
+ "facts": [
+  "Tallinn claims a Blackheads tree in 1441 (Snopes; LSM; Fox News/Visit Tallinn)",
+  "Riga claims 1510, plaque in Riga (Snopes; LRT; Fox News quotes plaque 'The First New Year's Tree in Riga in 1510')",
+  "Riga story: tree set on fire after the party (Medievalists 2023; Snopes; LSM/National Christmas Tree Assoc.)",
+  "Latvian historian Gustavs Strenga (National Library of Latvia) doubts both claims; says tree is a German invention / roots in 16th-c. Germany (NPR; Snopes)",
+  "Background sign only: Selestat 1521 record of guards protecting fir trees (Snopes; Wikipedia footnote to Selestat cultural office)"
+ ]
+}
