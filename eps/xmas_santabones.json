@@ -74,7 +74,7 @@
   {
    "who": "it",
    "text": "Give back? We RESCUED him. In 1087.",
-   "tts": "Give back? We RESCUED him. In ten eighty seven.",
+   "tts": "Give back? We rescued him. In ten eighty seven.",
    "mood": "smug",
    "place": "MYRA → BARI · 1087",
    "prop": "ship"
@@ -87,9 +87,7 @@
   },
   {
    "who": "it",
-   "text": "And Bari built him a gorgeous basilica.",
-   "tts": "And Bah-ree built him a gorgeous basilica.",
-   "say": "And Bari built him a gorgeous basilica.",
+   "text": "And we built him a gorgeous basilica.",
    "mood": "happy",
    "place": "BARI, ITALY"
   },
