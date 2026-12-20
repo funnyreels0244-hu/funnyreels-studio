@@ -9,13 +9,18 @@ def strip_tags(t):
 
 
 def _num(m):
-    n = int(m.group(0).replace(",", ""))
-    return " " + num2words(n, to="year" if 1000 <= n <= 2099 else "cardinal") + " "
+    n = int(m.group(1).replace(",", ""))
+    w = num2words(n, to="year" if 1000 <= n <= 2099 else "cardinal")
+    return " " + (w + "s" if m.group(2) else w) + " "
+
+
+HOMO = {"presence": "presents", "than": "then"}
+FILL = {"and", "uh", "um", "hmm", "ha", "heh", "oh", "huh", "hah", "ah", "ahh", "ugh"}
 
 
 def norm(t):
-    t = re.sub(r"\d[\d,]*", _num, strip_tags(t).lower()).replace("-", " ")
-    return [w for w in re.sub(r"[^a-z0-9 ]", " ", t).split() if w not in ("and", "uh", "um", "hmm", "ha", "heh", "oh")]
+    t = re.sub(r"(\d[\d,]*)(s)?\b", _num, strip_tags(t).lower()).replace("-", " ")
+    return [HOMO.get(w, w) for w in re.sub(r"[^a-z0-9 ]", " ", t).split() if w not in FILL]
 
 
 def wer(r, h):

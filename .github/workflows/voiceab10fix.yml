@@ -15,10 +15,33 @@ on:
       roomtone: { description: "full = room tone under the whole episode", required: false, default: "" }
       fx_drop: { description: "comma list of SFX names to drop", required: false, default: "" }
       fx_gain: { description: "JSON sfx name->gain factor", required: false, default: "{}" }
-permissions: { contents: write }
+      regen: { description: "JSON line key->new TTS text to re-voice (B or D only)", required: false, default: "{}" }
+      refs_run: { description: "run id holding the ab-refs artifact (designed refs)", required: false, default: "50672865325" }
+      opponent: { description: "reference id for the head-to-head", required: false, default: "ref_ai_2" }
+permissions: { contents: write, actions: read }
 concurrency: { group: "voiceab10fix-${{ inputs.tag }}", cancel-in-progress: false }
 jobs:
+  regen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - if: ${{ inputs.regen != '{}' && inputs.regen != '' }}
+        uses: actions/download-artifact@v4
+        with: { name: ab-refs, path: /tmp/ab/refs, run-id: "${{ inputs.refs_run }}", github-token: "${{ github.token }}" }
+      - if: ${{ inputs.regen != '{}' && inputs.regen != '' }}
+        env: { VAR: "${{ inputs.var }}", REGEN: "${{ inputs.regen }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q chatterbox-tts soundfile faster-whisper librosa num2words pyloudnorm
+          python3 tools/voiceab/regen.py
+      - run: mkdir -p /tmp/ab/regen && touch /tmp/ab/regen/.keep
+      - uses: actions/upload-artifact@v4
+        with: { name: abfix-regen, path: /tmp/ab/regen, retention-days: 3, include-hidden-files: true }
   render:
+    needs: regen
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -27,6 +50,8 @@ jobs:
         with: { node-version: '22' }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { name: abfix-regen, path: /tmp/ab/regen }
       - env:
           VAR: ${{ inputs.var }}
           SHIFTS: ${{ inputs.shifts }}
@@ -42,9 +67,12 @@ jobs:
           pip install -q numpy soundfile pyloudnorm
           (cd tools/cb3d && npm ci --no-audit --no-fund)
           git fetch -q origin media && git worktree add -q media origin/media
-          OUT=/tmp/ab/tree/FIX python3 tools/voiceab/fix_clips.py
+          mkdir -p /tmp/src && cp -r media/voicelab/ab10/clips/$VAR /tmp/src/
+          if ls /tmp/ab/regen/$VAR/*.wav >/dev/null 2>&1; then cp /tmp/ab/regen/$VAR/*.wav /tmp/src/$VAR/; cp /tmp/ab/regen/$VAR/regen_log.json out_regen_log.json || true; ls -la /tmp/ab/regen/$VAR; fi
+          SRC=/tmp/src OUT=/tmp/ab/tree/FIX python3 tools/voiceab/fix_clips.py
           bash tools/voiceab/tree_render.sh FIX /tmp/ab/tree/FIX out
           cp /tmp/ab/tree/fix_log.json out/ || true
+          cp out_regen_log.json out/regen_log.json 2>/dev/null || true
       - if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -52,6 +80,7 @@ jobs:
           path: |
             out/tree_FIX_720.mp4
             out/fix_log.json
+            out/regen_log.json
             out/work_FIX/plan.json
           retention-days: 3
           if-no-files-found: ignore
@@ -81,6 +110,8 @@ jobs:
           shutil.copy(f"voicelab/ab10/vid/{orig}.mp4", f"{T}/vid/{names[1]}.mp4")
           json.dump({"tree": {names[0]: "FIX_" + tag, names[1]: var}}, open(f"{T}/key.json", "w"), indent=1)
           shutil.copy("/tmp/fx/fix_log.json", f"{T}/fix_log.json")
+          import os
+          if os.path.exists("/tmp/fx/regen_log.json"): shutil.copy("/tmp/fx/regen_log.json", f"{T}/regen_log.json")
           EOF
             git add $T && git commit -qm "voiceab10fix: ${{ inputs.tag }} (${{ inputs.var }})" || { echo nothing; exit 0; }
             git push -q origin media && echo PUSHED && exit 0
@@ -99,6 +130,7 @@ jobs:
           MEDIA: "media/voicelab/ab10fix/${{ inputs.tag }}"
           BASELINE_VAR: "${{ inputs.var }}"
           REF_PAIRS_ONLY: "1"
+          OPPONENT: "${{ inputs.opponent }}"
         run: |
           python3 tools/voiceab/listen.py | tee listen_log.txt
           cat listen/summary.md >> $GITHUB_STEP_SUMMARY
