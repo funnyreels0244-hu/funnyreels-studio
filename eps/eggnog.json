@@ -1,0 +1,156 @@
+{
+ "title": "WHO INVENTED\nEGGNOG?",
+ "badge": "COUNTRY COURT · CASE 40 · VIEWER SHOUTOUT",
+ "theme": {
+  "seed": 40,
+  "sky": [
+   [
+    25,
+    40,
+    80
+   ],
+   [
+    120,
+    140,
+    190
+   ]
+  ],
+  "hill": [
+   230,
+   232,
+   240
+  ],
+  "ground": [
+   205,
+   210,
+   225
+  ]
+ },
+ "cast": {
+  "gb": {
+   "voice": "am_michael",
+   "slot": "left",
+   "speed": 1.1,
+   "phonon": "Teddy",
+   "name": "UK",
+   "kokoro": "am_michael"
+  },
+  "us": {
+   "voice": "am_adam",
+   "slot": "right",
+   "speed": 1.1,
+   "phonon": "Hugh",
+   "name": "USA",
+   "kokoro": "am_eric"
+  },
+  "un": {
+   "voice": "bm_george",
+   "slot": "judge",
+   "speed": 1.06,
+   "phonon": "Sir Bramwell",
+   "name": "JUDGE EARTH",
+   "flag": "earth",
+   "kokoro": "am_onyx"
+  }
+ },
+ "lines": [
+  {
+   "who": "gb",
+   "text": "Eggnog? Medieval British posset. Monks drank it with EGGS. Yours is a remix.",
+   "mood": "smug",
+   "gap": 0.05,
+   "prop": "cup",
+   "tts": "Eggnog? Medieval British posset. Monks drank it with EGGS. Yours is a remix."
+  },
+  {
+   "who": "un",
+   "text": "Hold up. Viewer @JephthahGaba says: Eiffel built the Eiffel Tower, Ferris built the Ferris wheel... so USA wins.",
+   "mood": "happy",
+   "gap": 0.06,
+   "react": {
+    "us": "happy",
+    "gb": "shock"
+   },
+   "tts": "Hold up. Viewer Jeff-thah Gaba says: Eiffel built the Eiffel Tower, Ferris built the Ferris wheel... so U.S.A. wins."
+  },
+  {
+   "who": "us",
+   "text": "FACTS! Thank you, JEPHTHAH!",
+   "mood": "happy",
+   "gap": 0.04,
+   "tts": "[laugh] FACTS! Thank you, JEFF-THAH!"
+  },
+  {
+   "who": "gb",
+   "text": "Lovely. Eggnog wasn't invented by a bloke named Egg.",
+   "mood": "smug",
+   "gap": 0.08,
+   "react": {
+    "us": "angry"
+   }
+  },
+  {
+   "who": "us",
+   "text": "Nah nah nah. We NAMED it. The word 'eggnog'? American. No cap.",
+   "mood": "angry",
+   "gap": 0.05,
+   "react": {
+    "gb": "shock"
+   }
+  },
+  {
+   "who": "un",
+   "text": "But you know what's crazier? Posset was a COLD medicine.",
+   "mood": "smug",
+   "gap": 0.05,
+   "react": {
+    "gb": "sad",
+    "us": "shock"
+   }
+  },
+  {
+   "who": "gb",
+   "text": "...it worked, though.",
+   "mood": "sad",
+   "gap": 0.12
+  },
+  {
+   "who": "us",
+   "text": "Then we added RUM. Cheap Caribbean rum. That's an UPGRADE, bro.",
+   "mood": "happy",
+   "gap": 0.05,
+   "scene": "diner",
+   "place": "USA · 1800",
+   "react": {
+    "gb": "angry"
+   }
+  },
+  {
+   "who": "un",
+   "text": "And West Point had a whole Eggnog RIOT in 1826.",
+   "mood": "shock",
+   "gap": 0.05,
+   "react": {
+    "us": "shock",
+    "gb": "happy"
+   },
+   "tts": "And West Point had a whole Eggnog RIOT in eighteen twenty six."
+  },
+  {
+   "who": "us",
+   "text": "Lowkey iconic.",
+   "mood": "smug",
+   "gap": 0.08,
+   "tts": "[chuckle] Low-key iconic."
+  },
+  {
+   "who": "un",
+   "text": "Ruling: Britain wrote the recipe. America threw the party. Somebody call West Point.",
+   "mood": "happy",
+   "react": {
+    "gb": "smug",
+    "us": "happy"
+   }
+  }
+ ]
+}
