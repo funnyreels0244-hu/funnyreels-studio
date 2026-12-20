@@ -2,6 +2,9 @@
 
 Asem is the president, Claude the mayor, the scheduled jobs are the workers. Every worker reads this file on every run.
 
+## EMERGENCY SWITCH (Asem, Dec 20) - check this before anything else
+Read tools/ops/emergency.json at the start of every run. If "halt" is true: do not post, schedule, render or change the queue. Write "stopped: emergency (<reason>)" in your village entry and end the run. Only the Backup house sets or clears the switch, and only for a MAJOR break (wrong or unapproved video went public, a video posted twice, an account/login/token failure, the same failure in 2+ workers, or a platform warning). Small problems never stop the village: the Backup house reruns or fixes that one job.
+
 ## ASEM'S APPROVAL GATE (highest priority, Dec 19)
 Read tools/ops/approval.json first. YouTube, Instagram and TikTok workers may ONLY post or schedule items whose post date (America/New_York) is on or before "approved_through". Anything later stays 'pending' and waits; write "waiting for Asem's check" in your village entry. Never move approved_through yourself; only Asem does (or Claude on his explicit say-so). Making, rendering and queueing videos is still fine; only publishing waits. The Mayor and Strategist must never fire or re-queue a post past this date either.
 
