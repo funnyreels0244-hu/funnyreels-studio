@@ -1,14 +1,22 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T18:30:31Z",
+ "updated": "2026-12-20T18:54:28Z",
  "tasks": [
+  {
+   "id": "audio",
+   "name": "Audio research: voices, music, sound effects, volume",
+   "who": "Researcher",
+   "state": "doing",
+   "pct": 10,
+   "note": "Better, happier, more natural voices; free music safe for money; SFX; loudness. No new videos until done."
+  },
   {
    "id": "teaser",
    "name": "Christmas teaser for tonight 6pm",
    "who": "Claude",
-   "state": "waiting",
-   "pct": 98,
-   "note": "Set up in Metricool for 6pm as drafts (reel+TikTok+YouTube Short id 477275219, IG story id 477275518). Goes live only when Asem says go."
+   "state": "done",
+   "pct": 100,
+   "note": "Scheduled: 6pm today on YouTube, Instagram, TikTok + Instagram Story."
   },
   {
    "id": "preview",
@@ -22,9 +30,9 @@
    "id": "mon_full",
    "name": "Monday's 3 full 3D videos up to 8.5",
    "who": "Finisher",
-   "state": "waiting",
-   "pct": 95,
-   "note": "All 3 at 8.5 after polish. Sent to Asem to check before they're scheduled for Monday."
+   "state": "done",
+   "pct": 100,
+   "note": "Scheduled for Mon: YT 10/1/6, IG noon + 6pm, TikTok noon/3/6."
   },
   {
    "id": "scenes_github",
@@ -40,7 +48,7 @@
    "who": "Factory",
    "state": "todo",
    "pct": 0,
-   "note": "Overnight factory picks these up next."
+   "note": "On hold until the audio research is done (Asem, Dec 20)."
   },
   {
    "id": "week_plan",
