@@ -1,0 +1,74 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "dk": "am_onyx",
+  "us": "am_michael",
+  "kid": "af_sky",
+  "sco": "am_liam",
+  "se": "am_eric",
+  "at": "am_adam"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "dk",
+   "text": "Iceland doesn't have Santa. It has 13 of them.",
+   "heard": "Iceland doesn't have Santa, it has 13 of them.",
+   "wer": 0.0,
+   "liveliness": 7.9,
+   "cpu_s": 20.9,
+   "audio_s": 2.68
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "text": "This is the US military.",
+   "heard": "This is the US military.",
+   "wer": 0.0,
+   "liveliness": 7.6,
+   "cpu_s": 7.3,
+   "audio_s": 1.82
+  },
+  {
+   "i": 2,
+   "who": "kid",
+   "text": "...Is this Santa?",
+   "heard": "Is this Santa?",
+   "wer": 0.0,
+   "liveliness": 9.3,
+   "cpu_s": 5.3,
+   "audio_s": 1.2
+  },
+  {
+   "i": 3,
+   "who": "sco",
+   "text": "Merry Christmas, England. Where's your rock?",
+   "heard": "Merry Christmas England.  Where's your rock?",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 8.4,
+   "audio_s": 2.62
+  },
+  {
+   "i": 4,
+   "who": "se",
+   "text": "Not THIS year!",
+   "heard": "Not this year.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 4.3,
+   "audio_s": 0.9
+  },
+  {
+   "i": 5,
+   "who": "at",
+   "text": "Your Honor, Krampus is an evil man.",
+   "heard": "Your Honor, Krampus is an evil man.",
+   "wer": 0.0,
+   "liveliness": 8.3,
+   "cpu_s": 8.6,
+   "audio_s": 2.66
+  }
+ ],
+ "flagged": []
+}
