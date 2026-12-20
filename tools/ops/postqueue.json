@@ -191,6 +191,30 @@
    "tt_cap": "germany invented the gas car. japan sells the most. italy has the posters 🚗 who's right 👇 ai voices #countryballs #cars #ferrari",
    "len_band": "30",
    "format": "battle"
+  },
+  "mulledwine": {
+   "yt_title": "Who Made Mulled Wine? Germany vs Sweden 🍷 | Country Court",
+   "yt_desc": "the oldest known glühwein mug belonged to a german count around 1420. sweden puts raisins and almonds in its glögg. but the romans had spiced wine in their cookbook way before both. whose mulled wine is it? 🇩🇪 or 🇸🇪 👇\nai voices\n\n#shorts #countryballs #mulledwine #christmas",
+   "ig_cap": "the oldest known glühwein mug? a german count's, around 1420 🍷 sweden says glögg with raisins and almonds is the real one. whose is it? 🇩🇪 or 🇸🇪 👇 ai voices\n\n#countryballs #mulledwine #gluhwein #christmas",
+   "tt_cap": "germany has the oldest mug. sweden has the raisins. rome has the receipt 🍷 whose is it 👇 ai voices #countryballs #mulledwine #christmas",
+   "len_band": "20",
+   "format": "speed_trial"
+  },
+  "eggnog": {
+   "yt_title": "Who Invented Eggnog? UK vs USA 🥛 | Country Court",
+   "yt_desc": "eggnog comes from posset, a medieval british drink. but the word eggnog looks american, and west point had an actual eggnog riot in 1826. whose drink is it? 🇬🇧 or 🇺🇸 👇\nshoutout @JephthahGaba\nai voices\n\n#shorts #countryballs #eggnog #christmas",
+   "ig_cap": "eggnog started as posset, a medieval british drink monks had with eggs 🥛 then america named it, added rum and had a riot over it in 1826. whose is it really? 🇬🇧 or 🇺🇸 👇 ai voices\n\n#countryballs #eggnog #christmas #history",
+   "tt_cap": "britain made posset. america added rum and started a riot 🥛 whose eggnog is it 👇 ai voices #countryballs #eggnog #christmas",
+   "len_band": "30",
+   "format": "shoutout"
+  },
+  "kingcake": {
+   "yt_title": "Who Made the King Cake? France vs Spain 👑 | Country Court",
+   "yt_desc": "in spain, if you find the bean in the roscón you pay for the cake. in france the bean makes you king. and the bean trick goes back to roman saturnalia. whose king cake is it? 🇫🇷 or 🇪🇸 👇\nai voices\n\n#shorts #countryballs #kingcake #epiphany",
+   "ig_cap": "in spain, find the bean in the king cake and you pay for the whole cake 👑 in france it makes you king. the bean trick is roman. whose king cake wins? 🇫🇷 or 🇪🇸 👇 ai voices\n\n#countryballs #kingcake #galettedesrois #roscondereyes",
+   "tt_cap": "spain: find the bean, pay for the cake. france: find the bean, you're king 👑 who's right 👇 ai voices #countryballs #kingcake #epiphany",
+   "len_band": "60",
+   "format": "courtroom"
   }
  },
  "plan": [
@@ -706,6 +730,54 @@
    "pf": "ig",
    "slug": "bestcars",
    "status": "held_for_asem"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "mulledwine",
+   "status": "pending",
+   "by": "factory 2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "mulledwine",
+   "status": "pending",
+   "by": "factory 2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:00",
+   "pf": "yt",
+   "slug": "eggnog",
+   "status": "pending",
+   "by": "factory 2026-12-20"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:00",
+   "pf": "ig",
+   "slug": "eggnog",
+   "status": "pending",
+   "by": "factory 2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "12:00",
+   "pf": "yt",
+   "slug": "kingcake",
+   "status": "pending",
+   "by": "factory 2026-12-20"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "12:00",
+   "pf": "ig",
+   "slug": "kingcake",
+   "status": "pending",
+   "by": "factory 2026-12-20"
   }
  ],
  "tt_used": [
