@@ -1,0 +1,1349 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us",
+  "de": "de",
+  "uk": "uk"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "[happy] coca-cola made santa claus red in nineteen thirty one!",
+   "text": "coca-cola made santa claus red in nineteen thirty one!",
+   "heard": "Coca-Cola made Santa Claus red in 1931.",
+   "wer": 0.0,
+   "picked": 5,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 9.0,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "Very confident and captures the smug cartoon energy perfectly.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.8,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.72,
+     "audio_s": 3.68,
+     "cpu_s": 21.7,
+     "heard": "Coca-Cola made Santa Claus red in 1931.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.9,
+      "overall": 7.7,
+      "note": "Slightly flatter tone compared to the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.87,
+     "audio_s": 3.48,
+     "cpu_s": 9.1,
+     "heard": "Coca-Cola made Santa Claus red in 1931.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.34,
+     "audio_s": 4.28,
+     "cpu_s": 10.5,
+     "heard": "Coca-Cola made Santa Claus red in 1931.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good smug delivery, well-paced.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.58,
+     "audio_s": 3.88,
+     "cpu_s": 9.8,
+     "heard": "Coca-Cola made Santa Claus red in 1931.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit more casual, but still works well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.72,
+     "audio_s": 3.68,
+     "cpu_s": 9.4,
+     "heard": "Coca-Cola made Santa Claus red in 1931.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid take, good inflection on the year.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.7,
+     "wps": 2.63,
+     "audio_s": 3.8,
+     "cpu_s": 10.0,
+     "heard": "Coca-Cola made Santa Claus red in 1931.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 9.0,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "Very confident and captures the smug cartoon energy perfectly.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.81,
+     "audio_s": 3.56,
+     "cpu_s": 9.3,
+     "heard": "Coca-Cola made Santa Claus red in 1931.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.75,
+     "audio_s": 3.64,
+     "cpu_s": 9.3,
+     "heard": "Coca-Cola made Santa Claus red in 1931.  //",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "de",
+   "tts": "[angry] objection! a german-born cartoonist drew red santa back in the eighteen hundreds!",
+   "text": "objection! a german-born cartoonist drew red santa back in the eighteen hundreds!",
+   "heard": "Objection. A German-born cartoonist drew red Santa back in the 1800s.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Very strong cartoon energy, fits the angry tone well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 5.36,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.077,
+     "live": 9.7,
+     "wps": 2.18,
+     "audio_s": 5.96,
+     "cpu_s": 13.3,
+     "heard": "Objection. A German-born cartoonist drew Red's Santa back in the 1800s.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.26,
+     "audio_s": 5.76,
+     "cpu_s": 13.3,
+     "heard": "Objection! A German-born cartoonist drew red Santa back in the 1800s.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Punchy and expressive, close second to take 3.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.32,
+     "audio_s": 5.6,
+     "cpu_s": 13.0,
+     "heard": "Objection. A German-born cartoonist drew red Santa back in the 1800s.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.2,
+      "note": "A bit more restrained, decent emotion.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.43,
+     "audio_s": 5.36,
+     "cpu_s": 12.8,
+     "heard": "Objection. A German-born cartoonist drew red Santa back in the 1800s.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Very strong cartoon energy, fits the angry tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.077,
+     "live": 8.5,
+     "wps": 2.39,
+     "audio_s": 5.44,
+     "cpu_s": 12.8,
+     "heard": "Objection. A German-born cartoonist drew red center back in the 1800s.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 1.0,
+     "live": 7.5,
+     "wps": 2.17,
+     "audio_s": 6.0,
+     "cpu_s": 13.7,
+     "heard": "Objection, a German-born cartoonist drew red santa back in the 1800s.  Objection, a German-born cartoonist drew red santa back in the 1800s.",
+     "bad": true
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.17,
+     "audio_s": 6.0,
+     "cpu_s": 13.2,
+     "heard": "Objection. A German-born cartoonist drew red Santa back in the 1800s.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Solid delivery, good anger and pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.39,
+     "audio_s": 5.44,
+     "cpu_s": 12.1,
+     "heard": "Objection. A German-born cartoonist drew red Santa back in the 1800s.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 6.8,
+      "note": "A bit flat compared to the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "tts": "[chuckle] one guy? doesn't count, man.",
+   "text": "one guy? doesn't count, man.",
+   "heard": "Heh, one guy doesn't count, man.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good smug laugh at the start, fits the USA persona well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.52,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 2.24,
+     "audio_s": 2.68,
+     "cpu_s": 7.7,
+     "heard": "Hah, one guy, doesn't count, man.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.8,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid delivery with a nice confident chuckle.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.38,
+     "audio_s": 2.52,
+     "cpu_s": 7.5,
+     "heard": "One guy doesn't count man.",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 8.2,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Strong, great smug chuckle and good comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.24,
+     "audio_s": 2.68,
+     "cpu_s": 7.6,
+     "heard": "Hah, one guy, doesn't count, man.",
+     "bad": false,
+     "listen": {
+      "human": 8.1,
+      "energy": 7.6,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Laugh is slightly abrupt, but works for the punchy line.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.08,
+     "audio_s": 2.88,
+     "cpu_s": 7.9,
+     "heard": "One guy doesn't count, man.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit more casual, chuckle sounds natural.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.38,
+     "audio_s": 2.52,
+     "cpu_s": 7.3,
+     "heard": "Heh, one guy doesn't count, man.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good smug laugh at the start, fits the USA persona well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "de",
+   "tts": "nein! exhibit b, a candy ad from eighteen sixty eight!",
+   "text": "nein! exhibit b, a candy ad from eighteen sixty eight!",
+   "heard": "Mean, Exhibit B, a candy ad from 1868.",
+   "wer": 0.1,
+   "picked": 7,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.2,
+    "energy": 8.0,
+    "timing": 8.0,
+    "overall": 8.1,
+    "note": "Strong comedic timing and confident tone.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 4.2,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.3,
+     "live": 9.4,
+     "wps": 2.31,
+     "audio_s": 4.32,
+     "cpu_s": 16.9,
+     "heard": "NING exhibit B, a candidate from 1868.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.8,
+     "live": 9.4,
+     "wps": 1.95,
+     "audio_s": 5.12,
+     "cpu_s": 11.8,
+     "heard": "Name, Exhibit B, a candy ad from 1868.  The  The  The  The  The  The  The",
+     "bad": true
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.1,
+     "live": 8.2,
+     "wps": 2.53,
+     "audio_s": 3.96,
+     "cpu_s": 9.5,
+     "heard": "Mean Exhibit B, a candy ad from 1868.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Good smug delivery, fits the cartoon well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.1,
+     "live": 9.4,
+     "wps": 2.45,
+     "audio_s": 4.08,
+     "cpu_s": 10.0,
+     "heard": "Mean, Exhibit B, a candy ad from 1868.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.7,
+      "note": "Solid take, though a bit similar to take 1.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.1,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 4.4,
+     "cpu_s": 10.4,
+     "heard": "Meme Exhibit B, a candy ad from 1868.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit more robotic on the year, but acceptable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.3,
+     "live": 10.0,
+     "wps": 2.34,
+     "audio_s": 4.28,
+     "cpu_s": 10.2,
+     "heard": "Mean it, Exhibit B, or a Candy ad from 1868.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.2,
+     "live": 10.0,
+     "wps": 2.5,
+     "audio_s": 4.0,
+     "cpu_s": 9.6,
+     "heard": "Maine exhibit B, a candy hat from 1868.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.1,
+     "live": 9.3,
+     "wps": 2.38,
+     "audio_s": 4.2,
+     "cpu_s": 10.0,
+     "heard": "Mean, Exhibit B, a candy ad from 1868.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 8.1,
+      "note": "Strong comedic timing and confident tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "tts": "...candy is basically soda, bro.",
+   "text": " candy is basically soda, bro.",
+   "heard": "Candy is basically soda bro.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 4.5,
+    "timing": 9.2,
+    "overall": 8.5,
+    "note": "Best delivery of the sad emotion, natural pacing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.4,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.19,
+     "audio_s": 2.28,
+     "cpu_s": 6.9,
+     "heard": "Candy is basically soda bro",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 4.0,
+      "timing": 9.0,
+      "overall": 7.5,
+      "note": "Good sad tone, fits the melancholic vibe well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.08,
+     "audio_s": 2.4,
+     "cpu_s": 7.2,
+     "heard": "Candy is basically soda bro.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 4.5,
+      "timing": 9.2,
+      "overall": 8.5,
+      "note": "Best delivery of the sad emotion, natural pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.36,
+     "audio_s": 2.12,
+     "cpu_s": 6.6,
+     "heard": "Candy is basically soda bro",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 3.5,
+      "timing": 8.5,
+      "overall": 7.0,
+      "note": "A bit too monotone, lacks a bit of dynamic delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 6.7,
+     "heard": "Candy is basically soda bro",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 3.8,
+      "timing": 8.8,
+      "overall": 7.2,
+      "note": "Solid take, but the emphasis on 'soda' is a bit flat.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 6.7,
+     "heard": "Candy is basically soda bro.",
+     "bad": false,
+     "listen": {
+      "human": 8.7,
+      "energy": 4.2,
+      "timing": 9.0,
+      "overall": 8.0,
+      "note": "Good vocal fry for the sad cartoon feel.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "uk",
+   "tts": "[dramatic] order, order! i have coca-cola's own website right here.",
+   "text": "order, order! i have coca-cola's own website right here.",
+   "heard": "Order, order. I have Coca-Cola's own website right here.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 9.0,
+    "overall": 8.5,
+    "note": "Good pacing and crisp delivery.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 4.48,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.46,
+     "audio_s": 4.48,
+     "cpu_s": 10.3,
+     "heard": "Order, order. I have Coca-Cola's own website right here.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 9.0,
+      "overall": 8.5,
+      "note": "Good pacing and crisp delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.52,
+     "audio_s": 4.36,
+     "cpu_s": 10.3,
+     "heard": "Order, order. I have Coca-Cola's own website right here.  //",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.091,
+     "live": 8.2,
+     "wps": 2.33,
+     "audio_s": 4.72,
+     "cpu_s": 10.7,
+     "heard": "Order, order. I have Coca-Cola's on website right here.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 1.98,
+     "audio_s": 5.56,
+     "cpu_s": 12.1,
+     "heard": "Order, order. I have Coca-Cola's own website right here.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Slightly more breathy, but acceptable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.6,
+     "wps": 2.48,
+     "audio_s": 4.44,
+     "cpu_s": 10.2,
+     "heard": "Order order. I have Coca-Cola's own website right here.  //",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.52,
+     "audio_s": 4.36,
+     "cpu_s": 10.1,
+     "heard": "Order, order. I have Coca-Cola's own website right here.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Clear and well-paced.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.2,
+     "audio_s": 5.0,
+     "cpu_s": 11.2,
+     "heard": "Order. Order. I have Coca-Cola's own website right here.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Consistent, fits the character well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.3,
+     "wps": 2.48,
+     "audio_s": 4.44,
+     "cpu_s": 10.3,
+     "heard": "Order, order. I have Coca-Cola's own website right here.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Solid, natural neutral delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "uk",
+   "tts": "it says coca-cola did not create the legend of santa claus!",
+   "text": "it says coca-cola did not create the legend of santa claus!",
+   "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "Strong, authoritative delivery, fits the neutral judge persona well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 4.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 3.16,
+     "audio_s": 3.8,
+     "cpu_s": 8.9,
+     "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.3,
+      "note": "Good pacing, though a bit flatter than the first.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.083,
+     "live": 6.7,
+     "wps": 3.19,
+     "audio_s": 3.76,
+     "cpu_s": 9.1,
+     "heard": "It says Coca-Cola do not create the legend of Santa Claus.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.6,
+     "wps": 3.23,
+     "audio_s": 3.72,
+     "cpu_s": 9.1,
+     "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Slightly more casual inflection, but still very solid.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 3.0,
+     "audio_s": 4.0,
+     "cpu_s": 9.7,
+     "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "Strong, authoritative delivery, fits the neutral judge persona well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.4,
+     "wps": 3.23,
+     "audio_s": 3.72,
+     "cpu_s": 9.0,
+     "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 3.26,
+     "audio_s": 3.68,
+     "cpu_s": 9.0,
+     "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Stumbles slightly on 'the legend', feels a bit mechanical.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 3.06,
+     "audio_s": 3.92,
+     "cpu_s": 9.7,
+     "heard": "It says Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit more rushed on the second half of the sentence.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.167,
+     "live": 6.8,
+     "wps": 3.03,
+     "audio_s": 3.96,
+     "cpu_s": 9.4,
+     "heard": "It says Koka Kola did not create the legend of Santa Claus.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "tts": "[surprised] they snitched on themselves?!",
+   "text": "they snitched on themselves?!",
+   "heard": "They snitched on themselves.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 8.5,
+    "overall": 8.8,
+    "note": "Great comedic shock, punchy delivery of the line.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.72,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.89,
+     "audio_s": 2.12,
+     "cpu_s": 6.9,
+     "heard": "They snitched on themselves.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.8,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good emphasis on 'themselves'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 2.13,
+     "audio_s": 1.88,
+     "cpu_s": 6.7,
+     "heard": "They snitched on themselves.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.2,
+      "overall": 8.2,
+      "note": "Decent take, standard cartoon delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 1.96,
+     "audio_s": 2.04,
+     "cpu_s": 6.9,
+     "heard": "They snitched on themselves.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.0,
+      "overall": 8.2,
+      "note": "A bit repetitive in rhythm, but solid shock emotion.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 6.3,
+     "heard": "They snitched on themselves.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 8.5,
+      "overall": 8.8,
+      "note": "Great comedic shock, punchy delivery of the line.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 2.08,
+     "audio_s": 1.92,
+     "cpu_s": 6.6,
+     "heard": "They snitched on themselves?",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 8.0,
+      "timing": 7.5,
+      "overall": 7.8,
+      "note": "Slightly rushed at the beginning.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "uk",
+   "tts": "[dramatic] ruling: red santa is older than the ads!",
+   "text": "ruling: red santa is older than the ads!",
+   "heard": "Ruling, Red Santa is older than the ads.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 9.0,
+    "overall": 8.8,
+    "note": "Very clear and upbeat, great comedic timing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.08,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.1,
+     "wps": 2.6,
+     "audio_s": 3.08,
+     "cpu_s": 8.1,
+     "heard": "Ruling, Red Santa is older than the ads.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Very clear and upbeat, great comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.25,
+     "live": 7.2,
+     "wps": 2.47,
+     "audio_s": 3.24,
+     "cpu_s": 8.4,
+     "heard": "Ruling red Santo's older than the ads.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 5.9,
+     "wps": 2.74,
+     "audio_s": 2.92,
+     "cpu_s": 7.8,
+     "heard": "Ruling red santa is older than the ads.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good royal tone, fits the cartoon well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.75,
+     "live": 6.3,
+     "wps": 2.17,
+     "audio_s": 3.68,
+     "cpu_s": 9.0,
+     "heard": "Ruling reds, santares all live in the eyes.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.375,
+     "live": 6.7,
+     "wps": 2.67,
+     "audio_s": 3.0,
+     "cpu_s": 8.0,
+     "heard": "Ruling reds sauntys older than the ads.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.25,
+     "live": 6.2,
+     "wps": 2.35,
+     "audio_s": 3.4,
+     "cpu_s": 8.7,
+     "heard": "ruling red Sante as older than the ads.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.125,
+     "live": 6.3,
+     "wps": 2.56,
+     "audio_s": 3.12,
+     "cpu_s": 8.2,
+     "heard": "Ruling red center is older than the ads.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 2.56,
+     "audio_s": 3.12,
+     "cpu_s": 7.9,
+     "heard": "Ruling red santa is older than the ads.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.8,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit more subdued, but still works.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "tts": "...then who made him green?",
+   "text": " then who made him green?",
+   "heard": "Then who made him green?",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 8.8,
+    "overall": 8.9,
+    "note": "Great comedic shock, very natural inflection on green.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.92,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 1.6,
+     "cpu_s": 6.0,
+     "heard": "Then who made him green?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Solid delivery, slightly more subdued energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 1.8,
+     "cpu_s": 6.2,
+     "heard": "Then who made him green?",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.8,
+      "timing": 8.6,
+      "overall": 8.5,
+      "note": "Nice punchy ending, fits the cartoon vibe well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 2.6,
+     "audio_s": 1.92,
+     "cpu_s": 6.3,
+     "heard": "Then who made him green?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 8.8,
+      "overall": 8.9,
+      "note": "Great comedic shock, very natural inflection on green.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.38,
+     "audio_s": 1.48,
+     "cpu_s": 5.6,
+     "heard": "Then who made him green?",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 8.2,
+      "timing": 8.4,
+      "overall": 8.1,
+      "note": "Good emphasis, but a bit standard.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.29,
+     "audio_s": 1.52,
+     "cpu_s": 5.5,
+     "heard": "Then who made him green?",
+     "bad": false,
+     "listen": {
+      "human": 8.4,
+      "energy": 9.1,
+      "timing": 8.7,
+      "overall": 8.8,
+      "note": "Very expressive and perfectly captures the disbelief.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.64,
+ "flagged": []
+}
