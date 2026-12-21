@@ -1,0 +1,28 @@
+{
+ "score": 6.8,
+ "verdict": "The decision to maintain the status quo is based on a 'tie' from a secondary model after the primary judge hit a quota limit, using a sample size too small to overcome the selection bias favoring the incumbent.",
+ "arguments_against": [
+  "The 'stronger' judge (flash-preview) was unavailable for the critical idx50 vs. current comparisons in Rounds 2 and 3; a 'tie' from the weaker flash-lite model is insufficient to override the strong preference preview showed for the idx family in Round 1.",
+  "The test design is biased toward the incumbent: the 'current' route was allowed 5-8 takes to choose from while new routes were limited to 3-5, significantly increasing the probability of the current route producing a high-quality outlier.",
+  "A sample size of 6 lines is statistically insufficient to justify a production freeze, especially when the document admits the evaluation metrics (reel scores) are unstable enough to swing from 4.5 to 9.1 on identical files.",
+  "UTMOS22 is used as a primary justification for the current route despite the document's own admission that the model is biased against the 'acted' delivery the test was intended to find.",
+  "The 4-semitone identity threshold is arbitrary and inconsistently applied; the current route already deviates 3.5 st from reference, making the 4.23 st deviation of idx50 a marginal difference (0.23 st) rather than a clear failure.",
+  "The failure of 'idxpc' (pitch-corrected) may be due to processing artifacts in the pitch-shifting method rather than a loss of acting quality, but this was not controlled for."
+ ],
+ "rule_breaks": [
+  "Line 2: 'No switch is planned on machine evidence alone' - The decision to stick with the current route is a definitive production choice made entirely on machine evidence without the mandated human gate (Asem)."
+ ],
+ "missing_evidence": [
+  "Flash-preview judging data for the idx50 and idx25 routes.",
+  "Asem's blind listen results for the Wednesday content.",
+  "A larger sample size (n >= 20) to ensure the 'tie' is not a result of the small n and selection bias."
+ ],
+ "fixes_for_9_5": [
+  "Rerun the comparison between current and idx50 using a 20-line sample set with equal takes (e.g., 5 each) judged by flash-preview, and incorporate Asem's blind listen results into the final decision table before finalizing the Wednesday route."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/decisions/voice_route_dec21.md",
+ "_kind": "decision",
+ "_tag": "r6"
+}
