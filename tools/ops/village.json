@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T02:25:00Z",
+ "updated": "2026-12-21T02:23:34Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -107,23 +107,24 @@
    "last": "1 new debate, 2 closed (retired by Asem, not passed), 13 still open",
    "needs_asem": "Monday xmas TikToks are 23-25 s; TT pays only 60 s+. Keep them, or want a 60 s+ TT version?",
    "screen": [
-    "mayor \u00b7 YT settings check \u00b7 9/10: confirm on 10:00 xmas_tree upload",
-    "mayor \u00b7 Mon xmas TT x3 \u00b7 6/10: under 60 s, $0 on TT",
-    "factory \u00b7 rudolph \u00b7 9/10: no side to pick, store unnamed",
-    "factory \u00b7 cokesanta \u00b7 9/10: 1800s red-Santa claim unnamed"
+    "mayor · YT settings check · 9/10: confirm on 10:00 xmas_tree upload",
+    "mayor · Mon xmas TT x3 · 6/10: under 60 s, $0 on TT",
+    "factory · rudolph · 9/10: no side to pick, store unnamed",
+    "factory · cokesanta · 9/10: 1800s red-Santa claim unnamed"
    ]
   },
   "backup": {
-   "at": "2026-12-20T23:23:25Z",
-   "doing": "next check 9:22 PM ET",
-   "last": "0 small fixed, 0 major, emergency off",
+   "at": "2026-12-21T02:23:34Z",
+   "doing": "next check 12:22 AM ET",
+   "last": "1 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "teaser 6pm posted YT/IG/TT+story",
-    "Mon Dec 21: 8 Metricool posts pending, media ok",
-    "renders/voices: last runs green",
-    "Dec 22+ none approved (Asem paused)",
-    "workers all ran on schedule"
+    "all workers ran on schedule",
+    "Actions: no failed runs since 07:08Z review",
+    "teaser posted 6 PM on YT/IG/TT + story",
+    "Mon: 8 posts pending in Metricool, media copied",
+    "fixed: postqueue tree ids synced to new Metricool posts",
+    "queue: Tue+ held for Asem (expected)"
    ]
   },
   "growthlab": {
@@ -132,7 +133,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1\u2605 YT upload settings check",
+    "1★ YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions",
     "4 only real-rival cases",
