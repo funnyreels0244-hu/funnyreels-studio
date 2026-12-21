@@ -1,4 +1,4 @@
-# xmas_carolbells v5 (critic t1 8.4 -> t2 9.1 -> t3 9.2 -> t4 9.3 -> t5 9.4: line 0 one breath) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
+# xmas_carolbells v6 (critic t1 8.4 -> t2 9.1 -> t3 9.2 -> t4 9.3 -> t5 9.4 -> t6 9.4: line 0 voice text starts with the spoken word, no tag) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: COUNTRY COURT (same courtroom as the series). Judge POLAND (casting only, no
 claim), UKRAINE vs USA. Props: sheet music stand 'SHCHEDRYK 1916', a set of bells in an evidence bag, a tiny cartoon swallow.
 Audio: only our own synth chirp of the 1916 melody's 4-note motif (Leontovych, public domain); the 1936 English lyrics are never sung.
@@ -9,7 +9,7 @@ PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendere
 
 | # | who | bubble | tts | ~s | visual / re-hook |
 |---|---|---|---|---|---|
-| 0 | UKRAINE | Carol of the Bells has zero bells, it's about a bird! | [angry] carol of the bells has zero bells, it's about a bird! | 0.0-3.8 | frame 0: Ukraine slams the sheet music 'SHCHEDRYK' down; bells in an evidence bag (loop target) |
+| 0 | UKRAINE | Carol of the Bells has zero bells, it's about a bird! | carol of the bells has zero bells, it's about a bird! | 0.0-3.8 | frame 0: Ukraine slams the sheet music 'SHCHEDRYK' down; bells in an evidence bag (loop target) |
 | 1 | USA | Objection! Bells are right there in the name! | [angry] objection! bells are right there in the name! | 3.9-6.7 | clash: USA points at the bells in the bag |
 | 2 | JUDGE POLAND | Order! Ukraine, prove it. | [dramatic] order! ukraine, prove it. | 6.8-8.2 | gavel, judge Poland close-up |
 | 3 | UKRAINE | It's our song, Shchedryk. 1916! A little swallow singing about a rich new year! | it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year! | 8.3-13.5 | re-hook: sheet music card 'SHCHEDRYK / M. LEONTOVYCH - 1916' (the composer is credited on screen); a cartoon swallow flies across it; '1916' stamp; our synth chirp of the motif |
@@ -21,7 +21,7 @@ PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendere
 | 9 | JUDGE POLAND | ...is that bird singing it better than both of you? | ...is that bird singing it better than both of you? | 30.7-34.2 | the swallow lands on the gavel and chirps the motif; everyone stares -> cut to frame 0 framing (Ukraine answers: it's about a bird) |
 
 Estimated length: 34.7 s.
-Loop: last line is the only question ('is that bird singing it better than both of you?') -> frame 0 answers it: 'Carol of the Bells has NO bells. It's about a bird!' (same framing, the swallow on the gavel).
+Loop: last line is the only question ('is that bird singing it better than both of you?'); the swallow is mid-chirp on the bench; the cut to frame 0 is Ukraine's reaction to that bird (same framing, swallow still perched), so the rewatch reads as Ukraine pointing at the bird: 'Carol of the Bells has NO bells. It's about a bird!' (same framing, the swallow on the gavel).
 Re-hook map: 0 claim -> ~3 s objection -> ~5 s gavel -> ~7 s Shchedryk 1916 + swallow -> ~12 s New York 1922 -> ~16 s 1936 English words about bells -> ~20 s twist 'the bells were me' -> ~22 s ruling -> ~26 s movies -> ~29 s the bird.
 Twist (middle): the 'bells' are not Ukrainian at all; an American added them in 1936, and USA realises he is the one he is objecting to.
 

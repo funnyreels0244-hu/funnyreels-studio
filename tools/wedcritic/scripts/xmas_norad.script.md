@@ -1,4 +1,4 @@
-# xmas_norad v6 (critic t1 6.8 -> t2 8.9 -> t3 8.7 -> t4 9.4 -> t5 9.4: line 3 shortened for a faster re-hook into the twist) - "The wrong number that made the military track Santa (1955)" (posts Thu Dec 24 = Christmas Eve, slot 1, YouTube 10:00 / IG 12:00)
+# xmas_norad v7 (critic t1 6.8 -> t2 8.9 -> t3 8.7 -> t4 9.4 -> t5 9.4 -> t6 9.4: line 0 = the critic's own fix: 'Nobody EVER calls this secret military line!', proven wrong by the ring) - "The wrong number that made the military track Santa (1955)" (posts Thu Dec 24 = Christmas Eve, slot 1, YouTube 10:00 / IG 12:00)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: a 1950s air-defense command room (our own drawing: big glass map with
 North America, rotary desk phone, radar scope, sign 'CONTINENTAL AIR DEFENSE COMMAND (CONAD) - 1955'; NO real NORAD or Sears logo).
 Cast: USA (Air Force colonel cap), CANADA, a tiny KID ball heard on the phone (inset circle). Voice text (tts) = what the AI voice says
@@ -9,20 +9,20 @@ PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendere
 
 | # | who | bubble | tts | ~s | visual / re-hook |
 |---|---|---|---|---|---|
-| 0 | USA | This top secret line NEVER rings! | this top secret line never rings! | 0.0-2.1 | frame 0: USA + Canada behind the desk, rotary phone between them, glass map behind; '1955' chip; USA says it never rings and it RINGS right on 'rings' at ~1.4 s (instant contradiction = the clash; loop target: the last shot uses the same framing and the phone starts ringing again) |
-| 1 | KID (on the phone) | ...hi Santa! I've been REALLY good! | ...hi santa! i've been really good! | 2.5-4.6 | phone close-up, tiny kid ball in an inset circle (our drawing); USA's face drops |
-| 2 | CANADA | True story. In 1955, a Sears ad told kids: call Santa! | true story. in fifty five, a sears ad told kids, call santa! | 4.7-8.8 | re-hook: newspaper ad insert (our drawing, 'CALL SANTA!' with a phone number, no logo) + '1955' stamp |
-| 3 | CANADA | The story goes, it rang air defense command. | the story goes, it rang air defense command. | 9.0-11.7 | sign 'CONTINENTAL AIR DEFENSE COMMAND' + red light; 'AS THE STORY GOES' chip (misprint vs misdial is disputed, so the line says 'the story goes') |
-| 4 | USA | ...so I went: ho ho ho! Yes, this is Santa! | ...so i went, ho ho ho! yes, this is santa! | 12.2-15.6 | TWIST: the colonel doesn't hang up; USA slaps a Santa hat over his officer cap, 'HO HO HO' burst |
-| 5 | CANADA | Then his team drew Santa's sleigh on the defense map! | then his team drew santa's sleigh on the defense map! | 15.7-19.2 | re-hook: camera slides to the glass map, a sleigh gets drawn over the North Pole |
-| 6 | USA | And we told the press we'd track and guard Santa! | and we told the press we'd track and guard santa! | 19.3-22.8 | PRESS stamp: 'WE WILL TRACK AND GUARD SANTA' (newspaper headline, our drawing) |
-| 7 | CANADA | Since 1958, that's NORAD. America AND Canada. | since nineteen fifty eight, that's norad. america and canada. | 22.9-26.0 | jump to today: the same room modernised, radar screen, '1958: NORAD' stamp, US + Canada flags side by side |
-| 8 | USA | Santa's over Canada right now! | santa's over canada right now! | 26.1-27.8 | radar ping, Santa blip over Canada |
-| 9 | CANADA | ...I know. MY radar. | ...i know. my radar. | 28.3-29.7 | Canada deadpan close-up, taps the radar |
-| 10 | USA | ...who ate the cookies? | ...who ate the cookies? | 30.1-31.5 | the blip is INSIDE the room: empty cookie plate on the desk, crumbs; USA turns; the phone starts ringing again -> loop to frame 0 |
+| 0 | USA | Nobody EVER calls this secret military line! | nobody ever calls this secret military line! | 0.0-2.4 | frame 0: USA + Canada behind the desk, rotary phone between them, glass map behind; '1955' chip; USA says nobody ever calls it and it RINGS right on 'line' at ~1.8 s (instant contradiction = the clash; loop target: the last shot uses the same framing and the phone starts ringing again) |
+| 1 | KID (on the phone) | ...hi Santa! I've been REALLY good! | ...hi santa! i've been really good! | 2.9-4.9 | phone close-up, tiny kid ball in an inset circle (our drawing); USA's face drops |
+| 2 | CANADA | True story. In 1955, a Sears ad told kids: call Santa! | true story. in fifty five, a sears ad told kids, call santa! | 5.1-9.2 | re-hook: newspaper ad insert (our drawing, 'CALL SANTA!' with a phone number, no logo) + '1955' stamp |
+| 3 | CANADA | The story goes, it rang air defense command. | the story goes, it rang air defense command. | 9.3-12.1 | sign 'CONTINENTAL AIR DEFENSE COMMAND' + red light; 'AS THE STORY GOES' chip (misprint vs misdial is disputed, so the line says 'the story goes') |
+| 4 | USA | ...so I went: ho ho ho! Yes, this is Santa! | ...so i went, ho ho ho! yes, this is santa! | 12.5-16.0 | TWIST: the colonel doesn't hang up; USA slaps a Santa hat over his officer cap, 'HO HO HO' burst |
+| 5 | CANADA | Then his team drew Santa's sleigh on the defense map! | then his team drew santa's sleigh on the defense map! | 16.1-19.5 | re-hook: camera slides to the glass map, a sleigh gets drawn over the North Pole |
+| 6 | USA | And we told the press we'd track and guard Santa! | and we told the press we'd track and guard santa! | 19.7-23.1 | PRESS stamp: 'WE WILL TRACK AND GUARD SANTA' (newspaper headline, our drawing) |
+| 7 | CANADA | Since 1958, that's NORAD. America AND Canada. | since nineteen fifty eight, that's norad. america and canada. | 23.2-26.3 | jump to today: the same room modernised, radar screen, '1958: NORAD' stamp, US + Canada flags side by side |
+| 8 | USA | Santa's over Canada right now! | santa's over canada right now! | 26.5-28.2 | radar ping, Santa blip over Canada |
+| 9 | CANADA | ...I know. MY radar. | ...i know. my radar. | 28.6-30.0 | Canada deadpan close-up, taps the radar |
+| 10 | USA | ...who ate the cookies? | ...who ate the cookies? | 30.5-31.8 | the blip is INSIDE the room: empty cookie plate on the desk, crumbs; USA turns; the phone starts ringing again -> loop to frame 0 |
 
-Estimated length: 32.0 s.
-Loop: last shot = frame-0 framing; the phone starts ringing again under the last line -> frame 0 'This top secret line NEVER rings!' (it is ringing as he says it).
+Estimated length: 32.3 s.
+Loop: last shot = frame-0 framing; the phone starts ringing again under the last line -> frame 0 'Nobody EVER calls this secret military line!' (it is ringing as he says it).
 Re-hook map: 0 bold claim contradicted by the ring -> ~3 s the kid -> ~5 s 1955 Sears ad -> ~10 s air defense command -> ~13 s twist (he plays Santa) -> ~17 s sleigh on the map -> ~20 s press -> ~24 s 1958 NORAD / today -> ~28 s Santa over Canada -> ~30 s 'my radar' -> ~31 s cookies gone. No gap over 6 s (rule 2 is a ceiling).
 Twist (middle): the colonel on the top-secret line didn't hang up; he played Santa, and the military made it official.
 
