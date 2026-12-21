@@ -66,13 +66,13 @@ their references on shouted lines, so 4 st = 'no further than today'.
 
 ## Why no switch
 1. The only clear win (idx, round 1) came from ONE judge model (flash-preview); the second model saw a tie, and the SAME idx files
-   scored below current in round 2 (4.94 vs 5.74, reel 5.4 vs 9.1). A win that flips between sessions is not a win.
+   scored below current in round 2 (line 4.94 vs 5.74). A win that flips between sessions is not a win.
 2. idx's acting comes with an identity break: +8.6 semitones vs the current takes on average (judge an octave up). Viewers who
    heard Tuesday's judge/Germany would hear different people. Not acceptable mid-week.
-3. The identity-safe versions (idx50/idx25) only tie or lose to current on the available judge (5.53/5.47 vs 5.74).
+3. The identity-safe versions (idx50/idx25) only tie or lose to current on line scores (r2 idx50 -0.21 [-2.19, 1.67]; r3 -0.30 [-2.02, 1.45]).
 4. (Not a reason, a note: IndexTTS-2 costs ~2.5 free runner-minutes per take; it is free and parallel, so cost does not decide anything.)
 5. Time: Wednesday must be voiced, rendered and checked today (2 days before posting). The only evidence available today says
-   idx50 = cur (5.53 vs 5.74, reel tie 9.1/9.1, inside the panel noise). With a tie, the route that already matches Monday/Tuesday's
+   idx50 = cur on line scores (CIs above include 0) and idx50 < cur on UTMOS22 (3.65 vs 3.95). With a tie, the route that already matches Monday/Tuesday's
    voices (zero identity risk, already rendered) wins for Wednesday.
 So: Wednesday = current route (voicecx3). This is reversible: the IndexTTS-2 production workflow (voiceidx.yml + voice_idx.py,
 emotion x0.5, pitch-identity guard) is built and ready.
@@ -86,7 +86,8 @@ emotion x0.5, pitch-identity guard) is built and ready.
 - Next voice work idea (separate task): better source acting/delivery in the scripts, not engine settings.
 
 ## Weak points (written to be argued with)
+- The stronger judge (gemini-3-flash-preview) was out of free audio quota in rounds 2-3, so idx50 was never scored by it; a rerun after the Dec 22 quota reset can be added, but by the rule above it cannot switch the route without Asem's blind listen anyway.
 - Judges are machines from one family (no free non-Google audio judge exists in our toolset; a human check = Asem listening to the reels media:voicelab/wed_r1..r2/reel_*.wav); flash-preview (the more discriminating judge) was unavailable in round 2, so idx50 vs cur
   was never judged by it. Follow-up queued: rerun cur vs idx50 with flash-preview when its free quota resets (after 08:00 UTC).
 - 6 lines only; no human listeners (dropped by Asem's scope cut Dec 20).
-- The panel itself swings: cur reel 4.5 in round 1 vs 9.1 in round 2 with identical files.
+- The reel score swings on identical files (4.5 vs 9.1), so it is shown in the tables for completeness and used nowhere in the reasoning.
