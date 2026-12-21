@@ -49,17 +49,23 @@ def upload(path):
 
 
 def review(path):
+    """Dec 20 night: retries + model fallback (gemini-3.5-flash first, then the other free flash / flash-lite models via
+    tools/voiceab/listen.py), because a single 429 used to kill the whole review."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "voiceab"))
+    import listen as Lm
     f = upload(path)
-    payload = {"contents": [{"role": "user", "parts": [{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}}, {"text": RUBRIC}]}],
-               "generationConfig": {"response_mime_type": "application/json", "temperature": 0.2}}
-    body, _ = req(f"{API}/v1beta/models/{MODEL}:generateContent?key={KEY}", data=json.dumps(payload).encode(),
-                  headers={"Content-Type": "application/json"}, method="POST")
-    txt = json.loads(body)["candidates"][0]["content"]["parts"][0]["text"]
+    av = Lm.pick_models()
+    fl = av if isinstance(av, list) else av.get("flash", []) + av.get("lite", [])
+    cands = [MODEL] + [m for m in fl if m != MODEL]
+    J = Lm.Model(cands, "review")
+    r = J.call([{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}}, {"text": RUBRIC}], gap=3.0)
     try:
         req(f"{API}/v1beta/{f['name']}?key={KEY}", method="DELETE")
     except Exception:
         pass
-    return json.loads(txt)
+    if isinstance(r, dict):
+        r["model_used"] = J.name
+    return r
 
 
 def main():
@@ -70,9 +76,9 @@ def main():
         if not os.path.exists(p):
             print("missing", p); bad.append(slug); continue
         r = review(p)
-        sc = r.get("scores", {})
+        sc = r.get("scores", {}) if isinstance(r, dict) else {}
         r["passed"] = bool(sc) and min(sc.values()) >= 9.5
-        r["model"] = MODEL
+        r["model"] = r.get("model_used") or MODEL
         json.dump(r, open(f"review/{slug}.json", "w"), indent=1)
         print(slug, "PASS" if r["passed"] else "FAIL", json.dumps(sc))
         for x in r.get("fix", [])[:8]:
