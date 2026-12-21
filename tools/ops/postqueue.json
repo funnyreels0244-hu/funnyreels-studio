@@ -2,219 +2,219 @@
  "note": "Funnyreels posting queue (Dec 13). Times are America/New_York. pf: yt/ig/tt. Slots from Metricool best-time data: YT 10,13,(18); IG 10,12,15,18; TT 10,12,16,18. TikTok runs are scheduled in TikTok Studio by a separate daily task. The nightly factory adds 4 new cases/day and appends to plan. Every video must have faces v3 (engine 0aa9ef7+) and a verdict line, and its contact sheet checked, before posting. | Dec 19: from Dec 21 nothing posts past tools/ops/approval.json approved_through (Asem checks first). Old-look entries dated Dec 21+ are status held_old_look: re-render them with the current engine (3D + verdict overlay) and rewrite to the Dec 19 rules before re-queueing as pending. New slots from Dec 21: yt 12:00+18:00, ig 12:00+18:00. | Dec 19 pm: status held_for_asem = waiting for Asem's own approval in chat; workers never post or swap it.",
  "cases": {
   "telephone": {
-   "yt_title": "Who Invented the Telephone: USA or Italy? ☎️ | Country Court",
-   "yt_desc": "1871, new york. an italian named antonio meucci files papers for a talking telegraph but can't afford to keep them going. bell gets the patent in 1876. court ruled. who actually invented it? 🇺🇸 or 🇮🇹 👇\nai voices\n\n#shorts #countryballs #history #telephone",
-   "ig_cap": "1871, new york. an italian named antonio meucci files papers for a talking telegraph but can't afford to keep them going. bell gets the patent in 1876 ☎️ country court. pick a side 🇺🇸 or 🇮🇹 👇 ai voices\n\n#countryballs #history #telephone",
-   "tt_cap": "usa vs italy in country court ☎️ who's right 👇 #countryballs #history #telephone #storytime"
+   "yt_title": "Who Invented the Telephone: USA or Italy? \u260e\ufe0f | Country Court",
+   "yt_desc": "1871, new york. an italian named antonio meucci files papers for a talking telegraph but can't afford to keep them going. bell gets the patent in 1876. court ruled. who actually invented it? \ud83c\uddfa\ud83c\uddf8 or \ud83c\uddee\ud83c\uddf9 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #telephone",
+   "ig_cap": "1871, new york. an italian named antonio meucci files papers for a talking telegraph but can't afford to keep them going. bell gets the patent in 1876 \u260e\ufe0f country court. pick a side \ud83c\uddfa\ud83c\uddf8 or \ud83c\uddee\ud83c\uddf9 \ud83d\udc47 ai voices\n\n#countryballs #history #telephone",
+   "tt_cap": "usa vs italy in country court \u260e\ufe0f who's right \ud83d\udc47 #countryballs #history #telephone #storytime"
   },
   "fries": {
-   "yt_title": "Who Invented French Fries: Belgium or France? 🍟 | Country Court",
-   "yt_desc": "1780s, paris. street carts on the pont neuf sell fried potatoes. belgium says 1680, but there were no potatoes there yet. court ruled. who actually invented it? 🇧🇪 or 🇫🇷 👇\nai voices\n\n#shorts #countryballs #history #fries",
-   "ig_cap": "1780s, paris. street carts on the pont neuf sell fried potatoes. belgium says 1680, but there were no potatoes there yet 🍟 country court. pick a side 🇧🇪 or 🇫🇷 👇 ai voices\n\n#countryballs #history #fries",
-   "tt_cap": "belgium vs france in country court 🍟 who's right 👇 #countryballs #history #fries #storytime"
+   "yt_title": "Who Invented French Fries: Belgium or France? \ud83c\udf5f | Country Court",
+   "yt_desc": "1780s, paris. street carts on the pont neuf sell fried potatoes. belgium says 1680, but there were no potatoes there yet. court ruled. who actually invented it? \ud83c\udde7\ud83c\uddea or \ud83c\uddeb\ud83c\uddf7 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #fries",
+   "ig_cap": "1780s, paris. street carts on the pont neuf sell fried potatoes. belgium says 1680, but there were no potatoes there yet \ud83c\udf5f country court. pick a side \ud83c\udde7\ud83c\uddea or \ud83c\uddeb\ud83c\uddf7 \ud83d\udc47 ai voices\n\n#countryballs #history #fries",
+   "tt_cap": "belgium vs france in country court \ud83c\udf5f who's right \ud83d\udc47 #countryballs #history #fries #storytime"
   },
   "golf": {
-   "yt_title": "Who Invented Golf: Scotland or the Netherlands? ⛳ | Country Court",
-   "yt_desc": "1764, st andrews. scotland makes golf 18 holes. the dutch say they were hitting balls with sticks in 1297. court ruled. who actually invented it? 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or 🇳🇱 👇\nai voices\n\n#shorts #countryballs #history #golf",
-   "ig_cap": "1764, st andrews. scotland makes golf 18 holes. the dutch say they were hitting balls with sticks in 1297 ⛳ country court. pick a side 🏴󠁧󠁢󠁳󠁣󠁴󠁿 or 🇳🇱 👇 ai voices\n\n#countryballs #history #golf",
-   "tt_cap": "scotland vs the netherlands in country court ⛳ who's right 👇 #countryballs #history #golf #storytime"
+   "yt_title": "Who Invented Golf: Scotland or the Netherlands? \u26f3 | Country Court",
+   "yt_desc": "1764, st andrews. scotland makes golf 18 holes. the dutch say they were hitting balls with sticks in 1297. court ruled. who actually invented it? \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f or \ud83c\uddf3\ud83c\uddf1 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #golf",
+   "ig_cap": "1764, st andrews. scotland makes golf 18 holes. the dutch say they were hitting balls with sticks in 1297 \u26f3 country court. pick a side \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f or \ud83c\uddf3\ud83c\uddf1 \ud83d\udc47 ai voices\n\n#countryballs #history #golf",
+   "tt_cap": "scotland vs the netherlands in country court \u26f3 who's right \ud83d\udc47 #countryballs #history #golf #storytime"
   },
   "noodles": {
-   "yt_title": "Who Invented Noodles: Italy or China? 🍜 | Country Court",
-   "yt_desc": "4,000 years ago, china. archaeologists dig up a bowl of noodles. italy says pasta is italian and marco polo didn't bring it. court ruled. who actually invented it? 🇮🇹 or 🇨🇳 👇\nai voices\n\n#shorts #countryballs #history #noodles",
-   "ig_cap": "4,000 years ago, china. archaeologists dig up a bowl of noodles. italy says pasta is italian and marco polo didn't bring it 🍜 country court. pick a side 🇮🇹 or 🇨🇳 👇 ai voices\n\n#countryballs #history #noodles",
-   "tt_cap": "italy vs china in country court 🍜 who's right 👇 #countryballs #history #noodles #storytime"
+   "yt_title": "Who Invented Noodles: Italy or China? \ud83c\udf5c | Country Court",
+   "yt_desc": "4,000 years ago, china. archaeologists dig up a bowl of noodles. italy says pasta is italian and marco polo didn't bring it. court ruled. who actually invented it? \ud83c\uddee\ud83c\uddf9 or \ud83c\udde8\ud83c\uddf3 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #noodles",
+   "ig_cap": "4,000 years ago, china. archaeologists dig up a bowl of noodles. italy says pasta is italian and marco polo didn't bring it \ud83c\udf5c country court. pick a side \ud83c\uddee\ud83c\uddf9 or \ud83c\udde8\ud83c\uddf3 \ud83d\udc47 ai voices\n\n#countryballs #history #noodles",
+   "tt_cap": "italy vs china in country court \ud83c\udf5c who's right \ud83d\udc47 #countryballs #history #noodles #storytime"
   },
   "airplane": {
-   "yt_title": "Who Invented the Airplane: USA or Brazil? ✈️ | Country Court",
-   "yt_desc": "1906, paris. a brazilian named santos-dumont flies a plane on its own wheels in front of a crowd. the wright brothers flew 3 years earlier though. court ruled. who actually invented it? 🇺🇸 or 🇧🇷 👇\nai voices\n\n#shorts #countryballs #history #airplane",
-   "ig_cap": "1906, paris. a brazilian named santos-dumont flies a plane on its own wheels in front of a crowd. the wright brothers flew 3 years earlier though ✈️ country court. pick a side 🇺🇸 or 🇧🇷 👇 ai voices\n\n#countryballs #history #airplane",
-   "tt_cap": "usa vs brazil in country court ✈️ who's right 👇 #countryballs #history #airplane #storytime"
+   "yt_title": "Who Invented the Airplane: USA or Brazil? \u2708\ufe0f | Country Court",
+   "yt_desc": "1906, paris. a brazilian named santos-dumont flies a plane on its own wheels in front of a crowd. the wright brothers flew 3 years earlier though. court ruled. who actually invented it? \ud83c\uddfa\ud83c\uddf8 or \ud83c\udde7\ud83c\uddf7 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #airplane",
+   "ig_cap": "1906, paris. a brazilian named santos-dumont flies a plane on its own wheels in front of a crowd. the wright brothers flew 3 years earlier though \u2708\ufe0f country court. pick a side \ud83c\uddfa\ud83c\uddf8 or \ud83c\udde7\ud83c\uddf7 \ud83d\udc47 ai voices\n\n#countryballs #history #airplane",
+   "tt_cap": "usa vs brazil in country court \u2708\ufe0f who's right \ud83d\udc47 #countryballs #history #airplane #storytime"
   },
   "lightbulb": {
-   "yt_title": "Who Invented the Light Bulb: USA or England? 💡 | Country Court",
-   "yt_desc": "1879, newcastle. joseph swan lights a bulb in front of 700 people, 8 months before edison's worked. court ruled. who actually invented it? 🇺🇸 or 🏴󠁧󠁢󠁥󠁮󠁧󠁿 👇\nai voices\n\n#shorts #countryballs #history #lightbulb",
-   "ig_cap": "1879, newcastle. joseph swan lights a bulb in front of 700 people, 8 months before edison's worked 💡 country court. pick a side 🇺🇸 or 🏴󠁧󠁢󠁥󠁮󠁧󠁿 👇 ai voices\n\n#countryballs #history #lightbulb",
-   "tt_cap": "usa vs england in country court 💡 who's right 👇 #countryballs #history #lightbulb #storytime"
+   "yt_title": "Who Invented the Light Bulb: USA or England? \ud83d\udca1 | Country Court",
+   "yt_desc": "1879, newcastle. joseph swan lights a bulb in front of 700 people, 8 months before edison's worked. court ruled. who actually invented it? \ud83c\uddfa\ud83c\uddf8 or \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #lightbulb",
+   "ig_cap": "1879, newcastle. joseph swan lights a bulb in front of 700 people, 8 months before edison's worked \ud83d\udca1 country court. pick a side \ud83c\uddfa\ud83c\uddf8 or \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f \ud83d\udc47 ai voices\n\n#countryballs #history #lightbulb",
+   "tt_cap": "usa vs england in country court \ud83d\udca1 who's right \ud83d\udc47 #countryballs #history #lightbulb #storytime"
   },
   "chocolate": {
-   "yt_title": "Who Invented Chocolate: Switzerland or Mexico? 🍫 | Country Court",
-   "yt_desc": "1900 bc, chiapas. people in what's now mexico drink cacao out of clay cups. switzerland shows up with milk chocolate in 1875. court ruled. who actually invented it? 🇨🇭 or 🇲🇽 👇\nai voices\n\n#shorts #countryballs #history #chocolate",
-   "ig_cap": "1900 bc, chiapas. people in what's now mexico drink cacao out of clay cups. switzerland shows up with milk chocolate in 1875 🍫 country court. pick a side 🇨🇭 or 🇲🇽 👇 ai voices\n\n#countryballs #history #chocolate",
-   "tt_cap": "switzerland vs mexico in country court 🍫 who's right 👇 #countryballs #history #chocolate #storytime"
+   "yt_title": "Who Invented Chocolate: Switzerland or Mexico? \ud83c\udf6b | Country Court",
+   "yt_desc": "1900 bc, chiapas. people in what's now mexico drink cacao out of clay cups. switzerland shows up with milk chocolate in 1875. court ruled. who actually invented it? \ud83c\udde8\ud83c\udded or \ud83c\uddf2\ud83c\uddfd \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #chocolate",
+   "ig_cap": "1900 bc, chiapas. people in what's now mexico drink cacao out of clay cups. switzerland shows up with milk chocolate in 1875 \ud83c\udf6b country court. pick a side \ud83c\udde8\ud83c\udded or \ud83c\uddf2\ud83c\uddfd \ud83d\udc47 ai voices\n\n#countryballs #history #chocolate",
+   "tt_cap": "switzerland vs mexico in country court \ud83c\udf6b who's right \ud83d\udc47 #countryballs #history #chocolate #storytime"
   },
   "printing": {
-   "yt_title": "Who Invented Printing: Germany or Korea? 📖 | Country Court",
-   "yt_desc": "1377, korea. a book called jikji gets printed with metal letters, 73 years before gutenberg. court ruled. who actually invented it? 🇩🇪 or 🇰🇷 👇\nai voices\n\n#shorts #countryballs #history #printing",
-   "ig_cap": "1377, korea. a book called jikji gets printed with metal letters, 73 years before gutenberg 📖 country court. pick a side 🇩🇪 or 🇰🇷 👇 ai voices\n\n#countryballs #history #printing",
-   "tt_cap": "germany vs korea in country court 📖 who's right 👇 #countryballs #history #printing #storytime"
+   "yt_title": "Who Invented Printing: Germany or Korea? \ud83d\udcd6 | Country Court",
+   "yt_desc": "1377, korea. a book called jikji gets printed with metal letters, 73 years before gutenberg. court ruled. who actually invented it? \ud83c\udde9\ud83c\uddea or \ud83c\uddf0\ud83c\uddf7 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #printing",
+   "ig_cap": "1377, korea. a book called jikji gets printed with metal letters, 73 years before gutenberg \ud83d\udcd6 country court. pick a side \ud83c\udde9\ud83c\uddea or \ud83c\uddf0\ud83c\uddf7 \ud83d\udc47 ai voices\n\n#countryballs #history #printing",
+   "tt_cap": "germany vs korea in country court \ud83d\udcd6 who's right \ud83d\udc47 #countryballs #history #printing #storytime"
   },
   "fortunecookie": {
-   "yt_title": "Who Invented Fortune Cookies: China or Japan? 🥠 | Country Court",
-   "yt_desc": "1878, kyoto. a drawing shows a japanese baker making fortune cookies. china says they're chinese. court ruled. who actually invented it? 🇨🇳 or 🇯🇵 👇\nai voices\n\n#shorts #countryballs #history #fortunecookie",
-   "ig_cap": "1878, kyoto. a drawing shows a japanese baker making fortune cookies. china says they're chinese 🥠 country court. pick a side 🇨🇳 or 🇯🇵 👇 ai voices\n\n#countryballs #history #fortunecookie",
-   "tt_cap": "china vs japan in country court 🥠 who's right 👇 #countryballs #history #fortunecookie #storytime"
+   "yt_title": "Who Invented Fortune Cookies: China or Japan? \ud83e\udd60 | Country Court",
+   "yt_desc": "1878, kyoto. a drawing shows a japanese baker making fortune cookies. china says they're chinese. court ruled. who actually invented it? \ud83c\udde8\ud83c\uddf3 or \ud83c\uddef\ud83c\uddf5 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #fortunecookie",
+   "ig_cap": "1878, kyoto. a drawing shows a japanese baker making fortune cookies. china says they're chinese \ud83e\udd60 country court. pick a side \ud83c\udde8\ud83c\uddf3 or \ud83c\uddef\ud83c\uddf5 \ud83d\udc47 ai voices\n\n#countryballs #history #fortunecookie",
+   "tt_cap": "china vs japan in country court \ud83e\udd60 who's right \ud83d\udc47 #countryballs #history #fortunecookie #storytime"
   },
   "meatballs": {
-   "yt_title": "Who Invented Swedish Meatballs: Sweden or Turkey? 🧆 | Country Court",
-   "yt_desc": "1714, sweden. king charles xii comes home from the ottoman empire. sweden's own account once said he brought the recipe. court ruled. who actually invented it? 🇸🇪 or 🇹🇷 👇\nai voices\n\n#shorts #countryballs #history #meatballs",
-   "ig_cap": "1714, sweden. king charles xii comes home from the ottoman empire. sweden's own account once said he brought the recipe 🧆 country court. pick a side 🇸🇪 or 🇹🇷 👇 ai voices\n\n#countryballs #history #meatballs",
-   "tt_cap": "sweden vs turkey in country court 🧆 who's right 👇 #countryballs #history #meatballs #storytime"
+   "yt_title": "Who Invented Swedish Meatballs: Sweden or Turkey? \ud83e\uddc6 | Country Court",
+   "yt_desc": "1714, sweden. king charles xii comes home from the ottoman empire. sweden's own account once said he brought the recipe. court ruled. who actually invented it? \ud83c\uddf8\ud83c\uddea or \ud83c\uddf9\ud83c\uddf7 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #meatballs",
+   "ig_cap": "1714, sweden. king charles xii comes home from the ottoman empire. sweden's own account once said he brought the recipe \ud83e\uddc6 country court. pick a side \ud83c\uddf8\ud83c\uddea or \ud83c\uddf9\ud83c\uddf7 \ud83d\udc47 ai voices\n\n#countryballs #history #meatballs",
+   "tt_cap": "sweden vs turkey in country court \ud83e\uddc6 who's right \ud83d\udc47 #countryballs #history #meatballs #storytime"
   },
   "germancake": {
-   "yt_title": "Who Invented German Chocolate Cake: Germany or USA? 🍫 | Country Court",
-   "yt_desc": "1957, dallas. a homemaker's cake recipe hits the newspaper. it's named after a guy called sam german, not germany. court ruled. who actually invented it? 🇩🇪 or 🇺🇸 👇\nai voices\n\n#shorts #countryballs #history #chocolatecake",
-   "ig_cap": "1957, dallas. a homemaker's cake recipe hits the newspaper. it's named after a guy called sam german, not germany 🍫 country court. pick a side 🇩🇪 or 🇺🇸 👇 ai voices\n\n#countryballs #history #chocolatecake",
-   "tt_cap": "germany vs usa in country court 🍫 who's right 👇 #countryballs #history #chocolatecake #storytime"
+   "yt_title": "Who Invented German Chocolate Cake: Germany or USA? \ud83c\udf6b | Country Court",
+   "yt_desc": "1957, dallas. a homemaker's cake recipe hits the newspaper. it's named after a guy called sam german, not germany. court ruled. who actually invented it? \ud83c\udde9\ud83c\uddea or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #chocolatecake",
+   "ig_cap": "1957, dallas. a homemaker's cake recipe hits the newspaper. it's named after a guy called sam german, not germany \ud83c\udf6b country court. pick a side \ud83c\udde9\ud83c\uddea or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47 ai voices\n\n#countryballs #history #chocolatecake",
+   "tt_cap": "germany vs usa in country court \ud83c\udf6b who's right \ud83d\udc47 #countryballs #history #chocolatecake #storytime"
   },
   "hawaiian": {
-   "yt_title": "Who Invented Hawaiian Pizza: Hawaii or Canada? 🍍 | Country Court",
-   "yt_desc": "1962, chatham ontario. a greek guy named sam puts canned pineapple on a pizza in canada. court ruled. who actually invented it? 🌺 or 🇨🇦 👇\nai voices\n\n#shorts #countryballs #history #hawaiianpizza",
-   "ig_cap": "1962, chatham ontario. a greek guy named sam puts canned pineapple on a pizza in canada 🍍 country court. pick a side 🌺 or 🇨🇦 👇 ai voices\n\n#countryballs #history #hawaiianpizza",
-   "tt_cap": "hawaii vs canada in country court 🍍 who's right 👇 #countryballs #history #hawaiianpizza #storytime"
+   "yt_title": "Who Invented Hawaiian Pizza: Hawaii or Canada? \ud83c\udf4d | Country Court",
+   "yt_desc": "1962, chatham ontario. a greek guy named sam puts canned pineapple on a pizza in canada. court ruled. who actually invented it? \ud83c\udf3a or \ud83c\udde8\ud83c\udde6 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #hawaiianpizza",
+   "ig_cap": "1962, chatham ontario. a greek guy named sam puts canned pineapple on a pizza in canada \ud83c\udf4d country court. pick a side \ud83c\udf3a or \ud83c\udde8\ud83c\udde6 \ud83d\udc47 ai voices\n\n#countryballs #history #hawaiianpizza",
+   "tt_cap": "hawaii vs canada in country court \ud83c\udf4d who's right \ud83d\udc47 #countryballs #history #hawaiianpizza #storytime"
   },
   "danish": {
-   "yt_title": "Who Invented the Danish Pastry: Denmark or Austria? 🥐 | Country Court",
-   "yt_desc": "1850, copenhagen. the story goes danish bakers strike and austrian bakers fill in. denmark still calls it vienna bread. court ruled. who actually invented it? 🇩🇰 or 🇦🇹 👇\nai voices\n\n#shorts #countryballs #history #danish",
-   "ig_cap": "1850, copenhagen. the story goes danish bakers strike and austrian bakers fill in. denmark still calls it vienna bread 🥐 country court. pick a side 🇩🇰 or 🇦🇹 👇 ai voices\n\n#countryballs #history #danish",
-   "tt_cap": "denmark vs austria in country court 🥐 who's right 👇 #countryballs #history #danish #storytime"
+   "yt_title": "Who Invented the Danish Pastry: Denmark or Austria? \ud83e\udd50 | Country Court",
+   "yt_desc": "1850, copenhagen. the story goes danish bakers strike and austrian bakers fill in. denmark still calls it vienna bread. court ruled. who actually invented it? \ud83c\udde9\ud83c\uddf0 or \ud83c\udde6\ud83c\uddf9 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #danish",
+   "ig_cap": "1850, copenhagen. the story goes danish bakers strike and austrian bakers fill in. denmark still calls it vienna bread \ud83e\udd50 country court. pick a side \ud83c\udde9\ud83c\uddf0 or \ud83c\udde6\ud83c\uddf9 \ud83d\udc47 ai voices\n\n#countryballs #history #danish",
+   "tt_cap": "denmark vs austria in country court \ud83e\udd50 who's right \ud83d\udc47 #countryballs #history #danish #storytime"
   },
   "panamahat": {
-   "yt_title": "Who Invented the Panama Hat: Panama or Ecuador? 👒 | Country Court",
-   "yt_desc": "1906, panama canal. roosevelt wears a hat woven in ecuador and the whole world calls it a panama hat. court ruled. who actually invented it? 🇵🇦 or 🇪🇨 👇\nai voices\n\n#shorts #countryballs #history #panamahat",
-   "ig_cap": "1906, panama canal. roosevelt wears a hat woven in ecuador and the whole world calls it a panama hat 👒 country court. pick a side 🇵🇦 or 🇪🇨 👇 ai voices\n\n#countryballs #history #panamahat",
-   "tt_cap": "panama vs ecuador in country court 👒 who's right 👇 #countryballs #history #panamahat #storytime"
+   "yt_title": "Who Invented the Panama Hat: Panama or Ecuador? \ud83d\udc52 | Country Court",
+   "yt_desc": "1906, panama canal. roosevelt wears a hat woven in ecuador and the whole world calls it a panama hat. court ruled. who actually invented it? \ud83c\uddf5\ud83c\udde6 or \ud83c\uddea\ud83c\udde8 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #panamahat",
+   "ig_cap": "1906, panama canal. roosevelt wears a hat woven in ecuador and the whole world calls it a panama hat \ud83d\udc52 country court. pick a side \ud83c\uddf5\ud83c\udde6 or \ud83c\uddea\ud83c\udde8 \ud83d\udc47 ai voices\n\n#countryballs #history #panamahat",
+   "tt_cap": "panama vs ecuador in country court \ud83d\udc52 who's right \ud83d\udc47 #countryballs #history #panamahat #storytime"
   },
   "basketball": {
-   "yt_title": "Who Invented Basketball: USA or Canada? 🏀 | Country Court",
-   "yt_desc": "1891, springfield massachusetts. a canadian named james naismith nails peach baskets to a balcony. court ruled. who actually invented it? 🇺🇸 or 🇨🇦 👇\nai voices\n\n#shorts #countryballs #history #basketball",
-   "ig_cap": "1891, springfield massachusetts. a canadian named james naismith nails peach baskets to a balcony 🏀 country court. pick a side 🇺🇸 or 🇨🇦 👇 ai voices\n\n#countryballs #history #basketball",
-   "tt_cap": "usa vs canada in country court 🏀 who's right 👇 #countryballs #history #basketball #storytime"
+   "yt_title": "Who Invented Basketball: USA or Canada? \ud83c\udfc0 | Country Court",
+   "yt_desc": "1891, springfield massachusetts. a canadian named james naismith nails peach baskets to a balcony. court ruled. who actually invented it? \ud83c\uddfa\ud83c\uddf8 or \ud83c\udde8\ud83c\udde6 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #basketball",
+   "ig_cap": "1891, springfield massachusetts. a canadian named james naismith nails peach baskets to a balcony \ud83c\udfc0 country court. pick a side \ud83c\uddfa\ud83c\uddf8 or \ud83c\udde8\ud83c\udde6 \ud83d\udc47 ai voices\n\n#countryballs #history #basketball",
+   "tt_cap": "usa vs canada in country court \ud83c\udfc0 who's right \ud83d\udc47 #countryballs #history #basketball #storytime"
   },
   "caesar": {
-   "yt_title": "Who Invented Caesar Salad: Italy or Mexico? 🥗 | Country Court",
-   "yt_desc": "1924, tijuana. an italian chef named caesar cardini runs out of food on the fourth of july and throws a salad together. court ruled. who actually invented it? 🇮🇹 or 🇲🇽 👇\nai voices\n\n#shorts #countryballs #history #caesarsalad",
-   "ig_cap": "1924, tijuana. an italian chef named caesar cardini runs out of food on the fourth of july and throws a salad together 🥗 country court. pick a side 🇮🇹 or 🇲🇽 👇 ai voices\n\n#countryballs #history #caesarsalad",
-   "tt_cap": "italy vs mexico in country court 🥗 who's right 👇 #countryballs #history #caesarsalad #storytime"
+   "yt_title": "Who Invented Caesar Salad: Italy or Mexico? \ud83e\udd57 | Country Court",
+   "yt_desc": "1924, tijuana. an italian chef named caesar cardini runs out of food on the fourth of july and throws a salad together. court ruled. who actually invented it? \ud83c\uddee\ud83c\uddf9 or \ud83c\uddf2\ud83c\uddfd \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #caesarsalad",
+   "ig_cap": "1924, tijuana. an italian chef named caesar cardini runs out of food on the fourth of july and throws a salad together \ud83e\udd57 country court. pick a side \ud83c\uddee\ud83c\uddf9 or \ud83c\uddf2\ud83c\uddfd \ud83d\udc47 ai voices\n\n#countryballs #history #caesarsalad",
+   "tt_cap": "italy vs mexico in country court \ud83e\udd57 who's right \ud83d\udc47 #countryballs #history #caesarsalad #storytime"
   },
   "pavlova": {
-   "yt_title": "Who Invented the Pavlova: Australia or New Zealand? 🍰 | Country Court",
-   "yt_desc": "1926, a russian ballerina named anna pavlova tours australia and new zealand. both say they made her dessert first. court ruled. who actually invented it? 🇦🇺 or 🇳🇿 👇\nai voices\n\n#shorts #countryballs #history #pavlova",
-   "ig_cap": "1926, a russian ballerina named anna pavlova tours australia and new zealand. both say they made her dessert first 🍰 country court. pick a side 🇦🇺 or 🇳🇿 👇 ai voices\n\n#countryballs #history #pavlova",
-   "tt_cap": "australia vs new zealand in country court 🍰 who's right 👇 #countryballs #history #pavlova #storytime"
+   "yt_title": "Who Invented the Pavlova: Australia or New Zealand? \ud83c\udf70 | Country Court",
+   "yt_desc": "1926, a russian ballerina named anna pavlova tours australia and new zealand. both say they made her dessert first. court ruled. who actually invented it? \ud83c\udde6\ud83c\uddfa or \ud83c\uddf3\ud83c\uddff \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #pavlova",
+   "ig_cap": "1926, a russian ballerina named anna pavlova tours australia and new zealand. both say they made her dessert first \ud83c\udf70 country court. pick a side \ud83c\udde6\ud83c\uddfa or \ud83c\uddf3\ud83c\uddff \ud83d\udc47 ai voices\n\n#countryballs #history #pavlova",
+   "tt_cap": "australia vs new zealand in country court \ud83c\udf70 who's right \ud83d\udc47 #countryballs #history #pavlova #storytime"
   },
   "tikka": {
-   "yt_title": "Who Invented Chicken Tikka Masala: India or Scotland? 🍛 | Country Court",
-   "yt_desc": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry. court ruled. who actually invented it? 🇮🇳 or 🏴󠁧󠁢󠁳󠁣󠁴󠁿 👇\nai voices\n\n#shorts #countryballs #history #tikkamasala",
-   "ig_cap": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry 🍛 country court. pick a side 🇮🇳 or 🏴󠁧󠁢󠁳󠁣󠁴󠁿 👇 ai voices\n\n#countryballs #history #tikkamasala",
-   "tt_cap": "india vs scotland in country court 🍛 who's right 👇 #countryballs #history #tikkamasala #storytime"
+   "yt_title": "Who Invented Chicken Tikka Masala: India or Scotland? \ud83c\udf5b | Country Court",
+   "yt_desc": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry. court ruled. who actually invented it? \ud83c\uddee\ud83c\uddf3 or \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #tikkamasala",
+   "ig_cap": "1970s, glasgow. the story goes a chef named ali ahmed aslam makes a sauce for a customer whose chicken is too dry \ud83c\udf5b country court. pick a side \ud83c\uddee\ud83c\uddf3 or \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f \ud83d\udc47 ai voices\n\n#countryballs #history #tikkamasala",
+   "tt_cap": "india vs scotland in country court \ud83c\udf5b who's right \ud83d\udc47 #countryballs #history #tikkamasala #storytime"
   },
   "ketchup": {
-   "yt_title": "Who Invented Ketchup: China or USA? 🍅 | Country Court",
-   "yt_desc": "1812, philadelphia. a guy named james mease prints the first tomato ketchup recipe. but the word is way older than that. court ruled. who's actually right? 🇨🇳 or 🇺🇸 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #ketchup",
-   "ig_cap": "1812, philadelphia. a guy named james mease prints the first tomato ketchup recipe. but the word is way older than that 😭 country court. pick a side 🇨🇳 or 🇺🇸 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #ketchup",
-   "tt_cap": "china vs usa in country court 😭 who's right 👇 #countryballs #history #ketchup #storytime"
+   "yt_title": "Who Invented Ketchup: China or USA? \ud83c\udf45 | Country Court",
+   "yt_desc": "1812, philadelphia. a guy named james mease prints the first tomato ketchup recipe. but the word is way older than that. court ruled. who's actually right? \ud83c\udde8\ud83c\uddf3 or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #ketchup",
+   "ig_cap": "1812, philadelphia. a guy named james mease prints the first tomato ketchup recipe. but the word is way older than that \ud83d\ude2d country court. pick a side \ud83c\udde8\ud83c\uddf3 or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47 best answer gets a shoutout. ai voices\n\n#countryballs #history #ketchup",
+   "tt_cap": "china vs usa in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #ketchup #storytime"
   },
   "turkeybird": {
-   "yt_title": "Who Named the Turkey: Turkey or Mexico? 🦃 | Country Court",
-   "yt_desc": "1500s, constantinople. english merchants buy a bird from turkish traders. it wasn't even the same bird. court ruled. who's actually right? 🇹🇷 or 🇲🇽 👇\nai voices\n\n#shorts #countryballs #history #turkey",
-   "ig_cap": "1500s, constantinople. english merchants buy a bird from turkish traders. it wasn't even the same bird 😭 country court. pick a side 🇹🇷 or 🇲🇽 👇 ai voices\n\n#countryballs #history #turkey",
-   "tt_cap": "turkey vs mexico in country court 😭 who's right 👇 #countryballs #history #turkey #storytime"
+   "yt_title": "Who Named the Turkey: Turkey or Mexico? \ud83e\udd83 | Country Court",
+   "yt_desc": "1500s, constantinople. english merchants buy a bird from turkish traders. it wasn't even the same bird. court ruled. who's actually right? \ud83c\uddf9\ud83c\uddf7 or \ud83c\uddf2\ud83c\uddfd \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #turkey",
+   "ig_cap": "1500s, constantinople. english merchants buy a bird from turkish traders. it wasn't even the same bird \ud83d\ude2d country court. pick a side \ud83c\uddf9\ud83c\uddf7 or \ud83c\uddf2\ud83c\uddfd \ud83d\udc47 ai voices\n\n#countryballs #history #turkey",
+   "tt_cap": "turkey vs mexico in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #turkey #storytime"
   },
   "pastaappeal": {
-   "yt_title": "Who Invented Pasta: Italy or China? 🍝 | Country Court Appeal",
-   "yt_desc": "1154, sicily. a geographer named al-idrisi writes about mills making shiploads of dried pasta. italy appealed case 8. court ruled. who's actually right? 🇮🇹 or 🇨🇳 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #pasta",
-   "ig_cap": "1154, sicily. a geographer named al-idrisi writes about mills making shiploads of dried pasta. italy appealed case 8 😭 country court. pick a side 🇮🇹 or 🇨🇳 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #pasta",
-   "tt_cap": "italy vs china round 2 in country court 😭 who's right 👇 #countryballs #history #pasta #storytime"
+   "yt_title": "Who Invented Pasta: Italy or China? \ud83c\udf5d | Country Court Appeal",
+   "yt_desc": "1154, sicily. a geographer named al-idrisi writes about mills making shiploads of dried pasta. italy appealed case 8. court ruled. who's actually right? \ud83c\uddee\ud83c\uddf9 or \ud83c\udde8\ud83c\uddf3 \ud83d\udc47 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #pasta",
+   "ig_cap": "1154, sicily. a geographer named al-idrisi writes about mills making shiploads of dried pasta. italy appealed case 8 \ud83d\ude2d country court. pick a side \ud83c\uddee\ud83c\uddf9 or \ud83c\udde8\ud83c\uddf3 \ud83d\udc47 best answer gets a shoutout. ai voices\n\n#countryballs #history #pasta",
+   "tt_cap": "italy vs china round 2 in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #pasta #storytime"
   },
   "frenchthings": {
-   "yt_title": "Is Anything French Actually French? France or Germany? 🥖 | Country Court",
-   "yt_desc": "1814, germany. a horn player named heinrich stölzel puts valves on the horn. france is not having a good day. court ruled. who's actually right? 🇫🇷 or 🇩🇪 👇\nai voices\n\n#shorts #countryballs #history #frenchtoast",
-   "ig_cap": "1814, germany. a horn player named heinrich stölzel puts valves on the horn. france is not having a good day 😭 country court. pick a side 🇫🇷 or 🇩🇪 👇 ai voices\n\n#countryballs #history #frenchtoast",
-   "tt_cap": "france vs germany speed trial in country court 😭 who's right 👇 #countryballs #history #frenchtoast #storytime"
+   "yt_title": "Is Anything French Actually French? France or Germany? \ud83e\udd56 | Country Court",
+   "yt_desc": "1814, germany. a horn player named heinrich st\u00f6lzel puts valves on the horn. france is not having a good day. court ruled. who's actually right? \ud83c\uddeb\ud83c\uddf7 or \ud83c\udde9\ud83c\uddea \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #frenchtoast",
+   "ig_cap": "1814, germany. a horn player named heinrich st\u00f6lzel puts valves on the horn. france is not having a good day \ud83d\ude2d country court. pick a side \ud83c\uddeb\ud83c\uddf7 or \ud83c\udde9\ud83c\uddea \ud83d\udc47 ai voices\n\n#countryballs #history #frenchtoast",
+   "tt_cap": "france vs germany speed trial in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #frenchtoast #storytime"
   },
   "kiwi": {
-   "yt_title": "Who Invented Kiwi: China or New Zealand? 🥝 | Country Court",
-   "yt_desc": "1959, auckland. a fruit company needs a new name for the chinese gooseberry. their first idea was not great. court ruled. who's actually right? 🇨🇳 or 🇳🇿 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #kiwi",
-   "ig_cap": "1959, auckland. a fruit company needs a new name for the chinese gooseberry and their first pick was... melonette 😭 country court. pick a side 🇨🇳 or 🇳🇿 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #kiwi",
-   "tt_cap": "china vs new zealand over the kiwi in country court 😭 who's right 👇 #countryballs #history #kiwi #storytime"
+   "yt_title": "Who Invented Kiwi: China or New Zealand? \ud83e\udd5d | Country Court",
+   "yt_desc": "1959, auckland. a fruit company needs a new name for the chinese gooseberry. their first idea was not great. court ruled. who's actually right? \ud83c\udde8\ud83c\uddf3 or \ud83c\uddf3\ud83c\uddff \ud83d\udc47 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #kiwi",
+   "ig_cap": "1959, auckland. a fruit company needs a new name for the chinese gooseberry and their first pick was... melonette \ud83d\ude2d country court. pick a side \ud83c\udde8\ud83c\uddf3 or \ud83c\uddf3\ud83c\uddff \ud83d\udc47 best answer gets a shoutout. ai voices\n\n#countryballs #history #kiwi",
+   "tt_cap": "china vs new zealand over the kiwi in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #kiwi #storytime"
   },
   "tempura": {
-   "yt_title": "Who Invented Tempura: Japan or Portugal? 🍤 | Country Court",
-   "yt_desc": "1500s, nagasaki. portuguese missionaries show up with fried green beans in batter. japan is not ready for this. court ruled. who's actually right? 🇯🇵 or 🇵🇹 👇\nai voices\n\n#shorts #countryballs #history #tempura",
-   "ig_cap": "1500s, nagasaki. portuguese missionaries show up frying green beans in batter and japan's favorite food is never the same 😭 country court. pick a side 🇯🇵 or 🇵🇹 👇 ai voices\n\n#countryballs #history #tempura",
-   "tt_cap": "japan vs portugal over tempura in country court 😭 who's right 👇 #countryballs #history #tempura #storytime"
+   "yt_title": "Who Invented Tempura: Japan or Portugal? \ud83c\udf64 | Country Court",
+   "yt_desc": "1500s, nagasaki. portuguese missionaries show up with fried green beans in batter. japan is not ready for this. court ruled. who's actually right? \ud83c\uddef\ud83c\uddf5 or \ud83c\uddf5\ud83c\uddf9 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #tempura",
+   "ig_cap": "1500s, nagasaki. portuguese missionaries show up frying green beans in batter and japan's favorite food is never the same \ud83d\ude2d country court. pick a side \ud83c\uddef\ud83c\uddf5 or \ud83c\uddf5\ud83c\uddf9 \ud83d\udc47 ai voices\n\n#countryballs #history #tempura",
+   "tt_cap": "japan vs portugal over tempura in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #tempura #storytime"
   },
   "croissantappeal": {
-   "yt_title": "Who Made the Croissant: France or Austria? 🥐 | Country Court Appeal",
-   "yt_desc": "early 1900s, paris. french bakers swap the kipferl's bread dough for flaky butter layers. france appealed case 4. court ruled. who's actually right? 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #croissant",
-   "ig_cap": "1839, paris. an austrian guy named august zang opens a vienna bakery and sells kipferl. decades later french bakers fold butter in and call it a croissant. so whose is it really? 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
-   "tt_cap": "france appealed the croissant case in country court 😭 who's right 👇 #countryballs #history #croissant #storytime",
-   "ig_cap_old": "early 1900s, paris. french bakers give the austrian kipferl flaky butter layers. france appealed case 4 😭 country court. pick a side 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
+   "yt_title": "Who Made the Croissant: France or Austria? \ud83e\udd50 | Country Court Appeal",
+   "yt_desc": "early 1900s, paris. french bakers swap the kipferl's bread dough for flaky butter layers. france appealed case 4. court ruled. who's actually right? \ud83c\uddeb\ud83c\uddf7 or \ud83c\udde6\ud83c\uddf9 \ud83d\udc47 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #croissant",
+   "ig_cap": "1839, paris. an austrian guy named august zang opens a vienna bakery and sells kipferl. decades later french bakers fold butter in and call it a croissant. so whose is it really? \ud83c\uddeb\ud83c\uddf7 or \ud83c\udde6\ud83c\uddf9 \ud83d\udc47 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
+   "tt_cap": "france appealed the croissant case in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #croissant #storytime",
+   "ig_cap_old": "early 1900s, paris. french bakers give the austrian kipferl flaky butter layers. france appealed case 4 \ud83d\ude2d country court. pick a side \ud83c\uddeb\ud83c\uddf7 or \ud83c\udde6\ud83c\uddf9 \ud83d\udc47 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
    "status": "retired_old_look"
   },
   "fakenames": {
-   "yt_title": "Whose Name Is Lying: Germany or USA? 🤥 | Country Court",
-   "yt_desc": "1892, germany. a game company puts halma on a star board. america renames it chinese checkers. speed trial. who's actually right? 🇩🇪 or 🇺🇸 👇\nai voices\n\n#shorts #countryballs #history #chinesecheckers",
-   "ig_cap": "1892, germany. a game company puts halma on a star board and america calls it chinese checkers 😭 country court speed trial. pick a side 🇩🇪 or 🇺🇸 👇 ai voices\n\n#countryballs #history #chinesecheckers",
-   "tt_cap": "germany vs usa speed trial in country court 😭 who's right 👇 #countryballs #history #chinesecheckers #storytime",
+   "yt_title": "Whose Name Is Lying: Germany or USA? \ud83e\udd25 | Country Court",
+   "yt_desc": "1892, germany. a game company puts halma on a star board. america renames it chinese checkers. speed trial. who's actually right? \ud83c\udde9\ud83c\uddea or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #chinesecheckers",
+   "ig_cap": "1892, germany. a game company puts halma on a star board and america calls it chinese checkers \ud83d\ude2d country court speed trial. pick a side \ud83c\udde9\ud83c\uddea or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47 ai voices\n\n#countryballs #history #chinesecheckers",
+   "tt_cap": "germany vs usa speed trial in country court \ud83d\ude2d who's right \ud83d\udc47 #countryballs #history #chinesecheckers #storytime",
    "status": "retired_old_look"
   },
   "christmastree": {
-   "yt_title": "Who Had the First Christmas Tree? Estonia vs Latvia 🎄 | Country Court",
-   "yt_desc": "tallinn says 1441. riga says 1510. same party guild set up both trees, then set them on fire. the oldest written record is somewhere else entirely. who should get it? 🇪🇪 or 🇱🇻 👇\nai voices\n\n#shorts #countryballs #history #christmas",
-   "ig_cap": "tallinn says 1441, riga says 1510, and the same guild of party merchants set up both trees then burned them 🎄 the oldest written record isn't from either. who gets it? 🇪🇪 or 🇱🇻 👇 ai voices\n\n#countryballs #history #christmas #christmastree",
-   "tt_cap": "the first christmas tree got set on fire. twice. estonia vs latvia in country court 🎄 #countryballs #history #christmas #storytime",
+   "yt_title": "Who Had the First Christmas Tree? Estonia vs Latvia \ud83c\udf84 | Country Court",
+   "yt_desc": "tallinn says 1441. riga says 1510. same party guild set up both trees, then set them on fire. the oldest written record is somewhere else entirely. who should get it? \ud83c\uddea\ud83c\uddea or \ud83c\uddf1\ud83c\uddfb \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #christmas",
+   "ig_cap": "tallinn says 1441, riga says 1510, and the same guild of party merchants set up both trees then burned them \ud83c\udf84 the oldest written record isn't from either. who gets it? \ud83c\uddea\ud83c\uddea or \ud83c\uddf1\ud83c\uddfb \ud83d\udc47 ai voices\n\n#countryballs #history #christmas #christmastree",
+   "tt_cap": "the first christmas tree got set on fire. twice. estonia vs latvia in country court \ud83c\udf84 #countryballs #history #christmas #storytime",
    "len_band": "30",
    "rules": "dec19",
    "note": "older version (old voice/face render). superseded or held for redo, don't post"
   },
   "santabones": {
-   "yt_title": "Who Owns Santa's Bones? Turkey vs Italy 🎅 | Country Court",
-   "yt_desc": "in 1087, 47 sailors from bari took st nicholas's bones from myra, which is in turkey today. turkey asked for them back in 2009. and italy doesn't even have all of him. who should keep santa? 🇹🇷 or 🇮🇹 👇\nai voices\n\n#shorts #countryballs #history #santa",
-   "ig_cap": "in 1087, 47 sailors from bari took st nicholas's bones from myra (turkey today). turkey asked for them back in 2009 🎅 plot twist, italy doesn't even have all of him. who keeps santa? 🇹🇷 or 🇮🇹 👇 ai voices\n\n#countryballs #history #santa #christmas",
-   "tt_cap": "italy literally has santa's bones. turkey wants them back 🎅 country court #countryballs #history #santa #storytime",
+   "yt_title": "Who Owns Santa's Bones? Turkey vs Italy \ud83c\udf85 | Country Court",
+   "yt_desc": "in 1087, 47 sailors from bari took st nicholas's bones from myra, which is in turkey today. turkey asked for them back in 2009. and italy doesn't even have all of him. who should keep santa? \ud83c\uddf9\ud83c\uddf7 or \ud83c\uddee\ud83c\uddf9 \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #santa",
+   "ig_cap": "in 1087, 47 sailors from bari took st nicholas's bones from myra (turkey today). turkey asked for them back in 2009 \ud83c\udf85 plot twist, italy doesn't even have all of him. who keeps santa? \ud83c\uddf9\ud83c\uddf7 or \ud83c\uddee\ud83c\uddf9 \ud83d\udc47 ai voices\n\n#countryballs #history #santa #christmas",
+   "tt_cap": "italy literally has santa's bones. turkey wants them back \ud83c\udf85 country court #countryballs #history #santa #storytime",
    "len_band": "30",
    "rules": "dec19",
    "note": "older version (old voice/face render). superseded or held for redo, don't post"
   },
   "christmastreegz": {
-   "yt_title": "Who Had the First Christmas Tree? Estonia vs Latvia 🎄 | Country Court",
-   "yt_desc": "tallinn says 1441. riga says 1510. a blackheads guild in each city set up a tree, then set it on fire. and the oldest written record isn't from either one. who should get it? 🇪🇪 or 🇱🇻 👇\nai voices\n\n#shorts #countryballs #history #christmas",
-   "ig_cap": "tallinn says 1441, riga says 1510, and in both cities a guild of single merchants set up the tree then burned it 🎄 the oldest written record isn't from either. who gets it? 🇪🇪 or 🇱🇻 👇 ai voices\n\n#countryballs #history #christmas #christmastree",
-   "tt_cap": "the first christmas tree got set on fire. twice. estonia vs latvia in country court 🎄 ai voices #countryballs #history #christmas",
+   "yt_title": "Who Had the First Christmas Tree? Estonia vs Latvia \ud83c\udf84 | Country Court",
+   "yt_desc": "tallinn says 1441. riga says 1510. a blackheads guild in each city set up a tree, then set it on fire. and the oldest written record isn't from either one. who should get it? \ud83c\uddea\ud83c\uddea or \ud83c\uddf1\ud83c\uddfb \ud83d\udc47\nai voices\n\n#shorts #countryballs #history #christmas",
+   "ig_cap": "tallinn says 1441, riga says 1510, and in both cities a guild of single merchants set up the tree then burned it \ud83c\udf84 the oldest written record isn't from either. who gets it? \ud83c\uddea\ud83c\uddea or \ud83c\uddf1\ud83c\uddfb \ud83d\udc47 ai voices\n\n#countryballs #history #christmas #christmastree",
+   "tt_cap": "the first christmas tree got set on fire. twice. estonia vs latvia in country court \ud83c\udf84 ai voices #countryballs #history #christmas",
    "len_band": "30",
    "rules": "dec19"
   },
   "bestcars": {
-   "yt_title": "Who Makes the Best Cars? Germany vs Japan 🚗 | Country Court",
-   "yt_desc": "karl benz built the first gas car in 1886. toyota has sold the most cars in the world six years straight. and ferrari's last f1 team title was 2008. who makes the best cars? 🇩🇪 or 🇯🇵 👇\nai voices\n\n#shorts #countryballs #cars #ferrari",
-   "ig_cap": "germany built the first gas car in 1886. toyota has been the world's top seller six years running 🚗 and ferrari has 16 f1 team titles... the last one in 2008. who makes the best cars? 🇩🇪 or 🇯🇵 👇 ai voices\n\n#countryballs #cars #toyota #ferrari",
-   "tt_cap": "germany invented the gas car. japan sells the most. italy has the posters 🚗 who's right 👇 ai voices #countryballs #cars #ferrari",
+   "yt_title": "Who Makes the Best Cars? Germany vs Japan \ud83d\ude97 | Country Court",
+   "yt_desc": "karl benz built the first gas car in 1886. toyota has sold the most cars in the world six years straight. and ferrari's last f1 team title was 2008. who makes the best cars? \ud83c\udde9\ud83c\uddea or \ud83c\uddef\ud83c\uddf5 \ud83d\udc47\nai voices\n\n#shorts #countryballs #cars #ferrari",
+   "ig_cap": "germany built the first gas car in 1886. toyota has been the world's top seller six years running \ud83d\ude97 and ferrari has 16 f1 team titles... the last one in 2008. who makes the best cars? \ud83c\udde9\ud83c\uddea or \ud83c\uddef\ud83c\uddf5 \ud83d\udc47 ai voices\n\n#countryballs #cars #toyota #ferrari",
+   "tt_cap": "germany invented the gas car. japan sells the most. italy has the posters \ud83d\ude97 who's right \ud83d\udc47 ai voices #countryballs #cars #ferrari",
    "len_band": "30",
    "format": "battle"
   },
   "mulledwine": {
-   "yt_title": "Who Made Mulled Wine? Germany vs Sweden 🍷 | Country Court",
-   "yt_desc": "the oldest known glühwein mug belonged to a german count around 1420. sweden puts raisins and almonds in its glögg. but the romans had spiced wine in their cookbook way before both. whose mulled wine is it? 🇩🇪 or 🇸🇪 👇\nai voices\n\n#shorts #countryballs #mulledwine #christmas",
-   "ig_cap": "the oldest known glühwein mug? a german count's, around 1420 🍷 sweden says glögg with raisins and almonds is the real one. whose is it? 🇩🇪 or 🇸🇪 👇 ai voices\n\n#countryballs #mulledwine #gluhwein #christmas",
-   "tt_cap": "germany has the oldest mug. sweden has the raisins. rome has the receipt 🍷 whose is it 👇 ai voices #countryballs #mulledwine #christmas",
+   "yt_title": "Who Made Mulled Wine? Germany vs Sweden \ud83c\udf77 | Country Court",
+   "yt_desc": "the oldest known gl\u00fchwein mug belonged to a german count around 1420. sweden puts raisins and almonds in its gl\u00f6gg. but the romans had spiced wine in their cookbook way before both. whose mulled wine is it? \ud83c\udde9\ud83c\uddea or \ud83c\uddf8\ud83c\uddea \ud83d\udc47\nai voices\n\n#shorts #countryballs #mulledwine #christmas",
+   "ig_cap": "the oldest known gl\u00fchwein mug? a german count's, around 1420 \ud83c\udf77 sweden says gl\u00f6gg with raisins and almonds is the real one. whose is it? \ud83c\udde9\ud83c\uddea or \ud83c\uddf8\ud83c\uddea \ud83d\udc47 ai voices\n\n#countryballs #mulledwine #gluhwein #christmas",
+   "tt_cap": "germany has the oldest mug. sweden has the raisins. rome has the receipt \ud83c\udf77 whose is it \ud83d\udc47 ai voices #countryballs #mulledwine #christmas",
    "len_band": "20",
    "format": "speed_trial"
   },
   "eggnog": {
-   "yt_title": "Who Invented Eggnog? UK vs USA 🥛 | Country Court",
-   "yt_desc": "eggnog comes from posset, a medieval british drink. but the word eggnog looks american, and west point had an actual eggnog riot in 1826. whose drink is it? 🇬🇧 or 🇺🇸 👇\nshoutout @JephthahGaba\nai voices\n\n#shorts #countryballs #eggnog #christmas",
-   "ig_cap": "eggnog started as posset, a medieval british drink monks had with eggs 🥛 then america named it, added rum and had a riot over it in 1826. whose is it really? 🇬🇧 or 🇺🇸 👇 ai voices\n\n#countryballs #eggnog #christmas #history",
-   "tt_cap": "britain made posset. america added rum and started a riot 🥛 whose eggnog is it 👇 ai voices #countryballs #eggnog #christmas",
+   "yt_title": "Who Invented Eggnog? UK vs USA \ud83e\udd5b | Country Court",
+   "yt_desc": "eggnog comes from posset, a medieval british drink. but the word eggnog looks american, and west point had an actual eggnog riot in 1826. whose drink is it? \ud83c\uddec\ud83c\udde7 or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47\nshoutout @JephthahGaba\nai voices\n\n#shorts #countryballs #eggnog #christmas",
+   "ig_cap": "eggnog started as posset, a medieval british drink monks had with eggs \ud83e\udd5b then america named it, added rum and had a riot over it in 1826. whose is it really? \ud83c\uddec\ud83c\udde7 or \ud83c\uddfa\ud83c\uddf8 \ud83d\udc47 ai voices\n\n#countryballs #eggnog #christmas #history",
+   "tt_cap": "britain made posset. america added rum and started a riot \ud83e\udd5b whose eggnog is it \ud83d\udc47 ai voices #countryballs #eggnog #christmas",
    "len_band": "30",
    "format": "shoutout"
   },
   "kingcake": {
-   "yt_title": "Who Made the King Cake? France vs Spain 👑 | Country Court",
-   "yt_desc": "in spain, if you find the bean in the roscón you pay for the cake. in france the bean makes you king. and the bean trick goes back to roman saturnalia. whose king cake is it? 🇫🇷 or 🇪🇸 👇\nai voices\n\n#shorts #countryballs #kingcake #epiphany",
-   "ig_cap": "in spain, find the bean in the king cake and you pay for the whole cake 👑 in france it makes you king. the bean trick is roman. whose king cake wins? 🇫🇷 or 🇪🇸 👇 ai voices\n\n#countryballs #kingcake #galettedesrois #roscondereyes",
-   "tt_cap": "spain: find the bean, pay for the cake. france: find the bean, you're king 👑 who's right 👇 ai voices #countryballs #kingcake #epiphany",
+   "yt_title": "Who Made the King Cake? France vs Spain \ud83d\udc51 | Country Court",
+   "yt_desc": "in spain, if you find the bean in the rosc\u00f3n you pay for the cake. in france the bean makes you king. and the bean trick goes back to roman saturnalia. whose king cake is it? \ud83c\uddeb\ud83c\uddf7 or \ud83c\uddea\ud83c\uddf8 \ud83d\udc47\nai voices\n\n#shorts #countryballs #kingcake #epiphany",
+   "ig_cap": "in spain, find the bean in the king cake and you pay for the whole cake \ud83d\udc51 in france it makes you king. the bean trick is roman. whose king cake wins? \ud83c\uddeb\ud83c\uddf7 or \ud83c\uddea\ud83c\uddf8 \ud83d\udc47 ai voices\n\n#countryballs #kingcake #galettedesrois #roscondereyes",
+   "tt_cap": "spain: find the bean, pay for the cake. france: find the bean, you're king \ud83d\udc51 who's right \ud83d\udc47 ai voices #countryballs #kingcake #epiphany",
    "len_band": "60",
    "format": "courtroom"
   }
@@ -817,7 +817,7 @@
    "date": "2026-12-21",
    "time": "12:00",
    "slug": "xmas_tree",
-   "status": "metricool:477667455",
+   "status": "draft_tt_under60s",
    "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude; backup 12-21T02:3xZ: id updated to fixed-tree post (old id no longer in Metricool)"
   },
   {
@@ -833,7 +833,7 @@
    "date": "2026-12-21",
    "time": "15:00",
    "slug": "xmas_santabones",
-   "status": "metricool:477360077",
+   "status": "draft_tt_under60s",
    "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
   },
   {
@@ -856,8 +856,8 @@
    "pf": "tt",
    "date": "2026-12-21",
    "time": "18:00",
-   "slug": "xmas_whatif_rudolph",
-   "status": "metricool:477360111",
+   "slug": "tt_xmas_mon (tree+santabones+whatif_rudolph, 70s)",
+   "status": "metricool:477806377",
    "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude"
   },
   {
