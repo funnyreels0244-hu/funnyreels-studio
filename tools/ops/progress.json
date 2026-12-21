@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T04:40Z",
+ "updated": "2026-12-21T06:11Z",
  "tasks": [
   {
    "id": "village_up",
@@ -46,9 +46,9 @@
    "id": "tue_videos",
    "name": "Tuesday's 3 videos (England bans Christmas, red Santa court, What if Ep 2)",
    "who": "Production",
-   "state": "doing",
-   "pct": 70,
-   "note": "New voices done (5-8 takes per line, AI listener picked each; England uses a livelier copy of the same voice). Hooks are now claims, not questions. Layout fixes after the longer lines. Final renders running, then loudness/visual checks + AI critic."
+   "state": "waiting",
+   "pct": 95,
+   "note": "All 3 videos + the 93 s TikTok cut are built and checked (loudness, peaks, no text over faces, no frozen shots). AI critic: 8.1 / 8.2 / 8.2, just under the 8.5 bar (weakest: endings 7.5). AI listeners still hear the voices as AI. Waiting for Asem/coordinator to decide: post as is or rework endings."
   },
   {
    "id": "wed_sat",
