@@ -1,0 +1,26 @@
+{
+ "score": 6.8,
+ "verdict": "The decision to keep the current route is reasonably cautious given the unstable judge results and pitch shifts, but it prematurely dismisses idx50 while explicitly admitting that the discriminating judge model failed to evaluate it.",
+ "arguments_against": [
+  "Inconsistent judge models across rounds heavily skew the comparisons: Round 1 used both flash-preview and flash-lite, while Round 2 completely lost flash-preview, making the round-over-round comparisons apples-to-oranges.",
+  "The decision admits that idx50 was never judged by the more discriminating judge model (flash-preview) due to API errors, yet penalizes and rejects it anyway.",
+  "Massive variance in the judging panel itself (cur reel scored 4.5 in Round 1 versus 9.1 in Round 2 on identical files) proves the evaluation metric is too noisy to definitively reject alternatives.",
+  "The compute cost argument against IndexTTS-2 (~2.5 CPU-min per take vs under a minute) is trivial for production pipelines and does not justify staying on a lower-scoring voice route.",
+  "Sample size is extremely small (only 6 lines), and human listeners were entirely dropped in favor of flaky LLM judges."
+ ],
+ "rule_breaks": [
+  "None explicitly violated within the provided text, though the logic breaks its own condition by rejecting idx50 without the required judge model data."
+ ],
+ "missing_evidence": [
+  "Results for idx50 evaluated by the flash-preview model after the quota reset at 08:00 UTC.",
+  "Human listening validation to back up or refute the wildly swinging LLM judge scores."
+ ],
+ "fixes_for_9_5": [
+  "Wait for the flash-preview quota to reset, rerun the cur vs idx50 comparison with both judge models, and condition the final decision on that specific output."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/decisions/voice_route_dec21.md",
+ "_kind": "decision",
+ "_tag": "r1"
+}
