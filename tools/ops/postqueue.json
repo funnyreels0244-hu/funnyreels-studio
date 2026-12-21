@@ -150,13 +150,15 @@
    "yt_desc": "early 1900s, paris. french bakers swap the kipferl's bread dough for flaky butter layers. france appealed case 4. court ruled. who's actually right? 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout.\nai voices\n\n#shorts #countryballs #history #croissant",
    "ig_cap": "1839, paris. an austrian guy named august zang opens a vienna bakery and sells kipferl. decades later french bakers fold butter in and call it a croissant. so whose is it really? 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
    "tt_cap": "france appealed the croissant case in country court 😭 who's right 👇 #countryballs #history #croissant #storytime",
-   "ig_cap_old": "early 1900s, paris. french bakers give the austrian kipferl flaky butter layers. france appealed case 4 😭 country court. pick a side 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant"
+   "ig_cap_old": "early 1900s, paris. french bakers give the austrian kipferl flaky butter layers. france appealed case 4 😭 country court. pick a side 🇫🇷 or 🇦🇹 👇 best answer gets a shoutout. ai voices\n\n#countryballs #history #croissant",
+   "status": "retired_old_look"
   },
   "fakenames": {
    "yt_title": "Whose Name Is Lying: Germany or USA? 🤥 | Country Court",
    "yt_desc": "1892, germany. a game company puts halma on a star board. america renames it chinese checkers. speed trial. who's actually right? 🇩🇪 or 🇺🇸 👇\nai voices\n\n#shorts #countryballs #history #chinesecheckers",
    "ig_cap": "1892, germany. a game company puts halma on a star board and america calls it chinese checkers 😭 country court speed trial. pick a side 🇩🇪 or 🇺🇸 👇 ai voices\n\n#countryballs #history #chinesecheckers",
-   "tt_cap": "germany vs usa speed trial in country court 😭 who's right 👇 #countryballs #history #chinesecheckers #storytime"
+   "tt_cap": "germany vs usa speed trial in country court 😭 who's right 👇 #countryballs #history #chinesecheckers #storytime",
+   "status": "retired_old_look"
   },
   "christmastree": {
    "yt_title": "Who Had the First Christmas Tree? Estonia vs Latvia 🎄 | Country Court",
@@ -611,14 +613,16 @@
    "time": "18:00",
    "pf": "yt",
    "slug": "croissantappeal",
-   "status": "held_old_look"
+   "status": "retired_old_look",
+   "note": "Asem Dec 20 7:36 PM: let it go (old 2D look). Not deleted."
   },
   {
    "date": "2026-12-22",
    "time": "10:00",
    "pf": "yt",
    "slug": "fakenames",
-   "status": "held_old_look"
+   "status": "retired_old_look",
+   "note": "Asem Dec 20 7:36 PM: let it go (old 2D look). Not deleted."
   },
   {
    "date": "2026-12-19",
@@ -639,16 +643,18 @@
    "time": "18:00",
    "pf": "ig",
    "slug": "croissantappeal",
-   "status": "pending",
-   "gate_note": "2026-12-19T22:59:24Z: not posted, open debate under 9.5 (DEBATE.md gate); no other ungated ig case queued"
+   "status": "retired_old_look",
+   "gate_note": "2026-12-19T22:59:24Z: not posted, open debate under 9.5 (DEBATE.md gate); no other ungated ig case queued",
+   "note": "Asem Dec 20 7:36 PM: let it go (old 2D look). Not deleted."
   },
   {
    "date": "2026-12-20",
    "time": "10:00",
    "pf": "ig",
    "slug": "fakenames",
-   "status": "pending",
-   "gate_note": "2026-12-20T14:52:54Z: held again at 10:00 slot, open debate C-20261219-3 at 4 (gate); no ungated swap (croissantappeal 7, others past approved_through)"
+   "status": "retired_old_look",
+   "gate_note": "2026-12-20T14:52:54Z: held again at 10:00 slot, open debate C-20261219-3 at 4 (gate); no ungated swap (croissantappeal 7, others past approved_through)",
+   "note": "Asem Dec 20 7:36 PM: let it go (old 2D look). Not deleted."
   },
   {
    "pf": "tt",
