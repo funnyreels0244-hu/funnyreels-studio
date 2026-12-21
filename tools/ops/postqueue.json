@@ -867,6 +867,48 @@
    "slug": "xmas_teaser",
    "status": "metricool:477354823+story:477354837",
    "note": "teaser approved by Asem Dec 20 1:48 PM"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-22",
+   "time": "10:00",
+   "slug": "xmas_banned",
+   "status": "metricool:478083325"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-22",
+   "time": "13:00",
+   "slug": "xmas_cokesanta",
+   "status": "metricool:478083362"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "slug": "xmas_whatif_tree",
+   "status": "metricool:478083400"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "slug": "xmas_banned",
+   "status": "metricool:478083866"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "slug": "xmas_whatif_tree",
+   "status": "metricool:478083876"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "slug": "tt_xmas_tue (banned+cokesanta+whatif_tree, 93s)",
+   "status": "metricool:478083935"
   }
  ],
  "tt_used": [
