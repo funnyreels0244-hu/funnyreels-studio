@@ -39,3 +39,18 @@ The village page shows tools/ops/progress.json as a task bar. When you start, ad
 Read Project doc claude/RULEBOOK.md (Asem's rules from our whole history) before acting; it wins over older docs, and Asem's newest words win over it.
 When you update your entry in tools/ops/village.json, ALSO fill (short lines, honest, with numbers where you have them):
 "good": [what's working], "bad": [what's not working], "approve": [{"what": "...", "recommend": "yes|no", "why": "..."}] (only things that truly need Asem's OK), "looks_good": [...], "looks_bad": [...] (for anything visual you checked). Max 4 items each. Empty list if nothing. Never invent.
+
+
+## MAYOR'S ORDERS + POWER (Asem, Dec 20)
+- At the start of every run, read tools/ops/orders.json and find your own entry (by your village key). Do your "order" first.
+- Stay inside your power: "budget" is a soft cap on tool calls for the run. Low-power workers do the small job and stop; never wander into extra research. Never do anything in "may_not".
+- As your LAST step, put a one-line reply in village.json workers.<your key>.reply_to_mayor (what you did about the order, with a number).
+
+## YES/NO INBOX (Asem, Dec 20)
+- Asem taps Yes or No on "Approve or not?" items in the village. Each tap is a file in tools/ops/answers/ (what, from, answer, at, handled).
+- The Mayor and Claude read new files (handled:false), act on them, then set handled:true and add "done": "<what happened>". Never delete them.
+- Only act on an answer that matches an item you or another worker actually asked about.
+
+## ALL-TIME COUNTS (Asem, Dec 20)
+- workers.youtube/instagram/tiktok in village.json get a "stats" object: {"subscribers" or "followers", "views", "likes", "comments", "videos", "since": "<first post date>", "as_of": "<UTC ISO>"}: all-time totals, numbers only, never guessed (leave a field out if you can't get it).
+- The Analyst fills all three every morning. The posting workers may refresh their own when they already have the numbers.
