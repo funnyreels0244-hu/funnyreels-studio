@@ -130,7 +130,7 @@ export default {
     }
     if (i === 6 && t > c.W(6, /violations/)) K.stamp('REJECTED', t, c.W(6, /violations/), { y: 1720, size: 110, rot: -6, col: '#ff5a4a' });
     if (i === 8 && t > c.W(8, /hired/)) K.stamp('HIRED', t, c.W(8, /hired/), { y: 1720, size: 120, rot: -6, col: '#4ade80' });
-    if (sh.set === 'alt' && i === 5) c.place('NO SAINT NICHOLAS · NO SANTA', t, WOB1 + 0.25, S(6) - 0.08, 640);
+    if (sh.set === 'alt' && i === 5) c.place('NO SAINT NICHOLAS · NO SANTA', t, WOB1 + 0.25, S(6) - 0.08, 330);
     if (t > CLUNK) { const [x, y] = K.scr(V(LEVER[0], LEVER[1] + 0.6, LEVER[2])); K.burst(K.clamp(x, 220, 860), K.clamp(y, 900, 1350), (t - CLUNK) / 0.3, 'CLUNK!', { s: 0.8 }); }
     if (t > T - 1.25) K.hookText(['NEXT: WHAT IF...', '*NO CHICKEN CHRISTMAS?*'], { y: 400, size: 88, box: true, a: smooth(T - 1.25, T - 1.1, t) });
   },
