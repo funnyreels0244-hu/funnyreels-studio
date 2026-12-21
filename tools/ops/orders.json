@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:15:00Z",
+ "updated": "2026-12-21T02:30:00Z",
  "note": "Claude (the mayor in chat) sets each worker's order and power. Workers read their own entry at the start of every run, stay inside the budget, and write a one-line reply to village.json workers.<key>.reply_to_mayor.",
  "workers": [
   {
@@ -75,7 +75,7 @@
    "name": "Critic (4x a day)",
    "power": "medium",
    "budget": "~30 tool calls",
-   "order": "Review the next 24 h of posts; argue with proof, close at 8.5+ this week.",
+   "order": "Review the next 24 h of posts; Christmas bar is 8.5. Flag any TikTok under 60 s.",
    "may": [
     "open/close debates"
    ],
@@ -137,7 +137,7 @@
    "name": "TikTok Stage (4:17 AM)",
    "power": "low",
    "budget": "~15 tool calls",
-   "order": "Christmas posts are pre-scheduled in Metricool; only verify and report.",
+   "order": "Christmas TikToks are pre-scheduled in Metricool: ONE 60s+ compilation a day at 6pm (Asem: always earn). Only verify and report; never post anything under 60 s.",
    "may": [
     "read-back checks",
     "update its village entry"
