@@ -1,0 +1,46 @@
+routes judged: ['cur', 'idx', 'idx25', 'idx50']
+[gemini-3-flash-preview] quota exhausted -> next model in family gemini-3-flash-preview: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+line None L1 0 None
+line None L1 1 None
+line None L2 0 None
+line None L2 1 None
+line None L3 0 None
+line None L3 1 None
+line None L4 0 None
+line None L4 1 None
+line None L5 0 None
+line None L5 1 None
+line None L6 0 None
+line None L6 1 None
+reel None idx25 {'sounds_human_not_ai': None, 'overall_voices': None}
+reel None human_ref {'sounds_human_not_ai': None, 'overall_voices': None}
+reel None cur {'sounds_human_not_ai': None, 'overall_voices': None}
+reel None idx {'sounds_human_not_ai': None, 'overall_voices': None}
+reel None idx50 {'sounds_human_not_ai': None, 'overall_voices': None}
+line gemini-3.5-flash-lite L1 0 idx25
+line gemini-3.5-flash-lite L1 1 idx50
+line gemini-3.5-flash-lite L2 0 idx50
+line gemini-3.5-flash-lite L2 1 idx
+line gemini-3.5-flash-lite L3 0 idx50
+line gemini-3.5-flash-lite L3 1 idx50
+line gemini-3.5-flash-lite L4 0 cur
+line gemini-3.5-flash-lite L4 1 cur
+line gemini-3.5-flash-lite L5 0 idx25
+line gemini-3.5-flash-lite L5 1 idx
+line gemini-3.5-flash-lite L6 0 cur
+line gemini-3.5-flash-lite L6 1 cur
+reel gemini-3.5-flash-lite human_ref {'sounds_human_not_ai': 9.5, 'overall_voices': 9.3}
+reel gemini-3.5-flash-lite idx {'sounds_human_not_ai': 5.0, 'overall_voices': 5.4}
+reel gemini-3.5-flash-lite idx25 {'sounds_human_not_ai': 5.0, 'overall_voices': 5.0}
+reel gemini-3.5-flash-lite cur {'sounds_human_not_ai': 9.2, 'overall_voices': 9.1}
+reel gemini-3.5-flash-lite idx50 {'sounds_human_not_ai': 9.2, 'overall_voices': 9.1}
+| route | line voice_actor | line overall | best votes | reel sounds human | reel overall |
+|---|---|---|---|---|---|
+| cur | 5.1 | 5.74 | 4/12 | 9.2 | 9.1 |
+| idx | 4.38 | 4.94 | 2/12 | 5.0 | 5.4 |
+| idx25 | 4.88 | 5.47 | 2/12 | 5.0 | 5.0 |
+| idx50 | 5.08 | 5.53 | 4/12 | 9.2 | 9.1 |
+| human_ref | None | None | 0/12 | 9.5 | 9.3 |

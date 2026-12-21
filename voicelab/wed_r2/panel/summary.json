@@ -1,0 +1,108 @@
+{
+ "routes": [
+  "cur",
+  "idx",
+  "idx25",
+  "idx50"
+ ],
+ "models": [
+  null,
+  "gemini-3.5-flash-lite"
+ ],
+ "per_route": {
+  "cur": {
+   "line_voice_actor": 5.1,
+   "line_acting": 5.96,
+   "line_glitch_free": 6.38,
+   "line_overall": 5.74,
+   "line_n": 12,
+   "best_votes": 4,
+   "reel_human": 9.2,
+   "reel_overall": 9.1,
+   "reel_n": 1
+  },
+  "idx": {
+   "line_voice_actor": 4.38,
+   "line_acting": 5.17,
+   "line_glitch_free": 5.33,
+   "line_overall": 4.94,
+   "line_n": 12,
+   "best_votes": 2,
+   "reel_human": 5.0,
+   "reel_overall": 5.4,
+   "reel_n": 1
+  },
+  "idx25": {
+   "line_voice_actor": 4.88,
+   "line_acting": 5.75,
+   "line_glitch_free": 5.96,
+   "line_overall": 5.47,
+   "line_n": 12,
+   "best_votes": 2,
+   "reel_human": 5.0,
+   "reel_overall": 5.0,
+   "reel_n": 1
+  },
+  "idx50": {
+   "line_voice_actor": 5.08,
+   "line_acting": 5.75,
+   "line_glitch_free": 6.0,
+   "line_overall": 5.53,
+   "line_n": 12,
+   "best_votes": 4,
+   "reel_human": 9.2,
+   "reel_overall": 9.1,
+   "reel_n": 1
+  },
+  "human_ref": {
+   "line_voice_actor": null,
+   "line_acting": null,
+   "line_glitch_free": null,
+   "line_overall": null,
+   "line_n": 0,
+   "best_votes": 0,
+   "reel_human": 9.5,
+   "reel_overall": 9.3,
+   "reel_n": 1
+  }
+ },
+ "line_calls": 12,
+ "best_votes_by_line": {
+  "L1": {
+   "cur": 0,
+   "idx": 0,
+   "idx25": 1,
+   "idx50": 1
+  },
+  "L2": {
+   "cur": 0,
+   "idx": 1,
+   "idx25": 0,
+   "idx50": 1
+  },
+  "L3": {
+   "cur": 0,
+   "idx": 0,
+   "idx25": 0,
+   "idx50": 2
+  },
+  "L4": {
+   "cur": 2,
+   "idx": 0,
+   "idx25": 0,
+   "idx50": 0
+  },
+  "L5": {
+   "cur": 0,
+   "idx": 1,
+   "idx25": 1,
+   "idx50": 0
+  },
+  "L6": {
+   "cur": 2,
+   "idx": 0,
+   "idx25": 0,
+   "idx50": 0
+  }
+ }
+}

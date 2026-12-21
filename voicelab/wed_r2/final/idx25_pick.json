@@ -1,0 +1,371 @@
+{
+ "route": "idx25",
+ "lines": [
+  {
+   "id": "L1",
+   "picked": "L1_t2.wav",
+   "pick_by": "listen:gemini-3.5-flash-lite",
+   "wer": 0.0,
+   "heard": "Christmas is now illegal.  Parliament's orders.",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 9.2,
+    "overall": 9.0,
+    "note": "Strong, authoritative delivery with great cartoon energy and natural pacing."
+   },
+   "takes": [
+    {
+     "take": "L1_t0.wav",
+     "wer": 0.0,
+     "heard": "Christmas is now illegal.  Parliament's orders.",
+     "audio_s": 3.33,
+     "wps": 2.1,
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.5,
+      "timing": 8.8,
+      "overall": 8.5,
+      "note": "Solid take, slightly less aggressive punch on 'illegal' compared to take 1."
+     }
+    },
+    {
+     "take": "L1_t1.wav",
+     "wer": 0.0,
+     "heard": "Christmas is now illegal.  Parliament's orders.",
+     "audio_s": 3.5,
+     "wps": 2.0,
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.2,
+      "note": "A bit more subdued, feels slightly less passionate for an angry countryball."
+     }
+    },
+    {
+     "take": "L1_t2.wav",
+     "wer": 0.0,
+     "heard": "Christmas is now illegal.  Parliament's orders.",
+     "audio_s": 3.33,
+     "wps": 2.1,
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 9.2,
+      "overall": 9.0,
+      "note": "Strong, authoritative delivery with great cartoon energy and natural pacing."
+     }
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "picked": "L2_t2.wav",
+   "pick_by": "listen:gemini-3.5-flash-lite",
+   "wer": 0.0,
+   "heard": "Historians found no record of anyone.  Bro.",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "Good delivery, fits the deflated punchline well, sounds natural."
+   },
+   "takes": [
+    {
+     "take": "L2_t0.wav",
+     "wer": 0.0,
+     "heard": "Historians found no record of anyone.  Bro.",
+     "audio_s": 2.92,
+     "wps": 2.4,
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "A bit dry, lacks the comedic weight at the end."
+     }
+    },
+    {
+     "take": "L2_t1.wav",
+     "wer": 0.0,
+     "heard": "Historians found no record of anyone.  Bro.",
+     "audio_s": 3.27,
+     "wps": 2.14,
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Strong delivery on the 'bro' tag, good comedic timing."
+     }
+    },
+    {
+     "take": "L2_t2.wav",
+     "wer": 0.0,
+     "heard": "Historians found no record of anyone.  Bro.",
+     "audio_s": 3.35,
+     "wps": 2.09,
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Good delivery, fits the deflated punchline well, sounds natural."
+     }
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "picked": "L3_t2.wav",
+   "pick_by": "listen:gemini-3.5-flash-lite",
+   "wer": 0.0,
+   "heard": "Objection, a German-born cartoonist drew Red Santa back in the 1800s.",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Good aggressive energy, sounds very natural and fits the angry DE country ball persona."
+   },
+   "takes": [
+    {
+     "take": "L3_t0.wav",
+     "wer": 0.0,
+     "heard": "Objection. A German-born cartoonist drew Red Santa back in the 1800s.",
+     "audio_s": 6.86,
+     "wps": 1.9,
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.3,
+      "note": "A bit more robotic in the cadence, but still acceptable delivery."
+     }
+    },
+    {
+     "take": "L3_t1.wav",
+     "wer": 0.0,
+     "heard": "Objection, a German-born cartoonist, drew Red Santa back in the 1800s.",
+     "audio_s": 6.25,
+     "wps": 2.08,
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Solid take, good emphasis on 'objection!' though slightly less punchy than the first."
+     }
+    },
+    {
+     "take": "L3_t2.wav",
+     "wer": 0.0,
+     "heard": "Objection, a German-born cartoonist drew Red Santa back in the 1800s.",
+     "audio_s": 6.15,
+     "wps": 2.12,
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good aggressive energy, sounds very natural and fits the angry DE country ball persona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "picked": "L4_t2.wav",
+   "pick_by": "listen:gemini-3.5-flash-lite",
+   "wer": 0.0,
+   "heard": "They snitched on themselves.",
+   "listen": {
+    "human": 3.0,
+    "energy": 4.0,
+    "timing": 3.0,
+    "overall": 3.0,
+    "note": "Repeated the line three times in a loop, glitchy and unusable."
+   },
+   "takes": [
+    {
+     "take": "L4_t0.wav",
+     "wer": 0.0,
+     "heard": "They snitched on themselves.",
+     "audio_s": 1.55,
+     "wps": 2.59,
+     "bad": false,
+     "listen": {
+      "human": 3.0,
+      "energy": 4.0,
+      "timing": 3.0,
+      "overall": 3.0,
+      "note": "Duplicate of take 1, repeats the line three times."
+     }
+    },
+    {
+     "take": "L4_t1.wav",
+     "wer": 0.0,
+     "heard": "They snitched on themselves.",
+     "audio_s": 1.76,
+     "wps": 2.28,
+     "bad": false,
+     "listen": {
+      "human": 3.0,
+      "energy": 4.0,
+      "timing": 3.0,
+      "overall": 3.0,
+      "note": "Same looped audio, completely unusable for a real take."
+     }
+    },
+    {
+     "take": "L4_t2.wav",
+     "wer": 0.0,
+     "heard": "They snitched on themselves.",
+     "audio_s": 1.59,
+     "wps": 2.52,
+     "bad": false,
+     "listen": {
+      "human": 3.0,
+      "energy": 4.0,
+      "timing": 3.0,
+      "overall": 3.0,
+      "note": "Repeated the line three times in a loop, glitchy and unusable."
+     }
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "picked": "L5_t2.wav",
+   "pick_by": "listen:gemini-3.5-flash-lite",
+   "wer": 0.125,
+   "heard": "Ruling. Red Santa is older than the ants.",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.4,
+    "note": "Good dramatic delivery, sounds like a proper royal decree."
+   },
+   "takes": [
+    {
+     "take": "L5_t0.wav",
+     "wer": 0.125,
+     "heard": "Ruling. Red Santa is older than the ants.",
+     "audio_s": 2.97,
+     "wps": 2.69,
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.3,
+      "note": "Flat and a bit robotic compared to the others."
+     }
+    },
+    {
+     "take": "L5_t1.wav",
+     "wer": 0.0,
+     "heard": "Ruling. Red Santa is older than the ads.",
+     "audio_s": 3.1,
+     "wps": 2.58,
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 7.5,
+      "timing": 7.5,
+      "overall": 7.3,
+      "note": "A bit rushed in the middle, but still works okay."
+     }
+    },
+    {
+     "take": "L5_t2.wav",
+     "wer": 0.125,
+     "heard": "Ruling. Red Santa is older than the ants.",
+     "audio_s": 2.98,
+     "wps": 2.68,
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Good dramatic delivery, sounds like a proper royal decree."
+     }
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "picked": "L6_t2.wav",
+   "pick_by": "listen:gemini-3.5-flash-lite",
+   "wer": 0.0,
+   "heard": "At least nobody can take my saint, my friend.",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.2,
+    "overall": 8.3,
+    "note": "Good smug delivery, fits the cartoon vibe well."
+   },
+   "takes": [
+    {
+     "take": "L6_t0.wav",
+     "wer": 0.0,
+     "heard": "At least, nobody can take my saint, my friend.",
+     "audio_s": 3.95,
+     "wps": 2.28,
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.8,
+      "note": "A bit similar to take 1, slightly less punchy."
+     }
+    },
+    {
+     "take": "L6_t1.wav",
+     "wer": 0.0,
+     "heard": "At least, nobody can take my saint, my friend.",
+     "audio_s": 3.35,
+     "wps": 2.68,
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.2,
+      "overall": 7.2,
+      "note": "Flat delivery, lacks the teasing energy needed."
+     }
+    },
+    {
+     "take": "L6_t2.wav",
+     "wer": 0.0,
+     "heard": "At least nobody can take my saint, my friend.",
+     "audio_s": 4.04,
+     "wps": 2.23,
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.3,
+      "note": "Good smug delivery, fits the cartoon vibe well."
+     }
+    }
+   ]
+  }
+ ]
+}

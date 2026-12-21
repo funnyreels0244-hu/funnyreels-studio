@@ -1,0 +1,140 @@
+| route | mean shift vs ref (st) | max | lines > 4 st | mean shift vs current take (st) |
+|---|---|---|---|---|
+| cur | 3.48 | 6.8 | 2 | 0.0 |
+| idx | 10.97 | 17.7 | 5 | 8.57 |
+| idx25 | 2.57 | 5.35 | 2 | 2.39 |
+| idx50 | 4.23 | 7.6 | 3 | 3.36 |
+{
+ "L1": {
+  "ref_hz": 103.9,
+  "cur": {
+   "hz": 116.6,
+   "st_vs_ref": 2.0
+  },
+  "idx": {
+   "hz": 288.7,
+   "st_vs_ref": 17.7,
+   "st_vs_cur": 15.7
+  },
+  "idx25": {
+   "hz": 115.9,
+   "st_vs_ref": 1.9,
+   "st_vs_cur": -0.1
+  },
+  "idx50": {
+   "hz": 161.1,
+   "st_vs_ref": 7.6,
+   "st_vs_cur": 5.6
+  }
+ },
+ "L2": {
+  "ref_hz": 167.8,
+  "cur": {
+   "hz": 113.3,
+   "st_vs_ref": -6.8
+  },
+  "idx": {
+   "hz": 135.1,
+   "st_vs_ref": -3.75,
+   "st_vs_cur": 3.05
+  },
+  "idx25": {
+   "hz": 163.0,
+   "st_vs_ref": -0.5,
+   "st_vs_cur": 6.3
+  },
+  "idx50": {
+   "hz": 159.3,
+   "st_vs_ref": -0.9,
+   "st_vs_cur": 5.9
+  }
+ },
+ "L3": {
+  "ref_hz": 103.3,
+  "cur": {
+   "hz": 126.8,
+   "st_vs_ref": 3.55
+  },
+  "idx": {
+   "hz": 261.7,
+   "st_vs_ref": 16.1,
+   "st_vs_cur": 12.54
+  },
+  "idx25": {
+   "hz": 140.7,
+   "st_vs_ref": 5.35,
+   "st_vs_cur": 1.8
+  },
+  "idx50": {
+   "hz": 158.3,
+   "st_vs_ref": 7.4,
+   "st_vs_cur": 3.84
+  }
+ },
+ "L4": {
+  "ref_hz": 197.2,
+  "cur": {
+   "hz": 260.2,
+   "st_vs_ref": 4.8
+  },
+  "idx": {
+   "hz": 357.5,
+   "st_vs_ref": 10.3,
+   "st_vs_cur": 5.5
+  },
+  "idx25": {
+   "hz": 268.6,
+   "st_vs_ref": 5.35,
+   "st_vs_cur": 0.55
+  },
+  "idx50": {
+   "hz": 281.3,
+   "st_vs_ref": 6.15,
+   "st_vs_cur": 1.35
+  }
+ },
+ "L5": {
+  "ref_hz": 89.9,
+  "cur": {
+   "hz": 88.9,
+   "st_vs_ref": -0.2
+  },
+  "idx": {
+   "hz": 177.2,
+   "st_vs_ref": 11.75,
+   "st_vs_cur": 11.94
+  },
+  "idx25": {
+   "hz": 88.4,
+   "st_vs_ref": -0.3,
+   "st_vs_cur": -0.1
+  },
+  "idx50": {
+   "hz": 98.3,
+   "st_vs_ref": 1.55,
+   "st_vs_cur": 1.74
+  }
+ },
+ "L6": {
+  "ref_hz": 160.2,
+  "cur": {
+   "hz": 196.1,
+   "st_vs_ref": 3.5
+  },
+  "idx": {
+   "hz": 229.2,
+   "st_vs_ref": 6.2,
+   "st_vs_cur": 2.7
+  },
+  "idx25": {
+   "hz": 142.7,
+   "st_vs_ref": -2.0,
+   "st_vs_cur": -5.5
+  },
+  "idx50": {
+   "hz": 177.7,
+   "st_vs_ref": 1.8,
+   "st_vs_cur": -1.71
+  }
+ }
+}
