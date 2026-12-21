@@ -138,7 +138,7 @@ export default {
     c.place('BOSTON · 1659', t, SW + 0.05, S(5) - 0.08);
     if (t > c.W(5, /FINE/) && t < S(6) - 0.05) K.stamp('5 SHILLING FINE', t, c.W(5, /FINE/), { y: 470, size: 120, rot: -6, sub: 'MASSACHUSETTS BAY LAW · 1659' });
     if (t > c.W(7, /record/) && t < S(8) - 0.05) K.stamp('NO RECORD OF ANY FINE', t, c.W(7, /record/), { y: 470, size: 92, rot: -5, sub: 'HISTORIAN STEPHEN NISSENBAUM' });
-    if (t > c.W(8, /1681/) && t < S(9) - 0.05) K.stamp('1681 · BAN REPEALED', t, c.W(8, /1681/), { y: 380, size: 104, rot: -5, sub: "LONDON'S ORDERS" });
+    if (t > c.W(8, /king/) - 0.03 && t < S(9) - 0.05) K.stamp('1681 · BAN REPEALED', t, c.W(8, /king/) - 0.03, { y: 380, size: 104, rot: -5, sub: "LONDON'S ORDERS" });
     if (t > S(9) - 0.05 && t < SKIP) K.symbolsFor(st.ma, 'angry', t);
     if (t > SKIP - 0.02 && t < c.W(10, /Christmas/)) { const k = clamp((t - SKIP) / 0.15); K.hookText(['175 YEARS', '*LATER...*'], { y: 380, size: 130, box: true, a: k }); }
     if (t > c.W(10, /Christmas/)) c.place('MASSACHUSETTS · 1856', t, c.W(10, /Christmas/), T + 1);
