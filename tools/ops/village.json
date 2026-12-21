@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T08:42:47Z",
+ "updated": "2026-12-21T09:19:16Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -57,15 +57,18 @@
    }
   },
   "tiktok": {
-   "at": "2026-12-20T09:19:29Z",
-   "doing": "Holding: no case passes the gates today. Next run tomorrow 4:17 AM.",
-   "last": "Dec 20: 0 of 4 scheduled (3rd day). 7 unused cases, all held or debated under 9.5.",
+   "at": "2026-12-21T09:19:16Z",
+   "doing": "Verified only (Mayor order + approval gate): 1 TikTok compilation scheduled today at 6pm. Nothing new posted.",
+   "last": "Dec 21: read-back OK. 18:00 compilation 477806377 pending, media on static.metricool.com. Noon 477806385 and 3pm 477806388 are drafts (Asem's Dec 21 order). Dec 22 18:00 478083935 also pending. 0 new posts made.",
    "needs_asem": null,
    "screen": [
-    "all 4 slots held, 0 eligible",
-    "last 13 TTs: 120-667 views",
-    "Dec 19 posts missing in data"
-   ]
+    "18:00 Dec 21 compilation: scheduled (70s per approval log)",
+    "12:00 + 15:00 shorts: drafts, not posting",
+    "Dec 22 18:00 compilation: scheduled",
+    "No duplicates at any slot",
+    "Length/views not re-measured this run"
+   ],
+   "reply_to_mayor": "Verified 3 of 3 Dec 21-22 TikTok posts in Metricool (1 live slot, 2 drafts, 1 for Dec 22). Scheduled 0 new, per gate."
   },
   "comments": {
    "at": "2026-12-21T04:35:35Z",
@@ -130,11 +133,11 @@
    "last": "0 new debates, 0 closed at 9.5+, 14 still open (3 re-scored)",
    "needs_asem": null,
    "screen": [
-    "factory · cokesanta · 9/10: Nast's 1881 Santa was B&W",
-    "factory · whatif_tree · 8.5/10: joke lands at line 6",
-    "factory · banned · 8/10: no side to pick, no reply yet",
-    "factory · rudolph · 9/10: no comment choice",
-    "comments · YT settings check · 9/10: due before noon"
+    "factory \u00b7 cokesanta \u00b7 9/10: Nast's 1881 Santa was B&W",
+    "factory \u00b7 whatif_tree \u00b7 8.5/10: joke lands at line 6",
+    "factory \u00b7 banned \u00b7 8/10: no side to pick, no reply yet",
+    "factory \u00b7 rudolph \u00b7 9/10: no comment choice",
+    "comments \u00b7 YT settings check \u00b7 9/10: due before noon"
    ],
    "good": [
     "Asem settled TT: one 60s+ compilation/day"
@@ -175,7 +178,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1★ YT upload settings check",
+    "1\u2605 YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions"
    ]
