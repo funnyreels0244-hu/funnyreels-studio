@@ -1,14 +1,14 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T00:40:03Z",
+ "updated": "2026-12-20T20:04-05:00",
  "tasks": [
   {
    "id": "village_up",
    "name": "Upgrade the village look + house panels (working / not working / approve)",
    "who": "Builder",
-   "state": "doing",
-   "pct": 10,
-   "note": "Nothing gets removed without asking Asem."
+   "state": "waiting",
+   "pct": 95,
+   "note": "house panels live (working / not / approve / looks good / looks bad); 5 removals waiting on Asem's ok"
   },
   {
    "id": "rulebook",
