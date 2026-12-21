@@ -1,4 +1,4 @@
-# xmas_norad v4 (critic t1 6.8 -> t2 8.9 -> t3 8.7: delivery tag removed from line 0) - "The wrong number that made the military track Santa (1955)" (posts Thu Dec 24 = Christmas Eve, slot 1, YouTube 10:00 / IG 12:00)
+# xmas_norad v5 (critic t1 6.8 -> t2 8.9 -> t3 8.7 -> t4 9.4: delivery tags removed from lines 0, 6, 8) - "The wrong number that made the military track Santa (1955)" (posts Thu Dec 24 = Christmas Eve, slot 1, YouTube 10:00 / IG 12:00)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: a 1950s air-defense command room (our own drawing: big glass map with
 North America, rotary desk phone, radar scope, sign 'CONTINENTAL AIR DEFENSE COMMAND (CONAD) - 1955'; NO real NORAD or Sears logo).
 Cast: USA (Air Force colonel cap), CANADA, a tiny KID ball heard on the phone (inset circle). Voice text (tts) = what the AI voice says
@@ -15,9 +15,9 @@ PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendere
 | 3 | CANADA | The story goes, it rang air defense command instead. | the story goes, it rang air defense command instead. | 9.0-12.1 | sign 'CONTINENTAL AIR DEFENSE COMMAND' + red light; 'AS THE STORY GOES' chip (misprint vs misdial is disputed, so the line says 'the story goes') |
 | 4 | USA | ...so I went: ho ho ho! Yes, this is Santa! | ...so i went, ho ho ho! yes, this is santa! | 12.5-16.0 | TWIST: the colonel doesn't hang up; USA slaps a Santa hat over his officer cap, 'HO HO HO' burst |
 | 5 | CANADA | Then his team drew Santa's sleigh on the defense map! | then his team drew santa's sleigh on the defense map! | 16.1-19.5 | re-hook: camera slides to the glass map, a sleigh gets drawn over the North Pole |
-| 6 | USA | And we told the press we'd track and guard Santa! | [happy] and we told the press we'd track and guard santa! | 19.7-23.1 | PRESS stamp: 'WE WILL TRACK AND GUARD SANTA' (newspaper headline, our drawing) |
+| 6 | USA | And we told the press we'd track and guard Santa! | and we told the press we'd track and guard santa! | 19.7-23.1 | PRESS stamp: 'WE WILL TRACK AND GUARD SANTA' (newspaper headline, our drawing) |
 | 7 | CANADA | Since 1958, that's NORAD. America AND Canada. | since nineteen fifty eight, that's norad. america and canada. | 23.2-26.3 | jump to today: the same room modernised, radar screen, '1958: NORAD' stamp, US + Canada flags side by side |
-| 8 | USA | Santa's over Canada right now! | [happy] santa's over canada right now! | 26.5-28.2 | radar ping, Santa blip over Canada |
+| 8 | USA | Santa's over Canada right now! | santa's over canada right now! | 26.5-28.2 | radar ping, Santa blip over Canada |
 | 9 | CANADA | ...I know. MY radar. | ...i know. my radar. | 28.6-30.0 | Canada deadpan close-up, taps the radar |
 | 10 | USA | ...who ate the cookies? | ...who ate the cookies? | 30.5-31.8 | the blip is INSIDE the room: empty cookie plate on the desk, crumbs; USA turns; the phone starts ringing again -> loop to frame 0 |
 

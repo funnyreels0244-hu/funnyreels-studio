@@ -1,4 +1,4 @@
-# xmas_carolbells v3 (critic t1 8.4 -> t2 9.1 -> t3 9.2: pronunciation + subtitle-style notes added) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
+# xmas_carolbells v4 (critic t1 8.4 -> t2 9.1 -> t3 9.2 -> t4 9.3: line 0 has no capitals anywhere now) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: COUNTRY COURT (same courtroom as the series). Judge POLAND (casting only, no
 claim), UKRAINE vs USA. Props: sheet music stand 'SHCHEDRYK 1916', a set of bells in an evidence bag, a tiny cartoon swallow.
 Audio: only our own synth chirp of the 1916 melody's 4-note motif (Leontovych, public domain); the 1936 English lyrics are never sung.
@@ -9,7 +9,7 @@ PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendere
 
 | # | who | bubble | tts | ~s | visual / re-hook |
 |---|---|---|---|---|---|
-| 0 | UKRAINE | Carol of the Bells has ZERO bells. It's about a bird! | [angry] carol of the bells has zero bells. it's about a bird! | 0.0-3.8 | frame 0: Ukraine slams the sheet music 'SHCHEDRYK' down; bells in an evidence bag (loop target) |
+| 0 | UKRAINE | Carol of the Bells has zero bells. It's about a bird! | [angry] carol of the bells has zero bells. it's about a bird! | 0.0-3.8 | frame 0: Ukraine slams the sheet music 'SHCHEDRYK' down; bells in an evidence bag (loop target) |
 | 1 | USA | Objection! Bells are right there in the name! | [angry] objection! bells are right there in the name! | 3.9-6.7 | clash: USA points at the bells in the bag |
 | 2 | JUDGE POLAND | Order! Ukraine, prove it. | [dramatic] order! ukraine, prove it. | 6.8-8.2 | gavel, judge Poland close-up |
 | 3 | UKRAINE | It's our song, Shchedryk. 1916! A little swallow singing about a rich new year! | it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year! | 8.3-13.5 | re-hook: sheet music card 'SHCHEDRYK / M. LEONTOVYCH - 1916' (the composer is credited on screen); a cartoon swallow flies across it; '1916' stamp; our synth chirp of the motif |
