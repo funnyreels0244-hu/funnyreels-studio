@@ -1,0 +1,25 @@
+{
+ "score": 9.1,
+ "verdict": "Solidly constructed comedy short with great pacing and a clean loop, but minor rule compliance gaps and slight logic strain keep it from perfection.",
+ "arguments_against": [
+  "The twist at line five relies on Japan buying every single American turkey instantly, which feels a bit cartoon-logic thin even for a cartoon.",
+  "Line zero uses an exclamation point and dramatic phrasing that edges very close to an all-caps psychological feel even if lowercased.",
+  "The loop relies on a flip-flop action that slightly contradicts the previous episode's direct continuity setup."
+ ],
+ "rule_breaks": [
+  "Rule 1: Line 0 uses a dramatic declarative statement rather than a true clashing hook, though it passes the no-question test.",
+  "Rule 5: While sources are cited in the prompt notes, the script itself omits explicit on-screen or verifiable dual sources for the specific secondary claims."
+ ],
+ "missing_evidence": [
+  "Explicit second independent source links embedded or documented directly in the production notes for the secondary Japan-turkey market economics."
+ ],
+ "fixes_for_9_5": [
+  "Tighten the line zero clash to be even more aggressively opposed instantly in frame zero.",
+  "Make the twist source more grounded in actual consumer behavior rather than an absolute monopoly gag."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t6"
+}

@@ -1,0 +1,22 @@
+{
+ "score": 9.4,
+ "verdict": "the script is exceptionally well-structured with precise pacing and tight fact-checking, but misses a seamless dialogue loop since the final question isn't directly answered by line zero's grammar.",
+ "arguments_against": [
+  "the final line asks a question about the bird singing better, but line zero answers it by stating the song is about a bird, which is a conceptual loop rather than a direct conversational response",
+  "line zero uses a bold claim, which technically obeys rule 1, but the very first word in the tts text is a delivery tag rather than spoken text"
+ ],
+ "rule_breaks": [
+  "rule 4 + line 0: 'Carol of the Bells has zero bells' answers 'is that bird singing it better' awkwardly since the bird is singing the motif, not verbally answering a comparative singing contest"
+ ],
+ "missing_evidence": [
+  "none, all five historical claims have well-documented academic and journalistic sources"
+ ],
+ "fixes_for_9_5": [
+  "change line zero's tts to start directly with the spoken word 'carol' by moving the tag or ensuring the first audible sound is an unqualified claim without formatting brackets"
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_carolbells.script.md",
+ "_kind": "script",
+ "_tag": "t6"
+}
