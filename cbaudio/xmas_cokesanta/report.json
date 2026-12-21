@@ -1,110 +1,435 @@
 {
  "engine": "turbo",
+ "temperature": 0.85,
+ "takes": 3,
  "voices": {
-  "us": "am_puck",
-  "de": "am_fenrir",
-  "uk": "bm_george"
+  "us": "us",
+  "de": "de",
+  "uk": "uk"
+ },
+ "kwargs": {
+  "temperature": 0.85
  },
  "lines": [
   {
    "i": 0,
    "who": "us",
-   "text": "Coca-Cola made Santa red. 1931.",
-   "heard": "Coca-Cola made Santa Red, 1931.",
-   "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 15.6,
-   "audio_s": 3.42
+   "tts": "Coca-Cola made Santa red. Nineteen thirty one!",
+   "text": "Coca-Cola made Santa red. Nineteen thirty one!",
+   "heard": "Coca-Cola made Sansa Red, 1931.",
+   "wer": 0.125,
+   "picked": 1,
+   "audio_s": 3.56,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.125,
+     "live": 7.9,
+     "wps": 2.38,
+     "audio_s": 3.36,
+     "cpu_s": 19.2,
+     "heard": "Coca-Cola made Sansa Red, 1931.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.125,
+     "live": 9.3,
+     "wps": 2.25,
+     "audio_s": 3.56,
+     "cpu_s": 9.1,
+     "heard": "Coca-Cola made Sansa Red, 1931.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.125,
+     "live": 8.8,
+     "wps": 2.5,
+     "audio_s": 3.2,
+     "cpu_s": 8.5,
+     "heard": "Coca-Cola made Sansa Red, 1931.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 1,
    "who": "de",
-   "text": "OBJECTION! A German-born cartoonist drew red Santa in the 1800s.",
-   "heard": "Objection. A German-born cartoonist drew Red Santa in the 1800s.  //  //",
+   "tts": "[angry] Objection! A German-born cartoonist drew red Santa in the eighteen hundreds.",
+   "text": "Objection! A German-born cartoonist drew red Santa in the eighteen hundreds.",
+   "heard": "Objection, a German-born cartoonist drew red Santa in the 1800s.",
    "wer": 0.0,
-   "liveliness": 9.5,
-   "cpu_s": 11.1,
-   "audio_s": 5.18
+   "picked": 1,
+   "audio_s": 5.56,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.083,
+     "live": 9.1,
+     "wps": 2.31,
+     "audio_s": 5.2,
+     "cpu_s": 12.4,
+     "heard": "Objection, a German-born cartoonist for Red Santa in the 1800s.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.16,
+     "audio_s": 5.56,
+     "cpu_s": 13.1,
+     "heard": "Objection, a German-born cartoonist drew red Santa in the 1800s.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.34,
+     "audio_s": 5.12,
+     "cpu_s": 12.3,
+     "heard": "Objection. A German-born cartoonist drew red Santa in the 1800s.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 2,
    "who": "us",
+   "tts": "One guy. Doesn't count.",
    "text": "One guy. Doesn't count.",
    "heard": "One guy doesn't count.",
    "wer": 0.0,
-   "liveliness": 6.9,
-   "cpu_s": 4.6,
-   "audio_s": 1.62
+   "picked": 0,
+   "audio_s": 1.76,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.84,
+     "audio_s": 1.76,
+     "cpu_s": 5.7,
+     "heard": "One guy doesn't count.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 1.6,
+     "cpu_s": 5.4,
+     "heard": "One guy doesn't count.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.66,
+     "audio_s": 1.88,
+     "cpu_s": 6.0,
+     "heard": "One guy doesn't count.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 3,
    "who": "de",
-   "text": "Exhibit B. A candy ad. 1868. Red jacket.",
-   "heard": "Exhibit B, A candy ad, 1868, Red Jacket.",
-   "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 9.9,
-   "audio_s": 4.54
+   "tts": "Nein. Exhibit B. A candy ad. Eighteen sixty eight.",
+   "text": "Nein. Exhibit B. A candy ad. Eighteen sixty eight.",
+   "heard": "mean exhibit B, a candy ad, 1868.",
+   "wer": 0.111,
+   "picked": 2,
+   "audio_s": 4.72,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.05,
+     "audio_s": 4.4,
+     "cpu_s": 10.7,
+     "heard": "Mean Exhibit B, a Candyad, 1868.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.111,
+     "live": 8.8,
+     "wps": 2.01,
+     "audio_s": 4.48,
+     "cpu_s": 11.0,
+     "heard": "Mean. Exhibit B, a candy ad. 1868.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.111,
+     "live": 9.4,
+     "wps": 1.91,
+     "audio_s": 4.72,
+     "cpu_s": 11.1,
+     "heard": "mean exhibit B, a candy ad, 1868.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 4,
    "who": "us",
-   "text": "...candy is basically soda.",
-   "heard": "Candy is basically soda.",
+   "tts": "...candy is basically soda, bro.",
+   "text": " candy is basically soda, bro.",
+   "heard": "Candy is basically soda bro.",
    "wer": 0.0,
-   "liveliness": 9.3,
-   "cpu_s": 4.6,
-   "audio_s": 1.7
+   "picked": 1,
+   "audio_s": 2.16,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.19,
+     "audio_s": 2.28,
+     "cpu_s": 6.7,
+     "heard": "Candy is basically soda bro",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.31,
+     "audio_s": 2.16,
+     "cpu_s": 6.4,
+     "heard": "Candy is basically soda bro.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.19,
+     "audio_s": 2.28,
+     "cpu_s": 6.5,
+     "heard": "Candy is basically soda bro",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 5,
    "who": "uk",
-   "text": "Order! I have Coca-Cola's own website.",
-   "heard": "Order. I have Coca-Cola's own website.",
+   "tts": "[sarcastic] Order. I have Coca-Cola's own website.",
+   "text": "Order. I have Coca-Cola's own website.",
+   "heard": "Order, I have Coca-Cola's own website.",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 7.7,
-   "audio_s": 3.18
+   "picked": 0,
+   "audio_s": 2.8,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.86,
+     "audio_s": 2.8,
+     "cpu_s": 7.4,
+     "heard": "Order, I have Coca-Cola's own website.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 3.03,
+     "audio_s": 2.64,
+     "cpu_s": 7.1,
+     "heard": "Order. I have Coca-Cola's own website.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.47,
+     "audio_s": 3.24,
+     "cpu_s": 8.2,
+     "heard": "Order. I have Coca-Cola's own website.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 6,
    "who": "uk",
+   "tts": "Coca-Cola did not create the legend of Santa Claus.",
    "text": "Coca-Cola did not create the legend of Santa Claus.",
    "heard": "Coca-Cola did not create the legend of Santa Claus.",
    "wer": 0.0,
-   "liveliness": 9.5,
-   "cpu_s": 7.6,
-   "audio_s": 3.22
+   "picked": 2,
+   "audio_s": 3.48,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.81,
+     "audio_s": 3.56,
+     "cpu_s": 8.6,
+     "heard": "Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 3.29,
+     "audio_s": 3.04,
+     "cpu_s": 7.8,
+     "heard": "Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.87,
+     "audio_s": 3.48,
+     "cpu_s": 8.7,
+     "heard": "Coca-Cola did not create the legend of Santa Claus.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 7,
    "who": "us",
-   "text": "They snitched on THEMSELVES?!",
-   "heard": "They snitched on themselves?",
+   "tts": "[surprised] They snitched on themselves?!",
+   "text": "They snitched on themselves?!",
+   "heard": "They snitched on themselves.",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 5.2,
-   "audio_s": 1.9
+   "picked": 1,
+   "audio_s": 2.04,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.04,
+     "audio_s": 1.96,
+     "cpu_s": 6.1,
+     "heard": "They snitched on themselves.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.96,
+     "audio_s": 2.04,
+     "cpu_s": 6.2,
+     "heard": "They snitched on themselves.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.0,
+     "audio_s": 2.0,
+     "cpu_s": 6.1,
+     "heard": "They snitched on themselves?",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 8,
    "who": "uk",
+   "tts": "Ruling: red Santa is older than the ads.",
    "text": "Ruling: red Santa is older than the ads.",
-   "heard": "ruling, red santa is older than the ads.",
+   "heard": "Ruling, Red Santa is older than the ads.",
    "wer": 0.0,
-   "liveliness": 9.3,
-   "cpu_s": 7.4,
-   "audio_s": 3.18
+   "picked": 0,
+   "audio_s": 2.88,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 2.78,
+     "audio_s": 2.88,
+     "cpu_s": 7.5,
+     "heard": "Ruling, Red Santa is older than the ads.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.125,
+     "live": 7.5,
+     "wps": 2.74,
+     "audio_s": 2.92,
+     "cpu_s": 7.6,
+     "heard": "Ruling red center is older than the ads.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 2.6,
+     "audio_s": 3.08,
+     "cpu_s": 7.9,
+     "heard": "Ruling red santa is older than the ads.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 9,
    "who": "us",
-   "text": "...then who made him GREEN?",
-   "heard": "then who made him green?",
+   "tts": "...then who made him green?",
+   "text": " then who made him green?",
+   "heard": "Then who made him green?",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 4.1,
-   "audio_s": 1.34
+   "picked": 0,
+   "audio_s": 1.6,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 1.6,
+     "cpu_s": 5.3,
+     "heard": "Then who made him green?",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.38,
+     "audio_s": 1.48,
+     "cpu_s": 5.2,
+     "heard": "Then who made him green?",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.91,
+     "audio_s": 1.72,
+     "cpu_s": 5.6,
+     "heard": "Then who made him green?",
+     "bad": false
+    }
+   ]
   }
  ],
  "flagged": []
