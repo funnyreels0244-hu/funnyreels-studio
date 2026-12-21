@@ -1,0 +1,91 @@
+available: {"other": ["gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-4-helium", "gemini-3.5-transcribe", "gemini-helium", "gemini-transcribe-1"], "flash": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest", "gemini-omni-1.1-flash", "gemini-omni-1.2-flash", "gemini-omni-flash-preview"], "lite": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"], "pro": ["gemini-3.1-pro-preview", "gemini-3.1-pro-preview-customtools", "gemini-2.5-pro", "gemini-pro-latest"]}
+uploaded cc_xmas_banned.mp4
+uploaded cc_xmas_cokesanta.mp4
+uploaded cc_xmas_whatif_tree.mp4
+gemini-3.5-flash-lite scroller cc_xmas_banned {"real_people_acting": 2.0, "characters_distinct": 4.0, "energy_fits_line": 3.5, "punchlines_land": 3.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 5.0, "sounds_human_not_ai": 1.0, "overall_audio": 2.5}
+gemini-3.5-flash-lite animator cc_xmas_banned {"real_people_acting": 8.0, "characters_distinct": 9.0, "energy_fits_line": 9.0, "punchlines_land": 8.5, "music_sfx_never_cover_words": 9.5, "glitch_free": 9.0, "sounds_human_not_ai": 8.5, "overall_audio": 8.8}
+gemini-3.5-flash-lite director cc_xmas_banned {"real_people_acting": 2.0, "characters_distinct": 5.0, "energy_fits_line": 5.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_audio": 4.0}
+gemini-3.5-flash-lite scroller cc_xmas_cokesanta {"real_people_acting": 2.0, "characters_distinct": 6.0, "energy_fits_line": 5.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 9.0, "sounds_human_not_ai": 2.0, "overall_audio": 4.2}
+gemini-3.5-flash-lite animator cc_xmas_cokesanta {"real_people_acting": 5.0, "characters_distinct": 7.0, "energy_fits_line": 6.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.0, "sounds_human_not_ai": 5.5, "overall_audio": 6.2}
+gemini-3.5-flash-lite director cc_xmas_cokesanta {"real_people_acting": 2.1, "characters_distinct": 5.0, "energy_fits_line": 5.5, "punchlines_land": 4.5, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.5, "sounds_human_not_ai": 1.5, "overall_audio": 4.2}
+gemini-3.5-flash-lite scroller cc_xmas_whatif_tree {"real_people_acting": 2.0, "characters_distinct": 4.5, "energy_fits_line": 4.0, "punchlines_land": 3.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 5.5, "sounds_human_not_ai": 1.5, "overall_audio": 3.2}
+gemini-3.5-flash-lite animator cc_xmas_whatif_tree {"real_people_acting": 5.0, "characters_distinct": 6.5, "energy_fits_line": 6.0, "punchlines_land": 5.5, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 4.5, "overall_audio": 5.5}
+gemini-3.5-flash-lite director cc_xmas_whatif_tree {"real_people_acting": 2.0, "characters_distinct": 5.0, "energy_fits_line": 6.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.5, "sounds_human_not_ai": 2.0, "overall_audio": 4.0}
+gemini-3.5-flash-lite scroller ref_human_1 {"real_people_acting": 8.5, "characters_distinct": 9.0, "energy_fits_line": 9.0, "punchlines_land": 8.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 10.0, "sounds_human_not_ai": 9.5, "overall_audio": 8.9}
+gemini-3.5-flash-lite animator ref_human_1 {"real_people_acting": 8.5, "characters_distinct": 9.0, "energy_fits_line": 9.0, "punchlines_land": 8.5, "music_sfx_never_cover_words": 9.5, "glitch_free": 10.0, "sounds_human_not_ai": 8.5, "overall_audio": 8.8}
+gemini-3.5-flash-lite director ref_human_1 {"real_people_acting": 8.0, "characters_distinct": 8.5, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 10.0, "sounds_human_not_ai": 8.5, "overall_audio": 8.5}
+[gemini-3.1-pro-preview] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.8-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.1-pro-preview-customtools] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.7-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-2.5-pro] unusable (404) {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemi
+gemini-3.6-flash scroller cc_xmas_banned {"error": "retries exhausted"}
+[gemini-pro-latest] quota exhausted -> next model in family pro: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+None scroller cc_xmas_banned {"error": "no usable model left in family pro"}
+[gemini-3.6-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-3.5-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+gemini-3-flash-preview animator cc_xmas_banned {"real_people_acting": 6.5, "characters_distinct": 8.0, "energy_fits_line": 7.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.5, "glitch_free": 9.0, "sounds_human_not_ai": 6.2, "overall_audio": 7.5}
+gemini-3-flash-preview director cc_xmas_banned {"real_people_acting": 3.2, "characters_distinct": 6.8, "energy_fits_line": 5.2, "punchlines_land": 5.5, "music_sfx_never_cover_words": 7.2, "glitch_free": 6.8, "sounds_human_not_ai": 3.2, "overall_audio": 5.0}
+gemini-3-flash-preview scroller cc_xmas_cokesanta {"real_people_acting": 6.2, "characters_distinct": 7.4, "energy_fits_line": 6.8, "punchlines_land": 5.9, "music_sfx_never_cover_words": 7.8, "glitch_free": 7.2, "sounds_human_not_ai": 4.4, "overall_audio": 6.1}
+gemini-3-flash-preview animator cc_xmas_cokesanta {"real_people_acting": 6.8, "characters_distinct": 9.5, "energy_fits_line": 8.2, "punchlines_land": 8.5, "music_sfx_never_cover_words": 10.0, "glitch_free": 8.5, "sounds_human_not_ai": 4.5, "overall_audio": 7.8}
+gemini-3-flash-preview director cc_xmas_cokesanta {"real_people_acting": 3.4, "characters_distinct": 4.2, "energy_fits_line": 3.6, "punchlines_land": 3.2, "music_sfx_never_cover_words": 4.5, "glitch_free": 3.8, "sounds_human_not_ai": 3.1, "overall_audio": 3.5}
+[gemini-3-flash-preview] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-2.5-flash] unusable (404) {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/ge
+[gemini-flash-latest] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-omni-1.1-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-omni-1.2-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+[gemini-omni-flash-preview] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
+None scroller cc_xmas_whatif_tree {"error": "no usable model left in family flash"}
+| clip | n | overall_audio | sounds_human | punchlines_land | music_sfx_ok | glitch_free | avg viewer | swipes |
+|---|---|---|---|---|---|---|---|---|
+| cc_xmas_banned | 5 | 5.56 | 4.18 | 5.8 | 8.44 | 7.16 | 6.28 | [8, None, None, None, None] |
+| cc_xmas_cokesanta | 6 | 5.33 | 3.5 | 5.52 | 7.88 | 7.17 | 5.78 | [16, None, None, None, None, 6] |
+| cc_xmas_whatif_tree | 3 | 4.23 | 2.67 | 4.17 | 7.33 | 6.0 | 4.97 | [14, None, None] |
+| ref_human_1 | 3 | 8.73 | 8.83 | 8.33 | 9.17 | 10.0 | 8.57 | [None, None, None] |
+
+## top fixes / glitches per clip
+- cc_xmas_banned [lite/scroller] fixes=[{"rank": 1, "time": "0:00", "fix": "Hire actual voice actors instead of using cheap AI text-to-speech."}, {"rank": 2, "time": "0:06", "fix": "Add dynamic emotion and comedic timing to the line delivery."}, {"rank": 3, "time": "0:10", "fix": "Include subtle background sound effects or festive music to fill the dead air."}] glitches=[{"time": "0:01", "type": "robotic", "what": "Classic AI text-to-speech flatness on 'Christmas is now illegal.'"}] robotic={"time": "0:00", "quote": "Christmas is now illegal.", "why": "Completely robotic tone, zero emotion, textbook text-to-speech cadence."}
+- cc_xmas_banned [lite/animator] fixes=[{"rank": 1, "time": "0:08", "fix": "Smooth out the inflection on \"WICKED hard\" to sound more natural."}, {"rank": 2, "time": "0:17", "fix": "Make the delivery of the historian credit flow better into the punchline."}, {"rank": 3, "time": "0:22", "fix": "Add a more distinct sigh sound effect instead of vocalized sigh."}] glitches=[{"time": "0:08", "type": "breath", "what": "Slight unnatural breath pause before \"Watch me ban it...\""}] robotic={"time": "0:12", "quote": "Christmas? Five shilling FINE.", "why": "Slight stiffness in emphasis on the monetary fine."}
+- cc_xmas_banned [lite/director] fixes=[{"rank": 1, "time": "0:06", "fix": "Hire real voice actors with comedic timing instead of text-to-speech."}, {"rank": 2, "time": "0:17", "fix": "Add more conversational pauses and organic breath sounds."}, {"rank": 3, "time": "0:08", "fix": "Adjust pitch and emotional variance for the Massachusetts character's slang."}] glitches=[{"time": "0:08", "type": "robotic", "what": "Flat inflection across 'Watch me ban it wicked hard'."}] robotic={"time": "0:12", "quote": "Christmas? Five shilling FINE.", "why": "Extremely stilted delivery with robotic intonation on 'FINE'."}
