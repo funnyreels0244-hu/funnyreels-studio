@@ -9,7 +9,7 @@
 import * as K from '../lib/cb_core.js';
 import * as P from '../lib/xmas_props.js';
 const { V, clamp, smooth, easeOut, bump, settle, ctx, W, H, THREE } = K;
-const G = { us: [0.2, -0.1], tr: [-1.35, 0.55] };
+const G = { us: [0.2, -0.1], tr: [-1.1, 0.75] };
 const A = { desk: [-1.5, -1.0], boss: [-1.5, -1.95], is: [-2.2, 0.9], jp: [-0.6, 1.0] };
 const LEVER = [2.44, 1.6, -1.26];
 let PULL = 99, WOB0 = 99, WOB1 = 99, GRAB = 99, CLUNK = 99, POP = 99;
@@ -63,7 +63,7 @@ export default {
       // 0 frame 0 = Ep 2's last shot: USA at the lever, Turkey pops in where Germany stood
       { t0: 0, t1: S(1) - 0.05, set: 'garage', A: F0, B: { d: 11.0 }, punch: [{ t: Wd(0, /OFF/) - 0.03, z: 1.08, kick: 0.06 }] },
       // 1 USA close, smug
-      { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'garage', A: { pivot: [G.us[0], 1.0, G.us[1]], az: -8, el: 2, d: 7.2, sy: 1230 }, B: { d: 6.7 }, snap: true },
+      { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'garage', A: { pivot: [G.us[0], 1.0, G.us[1]], az: 16, el: 2, d: 7.2, sy: 1230 }, B: { d: 6.7 }, snap: true },
       // 2 Turkey close -> map card on "Myra"
       { t0: S(2) - 0.05, t1: tMy - 0.08, set: 'garage', A: { pivot: [G.tr[0], 1.0, G.tr[1]], az: -10, el: 2, d: 7.2, sy: 1230 }, B: { d: 6.7 }, snap: true },
       { t0: tMy - 0.08, t1: S(3) - 0.05, set: 'garage', card: 'map', A: { pivot: [0, 2.0, 1.6], az: 0, el: 0, d: 7.0, sy: 860 }, B: { d: 6.5 }, snap: true, punch: [{ t: tTk - 0.03, z: 1.08, d: 0.4 }] },
@@ -90,7 +90,7 @@ export default {
     if (sh.set === 'garage') {
       const card = sh.card; st.map.visible = card === 'map'; st.page.visible = card === 'page';
       for (const p of [st.map, st.page]) { p.position.set(0, 2.0 + 0.03 * Math.sin(t * 3), 1.6); p.rotation.set(0, 0, 0.03 * Math.sin(t * 2)); }
-      st.us.root.visible = !card; st.tr.root.visible = !card && i <= 3;
+      st.us.root.visible = !card; st.tr.root.visible = !card && i <= 3 && i !== 1;
       const atLever = i === 0 || (i === 4 && t > S(4) - 0.05);
       const reach = i === 0 ? 1 : (i === 4 ? smooth(S(4), S(4) + 0.4, t) : 0);
       const mUS = ['nervous', 'smug', 'smug', 'smug', 'smug'][Math.max(0, Math.min(4, i))];
