@@ -1,0 +1,29 @@
+{
+ "route": "cur",
+ "lines": [
+  {
+   "id": "L1",
+   "src": "xmas_banned/line00"
+  },
+  {
+   "id": "L2",
+   "src": "xmas_banned/line07"
+  },
+  {
+   "id": "L3",
+   "src": "xmas_cokesanta/line01"
+  },
+  {
+   "id": "L4",
+   "src": "xmas_cokesanta/line07"
+  },
+  {
+   "id": "L5",
+   "src": "xmas_cokesanta/line08"
+  },
+  {
+   "id": "L6",
+   "src": "xmas_whatif_tree/line07"
+  }
+ ]
+}
