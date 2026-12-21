@@ -79,21 +79,21 @@
      "slug": "xmas_kfc",
      "title": "How Japan got KFC for Christmas",
      "scene": "street",
-     "status": "todo"
+     "status": "scheduled"
     },
     {
      "slot": 2,
      "slug": "xmas_yulelads",
      "title": "Iceland's 13 Santas on trial, judge Denmark",
      "scene": "courtroom",
-     "status": "todo"
+     "status": "scheduled"
     },
     {
      "slot": 3,
      "slug": "xmas_whatif_nicholas",
      "title": "What if Ep3: Turkey never had Saint Nicholas",
      "scene": "garage",
-     "status": "todo"
+     "status": "scheduled"
     }
    ]
   },
