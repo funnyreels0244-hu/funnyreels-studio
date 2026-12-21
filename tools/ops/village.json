@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T19:35:36Z",
+ "updated": "2026-12-21T19:53:17Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -45,24 +45,18 @@
    }
   },
   "instagram": {
-   "at": "2026-12-21T14:53:06Z",
-   "doing": "Next: 12:00 xmas_tree and 18:00 rudolph IG, both pre-scheduled in Metricool",
-   "last": "10:00 Dec 21: nothing posted. No ig plan entry for this slot and 0 pending ig entries. Metricool covers Dec 21-23; ig queue empty after Dec 23",
+   "at": "2026-12-21T19:53:17Z",
+   "doing": "Next: 18:00 Dec 21 xmas_whatif_rudolph IG (Metricool-scheduled); I post only 'pending' entries",
+   "last": "15:00 Dec 21: nothing posted. No ig plan entry for 15:00 (Christmas week max 2 IG/day) and 0 pending ig entries",
    "needs_asem": null,
    "screen": [
-    "Dec 21 10:00 no queue entry",
-    "12:00 xmas_tree (Metricool)",
-    "18:00 rudolph (Metricool)",
-    "Dec 22-23 4 posts in Metricool",
-    "0 pending ig entries; factory refill needed after 12/23"
-   ],
-   "stats": {
-    "followers": 32,
-    "posts": 90,
-    "since": "2026-11-16",
-    "as_of": "2026-12-21T11:42:56Z"
-   },
-   "reply_to_mayor": "Order done: read-only. 0 pending ig entries; 6 Metricool IG posts Dec 21-23 per postqueue (not re-verified in Metricool this run)."
+    "15:00 Dec 21: no queue entry",
+    "12:00 xmas_tree live via Metricool",
+    "18:00 rudolph via Metricool",
+    "Dec 22-23: 4 posts in Metricool",
+    "0 pending ig; refill needed after 12/23",
+    "No open debates on instagram; halt false"
+   ]
   },
   "tiktok": {
    "at": "2026-12-21T09:19:16Z",
@@ -165,12 +159,12 @@
    "last": "2 new debates, 4 closed (retired 2D, not 9.5 passes), 11 still open",
    "needs_asem": null,
    "screen": [
-    "factory · xmas_kfc · 9.5: real loser (USA), true 1974 ad + lie receipt",
-    "factory · xmas_yulelads · 8.5: loser is the judge, no fanbase loses",
-    "factory · xmas_whatif_nicholas · 8.5: skips the real Turkey-vs-Italy bones fight",
-    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9",
-    "factory · xmas_cokesanta · 9: 1881 Nast Santa was B&W",
-    "comments · YT settings check on xmas_tree · 9: due before noon ET"
+    "factory \u00b7 xmas_kfc \u00b7 9.5: real loser (USA), true 1974 ad + lie receipt",
+    "factory \u00b7 xmas_yulelads \u00b7 8.5: loser is the judge, no fanbase loses",
+    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Turkey-vs-Italy bones fight",
+    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9",
+    "factory \u00b7 xmas_cokesanta \u00b7 9: 1881 Nast Santa was B&W",
+    "comments \u00b7 YT settings check on xmas_tree \u00b7 9: due before noon ET"
    ],
    "good": [
     "Mon/Tue xmas posts all 8.5+ (Christmas bar)",
@@ -203,7 +197,7 @@
    "last": "#1: prove TikTok is posting (0 TT videos in Metricool since Dec 16)",
    "needs_asem": null,
    "screen": [
-    "1★ check TikTok posts go out (0 since 12/16)",
+    "1\u2605 check TikTok posts go out (0 since 12/16)",
     "2 YT 8-10 min Christmas Court long-form 12/27",
     "3 pinned 'does it count?' comment",
     "4 TT: real 60-75s story, not stitched cuts",
