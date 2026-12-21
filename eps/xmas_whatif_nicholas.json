@@ -1,0 +1,110 @@
+{
+ "title": "WHAT IF... NO SAINT NICHOLAS?",
+ "badge": "WHAT IF · EP 3",
+ "theme": {
+  "seed": 233
+ },
+ "cast": {
+  "tr": {
+   "ref": "tr",
+   "flag": "tr",
+   "name": "TURKEY",
+   "voice": "designed:tr"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "is": {
+   "ref": "is",
+   "flag": "is",
+   "name": "ICELAND",
+   "voice": "designed:is"
+  },
+  "jp": {
+   "ref": "jp",
+   "flag": "jp",
+   "name": "JAPAN",
+   "voice": "designed:jp"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "Garage + Timeline Machine (same set/framing as Ep 1-2). Frame 0 continues Ep 2's last shot (USA's hand on the lever). Inserts: map card Myra -> today's Turkey; storybook page of a bag of gold flying through a window (our drawing). Alternate world = same garage as a SANTA WANTED interview room. Saint Nicholas is never joked about.",
+  "rules": ""
+ },
+ "lines": [
+  {
+   "who": "tr",
+   "text": "Hands OFF that lever! Saint Nicholas is mine!",
+   "tts": "[angry] hands off that lever! saint nicholas is mine!"
+  },
+  {
+   "who": "us",
+   "text": "Chill. Santa's from the North Pole, my guy.",
+   "tts": "[chuckle] chill. santa's from the north pole, my guy."
+  },
+  {
+   "who": "tr",
+   "text": "Santa is based on Saint Nicholas, a bishop in Myra. That's in Turkey today!",
+   "tts": "santa is based on saint nicholas, a bishop in myra. that's in turkey today!"
+  },
+  {
+   "who": "tr",
+   "text": "The legend says he secretly threw gold through a poor family's window!",
+   "tts": "the legend says he secretly threw gold through a poor family's window!"
+  },
+  {
+   "who": "us",
+   "text": "...so no Nicholas, no Santa. Let's find out.",
+   "tts": "...so no nicholas, no santa. let's find out.",
+   "punch": true
+  },
+  {
+   "who": "is",
+   "text": "Hire us! Thirteen Santas, and we lick every spoon!",
+   "tts": "[happy] hire us! thirteen santas, and we lick every spoon!"
+  },
+  {
+   "who": "us",
+   "text": "...that's thirteen health violations, bro.",
+   "tts": "...that's thirteen health violations, bro.",
+   "punch": true
+  },
+  {
+   "who": "jp",
+   "text": "I deliver fried chicken to every house. Pre-ordered, of course!",
+   "tts": "[happy] i deliver fried chicken to every house. pre-ordered, of course!"
+  },
+  {
+   "who": "us",
+   "text": "...you're hired, man.",
+   "tts": "...you're hired, man.",
+   "punch": true
+  },
+  {
+   "who": "jp",
+   "text": "Now imagine Christmas without MY chicken...",
+   "tts": "[chuckle] now imagine christmas without my chicken..."
+  }
+ ],
+ "captions": {
+  "youtube": "santa is based on saint nicholas, a 4th century bishop of myra in today's turkey. so what if he never existed? what if ep 3\nai voices\n#countryballs #christmas #whatif #shorts",
+  "instagram": "what if ep 3. santa comes from the legend of saint nicholas of myra, in today's turkey, who secretly gave gold to a poor family. no nicholas, no santa... so who gets the job\nai voices\n#countryballs #christmas #whatif",
+  "tiktok": "no saint nicholas means the santa job is open, and japan shows up with chicken. what if ep 3. ai voices #countryballs #christmas #whatif #storytime"
+ },
+ "facts": [
+  "Santa is based on St Nicholas, 4th-century bishop of Myra, today Demre in Turkey (Medievalists.net; TIME; Smithsonian)",
+  "legend: he secretly gave bags of gold through a poor family window (Golden Legend c.1260; Medievalists.net; TIME)",
+  "respect rule: no joke about the saint; name origin of Santa Claus not stated (disputed)"
+ ],
+ "yt_title": "What If Turkey Never Had Saint Nicholas? (What If Ep 3)",
+ "retake": [
+  0,
+  2,
+  3,
+  7
+ ]
+}

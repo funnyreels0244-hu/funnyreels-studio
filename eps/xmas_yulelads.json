@@ -1,0 +1,109 @@
+{
+ "title": "ICELAND'S 13 SANTAS ON TRIAL",
+ "badge": "COUNTRY COURT",
+ "theme": {
+  "seed": 232
+ },
+ "cast": {
+  "dk": {
+   "ref": "dk",
+   "flag": "dk",
+   "name": "JUDGE DENMARK",
+   "voice": "designed:dk",
+   "slot": "judge"
+  },
+  "is": {
+   "ref": "is",
+   "flag": "is",
+   "name": "ICELAND",
+   "voice": "designed:is"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "Courtroom (xmas + jury box). Judge Denmark in a wig + old knitted sweater. 13 small Iceland balls (Yule Lads) in the dock with props (spoon, sausage, door, candle). Potato evidence bag. Huge shadow at the door (Grýla, never shown). Giant cartoon cat in the jury box at the end, never eats anyone.",
+  "rules": ""
+ },
+ "lines": [
+  {
+   "who": "dk",
+   "text": "Iceland! Your Santas are under arrest. All THIRTEEN of them!",
+   "tts": "[angry] iceland! your santas are under arrest. all thirteen of them!"
+  },
+  {
+   "who": "is",
+   "text": "They're the Yule Lads! One comes to town every night from December 12th!",
+   "tts": "they're the yule lads! one comes to town every night from december twelfth!"
+  },
+  {
+   "who": "dk",
+   "text": "Charges: Spoon-Licker. Door-Slammer. Sausage-Swiper!",
+   "tts": "[dramatic] charges! spoon licker, door slammer, sausage swiper!"
+  },
+  {
+   "who": "is",
+   "text": "...they're just hungry, bro.",
+   "tts": "...they're just hungry, bro.",
+   "punch": true
+  },
+  {
+   "who": "dk",
+   "text": "And naughty kids get a ROTTEN POTATO in their shoe!",
+   "tts": "and naughty kids get a rotten potato in their shoe!"
+  },
+  {
+   "who": "is",
+   "text": "...it's a very nice potato, honestly.",
+   "tts": "...it's a very nice potato, honestly.",
+   "punch": true
+  },
+  {
+   "who": "dk",
+   "text": "Using these guys to scare kids got BANNED in 1746!",
+   "tts": "[dramatic] using these guys to scare kids got banned in seventeen forty six!"
+  },
+  {
+   "who": "is",
+   "text": "That wasn't the lads. That was their mom, Grýla. She hunts naughty kids!",
+   "tts": "that wasn't the lads. that was their mom, gryla. she hunts naughty kids!"
+  },
+  {
+   "who": "dk",
+   "text": "...Ruling: the lads go free. Nobody tell their mom.",
+   "tts": "[nervous] ruling: the lads go free. nobody tell their mom.",
+   "punch": true
+  },
+  {
+   "who": "is",
+   "text": "Deal! Oh, and their cat goes after anyone without NEW clothes for Christmas.",
+   "tts": "deal! oh, and their cat goes after anyone without new clothes for christmas."
+  },
+  {
+   "who": "dk",
+   "text": "...Iceland, is this sweater new enough?",
+   "tts": "...iceland, is this sweater new enough?",
+   "punch": true
+  }
+ ],
+ "captions": {
+  "youtube": "iceland doesn't get one santa, it gets 13 yule lads, and in 1746 using them to scare kids got banned\nai voices\n#countryballs #christmas #iceland #shorts",
+  "instagram": "iceland has 13 yule lads, one every night from dec 12. naughty kids get a rotten potato, their mom gryla hunts bad kids, and their cat goes after anyone without new clothes\nai voices\n#countryballs #christmas #iceland",
+  "tiktok": "the judge should've bought a new sweater. iceland's 13 yule lads on trial. ai voices #countryballs #christmas #iceland #storytime"
+ },
+ "facts": [
+  "13 Yule Lads, one arrives each night Dec 12-24 (History UK; Smithsonian)",
+  "names incl. Spoon-Licker, Door-Slammer, Sausage-Swiper (Mental Floss; History UK)",
+  "shoe in the window, rotten potato for naughty kids (Smithsonian; History UK)",
+  "mother Gryla hunts naughty children (Smithsonian; History UK)",
+  "Yule Cat goes after people without new clothes (Smithsonian; History UK)",
+  "1746 decree banned using the Yule Lads to scare children (Smithsonian; Mental Floss citing Atlas Obscura)",
+  "Denmark as judge = casting only, no claim"
+ ],
+ "yt_title": "Iceland's 13 Santas Go on Trial",
+ "retake": [
+  0,
+  2,
+  6,
+  10
+ ]
+}

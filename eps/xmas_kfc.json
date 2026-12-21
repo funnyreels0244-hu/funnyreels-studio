@@ -1,0 +1,106 @@
+{
+ "title": "JAPAN EATS CHICKEN FOR CHRISTMAS",
+ "badge": "CHRISTMAS WEEK",
+ "theme": {
+  "seed": 231
+ },
+ "cast": {
+  "jp": {
+   "ref": "jp",
+   "flag": "jp",
+   "name": "JAPAN",
+   "voice": "designed:jp"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "Tokyo street at night, generic red/white chicken shop (no logo, no Colonel likeness), endless queue of small Santa-hat balls; retro TV inserts (our own drawings); SOLD OUT door gag; last shot = frame-0 framing (loop).",
+  "rules": ""
+ },
+ "lines": [
+  {
+   "who": "jp",
+   "text": "Put the turkey DOWN. In Japan, Christmas is fried chicken!",
+   "tts": "[angry] put the turkey down. in japan, christmas is fried chicken!"
+  },
+  {
+   "who": "us",
+   "text": "That's MY chicken! Christmas is turkey, man!",
+   "tts": "[angry] that's my chicken! christmas is turkey, man!"
+  },
+  {
+   "who": "jp",
+   "text": "Your guys started it, with a Christmas ad in 1974!",
+   "tts": "your guys started it, with a christmas ad in nineteen seventy four!"
+  },
+  {
+   "who": "jp",
+   "text": "Then the manager told national TV: Americans do it too!",
+   "tts": "then the manager told national tee vee, americans do it too!"
+  },
+  {
+   "who": "us",
+   "text": "...we don't, though.",
+   "tts": "...we don't, though.",
+   "punch": true
+  },
+  {
+   "who": "jp",
+   "text": "...yeah. Years later, he admitted it was a lie.",
+   "tts": "...yeah. years later, he admitted it was a lie.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "You built a whole holiday on a LIE!",
+   "tts": "[surprised] you built a whole holiday on a lie!"
+  },
+  {
+   "who": "jp",
+   "text": "And it worked. People wait in line for HOURS.",
+   "tts": "[chuckle] and it worked. people wait in line for hours."
+  },
+  {
+   "who": "us",
+   "text": "Fine. I'll just walk in and grab one.",
+   "tts": "fine. i'll just walk in and grab one."
+  },
+  {
+   "who": "jp",
+   "text": "...no pre-order, no chicken, man. Booked weeks ago.",
+   "tts": "...no pre-order, no chicken, man. booked weeks ago.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "...okay. Who wants turkey?",
+   "tts": "[sigh] ...okay. who wants turkey?",
+   "punch": true
+  }
+ ],
+ "captions": {
+  "youtube": "japan eats fried chicken for christmas because of a 1974 ad, and the manager who sold it later admitted the 'americans do it too' part was a lie\nai voices\n#countryballs #christmas #japan #shorts",
+  "instagram": "japan's christmas dinner is a bucket of fried chicken. it started with a 1974 ad and a manager telling national tv that americans eat it too. years later he admitted it was a lie\nai voices\n#countryballs #christmas #japan",
+  "tiktok": "japan really built christmas dinner on one little lie. no pre-order, no chicken. ai voices #countryballs #christmas #japan #storytime"
+ },
+ "facts": [
+  "Kentucky for Christmas campaign launched 1974 (CNN Travel; GaijinPot: Dec 1, 1974)",
+  "KFC opened its first Japan store in Nagoya in 1970 (CNN; Business Insider)",
+  "Takeshi Okawara, first store manager and later KFC Japan CEO, told national broadcaster NHK that fried chicken was a Western Christmas tradition and later said it was a lie (Business Insider 2018; Fox News 2018; GaijinPot)",
+  "people wait in line for hours and reserve buckets weeks in advance (Business Insider; CNN)",
+  "trademark rule: no logo, no Colonel likeness, brand name only said aloud"
+ ],
+ "yt_title": "How a Lie Gave Japan Fried Chicken for Christmas",
+ "retake": [
+  0,
+  2,
+  5,
+  9
+ ]
+}

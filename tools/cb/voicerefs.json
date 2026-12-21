@@ -58,6 +58,42 @@
    "stored_manually": true,
    "from": "media:cbaudio_cx/xmas_cokesanta/line05.wav + line06.wav (voicecx3 run 50720472817, uk voice, the two liveliest judge takes: ear 9.3/9.1, Gemini 8.5/9.0), silence-trimmed, joined with 0.25 s gap",
    "why": "Dec 20 night: same timbre as uk (Turbo clone of uk) but a lively delivery (ear 9.8 vs uk 6.6) -> used for England in xmas_banned, whose uk takes scored 5.0-6.5 for flat energy. Qwen could not design a deep lively British man (uk2/uk3 came out 190-250 Hz)."
+  },
+  "jp": {
+   "design": {
+    "instruct": "A confident, smug, cheerful Japanese man in his 30s, warm mid-low voice, light friendly Japanese accent. Quick and playful, loves being right, big cartoon energy, never flat or monotone.",
+    "text": "Oh, you didn't pre-order? That's okay. I did. Weeks ago! Mm, smells amazing, right? Next time, you call me first."
+   },
+   "seed": 41,
+   "pitch_target_hz": 120,
+   "max_shift_st": 3,
+   "window_st": 3,
+   "tries": 4,
+   "why": "Wed Dec 23 (xmas_kfc, xmas_whatif_nicholas): Japan; 120 Hz sits ~3 st under tr (146) and ~10 st under us (209)"
+  },
+  "is": {
+   "design": {
+    "instruct": "A bright, cheerful, slightly mischievous Icelandic man in his 20s, light mid-high voice, light friendly Icelandic accent. Upbeat and quick, always grinning, defends his weird family with a laugh. Big cartoon energy, never flat.",
+    "text": "Okay, okay, they lick a few spoons! It's tradition! Thirteen brothers, one every night, totally normal. Ha! You'll love them, I promise."
+   },
+   "seed": 52,
+   "pitch_target_hz": 175,
+   "max_shift_st": 3,
+   "window_st": 3,
+   "tries": 4,
+   "why": "Wed Dec 23 (xmas_yulelads, xmas_whatif_nicholas): Iceland; 175 Hz ~3 st over tr (146), ~3 st under us (209)"
+  },
+  "dk": {
+   "design": {
+    "instruct": "A stern but theatrical Danish judge in his 60s, deep low voice, light friendly Danish accent. Booming and dramatic with punchy emphasis, then quietly nervous when he gets scared. Never flat or monotone.",
+    "text": "Order! Order in my court! I will not have thirteen Santas in here. Wait. Is that a cat? Why is it looking at my sweater?"
+   },
+   "seed": 63,
+   "pitch_target_hz": 100,
+   "max_shift_st": 4,
+   "window_st": 4,
+   "tries": 6,
+   "why": "Wed Dec 23 (xmas_yulelads): judge Denmark; deep target, but Qwen often ignores 'deep' (uk2/uk3 came out 190-300 Hz) -> check the stored pitch before voicing"
   }
  }
 }
