@@ -32,7 +32,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: |
           set -euo pipefail
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list; sudo apt-get -qq update || true; sudo apt-get -qq install -y ffmpeg >/dev/null; which ffmpeg
           pip install -q numpy soundfile pyloudnorm
           cd tools/cb3d && npm ci --no-audit --no-fund
           git -C $GITHUB_WORKSPACE fetch -q origin media && git -C $GITHUB_WORKSPACE worktree add -q /tmp/mw origin/media
