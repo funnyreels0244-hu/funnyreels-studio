@@ -75,9 +75,9 @@ export default {
       // 8 the endless queue: camera tracks along it toward the shop
       { t0: S(7) - 0.05, t1: S(8) - 0.05, set: 'street', queue: true, A: { pivot: [-6.0, 1.0, -2.8], az: -38, el: 8, d: 9.0, sy: 1150 }, B: { pivot: [1.8, 1.4, -3.0], az: -20, d: 10.0 }, snap: true, snow: 0.6, ease: k => k, punch: [{ t: tHrs - 0.03, z: 1.06, d: 0.4 }] },
       // 9 USA marches to the door (wide, shop in frame)
-      { t0: S(8) - 0.05, t1: SLAM - 0.1, set: 'street', A: { pivot: [2.2, 1.6, -1.6], az: -16, el: 6, d: 12.4, sy: 1160 }, B: { d: 11.6 }, snap: true, snow: 0.6 },
+      { t0: S(8) - 0.05, t1: SLAM - 0.1, set: 'street', nob: true, A: { pivot: [2.2, 1.6, -1.6], az: -16, el: 6, d: 12.4, sy: 1160 }, B: { d: 11.6 }, snap: true, snow: 0.6 },
       // 10 door slam, SOLD OUT, Japan smug in the foreground
-      { t0: SLAM - 0.1, t1: S(10) - 0.05, set: 'street', door: true, A: { pivot: [1.0, 1.5, -1.2], az: -12, el: 5, d: 11.6, sy: 1180 }, B: { d: 11.0 }, snap: true, snow: 0.6, punch: [{ t: SLAM + 0.05, z: 1.1, kick: 0.06 }] },
+      { t0: SLAM - 0.1, t1: S(10) - 0.05, set: 'street', door: true, nob: true, A: { pivot: [1.0, 1.5, -1.2], az: -12, el: 5, d: 11.6, sy: 1180 }, B: { d: 11.0 }, snap: true, snow: 0.6, punch: [{ t: SLAM + 0.05, z: 1.1, kick: 0.06 }] },
       // 11 back to the frame-0 framing: USA holds the turkey up to the queue -> loop
       { t0: S(10) - 0.05, t1: T + 1, set: 'street', last: true, A: two, B: { d: 13.2, az: -5 }, snap: true, snow: 0.5 },
     ];
@@ -109,7 +109,7 @@ export default {
     if (sh.tv) return { yb: 1500, cx: 540 };
     if (sh.queue) return { yb: 760, cx: 540 };
     if (sh.door) return { yb: 760, cx: 540 };
-    if (sh.last) return { yb: 600 };
+    if (sh.last) return { yb: 600, cx: 400 };
     return null;
   },
   overlay(t, st, c, sh) {
