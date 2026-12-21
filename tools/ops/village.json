@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T08:23:44Z",
+ "updated": "2026-12-21T08:42:47Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,15 +15,27 @@
    "approve": []
   },
   "youtube": {
-   "at": "2026-12-20T08:42:10Z",
-   "doing": "Waiting: no Dec 20 video passes the 9.5 gate; next run tomorrow 3:41 AM.",
-   "last": "Dec 20: 0 of 3 uploaded. pastaappeal(6), frenchthings(5), golf(7) held by debates; 0 swaps possible.",
+   "at": "2026-12-21T08:42:47Z",
+   "doing": "Next run Dec 22 3:41 AM: verify Tuesday Metricool posts, no uploads.",
+   "last": "Dec 21: 0 uploads. 0 pending YT slots (xmas_tree/santabones/rudolph via Metricool; kiwi/tempura/mulledwine held). Read back 12 latest uploads, no duplicate slugs.",
    "needs_asem": null,
    "screen": [
-    "10 AM pastaappeal: held (6/10)",
-    "1 PM frenchthings: held (5/10)",
-    "6 PM golf: held (7/10)"
-   ]
+    "10:00 xmas_tree: Metricool 477667264",
+    "13:00 xmas_santabones: Metricool 477359484",
+    "18:00 xmas_whatif_rudolph: Metricool 477359512",
+    "Held: kiwi, tempura, mulledwine",
+    "Not yet verified live: Metricool posts publish later today"
+   ],
+   "good": [
+    "Dec 20 teaser public, embeddable on, stats public"
+   ],
+   "bad": [
+    "4 of 11 recent Shorts had embeddable off + stats hidden"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "Verified only, 0 uploads, 12 recent videos read back, no duplicates."
   },
   "instagram": {
    "at": "2026-12-20T19:52:52Z",
