@@ -43,4 +43,4 @@ for d in os.environ["DOCS"].split():
     r["_model"] = used; r["_doc"] = d; r["_kind"] = kind; r["_tag"] = TAG
     name = os.path.basename(d).rsplit(".", 1)[0]
     json.dump(r, open(f"{OUT}/{name}_{TAG}.json", "w"), indent=1)
-    print(name, r.get("score"), M.name, json.dumps(r)[:1500])
+    print(name, r.get("score"), used, json.dumps(r)[:1500])
