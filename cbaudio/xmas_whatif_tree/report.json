@@ -1,104 +1,395 @@
 {
  "engine": "turbo",
+ "temperature": 0.85,
+ "takes": 3,
  "voices": {
-  "us": "am_puck",
-  "de": "am_fenrir",
-  "uk": "bm_george",
-  "tr": "am_eric"
+  "de": "de",
+  "us": "us",
+  "uk": "uk",
+  "tr": "tr"
+ },
+ "kwargs": {
+  "temperature": 0.85
  },
  "lines": [
   {
    "i": 0,
    "who": "de",
+   "tts": "Don't. Touch. That lever.",
    "text": "Don't. Touch. That lever.",
    "heard": "Don't touch that lever.",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 7.4,
-   "audio_s": 1.82
+   "picked": 2,
+   "audio_s": 2.36,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.92,
+     "audio_s": 2.6,
+     "cpu_s": 22.3,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 3.5,
+     "wps": 2.36,
+     "audio_s": 2.12,
+     "cpu_s": 7.1,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.12,
+     "audio_s": 2.36,
+     "cpu_s": 7.5,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 1,
    "who": "us",
+   "tts": "Relax. What's so special about your tree?",
    "text": "Relax. What's so special about your tree?",
-   "heard": "Relax. What's so special about your tree?  //",
+   "heard": "Relax, what's so special about your tree?",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 10.1,
-   "audio_s": 2.98
+   "picked": 0,
+   "audio_s": 2.96,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.7,
+     "audio_s": 2.96,
+     "cpu_s": 9.1,
+     "heard": "Relax, what's so special about your tree?",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.86,
+     "audio_s": 2.8,
+     "cpu_s": 8.7,
+     "heard": "Relax. What's so special about your tree?",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.86,
+     "audio_s": 2.8,
+     "cpu_s": 8.6,
+     "heard": "Relax. What's so special about your tree?",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 2,
    "who": "de",
-   "text": "1848. London paper. Prince Albert. Christmas tree. Britain copies.",
-   "heard": "1848 London Paper Prince Albert Christmas Tree Britain Copies",
+   "tts": "Eighteen forty eight. Prince Albert's tree hits a London paper.",
+   "text": "Eighteen forty eight. Prince Albert's tree hits a London paper.",
+   "heard": "1848 Prince Albert's tree hits a London paper.  //",
    "wer": 0.0,
-   "liveliness": 8.8,
-   "cpu_s": 16.6,
-   "audio_s": 5.74
+   "picked": 0,
+   "audio_s": 4.16,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.64,
+     "audio_s": 4.16,
+     "cpu_s": 11.7,
+     "heard": "1848 Prince Albert's tree hits a London paper.  //",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.64,
+     "audio_s": 4.16,
+     "cpu_s": 11.2,
+     "heard": "1848. Prince Albert's tree hits a London paper.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 3.16,
+     "audio_s": 3.48,
+     "cpu_s": 10.2,
+     "heard": "1848 Prince Albert's Tree Hits a London Paper.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 3,
    "who": "de",
-   "text": "Even YOU copied it in 1850, and erased his mustache!",
-   "heard": "Even you copied it in 1850 and erased his mustache.",
+   "tts": "Then your magazine copied it. And erased his mustache!",
+   "text": "Then your magazine copied it. And erased his mustache!",
+   "heard": "Then your magazine copied it and erased his mustache.",
    "wer": 0.0,
-   "liveliness": 10.0,
-   "cpu_s": 11.5,
-   "audio_s": 3.54
+   "picked": 0,
+   "audio_s": 3.28,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.44,
+     "audio_s": 3.28,
+     "cpu_s": 9.6,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.47,
+     "audio_s": 3.24,
+     "cpu_s": 9.4,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.27,
+     "audio_s": 3.52,
+     "cpu_s": 10.1,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 4,
    "who": "us",
-   "text": "It was a weird mustache.",
-   "heard": "It was a weird mustache.",
+   "tts": "...it was a weird mustache, bro.",
+   "text": " it was a weird mustache, bro.",
+   "heard": "It was a weird mustache, bro.",
    "wer": 0.0,
-   "liveliness": 8.5,
-   "cpu_s": 7.3,
-   "audio_s": 1.62
+   "picked": 0,
+   "audio_s": 2.2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.73,
+     "audio_s": 2.2,
+     "cpu_s": 7.6,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.88,
+     "audio_s": 2.08,
+     "cpu_s": 7.3,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.88,
+     "audio_s": 2.08,
+     "cpu_s": 7.0,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 5,
    "who": "uk",
-   "text": "No German tree? Fine. Everybody, decorate a ROCK.",
-   "heard": "No German tree, fine. Everybody decorate a rock.",
+   "tts": "[sarcastic] No German tree? Right then. Everybody, decorate a rock.",
+   "text": "No German tree? Right then. Everybody, decorate a rock.",
+   "heard": "No German tree right then. Everybody decorate a rock.",
    "wer": 0.0,
-   "liveliness": 9.3,
-   "cpu_s": 13.9,
-   "audio_s": 4.22
+   "picked": 0,
+   "audio_s": 4.64,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 1.94,
+     "audio_s": 4.64,
+     "cpu_s": 12.4,
+     "heard": "No German tree right then. Everybody decorate a rock.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 7.3,
+     "wps": 2.32,
+     "audio_s": 3.88,
+     "cpu_s": 10.7,
+     "heard": "No German tree right then. Everybody decorate a rock.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 1.89,
+     "audio_s": 4.76,
+     "cpu_s": 12.5,
+     "heard": "No German tree, right then.  Everybody decorate a rock.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 6,
    "who": "us",
-   "text": "My presents are UNDER the rock!",
-   "heard": "My presence are under the rock.",
-   "wer": 0.167,
-   "liveliness": 8.8,
-   "cpu_s": 7.4,
-   "audio_s": 1.74
+   "tts": "...my presents are under the rock, man.",
+   "text": " my presents are under the rock, man.",
+   "heard": "My presence are under the rock, man.",
+   "wer": 0.0,
+   "picked": 1,
+   "audio_s": 2.24,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 3.07,
+     "audio_s": 2.28,
+     "cpu_s": 7.9,
+     "heard": "My presence are under the rock, man.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 7.6,
+     "heard": "My presence are under the rock, man.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.286,
+     "live": 8.8,
+     "wps": 3.3,
+     "audio_s": 2.12,
+     "cpu_s": 7.1,
+     "heard": "My presence earned the rock, man.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 7,
    "who": "tr",
-   "text": "At least nobody can take MY saint.",
-   "heard": "At least nobody can take my saint.",
+   "tts": "[chuckle] At least nobody can take my saint, my friend.",
+   "text": "At least nobody can take my saint, my friend.",
+   "heard": "Heh, at least nobody can take my saint, my friend.",
    "wer": 0.0,
-   "liveliness": 8.9,
-   "cpu_s": 7.8,
-   "audio_s": 2.26
+   "picked": 2,
+   "audio_s": 3.76,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.111,
+     "live": 8.5,
+     "wps": 2.45,
+     "audio_s": 3.68,
+     "cpu_s": 11.1,
+     "heard": "Haha, at least nobody can take my saint, my friend.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.111,
+     "live": 7.8,
+     "wps": 2.59,
+     "audio_s": 3.48,
+     "cpu_s": 10.5,
+     "heard": "At least nobody can take my sink, my friend.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.39,
+     "audio_s": 3.76,
+     "cpu_s": 11.0,
+     "heard": "Heh, at least nobody can take my saint, my friend.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 8,
    "who": "us",
-   "text": "...Turkey. You shouldn't have said that.",
-   "heard": "Turkey. You shouldn't have said that.",
+   "tts": "...Turkey. You shouldn't have said that.",
+   "text": " Turkey. You shouldn't have said that.",
+   "heard": "Turkey, you shouldn't have said that.",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 8.3,
-   "audio_s": 2.1
+   "picked": 0,
+   "audio_s": 2.24,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 7.4,
+     "heard": "Turkey, you shouldn't have said that.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 7.5,
+     "heard": "Turkey? You shouldn't have said that.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.72,
+     "audio_s": 1.88,
+     "cpu_s": 7.0,
+     "heard": "Turkey, you shouldn't have said that.",
+     "bad": false
+    }
+   ]
   }
  ],
- "flagged": [
-  6
- ]
+ "flagged": []
 }
