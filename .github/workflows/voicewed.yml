@@ -1,0 +1,130 @@
+name: voicewed
+# Dec 21 voice-fix test (free: public-repo runners + Gemini free tier). Same 6 Tuesday lines voiced by new routes, picked
+# and post-processed the same way (tools/voicewed/pick.py), then judged BLIND against the current production takes
+# (tools/voicewed/panel.py). Routes: cbx = Chatterbox original exaggeration/cfg; qvc = Qwen3 VoiceDesign acting from a
+# delivery direction -> Chatterbox VC onto the stored character ref; idx = IndexTTS-2 + emotion vector.
+# Designed voices only (media:voicerefs, text descriptions, nobody real). Writes media:voicelab/wed_<tag>/. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      routes: { description: "routes to make (space list of cbx qvc idx)", required: false, default: "cbx qvc idx" }
+      takes: { description: "takes per line", required: false, default: "5" }
+      exag: { description: "cbx exaggeration", required: false, default: "1.0" }
+      cfg: { description: "cbx cfg_weight", required: false, default: "0.3" }
+      tag: { description: "output folder tag", required: false, default: "r1" }
+      models: { description: "panel models (comma list, empty = auto)", required: false, default: "" }
+permissions: { contents: write }
+jobs:
+  inputs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch -q origin media; mkdir -p /tmp/vwin/vrefs /tmp/vwin/cur
+          for c in $(python3 -c "import json;print(' '.join(sorted({l['ref'] for l in json.load(open('tools/voicewed/lines6.json'))['lines']})))"); do git show origin/media:voicerefs/$c.wav > /tmp/vwin/vrefs/$c.wav; done
+          python3 -c "import json;[print(l['id'],l['src']) for l in json.load(open('tools/voicewed/lines6.json'))['lines']]" | while read id src; do git show origin/media:cbaudio_cx/$src.wav > /tmp/vwin/cur/$id.wav; done
+          ls -la /tmp/vwin/*
+      - uses: actions/upload-artifact@v4
+        with: { name: vwin, path: /tmp/vwin, retention-days: 7 }
+  cbx:
+    needs: inputs
+    if: contains(inputs.routes, 'cbx')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: vwin, path: /tmp/vwin }
+      - run: |
+          cp -r /tmp/vwin/vrefs /tmp/vrefs; pip install -q chatterbox-tts soundfile
+          MODE=cbx TAKES=${{ inputs.takes }} EXAG=${{ inputs.exag }} CFG=${{ inputs.cfg }} python3 tools/voicewed/gen.py
+          cp /tmp/vw/cbx_gen_log.json /tmp/vw/cbx/
+      - uses: actions/upload-artifact@v4
+        with: { name: vw-cbx, path: /tmp/vw/cbx, retention-days: 7 }
+  qvc:
+    needs: inputs
+    if: contains(inputs.routes, 'qvc')
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: vwin, path: /tmp/vwin }
+      - name: acted takes (Qwen3 VoiceDesign, own venv)
+        run: |
+          cp -r /tmp/vwin/vrefs /tmp/vrefs; sudo apt-get -qq update && sudo apt-get -qq install -y sox libsox-fmt-all >/dev/null
+          python3 -m venv /tmp/vq && /tmp/vq/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          /tmp/vq/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+          MODE=qvd TAKES=4 /tmp/vq/bin/python tools/voicewed/gen.py
+      - name: voice conversion onto the stored character ref (Chatterbox VC)
+        run: |
+          pip install -q chatterbox-tts soundfile
+          MODE=qvc TAKES=4 python3 tools/voicewed/gen.py
+          cp /tmp/vw/qvd_gen_log.json /tmp/vw/qvc_gen_log.json /tmp/vw/qvc/
+      - uses: actions/upload-artifact@v4
+        with: { name: vw-qvc, path: /tmp/vw/qvc, retention-days: 7 }
+  idx:
+    needs: inputs
+    if: contains(inputs.routes, 'idx')
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: vwin, path: /tmp/vwin }
+      - name: free disk (CUDA torch + checkpoints are big)
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL; df -h /
+      - run: |
+          cp -r /tmp/vwin/vrefs /tmp/vrefs; sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q -U uv "huggingface_hub[cli]"
+          git clone -q --depth 1 https://github.com/index-tts/index-tts /tmp/itts
+          cd /tmp/itts && uv sync 2>&1 | tail -5
+          hf download IndexTeam/IndexTTS-2 --local-dir=/tmp/itts/checkpoints_2 > /dev/null; ls /tmp/itts/checkpoints_2; df -h /
+      - run: |
+          cd /tmp/itts && MODE=idx TAKES=3 ITTS=/tmp/itts PYTHONPATH=/tmp/itts uv run python $GITHUB_WORKSPACE/tools/voicewed/gen.py
+          cp /tmp/vw/idx_gen_log.json /tmp/vw/idx/
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vw-idx, path: /tmp/vw/idx, retention-days: 7, if-no-files-found: ignore }
+  judge:
+    needs: [inputs, cbx, qvc, idx]
+    if: ${{ always() && needs.inputs.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/arts }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q faster-whisper librosa num2words soundfile
+          mkdir -p /tmp/vw; cp -r /tmp/arts/vwin/cur /tmp/cur
+          for r in cbx qvc idx; do [ -d /tmp/arts/vw-$r/takes ] && cp -r /tmp/arts/vw-$r /tmp/vw/$r; done; ls /tmp/vw
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          ROUTE=cur python3 tools/voicewed/pick.py
+          for r in cbx qvc idx; do [ -d /tmp/vw/$r/takes ] && ROUTE=$r python3 tools/voicewed/pick.py || true; done
+          MODELS="${{ inputs.models }}" ROUTES="cur cbx qvc idx" python3 tools/voicewed/panel.py | tee /tmp/vw/panel_log.txt
+          cat /tmp/vw/panel/summary.md >> $GITHUB_STEP_SUMMARY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vw-final, path: "/tmp/vw/final\n/tmp/vw/panel\n/tmp/vw/reel_*.wav\n/tmp/vw/panel_log.txt", retention-days: 7, if-no-files-found: ignore }
+      - if: always()
+        run: |
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          D="voicelab/wed_${{ inputs.tag }}"; git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p "$D"; cp -r /tmp/vw/final /tmp/vw/panel "$D/" 2>/dev/null; cp /tmp/vw/reel_*.wav /tmp/vw/panel_log.txt "$D/" 2>/dev/null
+            for r in cbx qvc idx; do [ -f /tmp/vw/$r/${r}_gen_log.json ] && cp /tmp/vw/$r/*_gen_log.json "$D/"; done
+            git add "$D"; git commit -qm "voicewed: $D" || exit 0
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done

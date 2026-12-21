@@ -1,0 +1,25 @@
+{
+ "note": "Dec 21 voice fix test: the same 6 real Tuesday lines for every route. src = where the CURRENT production take lives (media:cbaudio_cx/<slug>/lineNN.wav, voicecx3). Designed voices only (text descriptions, nobody real).",
+ "chars": {
+  "eng": "A pompous, theatrical English nobleman in his 50s, deep rich voice, light friendly English accent, loves making royal announcements.",
+  "ma": "A prim, uptight, rule-obsessed New England man in his 30s, crisp clear mid-high tenor voice, light friendly old-fashioned Boston accent.",
+  "de": "A proud, precise German man in his 40s, firm medium-low baritone, light German accent with crisp consonants.",
+  "us": "A loud, overconfident American man in his late 20s, bright mid-high tenor voice, clear general American accent, cocky grin in the voice.",
+  "uk": "A deep-voiced British judge in his 60s, light received-pronunciation accent, a theatrical showman who loves the drama of his courtroom.",
+  "tr": "A warm, smug, cheerful Turkish man in his 30s, relaxed mid baritone, light Turkish accent, a little laugh in the voice."
+ },
+ "lines": [
+  {"id": "L1", "src": "xmas_banned/line00", "who": "eng", "ref": "uk_live", "mood": "angry", "tts": "[angry] christmas is now illegal! parliament's orders!",
+   "direction": "Furious and outraged, shouting a royal announcement, big angry cartoon energy, fast and loud.", "emo": [0, 0.8, 0, 0, 0, 0, 0.2, 0]},
+  {"id": "L2", "src": "xmas_banned/line07", "who": "ma", "ref": "ma", "mood": "deflated punchline", "tts": "...historians found no record of anyone, bro.",
+   "direction": "Deflated and grudging: a little hesitation, then a mumbled embarrassed admission with deadpan comic timing, casual on the last word.", "emo": [0, 0, 0.35, 0, 0, 0.35, 0, 0.1]},
+  {"id": "L3", "src": "xmas_cokesanta/line01", "who": "de", "ref": "de", "mood": "angry", "tts": "[angry] objection! a german-born cartoonist drew red santa back in the eighteen hundreds!",
+   "direction": "Jumps up in court with a loud indignant objection, fast and clipped, exasperated and very sure he is right.", "emo": [0, 0.75, 0, 0, 0, 0, 0.1, 0]},
+  {"id": "L4", "src": "xmas_cokesanta/line07", "who": "us", "ref": "us", "mood": "shocked, delighted", "tts": "[surprised] they snitched on themselves?!",
+   "direction": "Genuinely shocked, then delighted, voice rising in disbelief, almost laughing.", "emo": [0.25, 0, 0, 0, 0, 0, 0.75, 0]},
+  {"id": "L5", "src": "xmas_cokesanta/line08", "who": "uk", "ref": "uk", "mood": "dramatic verdict", "tts": "[dramatic] ruling: red santa is older than the ads!",
+   "direction": "Booming theatrical verdict, savouring the moment, a slow dramatic 'ruling', then a quick triumphant finish.", "emo": [0.45, 0.2, 0, 0, 0, 0, 0.15, 0]},
+  {"id": "L6", "src": "xmas_whatif_tree/line07", "who": "tr", "ref": "tr", "mood": "smug teasing", "tts": "[chuckle] at least nobody can take my saint, my friend.",
+   "direction": "Smug and teasing with a warm chuckle, relaxed and cocky, very pleased with himself.", "emo": [0.6, 0, 0, 0, 0, 0, 0, 0.25]}
+ ]
+}
