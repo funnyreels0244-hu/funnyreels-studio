@@ -1,5 +1,5 @@
 # DECISION v2 (Dec 21, voice fix): Wednesday (posts Dec 23) stays on the current route; idx50 is NOT rejected - it gets one decisive re-test with the stronger judge, and becomes production from Thursday only if it wins
-(critic r1 6.8: 'rejects idx50 without the judge it needs' -> made time-bound and conditional. critic r2 6.2: 'no error bars, pitch-corrected idx never tried, 4 st threshold arbitrary' -> round 3 run, bootstrap CIs added, threshold justified below.)
+(critic r3 6.8: 'Gemini-only, no non-Google evidence' -> UTMOS22 added. critic r1 6.8: 'rejects idx50 without the judge it needs' -> made time-bound and conditional. critic r2 6.2: 'no error bars, pitch-corrected idx never tried, 4 st threshold arbitrary' -> round 3 run, bootstrap CIs added, threshold justified below.)
 Current route ("cur") = per-country designed reference (Qwen3 VoiceDesign, text only, nobody real) -> Chatterbox Turbo with tags,
 5-8 takes per line, Whisper gate + free Gemini listening pick (workflow voicecx3). Asem's complaint (Dec 21 3:12 AM): "the voices
 are still bad". Goal: find a FREE route that a blind judge clearly prefers AND that keeps each character's voice (the same
@@ -48,6 +48,12 @@ Noise floor (bootstrap 95% CI of the paired difference vs cur, same request = sa
 - round 2 idx50 -0.21 [-2.19, 1.67]; round 3 idx50 -0.30 [-2.02, 1.45] -> two independent sessions, both a tie with cur.
 - Pitch correction (the critic's idea) makes idx clearly WORSE (-2.49, CI excludes 0): the acting win of idx came with the higher
   pitch itself, so it cannot be kept while keeping the character's voice.
+
+Independent non-Google check (critic r3 ask): UTMOS22 'strong' (open model trained on thousands of human naturalness ratings,
+VoiceMOS 2022; humancheck.yml run 50792909920), mean predicted MOS 1-5 over the same 6 finals (worst line in brackets):
+cur 3.95 (3.32) > idx25 3.69 (2.12) > idx50 3.65 (2.43) > qvc 3.64 (2.94) > cbx 3.46 (2.58) > idx 2.97 (1.34).
+It is biased toward calm read speech (so it under-rates shouted acting), but it is a different model family from the panel and
+it puts the current route first and the round-1 'winner' last, with a 1.34 'clearly synthetic' line.
 
 Why 4 semitones: our casting rule already keeps different characters >= 3 st apart (Tuesday: Germany 103-125 Hz vs Turkey +2.5 st
 shift). A character moved by more than ~3-4 st lands on another character's pitch. The current takes themselves sit 3.5 st from
