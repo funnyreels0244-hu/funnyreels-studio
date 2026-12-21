@@ -1,24 +1,18 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T07:50:00Z",
+ "updated": "2026-12-21T08:20:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
    "doing": "done for tonight",
    "last": "3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)",
-   "needs_asem": "Tuesday's 3 videos scored 8.1-8.2 (bar 8.5). Post as is, or rework the endings first? Preview is in the chat.",
+   "needs_asem": null,
    "screen": [
     "3 new cases, QA passed",
     "voice: Chatterbox Turbo",
     "queue to Dec 23 12:00"
    ],
-   "approve": [
-    {
-     "what": "Post Tuesday's 3 Christmas videos as they are (8.1-8.2)",
-     "recommend": "yes",
-     "why": "Every other check passes; the AI judge hears all TTS as robotic, and a rework costs another render round"
-    }
-   ]
+   "approve": []
   },
   "youtube": {
    "at": "2026-12-20T08:42:10Z",
@@ -124,11 +118,11 @@
    "last": "0 new debates, 0 closed at 9.5+, 14 still open (3 re-scored)",
    "needs_asem": null,
    "screen": [
-    "factory · cokesanta · 9/10: Nast's 1881 Santa was B&W",
-    "factory · whatif_tree · 8.5/10: joke lands at line 6",
-    "factory · banned · 8/10: no side to pick, no reply yet",
-    "factory · rudolph · 9/10: no comment choice",
-    "comments · YT settings check · 9/10: due before noon"
+    "factory \u00b7 cokesanta \u00b7 9/10: Nast's 1881 Santa was B&W",
+    "factory \u00b7 whatif_tree \u00b7 8.5/10: joke lands at line 6",
+    "factory \u00b7 banned \u00b7 8/10: no side to pick, no reply yet",
+    "factory \u00b7 rudolph \u00b7 9/10: no comment choice",
+    "comments \u00b7 YT settings check \u00b7 9/10: due before noon"
    ],
    "good": [
     "Asem settled TT: one 60s+ compilation/day"
@@ -159,7 +153,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1★ YT upload settings check",
+    "1\u2605 YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions"
    ]
