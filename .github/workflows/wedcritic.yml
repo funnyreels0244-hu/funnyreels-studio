@@ -1,0 +1,26 @@
+name: wedcritic
+# Arguing critic (free Gemini text model, fresh prompt). Reads repo docs, writes media:critic/wed/<name>_<tag>.json. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      docs: { description: "space list of repo paths", required: true }
+      tag: { description: "round tag", required: false, default: "r1" }
+      model: { description: "model (empty = best free)", required: false, default: "" }
+permissions: { contents: write }
+jobs:
+  critic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", DOCS: "${{ inputs.docs }}", TAG: "${{ inputs.tag }}", MODEL: "${{ inputs.model }}" }
+        run: python3 tools/wedcritic/argue.py
+      - run: |
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p critic/wed; cp /tmp/crit/*.json critic/wed/; git add critic/wed; git commit -qm "wedcritic ${{ inputs.tag }}" || exit 0
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
