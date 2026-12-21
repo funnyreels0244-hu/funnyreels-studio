@@ -1,4 +1,5 @@
-# DECISION (Dec 21, voice fix): keep the current production voice route; do NOT switch to a new route yet
+# DECISION v2 (Dec 21, voice fix): Wednesday (posts Dec 23) stays on the current route; idx50 is NOT rejected - it gets one decisive re-test with the stronger judge, and becomes production from Thursday only if it wins
+(critic round 1 scored v1 6.8: 'rejects idx50 without the judge model it needs'. Fixed: the decision is now time-bound and conditional.)
 Current route ("cur") = per-country designed reference (Qwen3 VoiceDesign, text only, nobody real) -> Chatterbox Turbo with tags,
 5-8 takes per line, Whisper gate + free Gemini listening pick (workflow voicecx3). Asem's complaint (Dec 21 3:12 AM): "the voices
 are still bad". Goal: find a FREE route that a blind judge clearly prefers AND that keeps each character's voice (the same
@@ -40,8 +41,19 @@ Round 2 (run 50777620216; flash-preview returned errors all run, so ONLY flash-l
 2. idx's acting comes with an identity break: +8.6 semitones vs the current takes on average (judge an octave up). Viewers who
    heard Tuesday's judge/Germany would hear different people. Not acceptable mid-week.
 3. The identity-safe versions (idx50/idx25) only tie or lose to current on the available judge (5.53/5.47 vs 5.74).
-4. Cost: IndexTTS-2 needs ~2.5 CPU-min per take (vs well under a minute for Turbo); no gain to pay that for.
-So: production stays on voicecx3 (current). Wednesday is voiced with it.
+4. (Not a reason, a note: IndexTTS-2 costs ~2.5 free runner-minutes per take; it is free and parallel, so cost does not decide anything.)
+5. Time: Wednesday must be voiced, rendered and checked today (2 days before posting). The only evidence available today says
+   idx50 = cur (5.53 vs 5.74, reel tie 9.1/9.1, inside the panel noise). With a tie, the route that already matches Monday/Tuesday's
+   voices (zero identity risk, already rendered) wins for Wednesday.
+So: Wednesday = current route (voicecx3). This is reversible: the IndexTTS-2 production workflow (voiceidx.yml + voice_idx.py,
+emotion x0.5, pitch-identity guard) is built and ready.
+
+## The re-test that decides Thursday onward (pre-registered, so it cannot be cherry-picked)
+- Routes: cur vs idx50 only, same 6 lines, same files, judged by gemini-3-flash-preview AND gemini-3.5-flash-lite, each line asked
+  twice with new labels/order (A/B swapped), after the free quota resets (after 08:00 UTC Dec 22).
+- Switch to idx50 from Thursday's videos only if ALL hold: (a) both models give idx50 a higher mean line score, (b) idx50 gets
+  more best-votes than cur in both label orders, (c) mean pitch shift vs the current takes <= 4 st with no line > 6 st.
+- Otherwise stay on cur, and the next voice work is new source acting (not settings).
 
 ## Weak points (written to be argued with)
 - Judges are machines from one family; flash-preview (the more discriminating judge) was unavailable in round 2, so idx50 vs cur
