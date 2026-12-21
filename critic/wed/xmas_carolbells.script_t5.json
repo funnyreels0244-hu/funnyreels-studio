@@ -1,0 +1,20 @@
+{
+ "score": 9.4,
+ "verdict": "Extremely tight script that cleanly meets all constraints, with only a minor phrasing adjustment needed for conversational flow.",
+ "arguments_against": [
+  "Line zero starts with a bold claim, but the first sentence uses a period instead of a clash-driven exclamation or setup.",
+  "The pacing of line five feels slightly info-heavy compared to the snappier delivery of the preceding lines."
+ ],
+ "rule_breaks": [
+  "Rule 1 + 0: line 0 uses a period instead of a direct clash in the very first second (though the statement itself is a bold claim)."
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Change line zero tts to: '[angry] carol of the bells has zero bells, it is about a bird!' to create an immediate breathless cadence."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_carolbells.script.md",
+ "_kind": "script",
+ "_tag": "t5"
+}

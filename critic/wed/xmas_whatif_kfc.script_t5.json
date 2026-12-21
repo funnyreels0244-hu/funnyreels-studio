@@ -1,0 +1,18 @@
+{
+ "score": 9.1,
+ "verdict": "A tight, well-structured script with a strong flip-flop loop and solid pacing, though it misses minor structural beats for a 9.5+.",
+ "arguments_against": [
+  "The middle twist relies slightly on comedic logic rather than sharp socio-political satire inherent to countryball formats.",
+  "The 17-year-old retention factor dips slightly around the middle explanation of turkey logistics before the punchline lands."
+ ],
+ "rule_breaks": [],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Tighten lines five through seven to accelerate the twist punchline by half a second to boost initial TikTok retention."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t5"
+}
