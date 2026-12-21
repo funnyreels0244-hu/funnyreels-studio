@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-20T23:23:25Z",
+ "updated": "2026-12-21T00:36:59Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -199,14 +199,13 @@
   "at": "2026-12-20T22:53:25Z",
   "doing": "Next: Mon Dec 21 12:00 & 18:00 IG are Christmas reels already scheduled in Metricool (xmas_tree, xmas_whatif_rudolph)",
   "last": "18:00 Dec 20: nothing posted. No entry for this slot; overdue fakenames (debate 4) and croissantappeal (debate 7) are held by the gate",
-  "needs_asem": "Should fakenames and croissantappeal be retired? They have been held since Dec 19",
+  "needs_asem": null,
   "screen": [
-   "Dec 20 10:00 fakenames HELD (debate 4)",
    "Dec 20 18:00 no queue entry",
-   "Dec 19 croissantappeal HELD (debate 7)",
    "Dec 21 12:00 xmas_tree via Metricool",
    "Dec 21 18:00 xmas_whatif_rudolph via Metricool",
-   "approved_through 2026-12-20"
+   "approved_through 2026-12-20",
+   "fakenames + croissantappeal retired (Asem)"
   ]
  }
 }
