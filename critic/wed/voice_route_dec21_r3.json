@@ -1,0 +1,30 @@
+{
+ "score": 6.8,
+ "verdict": "The decision to keep the current route is prudent given inconsistent judge scores and pitch-shift risks, but it relies heavily on unstable AI judge models and small sample sizes.",
+ "arguments_against": [
+  "Complete reliance on Gemini models as blind judges with no human validation beyond Asem's initial subjective complaint.",
+  "Massive score variance for identical files across rounds (e.g., cur reel scores 4.5 in round 1 and 9.1 in round 2), proving the judge panel is noisy and unreliable.",
+  "Small sample size of only 6 lines limits the generalizability of the findings to an entire weekly production.",
+  "Flash-preview (the 'stronger judge') was unavailable during round 2 and parts of round 3, meaning idx50 was never judged by the preferred model in standard conditions.",
+  "The 4 semitone threshold is based on an internal casting rule rather than empirical listener confusion data."
+ ],
+ "rule_breaks": [
+  "Line 58: 'flash-preview hit its audio quota' - relied on a rate-limited model for critical architectural decisions.",
+  "Line 63: 'no human listeners (dropped by Asem's scope cut Dec 20)' - decision entirely lacks human-in-the-loop audio perception testing."
+ ],
+ "missing_evidence": [
+  "Human listener preference data from actual target audience members.",
+  "Cross-validation with non-Google audio evaluation APIs or open-source MOS (Mean Opinion Score) predictors.",
+  "Controlled latency and cost benchmarks for scaling IndexTTS-2."
+ ],
+ "fixes_for_9_5": [
+  "Run a blind A/B test with at least 20 human listeners instead of relying solely on Gemini flash models.",
+  "Wait for the flash-preview quota to fully reset and execute the pre-registered Thursday re-test before finalizing the Wednesday route.",
+  "Establish a stable baseline metric where identical files yield consistent judge scores across testing rounds."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/decisions/voice_route_dec21.md",
+ "_kind": "decision",
+ "_tag": "r3"
+}
