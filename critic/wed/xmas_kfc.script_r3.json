@@ -1,0 +1,27 @@
+{
+ "score": 9.2,
+ "verdict": "A punchy, well-looped script that hits the viral 'lie' trope effectively but fails the technical pacing window and risks a trademark strike.",
+ "arguments_against": [
+  "The re-hook frequency is too high, averaging every 3 seconds instead of the required 4-6, which can feel manic and breathless.",
+  "The word 'Kentucky' in the bubble text is a trademarked brand identifier, violating the 'no trademarks shown' rule.",
+  "The 'bro' at the end of the twist feels like a forced attempt at youth slang that weakens the deadpan reveal.",
+  "The use of 'tv' in the tts text is a pronunciation gamble for many AI voice engines compared to 'tee vee'."
+ ],
+ "rule_breaks": [
+  "Rule 2 - Line 1 (re-hook at 3.0s is under the 4s floor)",
+  "Rule 2 - Line 6 (re-hook at 18.5s is 2.1s after previous line start)",
+  "Rule 7 - Line 2 (Kentucky is a trademarked brand name shown in bubble text)"
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Slow the dialogue delivery in the first 10 seconds to hit 4-second re-hook intervals exactly.",
+  "Change the bubble text 'Kentucky for Christmas' to 'Chicken for Christmas' to avoid trademark issues.",
+  "Change 'tv' to 'tee vee' in the tts column to ensure correct AI pronunciation.",
+  "Remove 'bro' from line 5 to make the twist more impactful."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/scripts/xmas_kfc.script.md",
+ "_kind": "script",
+ "_tag": "r3"
+}
