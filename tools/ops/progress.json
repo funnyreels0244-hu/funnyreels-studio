@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T02:40Z",
+ "updated": "2026-12-21T04:40Z",
  "tasks": [
   {
    "id": "village_up",
@@ -47,8 +47,8 @@
    "name": "Tuesday's 3 videos (England bans Christmas, red Santa court, What if Ep 2)",
    "who": "Production",
    "state": "doing",
-   "pct": 45,
-   "note": "Visuals checked (no text over faces). Judge said voices sound robotic (5.0-5.6/10), so re-voicing now: numbers inside sentences, livelier judge voice, 5-8 takes per line with an AI listener picking the best. Then re-render + final checks."
+   "pct": 70,
+   "note": "New voices done (5-8 takes per line, AI listener picked each; England uses a livelier copy of the same voice). Hooks are now claims, not questions. Layout fixes after the longer lines. Final renders running, then loudness/visual checks + AI critic."
   },
   {
    "id": "wed_sat",
