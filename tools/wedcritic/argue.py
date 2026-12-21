@@ -29,7 +29,7 @@ Return ONLY JSON: {"score": n, "verdict": "one sentence", "arguments_against": [
 "rule_breaks": ["rule number + exact line"], "missing_evidence": ["..."], "fixes_for_9_5": ["concrete edit"],
 "can_argue_further": true|false}"""
 av = Lm.pick_models()
-cands = [os.environ["MODEL"]] if os.environ.get("MODEL") else (av.get("flash", []) + av.get("lite", []))
+cands = [m.strip() for m in os.environ["MODEL"].split(",")] if os.environ.get("MODEL") else (av.get("flash", []) + av.get("lite", []))
 cands = [m for m in cands if "omni" not in m and "latest" not in m]
 for d in os.environ["DOCS"].split():
     txt = open(d).read()

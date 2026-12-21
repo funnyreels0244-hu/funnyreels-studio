@@ -1,4 +1,4 @@
-# xmas_yulelads v1 - "Iceland's 13 Santas on trial, judge Denmark" (posts Wed Dec 23, slot 2, YouTube 13:00)
+# xmas_yulelads v2 (critic r1: 9.4 - fixed: line 6 no longer overstates the 1746 decree) - "Iceland's 13 Santas on trial, judge Denmark" (posts Wed Dec 23, slot 2, YouTube 13:00)
 Format: 3D talking country balls, ~32 s. Set: courtroom with Christmas decor. Cast: DENMARK (judge, wig, old knitted sweater),
 ICELAND (defence), 13 small Iceland balls (the Yule Lads) in the dock, each with a gimmick prop (spoon, sausage, door, candle).
 A giant cartoon cat (cute-menacing, never shown eating anyone) appears in the jury box at the end.
@@ -11,7 +11,7 @@ A giant cartoon cat (cute-menacing, never shown eating anyone) appears in the ju
 | 3 | ICELAND | ...they're just hungry, bro. | ...they're just hungry, bro. | 10.6-12.0 | lad licks a spoon mid-mugshot |
 | 4 | DENMARK | And naughty kids get a ROTTEN POTATO in their shoe! | and naughty kids get a rotten potato in their shoe! | 12.0-15.0 | re-hook: potato evidence bag |
 | 5 | ICELAND | ...it's a very nice potato, honestly. | ...it's a very nice potato, honestly. | 15.0-16.8 | Iceland polishes the potato |
-| 6 | DENMARK | This story was so scary, in 1746 it got BANNED for scaring kids! | [dramatic] this story was so scary, in seventeen forty six it got banned for scaring kids! | 16.8-21.0 | TWIST: '1746 - BANNED' stamp, kids hiding |
+| 6 | DENMARK | Using these guys to scare kids got BANNED in 1746! | [dramatic] using these guys to scare kids got banned in seventeen forty six! | 16.8-21.0 | TWIST: '1746 - BANNED' stamp, kids hiding |
 | 7 | ICELAND | That wasn't the lads. That was their mom, Grýla. She hunts naughty kids! | that wasn't the lads. that was their mom, gryla. she hunts naughty kids! | 21.0-24.6 | huge shadow over the courtroom door |
 | 8 | DENMARK | ...Ruling: the lads go free. Nobody tell their mom. | [nervous] ruling: the lads go free. nobody tell their mom. | 24.6-27.6 | gavel tap, very quietly |
 | 9 | ICELAND | Deal! Oh, and their cat goes after anyone without NEW clothes for Christmas. | deal! oh, and their cat goes after anyone without new clothes for christmas. | 27.6-31.4 | giant cat rises in the jury box, staring at the judge's old sweater |
@@ -27,6 +27,6 @@ Facts (2 sources each):
 3. Kids leave a shoe in the window; naughty kids get a rotten potato - Smithsonian; History UK.
 4. Their mother Grýla is an ogre said to hunt naughty children - Smithsonian; History UK.
 5. The Yule Cat goes after people who don't get new clothes for Christmas - Smithsonian; History UK.
-6. In 1746 a decree banned using the Yule Lads to scare children - Smithsonian; Mental Floss (citing Atlas Obscura). Script says "it got banned for scaring kids" (the practice of scaring kids with the story was banned, not the story itself - flag).
+6. In 1746 a decree banned using the Yule Lads to scare children - Smithsonian; Mental Floss (citing Atlas Obscura). Script now says "using these guys to scare kids got banned" = the practice, matching both sources.
 Casting: Denmark as judge is casting only (Iceland was under Danish rule then; no claim made about it).
 Respect: folklore, friendly; the cat never eats anyone on screen.
