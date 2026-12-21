@@ -27,6 +27,11 @@
    "at": "2026-12-21T08:16Z",
    "what": "Tuesday Dec 22 posted as is (critic 8.1/8.2/8.2): YT 10/13/18 = 478083325/478083362/478083400, IG 12:00 banned 478083866 + 18:00 whatif 478083876, TT 18:00 93s compilation 478083935",
    "quote": "Yeah, the three videos for Tuesday, they're good."
+  },
+  {
+   "at": "2026-12-21T13:21Z",
+   "what": "Wednesday Dec 23 auto-scheduled under the Dec 20 6:38 PM standing OK (critic 8.9/8.6/8.9 >= 8.5, frame check, listen panel run): YT 478518882/478518941/478518985, IG 478519677 (kfc noon) + 478519692 (whatif 6pm), TT 478519756 (106s compilation)",
+   "quote": "I guess just go schedule for the whole week. Do what you gotta do today. (Dec 20) / The videos can stay at 8.5 (Dec 21)"
   }
  ],
  "note2": "Monday Dec 21 is scheduled directly in Metricool by Claude. approved_through stays 2026-12-20 so workers don't post any other Dec 21+ entry. Tue+ videos wait: Asem paused new videos until the audio research is done.",
