@@ -1,0 +1,22 @@
+{
+ "score": 9.1,
+ "verdict": "A conceptually elite script with a perfect loop that is currently sabotaged by dialogue density that ignores the laws of human speech.",
+ "arguments_against": [
+  "Line 3 requires a speaking rate of 5.0 words per second, nearly double the 2.6 wps limit, making the core setup of the twist unintelligible.",
+  "The script re-hooks every 1.4 to 3.8 seconds, failing the specific 4-6 second interval requirement set in Rule 2.",
+  "The visual re-hook at 12.0s (blank stare) is a low-tension beat compared to the high-energy opening, risking a mid-roll drop-off."
+ ],
+ "rule_breaks": [
+  "rule 2 + line 3 (14 words in 2.8s exceeds 2.6 wps limit)",
+  "rule 2 + lines 1, 4, 5, 6, 8, 10 (re-hook intervals are consistently under 4 seconds)"
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Trim line 3 tts to 'then the manager lied on tv that americans do it too' and extend the segment to 5.4 seconds to maintain a natural flow and hit the 4-6 second re-hook window."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/scripts/xmas_kfc.script.md",
+ "_kind": "script",
+ "_tag": "r2"
+}

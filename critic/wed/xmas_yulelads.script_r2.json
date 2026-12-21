@@ -1,0 +1,19 @@
+{
+ "score": 9.7,
+ "verdict": "A high-velocity, technically precise script that masterfully weaponizes Icelandic folklore into a tight comedic loop.",
+ "arguments_against": [
+  "The dialogue density in lines 7 and 9 (approx. 3.7 words per second) significantly exceeds the 2.6 guideline, forcing a frantic TTS pace that may compromise comedic timing.",
+  "Visual clutter: Depicting thirteen distinct characters in a vertical 9:16 frame while maintaining expressive 'ball' faces is a high-risk production challenge.",
+  "The transition from the Gr\u00fdla reveal to the Yule Cat payoff is extremely rapid, which may require viewers to rewatch to catch the family connection."
+ ],
+ "rule_breaks": [],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "To improve clarity, reduce the on-screen characters to three 'lead' lads (Spoon, Sausage, Door) while keeping the dialogue 'thirteen' to imply the rest are just out of frame."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/scripts/xmas_yulelads.script.md",
+ "_kind": "script",
+ "_tag": "r2"
+}
