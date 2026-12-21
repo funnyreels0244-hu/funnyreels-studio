@@ -2,6 +2,7 @@
 Fresh prompt, no access to the author's reasoning beyond the document itself. Free Gemini text model.
 env: GEMINI_API_KEY, DOCS (space list of repo paths), TAG, MODEL (optional)  out: /tmp/crit/<basename>_<TAG>.json"""
 import json, os, sys
+sys.stdout.reconfigure(line_buffering=True)
 sys.path.insert(0, "tools/voiceab")
 import listen as Lm
 OUT = "/tmp/crit"; os.makedirs(OUT, exist_ok=True)
@@ -28,7 +29,7 @@ Return ONLY JSON: {"score": n, "verdict": "one sentence", "arguments_against": [
 "rule_breaks": ["rule number + exact line"], "missing_evidence": ["..."], "fixes_for_9_5": ["concrete edit"],
 "can_argue_further": true|false}"""
 av = Lm.pick_models()
-cands = [os.environ["MODEL"]] if os.environ.get("MODEL") else (av.get("pro", []) + av.get("flash", []) + av.get("lite", []))
+cands = [os.environ["MODEL"]] if os.environ.get("MODEL") else (av.get("flash", []) + av.get("lite", []))
 M = Lm.Model(cands, "any")
 for d in os.environ["DOCS"].split():
     txt = open(d).read()
