@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T00:38:02Z",
+ "updated": "2026-12-21T01:34:56Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -49,16 +49,15 @@
    ]
   },
   "comments": {
-   "at": "2026-12-20T22:35:14Z",
-   "doing": "Next check: tonight's 11:34 PM ET run.",
-   "last": "Dec 20 5:34 PM: YT quota used up (403), couldn't read. IG 15 posts / 25 comments, 0 new. 0 replies, no new shoutout.",
+   "at": "2026-12-21T01:34:56Z",
+   "doing": "next check ~04:34 UTC (11:34 PM ET)",
+   "last": "8:34 PM ET run: YT 50 threads + IG 15 posts checked, 0 new viewer comments, 0 replies, no new shoutout",
    "needs_asem": null,
    "screen": [
-    "best today: @kaleabsenay2761 (sheba): both sides of the red sea can claim her",
-    "we said: fair take, court calls it a tie",
-    "YT: daily quota hit, will retry after midnight PT reset",
-    "IG: every real comment already has a reply (1 rude one skipped)",
-    "nagasaki, kiwi, horn reels: still 0 comments"
+    "0 new comments since the 11:34 AM run",
+    "best today: @kaleabsenay2761 on sheba (shoutout saved)",
+    "IG nagasaki/kiwi/horn/xmas teaser: 0 comments",
+    "YT quota back, reading fine"
    ]
   },
   "analyst": {
