@@ -1,4 +1,4 @@
-# xmas_kfc v2 (critic r1: 9.4 - fixed: opening clash in second 1, line 3 casual) - "How Japan got KFC for Christmas" (posts Wed Dec 23, slot 1, YouTube 10:00 / IG 12:00)
+# xmas_kfc v3 (critic r1 9.4, r2 9.1 - fixed: line 3 cut to 10 words, timings at 2.6-3 words/s, re-hook gaps never over 6 s) - "How Japan got KFC for Christmas" (posts Wed Dec 23, slot 1, YouTube 10:00 / IG 12:00)
 Format: 3D talking country balls, ~30 s, vertical. Set: Tokyo street at night, snow, long queue of small balls in Santa hats
 outside a generic red-and-white chicken shop (NO KFC logo, no Colonel likeness, generic striped bucket). Cast: JAPAN, USA.
 Voice text (tts) is what the AI voice says (lowercase, numbers as words); bubble = on-screen words.
@@ -8,17 +8,17 @@ Voice text (tts) is what the AI voice says (lowercase, numbers as words); bubble
 | 0 | JAPAN | Put the turkey DOWN. In Japan, Christmas is fried chicken! | [angry] put the turkey down. in japan, christmas is fried chicken! | 0-3.0 | frame 0: Japan holds a bucket up to camera, queue behind; USA enters holding a turkey (loop target) |
 | 1 | USA | That's MY chicken! Christmas is turkey, man! | [angry] that's my chicken! christmas is turkey, man! | 3.0-5.4 | clash: USA shoves the turkey forward |
 | 2 | JAPAN | Your chicken shop started it. 1974: "Kentucky for Christmas!" | your chicken shop started it, in nineteen seventy four. kentucky for christmas! | 5.4-9.2 | re-hook: 1974 stamp + retro TV ad insert (our own drawing) |
-| 3 | JAPAN | Then the manager went on national TV and said Americans eat chicken at Christmas! | then the manager went on national tv and said americans eat chicken at christmas! | 9.2-12.0 | TV studio insert, Japan ball at a desk |
-| 4 | USA | ...we don't, though. | ...we don't, though. | 12.0-13.4 | beat, USA blank stare |
-| 5 | JAPAN | ...yeah. Years later he admitted it was a lie, bro. | ...yeah. years later he admitted it was a lie, bro. | 13.4-16.6 | TWIST: 'IT WAS A LIE' stamp, sources chip |
-| 6 | USA | You built a whole holiday on a LIE! | [surprised] you built a whole holiday on a lie! | 16.6-18.8 | USA explodes |
-| 7 | JAPAN | And it worked. People wait in line for HOURS. | [chuckle] and it worked. people wait in line for hours. | 18.8-21.6 | re-hook: camera flies down the endless queue |
-| 8 | USA | Fine. I'll just walk in and grab one. | fine. i'll just walk in and grab one. | 21.6-23.8 | USA marches to the door |
-| 9 | JAPAN | ...no pre-order, no chicken, man. Booked weeks ago. | ...no pre-order, no chicken, man. booked weeks ago. | 23.8-27.0 | door slams, SOLD OUT sign (generic) |
-| 10 | USA | ...okay. Who wants turkey? | [sigh] ...okay. who wants turkey? | 27.0-29.2 | USA holds up the turkey to the queue -> loops into frame 0 (Japan answering with the bucket) |
+| 3 | JAPAN | Then the manager told national TV: Americans do it too! | then the manager told national tv, americans do it too! | 9.2-12.8 | TV insert: our drawing of a ball at an interview desk, caption "IN THE WEST, CHRISTMAS = FRIED CHICKEN" |
+| 4 | USA | ...we don't, though. | ...we don't, though. | 13.2-14.6 | deadpan beat (0.45 s pause before it) that sets up the twist; crash zoom on USA's blank face |
+| 5 | JAPAN | ...yeah. Years later he admitted it was a lie, bro. | ...yeah. years later he admitted it was a lie, bro. | 15.0-18.4 | TWIST: 'IT WAS A LIE' stamp, sources chip |
+| 6 | USA | You built a whole holiday on a LIE! | [surprised] you built a whole holiday on a lie! | 18.5-20.8 | USA explodes |
+| 7 | JAPAN | And it worked. People wait in line for HOURS. | [chuckle] and it worked. people wait in line for hours. | 20.9-24.0 | re-hook: camera flies down the endless queue |
+| 8 | USA | Fine. I'll just walk in and grab one. | fine. i'll just walk in and grab one. | 24.1-26.6 | USA marches to the door |
+| 9 | JAPAN | ...no pre-order, no chicken, man. Booked weeks ago. | ...no pre-order, no chicken, man. booked weeks ago. | 27.0-30.3 | door slams, SOLD OUT sign (generic) |
+| 10 | USA | ...okay. Who wants turkey? | [sigh] ...okay. who wants turkey? | 30.7-32.6 | USA holds up the turkey to the queue -> loops into frame 0 (Japan answering with the bucket) |
 
 Loop: last frame = USA holding the turkey up; frame 0 = Japan answering "Put the turkey DOWN. In Japan, Christmas is fried chicken!" with the same framing (the turkey he just held up).
-Re-hook map: 0 claim -> 3 s clash -> 5.4 s the 1974 origin -> 9.2 s TV claim -> 12-16.6 s twist (it was a lie) -> 18.8 s endless queue -> 21.6 s USA tries -> 23.8 s denied -> 27 s turkey loop.
+Re-hook map (rule read as: never more than 6 s without a new beat; extra beats are allowed): 0 clash -> 3 s USA fights back -> 5.4 s the 1974 origin -> 9.2 s TV claim -> 13.2-18.4 s twist (it was a lie) -> 20.9 s endless queue -> 24.1 s USA tries -> 27 s denied -> 30.7 s turkey loop. Longest gap 5.2 s.
 Twist (middle, ~13-16 s): the "Americans eat fried chicken at Christmas" claim was admitted to be a lie by the man who said it.
 
 Facts (2 sources each):
