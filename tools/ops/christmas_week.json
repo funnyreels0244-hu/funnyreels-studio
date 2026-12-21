@@ -12,8 +12,8 @@
    "18:00"
   ],
   "tt": [
-   "12:00",
-   "15:00",
+   null,
+   null,
    "18:00"
   ]
  },
@@ -176,5 +176,6 @@
    ]
   }
  ],
- "ig_rule": "Instagram max 2 posts a day (Asem, Dec 20 11:27): slot 1 (Christmas history) at 12:00 and slot 3 (What if) at 18:00. Slot 2 (courtroom) does NOT go on Instagram feed; null time = skip that platform."
+ "ig_rule": "Instagram max 2 posts a day (Asem, Dec 20 11:27): slot 1 (Christmas history) at 12:00 and slot 3 (What if) at 18:00. Slot 2 (courtroom) does NOT go on Instagram feed; null time = skip that platform.",
+ "tt_rule": "Asem Dec 20 9:23 PM: 'always have it to earn' -> every TikTok is 60 s+. TikTok gets ONE post a day at 6pm: the day's 3 videos joined in order (history, second history/courtroom, what-if), ~70 s. Short single TikToks are not posted."
 }
