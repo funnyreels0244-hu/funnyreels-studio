@@ -1,17 +1,20 @@
 available: {"other": ["gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-4-helium", "gemini-3.5-transcribe", "gemini-helium", "gemini-transcribe-1"], "flash": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest", "gemini-omni-1.1-flash", "gemini-omni-1.2-flash", "gemini-omni-flash-preview"], "lite": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"], "pro": ["gemini-3.1-pro-preview", "gemini-3.1-pro-preview-customtools", "gemini-2.5-pro", "gemini-pro-latest"]}
-uploaded cc_xmas_cokesanta.mp4
-gemini-3.5-flash-lite scroller cc_xmas_cokesanta {"real_people_acting": 2.0, "characters_distinct": 5.0, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_audio": 4.0}
-gemini-3.5-flash-lite animator cc_xmas_cokesanta {"real_people_acting": 4.5, "characters_distinct": 7.0, "energy_fits_line": 6.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.0, "sounds_human_not_ai": 3.5, "overall_audio": 5.5}
-gemini-3.8-flash scroller cc_xmas_cokesanta {"real_people_acting": 4.5, "characters_distinct": 6.8, "energy_fits_line": 6.2, "punchlines_land": 5.8, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.5, "sounds_human_not_ai": 4.2, "overall_audio": 5.5}
-gemini-3.5-flash-lite director cc_xmas_cokesanta {"real_people_acting": 3.0, "characters_distinct": 6.5, "energy_fits_line": 7.0, "punchlines_land": 6.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 8.5, "sounds_human_not_ai": 2.5, "overall_audio": 5.0}
-gemini-3.5-flash-lite scroller ref_human_1 {"real_people_acting": 9.5, "characters_distinct": 9.5, "energy_fits_line": 9.0, "punchlines_land": 9.0, "music_sfx_never_cover_words": 9.5, "glitch_free": 10.0, "sounds_human_not_ai": 10.0, "overall_audio": 9.3}
-gemini-3.5-flash-lite animator ref_human_1 {"real_people_acting": 8.5, "characters_distinct": 9.0, "energy_fits_line": 9.0, "punchlines_land": 8.5, "music_sfx_never_cover_words": 9.5, "glitch_free": 9.5, "sounds_human_not_ai": 9.0, "overall_audio": 9.0}
-gemini-3.5-flash-lite director ref_human_1 {"real_people_acting": 8.0, "characters_distinct": 8.5, "energy_fits_line": 8.5, "punchlines_land": 8.0, "music_sfx_never_cover_words": 9.0, "glitch_free": 9.0, "sounds_human_not_ai": 8.0, "overall_audio": 8.2}
+uploaded cc_xmas_banned.mp4
+gemini-3.5-flash-lite scroller cc_xmas_banned {"real_people_acting": 2.0, "characters_distinct": 4.0, "energy_fits_line": 5.0, "punchlines_land": 4.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_audio": 3.0}
+gemini-3.5-flash-lite animator cc_xmas_banned {"real_people_acting": 5.5, "characters_distinct": 7.0, "energy_fits_line": 6.5, "punchlines_land": 6.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.0, "sounds_human_not_ai": 4.5, "overall_audio": 6.0}
+gemini-3.5-flash-lite director cc_xmas_banned {"real_people_acting": 3.0, "characters_distinct": 7.0, "energy_fits_line": 6.0, "punchlines_land": 5.0, "music_sfx_never_cover_words": 8.0, "glitch_free": 6.0, "sounds_human_not_ai": 2.0, "overall_audio": 4.5}
+gemini-3.5-flash-lite scroller ref_human_1 {"real_people_acting": 9.5, "characters_distinct": 9.5, "energy_fits_line": 9.0, "punchlines_land": 8.5, "music_sfx_never_cover_words": 9.0, "glitch_free": 10.0, "sounds_human_not_ai": 10.0, "overall_audio": 9.2}
+gemini-3.5-flash-lite animator ref_human_1 {"real_people_acting": 4.5, "characters_distinct": 5.0, "energy_fits_line": 5.5, "punchlines_land": 5.0, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.0, "sounds_human_not_ai": 3.5, "overall_audio": 5.0}
+gemini-3.5-flash-lite director ref_human_1 {"real_people_acting": 8.5, "characters_distinct": 9.0, "energy_fits_line": 9.0, "punchlines_land": 8.5, "music_sfx_never_cover_words": 9.5, "glitch_free": 9.5, "sounds_human_not_ai": 9.0, "overall_audio": 8.8}
 [gemini-3.1-pro-preview] quota exhausted -> next model in family pro: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-gemini-3.8-flash animator cc_xmas_cokesanta {"error": "retries exhausted"}
+gemini-3.8-flash scroller cc_xmas_banned {"real_people_acting": 4.5, "characters_distinct": 6.8, "energy_fits_line": 5.6, "punchlines_land": 5.2, "music_sfx_never_cover_words": 7.0, "glitch_free": 6.8, "sounds_human_not_ai": 4.2, "overall_audio": 5.4}
+[gemini-3.8-flash] quota exhausted -> next model in family flash: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
 [gemini-3.1-pro-preview-customtools] quota exhausted -> next model in family pro: {
   "error": {
     "code": 429,
@@ -20,47 +23,28 @@ gemini-3.8-flash animator cc_xmas_cokesanta {"error": "retries exhausted"}
   "error": {
     "code": 404,
     "message": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemi
-[gemini-3.8-flash] quota exhausted -> next model in family flash: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
 [gemini-pro-latest] quota exhausted -> next model in family pro: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-None scroller cc_xmas_cokesanta {"error": "no usable model left in family pro"}
+None scroller cc_xmas_banned {"error": "no usable model left in family pro"}
 [gemini-3.7-flash] quota exhausted -> next model in family flash: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-[gemini-3.6-flash] quota exhausted -> next model in family flash: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-gemini-3.5-flash director cc_xmas_cokesanta {"real_people_acting": 4.2, "characters_distinct": 5.8, "energy_fits_line": 5.5, "punchlines_land": 5.3, "music_sfx_never_cover_words": 6.2, "glitch_free": 6.0, "sounds_human_not_ai": 4.0, "overall_audio": 5.2}
-[gemini-3.5-flash] quota exhausted -> next model in family flash: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-gemini-3-flash-preview scroller ref_human_1 {"real_people_acting": 7.2, "characters_distinct": 7.5, "energy_fits_line": 7.3, "punchlines_land": 6.8, "music_sfx_never_cover_words": 7.6, "glitch_free": 7.8, "sounds_human_not_ai": 7.9, "overall_audio": 7.4}
-gemini-3-flash-preview animator ref_human_1 {"real_people_acting": 10.0, "characters_distinct": 10.0, "energy_fits_line": 10.0, "punchlines_land": 9.5, "music_sfx_never_cover_words": 10.0, "glitch_free": 10.0, "sounds_human_not_ai": 10.0, "overall_audio": 9.9}
-[gemini-3-flash-preview] quota exhausted -> next model in family flash: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error,
-[gemini-2.5-flash] unusable (404) {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/ge
-gemini-flash-latest director ref_human_1 {"real_people_acting": 7.2, "characters_distinct": 7.4, "energy_fits_line": 7.1, "punchlines_land": 6.8, "music_sfx_never_cover_words": 7.3, "glitch_free": 7.4, "sounds_human_not_ai": 7.5, "overall_audio": 7.2}
+gemini-3.6-flash animator cc_xmas_banned {"real_people_acting": 4.5, "characters_distinct": 8.5, "energy_fits_line": 7.0, "punchlines_land": 6.5, "music_sfx_never_cover_words": 9.5, "glitch_free": 9.0, "sounds_human_not_ai": 4.0, "overall_audio": 6.5}
+gemini-3.6-flash director cc_xmas_banned {"real_people_acting": 3.5, "characters_distinct": 5.5, "energy_fits_line": 5.0, "punchlines_land": 5.2, "music_sfx_never_cover_words": 6.5, "glitch_free": 6.0, "sounds_human_not_ai": 3.8, "overall_audio": 4.8}
+gemini-3.6-flash scroller ref_human_1 {"real_people_acting": 6.8, "characters_distinct": 7.0, "energy_fits_line": 6.7, "punchlines_land": 6.2, "music_sfx_never_cover_words": 7.0, "glitch_free": 7.0, "sounds_human_not_ai": 7.0, "overall_audio": 6.8}
+gemini-3.6-flash animator ref_human_1 {"real_people_acting": 9.5, "characters_distinct": 9.5, "energy_fits_line": 9.5, "punchlines_land": 9.0, "music_sfx_never_cover_words": 9.5, "glitch_free": 10.0, "sounds_human_not_ai": 9.5, "overall_audio": 9.5}
+gemini-3.6-flash director ref_human_1 {"real_people_acting": 6.7, "characters_distinct": 7.0, "energy_fits_line": 6.8, "punchlines_land": 6.2, "music_sfx_never_cover_words": 7.0, "glitch_free": 7.0, "sounds_human_not_ai": 6.6, "overall_audio": 6.7}
 | clip | n | overall_audio | sounds_human | punchlines_land | music_sfx_ok | glitch_free | avg viewer | swipes |
 |---|---|---|---|---|---|---|---|---|
-| cc_xmas_cokesanta | 5 | 5.04 | 3.24 | 5.62 | 7.64 | 7.0 | 6.0 | [None, None, None, None, None] |
-| ref_human_1 | 6 | 8.5 | 8.73 | 8.1 | 8.82 | 8.95 | 8.42 | [None, None, None, None, None, None] |
+| cc_xmas_banned | 6 | 5.03 | 3.42 | 5.32 | 7.67 | 6.63 | 5.95 | [None, None, None, None, None, None] |
+| ref_human_1 | 6 | 7.67 | 7.6 | 7.23 | 8.17 | 8.25 | 7.67 | [None, None, None, None, None, None] |
 
 ## top fixes / glitches per clip
-- cc_xmas_cokesanta [lite/scroller] fixes=[{"rank": 1, "time": "0:00", "fix": "Hire actual voice actors instead of using cheap AI text-to-speech."}, {"rank": 2, "time": "0:04", "fix": "Add more dynamic emotional range to Germany's objection."}, {"rank": 3, "time": "0:17", "fix": "Improve the judge's accent and authority tone."}] glitches=[{"time": "0:00", "type": "robotic", "what": "Staccato robotic pronunciation of years and dates."}] robotic={"time": "0:00", "quote": "Coca-Cola made Santa Claus red. 1931.", "why": "Flat inflection and unnatural pacing give away the text-to-speech engine immediately."}
-- cc_xmas_cokesanta [lite/animator] fixes=[{"rank": 1, "time": "0:04", "fix": "Re-record Germany's objection line with a real voice actor to capture genuine indignation."}, {"rank": 2, "time": "0:10", "fix": "Smooth out the pacing on Germany's exhibit presentation to make it sound less like a text-to-speech reader."}, {"rank": 3, "time": "0:23", "fix": "Add more vocal shock and dynamic range to USA's realization line."}] glitches=[{"time": "0:10", "type": "robotic", "what": "Slight metallic reverb and unnatural cadence on 'Nein. Exhibit B.'"}] robotic={"time": "0:04", "quote": "OBJECTION! A German-born cartoonist drew red Santa in the 1800s.", "why": "Flat inflection and unnatural pauses expose the AI text-to-speech engine."}
-- cc_xmas_cokesanta [flash/scroller] fixes=[{"rank": 1, "time": "0:05", "fix": "Add more natural emotional cadence to German character."}, {"rank": 2, "time": "0:17", "fix": "Increase courtroom reverb slightly on judge voice."}, {"rank": 3, "time": "0:28", "fix": "Lengthen beat before final punchline for better timing."}] glitches=[{"time": "0:10", "type": "robotic", "what": "Slight digital timbre on 'Nein'."}] robotic={"time": "0:05", "quote": "A German-born cartoonist drew red Santa in the 1800s.", "why": "Monotone cadence typical of TTS."}
-- cc_xmas_cokesanta [lite/director] fixes=[{"rank": 1, "time": "0:00", "fix": "Hire human voice actors to replace the text-to-speech generators."}, {"rank": 2, "time": "0:03", "fix": "Add more comedic pauses between lines to let punchlines breathe."}, {"rank": 3, "time": "0:15", "fix": "Inject more sarcastic vocal fry into USA's 'candy is basically soda' line."}] glitches=[{"time": "0:00", "type": "robotic", "what": "Standard AI TTS cadence lacking natural breathing and pitch variation."}] robotic={"time": "0:00", "quote": "Coca-Cola made Santa Claus red. 1931.", "why": "Monotone cadence with zero organic conversational flow or emphasis."}
-- cc_xmas_cokesanta [flash/director] fixes=[{"rank": 1, "time": "0:02", "fix": "Humanize cadence when pronouncing year numbers."}, {"rank": 2, "time": "0:04", "fix": "Increase emotional intensity on Germany's objection."}, {"rank": 3, "time": "0:28", "fix": "Add upward inflection for the final cliffhanger question."}] glitches=[{"time": "0:02", "type": "robotic", "what": "Monotone reading of numerical years."}] robotic={"time": "0:01", "quote": "Coca-Cola made Santa Claus red. 1931.", "why": "Flat, mechanical pacing over numbers."}
+- cc_xmas_banned [lite/scroller] fixes=[{"rank": 1, "time": "0:00", "fix": "Hire real voice actors instead of using standard TikTok AI text-to-speech voices."}, {"rank": 2, "time": "0:17", "fix": "Remove forced slang like 'bro' that sounds out of place and poorly synthesized."}, {"rank": 3, "time": "0:08", "fix": "Add dynamic inflection to emphasize comedic words like 'wicked'."}] glitches=[{"time": "0:08", "type": "robotic", "what": "Amateur. Watch me ban it WICKED hard."}] robotic={"time": "0:17", "quote": "...historians found no record of anyone, bro.", "why": "The forced use of 'bro' with a flat text-to-speech cadence feels very cringey and unnatural."}
+- cc_xmas_banned [lite/animator] fixes=[{"rank": 1, "time": "0:12", "fix": "Smooth out the text-to-speech spike on 'FINE' so it sounds less like a robot reading bullet points."}, {"rank": 2, "time": "0:02", "fix": "Add more breathless excitement to Canterbury's riot announcement to match the panic."}, {"rank": 3, "time": "0:22", "fix": "Add a realistic exasperated sigh sound effect before Massachusetts speaks."}] glitches=[{"time": "0:12", "type": "chipmunk", "what": "Slight pitch spike and unnatural emphasis on the word 'FINE'."}] robotic={"time": "0:12", "quote": "Christmas? Five shilling FINE.", "why": "Staccato delivery on 'FIVE SHILLING FINE' sounds very synthetic and rhythmically unnatural."}
+- cc_xmas_banned [lite/director] fixes=[{"rank": 1, "time": "0:08", "fix": "Recast with human voice actors to make the Boston slang sound genuine."}, {"rank": 2, "time": "0:17", "fix": "Improve emotional delivery on the historian punchline."}, {"rank": 3, "time": "0:00", "fix": "Add subtle room reverb to blend voices better with the background."}] glitches=[{"time": "0:08", "type": "robotic", "what": "Flat tonal shift on 'WICKED hard'."}] robotic={"time": "0:08", "quote": "Amateur. Watch me ban it WICKED hard.", "why": "The emphasis on 'WICKED' sounds totally synthetic and lacks organic cadence."}
+- cc_xmas_banned [flash/scroller] fixes=[{"rank": 1, "time": "0:08", "fix": "Rerecord with genuine regional inflection rather than flat TTS."}, {"rank": 2, "time": "0:22", "fix": "Smooth the transition into the animated sigh."}, {"rank": 3, "time": "0:19", "fix": "Add more dynamic royalty-styled swagger to England's king decree."}] glitches=[{"time": "0:22", "type": "breath", "what": "Artificial cut-in on the sigh sound."}] robotic={"time": "0:08", "quote": "Amateur. Watch me ban it wicked hard.", "why": "Flat inflection and unnatural stress on the regional slang."}
+- cc_xmas_banned [flash/animator] fixes=[{"rank": 1, "time": "0:17", "fix": "Re-record or adjust voice synthesis for Massachusetts so 'bro' lands with a softer, embarrassed pitch drop."}, {"rank": 2, "time": "0:08", "fix": "Add stronger vocal emphasis/punch on the word 'WICKED'."}, {"rank": 3, "time": "0:22", "fix": "Add a small angry huff or sigh sound effect when Massachusetts says 'Fine. But it's NOT a holiday.'"}] glitches=[{"time": "0:08", "type": "robotic", "what": "Massachusetts AI voice has a slightly mechanical cadence on 'WICKED hard'."}] robotic={"time": "0:17", "quote": "...historians found no record of anyone, bro.", "why": "The AI voice pitch remains flat and doesn't capture the comedic deadpan confession naturally."}
