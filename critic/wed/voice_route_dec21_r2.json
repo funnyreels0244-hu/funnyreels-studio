@@ -1,0 +1,28 @@
+{
+ "score": 6.2,
+ "verdict": "The decision to stay on the current route is a lucky escape from a statistically illiterate testing process where the primary judge's scores fluctuate by 100% on identical files.",
+ "arguments_against": [
+  "Extreme judge volatility: The 'cur' reel score jumped from 4.5 to 9.1 between rounds using identical files, proving the evaluation metric is noise-dominated and unreliable.",
+  "Insufficient sample size: A 6-line test is statistically insignificant for determining the reliability of a production voice route across diverse emotional ranges.",
+  "Missing 'Strong' Judge data: The decision to stick with 'cur' for Wednesday relies entirely on the 'flash-lite' judge, which the document itself admits is less discriminating and produced a tie within the noise margin.",
+  "Arbitrary identity thresholds: The 4 semitone limit for pitch shift is an unvalidated heuristic; there is no evidence that a 3.36 st shift (idx50) is actually perceived as the 'same person' by listeners.",
+  "Failure to isolate variables: The transition from idx to idx50/idx25 conflates emotion scaling with identity preservation without testing if a simple pitch-correction on the original idx would have yielded a superior result.",
+  "Judge Bias: Using only Gemini-family models to judge outputs creates a model-family bias; there is no external or human calibration to ensure the 'voice actor' scores correlate with reality."
+ ],
+ "rule_breaks": [
+  "Weak points section, line 68: Admits the panel swings from 4.5 to 9.1 on identical files, violating the requirement for a stable 'decisive' test."
+ ],
+ "missing_evidence": [
+  "Human calibration: Even a single human 'blind' check to see if the Gemini scores for 'voice actor' quality are hallucinated.",
+  "Standard deviation/Error bars: No calculation of the noise floor despite acknowledging its existence.",
+  "Pitch-corrected idx: A test of the high-performing idx model with a simple -8.6 st pitch shift applied."
+ ],
+ "fixes_for_9_5": [
+  "Increase sample size to 24 lines, include a non-Google judge (e.g., Claude 3.5 Sonnet) to mitigate family bias, and require a 2-standard-deviation lead before switching routes."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/decisions/voice_route_dec21.md",
+ "_kind": "decision",
+ "_tag": "r2"
+}
