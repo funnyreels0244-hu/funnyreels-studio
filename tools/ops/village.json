@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T06:15:00Z",
+ "updated": "2026-12-21T07:50:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -119,15 +119,26 @@
    ]
   },
   "critic": {
-   "at": "2026-12-21T01:50:00Z",
-   "doing": "next review ~03:00 ET Dec 21",
-   "last": "1 new debate, 2 closed (retired by Asem, not passed), 13 still open",
-   "needs_asem": "Monday xmas TikToks are 23-25 s; TT pays only 60 s+. Keep them, or want a 60 s+ TT version?",
+   "at": "2026-12-21T07:50:00Z",
+   "doing": "next review ~15:00 ET Dec 21",
+   "last": "0 new debates, 0 closed at 9.5+, 14 still open (3 re-scored)",
+   "needs_asem": null,
    "screen": [
-    "mayor \u00b7 YT settings check \u00b7 9/10: confirm on 10:00 xmas",
-    "mayor \u00b7 Mon xmas TT x3 \u00b7 6/10: under 60 s, $0 on TT",
-    "factory \u00b7 rudolph \u00b7 9/10: no side to pick, store unname"
-   ]
+    "factory · cokesanta · 9/10: Nast's 1881 Santa was B&W",
+    "factory · whatif_tree · 8.5/10: joke lands at line 6",
+    "factory · banned · 8/10: no side to pick, no reply yet",
+    "factory · rudolph · 9/10: no comment choice",
+    "comments · YT settings check · 9/10: due before noon"
+   ],
+   "good": [
+    "Asem settled TT: one 60s+ compilation/day"
+   ],
+   "bad": [
+    "Tuesday xmas scored 8.1-8.2 by factory, under 8.5 bar"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": []
   },
   "backup": {
    "at": "2026-12-21T05:23:32Z",
@@ -148,7 +159,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1\u2605 YT upload settings check",
+    "1★ YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions"
    ]
