@@ -1,0 +1,25 @@
+{
+ "score": 6.8,
+ "verdict": "The decision to stick with the current route is pragmatic and well-defended against flaky AI judge results, but it relies heavily on unstable metrics and inconsistent model availability.",
+ "arguments_against": [
+  "Flash-preview was completely unavailable in round 2 and round 3 due to quota limits, meaning the 'more discriminating judge' never actually evaluated the primary contending routes (idx50/idx25) under identical conditions.",
+  "The reel metric is explicitly acknowledged to be catastrophically unstable (identical files swinging from 4.5 to 9.1), yet it is still cited as evidence of a 'reel tie' for idx50 in Round 2.",
+  "Sample size is critically small at only 6 lines, and human listening was entirely dropped in favor of biased single-family AI judges."
+ ],
+ "rule_breaks": [
+  "None explicitly cited in a formal rulebook, but the methodology violates internal consistency by using the reel metric to claim a tie after explicitly stating the reel metric is untrustworthy."
+ ],
+ "missing_evidence": [
+  "A direct comparison between cur and idx50 evaluated simultaneously by gemini-3-flash-preview after quota reset.",
+  "Actual human listener data from Asem, rather than relying entirely on Gemini judges with known swing and bias."
+ ],
+ "fixes_for_9_5": [
+  "Complete the queued follow-up rerun of cur vs idx50 with gemini-3-flash-preview post-quota reset and include those exact numbers before locking the decision.",
+  "Remove all references to the unreliable reel metric entirely rather than citing it selectively for ties."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/decisions/voice_route_dec21.md",
+ "_kind": "decision",
+ "_tag": "r5"
+}
