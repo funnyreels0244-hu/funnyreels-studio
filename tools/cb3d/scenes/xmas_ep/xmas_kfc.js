@@ -117,7 +117,7 @@ export default {
     if (t < 1.5) K.hookText(['JAPAN EATS', '*CHICKEN* FOR CHRISTMAS'], { y: 400, size: 100, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t > c.W(2, /1974/) && t < S(3) - 0.05) K.stamp('1974', t, c.W(2, /1974/), { y: 380, size: 140, rot: -6, sub: 'THE CHRISTMAS CHICKEN AD' });
     if (sh.tv === 1 && t > S(3) + 0.2) K.stamp('ON TV', t, S(3) + 0.2, { y: 430, size: 130, rot: -5, sub: 'THE CHICKEN BOSS HIMSELF' });
-    if (t > c.W(5, /lie/) && t < S(6) - 0.05) K.stamp('"IT WAS A LIE"', t, c.W(5, /lie/), { y: 380, size: 110, rot: -6, sub: 'HIS OWN WORDS · 2018 INTERVIEW' });
+    if (t > c.W(5, /lie/) && t < S(6) - 0.05) K.stamp('"IT WAS A LIE"', t, c.W(5, /lie/), { y: 380, size: 110, rot: -6, sub: 'HIS OWN WORDS, 2018' });
     if (sh.queue && t > c.W(7, /HOURS/)) K.stamp('WAIT: HOURS', t, c.W(7, /HOURS/), { y: 380, size: 110, rot: -5 });
     if (i === 6) K.symbolsFor(st.us, 'angry', t);
     if (i === 4) K.symbolsFor(st.us, 'nervous', t);
