@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T16:35:54Z",
+ "updated": "2026-12-21T16:53:08Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -170,12 +170,12 @@
    "last": "2 new debates, 4 closed (retired 2D, not 9.5 passes), 11 still open",
    "needs_asem": null,
    "screen": [
-    "factory · xmas_kfc · 9.5: real loser (USA), true 1974 ad + lie receipt",
-    "factory · xmas_yulelads · 8.5: loser is the judge, no fanbase loses",
-    "factory · xmas_whatif_nicholas · 8.5: skips the real Turkey-vs-Italy bones fight",
-    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9",
-    "factory · xmas_cokesanta · 9: 1881 Nast Santa was B&W",
-    "comments · YT settings check on xmas_tree · 9: due before noon ET"
+    "factory \u00b7 xmas_kfc \u00b7 9.5: real loser (USA), true 1974 ad + lie receipt",
+    "factory \u00b7 xmas_yulelads \u00b7 8.5: loser is the judge, no fanbase loses",
+    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Turkey-vs-Italy bones fight",
+    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9",
+    "factory \u00b7 xmas_cokesanta \u00b7 9: 1881 Nast Santa was B&W",
+    "comments \u00b7 YT settings check on xmas_tree \u00b7 9: due before noon ET"
    ],
    "good": [
     "Mon/Tue xmas posts all 8.5+ (Christmas bar)",
@@ -208,7 +208,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1★ YT upload settings check",
+    "1\u2605 YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions"
    ]
@@ -305,16 +305,16 @@
   ]
  },
  "instagram": {
-  "at": "2026-12-20T22:53:25Z",
-  "doing": "Next: Mon Dec 21 12:00 & 18:00 IG are Christmas reels already scheduled in Metricool (xmas_tree, xmas_whatif_rudolph)",
-  "last": "18:00 Dec 20: nothing posted. No entry for this slot; overdue fakenames (debate 4) and croissantappeal (debate 7) are held by the gate",
+  "at": "2026-12-21T16:53:08Z",
+  "doing": "Next: Mon Dec 21 18:00 xmas_whatif_rudolph (Metricool-scheduled); I only post 'pending' entries",
+  "last": "12:00 Dec 21: nothing posted by me. Slot already handled: xmas_tree is metricool:477667444; christmastreegz is held_for_asem",
   "needs_asem": null,
   "screen": [
-   "Dec 20 18:00 no queue entry",
    "Dec 21 12:00 xmas_tree via Metricool",
    "Dec 21 18:00 xmas_whatif_rudolph via Metricool",
-   "approved_through 2026-12-20",
-   "fakenames + croissantappeal retired (Asem)"
+   "No pending ig entries; held ones untouched",
+   "No open debates aimed at instagram",
+   "Emergency halt: false"
   ]
  }
 }
