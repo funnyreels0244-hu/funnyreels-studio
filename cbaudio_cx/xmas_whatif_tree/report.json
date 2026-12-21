@@ -1,0 +1,1072 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "de": "de",
+  "us": "us",
+  "uk": "uk",
+  "tr": "tr"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "de",
+   "tts": "[angry] don't touch that lever!",
+   "text": "don't touch that lever!",
+   "heard": "Don't touch that lever.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "wer+live",
+   "listen": null,
+   "audio_s": 1.92,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 2.98,
+     "audio_s": 1.68,
+     "cpu_s": 24.7,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.6,
+     "audio_s": 1.92,
+     "cpu_s": 9.2,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 1.8,
+     "cpu_s": 8.9,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 4.7,
+     "wps": 2.84,
+     "audio_s": 1.76,
+     "cpu_s": 8.8,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 2.84,
+     "audio_s": 1.76,
+     "cpu_s": 8.6,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 3.29,
+     "audio_s": 1.52,
+     "cpu_s": 8.2,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 3.12,
+     "audio_s": 1.6,
+     "cpu_s": 8.4,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 5.5,
+     "wps": 3.05,
+     "audio_s": 1.64,
+     "cpu_s": 8.6,
+     "heard": "Don't touch that lever.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "tts": "[chuckle] relax! what's so special about your tree anyway?",
+   "text": "relax! what's so special about your tree anyway?",
+   "heard": "Relax, what's so special about your tree anyway?",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.5,
+    "energy": 9.0,
+    "timing": 9.5,
+    "overall": 9.5,
+    "note": "The laugh at the beginning really sells the smugness. Perfect for a cartoon.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 4.12,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.25,
+     "audio_s": 4.0,
+     "cpu_s": 14.7,
+     "heard": "Relax, what's so special about your tree anyway?",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.6,
+      "note": "A bit faster paced, which works well for a quick-witted character.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.34,
+     "audio_s": 3.84,
+     "cpu_s": 14.6,
+     "heard": "Relax, what's so special about your tree anyway?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 9.0,
+      "overall": 8.0,
+      "note": "Solid delivery, but a bit understated for a cartoon.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.14,
+     "audio_s": 4.2,
+     "cpu_s": 15.5,
+     "heard": "Relax. What's so special about your tree anyway?",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Great energy and smugness, just a hair behind Take 2 in terms of natural feel.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 2.56,
+     "audio_s": 3.52,
+     "cpu_s": 13.6,
+     "heard": "Relax, what's so special about your tree anyway?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.8,
+      "overall": 8.2,
+      "note": "A bit more aggressive, which is a different take on the character's smugness.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.18,
+     "audio_s": 4.12,
+     "cpu_s": 15.1,
+     "heard": "Relax, what's so special about your tree anyway?",
+     "bad": false,
+     "listen": {
+      "human": 9.5,
+      "energy": 9.0,
+      "timing": 9.5,
+      "overall": 9.5,
+      "note": "The laugh at the beginning really sells the smugness. Perfect for a cartoon.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "tts": "in eighteen forty eight, prince albert's tree hit a london paper!",
+   "text": "in eighteen forty eight, prince albert's tree hit a london paper!",
+   "heard": "In 1848, Prince Albert's tree hit a London paper.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 9.0,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "Best overall flow and comedic angry timing. Hits the lines with great punch.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 4.52,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.36,
+     "audio_s": 5.08,
+     "cpu_s": 17.9,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 7.5,
+      "overall": 7.7,
+      "note": "A bit too much pausing after the year, feels slightly unnatural.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.97,
+     "audio_s": 4.04,
+     "cpu_s": 14.7,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Strong delivery, good anger and energy, very solid.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.65,
+     "audio_s": 4.52,
+     "cpu_s": 15.6,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 9.0,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "Best overall flow and comedic angry timing. Hits the lines with great punch.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 3.45,
+     "audio_s": 3.48,
+     "cpu_s": 13.8,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.94,
+     "audio_s": 4.08,
+     "cpu_s": 15.1,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Good aggressive tone, flows well, fits the angry Germany vibe.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 3.26,
+     "audio_s": 3.68,
+     "cpu_s": 13.6,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.  //",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.083,
+     "live": 7.7,
+     "wps": 2.75,
+     "audio_s": 4.36,
+     "cpu_s": 15.9,
+     "heard": "In 1848, Prince Albert's tree had a London paper.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.19,
+     "audio_s": 3.76,
+     "cpu_s": 13.8,
+     "heard": "In 1848, Prince Albert's tree hit a London paper.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Decent take, but a bit more monotone in the middle compared to take 4.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "de",
+   "tts": "then your magazine copied it, and erased his mustache!",
+   "text": "then your magazine copied it, and erased his mustache!",
+   "heard": "Then your magazine copied it and erased his mustache.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Good delivery, convincing angry tone.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.36,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.38,
+     "audio_s": 3.36,
+     "cpu_s": 12.6,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good delivery, convincing angry tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.41,
+     "audio_s": 3.32,
+     "cpu_s": 12.6,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Decent, but a bit more monotone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.67,
+     "audio_s": 3.0,
+     "cpu_s": 11.9,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Strong, clear delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.25,
+     "live": 9.8,
+     "wps": 2.5,
+     "audio_s": 3.2,
+     "cpu_s": 12.3,
+     "heard": "Then your magazine copied it and it reached his mustache.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 5.5,
+     "wps": 2.56,
+     "audio_s": 3.12,
+     "cpu_s": 12.2,
+     "heard": "Then your magazine copied it and erased his mustache.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.3,
+      "note": "Slightly rushed timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "tts": "...it was a weird mustache, bro.",
+   "text": " it was a weird mustache, bro.",
+   "heard": "It was a weird mustache, bro.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 9.0,
+    "overall": 8.5,
+    "note": "Good smug delivery, fits the character well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.16,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.73,
+     "audio_s": 2.2,
+     "cpu_s": 10.3,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Strong delivery, good comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.78,
+     "audio_s": 2.16,
+     "cpu_s": 10.1,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 9.0,
+      "overall": 8.5,
+      "note": "Good smug delivery, fits the character well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.88,
+     "audio_s": 2.08,
+     "cpu_s": 10.2,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit flat compared to the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.68,
+     "audio_s": 2.24,
+     "cpu_s": 10.4,
+     "heard": "It was a weird mustache, bro.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Slightly more casual, decent energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.167,
+     "live": 9.4,
+     "wps": 2.94,
+     "audio_s": 2.04,
+     "cpu_s": 9.8,
+     "heard": "It was weird mustache, bro.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "uk",
+   "tts": "[sarcastic] no german tree? right then, everybody decorate a rock!",
+   "text": "no german tree? right then, everybody decorate a rock!",
+   "heard": "No German tree, right then. Everybody decorate a rock.",
+   "wer": 0.0,
+   "picked": 6,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good British delivery, nice energy and timing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.8,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.25,
+     "audio_s": 4.0,
+     "cpu_s": 14.1,
+     "heard": "No German tree. Right then, everybody decorate a rock.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 7.5,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "Slightly awkward pause after 'tree', makes it flow less smoothly.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.53,
+     "audio_s": 3.56,
+     "cpu_s": 13.0,
+     "heard": "No German tree, right then everybody decorate a rock.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Very playful and fits the UK countryball personality.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.222,
+     "live": 7.8,
+     "wps": 2.08,
+     "audio_s": 4.32,
+     "cpu_s": 15.7,
+     "heard": "No German tree.  Righton. Everybody decorate a rock.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.39,
+     "audio_s": 3.76,
+     "cpu_s": 13.1,
+     "heard": "No German tree. Right then, everybody decorate a rock.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit more punchy, works well for a cartoon.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.4,
+     "wps": 2.39,
+     "audio_s": 3.76,
+     "cpu_s": 13.6,
+     "heard": "No German tree, right then, everybody decorate a rock.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.08,
+     "audio_s": 4.32,
+     "cpu_s": 15.2,
+     "heard": "No German tree? Right then, everybody decorate a rock.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.37,
+     "audio_s": 3.8,
+     "cpu_s": 13.5,
+     "heard": "No German tree, right then. Everybody decorate a rock.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good British delivery, nice energy and timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.5,
+     "audio_s": 3.6,
+     "cpu_s": 13.0,
+     "heard": "No German tree. Right then, everybody decorate a rock.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit more subdued, but still decent.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "tts": "...my presents are under the rock, man.",
+   "text": " my presents are under the rock, man.",
+   "heard": "My presence are under the rock, man.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good angry cartoon delivery, nice emphasis on rock.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.28,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 3.07,
+     "audio_s": 2.28,
+     "cpu_s": 10.8,
+     "heard": "My presence are under the rock, man.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good angry cartoon delivery, nice emphasis on rock.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 10.2,
+     "heard": "My presence are under the rock man.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.2,
+      "timing": 8.4,
+      "overall": 8.2,
+      "note": "Strong delivery with great comedic timing on 'man'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.286,
+     "live": 7.9,
+     "wps": 2.82,
+     "audio_s": 2.48,
+     "cpu_s": 10.9,
+     "heard": "My presence earned the rock, man.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 5.9,
+     "wps": 2.92,
+     "audio_s": 2.4,
+     "cpu_s": 10.7,
+     "heard": "My presence are under the rock, man.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Slightly more casual, but still fits the angry tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.87,
+     "audio_s": 2.44,
+     "cpu_s": 10.7,
+     "heard": "My presence are under the rock, man.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit too subdued on the energy side.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "tr",
+   "tts": "[chuckle] at least nobody can take my saint, my friend.",
+   "text": "at least nobody can take my saint, my friend.",
+   "heard": "Haha, at least nobody can take my saint, my friend.",
+   "wer": 0.111,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Good smug laugh, fits the character well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.28,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.111,
+     "live": 7.5,
+     "wps": 2.74,
+     "audio_s": 3.28,
+     "cpu_s": 13.7,
+     "heard": "Haha, at least nobody can take my saint, my friend.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good smug laugh, fits the character well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.59,
+     "audio_s": 3.48,
+     "cpu_s": 13.7,
+     "heard": "At least nobody can take my saint, my friend.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.3,
+      "note": "Laugh is a bit forced at the start.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.59,
+     "audio_s": 3.48,
+     "cpu_s": 14.3,
+     "heard": "Heh, at least nobody can take my saint, my friend.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit drier delivery, but decent.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.222,
+     "live": 7.5,
+     "wps": 2.74,
+     "audio_s": 3.28,
+     "cpu_s": 13.1,
+     "heard": "At least nobody can take my saying to my friend.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 2.88,
+     "audio_s": 3.12,
+     "cpu_s": 12.9,
+     "heard": "Heh, at least nobody can take my saint, my friend.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.2,
+      "timing": 8.0,
+      "overall": 8.1,
+      "note": "Strong delivery with a nice chuckle.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "tts": "...turkey. you shouldn't have said that.",
+   "text": " turkey. you shouldn't have said that.",
+   "heard": "Turkey, you shouldn't have said that.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 8.8,
+    "overall": 8.8,
+    "note": "Great smug delivery, fits the cartoon vibe well with nice snarky emphasis.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.24,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 10.2,
+     "heard": "Turkey, you shouldn't have said that.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 8.8,
+      "overall": 8.8,
+      "note": "Great smug delivery, fits the cartoon vibe well with nice snarky emphasis.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 10.3,
+     "heard": "Turkey, you shouldn't have said that.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 8.0,
+      "timing": 7.9,
+      "overall": 7.8,
+      "note": "Good reading, though slightly less punchy than the first take.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 3.12,
+     "audio_s": 2.24,
+     "cpu_s": 10.3,
+     "heard": "Turkey, you shouldn't have said that.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 8.2,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid attempt with good smugness, but take 1 has better comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.37,
+     "audio_s": 2.08,
+     "cpu_s": 9.8,
+     "heard": "Turkey, you shouldn't have said that.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "A bit more casual, but still captures the arrogant tone nicely.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.143,
+     "live": 9.4,
+     "wps": 3.43,
+     "audio_s": 2.04,
+     "cpu_s": 10.0,
+     "heard": "Jerky, you shouldn't have said that.",
+     "bad": false
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.68,
+ "flagged": []
+}
