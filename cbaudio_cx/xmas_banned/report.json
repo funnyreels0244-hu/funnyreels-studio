@@ -1,0 +1,1377 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "eng": "uk",
+  "ma": "ma"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "eng",
+   "tts": "[angry] christmas is now illegal! parliament's orders!",
+   "text": "christmas is now illegal! parliament's orders!",
+   "heard": "Christmas is now illegal, Parliament's orders.",
+   "wer": 0.0,
+   "picked": 6,
+   "pick_by": "listen",
+   "listen": {
+    "human": 7.0,
+    "energy": 5.8,
+    "timing": 7.5,
+    "overall": 6.5,
+    "note": "Clear delivery with slight emphasis on 'illegal', but needs much more cartoon anger and comedic energy.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 3.04,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.3,
+     "wps": 2.46,
+     "audio_s": 2.84,
+     "cpu_s": 27.9,
+     "heard": "Christmas is now illegal, Parliament's orders.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.36,
+     "audio_s": 2.96,
+     "cpu_s": 12.3,
+     "heard": "Christmas is now illegal. Parliament's orders.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 4.5,
+      "timing": 6.2,
+      "overall": 5.2,
+      "note": "Ends a bit abruptly on 'orders' and lacks the exaggerated voice energy needed.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.5,
+     "wps": 2.24,
+     "audio_s": 3.12,
+     "cpu_s": 12.1,
+     "heard": "Christmas is now illegal. Parliament's orders.  //",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 4.5,
+      "timing": 7.5,
+      "overall": 5.5,
+      "note": "Very calm and monotone; lacks the intended angry tone entirely.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 11.9,
+     "heard": "Christmas is now illegal. Parliament's orders.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 5.2,
+      "timing": 7.5,
+      "overall": 6.2,
+      "note": "Nice deep tone with decent gravitas, but still too reserved for an angry cartoon short.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 11.7,
+     "heard": "Christmas is now illegal, Parliament's orders.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 11.8,
+     "heard": "Christmas is now illegal. Parliament's orders.  //",
+     "bad": false,
+     "listen": {
+      "human": 6.8,
+      "energy": 4.0,
+      "timing": 7.0,
+      "overall": 5.0,
+      "note": "Matter-of-fact and flat delivery. Needs explosive cartoon emotion.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.3,
+     "audio_s": 3.04,
+     "cpu_s": 11.9,
+     "heard": "Christmas is now illegal, Parliament's orders.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 5.8,
+      "timing": 7.5,
+      "overall": 6.5,
+      "note": "Clear delivery with slight emphasis on 'illegal', but needs much more cartoon anger and comedic energy.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.3,
+     "wps": 2.5,
+     "audio_s": 2.8,
+     "cpu_s": 11.4,
+     "heard": "Christmas is now illegal. Parliament's orders.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "ma",
+   "tts": "[gasp] canterbury's rioting! people call it the plum pudding riots!",
+   "text": "canterbury's rioting! people call it the plum pudding riots!",
+   "heard": "Oh, Canterbury's riding. People call it the plum pudding riots.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+   "wer": 0.1,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 9.5,
+    "timing": 9.0,
+    "overall": 9.4,
+    "note": "The gasp at the beginning is perfect for the character. High energy and great comedic timing.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 4.76,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.0,
+     "audio_s": 5.0,
+     "cpu_s": 18.5,
+     "heard": "Canterbury's rioting. People call it the plum pudding riots.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 6.2,
+      "timing": 7.5,
+      "overall": 6.8,
+      "note": "Better inflection on the names, but still feels a bit grounded for a cartoon short.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.08,
+     "audio_s": 4.8,
+     "cpu_s": 18.1,
+     "heard": "Canterbury's rioting, people call it the plum pudding riots.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.4,
+      "overall": 8.2,
+      "note": "Good energy and clear articulation. The 'shock' is starting to come through in the pitch.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.1,
+     "live": 9.1,
+     "wps": 2.1,
+     "audio_s": 4.76,
+     "cpu_s": 18.0,
+     "heard": "Oh, Canterbury's riding. People call it the plum pudding riots.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 9.5,
+      "timing": 9.0,
+      "overall": 9.4,
+      "note": "The gasp at the beginning is perfect for the character. High energy and great comedic timing.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.5,
+     "live": 9.4,
+     "wps": 2.34,
+     "audio_s": 4.28,
+     "cpu_s": 16.1,
+     "heard": "Cancerberries were hiding. People called the plum pudding riots.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.1,
+     "live": 9.3,
+     "wps": 2.27,
+     "audio_s": 4.4,
+     "cpu_s": 16.8,
+     "heard": "Cancerberry's rioting. People call it the plum pudding riots.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 4.5,
+      "timing": 7.0,
+      "overall": 5.5,
+      "note": "A bit too flat and informative; it lacks the 'shock' factor required for the scene.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "eng",
+   "tts": "...that sounds delicious, honestly.",
+   "text": " that sounds delicious, honestly.",
+   "heard": "That sounds delicious honestly.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 5.0,
+    "energy": 4.0,
+    "timing": 6.5,
+    "overall": 5.0,
+    "note": "The most natural flow of the set with a slight lift on 'delicious', though still quite low on the 'happy' scale.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 1.96,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.4,
+     "wps": 2.04,
+     "audio_s": 1.96,
+     "cpu_s": 9.3,
+     "heard": "That sounds delicious honestly.",
+     "bad": false,
+     "listen": {
+      "human": 5.0,
+      "energy": 4.0,
+      "timing": 6.5,
+      "overall": 5.0,
+      "note": "The most natural flow of the set with a slight lift on 'delicious', though still quite low on the 'happy' scale.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 4.9,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 8.7,
+     "heard": "That sounds delicious, honestly.",
+     "bad": false,
+     "listen": {
+      "human": 4.5,
+      "energy": 3.0,
+      "timing": 6.0,
+      "overall": 4.0,
+      "note": "A bit too formal and flat for a happy cartoon character; lacks the necessary inflection.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.0,
+     "audio_s": 2.0,
+     "cpu_s": 9.3,
+     "heard": "That sounds delicious honestly.",
+     "bad": false,
+     "listen": {
+      "human": 4.0,
+      "energy": 2.0,
+      "timing": 5.0,
+      "overall": 3.0,
+      "note": "Very robotic cadence; sounds more like a GPS navigation voice than a character in a short.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 6.6,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 8.5,
+     "heard": "That sounds delicious honestly.",
+     "bad": false,
+     "listen": {
+      "human": 4.3,
+      "energy": 3.5,
+      "timing": 5.8,
+      "overall": 4.2,
+      "note": "Timing is acceptable, but the delivery is too dry for a fun animated short; needs more personality.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 1.92,
+     "audio_s": 2.08,
+     "cpu_s": 9.5,
+     "heard": "That sounds delicious, honestly.",
+     "bad": false,
+     "listen": {
+      "human": 4.2,
+      "energy": 2.5,
+      "timing": 5.5,
+      "overall": 3.5,
+      "note": "Lacks the enthusiasm needed for the 'delicious' sentiment; feels very much like a standard TTS engine.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "ma",
+   "tts": "[chuckle] amateur. watch me ban it wicked hard.",
+   "text": "amateur. watch me ban it wicked hard.",
+   "heard": "Ha ha, amateur watch me ban it wicked hard.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Good smug delivery with a natural chuckle at the start.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.6,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 1.94,
+     "audio_s": 3.6,
+     "cpu_s": 14.6,
+     "heard": "Ha ha, amateur watch me ban it wicked hard.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good smug delivery with a natural chuckle at the start.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.143,
+     "live": 8.8,
+     "wps": 2.08,
+     "audio_s": 3.36,
+     "cpu_s": 13.9,
+     "heard": "Amateur, watch me bend it wicked hard.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 12.9,
+     "heard": "Heh, amateur, watch me ban it wicked hard.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid take, good energy on 'WICKED'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.143,
+     "live": 8.9,
+     "wps": 2.11,
+     "audio_s": 3.32,
+     "cpu_s": 14.2,
+     "heard": "Ahem, amateur. Watch me ban it wicked hard.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 2.36,
+     "audio_s": 2.96,
+     "cpu_s": 12.8,
+     "heard": "Heh, amateur, watch me ban it wicked hard.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Similar to take one, slightly different laugh placement.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "ma",
+   "tts": "boston, sixteen fifty nine, my colony, my rules!",
+   "text": "boston, sixteen fifty nine, my colony, my rules!",
+   "heard": "Boston 1659, my colony, my rules.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 9.0,
+    "overall": 8.8,
+    "note": "Strong smug attitude, great comedic timing on the rules.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.68,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.17,
+     "audio_s": 3.68,
+     "cpu_s": 14.6,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Strong smug attitude, great comedic timing on the rules.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.5,
+     "wps": 2.3,
+     "audio_s": 3.48,
+     "cpu_s": 14.1,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Good smug delivery, fits the cartoon well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.22,
+     "audio_s": 3.6,
+     "cpu_s": 14.1,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false,
+     "listen": {
+      "human": 8.7,
+      "energy": 8.5,
+      "timing": 8.8,
+      "overall": 8.7,
+      "note": "Very confident and punchy, excellent character voice.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 1.98,
+     "audio_s": 4.04,
+     "cpu_s": 15.5,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.13,
+     "audio_s": 3.76,
+     "cpu_s": 15.1,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid delivery, good arrogance in the voice.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.0,
+     "audio_s": 4.0,
+     "cpu_s": 15.4,
+     "heard": "Boston, 1659, my colony, my rules.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.5,
+     "wps": 2.22,
+     "audio_s": 3.6,
+     "cpu_s": 14.4,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit more subdued, but decent smug tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.35,
+     "audio_s": 3.4,
+     "cpu_s": 18.9,
+     "heard": "Boston 1659, my colony, my rules.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ma",
+   "tts": "[happy] you celebrate christmas? five shilling fine!",
+   "text": "you celebrate christmas? five shilling fine!",
+   "heard": "Just celebrate Christmas. Five shilling fine.",
+   "wer": 0.167,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 9.2,
+    "overall": 9.0,
+    "note": "Great smug delivery, excellent punchy cadence on the fine.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.88,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.167,
+     "live": 8.0,
+     "wps": 1.81,
+     "audio_s": 3.32,
+     "cpu_s": 13.6,
+     "heard": "You celebrate Christmas, 5 Schilling Fine.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.167,
+     "live": 9.4,
+     "wps": 1.88,
+     "audio_s": 3.2,
+     "cpu_s": 13.5,
+     "heard": "You celebrate Christmas, 5 Schilling Fine.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.0,
+      "note": "Stretches out Christmas a bit too much, but still quite funny.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.167,
+     "live": 8.8,
+     "wps": 1.81,
+     "audio_s": 3.32,
+     "cpu_s": 13.6,
+     "heard": "You celebrate Christmas, 5 Schilling Fine.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "A bit more rushed, but captures the grumpy Puritan vibe well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.167,
+     "live": 8.9,
+     "wps": 2.08,
+     "audio_s": 2.88,
+     "cpu_s": 12.8,
+     "heard": "Just celebrate Christmas. Five shilling fine.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 9.2,
+      "overall": 9.0,
+      "note": "Great smug delivery, excellent punchy cadence on the fine.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.167,
+     "live": 8.2,
+     "wps": 2.08,
+     "audio_s": 2.88,
+     "cpu_s": 12.7,
+     "heard": "You celebrate Christmas, 5 Schilling Fine.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "eng",
+   "tts": "okay, so how many people actually paid?",
+   "text": "okay, so how many people actually paid?",
+   "heard": "Okay, so how many people actually paid?",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.6,
+    "energy": 8.5,
+    "timing": 8.8,
+    "overall": 8.6,
+    "note": "Most expressive and natural comedic timing of the bunch.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.64,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 10.8,
+     "heard": "Okay, so how many people actually paid?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good upbeat tone, fits the happy and inquisitive character well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 10.6,
+     "heard": "Okay, so how many people actually paid?",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Nice emphasis on 'actually', adds good cartoon flavor.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 3.07,
+     "audio_s": 2.28,
+     "cpu_s": 10.1,
+     "heard": "Okay, so how many people actually paid?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Slightly more casual, but still a solid performance.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 6.6,
+     "wps": 2.65,
+     "audio_s": 2.64,
+     "cpu_s": 10.9,
+     "heard": "Okay, so how many people actually paid?",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 8.5,
+      "timing": 8.8,
+      "overall": 8.6,
+      "note": "Most expressive and natural comedic timing of the bunch.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.5,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 11.1,
+     "heard": "Okay, so how many people actually paid?",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.2,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit drier in delivery, less animated.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "ma",
+   "tts": "...historians found no record of anyone, bro.",
+   "text": " historians found no record of anyone, bro.",
+   "heard": "Historians found no record of anyone, bro.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 6.0,
+    "timing": 8.5,
+    "overall": 8.0,
+    "note": "Delivered with a flat, genuinely sad and defeated tone that fits the countryball character well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.6,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.87,
+     "audio_s": 2.44,
+     "cpu_s": 11.7,
+     "heard": "Historians found no record of anyone, bro.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.0,
+      "timing": 7.0,
+      "overall": 6.5,
+      "note": "A bit more mechanical and rushed at the end.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.69,
+     "audio_s": 2.6,
+     "cpu_s": 12.2,
+     "heard": "Historians found no record of anyone, bro.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 6.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Delivered with a flat, genuinely sad and defeated tone that fits the countryball character well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 2.65,
+     "audio_s": 2.64,
+     "cpu_s": 11.8,
+     "heard": "Historians found no record of anyone, bro.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 5.5,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit too similar to take 1, slight variation in pitch.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 12.3,
+     "heard": "Historians found no record of anyone bro.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 4.5,
+      "timing": 6.5,
+      "overall": 6.0,
+      "note": "Sounds a bit dry and less emotionally resonant.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.286,
+     "live": 10.0,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 12.0,
+     "heard": "Storyans found a record of anyone, bro.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "eng",
+   "tts": "in sixteen eighty one the king says drop your ban!",
+   "text": "in sixteen eighty one the king says drop your ban!",
+   "heard": "In 1681, the king says drop your ban.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Strong emphasis on 'ban', very smug and funny.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.28,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 3.52,
+     "audio_s": 2.84,
+     "cpu_s": 11.3,
+     "heard": "In 1681 the king says drop your ban.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Decent, but the energy dips slightly in the middle.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.3,
+     "wps": 3.05,
+     "audio_s": 3.28,
+     "cpu_s": 12.5,
+     "heard": "In 1681, the king says drop your ban.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 3.05,
+     "audio_s": 3.28,
+     "cpu_s": 12.3,
+     "heard": "In 1681, the king says drop your ban.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Strong emphasis on 'ban', very smug and funny.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.4,
+     "live": 7.9,
+     "wps": 2.94,
+     "audio_s": 3.4,
+     "cpu_s": 12.7,
+     "heard": "1681, the kinks has dropped your ban.  //  //",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 3.52,
+     "audio_s": 2.84,
+     "cpu_s": 11.2,
+     "heard": "In 1681, the king says drop your ban.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 3.29,
+     "audio_s": 3.04,
+     "cpu_s": 11.7,
+     "heard": "In 1681 the king says drop your ban.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Good smug delivery, fits the character well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.5,
+     "wps": 3.38,
+     "audio_s": 2.96,
+     "cpu_s": 11.6,
+     "heard": "In 1681 the king says drop your ban.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid performance, good comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 3.21,
+     "audio_s": 3.12,
+     "cpu_s": 12.0,
+     "heard": "In 1681 the king says drop your ban.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit similar to take 1, slightly less punchy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "ma",
+   "tts": "[sigh] fine. but it's not a holiday.",
+   "text": "fine. but it's not a holiday.",
+   "heard": "Fine, but it's not a holiday.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "Solid delivery, captures the reluctant anger well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.96,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.57,
+     "audio_s": 2.72,
+     "cpu_s": 12.4,
+     "heard": "Hah, fine, but it's not a holiday.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.0,
+      "note": "The initial sigh sounds a bit awkward and forced.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 11.7,
+     "heard": "Fine, but it's not a holiday.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.2,
+      "note": "Decent timing, but a bit too subdued for cartoon anger.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 2.36,
+     "audio_s": 2.96,
+     "cpu_s": 12.6,
+     "heard": "Fine, but it's not a holiday.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery, captures the reluctant anger well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.43,
+     "audio_s": 2.88,
+     "cpu_s": 12.5,
+     "heard": "Fine, but it's not a holiday.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "A bit too flat on the sigh, lacks cartoon punch.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 11.6,
+     "heard": "Ah, fine, but it's not a holiday.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.3,
+      "note": "Sounds tired rather than angry.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "ma",
+   "tts": "...and in eighteen fifty six, christmas finally became a legal holiday.",
+   "text": " and in eighteen fifty six, christmas finally became a legal holiday.",
+   "heard": "And in 1856, Christmas finally became a legal holiday.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 5.0,
+    "timing": 8.5,
+    "overall": 7.5,
+    "note": "Very natural melancholy tone, flows well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 4.28,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.0,
+     "wps": 2.38,
+     "audio_s": 4.2,
+     "cpu_s": 16.0,
+     "heard": "And in 1856, Christmas finally became a legal holiday.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 4.0,
+      "timing": 6.5,
+      "overall": 6.0,
+      "note": "A bit stiff and rushed near the end.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.36,
+     "audio_s": 4.24,
+     "cpu_s": 16.0,
+     "heard": "And in 1856, Christmas finally became a legal holiday.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 5.5,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Good emotional resonance for a sad context.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.4,
+     "audio_s": 4.16,
+     "cpu_s": 15.8,
+     "heard": "And in 1856, Christmas finally became a legal holiday.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.34,
+     "audio_s": 4.28,
+     "cpu_s": 16.6,
+     "heard": "And in 1856, Christmas finally became a legal holiday.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 5.0,
+      "timing": 8.5,
+      "overall": 7.5,
+      "note": "Very natural melancholy tone, flows well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.31,
+     "audio_s": 4.32,
+     "cpu_s": 16.8,
+     "heard": "and in 1856, Christmas finally became a legal holiday.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.29,
+     "audio_s": 4.36,
+     "cpu_s": 16.8,
+     "heard": "And in 1856, Christmas finally became a legal holiday.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 5.0,
+      "timing": 8.0,
+      "overall": 7.0,
+      "note": "Decent delivery, good pacing on the year.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.2,
+     "live": 9.1,
+     "wps": 2.17,
+     "audio_s": 4.6,
+     "cpu_s": 17.6,
+     "heard": "At an 1856, Christmas finally became a legal holiday.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.27,
+     "audio_s": 4.4,
+     "cpu_s": 17.1,
+     "heard": "And in 1856, Christmas finally became a legal holiday.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 4.5,
+      "timing": 7.0,
+      "overall": 6.5,
+      "note": "A bit monotone, but fits the sad tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 7.96,
+ "flagged": [
+  2,
+  5
+ ]
+}
