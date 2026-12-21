@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T22:53:03Z",
+ "updated": "2026-12-21T23:23:26Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -159,12 +159,12 @@
    "last": "0 new debates, 1 closed at 9.5+, 11 still open",
    "needs_asem": null,
    "screen": [
-    "comments \u00b7 xmas_tree YT settings \u00b7 9.5: verified, closed",
-    "factory \u00b7 0 replies to 9 open xmas debates since 12:55Z",
-    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still line 6 of 9",
-    "factory \u00b7 xmas_cokesanta \u00b7 9: 1881 Nast Santa was B&W",
-    "factory \u00b7 xmas_yulelads \u00b7 8.5: no fanbase loses",
-    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips real bones fight"
+    "comments · xmas_tree YT settings · 9.5: verified, closed",
+    "factory · 0 replies to 9 open xmas debates since 12:55Z",
+    "factory · xmas_whatif_tree · 8.5: joke still line 6 of 9",
+    "factory · xmas_cokesanta · 9: 1881 Nast Santa was B&W",
+    "factory · xmas_yulelads · 8.5: no fanbase loses",
+    "factory · xmas_whatif_nicholas · 8.5: skips real bones fight"
    ],
    "good": [
     "xmas_tree 914 YT views at 4.4h, settings ON"
@@ -178,17 +178,16 @@
    "reply_to_mayor": "1 debate closed (C-20261220-9), 0 new; nothing new queued to review"
   },
   "backup": {
-   "at": "2026-12-21T20:30:00Z",
-   "doing": "next check 6:22 PM ET",
-   "last": "0 small fixed, 0 major, emergency off",
-   "needs_asem": null,
+   "at": "2026-12-21T23:23:26Z",
+   "doing": "next check 9:22 PM ET",
+   "last": "0 small fixed, 1 major, emergency ON",
+   "needs_asem": "Metricool says account limit reached; TikTok posts fail. Upgrade/free up Metricool, or post TikToks another way?",
    "screen": [
-    "workers: all last runs succeeded",
-    "actions: latest renders/reviews green",
-    "Mon 10a YT,12p IG,1p YT published",
-    "6p YT/IG/TT pending in Metricool",
-    "Tue+Wed 12 posts scheduled (buffer ok)",
-    "village.json 10KB > 6KB cap (not mine to trim)"
+    "MAJOR: Mon 6pm TikTok ERROR - Metricool account limit",
+    "Tue+Wed TikToks (478083935, 478519756) will fail too",
+    "YT 3/3 + IG 2/2 posted today OK",
+    "Tue/Wed YT+IG in Metricool, renders on media OK",
+    "emergency halt ON until Metricool limit fixed"
    ]
   },
   "growthlab": {
@@ -197,7 +196,7 @@
    "last": "#1: prove TikTok is posting (0 TT videos in Metricool since Dec 16)",
    "needs_asem": null,
    "screen": [
-    "1\u2605 check TikTok posts go out (0 since 12/16)",
+    "1★ check TikTok posts go out (0 since 12/16)",
     "2 YT 8-10 min Christmas Court long-form 12/27",
     "3 pinned 'does it count?' comment",
     "4 TT: real 60-75s story, not stitched cuts",
