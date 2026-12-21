@@ -1,24 +1,25 @@
-# xmas_carolbells v1 (critic t1 8.4: only "rule 6" = misread of the bubble column; column note added) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
+# xmas_carolbells v2 (critic t1 8.4 -> t2 9.1: line 0 punchier, line 3 no longer an info-dump: composer name only on the sheet card) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: COUNTRY COURT (same courtroom as the series). Judge POLAND (casting only, no
 claim), UKRAINE vs USA. Props: sheet music stand 'SHCHEDRYK 1916', a set of bells in an evidence bag, a tiny cartoon swallow.
 Audio: only our own synth chirp of the 1916 melody's 4-note motif (Leontovych, public domain); the 1936 English lyrics are never sung.
 Respect: no war, no politics, no current events; a song story only.
 COLUMNS: 'tts' is the ONLY text the voice reads and it is fully lowercase (a leading [tag] like [angry] is a delivery tag the voice model knows and does not read aloud). Capitals appear only in the 'bubble' column = on-screen subtitle emphasis, never in the voice text.
+PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendered videos: 0.345 s per spoken word, about 2.9 words/s), not 2.6 words/s.
 
 | # | who | bubble | tts | ~s | visual / re-hook |
 |---|---|---|---|---|---|
-| 0 | UKRAINE | Carol of the Bells has NO bells. It's about a bird! | [angry] carol of the bells has no bells. it's about a bird! | 0.0-3.8 | frame 0: Ukraine slams the sheet music 'SHCHEDRYK' down; bells in an evidence bag (loop target) |
+| 0 | UKRAINE | Carol of the Bells has ZERO bells. It's about a bird! | [angry] carol of the bells has zero bells. it's about a bird! | 0.0-3.8 | frame 0: Ukraine slams the sheet music 'SHCHEDRYK' down; bells in an evidence bag (loop target) |
 | 1 | USA | Objection! Bells are right there in the name! | [angry] objection! bells are right there in the name! | 3.9-6.7 | clash: USA points at the bells in the bag |
 | 2 | JUDGE POLAND | Order! Ukraine, prove it. | [dramatic] order! ukraine, prove it. | 6.8-8.2 | gavel, judge Poland close-up |
-| 3 | UKRAINE | It's Shchedryk, by Leontovych, 1916. A swallow sings in a rich new year! | it's shedrik, by leontovich, nineteen sixteen. a swallow sings in a rich new year! | 8.3-13.1 | re-hook: sheet music 'SHCHEDRYK - LEONTOVYCH - 1916' insert; a cartoon swallow flies across it; '1916' stamp; our synth chirp of the motif |
-| 4 | UKRAINE | My choir brought it to New York in 1922! | my choir brought it to new york in nineteen twenty two! | 13.2-17.0 | re-hook: Carnegie-style concert stage card (our drawing, a choir of small Ukraine balls), 'NEW YORK 1922' stamp |
-| 5 | UKRAINE | Then in 1936, an American wrote English words. About BELLS. | then in nineteen thirty six, an american wrote english words. about bells. | 17.2-21.3 | Ukraine points at USA: '1936' stamp, 'ENGLISH WORDS: BELLS' card |
-| 6 | USA | ...wait. The bells were me. | ...wait. the bells were me. | 21.8-23.5 | TWIST (middle): USA realises he invented the bells; slow push-in, bell clanks once |
-| 7 | JUDGE POLAND | Ruling: the song is Ukrainian. The bells are American. | [dramatic] ruling! the song is ukrainian. the bells are american. | 23.6-26.7 | gavel, ruling stamp 'SONG: UKRAINE / BELLS: USA' |
-| 8 | USA | Fine. But MY version made it into the movies! | fine. but my version made it into the movies! | 26.8-29.9 | USA proudly holds a film reel (generic, no movie footage or title) |
-| 9 | JUDGE POLAND | ...is that bird singing it better than both of you? | ...is that bird singing it better than both of you? | 30.4-33.8 | the swallow lands on the gavel and chirps the motif; everyone stares -> cut to frame 0 framing (Ukraine answers: it's about a bird) |
+| 3 | UKRAINE | It's our song, Shchedryk. 1916! A little swallow singing about a rich new year! | it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year! | 8.3-13.5 | re-hook: sheet music card 'SHCHEDRYK / M. LEONTOVYCH - 1916' (the composer is credited on screen); a cartoon swallow flies across it; '1916' stamp; our synth chirp of the motif |
+| 4 | UKRAINE | My choir brought it to New York in 1922! | my choir brought it to new york in nineteen twenty two! | 13.6-17.4 | re-hook: Carnegie-style concert stage card (our drawing, a choir of small Ukraine balls), 'NEW YORK 1922' stamp |
+| 5 | UKRAINE | Then in 1936, an American wrote English words. About BELLS. | then in nineteen thirty six, an american wrote english words. about bells. | 17.5-21.6 | Ukraine points at USA: '1936' stamp, 'ENGLISH WORDS: BELLS' card |
+| 6 | USA | ...wait. The bells were me. | ...wait. the bells were me. | 22.1-23.8 | TWIST (middle): USA realises he invented the bells; slow push-in, bell clanks once |
+| 7 | JUDGE POLAND | Ruling: the song is Ukrainian. The bells are American. | [dramatic] ruling! the song is ukrainian. the bells are american. | 23.9-27.0 | gavel, ruling stamp 'SONG: UKRAINE / BELLS: USA' |
+| 8 | USA | Fine. But MY version made it into the movies! | fine. but my version made it into the movies! | 27.2-30.3 | USA proudly holds a film reel (generic, no movie footage or title) |
+| 9 | JUDGE POLAND | ...is that bird singing it better than both of you? | ...is that bird singing it better than both of you? | 30.7-34.2 | the swallow lands on the gavel and chirps the motif; everyone stares -> cut to frame 0 framing (Ukraine answers: it's about a bird) |
 
-Estimated length: 34.3 s.
+Estimated length: 34.7 s.
 Loop: last line is the only question ('is that bird singing it better than both of you?') -> frame 0 answers it: 'Carol of the Bells has NO bells. It's about a bird!' (same framing, the swallow on the gavel).
 Re-hook map: 0 claim -> ~3 s objection -> ~5 s gavel -> ~7 s Shchedryk 1916 + swallow -> ~12 s New York 1922 -> ~16 s 1936 English words about bells -> ~20 s twist 'the bells were me' -> ~22 s ruling -> ~26 s movies -> ~29 s the bird.
 Twist (middle): the 'bells' are not Ukrainian at all; an American added them in 1936, and USA realises he is the one he is objecting to.
