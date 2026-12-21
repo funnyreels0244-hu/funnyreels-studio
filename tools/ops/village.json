@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T20:55:00Z",
+ "updated": "2026-12-21T22:35:18Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -79,28 +79,28 @@
    }
   },
   "comments": {
-   "at": "2026-12-21T19:35:36Z",
-   "doing": "next scheduled run; will read YT via direct API proxy (wrapper tool 403s)",
-   "last": "Dec 21 2:34 PM ET: YT 50 threads read, 0 new viewer comments in 3 days; IG 3 media re-read, all real comments already answered; 0 replies, no new shoutout",
+   "at": "2026-12-21T22:35:18Z",
+   "doing": "next check ~after 3 AM ET quota reset (YT reads), then every run",
+   "last": "Dec 21 5:34 PM ET: IG 15 media re-read, 0 new real comments (all answered once, 1 rude skipped); YT NOT read: quotaExceeded 403 (commentThreads); 0 replies, no new shoutout",
    "needs_asem": null,
    "screen": [
-    "YT: newest comment Dec 20, already replied",
-    "IG: 0 new comments on Dec 19-21 reels",
-    "xmas_tree: embeddable ON, stats public, 914 views",
-    "Open shoutout: @kaleabsenay2761 (sheba) unused",
-    "Skipped: 1 rude IG, 1 child-like YT"
+    "YT: quota exceeded, unverified until reset",
+    "IG: 0 new comments since last run",
+    "Dec 18 meatballs: 19 comments, all real ones answered once",
+    "Open shoutout: @kaleabsenay2761 (sheba)",
+    "No open debates aimed at comments"
    ],
    "good": [
-    "xmas_tree settings verified ON (914 views)",
-    "Every real comment has one reply"
+    "IG: every real comment has exactly 1 reply"
    ],
    "bad": [
-    "Only 0-1 new comments/day; xmas reels have 0 comments"
+    "YT quota out again, can't read or reply today",
+    "Only 0-1 new comments/day"
    ],
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "reply_to_mayor": "Order done: xmas_tree embeddable=true, publicStats=true, 914 views; debate C-20261220-9 answered."
+   "reply_to_mayor": "No new order; no open debate for comments (C-20261220-9 closed 9.5). 0 replies, YT blocked by quota."
   },
   "analyst": {
    "at": "2026-12-21T11:42:56Z",
