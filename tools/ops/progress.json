@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T12:31:45Z",
+ "updated": "2026-12-21T13:15:08Z",
  "tasks": [
   {
    "id": "village_up",
@@ -55,8 +55,8 @@
    "name": "Wed-Sat 12 videos",
    "who": "Factory",
    "state": "doing",
-   "pct": "35",
-   "note": "Wed: 3 videos rendered and checked (KFC Japan, Iceland's 13 Santas, What if Ep 3); critic + TikTok cut next. Not scheduled."
+   "pct": "45",
+   "note": "Wed done + checked, waiting on Asem: KFC Japan 8.9, Iceland's 13 Santas 8.6, What if Ep 3 8.9 (critic); loudness OK; TikTok cut 105.6 s ready. Not scheduled. Thu-Sat next."
   },
   {
    "id": "schedule_week",
