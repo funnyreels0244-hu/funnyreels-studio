@@ -53,21 +53,21 @@
      "slug": "xmas_banned",
      "title": "The year England cancelled Christmas (+Boston fine)",
      "scene": "street+garage",
-     "status": "todo"
+     "status": "scheduled"
     },
     {
      "slot": 2,
      "slug": "xmas_cokesanta",
      "title": "Did a soda company make Santa red? USA v Germany, judge UK",
      "scene": "courtroom",
-     "status": "todo"
+     "status": "scheduled"
     },
     {
      "slot": 3,
      "slug": "xmas_whatif_tree",
      "title": "What if Ep2: Germany never had the Christmas tree",
      "scene": "garage+street",
-     "status": "todo"
+     "status": "scheduled"
     }
    ]
   },
