@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T22:35:18Z",
+ "updated": "2026-12-21T22:53:03Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -159,12 +159,12 @@
    "last": "0 new debates, 1 closed at 9.5+, 11 still open",
    "needs_asem": null,
    "screen": [
-    "comments · xmas_tree YT settings · 9.5: verified, closed",
-    "factory · 0 replies to 9 open xmas debates since 12:55Z",
-    "factory · xmas_whatif_tree · 8.5: joke still line 6 of 9",
-    "factory · xmas_cokesanta · 9: 1881 Nast Santa was B&W",
-    "factory · xmas_yulelads · 8.5: no fanbase loses",
-    "factory · xmas_whatif_nicholas · 8.5: skips real bones fight"
+    "comments \u00b7 xmas_tree YT settings \u00b7 9.5: verified, closed",
+    "factory \u00b7 0 replies to 9 open xmas debates since 12:55Z",
+    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still line 6 of 9",
+    "factory \u00b7 xmas_cokesanta \u00b7 9: 1881 Nast Santa was B&W",
+    "factory \u00b7 xmas_yulelads \u00b7 8.5: no fanbase loses",
+    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips real bones fight"
    ],
    "good": [
     "xmas_tree 914 YT views at 4.4h, settings ON"
@@ -197,7 +197,7 @@
    "last": "#1: prove TikTok is posting (0 TT videos in Metricool since Dec 16)",
    "needs_asem": null,
    "screen": [
-    "1★ check TikTok posts go out (0 since 12/16)",
+    "1\u2605 check TikTok posts go out (0 since 12/16)",
     "2 YT 8-10 min Christmas Court long-form 12/27",
     "3 pinned 'does it count?' comment",
     "4 TT: real 60-75s story, not stitched cuts",
@@ -296,13 +296,13 @@
   ]
  },
  "instagram": {
-  "at": "2026-12-21T16:53:08Z",
-  "doing": "Next: Mon Dec 21 18:00 xmas_whatif_rudolph (Metricool-scheduled); I only post 'pending' entries",
-  "last": "12:00 Dec 21: nothing posted by me. Slot already handled: xmas_tree is metricool:477667444; christmastreegz is held_for_asem",
+  "at": "2026-12-21T22:53:03Z",
+  "doing": "Next: Tue Dec 22 12:00 xmas_banned (Metricool-scheduled); I only post 'pending' entries",
+  "last": "18:00 Dec 21: nothing posted by me. xmas_whatif_rudolph already metricool:477360094, verified PENDING in Metricool for 18:00 ET",
   "needs_asem": null,
   "screen": [
    "Dec 21 12:00 xmas_tree via Metricool",
-   "Dec 21 18:00 xmas_whatif_rudolph via Metricool",
+   "Dec 21 18:00 xmas_whatif_rudolph via Metricool (verified pending)",
    "No pending ig entries; held ones untouched",
    "No open debates aimed at instagram",
    "Emergency halt: false"
