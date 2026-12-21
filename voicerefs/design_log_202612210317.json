@@ -1,0 +1,51 @@
+{
+ "uk3": [
+  {
+   "try": 0,
+   "f0_hz": 228.6,
+   "off_st": 17.13,
+   "spread_st": 16.23,
+   "audio_s": 17.04
+  },
+  {
+   "try": 1,
+   "f0_hz": 303.8,
+   "off_st": 22.05,
+   "spread_st": 10.83,
+   "audio_s": 17.84
+  },
+  {
+   "try": 2,
+   "f0_hz": 244.9,
+   "off_st": 18.32,
+   "spread_st": 14.53,
+   "audio_s": 13.76
+  },
+  {
+   "try": 3,
+   "f0_hz": 224.3,
+   "off_st": 16.8,
+   "spread_st": 10.61,
+   "audio_s": 13.12
+  },
+  {
+   "try": 4,
+   "f0_hz": 263.7,
+   "off_st": 19.6,
+   "spread_st": 11.14,
+   "audio_s": 13.76
+  },
+  {
+   "try": 5,
+   "f0_hz": 289.2,
+   "off_st": 21.2,
+   "spread_st": 11.29,
+   "audio_s": 15.52
+  },
+  {
+   "picked_spread_st": 10.61,
+   "shift_st": -3,
+   "how": "rubberband"
+  }
+ ]
+}
