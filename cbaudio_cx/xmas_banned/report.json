@@ -1,10 +1,10 @@
 {
  "engine": "turbo",
  "pick": "whisper gate + gemini listening score",
- "takes": 5,
+ "takes": 6,
  "takes_retake": 8,
  "voices": {
-  "eng": "uk",
+  "eng": "uk_live",
   "ma": "ma"
  },
  "lines": [
@@ -13,147 +13,147 @@
    "who": "eng",
    "tts": "[angry] christmas is now illegal! parliament's orders!",
    "text": "christmas is now illegal! parliament's orders!",
-   "heard": "Christmas is now illegal, Parliament's orders.",
+   "heard": "Christmas is now illegal Parliament's orders.",
    "wer": 0.0,
    "picked": 6,
    "pick_by": "listen",
    "listen": {
-    "human": 7.0,
-    "energy": 5.8,
+    "human": 7.5,
+    "energy": 8.0,
     "timing": 7.5,
-    "overall": 6.5,
-    "note": "Clear delivery with slight emphasis on 'illegal', but needs much more cartoon anger and comedic energy.",
-    "model": "gemini-3.6-flash"
+    "overall": 7.8,
+    "note": "The best take. It has the punchy, declarative energy needed for a cartoon character and feels the most 'human'.",
+    "model": "gemini-3-flash-preview"
    },
-   "audio_s": 3.04,
+   "audio_s": 2.7,
    "takes": [
     {
      "k": 0,
      "temp": 0.85,
-     "wer": 0.0,
-     "live": 7.3,
-     "wps": 2.46,
-     "audio_s": 2.84,
-     "cpu_s": 27.9,
-     "heard": "Christmas is now illegal, Parliament's orders.",
+     "wer": 0.286,
+     "live": 7.8,
+     "wps": 2.48,
+     "audio_s": 2.82,
+     "cpu_s": 27.6,
+     "heard": "Christmas is now a legal, Parliament's orders.",
      "bad": false
     },
     {
      "k": 1,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 8.6,
-     "wps": 2.36,
-     "audio_s": 2.96,
-     "cpu_s": 12.3,
-     "heard": "Christmas is now illegal. Parliament's orders.",
+     "live": 7.6,
+     "wps": 2.17,
+     "audio_s": 3.22,
+     "cpu_s": 11.7,
+     "heard": "Christmas is now illegal, Parliament's orders.",
      "bad": false,
      "listen": {
-      "human": 6.5,
-      "energy": 4.5,
-      "timing": 6.2,
-      "overall": 5.2,
-      "note": "Ends a bit abruptly on 'orders' and lacks the exaggerated voice energy needed.",
-      "model": "gemini-3.6-flash"
+      "human": 5.0,
+      "energy": 4.0,
+      "timing": 6.0,
+      "overall": 5.0,
+      "note": "A bit too somber and slow. It sounds more like a formal announcement than an angry outburst.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 2,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 7.5,
-     "wps": 2.24,
-     "audio_s": 3.12,
-     "cpu_s": 12.1,
-     "heard": "Christmas is now illegal. Parliament's orders.  //",
+     "live": 8.5,
+     "wps": 2.38,
+     "audio_s": 2.94,
+     "cpu_s": 11.2,
+     "heard": "Christmas is now illegal, Parliament's orders.  //",
      "bad": false,
      "listen": {
-      "human": 7.2,
-      "energy": 4.5,
-      "timing": 7.5,
-      "overall": 5.5,
-      "note": "Very calm and monotone; lacks the intended angry tone entirely.",
-      "model": "gemini-3.6-flash"
+      "human": 3.5,
+      "energy": 2.0,
+      "timing": 4.0,
+      "overall": 3.0,
+      "note": "Very robotic and flat. Sounds like a basic text-to-speech engine with no emotional range or anger.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 3,
      "temp": 1.0,
-     "wer": 0.0,
-     "live": 7.6,
-     "wps": 2.33,
-     "audio_s": 3.0,
-     "cpu_s": 11.9,
-     "heard": "Christmas is now illegal. Parliament's orders.",
-     "bad": false,
-     "listen": {
-      "human": 7.5,
-      "energy": 5.2,
-      "timing": 7.5,
-      "overall": 6.2,
-      "note": "Nice deep tone with decent gravitas, but still too reserved for an angry cartoon short.",
-      "model": "gemini-3.6-flash"
-     }
+     "wer": 0.286,
+     "live": 10.0,
+     "wps": 2.48,
+     "audio_s": 2.82,
+     "cpu_s": 10.8,
+     "heard": "Christmas is now a legal, Parliament's orders.",
+     "bad": false
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 0.0,
-     "live": 6.8,
-     "wps": 2.33,
-     "audio_s": 3.0,
-     "cpu_s": 11.7,
+     "live": 9.4,
+     "wps": 2.41,
+     "audio_s": 2.9,
+     "cpu_s": 11.4,
      "heard": "Christmas is now illegal, Parliament's orders.",
-     "bad": false
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 6.7,
+      "note": "Decent flow and clarity, but the energy is a bit too casual compared to the intended feeling.",
+      "model": "gemini-3-flash-preview"
+     }
     },
     {
      "k": 5,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 7.6,
-     "wps": 2.33,
-     "audio_s": 3.0,
+     "live": 6.7,
+     "wps": 2.29,
+     "audio_s": 3.06,
      "cpu_s": 11.8,
-     "heard": "Christmas is now illegal. Parliament's orders.  //",
-     "bad": false,
-     "listen": {
-      "human": 6.8,
-      "energy": 4.0,
-      "timing": 7.0,
-      "overall": 5.0,
-      "note": "Matter-of-fact and flat delivery. Needs explosive cartoon emotion.",
-      "model": "gemini-3.6-flash"
-     }
+     "heard": "Christmas is now illegal, Parliament's orders.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false
     },
     {
      "k": 6,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 8.3,
-     "wps": 2.3,
-     "audio_s": 3.04,
-     "cpu_s": 11.9,
-     "heard": "Christmas is now illegal, Parliament's orders.",
+     "live": 10.0,
+     "wps": 2.59,
+     "audio_s": 2.7,
+     "cpu_s": 10.5,
+     "heard": "Christmas is now illegal Parliament's orders.",
      "bad": false,
      "listen": {
-      "human": 7.0,
-      "energy": 5.8,
+      "human": 7.5,
+      "energy": 8.0,
       "timing": 7.5,
-      "overall": 6.5,
-      "note": "Clear delivery with slight emphasis on 'illegal', but needs much more cartoon anger and comedic energy.",
-      "model": "gemini-3.6-flash"
+      "overall": 7.8,
+      "note": "The best take. It has the punchy, declarative energy needed for a cartoon character and feels the most 'human'.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 7,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 7.3,
-     "wps": 2.5,
-     "audio_s": 2.8,
-     "cpu_s": 11.4,
-     "heard": "Christmas is now illegal. Parliament's orders.",
-     "bad": false
+     "live": 9.6,
+     "wps": 2.26,
+     "audio_s": 3.1,
+     "cpu_s": 11.6,
+     "heard": "Christmas is now illegal, Parliament's orders.",
+     "bad": false,
+     "listen": {
+      "human": 4.5,
+      "energy": 3.5,
+      "timing": 5.0,
+      "overall": 4.0,
+      "note": "Slightly more inflection on 'illegal' but still lacks the required intensity for an angry declaration.",
+      "model": "gemini-3-flash-preview"
+     }
     }
    ]
   },
@@ -263,7 +263,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 2,
@@ -272,34 +273,34 @@
    "text": " that sounds delicious, honestly.",
    "heard": "That sounds delicious honestly.",
    "wer": 0.0,
-   "picked": 0,
+   "picked": 1,
    "pick_by": "listen",
    "listen": {
-    "human": 5.0,
-    "energy": 4.0,
-    "timing": 6.5,
-    "overall": 5.0,
-    "note": "The most natural flow of the set with a slight lift on 'delicious', though still quite low on the 'happy' scale.",
+    "human": 7.5,
+    "energy": 6.5,
+    "timing": 8.2,
+    "overall": 7.0,
+    "note": "The best of the bunch. It has a more natural conversational speed and a hint of genuine enthusiasm.",
     "model": "gemini-3-flash-preview"
    },
-   "audio_s": 1.96,
+   "audio_s": 1.74,
    "takes": [
     {
      "k": 0,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 6.4,
-     "wps": 2.04,
-     "audio_s": 1.96,
-     "cpu_s": 9.3,
-     "heard": "That sounds delicious honestly.",
+     "live": 9.4,
+     "wps": 2.06,
+     "audio_s": 1.94,
+     "cpu_s": 8.8,
+     "heard": "That sounds delicious, honestly.",
      "bad": false,
      "listen": {
-      "human": 5.0,
-      "energy": 4.0,
-      "timing": 6.5,
-      "overall": 5.0,
-      "note": "The most natural flow of the set with a slight lift on 'delicious', though still quite low on the 'happy' scale.",
+      "human": 4.2,
+      "energy": 2.5,
+      "timing": 6.0,
+      "overall": 3.0,
+      "note": "Very flat and monotone. Sounds like a default TTS voice with no emotional range.",
       "model": "gemini-3-flash-preview"
      }
     },
@@ -307,18 +308,18 @@
      "k": 1,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 4.9,
-     "wps": 2.33,
-     "audio_s": 1.72,
-     "cpu_s": 8.7,
-     "heard": "That sounds delicious, honestly.",
+     "live": 8.6,
+     "wps": 2.3,
+     "audio_s": 1.74,
+     "cpu_s": 8.4,
+     "heard": "That sounds delicious honestly.",
      "bad": false,
      "listen": {
-      "human": 4.5,
-      "energy": 3.0,
-      "timing": 6.0,
-      "overall": 4.0,
-      "note": "A bit too formal and flat for a happy cartoon character; lacks the necessary inflection.",
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 8.2,
+      "overall": 7.0,
+      "note": "The best of the bunch. It has a more natural conversational speed and a hint of genuine enthusiasm.",
       "model": "gemini-3-flash-preview"
      }
     },
@@ -326,18 +327,18 @@
      "k": 2,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 6.9,
-     "wps": 2.0,
-     "audio_s": 2.0,
-     "cpu_s": 9.3,
+     "live": 10.0,
+     "wps": 1.77,
+     "audio_s": 2.26,
+     "cpu_s": 9.5,
      "heard": "That sounds delicious honestly.",
      "bad": false,
      "listen": {
-      "human": 4.0,
-      "energy": 2.0,
-      "timing": 5.0,
-      "overall": 3.0,
-      "note": "Very robotic cadence; sounds more like a GPS navigation voice than a character in a short.",
+      "human": 6.5,
+      "energy": 4.8,
+      "timing": 7.5,
+      "overall": 5.5,
+      "note": "Decent flow, but the energy is still quite low for a 'happy' prompt.",
       "model": "gemini-3-flash-preview"
      }
     },
@@ -346,36 +347,47 @@
      "temp": 1.0,
      "wer": 0.0,
      "live": 6.6,
-     "wps": 2.33,
-     "audio_s": 1.72,
-     "cpu_s": 8.5,
+     "wps": 2.02,
+     "audio_s": 1.98,
+     "cpu_s": 8.9,
      "heard": "That sounds delicious honestly.",
-     "bad": false,
-     "listen": {
-      "human": 4.3,
-      "energy": 3.5,
-      "timing": 5.8,
-      "overall": 4.2,
-      "note": "Timing is acceptable, but the delivery is too dry for a fun animated short; needs more personality.",
-      "model": "gemini-3-flash-preview"
-     }
+     "bad": false
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 0.0,
-     "live": 7.4,
-     "wps": 1.92,
-     "audio_s": 2.08,
-     "cpu_s": 9.5,
+     "live": 8.3,
+     "wps": 1.77,
+     "audio_s": 2.26,
+     "cpu_s": 9.4,
      "heard": "That sounds delicious, honestly.",
      "bad": false,
      "listen": {
-      "human": 4.2,
-      "energy": 2.5,
-      "timing": 5.5,
-      "overall": 3.5,
-      "note": "Lacks the enthusiasm needed for the 'delicious' sentiment; feels very much like a standard TTS engine.",
+      "human": 5.8,
+      "energy": 4.5,
+      "timing": 7.2,
+      "overall": 5.0,
+      "note": "Slightly better inflection on 'delicious', but still feels very stiff for a cartoon character.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 1.71,
+     "audio_s": 2.34,
+     "cpu_s": 9.8,
+     "heard": "That sounds delicious, honestly.",
+     "bad": false,
+     "listen": {
+      "human": 6.2,
+      "energy": 3.8,
+      "timing": 6.5,
+      "overall": 4.5,
+      "note": "A bit too slow and deliberate. It feels more like a formal statement than a happy reaction.",
       "model": "gemini-3-flash-preview"
      }
     }
@@ -479,7 +491,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 4,
@@ -628,7 +641,8 @@
      "heard": "Boston 1659, my colony, my rules.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 5,
@@ -728,7 +742,8 @@
      "heard": "You celebrate Christmas, 5 Schilling Fine.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -737,111 +752,122 @@
    "text": "okay, so how many people actually paid?",
    "heard": "Okay, so how many people actually paid?",
    "wer": 0.0,
-   "picked": 3,
+   "picked": 1,
    "pick_by": "listen",
    "listen": {
-    "human": 8.6,
-    "energy": 8.5,
-    "timing": 8.8,
-    "overall": 8.6,
-    "note": "Most expressive and natural comedic timing of the bunch.",
-    "model": "gemini-3.5-flash-lite"
+    "human": 5.5,
+    "energy": 5.0,
+    "timing": 6.5,
+    "overall": 5.5,
+    "note": "The best of the set; it has a slight lift at the end that hints at a more positive mood.",
+    "model": "gemini-3-flash-preview"
    },
-   "audio_s": 2.64,
+   "audio_s": 2.42,
    "takes": [
     {
      "k": 0,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 8.9,
-     "wps": 2.73,
-     "audio_s": 2.56,
-     "cpu_s": 10.8,
+     "live": 8.6,
+     "wps": 2.89,
+     "audio_s": 2.42,
+     "cpu_s": 9.9,
      "heard": "Okay, so how many people actually paid?",
      "bad": false,
      "listen": {
-      "human": 8.5,
-      "energy": 8.0,
-      "timing": 8.5,
-      "overall": 8.3,
-      "note": "Good upbeat tone, fits the happy and inquisitive character well.",
-      "model": "gemini-3.5-flash-lite"
+      "human": 4.8,
+      "energy": 4.0,
+      "timing": 6.0,
+      "overall": 4.5,
+      "note": "Better emphasis on the core of the question, but still too dry for a cartoon character.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 1,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 7.9,
-     "wps": 2.73,
-     "audio_s": 2.56,
-     "cpu_s": 10.6,
+     "live": 6.8,
+     "wps": 2.89,
+     "audio_s": 2.42,
+     "cpu_s": 10.0,
      "heard": "Okay, so how many people actually paid?",
      "bad": false,
      "listen": {
-      "human": 8.2,
-      "energy": 8.0,
-      "timing": 8.2,
-      "overall": 8.1,
-      "note": "Nice emphasis on 'actually', adds good cartoon flavor.",
-      "model": "gemini-3.5-flash-lite"
+      "human": 5.5,
+      "energy": 5.0,
+      "timing": 6.5,
+      "overall": 5.5,
+      "note": "The best of the set; it has a slight lift at the end that hints at a more positive mood.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 2,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 7.6,
-     "wps": 3.07,
-     "audio_s": 2.28,
-     "cpu_s": 10.1,
+     "live": 7.8,
+     "wps": 2.8,
+     "audio_s": 2.5,
+     "cpu_s": 10.3,
      "heard": "Okay, so how many people actually paid?",
      "bad": false,
      "listen": {
-      "human": 8.0,
-      "energy": 7.5,
-      "timing": 8.0,
-      "overall": 7.8,
-      "note": "Slightly more casual, but still a solid performance.",
-      "model": "gemini-3.5-flash-lite"
+      "human": 4.2,
+      "energy": 3.2,
+      "timing": 4.5,
+      "overall": 3.8,
+      "note": "The word 'actually' feels a bit clipped and the overall flow is a bit rushed.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 3,
      "temp": 1.0,
      "wer": 0.0,
-     "live": 6.6,
-     "wps": 2.65,
-     "audio_s": 2.64,
-     "cpu_s": 10.9,
+     "live": 6.5,
+     "wps": 2.76,
+     "audio_s": 2.54,
+     "cpu_s": 10.1,
      "heard": "Okay, so how many people actually paid?",
-     "bad": false,
-     "listen": {
-      "human": 8.6,
-      "energy": 8.5,
-      "timing": 8.8,
-      "overall": 8.6,
-      "note": "Most expressive and natural comedic timing of the bunch.",
-      "model": "gemini-3.5-flash-lite"
-     }
+     "bad": false
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 0.0,
-     "live": 6.5,
-     "wps": 2.61,
-     "audio_s": 2.68,
-     "cpu_s": 11.1,
+     "live": 7.8,
+     "wps": 3.04,
+     "audio_s": 2.3,
+     "cpu_s": 9.6,
      "heard": "Okay, so how many people actually paid?",
      "bad": false,
      "listen": {
-      "human": 7.8,
-      "energy": 7.2,
-      "timing": 7.5,
-      "overall": 7.5,
-      "note": "A bit drier in delivery, less animated.",
-      "model": "gemini-3.5-flash-lite"
+      "human": 4.0,
+      "energy": 3.0,
+      "timing": 5.0,
+      "overall": 3.5,
+      "note": "Very flat and monotone; lacks the happy cartoon energy requested.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.89,
+     "audio_s": 2.42,
+     "cpu_s": 9.8,
+     "heard": "Okay, so how many people actually paid?",
+     "bad": false,
+     "listen": {
+      "human": 4.5,
+      "energy": 3.5,
+      "timing": 5.5,
+      "overall": 4.0,
+      "note": "Slightly better inflection on the end, but still feels very much like a basic TTS.",
+      "model": "gemini-3-flash-preview"
      }
     }
    ]
@@ -952,7 +978,8 @@
      "heard": "Storyans found a record of anyone, bro.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 8,
@@ -961,34 +988,34 @@
    "text": "in sixteen eighty one the king says drop your ban!",
    "heard": "In 1681, the king says drop your ban.",
    "wer": 0.0,
-   "picked": 2,
+   "picked": 7,
    "pick_by": "listen",
    "listen": {
-    "human": 9.0,
+    "human": 8.8,
     "energy": 8.5,
-    "timing": 8.5,
-    "overall": 8.5,
-    "note": "Strong emphasis on 'ban', very smug and funny.",
+    "timing": 9.0,
+    "overall": 8.8,
+    "note": "Best overall flow and smug cadence, perfect for a cartoon short.",
     "model": "gemini-3.5-flash-lite"
    },
-   "audio_s": 3.28,
+   "audio_s": 3.1,
    "takes": [
     {
      "k": 0,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 7.2,
-     "wps": 3.52,
-     "audio_s": 2.84,
-     "cpu_s": 11.3,
-     "heard": "In 1681 the king says drop your ban.",
+     "live": 9.4,
+     "wps": 3.27,
+     "audio_s": 3.06,
+     "cpu_s": 12.0,
+     "heard": "In 1681, the King says drop your ban.",
      "bad": false,
      "listen": {
-      "human": 8.0,
-      "energy": 7.0,
-      "timing": 7.5,
-      "overall": 7.5,
-      "note": "Decent, but the energy dips slightly in the middle.",
+      "human": 8.2,
+      "energy": 8.2,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Strong delivery with a very characteristic smirk in the voice.",
       "model": "gemini-3.5-flash-lite"
      }
     },
@@ -996,51 +1023,59 @@
      "k": 1,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 6.3,
-     "wps": 3.05,
-     "audio_s": 3.28,
-     "cpu_s": 12.5,
+     "live": 9.0,
+     "wps": 2.89,
+     "audio_s": 3.46,
+     "cpu_s": 12.6,
      "heard": "In 1681, the king says drop your ban.",
-     "bad": false
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.4,
+      "note": "Slightly too rushed on the year, loses some comedic punch.",
+      "model": "gemini-3.5-flash-lite"
+     }
     },
     {
      "k": 2,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 7.2,
-     "wps": 3.05,
-     "audio_s": 3.28,
+     "live": 7.8,
+     "wps": 2.96,
+     "audio_s": 3.38,
      "cpu_s": 12.3,
      "heard": "In 1681, the king says drop your ban.",
      "bad": false,
      "listen": {
-      "human": 9.0,
-      "energy": 8.5,
-      "timing": 8.5,
-      "overall": 8.5,
-      "note": "Strong emphasis on 'ban', very smug and funny.",
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit drier delivery, but fits the haughty character well.",
       "model": "gemini-3.5-flash-lite"
      }
     },
     {
      "k": 3,
      "temp": 1.0,
-     "wer": 0.4,
-     "live": 7.9,
-     "wps": 2.94,
-     "audio_s": 3.4,
-     "cpu_s": 12.7,
-     "heard": "1681, the kinks has dropped your ban.  //  //",
+     "wer": 0.1,
+     "live": 9.7,
+     "wps": 3.07,
+     "audio_s": 3.26,
+     "cpu_s": 12.0,
+     "heard": "In 1681, the King says, drop your bam.",
      "bad": false
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 0.0,
-     "live": 6.2,
-     "wps": 3.52,
-     "audio_s": 2.84,
-     "cpu_s": 11.2,
+     "live": 6.5,
+     "wps": 3.23,
+     "audio_s": 3.1,
+     "cpu_s": 11.6,
      "heard": "In 1681, the king says drop your ban.",
      "bad": false
     },
@@ -1048,18 +1083,18 @@
      "k": 5,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 8.9,
-     "wps": 3.29,
-     "audio_s": 3.04,
-     "cpu_s": 11.7,
-     "heard": "In 1681 the king says drop your ban.",
+     "live": 9.2,
+     "wps": 2.82,
+     "audio_s": 3.54,
+     "cpu_s": 12.9,
+     "heard": "In 1681 the king says, drop your ban.",
      "bad": false,
      "listen": {
       "human": 8.5,
       "energy": 8.0,
-      "timing": 8.0,
-      "overall": 8.0,
-      "note": "Good smug delivery, fits the character well.",
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Good smug tone, nice pacing on the year and the punchline.",
       "model": "gemini-3.5-flash-lite"
      }
     },
@@ -1067,37 +1102,29 @@
      "k": 6,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 7.5,
-     "wps": 3.38,
-     "audio_s": 2.96,
-     "cpu_s": 11.6,
-     "heard": "In 1681 the king says drop your ban.  //",
-     "bad": false,
-     "listen": {
-      "human": 8.5,
-      "energy": 8.0,
-      "timing": 8.0,
-      "overall": 8.0,
-      "note": "Solid performance, good comedic timing.",
-      "model": "gemini-3.5-flash-lite"
-     }
+     "live": 7.3,
+     "wps": 3.27,
+     "audio_s": 3.06,
+     "cpu_s": 11.3,
+     "heard": "In 1681, the king says drop your ban.",
+     "bad": false
     },
     {
      "k": 7,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 7.4,
-     "wps": 3.21,
-     "audio_s": 3.12,
-     "cpu_s": 12.0,
-     "heard": "In 1681 the king says drop your ban.",
+     "live": 10.0,
+     "wps": 3.23,
+     "audio_s": 3.1,
+     "cpu_s": 11.4,
+     "heard": "In 1681, the king says drop your ban.",
      "bad": false,
      "listen": {
-      "human": 8.0,
-      "energy": 7.5,
-      "timing": 7.5,
-      "overall": 7.5,
-      "note": "A bit similar to take 1, slightly less punchy.",
+      "human": 8.8,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Best overall flow and smug cadence, perfect for a cartoon short.",
       "model": "gemini-3.5-flash-lite"
      }
     }
@@ -1217,7 +1244,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 10,
@@ -1366,12 +1394,13 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   }
  ],
- "listen_mean_picked": 7.96,
+ "listen_mean_picked": 8.01,
  "flagged": [
-  2,
-  5
+  5,
+  6
  ]
 }
