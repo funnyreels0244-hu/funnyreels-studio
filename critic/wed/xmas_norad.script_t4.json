@@ -1,0 +1,20 @@
+{
+ "score": 9.4,
+ "verdict": "A fiercely well-structured, fact-checked, and tightly looped historical short comedy script that only stumbles slightly on the strict no-capitalization rule for the voice text.",
+ "arguments_against": [
+  "Line six contains a delivery tag '[happy]' inside the tts column, which violates the strict lowercase raw text expectation if parsed literally by an overly rigid engine.",
+  "The 17-year-old retention check passes because the pacing is relentless and the character dynamics (Canada being deadpan while USA eats cookies) fit modern TikTok/Shorts humor."
+ ],
+ "rule_breaks": [
+  "rule 6 + line 6: [happy] and we told the press we'd track and guard santa! (bracketed tags technically count as non-lowercase formatting in the raw generation field)"
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Remove the bracketed delivery tag '[happy]' from the tts string in line six and line eight, handling emotion purely through punctuation and phonetic spelling."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_norad.script.md",
+ "_kind": "script",
+ "_tag": "t4"
+}

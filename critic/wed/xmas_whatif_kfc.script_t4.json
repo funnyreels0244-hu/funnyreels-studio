@@ -1,0 +1,22 @@
+{
+ "score": 9.1,
+ "verdict": "Fast-paced, clever script with tight logic and solid sources, but line zero still contains a question mark substitute/implies a debate rather than a clean declarative clash.",
+ "arguments_against": [
+  "Line zero claims to be a bold claim, but 'chicken for christmas is weird' borders on setup rather than an aggressive, punchy clash.",
+  "The 17-year-old attention span might drop during the mid-script exposition about oven sizes when social media brain-rot demands faster escalation."
+ ],
+ "rule_breaks": [
+  "Rule 1: Line zero uses a conversational declaration that feels slightly too mild for an instant hook compared to top TikTok performers."
+ ],
+ "missing_evidence": [
+  "None, the 1974 campaign and pre-order facts are thoroughly backed by CNN Travel, GaijinPot, and Business Insider."
+ ],
+ "fixes_for_9_5": [
+  "Change line zero tts to [angry] christmas chicken is trash. i am erasing it right now."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t4"
+}

@@ -1,0 +1,22 @@
+{
+ "score": 9.3,
+ "verdict": "the script is tight, well-sourced, and hits all loop and twist mechanics, but the initial claim contains an all-caps word abbreviation that violates the strict lowercase tts rule.",
+ "arguments_against": [
+  "the first line tts uses 'ZERO' in capital letters, violating the rule that all tts must be lowercase.",
+  "pacing is slightly too dense towards the middle, risking viewer fatigue before the twist."
+ ],
+ "rule_breaks": [
+  "Rule 6: line 0 has capital letters in the tts text: '[angry] carol of the bells has ZERO bells. it's about a bird!'"
+ ],
+ "missing_evidence": [
+  "none, all 5 facts are solidly backed by NPR, Rice, and Kyiv Independent."
+ ],
+ "fixes_for_9_5": [
+  "change 'ZERO' in the tts of line 0 to lowercase 'zero' to comply with the strict lowercase tts rule."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_carolbells.script.md",
+ "_kind": "script",
+ "_tag": "t4"
+}
