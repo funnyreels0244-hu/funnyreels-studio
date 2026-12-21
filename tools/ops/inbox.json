@@ -1,0 +1,16 @@
+{
+ "note": "Asem's chat with Claude from the President's Office. Workers: read messages with handled:false, act within your power (orders.json), then set reply, reply_by, reply_at and handled:true. Never delete messages.",
+ "updated": "2026-12-21T02:30:00Z",
+ "messages": [
+  {
+   "id": "welcome",
+   "at": "2026-12-21T02:30:00Z",
+   "from": "asem",
+   "text": "(chat opened)",
+   "handled": true,
+   "reply": "chat's open. text me reminders, ideas or orders here and i'll answer right under them.",
+   "reply_by": "Claude",
+   "reply_at": "2026-12-21T02:30:00Z"
+  }
+ ]
+}
