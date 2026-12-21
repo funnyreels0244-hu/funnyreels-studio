@@ -14,41 +14,41 @@
   {
    "i": 0,
    "who": "us",
-   "tts": "Coca-Cola made Santa red. Nineteen thirty one!",
-   "text": "Coca-Cola made Santa red. Nineteen thirty one!",
-   "heard": "Coca-Cola made Sansa Red, 1931.",
-   "wer": 0.125,
-   "picked": 1,
-   "audio_s": 3.56,
+   "tts": "Coca-Cola made Santa Claus red. Nineteen thirty one!",
+   "text": "Coca-Cola made Santa Claus red. Nineteen thirty one!",
+   "heard": "Coca-Cola made Santa Claus red, 1931.",
+   "wer": 0.0,
+   "picked": 0,
+   "audio_s": 3.68,
    "takes": [
     {
      "k": 0,
-     "wer": 0.125,
-     "live": 7.9,
-     "wps": 2.38,
-     "audio_s": 3.36,
-     "cpu_s": 19.2,
-     "heard": "Coca-Cola made Sansa Red, 1931.",
+     "wer": 0.0,
+     "live": 9.7,
+     "wps": 2.45,
+     "audio_s": 3.68,
+     "cpu_s": 29.5,
+     "heard": "Coca-Cola made Santa Claus red, 1931.",
      "bad": false
     },
     {
      "k": 1,
-     "wer": 0.125,
-     "live": 9.3,
-     "wps": 2.25,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.53,
      "audio_s": 3.56,
-     "cpu_s": 9.1,
-     "heard": "Coca-Cola made Sansa Red, 1931.",
+     "cpu_s": 13.7,
+     "heard": "Coca-Cola made Santa Claus red, 1931.",
      "bad": false
     },
     {
      "k": 2,
-     "wer": 0.125,
-     "live": 8.8,
-     "wps": 2.5,
-     "audio_s": 3.2,
-     "cpu_s": 8.5,
-     "heard": "Coca-Cola made Sansa Red, 1931.",
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 2.59,
+     "audio_s": 3.48,
+     "cpu_s": 13.2,
+     "heard": "Coca-Cola made Santa Claus red, 1931.",
      "bad": false
     }
    ]
@@ -93,7 +93,8 @@
      "heard": "Objection. A German-born cartoonist drew red Santa in the 1800s.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 2,
@@ -135,7 +136,8 @@
      "heard": "One guy doesn't count.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 3,
@@ -177,7 +179,8 @@
      "heard": "mean exhibit B, a candy ad, 1868.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 4,
@@ -219,7 +222,8 @@
      "heard": "Candy is basically soda bro",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 5,
@@ -261,7 +265,8 @@
      "heard": "Order. I have Coca-Cola's own website.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -303,7 +308,8 @@
      "heard": "Coca-Cola did not create the legend of Santa Claus.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 7,
@@ -345,7 +351,8 @@
      "heard": "They snitched on themselves?",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 8,
@@ -387,7 +394,8 @@
      "heard": "Ruling red santa is older than the ads.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 9,
@@ -429,7 +437,8 @@
      "heard": "Then who made him green?",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   }
  ],
  "flagged": []
