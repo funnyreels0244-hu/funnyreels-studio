@@ -1,8 +1,8 @@
 {
- "halt": false,
- "level": null,
- "reason": null,
- "since": null,
- "by": null,
+ "halt": true,
+ "level": "major",
+ "reason": "TikTok posting is failing in Metricool with 'You have reached your Metricool account limit' (Mon 6pm compilation 477806377 = ERROR); Tue/Wed TikToks will hit the same limit.",
+ "since": "2026-12-21T23:23:26Z",
+ "by": "backup",
  "note": "Backup house emergency switch (Asem, Dec 20). If halt is true, EVERY worker stops posting, scheduling and rendering, writes 'stopped: emergency' in its village entry and ends its run. Only the Backup house sets or clears this, and only for a MAJOR break; small problems never set it."
 }
