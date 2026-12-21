@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T00:36:59Z",
+ "updated": "2026-12-21T00:38:02Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -117,6 +117,19 @@
     "renders/voices: last runs green",
     "Dec 22+ none approved (Asem paused)",
     "workers all ran on schedule"
+   ]
+  },
+  "growthlab": {
+   "at": "2026-12-21T00:38:02Z",
+   "doing": "next study tomorrow 2:17 PM",
+   "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
+   "needs_asem": "Gate clash: Christmas videos use your 8.5 bar or the 9.5 debate gate? 0 posts today.",
+   "screen": [
+    "1★ YT upload settings check",
+    "2 settle 8.5 vs 9.5 gate (Asem)",
+    "3 TikTok 60s+ court sessions",
+    "4 only real-rival cases",
+    "5 pinned pick-a-side + replies"
    ]
   }
  },
