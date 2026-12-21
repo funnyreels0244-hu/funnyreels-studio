@@ -34,3 +34,8 @@ Free tools only. Never delete anything, never spend money, never change account 
 
 ## PROGRESS BOARD (Asem, Dec 20)
 The village page shows tools/ops/progress.json as a task bar. When you start, advance or finish a multi-step job, update your own task there (read-modify-write with sha): {"id","name","who","state": doing|done|waiting|blocked|todo,"pct": 0-100,"note"} and set "updated". Keep it honest: pct = real share of the steps done. Keep at most ~12 tasks; drop done tasks older than 2 days.
+
+## RULEBOOK + HOUSE REPORT FIELDS (Asem, Dec 20)
+Read Project doc claude/RULEBOOK.md (Asem's rules from our whole history) before acting; it wins over older docs, and Asem's newest words win over it.
+When you update your entry in tools/ops/village.json, ALSO fill (short lines, honest, with numbers where you have them):
+"good": [what's working], "bad": [what's not working], "approve": [{"what": "...", "recommend": "yes|no", "why": "..."}] (only things that truly need Asem's OK), "looks_good": [...], "looks_bad": [...] (for anything visual you checked). Max 4 items each. Empty list if nothing. Never invent.
