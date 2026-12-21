@@ -1,0 +1,103 @@
+{
+ "scene": "xmas_ep",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "0": 0.05,
+   "2": 0.45,
+   "7": 0.45,
+   "10": 0.65
+  },
+  "tail": 0.45,
+  "ev": {},
+  "fx": [
+   [
+    "S(1) - 0.12",
+    "whoosh",
+    0.35
+   ],
+   [
+    "E(1) + 0.05",
+    "thud",
+    0.45
+   ],
+   [
+    "W(1, 6) - 0.3",
+    "swish",
+    0.25
+   ],
+   [
+    "E(3) - 0.13",
+    "whoosh",
+    0.55
+   ],
+   [
+    "E(5) + 0.02",
+    "ding",
+    0.45
+   ],
+   [
+    "E(5) - 0.05",
+    "thud",
+    0.3
+   ],
+   [
+    "S(6) - 0.1",
+    "swish",
+    0.3
+   ],
+   [
+    "E(7) + 0.03",
+    "deflate",
+    0.45
+   ],
+   [
+    "S(8) - 0.12",
+    "sparkle",
+    0.4
+   ],
+   [
+    "E(9) + 0.08",
+    "whoosh",
+    0.45
+   ],
+   [
+    "S(10) - 0.25",
+    "ding",
+    0.4
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music2",
+   "level": 0.07,
+   "duck": 0.035,
+   "flat_level": 0.06,
+   "mutes": [
+    [
+     "E(1) + 0.03",
+     "E(2) + 0.12"
+    ],
+    [
+     "E(6) + 0.03",
+     "E(7) + 0.12"
+    ],
+    [
+     "E(9) + 0.03",
+     "S(10) + 0.35"
+    ]
+   ]
+  }
+ },
+ "d3": {
+  "module": "xmas_banned"
+ },
+ "mix": "tools/voiceab/mix.sh (voice EQ + de-ess + 3:1 comp, music carve + sidechain duck, no master comp, loudnorm -14/-1.5)"
+}

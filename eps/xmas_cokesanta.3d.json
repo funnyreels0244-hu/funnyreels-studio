@@ -1,0 +1,96 @@
+{
+ "scene": "xmas_ep",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "0": 0.05,
+   "4": 0.45,
+   "7": 0.35,
+   "9": 0.5,
+   "5": 0.35,
+   "8": 0.35,
+   "1": 0.15
+  },
+  "tail": 0.45,
+  "ev": {},
+  "fx": [
+   [
+    "S(1) - 0.1",
+    "vineboom",
+    0.45
+   ],
+   [
+    "W(1, 3) - 0.15",
+    "swish",
+    0.3
+   ],
+   [
+    "S(2) - 0.1",
+    "whoosh",
+    0.3
+   ],
+   [
+    "S(3) - 0.1",
+    "swish",
+    0.3
+   ],
+   [
+    "S(5) - 0.2",
+    "gavel",
+    1.0
+   ],
+   [
+    "S(6) - 0.1",
+    "pop",
+    0.35
+   ],
+   [
+    "S(8) - 0.2",
+    "gavel",
+    1.0
+   ],
+   [
+    "S(9) - 0.42",
+    "whoosh",
+    0.4
+   ],
+   [
+    "E(9) + 0.03",
+    "vineboom",
+    0.5
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music2",
+   "level": 0.07,
+   "duck": 0.035,
+   "flat_level": 0.06,
+   "mutes": [
+    [
+     "E(3) + 0.03",
+     "E(4) + 0.12"
+    ],
+    [
+     "E(6) + 0.03",
+     "E(7) + 0.12"
+    ],
+    [
+     "E(8) + 0.03",
+     "S(9) + 0.35"
+    ]
+   ]
+  }
+ },
+ "d3": {
+  "module": "xmas_cokesanta"
+ },
+ "mix": "tools/voiceab/mix.sh (voice EQ + de-ess + 3:1 comp, music carve + sidechain duck, no master comp, loudnorm -14/-1.5)"
+}

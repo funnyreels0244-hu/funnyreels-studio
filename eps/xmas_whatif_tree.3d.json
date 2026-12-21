@@ -1,0 +1,113 @@
+{
+ "scene": "xmas_ep",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "0": 0.05,
+   "4": 0.45,
+   "6": 0.45,
+   "8": 0.45,
+   "5": 0.5,
+   "7": 0.25
+  },
+  "tail": 0.6,
+  "ev": {},
+  "fx": [
+   [
+    "S(1) - 0.12",
+    "whoosh",
+    0.3
+   ],
+   [
+    "S(3) - 0.1",
+    "swish",
+    0.3
+   ],
+   [
+    "E(4) + 0.02",
+    "clank",
+    0.9
+   ],
+   [
+    "E(4) + 0.14",
+    "fwoosh",
+    0.75
+   ],
+   [
+    "E(5) + 0.03",
+    "thud",
+    0.7
+   ],
+   [
+    "E(5) + 0.06",
+    "crash",
+    0.35
+   ],
+   [
+    "S(7) - 0.12",
+    "whoosh",
+    0.35
+   ],
+   [
+    "S(8) - 0.1",
+    "whoosh",
+    0.35
+   ],
+   [
+    "E(8) + 0.03",
+    "pop",
+    0.55
+   ],
+   [
+    "total - 0.12",
+    "clank",
+    1.0
+   ]
+  ],
+  "beds": [
+   [
+    "wind",
+    "S(5) - 0.4",
+    "S(7) - 0.1",
+    0.2
+   ],
+   [
+    "fire",
+    "S(7) - 0.05",
+    "S(8) - 0.1",
+    0.25
+   ]
+  ],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music2",
+   "level": 0.07,
+   "duck": 0.035,
+   "flat_level": 0.06,
+   "mutes": [
+    [
+     "E(3) + 0.03",
+     "E(4) + 0.12"
+    ],
+    [
+     "E(5) + 0.03",
+     "E(6) + 0.12"
+    ],
+    [
+     "E(7) + 0.03",
+     "S(8) + 0.35"
+    ]
+   ]
+  }
+ },
+ "d3": {
+  "module": "xmas_whatif_tree"
+ },
+ "mix": "tools/voiceab/mix.sh (voice EQ + de-ess + 3:1 comp, music carve + sidechain duck, no master comp, loudnorm -14/-1.5)"
+}

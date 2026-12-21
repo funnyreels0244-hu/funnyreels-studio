@@ -1,0 +1,80 @@
+name: cb3drender2
+# 3D episodes with the Dec 20 production audio (tools/cb3d/run2.sh: designed voices from media:cbaudio/<slug>, new mix
+# chain, -14 LUFS / -1.5 dBTP, no master compressor). Episodes render in parallel; results go to media:cc2/cc_<slug>.mp4
+# (+ .jpg contact sheet). listen=true then runs the Gemini listening judge (tools/voiceab/listen2.py) on the finals.
+# Renders and judges only, posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: { description: "episodes (comma list)", required: true }
+      listen: { description: "run the Gemini listening judge on the finals", required: false, default: "true" }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { slugs: "${{ steps.m.outputs.slugs }}" }
+    steps:
+      - id: m
+        run: echo "slugs=$(python3 -c "import json,sys;print(json.dumps([s for s in sys.argv[1].split(',') if s]))" "${{ inputs.slugs }}")" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { slug: "${{ fromJSON(needs.plan.outputs.slugs) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          set -euo pipefail
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q numpy soundfile pyloudnorm
+          cd tools/cb3d && npm ci --no-audit --no-fund
+          git -C $GITHUB_WORKSPACE fetch -q origin media && git -C $GITHUB_WORKSPACE worktree add -q /tmp/mw origin/media
+      - run: tools/cb3d/run2.sh "${{ matrix.slug }}" "/tmp/mw/cbaudio/${{ matrix.slug }}" out
+      - uses: actions/upload-artifact@v4
+        with: { name: "cc2-${{ matrix.slug }}", path: "out/cc_${{ matrix.slug }}.mp4\nout/cc_${{ matrix.slug }}.jpg", retention-days: 7 }
+      - run: |
+          set -uo pipefail; S="${{ matrix.slug }}"
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          cd /tmp/mw
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p cc2 && cp $GITHUB_WORKSPACE/out/cc_$S.mp4 $GITHUB_WORKSPACE/out/cc_$S.jpg cc2/ && git add cc2
+            git commit -qm "cb3d render v2 $S" || { echo "nothing to commit"; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 15))
+          done
+          echo "::error::push failed"; exit 1
+  listen:
+    needs: render
+    if: ${{ always() && inputs.listen == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "cc2-*", path: vids, merge-multiple: true }
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", VIDS: vids }
+        run: |
+          ls -la vids
+          python3 tools/voiceab/listen2.py | tee listen2_log.txt
+          cat listen2/summary.md >> $GITHUB_STEP_SUMMARY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: listen2, path: "listen2\nlisten2_log.txt", retention-days: 7, if-no-files-found: ignore }
+      - if: always()
+        run: |
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p cc2/listen2 && cp -r $GITHUB_WORKSPACE/listen2/* $GITHUB_WORKSPACE/listen2_log.txt cc2/listen2/ 2>/dev/null; git add cc2/listen2
+            git commit -qm "listen2: judge finals" || exit 0
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
