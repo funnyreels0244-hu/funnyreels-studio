@@ -1,0 +1,47 @@
+name: voicewed3
+# Dec 21 voice-fix round 3 (critic asks): no new generation. cur vs idx50 (round 2) vs idxpc (round-1 IndexTTS-2 takes pitch-
+# corrected to the current takes' pitch), judged blind by both working free Gemini models, + noise floor (bootstrap CIs, paired
+# diffs) + pitch identity. Writes media:voicelab/wed_<tag>/. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "output folder tag", required: false, default: "r3" }
+      models: { description: "panel models", required: false, default: "gemini-3-flash-preview,gemini-3.5-flash-lite" }
+      seed: { description: "label/order seed", required: false, default: "2212" }
+permissions: { contents: write }
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list; sudo apt-get -qq update || true; sudo apt-get -qq install -y ffmpeg rubberband-cli >/dev/null; which ffmpeg
+          ffmpeg -hide_banner -filters | grep -q rubberband && echo "rubberband ok"
+          pip install -q librosa soundfile
+          git fetch -q origin media; mkdir -p /tmp/vw/final /tmp/vrefs
+          for r in cur idx; do mkdir -p /tmp/vw/final/$r; for f in $(git ls-tree --name-only origin/media voicelab/wed_r1/final/$r/); do git show origin/media:$f > /tmp/vw/final/$r/$(basename $f); done; done
+          mkdir -p /tmp/vw/final/idx50; for f in $(git ls-tree --name-only origin/media voicelab/wed_r2/final/idx50/); do git show origin/media:$f > /tmp/vw/final/idx50/$(basename $f); done
+          for c in $(python3 -c "import json;print(' '.join(sorted({l['ref'] for l in json.load(open('tools/voicewed/lines6.json'))['lines']})))"); do git show origin/media:voicerefs/$c.wav > /tmp/vrefs/$c.wav; done
+          python3 tools/voicewed/pcorr.py
+          ls -R /tmp/vw/final | head -40
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          mv /tmp/vw/final/idx /tmp/vw/idx_r1_keep
+          python3 tools/voicewed/pitch.py | tee /tmp/vw/pitch_log.txt
+          SEED=${{ inputs.seed }} MODELS="${{ inputs.models }}" ROUTES="cur idx50 idxpc" python3 tools/voicewed/panel.py | tee /tmp/vw/panel_log.txt
+          python3 tools/voicewed/stats.py
+          cat /tmp/vw/panel/summary.md /tmp/vw/panel/pitch.md /tmp/vw/panel/stats.md >> $GITHUB_STEP_SUMMARY
+      - if: always()
+        run: |
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          [="voicelab/wed_${{ inputs.tag }}"; git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p "$D"; cp -r /tmp/vw/final/idxpc /tmp/vw/final/idxpc_shift.json /tmp/vw/panel "$D/" 2>/dev/null; cp /tmp/vw/reel_*.wav /tmp/vw/panel_log.txt /tmp/vw/pitch_log.txt "$D/" 2>/dev/null
+            git add "$D"; git commit -qm "voicewed3: $D" || exit 0
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
