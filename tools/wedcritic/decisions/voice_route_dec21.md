@@ -1,9 +1,14 @@
-# DECISION v2 (Dec 21, voice fix): Wednesday (posts Dec 23) stays on the current route; idx50 is NOT rejected - it gets one decisive re-test with the stronger judge, and becomes production from Thursday only if it wins
-(critic r3 6.8: 'Gemini-only, no non-Google evidence' -> UTMOS22 added. critic r1 6.8: 'rejects idx50 without the judge it needs' -> made time-bound and conditional. critic r2 6.2: 'no error bars, pitch-corrected idx never tried, 4 st threshold arbitrary' -> round 3 run, bootstrap CIs added, threshold justified below.)
-Current route ("cur") = per-country designed reference (Qwen3 VoiceDesign, text only, nobody real) -> Chatterbox Turbo with tags,
-5-8 takes per line, Whisper gate + free Gemini listening pick (workflow voicecx3). Asem's complaint (Dec 21 3:12 AM): "the voices
-are still bad". Goal: find a FREE route that a blind judge clearly prefers AND that keeps each character's voice (the same
-countries already spoke in Monday/Tuesday videos, so a character must not suddenly sound like a different person).
+# DECISION v5 (Dec 21, voice fix): NO free route tested beats the current one. Production stays on the current route (voicecx3)
+for Wednesday and after. No switch is planned on machine evidence alone; any future switch needs Asem's own blind listen.
+(critic history: r1 6.8 -> made conditional; r2 6.2 -> round 3, CIs, pitch-corrected idx; r3 6.8 -> UTMOS22; r4 5.2: 'UTMOS has cur
+ahead of idx50, yet the doc still plans a Thursday switch; reel metric unstable; Asem never listened'. Fixed in v5: the
+Thursday switch is dropped, the reel metric is no longer used as evidence, and the human gate is Asem.)
+
+Honest summary for Asem: we tried 5 free ways to make the voices sound more human. One (IndexTTS-2) sounded more 'acted' to one
+AI judge, but it changed who the characters sound like (the judge went up an octave), the win did not repeat in two later blind
+sessions, and the human-rating model scored it worst. Making it keep the character's voice removed the gain. So today's voices stay.
+Evidence used: line-level blind scores with paired bootstrap CIs (reel scores are listed but NOT used: identical files swung 4.5 -> 9.1),
+pitch identity, and UTMOS22.
 
 ## Test design (same for every route)
 - Same 6 real Tuesday lines (England angry, Massachusetts deflated punchline, Germany objection, USA shocked, UK judge verdict,
@@ -72,12 +77,13 @@ their references on shouted lines, so 4 st = 'no further than today'.
 So: Wednesday = current route (voicecx3). This is reversible: the IndexTTS-2 production workflow (voiceidx.yml + voice_idx.py,
 emotion x0.5, pitch-identity guard) is built and ready.
 
-## The re-test that decides Thursday onward (pre-registered, so it cannot be cherry-picked)
+## What would change this decision (not scheduled)
 - Routes: cur vs idx50 only, same 6 lines, same files, judged by gemini-3-flash-preview AND gemini-3.5-flash-lite, each line asked
   twice with new labels/order (A/B swapped), after the free quota resets (after 08:00 UTC Dec 22).
-- Switch to idx50 from Thursday's videos only if ALL hold: (a) both models give idx50 a higher mean line score, (b) idx50 gets
+- Only if a future blind test shows ALL of: (a) both models give idx50 a higher mean line score, (b) idx50 gets
   more best-votes than cur in both label orders, (c) mean pitch shift vs the current takes <= 4 st with no line > 6 st.
-- Otherwise stay on cur, and the next voice work is new source acting (not settings).
+  AND Asem picks it in a blind listen of the 6-line reels, AND UTMOS22 is not lower than cur. Until then: cur.
+- Next voice work idea (separate task): better source acting/delivery in the scripts, not engine settings.
 
 ## Weak points (written to be argued with)
 - Judges are machines from one family (no free non-Google audio judge exists in our toolset; a human check = Asem listening to the reels media:voicelab/wed_r1..r2/reel_*.wav); flash-preview (the more discriminating judge) was unavailable in round 2, so idx50 vs cur
