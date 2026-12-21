@@ -1,7 +1,31 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-20T23:41:14Z",
+ "updated": "2026-12-21T00:40:03Z",
  "tasks": [
+  {
+   "id": "village_up",
+   "name": "Upgrade the village look + house panels (working / not working / approve)",
+   "who": "Builder",
+   "state": "doing",
+   "pct": 10,
+   "note": "Nothing gets removed without asking Asem."
+  },
+  {
+   "id": "rulebook",
+   "name": "Rulebook + Claude's step-by-step runbook",
+   "who": "Claude",
+   "state": "done",
+   "pct": 100,
+   "note": "claude/RULEBOOK.md (36 rules, all from Asem's words) + claude/RUNBOOK.md. Workers now read the rulebook."
+  },
+  {
+   "id": "growthlab",
+   "name": "Growth Lab house (grow + earn ideas daily)",
+   "who": "Growth Lab",
+   "state": "doing",
+   "pct": 20,
+   "note": "First study running now."
+  },
   {
    "id": "fix_who",
    "name": "Fix 'Then WHO?!' in Monday's tree video",
