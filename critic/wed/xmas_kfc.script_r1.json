@@ -1,0 +1,7 @@
+{
+ "error": "retries exhausted",
+ "_model": "gemini-3.8-flash",
+ "_doc": "tools/wedcritic/scripts/xmas_kfc.script.md",
+ "_kind": "script",
+ "_tag": "r1"
+}
