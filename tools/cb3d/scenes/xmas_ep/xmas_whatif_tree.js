@@ -51,7 +51,7 @@ export default {
   },
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W;
-    PULL = EN(4) + 0.02; WOB0 = EN(4) + 0.14; WOB1 = S(5) + 0.08; GRAB = Wd(8, /You/) - 0.1; CLUNK = T - 0.12; DIN = EN(8) + 0.03;
+    PULL = EN(4) + 0.02; WOB0 = EN(4) + 0.14; WOB1 = S(5) - 0.02; GRAB = Wd(8, /You/) - 0.1; CLUNK = T - 0.12; DIN = EN(8) + 0.03;
     const dW = Wd(0, /Don't/), tW = Wd(0, /Touch/), lW = Wd(0, /That/), t48 = Wd(2, /1848/), tLon = Wd(2, /London/), tEr = Wd(3, /erased/), tRock = Wd(5, /ROCK/), tUnd = Wd(6, /UNDER/), tMy = Wd(7, /MY/);
     return [
       // 0 frame 0 = Ep 1's last shot: Germany between USA and the lever, one punch per word
@@ -130,8 +130,8 @@ export default {
     const S = c.S, T = c.T, i = c.lineAt(t);
     if (t < 1.5) K.hookText(['A WORLD WITH', '*NO GERMAN TREE*'], { y: 400, size: 112, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t < 1.5) K.chip('WHAT IF · EP 2', 860, 580, { bg: '#D6262E', fg: '#fff', size: 40, rot: 0.06, a: 1 - smooth(1.35, 1.5, t) });
-    if (!sh.paper && t > c.W(2, /1848/) && t < S(3) - 0.05) K.stamp('ILLUSTRATED LONDON NEWS', t, c.W(2, /1848/), { y: 420, size: 92, rot: -4, sub: '1848 · PRINCE ALBERT, BORN IN GERMANY' });
-    if (!sh.paper && t > c.W(3, /magazine/) && t < S(4) - 0.05) K.stamp("GODEY'S LADY'S BOOK", t, c.W(3, /magazine/), { y: 420, size: 96, rot: -4, sub: '1850 · US MAGAZINE COPY' });
+    if (!sh.paper && t > c.W(2, /1848/) && t < S(3) - 0.05) K.stamp('ILLUSTRATED LONDON NEWS', t, c.W(2, /1848/), { y: 320, size: 92, rot: -4, sub: '1848 · PRINCE ALBERT, BORN IN GERMANY' });
+    if (!sh.paper && t > c.W(3, /magazine/) && t < S(4) - 0.05) K.stamp("GODEY'S LADY'S BOOK", t, c.W(3, /magazine/), { y: 320, size: 96, rot: -4, sub: '1850 · US MAGAZINE COPY' });
     if (t > PULL && t < PULL + 0.3 && sh.set === 'garage') { const [x, y] = K.scr(V(LEVER[0], LEVER[1] + 0.8, LEVER[2])); K.burst(x, y, (t - PULL) / 0.3, 'CLANK!', { s: 0.6 }); }
     if (t > WOB0 && t < WOB1) {
       const k = (t - WOB0) / (WOB1 - WOB0); const tmp = document.createElement('canvas'); tmp.width = W; tmp.height = H; tmp.getContext('2d').drawImage(K.out, 0, 0);
