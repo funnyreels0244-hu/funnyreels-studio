@@ -110,22 +110,22 @@ export default {
     gv.rotation.x = gr;
   },
   bubble(i, sh) {
-    if (sh.judge && !sh.web) return { yb: 780 };
+    if (sh.judge && !sh.web) return { yb: 1480 };
     if (sh.web) return { yb: 1380, cx: 540 };
     if (sh.board) return { yb: 1380, cx: 540 };
-    if (sh.ruling) return { yb: 650, cx: 540 };
+    if (sh.ruling) return { yb: 770, cx: 540 };
     if (sh.green) return { yb: 1010 };
     return null;
   },
   overlay(t, st, c, sh) {
     const S = c.S, i = c.lineAt(t);
     if (t < 1.5) K.hookText(["SANTA'S RED SUIT", '*GOES TO COURT*'], { y: 400, size: 100, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
-    if (t > c.W(0, /1931/) && t < S(1) - 0.05) K.stamp('1931', t, c.W(0, /1931/), { y: 520, size: 150, rot: -6, sub: 'THE FAMOUS SODA-AD SANTA' });
+    if (t > c.W(0, /1931/) && t < S(1) - 0.05) K.stamp('1931', t, c.W(0, /1931/), { y: 520, size: 130, rot: -6, sub: 'THE FAMOUS SODA-AD SANTA' });
     if (t > c.W(1, /cartoonist/) && t < S(2) - 0.05) K.stamp('THOMAS NAST', t, c.W(1, /cartoonist/), { y: 420, size: 110, rot: -5, sub: 'BORN IN GERMANY · "MERRY OLD SANTA" 1881' });
     if (t > c.W(3, /1868/) && t < S(4) - 0.05) K.stamp('CANDY AD · 1868', t, c.W(3, /1868/), { y: 420, size: 110, rot: -5, sub: 'RED SUIT, 63 YEARS EARLIER' });
     if (sh.t0 >= S(5) - 0.06 && sh.judge && t < S(6) - 0.1) { const gw = new THREE.Vector3(); st.ct.userData.gavel.getWorldPosition(gw); const [gx, gy] = K.scr(gw); K.burst(K.clamp(gx + 80, 220, 860), K.clamp(gy - 40, 620, 1380), (t - GAV1) / 0.45, 'ORDER!', { s: 0.95 }); }
     if (t > S(6) + 0.1 && t < S(7) - 0.05) K.stamp("THEIR OWN FAQ", t, S(6) + 0.1, { y: 420, size: 120, rot: -5 });
-    if (t > c.W(8, /Ruling/) && t < GREEN) K.stamp('RED SANTA > SODA ADS', t, c.W(8, /older/), { y: 790, size: 100, rot: -5 });
+    if (t > c.W(8, /Ruling/) && t < GREEN) K.stamp('RED SANTA > SODA ADS', t, c.W(8, /older/), { y: 890, size: 100, rot: -5 });
     if (!sh.judge) { if (i === 1 || i === 2) K.symbolsFor(st.de, 'angry', t); if (i === 7) K.symbolsFor(st.us, 'shock', t); if (t > GREEN + 0.35) { K.symbolsFor(st.us, 'shock', t); K.symbolsFor(st.de, 'shock', t); } }
   },
   flash(t) { for (const g of [GAV1, GAV2]) { const k = (t - g) * 30; if (k >= 0 && k < 2) return 0.3; } return 0; },
