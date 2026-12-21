@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T09:50:57Z",
+ "updated": "2026-12-21T12:31:45Z",
  "tasks": [
   {
    "id": "village_up",
@@ -38,9 +38,9 @@
    "id": "voices_prod",
    "name": "Make the winning voices the default (designed voice per country)",
    "who": "Production",
-   "state": "doing",
-   "pct": "35",
-   "note": "Dec 21: 3 new free voice setups tested on the same 6 Tuesday lines vs today's (blind AI listening panel running now)."
+   "state": "waiting",
+   "pct": "90",
+   "note": "Tested 5 free voice setups blind vs today's (3 AI-panel rounds + a human-rating model). None beat today's voices while keeping each country's voice; IndexTTS-2 sounded more acted to 1 judge but changed the characters' voices. Today's voices stay. Needs Asem's ear to go further."
   },
   {
    "id": "tue_videos",
@@ -55,8 +55,8 @@
    "name": "Wed-Sat 12 videos",
    "who": "Factory",
    "state": "doing",
-   "pct": "20",
-   "note": "Wed: 3 scripts passed the arguing critic (9.6 / 9.7 / 9.8), 3D scenes built, voices being made."
+   "pct": "35",
+   "note": "Wed: 3 videos rendered and checked (KFC Japan, Iceland's 13 Santas, What if Ep 3); critic + TikTok cut next. Not scheduled."
   },
   {
    "id": "schedule_week",
