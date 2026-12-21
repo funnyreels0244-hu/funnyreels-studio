@@ -1,0 +1,37 @@
+name: listen2only
+# Gemini listening panel (tools/voiceab/listen2.py) on finished videos already on the media branch (no render).
+# Saves to media:<dir>/listen2_<tag>/ so earlier panels are kept. Judges only, posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: { description: "episodes (space list)", required: true }
+      dir: { description: "media folder with cc_<slug>.mp4", required: false, default: "cc2" }
+      tag: { description: "name for this panel's folder", required: false, default: "v3" }
+permissions: { contents: write }
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media
+          mkdir -p vids; for s in ${{ inputs.slugs }}; do cp /tmp/mw/${{ inputs.dir }}/cc_$s.mp4 vids/; done; ls -la vids
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", VIDS: vids }
+        run: |
+          python3 tools/voiceab/listen2.py | tee listen2_log.txt
+          cat listen2/summary.md >> $GITHUB_STEP_SUMMARY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: listen2, path: "listen2\nlisten2_log.txt", retention-days: 7, if-no-files-found: ignore }
+      - if: always()
+        run: |
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          D="${{ inputs.dir }}/listen2_${{ inputs.tag }}"; cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p "$D" && cp -r $GITHUB_WORKSPACE/listen2/* $GITHUB_WORKSPACE/listen2_log.txt "$D/" 2>/dev/null; git add "$D"
+            git commit -qm "listen2only: $D" || exit 0
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
