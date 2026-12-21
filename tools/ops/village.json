@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T08:20:00Z",
+ "updated": "2026-12-21T08:23:44Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -118,11 +118,11 @@
    "last": "0 new debates, 0 closed at 9.5+, 14 still open (3 re-scored)",
    "needs_asem": null,
    "screen": [
-    "factory \u00b7 cokesanta \u00b7 9/10: Nast's 1881 Santa was B&W",
-    "factory \u00b7 whatif_tree \u00b7 8.5/10: joke lands at line 6",
-    "factory \u00b7 banned \u00b7 8/10: no side to pick, no reply yet",
-    "factory \u00b7 rudolph \u00b7 9/10: no comment choice",
-    "comments \u00b7 YT settings check \u00b7 9/10: due before noon"
+    "factory · cokesanta · 9/10: Nast's 1881 Santa was B&W",
+    "factory · whatif_tree · 8.5/10: joke lands at line 6",
+    "factory · banned · 8/10: no side to pick, no reply yet",
+    "factory · rudolph · 9/10: no comment choice",
+    "comments · YT settings check · 9/10: due before noon"
    ],
    "good": [
     "Asem settled TT: one 60s+ compilation/day"
@@ -135,17 +135,27 @@
    "looks_bad": []
   },
   "backup": {
-   "at": "2026-12-21T05:23:32Z",
-   "doing": "next check 3:22 AM ET",
+   "at": "2026-12-21T08:23:44Z",
+   "doing": "next check 6:22 AM ET",
    "last": "0 small fixed, 0 major, emergency off",
-   "needs_asem": null,
+   "needs_asem": "Wed Dec 23 has 0 of 3 videos made (factory off, Tue+ paused for audio research). Restart production for Wed?",
    "screen": [
-    "all workers ran on schedule",
-    "Mon: YT3 IG2 TT1(70s) in Metricool, 2 TT drafts",
-    "review failed x2: Tue mp4s not rendered yet",
-    "Tue: 2 3D renders running, 0 queued",
-    "Tue+ paused by Asem (approval to 12-20)"
-   ]
+    "all workers last run: succeeded",
+    "Metricool Mon: YT3 IG2 TT1(70s)+2 drafts, matches queue",
+    "Metricool Tue: YT3 IG2 TT1(93s), matches queue",
+    "no failed/duplicate posts; nothing live yet today",
+    "Actions: last renders/voice/review OK",
+    "Wed buffer: 0/3 rendered (paused by Asem)"
+   ],
+   "good": [
+    "Mon+Tue fully scheduled, no dupes"
+   ],
+   "bad": [
+    "Wed Dec 23: nothing rendered, 2 days out"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": []
   },
   "growthlab": {
    "at": "2026-12-21T00:38:02Z",
@@ -153,7 +163,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1\u2605 YT upload settings check",
+    "1★ YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions"
    ]
