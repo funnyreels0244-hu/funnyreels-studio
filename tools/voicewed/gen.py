@@ -7,11 +7,12 @@ in: tools/voicewed/lines6.json, /tmp/vrefs/<ref>.wav  out: /tmp/vw/<MODE>/takes/
 import json, os, re, sys, time
 import numpy as np, soundfile as sf, torch
 torch.set_num_threads(os.cpu_count() or 4)
-MODE = os.environ["MODE"]; TAKES = int(os.environ.get("TAKES") or 5)
+MODE = os.environ["MODE"]; TAKES = int(os.environ.get("TAKES") or 5); RNAME = os.environ.get("ROUTE_NAME") or MODE
+EMO_SCALE = float(os.environ.get("EMO_SCALE") or 1.0)
 L = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "lines6.json")))
-OUT = f"/tmp/vw/{MODE}/takes"; os.makedirs(OUT, exist_ok=True)
+OUT = f"/tmp/vw/{RNAME}/takes"; os.makedirs(OUT, exist_ok=True)
 strip = lambda t: re.sub(r"\s+", " ", re.sub(r"\[[a-z ]+\]\s*", "", t)).strip()
-log = {"mode": MODE, "takes": TAKES, "lines": []}
+log = {"mode": MODE, "route": RNAME, "emo_scale": EMO_SCALE, "takes": TAKES, "lines": []}
 TEMPS = [0.8, 0.9, 0.75, 0.95, 0.85]
 if MODE == "cbx":
     from chatterbox.tts import ChatterboxTTS
@@ -48,8 +49,8 @@ elif MODE == "idx":
     d = os.environ.get("ITTS", "/tmp/itts") + "/checkpoints_2"
     m = IndexTTS2(cfg_path=f"{d}/config.yaml", model_dir=d, use_fp16=False, use_cuda_kernel=False, use_deepspeed=False)
     def make(ln, k):
-        torch.manual_seed(700 + 41 * k); p = f"/tmp/vw/idx/_t.wav"
-        m.infer(spk_audio_prompt=f"/tmp/vrefs/{ln['ref']}.wav", text=strip(ln["tts"]), output_path=p, emo_vector=ln["emo"],
+        torch.manual_seed(700 + 41 * k); p = f"/tmp/vw/{RNAME}/_t.wav"
+        m.infer(spk_audio_prompt=f"/tmp/vrefs/{ln['ref']}.wav", text=strip(ln["tts"]), output_path=p, emo_vector=[round(v * EMO_SCALE, 3) for v in ln["emo"]],
                 use_random=False, verbose=False)
         a, sr = sf.read(p, dtype="float32"); return (a if a.ndim == 1 else a.mean(1)), sr
 for ln in L["lines"]:
@@ -62,4 +63,4 @@ for ln in L["lines"]:
         sf.write(f"{OUT}/{ln['id']}_t{k}.wav", np.asarray(a, dtype=np.float32), sr)
         log["lines"].append({"id": ln["id"], "k": k, "audio_s": round(len(a) / sr, 2), "cpu_s": round(time.time() - t0, 1)})
         print(MODE, log["lines"][-1], flush=True)
-        json.dump(log, open(f"/tmp/vw/{MODE}_gen_log.json", "w"), indent=1)
+        json.dump(log, open(f"/tmp/vw/{RNAME}_gen_log.json", "w"), indent=1)
