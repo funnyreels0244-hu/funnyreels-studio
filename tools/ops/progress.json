@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T06:11Z",
+ "updated": "2026-12-21T08:20:00Z",
  "tasks": [
   {
    "id": "village_up",
@@ -40,15 +40,15 @@
    "who": "Production",
    "state": "doing",
    "pct": 5,
-   "note": "Plus an automatic check that blocks capital letters in voice text."
+   "note": "voices still sound like TTS; Asem: make them good. next job"
   },
   {
    "id": "tue_videos",
    "name": "Tuesday's 3 videos (England bans Christmas, red Santa court, What if Ep 2)",
    "who": "Production",
-   "state": "waiting",
-   "pct": 95,
-   "note": "All 3 videos + the 93 s TikTok cut are built and checked (loudness, peaks, no text over faces, no frozen shots). AI critic: 8.1 / 8.2 / 8.2, just under the 8.5 bar (weakest: endings 7.5). AI listeners still hear the voices as AI. Waiting for Asem/coordinator to decide: post as is or rework endings."
+   "state": "done",
+   "pct": 100,
+   "note": "scheduled in Metricool for Dec 22 (Asem ok'd at 8.1-8.2)"
   },
   {
    "id": "wed_sat",
@@ -104,7 +104,7 @@
    "who": "Builder",
    "state": "done",
    "pct": 100,
-   "note": "62 s preview with voices, day stickers and a loop sent to Asem. Tue–Sat shots get voices once those scripts are made."
+   "note": "62 s preview with voices, day stickers and a loop sent to Asem. Tue\u2013Sat shots get voices once those scripts are made."
   },
   {
    "id": "mon_full",
