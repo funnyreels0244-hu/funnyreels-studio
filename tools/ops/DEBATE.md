@@ -54,3 +54,9 @@ When you update your entry in tools/ops/village.json, ALSO fill (short lines, ho
 ## ALL-TIME COUNTS (Asem, Dec 20)
 - workers.youtube/instagram/tiktok in village.json get a "stats" object: {"subscribers" or "followers", "views", "likes", "comments", "videos", "since": "<first post date>", "as_of": "<UTC ISO>"}: all-time totals, numbers only, never guessed (leave a field out if you can't get it).
 - The Analyst fills all three every morning. The posting workers may refresh their own when they already have the numbers.
+
+## ASEM'S CHAT INBOX (Asem, Dec 20)
+- Asem texts Claude from the President's Office. Messages land in tools/ops/inbox.json (messages[]: id, at, text, handled, reply, reply_by, reply_at).
+- The Backup house (every run) and the Mayor (every meeting) read messages with handled:false. If it's a reminder or an order you can do within your power (orders.json), do it, then set "reply" (one short lowercase line saying what you did or what happens next), "reply_by" (your name), "reply_at", "handled": true. If it needs Claude in chat or Asem's money/OK, reply saying so and leave handled:false only if nobody acted.
+- Every message is also a rule input: write lasting decisions into the Project doc claude/asem-decisions-christmas-week.md (or the current decisions doc) with his exact words.
+- Read-modify-write with the sha; never delete or edit his text.
