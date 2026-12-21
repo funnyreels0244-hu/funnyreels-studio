@@ -1,0 +1,32 @@
+{
+ "scores": {
+  "first_2_seconds_hook": 8.5,
+  "art_and_visual_quality": 8.0,
+  "faces_and_emotion": 8.5,
+  "readability_on_phone": 8.0,
+  "motion_and_camera": 8.0,
+  "voices_natural_and_energetic": 8.5,
+  "comedy_and_story": 8.5,
+  "ending_and_loop": 7.5,
+  "overall": 8.2
+ },
+ "would_you_keep_watching_after_2s": "yes, the countryball courtroom premise and voice acting hook viewers instantly.",
+ "fix": [
+  {
+   "rank": 1,
+   "time": "0:21",
+   "problem": "Website text in the evidence exhibit is a bit small and hard to read quickly on vertical screens.",
+   "fix": "Zoom in further on the key FAQ sentence to improve readability.",
+   "hurts_views": "med"
+  }
+ ],
+ "keep": [
+  "Clever countryball character designs and expressive reactions",
+  "Energetic AI voice acting matching the comedic courtroom tension",
+  "Pacing is snappy with clear visual exhibits"
+ ],
+ "one_sentence_verdict": "A fun, well-executed countryballs short that delivers quick historical trivia with great character comedy.",
+ "model_used": "gemini-3.5-flash-lite",
+ "passed": false,
+ "model": "gemini-3.5-flash-lite"
+}
