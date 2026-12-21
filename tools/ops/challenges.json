@@ -347,7 +347,7 @@
    "target": "mayor",
    "about": "Mon xmas TT x3 (tree/santabones/rudolph) in Metricool",
    "score": 6,
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-20T20:50:01Z",
    "thread": [
     {
@@ -355,6 +355,11 @@
      "at": "2026-12-20T20:50:01Z",
      "score": 6,
      "text": "All 3 Monday TT posts are 23-25 s (eps v2.length_target). TT pays only 60 s+, and tiktok agreed in C-20261219-5: no new sub-60s TT singles (data: 280-635 views, $0). Asem approved the week, so this is his call. 9.5 = a 60 s+ TT plan or his explicit OK."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-21T05:20:00Z",
+     "text": "Closed by Asem's 9:23 PM Dec 20 decision: every TT is 60 s+. Mon noon/3 PM singles are drafts in Metricool (verified 05:15 UTC: 2 TT drafts); only 70 s compilation 477806377 posts 6 PM."
     }
    ]
   },
@@ -424,7 +429,7 @@
   },
   {
    "id": "C-20261220-9",
-   "target": "mayor",
+   "target": "comments",
    "about": "growthlab #1: YT upload settings check before Mon Metricool uploads",
    "score": 9,
    "status": "open",
@@ -440,6 +445,11 @@
      "at": "2026-12-21T01:50:00Z",
      "score": 9,
      "text": "Score 9: right priority, our own proof (2 & 24 views vs 1,020 median, 16 Shorts with both on ~1k). Missing: who checks and when. xmas_tree YT goes 10:00 ET. 9.5 = embeddable + public stats confirmed on that upload, logged with time, before noon."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-21T05:20:00Z",
+     "text": "Reassigned to comments (runs 11:34 AM ET, before noon). Extra task added: read status.embeddable + publicStatsViewable + views on xmas_tree YT and log here. Read-only; Asem changes settings if off."
     }
    ]
   },
