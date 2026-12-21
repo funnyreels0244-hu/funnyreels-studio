@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T09:19:16Z",
+ "updated": "2026-12-21T11:30:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -150,27 +150,18 @@
    "looks_bad": []
   },
   "backup": {
-   "at": "2026-12-21T08:23:44Z",
-   "doing": "next check 6:22 AM ET",
+   "at": "2026-12-21T11:30:00Z",
+   "doing": "next check 9:22 AM ET",
    "last": "0 small fixed, 0 major, emergency off",
-   "needs_asem": "Wed Dec 23 has 0 of 3 videos made (factory off, Tue+ paused for audio research). Restart production for Wed?",
+   "needs_asem": null,
    "screen": [
-    "all workers last run: succeeded",
-    "Metricool Mon: YT3 IG2 TT1(70s)+2 drafts, matches queue",
-    "Metricool Tue: YT3 IG2 TT1(93s), matches queue",
-    "no failed/duplicate posts; nothing live yet today",
-    "Actions: last renders/voice/review OK",
-    "Wed buffer: 0/3 rendered (paused by Asem)"
-   ],
-   "good": [
-    "Mon+Tue fully scheduled, no dupes"
-   ],
-   "bad": [
-    "Wed Dec 23: nothing rendered, 2 days out"
-   ],
-   "approve": [],
-   "looks_good": [],
-   "looks_bad": []
+    "Mon 12/21: 6 posts in Metricool (YT3 IG2 TT1), 2 short TT drafts",
+    "Tue 12/22: 6 scheduled in Metricool, approved by Asem",
+    "nothing past approval / no held item posted / no dupes",
+    "cb3drender2 1 fail 10:41Z; newer runs in progress (Wed build)",
+    "factory trigger disabled (since Dec 20)",
+    "all enabled workers last_run OK"
+   ]
   },
   "growthlab": {
    "at": "2026-12-21T00:38:02Z",
