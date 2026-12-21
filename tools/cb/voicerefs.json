@@ -39,7 +39,20 @@
    "pitch_target_hz": 125,
    "max_shift_st": 3,
    "pick": "liveliest within 2 st of target, then shifted to target",
-   "why": "Dec 20 night: listen panel called the judge/England flat; uk ref measured flattest (ear 6.6, pitch range 5.6 st, 89 Hz). 125 Hz keeps >= 3 st from de (103 Hz), tr (156 Hz), ma (170 Hz), us (209 Hz)."
+   "why": "Dec 20 night: listen panel called the judge/England flat; uk ref measured flattest (ear 6.6, pitch range 5.6 st, 89 Hz). 125 Hz keeps >= 3 st from de (103 Hz), tr (156 Hz), ma (170 Hz), us (209 Hz). RESULT (run 50715782531): Qwen gave 220-300 Hz for this prompt; stored ref ended ~204 Hz (= USA's pitch). DO NOT USE uk2; replaced by uk3."
+  },
+  "uk3": {
+   "design": {
+    "instruct": "A jolly, booming British judge in his 60s, deep low voice, light received-pronunciation accent. A theatrical showman who loves the drama: punchy emphasis on key words, warm chuckles, wide expressive pitch swings, happy and energetic, keeps moving with no long silences. Never flat, never monotone.",
+    "text": "Order, order! Oh, this is marvellous. Absolutely marvellous! Right then, who's next? You? Ha! Splendid. Let's hear it, and do make it good!"
+   },
+   "seed": 33,
+   "pitch_target_hz": 85,
+   "max_shift_st": 3,
+   "window_st": 3,
+   "tries": 6,
+   "pick": "liveliest of 6 seeds within 3 st of 85 Hz (else closest), then shifted to 85 Hz",
+   "why": "Dec 20 night: listen panel called the judge/England flat; the old uk ref was designed as 'tired, dry' (ear 6.6, 5.6 st range, 89 Hz). Same deep 60s judge timbre (old uk 89 Hz) at 85 Hz so it sits >= 3 st under de (103 Hz) but a jolly/theatrical temperament. uk2's 'mid-low, quick cartoon pace' prompt came out 220-300 Hz."
   }
  }
 }

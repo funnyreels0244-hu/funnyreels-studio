@@ -1,7 +1,8 @@
 """Design missing production voice refs with Qwen3-TTS-12Hz-1.7B-VoiceDesign (Apache-2.0) from TEXT DESCRIPTIONS ONLY.
 Default: up to 3 seeds, keeps the take closest to pitch_target_hz.
 If the ref has "max_shift_st" (Dec 20 night, uk2): 4 seeds, keeps the LIVELIEST take (widest pitch spread) within 2 st of
-the target, then formant-preserving shift onto the target (<= max_shift_st). in: /tmp/vrefs/need_design.json
+the target (window_st, default 2; tries default 4), then formant-preserving shift onto the target (<= max_shift_st).
+No take in the window -> the take closest to the target (never just the last take). in: /tmp/vrefs/need_design.json
 out: /tmp/vrefs/<code>.wav + design_log.json"""
 import json, math, os, subprocess, sys
 import numpy as np, soundfile as sf, torch
@@ -41,8 +42,9 @@ except Exception as e:
     d = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
 log = {}
 for code, c in NEED.items():
-    tgt = c.get("pitch_target_hz", 150); lively = "max_shift_st" in c; best = None
-    for k in range(4 if lively else 3):
+    tgt = c.get("pitch_target_hz", 150); lively = "max_shift_st" in c; best = None; near = None
+    win = c.get("window_st", 2)
+    for k in range(c.get("tries", 4) if lively else 3):
         torch.manual_seed(c.get("seed", 7) + 100 * k)
         wavs, sr = d.generate_voice_design(text=c["design"]["text"], language="English", instruct=c["design"]["instruct"], max_new_tokens=2048)
         a = np.asarray(wavs[0], dtype=np.float32).squeeze(); fs = f0s(a, sr)
@@ -52,14 +54,16 @@ for code, c in NEED.items():
         log.setdefault(code, []).append({"try": k, "f0_hz": round(f, 1), "off_st": round(st, 2), "spread_st": round(spread, 2), "audio_s": round(dur, 2)})
         print(code, log[code][-1], flush=True)
         ok = 3 < dur < 20
+        if ok and (near is None or abs(st) < abs(near[2])):
+            near = (a, sr, st, spread)
         if lively:
-            if ok and abs(st) <= 2 and (best is None or spread > best[3]):
+            if ok and abs(st) <= win and (best is None or spread > best[3]):
                 best = (a, sr, st, spread)
         elif ok and (best is None or abs(st) < abs(best[2])):
             best = (a, sr, st, spread)
             if abs(st) <= 1.0:
                 break
-    best = best or (a, sr, st, spread)
+    best = best or near or (a, sr, st, spread)
     p = f"/tmp/vrefs/{code}.wav"; sf.write(p, best[0], best[1])
     if lively and abs(best[2]) > 0.5:
         sv = max(-c["max_shift_st"], min(c["max_shift_st"], -best[2]))

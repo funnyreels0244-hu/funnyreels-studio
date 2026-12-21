@@ -42,11 +42,11 @@
    "voice": "designed:de"
   },
   "uk": {
-   "ref": "uk2",
+   "ref": "uk3",
    "flag": "uk",
    "slot": "judge",
    "name": "JUDGE UK",
-   "voice": "designed:uk2"
+   "voice": "designed:uk3"
   }
  },
  "v2": {
@@ -57,7 +57,7 @@
   "trademark_rule": "Say 'Coca-Cola' aloud only. NO logo, NO ribbon script, NO contour-bottle or can silhouette, NO red-and-white wave, no real Sundblom/Nast/Coke artwork on screen. On-screen quote card uses our plain font. Never imply the company lied: the joke is that its own FAQ agrees with Germany.",
   "end_gag": "line 9: the courtroom doors swing open and a Santa ball walks in wearing a long GREEN robe (silent visual gag, no claim spoken about green); everyone freezes",
   "hide_series_chip_at_frame0": true,
-  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk2 (livelier)."
+  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk3 (livelier)."
  },
  "lines": [
   {

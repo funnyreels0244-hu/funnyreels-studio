@@ -42,11 +42,11 @@
    "voice": "designed:us"
   },
   "uk": {
-   "ref": "uk2",
+   "ref": "uk3",
    "flag": "uk",
    "slot": "third",
    "name": "UK",
-   "voice": "designed:uk2"
+   "voice": "designed:uk3"
   },
   "tr": {
    "ref": "tr",
@@ -64,7 +64,7 @@
   "respect_rule": "Saint Nicholas is a saint: Turkey's last line is a jinx about the series, no joke about the saint himself. No Ireland/potato gag (cut per research).",
   "end_card": "NEXT: WHAT IF... NO SAINT NICHOLAS? (Ep 3, Turkey)",
   "hide_series_chip_at_frame0": true,
-  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk2 (livelier)."
+  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk3 (livelier)."
  },
  "lines": [
   {
