@@ -42,11 +42,11 @@
    "voice": "designed:de"
   },
   "uk": {
-   "ref": "uk",
+   "ref": "uk2",
    "flag": "uk",
    "slot": "judge",
    "name": "JUDGE UK",
-   "voice": "designed:uk"
+   "voice": "designed:uk2"
   }
  },
  "v2": {
@@ -57,13 +57,13 @@
   "trademark_rule": "Say 'Coca-Cola' aloud only. NO logo, NO ribbon script, NO contour-bottle or can silhouette, NO red-and-white wave, no real Sundblom/Nast/Coke artwork on screen. On-screen quote card uses our plain font. Never imply the company lied: the joke is that its own FAQ agrees with Germany.",
   "end_gag": "line 9: the courtroom doors swing open and a Santa ball walks in wearing a long GREEN robe (silent visual gag, no claim spoken about green); everyone freezes",
   "hide_series_chip_at_frame0": true,
-  "rules": "Dec 20 voice rules: one number per line said as its own beat; punchlines start with '...' and end on a casual tail; pause only before punchlines; no 2+ capital words in tts (caps only in bubble text); designed voice per country (media:voicerefs)."
+  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk2 (livelier)."
  },
  "lines": [
   {
    "who": "us",
-   "text": "Coca-Cola made Santa Claus red. 1931.",
-   "tts": "Coca-Cola made Santa Claus red. Nineteen thirty one!",
+   "text": "Coca-Cola made Santa Claus red in 1931!",
+   "tts": "[happy] coca-cola made santa claus red in nineteen thirty one!",
    "mood": "smug",
    "stamp": "1931 · FIRST SODA-AD SANTA",
    "prop": "painting",
@@ -71,8 +71,8 @@
   },
   {
    "who": "de",
-   "text": "OBJECTION! A German-born cartoonist drew red Santa in the 1800s.",
-   "tts": "[angry] Objection! A German-born cartoonist drew red Santa in the eighteen hundreds.",
+   "text": "OBJECTION! A German-born cartoonist drew red Santa back in the 1800s!",
+   "tts": "[angry] objection! a german-born cartoonist drew red santa back in the eighteen hundreds!",
    "mood": "angry",
    "stamp": "THOMAS NAST · BORN IN GERMANY · 1881",
    "react": {
@@ -81,13 +81,14 @@
   },
   {
    "who": "us",
-   "text": "One guy. Doesn't count.",
-   "mood": "smug"
+   "text": "One guy? Doesn't count, man.",
+   "mood": "smug",
+   "tts": "[chuckle] one guy? doesn't count, man."
   },
   {
    "who": "de",
-   "text": "Nein. Exhibit B. A candy ad. 1868.",
-   "tts": "Nein. Exhibit B. A candy ad. Eighteen sixty eight.",
+   "text": "Nein! Exhibit B: a candy ad from 1868!",
+   "tts": "nein! exhibit b, a candy ad from eighteen sixty eight!",
    "mood": "smug",
    "stamp": "CANDY AD · 1868 · RED SUIT"
   },
@@ -95,33 +96,36 @@
    "who": "us",
    "text": "...candy is basically soda, bro.",
    "mood": "sad",
-   "punch": true
+   "punch": true,
+   "tts": "...candy is basically soda, bro."
   },
   {
    "who": "uk",
-   "text": "ORDER. I have Coca-Cola's own website.",
-   "tts": "[sarcastic] Order. I have Coca-Cola's own website.",
+   "text": "ORDER, order! I have Coca-Cola's own website right here.",
+   "tts": "[dramatic] order, order! i have coca-cola's own website right here.",
    "mood": "neutral",
    "sfx": "gavel"
   },
   {
    "who": "uk",
-   "text": "Coca-Cola did not create the legend of Santa Claus.",
+   "text": "It says Coca-Cola did not create the legend of Santa Claus!",
    "mood": "neutral",
-   "stamp": "COCA-COLA'S OWN FAQ"
+   "stamp": "COCA-COLA'S OWN FAQ",
+   "tts": "it says coca-cola did not create the legend of santa claus!"
   },
   {
    "who": "us",
    "text": "They snitched on THEMSELVES?!",
-   "tts": "[surprised] They snitched on themselves?!",
+   "tts": "[surprised] they snitched on themselves?!",
    "mood": "shock",
    "punch": true
   },
   {
    "who": "uk",
-   "text": "Ruling: red Santa is older than the ads.",
+   "text": "Ruling: red Santa is older than the ads!",
    "mood": "happy",
-   "sfx": "gavel"
+   "sfx": "gavel",
+   "tts": "[dramatic] ruling: red santa is older than the ads!"
   },
   {
    "who": "us",
@@ -145,5 +149,13 @@
   "1868 Sugar Plums candy advert with a red-jacket Santa (Public Domain Review; The Ferret caption; Ripley's)",
   "Green Santa at the end = silent visual gag only, no spoken claim (Nast also drew Santa in green: Wikipedia; Ripley's; Public Domain Review)"
  ],
- "yt_title": "Did Coca-Cola Make Santa Red? Germany Takes It to Court"
+ "yt_title": "Did Coca-Cola Make Santa Red? Germany Takes It to Court",
+ "retake": [
+  0,
+  1,
+  3,
+  5,
+  6,
+  8
+ ]
 }

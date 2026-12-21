@@ -1,0 +1,103 @@
+name: voicecx3
+# v3 (Dec 20 night): same as voicecx2 + more takes (retake lines get takes_more) + a Gemini LISTENING pick per line
+# (tools/cb/voice_cx3.py). Needs repo secret GEMINI_API_KEY for the listening pick (falls back to Whisper+liveliness).
+# PRODUCTION voices (Dec 20 A/B winner, variant B): designed reference per country (media:voicerefs/<code>.wav, Qwen3
+# VoiceDesign from a text description, never a real person) -> Chatterbox Turbo + tags, temperature 0.85, 3 takes,
+# Whisper picks. LINT fails the run if any TTS text has a word with 2+ capital letters (Turbo spells them).
+# Each episode's cast needs "ref": "<code>" (codes in tools/cb/voicerefs.json). Episodes voice in parallel.
+# write_main=true -> media:cbaudio/<slug>/ (the episode's real audio), else media:cbaudio_cx/<slug>/.
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "episodes (comma list)", required: true, default: "" }
+      takes: { description: "takes per line", required: false, default: "5" }
+      takes_more: { description: "takes for the episode's retake lines", required: false, default: "8" }
+      write_main: { description: "true = replace the episode's real audio", required: false, default: "true" }
+permissions: { contents: write }
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    outputs:
+      slugs: ${{ steps.m.outputs.slugs }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: TTS lint (no 2+ capital words, lowercase tags, numbers as words, every cast has a voice ref)
+        run: python3 tools/cb/tts_lint.py $(echo "${{ inputs.only }}" | tr ',' '\n' | sed 's#^#eps/#; s#$#.json#')
+      - id: m
+        run: echo "slugs=$(python3 -c "import json,sys;print(json.dumps([s for s in sys.argv[1].split(',') if s]))" "${{ inputs.only }}")" >> $GITHUB_OUTPUT
+  refs:
+    needs: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsox-fmt-all >/dev/null
+          git fetch -q origin media
+          python3 tools/cb/get_refs.py "${{ inputs.only }}"
+      - name: design new voices (only if a cast code has no stored ref)
+        run: |
+          if [ "$(cat /tmp/vrefs/need_design.json)" != "{}" ]; then
+            pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+            pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+            python3 tools/cb/design_refs.py
+          fi
+          ls -la /tmp/vrefs
+      - uses: actions/upload-artifact@v4
+        with: { name: vrefs, path: /tmp/vrefs, retention-days: 7 }
+      - name: store new refs at media:voicerefs/ (never overwrites a stored ref)
+        run: |
+          [ -s /tmp/vrefs/new.txt ] || { echo "no new refs"; exit 0; }
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p voicerefs
+            for c in $(cat /tmp/vrefs/new.txt); do [ -f voicerefs/$c.wav ] || cp /tmp/vrefs/$c.wav voicerefs/$c.wav; done
+            [ -f /tmp/vrefs/design_log.json ] && cp /tmp/vrefs/design_log.json voicerefs/design_log_$(date +%Y%m%d%H%M).json
+            git add voicerefs && git commit -qm "voicerefs: store production voice refs ($(tr '\n' ' ' < /tmp/vrefs/new.txt))" || { echo "nothing to commit"; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 10))
+          done
+          echo "::error::push failed"; exit 1
+  voice:
+    needs: [lint, refs]
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        slug: ${{ fromJSON(needs.lint.outputs.slugs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: vrefs, path: /tmp/vrefs }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q chatterbox-tts soundfile faster-whisper librosa num2words
+      - env:
+          SLUG: ${{ matrix.slug }}
+          TAKES: ${{ inputs.takes }}
+          TAKES_MORE: ${{ inputs.takes_more }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 tools/cb/voice_cx3.py
+      - uses: actions/upload-artifact@v4
+        with: { name: "cbaudio-${{ matrix.slug }}", path: "/tmp/cbaudio_cx/${{ matrix.slug }}", retention-days: 7 }
+      - run: |
+          s="${{ matrix.slug }}"
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          dest=cbaudio_cx; [ "${{ inputs.write_main }}" = "true" ] && dest=cbaudio
+          git fetch -q origin media && git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            git rm -q -r --ignore-unmatch "${dest:?}/${s:?}" >/dev/null
+            mkdir -p "$dest/$s" && cp /tmp/cbaudio_cx/$s/line*.wav /tmp/cbaudio_cx/$s/report.json /tmp/cbaudio_cx/$s/ref_*.wav "$dest/$s/"
+            git add -A "$dest/$s" && git commit -qm "voicecx3: designed voices + turbo + listening pick ($s)" || { echo "nothing to commit"; exit 0; }
+            git push -q origin media && echo PUSHED && exit 0
+            sleep $((5 + RANDOM % 15))
+          done
+          echo "::error::push to media failed"; exit 1

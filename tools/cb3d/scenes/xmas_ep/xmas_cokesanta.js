@@ -1,4 +1,4 @@
-// xmas_cokesanta — "DID A SODA COMPANY MAKE SANTA RED?" (Tue B). Courtroom, Judge UK (wig). USA vs Germany.
+// xmas_cokesanta — hook "SANTA'S RED SUIT GOES TO COURT" (Tue B; Dec 20 hook rule: claim/clash, never a question). Courtroom, Judge UK (wig). USA vs Germany.
 // Trademark rule: "Coca-Cola" is only SAID; no logo, no script, no bottle or can shape on screen. Our own drawings only.
 // Lines: 0 US Coca-Cola made Santa red. 1931. | 1 DE OBJECTION! German-born cartoonist, red Santa, 1800s
 // 2 US One guy. Doesn't count. | 3 DE Nein. Exhibit B. A candy ad. 1868. | 4 US ...candy is basically soda, bro.
@@ -119,7 +119,7 @@ export default {
   },
   overlay(t, st, c, sh) {
     const S = c.S, i = c.lineAt(t);
-    if (t < 1.5) K.hookText(['DID A SODA COMPANY', '*MAKE SANTA RED?*'], { y: 400, size: 100, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
+    if (t < 1.5) K.hookText(["SANTA'S RED SUIT", '*GOES TO COURT*'], { y: 400, size: 100, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t > c.W(0, /1931/) && t < S(1) - 0.05) K.stamp('1931', t, c.W(0, /1931/), { y: 520, size: 150, rot: -6, sub: 'THE FAMOUS SODA-AD SANTA' });
     if (t > c.W(1, /cartoonist/) && t < S(2) - 0.05) K.stamp('THOMAS NAST', t, c.W(1, /cartoonist/), { y: 420, size: 110, rot: -5, sub: 'BORN IN GERMANY · "MERRY OLD SANTA" 1881' });
     if (t > c.W(3, /1868/) && t < S(4) - 0.05) K.stamp('CANDY AD · 1868', t, c.W(3, /1868/), { y: 420, size: 110, rot: -5, sub: 'RED SUIT, 63 YEARS EARLIER' });

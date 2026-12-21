@@ -128,7 +128,7 @@ export default {
   },
   overlay(t, st, c, sh) {
     const S = c.S, T = c.T, i = c.lineAt(t);
-    if (t < 1.5) K.hookText(['WHAT IF...', '*NO GERMAN TREE?*'], { y: 400, size: 112, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
+    if (t < 1.5) K.hookText(['A WORLD WITH', '*NO GERMAN TREE*'], { y: 400, size: 112, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t < 1.5) K.chip('WHAT IF · EP 2', 860, 580, { bg: '#D6262E', fg: '#fff', size: 40, rot: 0.06, a: 1 - smooth(1.35, 1.5, t) });
     if (!sh.paper && t > c.W(2, /1848/) && t < S(3) - 0.05) K.stamp('ILLUSTRATED LONDON NEWS', t, c.W(2, /1848/), { y: 420, size: 92, rot: -4, sub: '1848 · PRINCE ALBERT, BORN IN GERMANY' });
     if (!sh.paper && t > c.W(3, /magazine/) && t < S(4) - 0.05) K.stamp("GODEY'S LADY'S BOOK", t, c.W(3, /magazine/), { y: 420, size: 96, rot: -4, sub: '1850 · US MAGAZINE COPY' });

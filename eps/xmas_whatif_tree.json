@@ -42,11 +42,11 @@
    "voice": "designed:us"
   },
   "uk": {
-   "ref": "uk",
+   "ref": "uk2",
    "flag": "uk",
    "slot": "third",
    "name": "UK",
-   "voice": "designed:uk"
+   "voice": "designed:uk2"
   },
   "tr": {
    "ref": "tr",
@@ -64,33 +64,34 @@
   "respect_rule": "Saint Nicholas is a saint: Turkey's last line is a jinx about the series, no joke about the saint himself. No Ireland/potato gag (cut per research).",
   "end_card": "NEXT: WHAT IF... NO SAINT NICHOLAS? (Ep 3, Turkey)",
   "hide_series_chip_at_frame0": true,
-  "rules": "Dec 20 voice rules: one number per line said as its own beat; punchlines start with '...' and end on a casual tail; pause only before punchlines; no 2+ capital words in tts (caps only in bubble text); designed voice per country (media:voicerefs)."
+  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk2 (livelier)."
  },
  "lines": [
   {
    "who": "de",
    "text": "Don't. Touch. That lever.",
-   "tts": "Don't. Touch. That lever.",
+   "tts": "[angry] don't touch that lever!",
    "mood": "shock",
    "note": "continues Ep 1's last line"
   },
   {
    "who": "us",
-   "text": "Relax. What's so special about your tree?",
-   "mood": "smug"
+   "text": "Relax! What's so special about your tree anyway?",
+   "mood": "smug",
+   "tts": "[chuckle] relax! what's so special about your tree anyway?"
   },
   {
    "who": "de",
-   "text": "1848. Prince Albert's tree hits a London paper.",
-   "tts": "Eighteen forty eight. Prince Albert's tree hits a London paper.",
+   "text": "In 1848, Prince Albert's tree hit a London paper!",
+   "tts": "in eighteen forty eight, prince albert's tree hit a london paper!",
    "mood": "angry",
    "stamp": "ILLUSTRATED LONDON NEWS · 1848",
    "note": "Albert = German-born; Britain copies"
   },
   {
    "who": "de",
-   "text": "Then YOUR magazine copied it. And erased his mustache!",
-   "tts": "Then your magazine copied it. And erased his mustache!",
+   "text": "Then YOUR magazine copied it, and erased his mustache!",
+   "tts": "then your magazine copied it, and erased his mustache!",
    "mood": "angry",
    "stamp": "GODEY'S LADY'S BOOK · 1850",
    "react": {
@@ -102,12 +103,13 @@
    "text": "...it was a weird mustache, bro.",
    "mood": "smug",
    "punch": true,
-   "sfx": "lever"
+   "sfx": "lever",
+   "tts": "...it was a weird mustache, bro."
   },
   {
    "who": "uk",
-   "text": "No German tree? Right then. Everybody, decorate a ROCK.",
-   "tts": "[sarcastic] No German tree? Right then. Everybody, decorate a rock.",
+   "text": "No German tree? Right then, everybody decorate a ROCK!",
+   "tts": "[sarcastic] no german tree? right then, everybody decorate a rock!",
    "mood": "happy",
    "place": "LONDON · 1848 · NO TREE"
   },
@@ -121,13 +123,13 @@
   {
    "who": "tr",
    "text": "At least nobody can take MY saint, my friend.",
-   "tts": "[chuckle] At least nobody can take my saint, my friend.",
+   "tts": "[chuckle] at least nobody can take my saint, my friend.",
    "mood": "smug"
   },
   {
    "who": "us",
    "text": "...Turkey. You shouldn't have said that.",
-   "tts": "...Turkey. You shouldn't have said that.",
+   "tts": "...turkey. you shouldn't have said that.",
    "mood": "smug",
    "punch": true,
    "sfx": "lever",
@@ -145,5 +147,10 @@
   "1850 Godey's Lady's Book (US) reprinted it with Albert's moustache and sash and Victoria's tiara removed to look American (Findmypast; New England Historical Society)",
   "Ep 3 tease: Turkey / St Nicholas of Myra (facts checked in WED-C research, not stated here)"
  ],
- "yt_title": "What If Germany Never Had the Christmas Tree? (What If Ep 2)"
+ "yt_title": "What If Germany Never Had the Christmas Tree? (What If Ep 2)",
+ "retake": [
+  0,
+  2,
+  5
+ ]
 }

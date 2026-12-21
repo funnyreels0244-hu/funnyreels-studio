@@ -28,11 +28,11 @@
  },
  "cast": {
   "eng": {
-   "ref": "uk",
+   "ref": "uk2",
    "flag": "en",
    "slot": "left",
    "name": "ENGLAND",
-   "voice": "designed:uk"
+   "voice": "designed:uk2"
   },
   "ma": {
    "ref": "ma",
@@ -51,21 +51,22 @@
   "respect_rule": "the joke is a government cancelling a party and getting it wrong. Never mock anyone's faith, Puritans' beliefs, churches or prayer. The riot is cartoony: puddings flying past, shouting, a stocks prop, nobody hurt, no smashed windows shown.",
   "background_gag": "silent: a shop sign 'OPEN ON CHRISTMAS' with someone sliding a shutter down fast on line 1; and on line 9 the 1856 calendar page has a tiny 'FINALLY' scribbled on it",
   "hide_series_chip_at_frame0": true,
-  "rules": "Dec 20 voice rules: one number per line said as its own beat; punchlines start with '...' and end on a casual tail; pause only before punchlines; no 2+ capital words in tts (caps only in bubble text); designed voice per country (media:voicerefs)."
+  "rules": "Dec 20 night voice rules (v3): numbers inside a sentence, never a number-only line or a pause right before a year; punchlines start with '...' and end on a casual tail; all tts lowercase incl. tags; bubble = spoken words; designed voice per country (media:voicerefs), judge/England = uk2 (livelier)."
  },
  "lines": [
   {
    "who": "eng",
-   "text": "Christmas is now ILLEGAL.",
-   "tts": "[angry] Christmas is now illegal!",
+   "text": "Christmas is now ILLEGAL! Parliament's orders!",
+   "tts": "[angry] christmas is now illegal! parliament's orders!",
    "mood": "angry",
    "place": "ENGLAND · 1647 · REAL LAW"
   },
   {
    "who": "ma",
-   "text": "Canterbury's rioting. People call it the Plum Pudding Riots.",
+   "text": "Canterbury's rioting! People call it the Plum Pudding Riots!",
    "mood": "shock",
-   "stamp": "\"THE PLUM PUDDING RIOTS\""
+   "stamp": "\"THE PLUM PUDDING RIOTS\"",
+   "tts": "[gasp] canterbury's rioting! people call it the plum pudding riots!"
   },
   {
    "who": "eng",
@@ -77,52 +78,54 @@
   {
    "who": "ma",
    "text": "Amateur. Watch me ban it WICKED hard.",
-   "tts": "Amateur. Watch me ban it wicked hard.",
+   "tts": "[chuckle] amateur. watch me ban it wicked hard.",
    "mood": "smug"
   },
   {
    "who": "ma",
-   "text": "Boston. 1659.",
-   "tts": "Boston. Sixteen fifty nine.",
+   "text": "Boston, 1659. My colony, my rules!",
+   "tts": "boston, sixteen fifty nine, my colony, my rules!",
    "mood": "smug",
    "place": "BOSTON · 1659"
   },
   {
    "who": "ma",
-   "text": "Christmas? Five shilling FINE.",
-   "tts": "Christmas? Five shilling fine.",
+   "text": "You celebrate Christmas? Five shilling FINE!",
+   "tts": "[happy] you celebrate christmas? five shilling fine!",
    "mood": "smug",
    "stamp": "MASSACHUSETTS BAY LAW · 5 SHILLINGS"
   },
   {
    "who": "eng",
-   "text": "Okay. How many people paid?",
-   "mood": "happy"
+   "text": "Okay, so how many people actually paid?",
+   "mood": "happy",
+   "tts": "okay, so how many people actually paid?"
   },
   {
    "who": "ma",
    "text": "...historians found no record of anyone, bro.",
    "mood": "sad",
    "punch": true,
-   "stamp": "NO RECORD OF ANY FINE · HISTORIAN S. NISSENBAUM"
+   "stamp": "NO RECORD OF ANY FINE · HISTORIAN S. NISSENBAUM",
+   "tts": "...historians found no record of anyone, bro."
   },
   {
    "who": "eng",
-   "text": "1681. The king says drop your ban.",
-   "tts": "Sixteen eighty one. The king says drop your ban.",
+   "text": "In 1681 the king says: drop your ban!",
+   "tts": "in sixteen eighty one the king says drop your ban!",
    "mood": "smug",
    "stamp": "1681 · BAN REPEALED"
   },
   {
    "who": "ma",
    "text": "Fine. But it's NOT a holiday.",
-   "tts": "[sigh] Fine. But it's not a holiday.",
+   "tts": "[sigh] fine. but it's not a holiday.",
    "mood": "angry"
   },
   {
    "who": "ma",
-   "text": "...1856. Christmas is now a legal holiday.",
-   "tts": "...eighteen fifty six. Christmas is now a legal holiday.",
+   "text": "...and in 1856, Christmas finally became a legal holiday.",
+   "tts": "...and in eighteen fifty six, christmas finally became a legal holiday.",
    "mood": "sad",
    "punch": true,
    "place": "175 YEARS LATER · 1856",
@@ -143,5 +146,11 @@
   "No record of any prosecution under the 1659 law: historian Stephen Nissenbaum via History.com ONLY (1 source). Mass Moments, WBUR, Mental Floss, American Heritage and Harvard Divinity give no enforcement record either. Said as 'historians found no record' per Asem's brief.",
   "'Boston' = the Massachusetts Bay General Court sat in Boston; the 1659 law covered the colony (stamp says MASSACHUSETTS BAY LAW)"
  ],
- "yt_title": "England Made Christmas ILLEGAL (real law)"
+ "yt_title": "England Made Christmas ILLEGAL (real law)",
+ "retake": [
+  0,
+  4,
+  8,
+  10
+ ]
 }

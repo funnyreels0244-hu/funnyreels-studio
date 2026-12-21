@@ -8,6 +8,7 @@ on:
     inputs:
       slugs: { description: "episodes (comma list)", required: true }
       listen: { description: "run the Gemini listening judge on the finals", required: false, default: "true" }
+      audio: { description: "media folder with the voice clips (cbaudio = voicecx2/main, cbaudio_cx = voicecx3 write_main=false)", required: false, default: "cbaudio" }
 permissions: { contents: write }
 jobs:
   plan:
@@ -35,7 +36,7 @@ jobs:
           pip install -q numpy soundfile pyloudnorm
           cd tools/cb3d && npm ci --no-audit --no-fund
           git -C $GITHUB_WORKSPACE fetch -q origin media && git -C $GITHUB_WORKSPACE worktree add -q /tmp/mw origin/media
-      - run: tools/cb3d/run2.sh "${{ matrix.slug }}" "/tmp/mw/cbaudio/${{ matrix.slug }}" out
+      - run: tools/cb3d/run2.sh "${{ matrix.slug }}" "/tmp/mw/${{ inputs.audio || 'cbaudio' }}/${{ matrix.slug }}" out
       - uses: actions/upload-artifact@v4
         with: { name: "cc2-${{ matrix.slug }}", path: "out/cc_${{ matrix.slug }}.mp4\nout/cc_${{ matrix.slug }}.jpg", retention-days: 7 }
       - run: |
