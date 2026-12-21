@@ -40,7 +40,7 @@ export default {
     const S = c.S, EN = c.EN, Wd = c.W;
     G0 = S(0) + 0.02; G1 = S(2) - 0.15; G2 = S(8) - 0.2; RISE = Wd(9, /cat/) - 0.1; SHADOW = Wd(7, /mom/) - 0.2;
     const tSp = Wd(2, /Spoon/), tDo = Wd(2, /Door/), tSa = Wd(2, /Sausage/), t46 = Wd(6, /1746/), tNew = Wd(9, /NEW/);
-    const wide = { pivot: [-0.5, 2.2, 0.0], az: 6, el: 10, d: 16.8, sy: 1250 };
+    const wide = { pivot: [-0.5, 2.2, 0.0], az: 6, el: 10, d: 16.8, sy: 1300 };
     const lad = (k) => ({ pivot: [LADS[MUG[k]][0], 0.5, LADS[MUG[k]][1]], az: 0, el: 6, d: 5.2, sy: 1180 });
     return [
       // 0 frame 0: gavel slam, wide over the 13 lads to the judge
@@ -113,7 +113,7 @@ export default {
   },
   overlay(t, st, c, sh) {
     const S = c.S, i = c.lineAt(t);
-    if (t < 1.5) K.hookText(["ICELAND'S 13 SANTAS", '*UNDER ARREST*'], { y: 400, size: 100, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
+    if (t < 1.5) K.hookText(["ICELAND'S 13 SANTAS", '*UNDER ARREST*'], { y: 330, size: 96, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t > c.W(0, /THIRTEEN/) && i === 0) K.chip('×13', 880, 1420, { bg: '#02529C', fg: '#fff', size: 70, rot: -0.08 });
     if (sh.mug !== undefined) { const nm = ['SPOON-LICKER', 'DOOR-SLAMMER', 'SAUSAGE-SWIPER'][sh.mug]; K.stamp(nm, t, sh.t0 + 0.05, { y: 1610, size: 92, rot: -4, sub: 'CHARGE ' + (sh.mug + 1) + ' OF 13' }); }
     if (sh.judge && t > c.W(6, /1746/) && i === 6) K.stamp('BANNED · 1746', t, c.W(6, /1746/), { y: 420, size: 120, rot: -6, sub: 'SCARING KIDS WITH THE LADS' });
