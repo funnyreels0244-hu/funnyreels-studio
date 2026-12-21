@@ -1,0 +1,29 @@
+{
+ "score": 5.2,
+ "verdict": "The decision relies on an evaluation framework that is demonstrably unstable, with the baseline 'cur' score fluctuating by over 100% between rounds on identical files.",
+ "arguments_against": [
+  "Extreme judge noise: The 'cur' reel score jumped from 4.5 in Round 1 to 9.1 in Round 2 using the exact same files, rendering the quantitative comparisons statistically meaningless.",
+  "Contradictory external evidence: The only non-Google metric (UTMOS22) ranks the current route (3.95) significantly higher than the proposed idx50 (3.65), yet the decision treats them as a 'tie' to justify a Thursday switch.",
+  "Insufficient sample size: A decision affecting production identity is being made based on only 6 lines of dialogue, which is too small to capture the variance of the IndexTTS-2 emotion vectors.",
+  "Circular reasoning for Wednesday: The decision stays on 'cur' because idx50 didn't 'win' in Round 2, but the document admits the 'stronger judge' (flash-preview) was unavailable during that round, making the comparison invalid by its own standards.",
+  "Arbitrary identity threshold: The 4 semitone limit is justified by existing character spacing, but fails to account for whether the specific timbre of IndexTTS-2 (even at the same pitch) creates a 'different person' effect.",
+  "Stakeholder neglect: The goal was to address Asem's complaint ('voices are still bad'), but the decision defaults to the very route Asem complained about without human verification that idx50 actually solves the quality issue."
+ ],
+ "rule_breaks": [
+  "Re-test Rule (a) + 'Switch to idx50... only if ALL hold': The decision allows for a switch based on a future test, but the current data already shows idx50 losing on UTMOS22 naturalness.",
+  "Weak points + 'no human listeners': This violates the fundamental goal of fixing a 'bad' voice complaint, as machine judges (Gemini) are known to prefer different artifacts than humans."
+ ],
+ "missing_evidence": [
+  "Human A/B preference data from the primary stakeholder (Asem).",
+  "Standard deviation or variance for the 'line overall' scores to determine if the 0.2-0.3 differences are just noise.",
+  "Comparison against a paid/non-free route to establish a quality ceiling (the 'cheaper option' bias check)."
+ ],
+ "fixes_for_9_5": [
+  "Discard the 'reel overall' metric entirely due to its 4.5 to 9.1 instability. Increase the test set to 24 lines across 4 distinct emotions. Require a human blind-test pass (Asem) before Thursday production is authorized, rather than relying on Gemini-only re-tests."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/decisions/voice_route_dec21.md",
+ "_kind": "decision",
+ "_tag": "r4"
+}
