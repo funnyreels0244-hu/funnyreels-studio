@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T03:45:23Z",
+ "updated": "2026-12-21T04:35:35Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -57,16 +57,27 @@
    ]
   },
   "comments": {
-   "at": "2026-12-21T01:34:56Z",
-   "doing": "next check ~04:34 UTC (11:34 PM ET)",
-   "last": "8:34 PM ET run: YT 50 threads + IG 15 posts checked, 0 new viewer comments, 0 replies, no new shoutout",
+   "at": "2026-12-21T04:35:35Z",
+   "doing": "next check ~08:34 UTC (3:34 AM ET), YT quota resets 3 AM ET",
+   "last": "11:34 PM ET run: YT blocked (403 quota), IG 5 posts re-read, 0 new viewer comments, 0 replies, no new shoutout",
    "needs_asem": null,
    "screen": [
-    "0 new comments since the 11:34 AM run",
-    "best today: @kaleabsenay2761 on sheba (shoutout saved)",
-    "IG nagasaki/kiwi/horn/xmas teaser: 0 comments",
-    "YT quota back, reading fine"
-   ]
+    "YT 403 quota out until 3 AM ET, 0 threads read",
+    "IG: every real comment already has 1 reply",
+    "skipped: 1 rude comment, 1 spam",
+    "shoutout still @kaleabsenay2761 on sheba (unused)",
+    "no debates aimed at comments"
+   ],
+   "good": [
+    "IG replies: all real comments answered once"
+   ],
+   "bad": [
+    "YouTube quota out again, cannot read or reply there tonight"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "Order done: 0 new real comments to reply to on IG, 0 replies, YT blocked by quota (403)."
   },
   "analyst": {
    "at": "2026-12-20T11:42:35Z",
@@ -110,10 +121,10 @@
    "last": "1 new debate, 2 closed (retired by Asem, not passed), 13 still open",
    "needs_asem": "Monday xmas TikToks are 23-25 s; TT pays only 60 s+. Keep them, or want a 60 s+ TT version?",
    "screen": [
-    "mayor · YT settings check · 9/10: confirm on 10:00 xmas_tree upload",
-    "mayor · Mon xmas TT x3 · 6/10: under 60 s, $0 on TT",
-    "factory · rudolph · 9/10: no side to pick, store unnamed",
-    "factory · cokesanta · 9/10: 1800s red-Santa claim unnamed"
+    "mayor \u00b7 YT settings check \u00b7 9/10: confirm on 10:00 xmas_tree upload",
+    "mayor \u00b7 Mon xmas TT x3 \u00b7 6/10: under 60 s, $0 on TT",
+    "factory \u00b7 rudolph \u00b7 9/10: no side to pick, store unnamed",
+    "factory \u00b7 cokesanta \u00b7 9/10: 1800s red-Santa claim unnamed"
    ]
   },
   "backup": {
@@ -136,7 +147,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1★ YT upload settings check",
+    "1\u2605 YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions",
     "4 only real-rival cases",
