@@ -1,0 +1,32 @@
+{
+ "scores": {
+  "first_2_seconds_hook": 9.2,
+  "art_and_visual_quality": 8.8,
+  "faces_and_emotion": 9.0,
+  "readability_on_phone": 9.2,
+  "motion_and_camera": 8.5,
+  "voices_natural_and_energetic": 9.0,
+  "comedy_and_story": 9.1,
+  "ending_and_loop": 8.6,
+  "overall": 8.9
+ },
+ "would_you_keep_watching_after_2s": "yes, the strong visual contrast and direct conflict hook the viewer immediately.",
+ "fix": [
+  {
+   "rank": 1,
+   "time": "0:09",
+   "problem": "TV ad graphic appears a bit static and plain.",
+   "fix": "Add vintage scanlines or screen shake effects to the TV frame.",
+   "hurts_views": "low"
+  }
+ ],
+ "keep": [
+  "Punchy dialogue and fast pacing",
+  "Clean countryball expression changes",
+  "Humorous cultural trivia payoff"
+ ],
+ "one_sentence_verdict": "A snappy, well-paced countryball skit that delivers solid humor with clean visual execution.",
+ "model_used": "gemini-3.5-flash-lite",
+ "passed": false,
+ "model": "gemini-3.5-flash-lite"
+}

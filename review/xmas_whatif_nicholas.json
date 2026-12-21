@@ -1,0 +1,32 @@
+{
+ "scores": {
+  "first_2_seconds_hook": 9.2,
+  "art_and_visual_quality": 9.0,
+  "faces_and_emotion": 8.8,
+  "readability_on_phone": 9.0,
+  "motion_and_camera": 8.5,
+  "voices_natural_and_energetic": 9.2,
+  "comedy_and_story": 9.0,
+  "ending_and_loop": 8.7,
+  "overall": 8.9
+ },
+ "would_you_keep_watching_after_2s": "yes, strong hook with Turkey yelling 'Hands OFF that lever!' instantly pulls the viewer in",
+ "fix": [
+  {
+   "rank": 1,
+   "time": "0:20",
+   "problem": "Icelandic countryballs are a bit cluttered at the bottom and overlap.",
+   "fix": "Spacing them out slightly or having them pop in sequentially helps mobile readability.",
+   "hurts_views": "med"
+  }
+ ],
+ "keep": [
+  "Great voice acting with distinct character personalities",
+  "Clean vector countryball art style",
+  "Funny concept linking historical origin to modern traditions like Japan's KFC Christmas"
+ ],
+ "one_sentence_verdict": "A clever and fast-paced historical comedy short with great voice work that easily keeps retention.",
+ "model_used": "gemini-3.5-flash-lite",
+ "passed": false,
+ "model": "gemini-3.5-flash-lite"
+}
