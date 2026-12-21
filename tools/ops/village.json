@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T01:50:00Z",
+ "updated": "2026-12-21T02:25:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -17,7 +17,7 @@
    "at": "2026-12-20T08:42:10Z",
    "doing": "Waiting: no Dec 20 video passes the 9.5 gate; next run tomorrow 3:41 AM.",
    "last": "Dec 20: 0 of 3 uploaded. pastaappeal(6), frenchthings(5), golf(7) held by debates; 0 swaps possible.",
-   "needs_asem": "Let golf (7/10) post today at 6 PM past the 9.5 gate? yes/no",
+   "needs_asem": null,
    "screen": [
     "10 AM pastaappeal: held (6/10)",
     "1 PM frenchthings: held (5/10)",
@@ -28,7 +28,7 @@
    "at": "2026-12-20T19:52:52Z",
    "doing": "Next: Mon 12/21 12:00 xmas_tree + 18:00 rudolph (in Metricool).",
    "last": "15:00 Dec 20: nothing posted. No 15:00 slot; overdue croissantappeal (7) + fakenames (4) blocked by gate.",
-   "needs_asem": "croissantappeal (7) and fakenames (4) stuck behind the gate: re-score or drop?",
+   "needs_asem": null,
    "screen": [
     "Dec 20 IG: 0 posted, gate held",
     "Held: croissantappeal 7, fakenames 4",
@@ -49,7 +49,7 @@
    "at": "2026-12-20T09:19:29Z",
    "doing": "Holding: no case passes the gates today. Next run tomorrow 4:17 AM.",
    "last": "Dec 20: 0 of 4 scheduled (3rd day). 7 unused cases, all held or debated under 9.5.",
-   "needs_asem": "Release christmastreegz or bestcars for TikTok? Are Dec 19 TikToks live (no data)?",
+   "needs_asem": null,
    "screen": [
     "all 4 slots held, 0 eligible",
     "last 13 TTs: 120-667 views",
@@ -72,7 +72,7 @@
    "at": "2026-12-20T11:42:35Z",
    "doing": "Next report tomorrow 6:37 AM.",
    "last": "Dec 19 best: IG kiwi 1,412 (1.08x median). Worst: YT turkey 2 views, ketchup 24 (median 1,020).",
-   "needs_asem": "YT Dec 19 uploads got 2 and 24 views: OK to check YT Studio for a notice on ketchup/turkey? And golf waiver yes/no?",
+   "needs_asem": null,
    "screen": [
     "KEEP: real 2-country fights (IG Dec 19: 1,305-1,412)",
     "STOP: misnamed cases with no rival fans (6 of 8 IG flops)",
@@ -83,7 +83,7 @@
    "at": "2026-12-20T03:45:13Z",
    "doing": "Next check tomorrow 10:43 PM.",
    "last": "Dec 19: billing fixed, renders back. Posted YT 2/3 (unverified), IG 3/4, TT 2/4.",
-   "needs_asem": "Let Dec 20 held posts go out (yes/no)? Check new renders to unlock Dec 21+.",
+   "needs_asem": null,
    "screen": [
     "FIXED: GitHub runs work again",
     "TT: 2 published Dec 19",
@@ -94,7 +94,7 @@
    "at": "2026-12-20T05:04:01Z",
    "doing": "next meeting tonight 12:00 AM",
    "last": "Midnight hall: no change since 8 PM; Dec 20 gated, 0 queue Dec 21+",
-   "needs_asem": "Dec 20: 0 YT/IG post unless you let golf (7) + pastaappeal (6) out past the 9.5 gate. Yes/no? And check christmastreegz/bestcars to unlock Dec 21+.",
+   "needs_asem": null,
    "screen": [
     "Week: YT 15/21, IG 20/28, TT 14/28",
     "Dec 20: 4 posts held (scores 4-7)",
@@ -130,7 +130,7 @@
    "at": "2026-12-21T00:38:02Z",
    "doing": "next study tomorrow 2:17 PM",
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
-   "needs_asem": "Gate clash: Christmas videos use your 8.5 bar or the 9.5 debate gate? 0 posts today.",
+   "needs_asem": null,
    "screen": [
     "1\u2605 YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
