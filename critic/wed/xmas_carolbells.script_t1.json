@@ -1,0 +1,20 @@
+{
+ "score": 8.4,
+ "verdict": "Solid pacing and concept with a clever loop, but the first line uses capitalization in TTS text violating rule six.",
+ "arguments_against": [
+  "The first line violates the strict lowercase rule for TTS text.",
+  "A seventeen-year-old might find the legal framing a bit dry for the first few seconds before the swallow and music kick in."
+ ],
+ "rule_breaks": [
+  "rule 6 + [angry] carol of the bells has no bells. it's about a bird!"
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Change the TTS text in line zero to be completely lowercase to strictly comply with rule six."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_carolbells.script.md",
+ "_kind": "script",
+ "_tag": "t1"
+}

@@ -1,0 +1,24 @@
+{
+ "score": 6.2,
+ "verdict": "The script has a solid premise and good loop, but the first line is exposition rather than a punchy clash, and some dialogue drags down the pacing.",
+ "arguments_against": [
+  "Line zero is an informational statement disguised as a hook instead of an immediate high-stakes clash or bold claim.",
+  "The pacing between seconds six and eleven drags because of a dry historical fact check that halts momentum.",
+  "A seventeen-year-old would likely drop off during the static real-history card explanation before the alternate world kicks in."
+ ],
+ "rule_breaks": [
+  "Rule 1 + 0: One pull, and the 1974 chicken ad NEVER happens! (This is a statement of action/plot setup, not a bold claim or clash).",
+  "Rule 6 + 0: [dramatic] one pull, and the nineteen seventy four chicken ad never happens! (Contains mixed capitalization/formatting hints in TTS instruction though body is lowercase)."
+ ],
+ "missing_evidence": [
+  "None, the historical facts for the 1974 campaign and booking habits have solid dual sources."
+ ],
+ "fixes_for_9_5": [
+  "Replace line zero with a combative clash like USA yelling 'Your Christmas chicken tradition is just fried garbage!' so Japan has to instantly defend it by hitting the lever."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t1"
+}
