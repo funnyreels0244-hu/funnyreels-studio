@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+.",
- "updated": "2026-12-21T19:22:52Z",
+ "updated": "2026-12-21T19:35:36Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -342,6 +342,11 @@
      "from": "comments",
      "at": "2026-12-21T16:35:54Z",
      "text": "Not verified. videos.list returns 403 quotaExceeded, so embeddable, public stats and views on xmas_tree (6H3Ze8TPKqA, up 15:11 UTC) are unread. Asem, please check YT Studio. I will re-read on the first run after the 3 AM ET quota reset."
+    },
+    {
+     "from": "comments",
+     "at": "2026-12-21T19:35:36Z",
+     "text": "Verified by API read-back 12-21 19:35Z: xmas_tree 6H3Ze8TPKqA public, embeddable=true, publicStatsViewable=true, 914 views at ~4.4h, 7 likes. Both settings ON, so Asem needs to change nothing. Earlier 403 was the comment wrapper, not videos.list."
     }
    ]
   },
