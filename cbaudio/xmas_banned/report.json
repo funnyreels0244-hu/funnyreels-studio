@@ -1,110 +1,479 @@
 {
  "engine": "turbo",
+ "temperature": 0.85,
+ "takes": 3,
  "voices": {
-  "eng": "bm_lewis",
-  "ma": "am_liam"
+  "eng": "uk",
+  "ma": "ma"
+ },
+ "kwargs": {
+  "temperature": 0.85
  },
  "lines": [
   {
    "i": 0,
    "who": "eng",
-   "text": "Christmas is now ILLEGAL.",
+   "tts": "[angry] Christmas is now illegal!",
+   "text": "Christmas is now illegal!",
    "heard": "Christmas is now illegal.",
    "wer": 0.0,
-   "liveliness": 7.8,
-   "cpu_s": 5.5,
-   "audio_s": 1.74
+   "picked": 2,
+   "audio_s": 1.8,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 5.2,
+     "wps": 2.7,
+     "audio_s": 1.48,
+     "cpu_s": 16.1,
+     "heard": "Christmas is now illegal.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 5.8,
+     "wps": 2.08,
+     "audio_s": 1.92,
+     "cpu_s": 5.9,
+     "heard": "Christmas is now illegal.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 2.22,
+     "audio_s": 1.8,
+     "cpu_s": 5.7,
+     "heard": "Christmas is now illegal.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 1,
    "who": "ma",
+   "tts": "Canterbury's rioting. People call it the Plum Pudding Riots.",
    "text": "Canterbury's rioting. People call it the Plum Pudding Riots.",
    "heard": "Canterbury's rioting. People call it the plum pudding riots.",
    "wer": 0.0,
-   "liveliness": 8.5,
-   "cpu_s": 9.4,
-   "audio_s": 4.1
+   "picked": 2,
+   "audio_s": 4.2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.1,
+     "live": 9.9,
+     "wps": 2.36,
+     "audio_s": 4.24,
+     "cpu_s": 11.0,
+     "heard": "Canterbury's rioting. People call it the plum-putting riots.  //  //",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.4,
+     "audio_s": 4.16,
+     "cpu_s": 10.7,
+     "heard": "Canterbury's rioting. People call it the plum pudding riots.  //",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.38,
+     "audio_s": 4.2,
+     "cpu_s": 10.8,
+     "heard": "Canterbury's rioting. People call it the plum pudding riots.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 2,
    "who": "eng",
-   "text": "...that sounds delicious.",
-   "heard": "That sounds delicious.",
+   "tts": "...that sounds delicious, honestly.",
+   "text": " that sounds delicious, honestly.",
+   "heard": "That sounds delicious, honestly.",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 5.9,
-   "audio_s": 1.86
+   "picked": 1,
+   "audio_s": 2.2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 6.4,
+     "wps": 2.04,
+     "audio_s": 1.96,
+     "cpu_s": 5.9,
+     "heard": "That sounds delicious honestly.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 1.82,
+     "audio_s": 2.2,
+     "cpu_s": 6.4,
+     "heard": "That sounds delicious, honestly.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.0,
+     "audio_s": 2.0,
+     "cpu_s": 6.0,
+     "heard": "That sounds delicious honestly.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 3,
    "who": "ma",
-   "text": "Amateur. Watch me ban it harder.",
-   "heard": "Amateur. Watch me ban it harder.",
+   "tts": "Amateur. Watch me ban it wicked hard.",
+   "text": "Amateur. Watch me ban it wicked hard.",
+   "heard": "Amateur. Watch me ban it wicked hard.",
    "wer": 0.0,
-   "liveliness": 9.4,
-   "cpu_s": 6.1,
-   "audio_s": 2.3
+   "picked": 2,
+   "audio_s": 2.68,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.43,
+     "audio_s": 2.88,
+     "cpu_s": 8.3,
+     "heard": "Amateur. Watch me ban it wicked hard.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.143,
+     "live": 9.4,
+     "wps": 2.54,
+     "audio_s": 2.76,
+     "cpu_s": 8.1,
+     "heard": "Amateur, watch me bend it wicked hard.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 7.8,
+     "heard": "Amateur. Watch me ban it wicked hard.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 4,
    "who": "ma",
-   "text": "Massachusetts, 1659. Christmas? Five shilling fine.",
-   "heard": "Massachusetts 1659 Christmas five shilling fine.",
+   "tts": "Boston. Sixteen fifty nine.",
+   "text": "Boston. Sixteen fifty nine.",
+   "heard": "Boston, 1659.",
    "wer": 0.0,
-   "liveliness": 8.2,
-   "cpu_s": 8.8,
-   "audio_s": 3.9
+   "picked": 0,
+   "audio_s": 2.32,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.72,
+     "audio_s": 2.32,
+     "cpu_s": 7.1,
+     "heard": "Boston, 1659.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.79,
+     "audio_s": 2.24,
+     "cpu_s": 7.1,
+     "heard": "Boston, 1659.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.82,
+     "audio_s": 2.2,
+     "cpu_s": 6.8,
+     "heard": "Boston, 1659.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 5,
-   "who": "eng",
-   "text": "Nice. How many people paid?",
-   "heard": "Nice. How many people paid?",
-   "wer": 0.0,
-   "liveliness": 5.6,
-   "cpu_s": 6.0,
-   "audio_s": 2.02
+   "who": "ma",
+   "tts": "Christmas? Five shilling fine.",
+   "text": "Christmas? Five shilling fine.",
+   "heard": "Christmas 5 Schilling Fine",
+   "wer": 0.25,
+   "picked": 1,
+   "audio_s": 2.08,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.25,
+     "live": 7.8,
+     "wps": 1.75,
+     "audio_s": 2.28,
+     "cpu_s": 7.0,
+     "heard": "Christmas 5 Schilling Fine.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.25,
+     "live": 9.4,
+     "wps": 1.92,
+     "audio_s": 2.08,
+     "cpu_s": 6.7,
+     "heard": "Christmas 5 Schilling Fine",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.25,
+     "live": 8.8,
+     "wps": 1.82,
+     "audio_s": 2.2,
+     "cpu_s": 6.7,
+     "heard": "Christmas 5 Schilling Fine.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 6,
-   "who": "ma",
-   "text": "...historians found no record of anyone.",
-   "heard": "Historians found no record of anyone.",
+   "who": "eng",
+   "tts": "Okay. How many people paid?",
+   "text": "Okay. How many people paid?",
+   "heard": "Okay, how many people paid?",
    "wer": 0.0,
-   "liveliness": 9.6,
-   "cpu_s": 6.1,
-   "audio_s": 2.5
+   "picked": 0,
+   "audio_s": 2.2,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.5,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 6.2,
+     "heard": "Okay, how many people paid?",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.36,
+     "audio_s": 2.12,
+     "cpu_s": 6.2,
+     "heard": "Okay, how many people paid?",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 5.6,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 6.2,
+     "heard": "Okay, how many people paid?",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 7,
-   "who": "eng",
-   "text": "1660. King's back. So is Christmas!",
-   "heard": "1660. King's back, so is Christmas.",
+   "who": "ma",
+   "tts": "...historians found no record of anyone, bro.",
+   "text": " historians found no record of anyone, bro.",
+   "heard": "Historians found no record of anyone, bro.  //",
    "wer": 0.0,
-   "liveliness": 6.9,
-   "cpu_s": 8.9,
-   "audio_s": 3.66
+   "picked": 1,
+   "audio_s": 2.76,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.87,
+     "audio_s": 2.44,
+     "cpu_s": 7.4,
+     "heard": "Historians found no record of anyone, bro.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.54,
+     "audio_s": 2.76,
+     "cpu_s": 7.9,
+     "heard": "Historians found no record of anyone, bro.  //",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 7.7,
+     "heard": "Historians found no record of anyone, bro.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 8,
    "who": "eng",
-   "text": "1681. Massachusetts, drop your ban.",
-   "heard": "1681, Massachusetts, drop your ban.",
+   "tts": "Sixteen eighty one. The king says drop your ban.",
+   "text": "Sixteen eighty one. The king says drop your ban.",
+   "heard": "1681. The king says drop your ban.  //  //",
    "wer": 0.0,
-   "liveliness": 8.8,
-   "cpu_s": 8.2,
-   "audio_s": 3.26
+   "picked": 0,
+   "audio_s": 3.44,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.62,
+     "audio_s": 3.44,
+     "cpu_s": 8.7,
+     "heard": "1681. The king says drop your ban.  //  //",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 3.52,
+     "cpu_s": 8.8,
+     "heard": "1681. The king says drop your ban.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.65,
+     "audio_s": 3.4,
+     "cpu_s": 8.6,
+     "heard": "1681. The King says drop your ban.",
+     "bad": false
+    }
+   ]
   },
   {
    "i": 9,
    "who": "ma",
-   "text": "Fine. 1856. Christmas is now a legal holiday.",
-   "heard": "Fine, 1856, Christmas is now a legal holiday.",
+   "tts": "[sigh] Fine. But it's not a holiday.",
+   "text": "Fine. But it's not a holiday.",
+   "heard": "Fine, but it's not a holiday.",
    "wer": 0.0,
-   "liveliness": 9.8,
-   "cpu_s": 8.7,
-   "audio_s": 3.82
+   "picked": 1,
+   "audio_s": 2.96,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 2.57,
+     "audio_s": 2.72,
+     "cpu_s": 7.9,
+     "heard": "Huh, fine, but it's not a holiday.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.36,
+     "audio_s": 2.96,
+     "cpu_s": 8.4,
+     "heard": "Fine, but it's not a holiday.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 2.52,
+     "cpu_s": 7.5,
+     "heard": "Fine, but it's not a holiday.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "ma",
+   "tts": "...eighteen fifty six. Christmas is now a legal holiday.",
+   "text": " eighteen fifty six. Christmas is now a legal holiday.",
+   "heard": "1856. Christmas is now a legal holiday.",
+   "wer": 0.0,
+   "picked": 2,
+   "audio_s": 3.56,
+   "takes": [
+    {
+     "k": 0,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 2.14,
+     "audio_s": 4.2,
+     "cpu_s": 10.5,
+     "heard": "1856. Christmas is now a legal holiday.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.3,
+     "audio_s": 3.92,
+     "cpu_s": 10.5,
+     "heard": "1856. Christmas is now a legal holiday.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "wer": 0.0,
+     "live": 9.8,
+     "wps": 2.53,
+     "audio_s": 3.56,
+     "cpu_s": 9.5,
+     "heard": "1856. Christmas is now a legal holiday.",
+     "bad": false
+    }
+   ]
   }
  ],
- "flagged": []
+ "flagged": [
+  5
+ ]
 }
