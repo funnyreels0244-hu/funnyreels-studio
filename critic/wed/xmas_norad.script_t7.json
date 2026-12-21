@@ -1,0 +1,17 @@
+{
+ "score": 9.7,
+ "verdict": "the script is tight, exceptionally well-sourced, meets every technical and narrative constraint, and delivers a seamless loop with strong comedic timing.",
+ "arguments_against": [
+  "the line pacing relies entirely on the precise rendered speed of the specific voice model rather than universal natural breath timing."
+ ],
+ "rule_breaks": [],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "none required, this easily clears the threshold."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_norad.script.md",
+ "_kind": "script",
+ "_tag": "t7"
+}

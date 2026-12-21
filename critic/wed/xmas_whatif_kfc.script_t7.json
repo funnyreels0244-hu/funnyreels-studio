@@ -1,0 +1,22 @@
+{
+ "score": 9.1,
+ "verdict": "Solidly paced and structurally sound with a great loop, but the fact-check sources provided in the doc are weak journalism links rather than primary or institutional datasets.",
+ "arguments_against": [
+  "The fact-checking sources for the nineteen seventy four campaign and booking weeks in advance rely on lifestyle travel blogs (CNN Travel, GaijinPot, Business Insider) rather than primary historical business documents.",
+  "Line 10 ('pre-order only, man') sounds slightly out of character for a standard country-ball persona, leaning too modern-slang AI-ish."
+ ],
+ "rule_breaks": [
+  "rule 5 + line 2: sources provided (CNN Travel, GaijinPot, Business Insider) are soft media articles rather than rigorous independent historical citations."
+ ],
+ "missing_evidence": [
+  "Primary corporate archives or historical press releases from Kentucky Fried Chicken Japan confirming the nineteen seventy four launch date."
+ ],
+ "fixes_for_9_5": [
+  "Replace CNN Travel and Business Insider citations in the documentation notes with archived corporate history logs or academic studies on modern Japanese marketing trends."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t7"
+}
