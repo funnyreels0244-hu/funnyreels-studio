@@ -1,0 +1,181 @@
+{
+ "updated": "2026-12-21T02:15:00Z",
+ "note": "Claude (the mayor in chat) sets each worker's order and power. Workers read their own entry at the start of every run, stay inside the budget, and write a one-line reply to village.json workers.<key>.reply_to_mayor.",
+ "workers": [
+  {
+   "key": "mayor",
+   "name": "Mayor (midnight meeting)",
+   "power": "high",
+   "budget": "~60 tool calls",
+   "order": "Run tonight's meeting. Read the answers inbox (tools/ops/answers/) first and act on Asem's yes/no taps.",
+   "may": [
+    "fix safe problems",
+    "give workers extra tasks",
+    "rerun workflows"
+   ],
+   "may_not": [
+    "spend money",
+    "delete",
+    "change accounts",
+    "create or pause workers"
+   ]
+  },
+  {
+   "key": "strategist",
+   "name": "Strategist (nightly)",
+   "power": "medium",
+   "budget": "~40 tool calls",
+   "order": "Find what blocked posting today; ACTION NEEDED first line if anything did.",
+   "may": [
+    "rerun failed workflows",
+    "re-queue posts",
+    "write reports"
+   ],
+   "may_not": [
+    "spend money",
+    "delete",
+    "change accounts"
+   ]
+  },
+  {
+   "key": "growthlab",
+   "name": "Growth Lab (daily 2:17 PM)",
+   "power": "medium",
+   "budget": "~40 tool calls",
+   "order": "5 ranked ideas that pass the 4 rules; #1 goes to the Mayor.",
+   "may": [
+    "research",
+    "write reports",
+    "add a challenge"
+   ],
+   "may_not": [
+    "change other workers",
+    "post",
+    "spend money"
+   ]
+  },
+  {
+   "key": "analyst",
+   "name": "Analyst (daily 6:37 AM)",
+   "power": "medium",
+   "budget": "~35 tool calls",
+   "order": "Yesterday's numbers + fill all-time counts (stats) for youtube, instagram and tiktok in village.json.",
+   "may": [
+    "read stats",
+    "write reports",
+    "update stats"
+   ],
+   "may_not": [
+    "post",
+    "change accounts"
+   ]
+  },
+  {
+   "key": "critic",
+   "name": "Critic (4x a day)",
+   "power": "medium",
+   "budget": "~30 tool calls",
+   "order": "Review the next 24 h of posts; argue with proof, close at 8.5+ this week.",
+   "may": [
+    "open/close debates"
+   ],
+   "may_not": [
+    "fix things itself",
+    "post",
+    "delete"
+   ]
+  },
+  {
+   "key": "backup",
+   "name": "Backup house (every 3 h)",
+   "power": "medium",
+   "budget": "~30 tool calls",
+   "order": "Check every worker and post; small fix or emergency switch.",
+   "may": [
+    "rerun workflows",
+    "fire a missed worker",
+    "flip emergency switch"
+   ],
+   "may_not": [
+    "post",
+    "delete",
+    "change accounts"
+   ]
+  },
+  {
+   "key": "youtube",
+   "name": "YouTube Tower (3:41 AM)",
+   "power": "low",
+   "budget": "~20 tool calls",
+   "order": "Christmas posts are pre-scheduled in Metricool; only verify, update counts, never double-upload.",
+   "may": [
+    "read-back checks",
+    "update its village entry"
+   ],
+   "may_not": [
+    "upload anything not in the plan",
+    "delete"
+   ]
+  },
+  {
+   "key": "instagram",
+   "name": "Instagram Studio (4 slots)",
+   "power": "low",
+   "budget": "~15 tool calls",
+   "order": "Christmas posts are pre-scheduled in Metricool; only verify and report.",
+   "may": [
+    "read-back checks",
+    "update its village entry"
+   ],
+   "may_not": [
+    "post outside the plan",
+    "delete"
+   ]
+  },
+  {
+   "key": "tiktok",
+   "name": "TikTok Stage (4:17 AM)",
+   "power": "low",
+   "budget": "~15 tool calls",
+   "order": "Christmas posts are pre-scheduled in Metricool; only verify and report.",
+   "may": [
+    "read-back checks",
+    "update its village entry"
+   ],
+   "may_not": [
+    "post outside the plan",
+    "delete"
+   ]
+  },
+  {
+   "key": "comments",
+   "name": "Comment manager (5x a day)",
+   "power": "low",
+   "budget": "~20 tool calls",
+   "order": "Reply to real comments, short and human; save the best one.",
+   "may": [
+    "reply to comments",
+    "save shoutouts"
+   ],
+   "may_not": [
+    "delete or hide comments",
+    "links or subscribe asks"
+   ]
+  },
+  {
+   "key": "factory",
+   "name": "Factory (paused)",
+   "power": "high",
+   "budget": "~80 tool calls when on",
+   "order": "Paused until Tuesday's videos prove the new voices; Claude builds Wed\u2013Sat for now.",
+   "may": [
+    "build videos when turned on"
+   ],
+   "may_not": [
+    "post",
+    "delete",
+    "spend money"
+   ]
+  }
+ ]
+}
