@@ -909,6 +909,48 @@
    "time": "18:00",
    "slug": "tt_xmas_tue (banned+cokesanta+whatif_tree, 93s)",
    "status": "metricool:478083935"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "slug": "xmas_kfc",
+   "status": "metricool:478518882"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "slug": "xmas_yulelads",
+   "status": "metricool:478518941"
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "slug": "xmas_whatif_nicholas",
+   "status": "metricool:478518985"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-23",
+   "time": "12:00",
+   "slug": "xmas_kfc",
+   "status": "metricool:478519677"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "slug": "xmas_whatif_nicholas",
+   "status": "metricool:478519692"
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "slug": "tt_xmas_wed (kfc+yulelads+whatif_nicholas, 106s)",
+   "status": "metricool:478519756"
   }
  ],
  "tt_used": [
