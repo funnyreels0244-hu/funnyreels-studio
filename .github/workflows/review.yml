@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       slugs: { description: "episodes (space list)", required: true, default: "christmastreegz bestcars" }
+      dir: { description: "media folder with cc_<slug>.mp4 (cc or cc2)", required: false, default: "cc" }
   workflow_run:
     workflows: [cbrender]
     types: [completed]
@@ -23,7 +24,7 @@ jobs:
           if [ -z "$S" ]; then S=$(cd media && git log -1 --name-only --format= -- cc/ | grep -o 'cc_[a-z0-9]*\.mp4' | sed 's/cc_//;s/\.mp4//' | sort -u | tr '\n' ' '); fi
           echo "SLUGS=$S" >> $GITHUB_ENV; echo "reviewing: $S"
       - name: review
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", DIR: "${{ inputs.dir || 'cc' }}" }
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then echo "::error::ACTION NEEDED: add the free GEMINI_API_KEY repo secret"; exit 1; fi
           python3 tools/cb/review.py | tee review_log.txt

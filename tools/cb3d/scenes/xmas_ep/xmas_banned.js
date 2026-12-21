@@ -38,7 +38,7 @@ export default {
     const town = [0, 1, 2].map(k => { const b = c.ball('en', { key: 'tw' + k, R: 0.55 }); K.santaHat(b); b.noAct = false; return b; });
     const puds = []; for (let k = 0; k < 6; k++) puds.push(c.add(st1, pudding(), 0, 0, 0));
     const st2 = c.set('bos', 'street', { variant: 'snow' });
-    const law = c.add(st2, P.scroll(['MASSACHUSETTS BAY', 'LAW · 1659', 'CHRISTMAS:', '5 SHILLING FINE'], 1.5, 1.9, {}), -2.9, 0, -2.2, 0.25);
+    const law = c.add(st2, P.scroll(['MASSACHUSETTS BAY', 'LAW · 1659', 'CHRISTMAS:', '5 SHILLING FINE'], 1.5, 1.9, {}), MAb[0] - 1.9, 1.35, MAb[1] - 0.9, 0.2);
     const cn = c.add(st2, coin(), 0, 0, 0);
     const cal = c.add(st2, calendar(), 0, 0, 0);
     const tree = c.add(st2, P.xmasTree(2.6), -3.6, 0, -3.4);
@@ -65,7 +65,7 @@ export default {
       // 4 Massachusetts low angle, smug: "Watch me ban it WICKED hard"
       { t0: S(3) - 0.05, t1: SW, set: 'eng', A: { pivot: [MA[0], 1.05, MA[1]], az: -8, el: -5, d: 7.8, sy: 1230 }, B: { d: 7.2 }, snap: true, punch: [{ t: tWick - 0.03, z: 1.14 }] },
       // 5 Boston 1659: wide establishing with the law scroll
-      { t0: SW, t1: S(5) - 0.05, set: 'bos', A: { pivot: [-0.6, 1.5, 0.3], az: 10, el: 6, d: 14.6, sy: 1160 }, B: { d: 13.4, az: 4 }, snow: 0.5 },
+      { t0: SW, t1: S(5) - 0.05, set: 'bos', A: { pivot: [MAb[0] - 0.9, 1.35, MAb[1] - 0.2], az: 6, el: 5, d: 10.6, sy: 1180 }, B: { d: 9.4, az: 0 }, snow: 0.5 },
       // 6 coin drops: "Five shilling FINE"
       { t0: S(5) - 0.05, t1: S(6) - 0.05, set: 'bos', A: { pivot: [MAb[0] - 0.6, 1.4, MAb[1] + 0.4], az: -14, el: 4, d: 8.8, sy: 1150 }, B: { d: 8.0 }, snap: true, snow: 0.5, punch: [{ t: tFine - 0.03, z: 1.12 }] },
       // 7 England (now in Boston) asks: OTS from behind Massachusetts
@@ -117,15 +117,15 @@ export default {
     // coin: drops and spins on FINE, rolls away on "no record"
     const c0 = c.EN(5) - 0.28, ct = t - c0; const roll = i >= 7 ? smooth(S(7) + 0.3, S(7) + 1.4, t) : 0;
     st.cn.visible = ct > 0 && roll < 1 && !lit;
-    st.cn.position.set(MAb[0] - 1.25 + 3.5 * roll, ct < 0.3 ? 0.8 + 4 * (1 - ct / 0.3) : 0.8 + 0.06 * settle(t, c0 + 0.3, 18, 5), MAb[1] + 0.6); st.cn.rotation.set(0, ct * 6 * (1 - roll * 0.5), -roll * 8);
+    st.cn.position.set(MAb[0] - 1.25 - 3.5 * roll, ct < 0.3 ? 0.8 + 4 * (1 - ct / 0.3) : 0.8 + 0.06 * settle(t, c0 + 0.3, 18, 5), MAb[1] + 0.6); st.cn.rotation.set(0, ct * 6 * (1 - roll * 0.5), -roll * 8);
     st.law.visible = !lit;
     // calendar page on the last line
     const ck = easeOut(clamp((t - c.W(10, /1856/) + 0.05) / 0.25));
-    st.cal.visible = lit && ck > 0.01; st.cal.scale.setScalar(0.72 * Math.max(0.001, ck)); st.cal.position.set(MAb[0] - 1.45, 0.75, MAb[1] + 0.55); st.cal.rotation.set(0, 0.3, -0.05 + 0.03 * Math.sin(t * 2));
+    st.cal.visible = lit && ck > 0.01; st.cal.scale.setScalar(0.72 * Math.max(0.001, ck)); st.cal.position.set(MAb[0] - 1.7, 0.05, MAb[1] + 0.6); st.cal.rotation.set(0, 0.3, -0.05 + 0.03 * Math.sin(t * 2));
     st.tree.visible = lit;
   },
   bubble(i, sh) {
-    if (sh.riot) return { yb: 560, cx: 540 };
+    if (sh.riot) return { yb: 1330, cx: 540 };
     return null;
   },
   overlay(t, st, c, sh) {
@@ -139,7 +139,7 @@ export default {
     if (t > c.W(7, /record/) && t < S(8) - 0.05) K.stamp('NO RECORD OF ANY FINE', t, c.W(7, /record/), { y: 470, size: 92, rot: -5, sub: 'HISTORIAN STEPHEN NISSENBAUM' });
     if (t > c.W(8, /1681/) && t < S(9) - 0.05) K.stamp('1681 · BAN REPEALED', t, c.W(8, /1681/), { y: 470, size: 104, rot: -5, sub: "LONDON'S ORDERS" });
     if (t > S(9) - 0.05 && t < SKIP) K.symbolsFor(st.ma, 'angry', t);
-    if (t > SKIP - 0.02 && t < c.W(10, /Christmas/)) { const k = clamp((t - SKIP) / 0.15); K.hookText(['175 YEARS', '*LATER...*'], { y: 880, size: 130, box: true, a: k }); }
+    if (t > SKIP - 0.02 && t < c.W(10, /Christmas/)) { const k = clamp((t - SKIP) / 0.15); K.hookText(['175 YEARS', '*LATER...*'], { y: 560, size: 130, box: true, a: k }); }
     if (t > c.W(10, /Christmas/)) c.place('MASSACHUSETTS · 1856', t, c.W(10, /Christmas/), T + 1);
     if (i === 0 && t > c.W(0, /ILLEGAL/)) K.symbolsFor(st.eng, 'angry', t);
     if (i === 7 && t > S(7) + 0.4) K.symbolsFor(st.ma, 'nervous', t);

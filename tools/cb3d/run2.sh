@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Render one 3D episode with the Dec 20 production audio: designed-voice clips (voicecx2) -> prep2.py (trim, inner pauses
 # max 0.22 s, -16 LUFS) -> plan.py --preproc -> stems2.py (voice / music with hard mutes before punchlines / sfx + room tone)
-# -> tools/voiceab/mix.sh (voice EQ + de-ess + 3:1 comp, music carve + sidechain duck, NO master compressor,
+# -> tools/voiceab/mix2.sh = mix.sh + AAC-safe 4x-oversampled peak catch (voice EQ + de-ess + 3:1 comp, music carve + sidechain duck, NO master compressor,
 # two-pass loudnorm -14 LUFS / -1.5 dBTP) -> render -> mux (audio copied as AAC, no further processing).
 # usage: tools/cb3d/run2.sh <slug> <audio_dir with lineNN.wav> <out_dir>
 set -euo pipefail
@@ -16,7 +16,7 @@ bash "$HERE/fetch_cc0.sh"
 python3 "$HERE/prep2.py" "$AUD" "$W/clips" "$NL"
 python3 "$HERE/plan.py" "$EP" "$W/clips" "$W" --d3="$D3" --preproc
 python3 "$HERE/stems2.py" "$W" "$D3" "$W/clips"
-bash "$REPO/tools/voiceab/mix.sh" "$W/voice.wav" "$W/music.wav" "$W/sfx.wav" "$W/final.wav"
+bash "$REPO/tools/voiceab/mix2.sh" "$W/voice.wav" "$W/music.wav" "$W/sfx.wav" "$W/final.wav"
 T0=$(date +%s)
 node "$HERE/render.mjs" "$W" "$W/silent.mp4" 2>&1 | grep -v -E "Canvas2D|status of 404"
 echo "RENDER_SECONDS=$(( $(date +%s) - T0 ))"

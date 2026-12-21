@@ -66,7 +66,7 @@ def main():
     os.makedirs("review", exist_ok=True)
     bad = []
     for slug in os.environ.get("SLUGS", "").split():
-        p = f"media/cc/cc_{slug}.mp4"
+        p = f"media/{os.environ.get('DIR', 'cc')}/cc_{slug}.mp4"
         if not os.path.exists(p):
             print("missing", p); bad.append(slug); continue
         r = review(p)

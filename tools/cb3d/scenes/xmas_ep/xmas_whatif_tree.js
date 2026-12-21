@@ -67,12 +67,12 @@ export default {
       // 5 the 1850 copy, moustache scrubbed
       { t0: tEr - 0.1, t1: S(4) - 0.05, set: 'garage', paper: 50, A: { pivot: [0, 2.0, 1.6], az: 0, el: 0, d: 7.2, sy: 840 }, B: { d: 6.7 }, snap: true, punch: [{ t: Wd(3, /mustache/) - 0.03, z: 1.1 }] },
       // 6 USA walks to the lever: "...it was a weird mustache, bro." + PULL
-      { t0: S(4) - 0.05, t1: WOB0, set: 'garage', A: { pivot: [LEVER[0] - 0.6, 1.5, LEVER[2] + 0.4], az: 30, el: 5, d: 8.4, sx: 560, sy: 1120 }, B: { d: 7.8 }, snap: true, punch: [{ t: PULL, z: 1.12 }] },
+      { t0: S(4) - 0.05, t1: WOB0, set: 'garage', A: { pivot: [LEVER[0] - 1.1, 1.4, LEVER[2] + 0.6], az: 34, el: 5, d: 9.4, sx: 600, sy: 1120 }, B: { d: 8.8 }, snap: true, punch: [{ t: PULL, z: 1.12 }] },
       // 7 alternate 1848 London: UK ball, the ROCK
       { t0: WOB0, t1: tRock - 0.05, set: 'alt', A: { pivot: [-0.4, 1.5, 0.3], az: 8, el: 6, d: 14.2, sy: 1150 }, B: { az: 2, d: 13.2 }, snow: 0.7 },
-      { t0: tRock - 0.05, t1: S(6) - 0.05, set: 'alt', A: { pivot: [A.rock[0], 1.4, A.rock[1] + 0.6], az: -6, el: 8, d: 9.6, sy: 1120 }, B: { d: 8.8 }, snap: true, snow: 0.7, punch: [{ t: tRock - 0.02, z: 1.12 }] },
+      { t0: tRock - 0.05, t1: tUnd - 0.1, set: 'alt', rockshot: true, A: { pivot: [A.rock[0], 0.9, A.rock[1]], az: -4, el: 30, d: 15.0, sy: 980 }, B: { d: 14.0 }, snap: true, snow: 0.7, punch: [{ t: tRock - 0.02, z: 1.08 }, { t: c.EN(5) + 0.03, z: 1.1, kick: 0.05 }] },
       // 8 USA, presents squashed under the rock
-      { t0: S(6) - 0.05, t1: S(7) - 0.05, set: 'alt', A: { pivot: [0.4, 1.2, -0.2], az: -22, el: 8, d: 10.4, sy: 1200 }, B: { d: 9.6 }, snap: true, snow: 0.7, punch: [{ t: tUnd - 0.03, z: 1.1 }] },
+      { t0: tUnd - 0.1, t1: S(7) - 0.05, set: 'alt', A: { pivot: [0.4, 1.2, -0.2], az: -22, el: 8, d: 10.4, sy: 1200 }, B: { d: 9.6 }, snap: true, snow: 0.7, punch: [{ t: tUnd - 0.03, z: 1.1 }] },
       // 9 Turkey by the fireplace, tea, smug jinx
       { t0: S(7) - 0.05, t1: S(8) - 0.05, set: 'fire', A: { pivot: [-0.3, 1.2, 0.6], az: -6, el: 4, d: 9.4, sy: 1210 }, B: { d: 8.6 }, snap: true, punch: [{ t: tMy - 0.03, z: 1.08, d: 0.35 }] },
       // 10 garage: USA turns slowly to the lever
@@ -123,6 +123,7 @@ export default {
   },
   bubble(i, sh) {
     if (sh.paper) return { yb: 1500, cx: 540 };
+    if (sh.rockshot) return { yb: 470, cx: 540 };
     return null;
   },
   overlay(t, st, c, sh) {
@@ -138,7 +139,7 @@ export default {
       K.hookText(['WHAT IF...'], { y: 900, size: 170, pop: 0.8 + 0.25 * Math.sin(Math.PI * k), hi: '#FFD23F' });
     }
     c.place('LONDON · 1848 · NO TREE', t, WOB1, c.W(5, /ROCK/) - 0.08);
-    if (t > c.W(5, /ROCK/) && t < S(6) - 0.05) K.stamp('THE CHRISTMAS ROCK', t, c.W(5, /ROCK/), { y: 470, size: 110, rot: -5 });
+    { const rl = c.EN(5) + 0.03; if (t > rl && sh.rockshot) K.stamp('THE CHRISTMAS ROCK', t, rl, { y: 620, size: 100, rot: -5 }); }
     if (i === 6 && sh.set === 'alt') K.symbolsFor(st.us, 'angry', t);
     if (sh.set === 'fire') c.place('MEANWHILE, TURKEY', t, S(7), S(8) - 0.08);
     if (t > DIN) { K.symbolsFor(st.de, 'shock', t); }
