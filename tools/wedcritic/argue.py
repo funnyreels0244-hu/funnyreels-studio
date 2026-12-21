@@ -30,13 +30,17 @@ Return ONLY JSON: {"score": n, "verdict": "one sentence", "arguments_against": [
 "can_argue_further": true|false}"""
 av = Lm.pick_models()
 cands = [os.environ["MODEL"]] if os.environ.get("MODEL") else (av.get("flash", []) + av.get("lite", []))
-M = Lm.Model(cands, "any")
+cands = [m for m in cands if "omni" not in m and "latest" not in m]
 for d in os.environ["DOCS"].split():
     txt = open(d).read()
     kind = "script" if "/scripts/" in d or d.endswith(".script.md") else "decision"
-    r = M.call([{"text": P[kind] + TAIL + "\n\n=== DOCUMENT ===\n" + txt}], gap=4.0)
-    r = r if isinstance(r, dict) else {"raw": r}
-    r["_model"] = M.name; r["_doc"] = d; r["_kind"] = kind; r["_tag"] = TAG
+    r, used = {"error": "no model"}, None
+    for m in cands:
+        r = Lm.Model([m], m).call([{"text": P[kind] + TAIL + "\n\n=== DOCUMENT ===\n" + txt}], gap=1.0)
+        r = r if isinstance(r, dict) else {"raw": r}; used = m
+        if "score" in r: break
+        print("model failed", m, str(r)[:200])
+    r["_model"] = used; r["_doc"] = d; r["_kind"] = kind; r["_tag"] = TAG
     name = os.path.basename(d).rsplit(".", 1)[0]
     json.dump(r, open(f"{OUT}/{name}_{TAG}.json", "w"), indent=1)
     print(name, r.get("score"), M.name, json.dumps(r)[:1500])
