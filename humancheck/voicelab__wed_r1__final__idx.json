@@ -1,0 +1,20 @@
+{
+ "folder": "media/voicelab/wed_r1/final/idx",
+ "n": 6,
+ "mean": 2.966,
+ "min": 1.34,
+ "below_3_5": [
+  "L1.wav",
+  "L3.wav",
+  "L4.wav",
+  "L6.wav"
+ ],
+ "scores": {
+  "L1.wav": 2.377,
+  "L2.wav": 3.976,
+  "L3.wav": 1.34,
+  "L4.wav": 3.068,
+  "L5.wav": 3.795,
+  "L6.wav": 3.239
+ }
+}

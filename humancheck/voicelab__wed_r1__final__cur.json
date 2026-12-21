@@ -1,0 +1,17 @@
+{
+ "folder": "media/voicelab/wed_r1/final/cur",
+ "n": 6,
+ "mean": 3.952,
+ "min": 3.318,
+ "below_3_5": [
+  "L3.wav"
+ ],
+ "scores": {
+  "L1.wav": 4.329,
+  "L2.wav": 4.356,
+  "L3.wav": 3.318,
+  "L4.wav": 3.669,
+  "L5.wav": 4.308,
+  "L6.wav": 3.733
+ }
+}

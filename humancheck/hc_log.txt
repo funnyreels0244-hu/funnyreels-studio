@@ -1,28 +1,16 @@
 Downloading: "https://github.com/tarepan/SpeechMOS/zipball/v1.2.0" to /home/runner/.cache/torch/hub/v1.2.0.zip
 Downloading: "https://github.com/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt" to /home/runner/.cache/torch/hub/checkpoints/utmos22_strong_step7459_v1.pt
-media/cbaudio/coffee: mean MOS 4.334 min 3.971 n=10 below3.5=0
-media/cbaudio/bestcars2: mean MOS 4.318 min 4.041 n=8 below3.5=0
-media/cbaudio/christmastree2: mean MOS 4.399 min 4.201 n=10 below3.5=0
-media/voicelab/bake_cbturbo: mean MOS 4.223 min 3.667 n=8 below3.5=0
-media/voicelab/bake_gemini: mean MOS 3.736 min 2.864 n=8 below3.5=2
-media/voicelab/bake_gfast: mean MOS 3.24 min 2.241 n=8 below3.5=5
-media/voicelab/bake_kokoro: mean MOS 4.405 min 4.272 n=8 below3.5=0
-media/voicelab/bake_qwen: mean MOS 3.91 min 2.526 n=8 below3.5=2
-media/voicelab/bake_qclone: mean MOS 4.44 min 4.362 n=8 below3.5=0
-media/voicelab/bake_zonos: mean MOS 4.195 min 3.674 n=8 below3.5=0
-media/voicelab/dia: mean MOS 2.909 min 2.528 n=3 below3.5=3
-media/voicelab/kokoro_toon: mean MOS 4.353 min 4.319 n=3 below3.5=0
+media/voicelab/wed_r1/final/cur: mean MOS 3.952 min 3.318 n=6 below3.5=1
+media/voicelab/wed_r1/final/idx: mean MOS 2.966 min 1.34 n=6 below3.5=4
+media/voicelab/wed_r1/final/qvc: mean MOS 3.639 min 2.937 n=6 below3.5=3
+media/voicelab/wed_r1/final/cbx: mean MOS 3.457 min 2.582 n=6 below3.5=2
+media/voicelab/wed_r2/final/idx50: mean MOS 3.645 min 2.433 n=6 below3.5=2
+media/voicelab/wed_r2/final/idx25: mean MOS 3.687 min 2.119 n=6 below3.5=2
 
 RANKING (predicted human naturalness, 1-5):
-  4.44  media/voicelab/bake_qclone  (n=8, worst=4.362)
-  4.41  media/voicelab/bake_kokoro  (n=8, worst=4.272)
-  4.40  media/cbaudio/christmastree2  (n=10, worst=4.201)
-  4.35  media/voicelab/kokoro_toon  (n=3, worst=4.319)
-  4.33  media/cbaudio/coffee  (n=10, worst=3.971)
-  4.32  media/cbaudio/bestcars2  (n=8, worst=4.041)
-  4.22  media/voicelab/bake_cbturbo  (n=8, worst=3.667)
-  4.20  media/voicelab/bake_zonos  (n=8, worst=3.674)
-  3.91  media/voicelab/bake_qwen  (n=8, worst=2.526)
-  3.74  media/voicelab/bake_gemini  (n=8, worst=2.864)
-  3.24  media/voicelab/bake_gfast  (n=8, worst=2.241)
-  2.91  media/voicelab/dia  (n=3, worst=2.528)
+  3.95  media/voicelab/wed_r1/final/cur  (n=6, worst=3.318)
+  3.69  media/voicelab/wed_r2/final/idx25  (n=6, worst=2.119)
+  3.65  media/voicelab/wed_r2/final/idx50  (n=6, worst=2.433)
+  3.64  media/voicelab/wed_r1/final/qvc  (n=6, worst=2.937)
+  3.46  media/voicelab/wed_r1/final/cbx  (n=6, worst=2.582)
+  2.97  media/voicelab/wed_r1/final/idx  (n=6, worst=1.34)

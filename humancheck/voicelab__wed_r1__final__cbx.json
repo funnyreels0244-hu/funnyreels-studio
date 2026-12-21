@@ -1,0 +1,18 @@
+{
+ "folder": "media/voicelab/wed_r1/final/cbx",
+ "n": 6,
+ "mean": 3.457,
+ "min": 2.582,
+ "below_3_5": [
+  "L3.wav",
+  "L4.wav"
+ ],
+ "scores": {
+  "L1.wav": 3.761,
+  "L2.wav": 3.578,
+  "L3.wav": 2.582,
+  "L4.wav": 2.914,
+  "L5.wav": 4.384,
+  "L6.wav": 3.524
+ }
+}
