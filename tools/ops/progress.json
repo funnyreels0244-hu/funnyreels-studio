@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-21T08:20:00Z",
+ "updated": "2026-12-21T09:50:57Z",
  "tasks": [
   {
    "id": "village_up",
@@ -39,8 +39,8 @@
    "name": "Make the winning voices the default (designed voice per country)",
    "who": "Production",
    "state": "doing",
-   "pct": 5,
-   "note": "voices still sound like TTS; Asem: make them good. next job"
+   "pct": "35",
+   "note": "Dec 21: 3 new free voice setups tested on the same 6 Tuesday lines vs today's (blind AI listening panel running now)."
   },
   {
    "id": "tue_videos",
@@ -54,9 +54,9 @@
    "id": "wed_sat",
    "name": "Wed-Sat 12 videos",
    "who": "Factory",
-   "state": "todo",
-   "pct": 0,
-   "note": "Overnight factory switches back on with the new voices once Tuesday proves the pipeline."
+   "state": "doing",
+   "pct": "20",
+   "note": "Wed: 3 scripts passed the arguing critic (9.6 / 9.7 / 9.8), 3D scenes built, voices being made."
   },
   {
    "id": "schedule_week",
@@ -104,7 +104,7 @@
    "who": "Builder",
    "state": "done",
    "pct": 100,
-   "note": "62 s preview with voices, day stickers and a loop sent to Asem. Tue\u2013Sat shots get voices once those scripts are made."
+   "note": "62 s preview with voices, day stickers and a loop sent to Asem. Tue–Sat shots get voices once those scripts are made."
   },
   {
    "id": "mon_full",
