@@ -1,0 +1,23 @@
+{
+ "score": 8.9,
+ "verdict": "This script hits the structural mechanics and pacing well, but minor phrasing tweaks are needed to ensure the first line is a pure clash and the loop resets with absolute visual precision.",
+ "arguments_against": [
+  "The first line starts with a command ('hands off!') rather than an explicit, provocative claim or clash about the topic itself.",
+  "The transition between the twist and USA's panic feels a fraction rushed for standard TikTok retention curves among seventeen-year-olds.",
+  "The factual sources are well-documented, but relying on a viewer knowing the nineteen-seventy-four campaign context requires sharp visual delivery to avoid a drop-off."
+ ],
+ "rule_breaks": [
+  "Rule 1: [angry] hands off! that lever deletes japan's christmas chicken! is an imperative command and warning, not a bold claim or clash."
+ ],
+ "missing_evidence": [
+  "None, the two independent sources for both historical facts are explicitly and correctly cited."
+ ],
+ "fixes_for_9_5": [
+  "Change line zero tts to: [angry] japan buying american turkey is a complete disaster! and update bubble to match."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t3"
+}

@@ -1,0 +1,19 @@
+{
+ "score": 9.2,
+ "verdict": "Extremely well-structured and compliant short with great pacing and a clean loop, missing only minor line-delivery refinement to hit a 9.5+.",
+ "arguments_against": [
+  "line 0 bubble says 'ZERO bells' in all caps, which slightly violates the spirit of the instruction against all caps, though it is technically in the bubble column rather than the tts column",
+  "line 3 tts has 'shedrik' instead of 'shchedryk', which might mispronounce the phonetic flow in the target language"
+ ],
+ "rule_breaks": [],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "change the bubble on line 0 from 'ZERO' to lowercase or title case like 'zero', or keep it since rule 6 specifically limits it to the 'voice (tts) text'",
+  "verify the tts phonetic spelling for 'shchedryk' so the voice engine pronounces it correctly"
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_carolbells.script.md",
+ "_kind": "script",
+ "_tag": "t3"
+}
