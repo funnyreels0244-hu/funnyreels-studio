@@ -1,0 +1,20 @@
+{
+ "score": 9.1,
+ "verdict": "Solidly constructed and hits all structural loops, but the dialogue leans slightly stiff and 'educational' rather than genuinely punchy for TikTok.",
+ "arguments_against": [
+  "Line zero uses an exclamation and a bold statement, but the phrasing feels like a textbook fact rather than an immediate internet clash.",
+  "Line three is a bit too information-heavy ('it's shedrik, by leontovich, nineteen sixteen') which breaks the casual conversational flow for short-form video."
+ ],
+ "rule_breaks": [
+  "Rule 7: Line 3 sounds slightly like an AI info-dump rather than a natural courtroom snap."
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Change line zero tts to 'carol of the bells has literally zero bells, it is literally about a bird' to instantly trigger internet-style engagement."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_carolbells.script.md",
+ "_kind": "script",
+ "_tag": "t2"
+}

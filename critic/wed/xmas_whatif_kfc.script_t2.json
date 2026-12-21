@@ -1,0 +1,21 @@
+{
+ "score": 8.7,
+ "verdict": "The script is technically tight and well-paced, but the 'Next Episode' tease creates a narrative disconnect that ruins the seamless loop required for high-retention shorts.",
+ "arguments_against": [
+  "The loop logic is broken; transitioning from a question about Austrian carols back to a clash over Japanese chicken is a hard reset, not a seamless rewatch.",
+  "The 'pre-order only' payoff is a meta-reference to a previous video ('Wednesday's video') that weakens the standalone comedic impact of the turkey twist.",
+  "The tiny oven gag, while visually funny, is slightly long (5.1 seconds) between re-hooks compared to the rest of the high-speed pacing."
+ ],
+ "rule_breaks": [
+  "Rule 4: The Ep 5 tease prevents a seamless loop back to the Ep 4 start."
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Delete the Ep 5 tease and replace it with USA frantically trying to pull the lever back to 'chicken mode' to get his turkey back, which visually and narratively resets the scene for Japan's opening line."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t2"
+}
