@@ -1,9 +1,10 @@
-# xmas_carolbells v2 (critic t1 8.4 -> t2 9.1: line 0 punchier, line 3 no longer an info-dump: composer name only on the sheet card) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
+# xmas_carolbells v3 (critic t1 8.4 -> t2 9.1 -> t3 9.2: pronunciation + subtitle-style notes added) - "Carol of the Bells is a Ukrainian bird song" (posts Thu Dec 24, slot 2, YouTube 13:00 only; courtroom series)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: COUNTRY COURT (same courtroom as the series). Judge POLAND (casting only, no
 claim), UKRAINE vs USA. Props: sheet music stand 'SHCHEDRYK 1916', a set of bells in an evidence bag, a tiny cartoon swallow.
 Audio: only our own synth chirp of the 1916 melody's 4-note motif (Leontovych, public domain); the 1936 English lyrics are never sung.
 Respect: no war, no politics, no current events; a song story only.
 COLUMNS: 'tts' is the ONLY text the voice reads and it is fully lowercase (a leading [tag] like [angry] is a delivery tag the voice model knows and does not read aloud). Capitals appear only in the 'bubble' column = on-screen subtitle emphasis, never in the voice text.
+STYLE: one CAPS word per bubble is this channel's subtitle emphasis style (on screen only; the voice never sees it). Phonetic respellings in tts (e.g. 'shedrik' for Shchedryk, 'leontovich') are deliberate so the English voice model pronounces the Ukrainian word close to its real sound.
 PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendered videos: 0.345 s per spoken word, about 2.9 words/s), not 2.6 words/s.
 
 | # | who | bubble | tts | ~s | visual / re-hook |

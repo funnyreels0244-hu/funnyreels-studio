@@ -1,14 +1,15 @@
-# xmas_norad v3 (critic t1 6.8 -> t2 8.9: phone now rings at ~1.4 s, lines 2-3 shorter, loop note fixed) - "The wrong number that made the military track Santa (1955)" (posts Thu Dec 24 = Christmas Eve, slot 1, YouTube 10:00 / IG 12:00)
+# xmas_norad v4 (critic t1 6.8 -> t2 8.9 -> t3 8.7: delivery tag removed from line 0) - "The wrong number that made the military track Santa (1955)" (posts Thu Dec 24 = Christmas Eve, slot 1, YouTube 10:00 / IG 12:00)
 Format: 3D talking country balls, ~30-35 s, vertical. Set: a 1950s air-defense command room (our own drawing: big glass map with
 North America, rotary desk phone, radar scope, sign 'CONTINENTAL AIR DEFENSE COMMAND (CONAD) - 1955'; NO real NORAD or Sears logo).
 Cast: USA (Air Force colonel cap), CANADA, a tiny KID ball heard on the phone (inset circle). Voice text (tts) = what the AI voice says
 (lowercase, numbers as words); bubble = on-screen words.
 COLUMNS: 'tts' is the ONLY text the voice reads and it is fully lowercase (a leading [tag] like [angry] is a delivery tag the voice model knows and does not read aloud). Capitals appear only in the 'bubble' column = on-screen subtitle emphasis, never in the voice text.
+STYLE: one CAPS word per bubble is this channel's subtitle emphasis style (on screen only; the voice never sees it). Phonetic respellings in tts (e.g. 'shedrik' for Shchedryk, 'leontovich') are deliberate so the English voice model pronounces the Ukrainian word close to its real sound.
 PACE: the ~s column uses this channel's MEASURED voice pace (Wednesday's rendered videos: 0.345 s per spoken word, about 2.9 words/s), not 2.6 words/s.
 
 | # | who | bubble | tts | ~s | visual / re-hook |
 |---|---|---|---|---|---|
-| 0 | USA | This top secret line NEVER rings! | [dramatic] this top secret line never rings! | 0.0-2.1 | frame 0: USA + Canada behind the desk, rotary phone between them, glass map behind; '1955' chip; USA says it never rings and it RINGS right on 'rings' at ~1.4 s (instant contradiction = the clash; loop target: the last shot uses the same framing and the phone starts ringing again) |
+| 0 | USA | This top secret line NEVER rings! | this top secret line never rings! | 0.0-2.1 | frame 0: USA + Canada behind the desk, rotary phone between them, glass map behind; '1955' chip; USA says it never rings and it RINGS right on 'rings' at ~1.4 s (instant contradiction = the clash; loop target: the last shot uses the same framing and the phone starts ringing again) |
 | 1 | KID (on the phone) | ...hi Santa! I've been REALLY good! | ...hi santa! i've been really good! | 2.5-4.6 | phone close-up, tiny kid ball in an inset circle (our drawing); USA's face drops |
 | 2 | CANADA | True story. In 1955, a Sears ad told kids: call Santa! | true story. in fifty five, a sears ad told kids, call santa! | 4.7-8.8 | re-hook: newspaper ad insert (our drawing, 'CALL SANTA!' with a phone number, no logo) + '1955' stamp |
 | 3 | CANADA | The story goes, it rang air defense command instead. | the story goes, it rang air defense command instead. | 9.0-12.1 | sign 'CONTINENTAL AIR DEFENSE COMMAND' + red light; 'AS THE STORY GOES' chip (misprint vs misdial is disputed, so the line says 'the story goes') |
