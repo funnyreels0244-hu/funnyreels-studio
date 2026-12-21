@@ -1,5 +1,5 @@
 # DECISION v2 (Dec 21, voice fix): Wednesday (posts Dec 23) stays on the current route; idx50 is NOT rejected - it gets one decisive re-test with the stronger judge, and becomes production from Thursday only if it wins
-(critic round 1 scored v1 6.8: 'rejects idx50 without the judge model it needs'. Fixed: the decision is now time-bound and conditional.)
+(critic r1 6.8: 'rejects idx50 without the judge it needs' -> made time-bound and conditional. critic r2 6.2: 'no error bars, pitch-corrected idx never tried, 4 st threshold arbitrary' -> round 3 run, bootstrap CIs added, threshold justified below.)
 Current route ("cur") = per-country designed reference (Qwen3 VoiceDesign, text only, nobody real) -> Chatterbox Turbo with tags,
 5-8 takes per line, Whisper gate + free Gemini listening pick (workflow voicecx3). Asem's complaint (Dec 21 3:12 AM): "the voices
 are still bad". Goal: find a FREE route that a blind judge clearly prefers AND that keeps each character's voice (the same
@@ -35,6 +35,24 @@ Round 2 (run 50777620216; flash-preview returned errors all run, so ONLY flash-l
 | idx50 | 5.53 | 4 | 9.1 | 4.23 st | 3.36 st |
 | idx25 | 5.47 | 2 | 5.0 | 2.57 st | 2.39 st |
 
+Round 3 (run 50790608699, critic asks, no new generation; flash-preview hit its audio quota, so flash-lite judged; new label seed):
+| route | line overall | best votes /12 | reel overall | paired diff vs cur [95% bootstrap CI] | shift vs current take |
+|---|---|---|---|---|---|
+| cur | 6.45 | 6 | 5.0 | - | 0 |
+| idx50 | 6.15 | 5 | 9.1 | -0.30 [-2.02, +1.45] | 3.36 st |
+| idxpc (round-1 idx takes pitch-shifted onto the current takes' pitch, formant kept) | 3.96 | 1 | 3.2 | -2.49 [-3.60, -0.91] | 0.27 st |
+
+Noise floor (bootstrap 95% CI of the paired difference vs cur, same request = same line/model/rep):
+- round 1 idx: flash-preview +2.85 [1.21, 4.30]; flash-lite +0.29 [-1.74, 2.38]; pooled +1.71 [0.36, 3.05]
+- round 1 qvc: pooled +1.24 [0.28, 2.11] but moves voices 6.1 st vs refs (same identity problem)
+- round 2 idx50 -0.21 [-2.19, 1.67]; round 3 idx50 -0.30 [-2.02, 1.45] -> two independent sessions, both a tie with cur.
+- Pitch correction (the critic's idea) makes idx clearly WORSE (-2.49, CI excludes 0): the acting win of idx came with the higher
+  pitch itself, so it cannot be kept while keeping the character's voice.
+
+Why 4 semitones: our casting rule already keeps different characters >= 3 st apart (Tuesday: Germany 103-125 Hz vs Turkey +2.5 st
+shift). A character moved by more than ~3-4 st lands on another character's pitch. The current takes themselves sit 3.5 st from
+their references on shouted lines, so 4 st = 'no further than today'.
+
 ## Why no switch
 1. The only clear win (idx, round 1) came from ONE judge model (flash-preview); the second model saw a tie, and the SAME idx files
    scored below current in round 2 (4.94 vs 5.74, reel 5.4 vs 9.1). A win that flips between sessions is not a win.
@@ -56,7 +74,7 @@ emotion x0.5, pitch-identity guard) is built and ready.
 - Otherwise stay on cur, and the next voice work is new source acting (not settings).
 
 ## Weak points (written to be argued with)
-- Judges are machines from one family; flash-preview (the more discriminating judge) was unavailable in round 2, so idx50 vs cur
+- Judges are machines from one family (no free non-Google audio judge exists in our toolset; a human check = Asem listening to the reels media:voicelab/wed_r1..r2/reel_*.wav); flash-preview (the more discriminating judge) was unavailable in round 2, so idx50 vs cur
   was never judged by it. Follow-up queued: rerun cur vs idx50 with flash-preview when its free quota resets (after 08:00 UTC).
 - 6 lines only; no human listeners (dropped by Asem's scope cut Dec 20).
 - The panel itself swings: cur reel 4.5 in round 1 vs 9.1 in round 2 with identical files.
