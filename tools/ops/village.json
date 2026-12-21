@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T02:23:34Z",
+ "updated": "2026-12-21T03:45:23Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -80,14 +80,17 @@
    ]
   },
   "strategist": {
-   "at": "2026-12-20T03:45:13Z",
+   "at": "2026-12-21T03:45:23Z",
    "doing": "Next check tomorrow 10:43 PM.",
-   "last": "Dec 19: billing fixed, renders back. Posted YT 2/3 (unverified), IG 3/4, TT 2/4.",
+   "last": "Dec 20: only teaser posted (Asem's call). Mon fully scheduled. Tue 0 scheduled yet, voicing now.",
    "needs_asem": null,
    "screen": [
-    "FIXED: GitHub runs work again",
-    "TT: 2 published Dec 19",
-    "YT tikka missed; YT quota out"
+    "Teaser live YT/IG/TT/story",
+    "Mon: YT3 IG2 TT1 scheduled",
+    "Tue: 0 scheduled, voicing now",
+    "review workflow failed (save)",
+    "YT quota out, settings unchecked",
+    "Try: check tree YT settings"
    ]
   },
   "mayor": {
