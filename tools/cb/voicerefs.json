@@ -52,7 +52,7 @@
    "window_st": 3,
    "tries": 6,
    "pick": "liveliest of 6 seeds within 3 st of 85 Hz (else closest), then shifted to 85 Hz",
-   "why": "Dec 20 night: listen panel called the judge/England flat; the old uk ref was designed as 'tired, dry' (ear 6.6, 5.6 st range, 89 Hz). Same deep 60s judge timbre (old uk 89 Hz) at 85 Hz so it sits >= 3 st under de (103 Hz) but a jolly/theatrical temperament. uk2's 'mid-low, quick cartoon pace' prompt came out 220-300 Hz."
+   "why": "Dec 20 night: listen panel called the judge/England flat; the old uk ref was designed as 'tired, dry' (ear 6.6, 5.6 st range, 89 Hz). Same deep 60s judge timbre (old uk 89 Hz) at 85 Hz so it sits >= 3 st under de (103 Hz) but a jolly/theatrical temperament. uk2's 'mid-low, quick cartoon pace' prompt came out 220-300 Hz. RESULT (run 50717945722): 224-304 Hz on all 6 seeds, stored ref ~190 Hz (1.6 st from USA). DO NOT USE uk3."
   }
  }
 }
