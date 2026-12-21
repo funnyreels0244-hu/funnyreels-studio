@@ -6,7 +6,8 @@ Chatterbox Turbo + lowercase tags) but MORE takes and a LISTENING pick:
   - the gated takes (max 5, best words first) go to a free Gemini model that LISTENS to them in one request (order
     shuffled) and scores each 1-10 as a voice director (human not TTS, energy fits, natural timing, no odd pauses);
     the highest listening score wins, ties -> lower WER. No Gemini (quota/error) -> old pick (WER, then liveliness).
-env: SLUG, TAKES, TAKES_MORE, GEMINI_API_KEY (optional)
+env: SLUG, TAKES, TAKES_MORE, GEMINI_API_KEY (optional), REDO="slug:0,2;slug2:5" (re-voice only these lines,
+     keep the rest from /tmp/prev/<slug>/ = the previous voicecx3 output)
 in: eps/<slug>.json, /tmp/vrefs/<code>.wav   out: /tmp/cbaudio_cx/<slug>/lineNN.wav + report.json + ref_<who>.wav"""
 import base64, inspect, json, os, random, shutil, sys, time
 import numpy as np, soundfile as sf, torch
@@ -35,6 +36,11 @@ sig = inspect.signature(model.generate).parameters
 from faster_whisper import WhisperModel
 asr = WhisperModel("base.en", device="cpu", compute_type="int8")
 ep = json.load(open(f"eps/{SLUG}.json")); RET = set(ep.get("retake", []))
+REDO = {k: {int(x) for x in v.split(",") if x.strip()} for k, v in
+        (p.split(":", 1) for p in os.environ.get("REDO", "").split(";") if ":" in p)}
+prev = {}
+if SLUG in REDO and os.path.exists(f"/tmp/prev/{SLUG}/report.json"):
+    prev = {l["i"]: l for l in json.load(open(f"/tmp/prev/{SLUG}/report.json"))["lines"]}
 refs = {}
 for who, c in ep["cast"].items():
     refs[who] = f"/tmp/vrefs/{c['ref']}.wav"; shutil.copy(refs[who], f"{OUT}/ref_{who}.wav")
@@ -73,6 +79,10 @@ def listen_pick(ln, cand):
 
 
 for i, ln in enumerate(ep["lines"]):
+    if SLUG in REDO and i not in REDO[SLUG] and os.path.exists(f"/tmp/prev/{SLUG}/line{i:02d}.wav"):
+        shutil.copy(f"/tmp/prev/{SLUG}/line{i:02d}.wav", f"{OUT}/line{i:02d}.wav")
+        old = dict(prev.get(i, {"i": i, "who": ln["who"], "wer": 0.0})); old["kept"] = True; rep["lines"].append(old)
+        print(SLUG, i, "kept from previous run", flush=True); continue
     text = ln.get("tts") or ln["text"]
     check = strip_tags(ln.get("tts") or ln["text"]).replace("...", " ")
     n = MORE if i in RET else TAKES; takes = []

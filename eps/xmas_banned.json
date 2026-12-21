@@ -28,11 +28,11 @@
  },
  "cast": {
   "eng": {
-   "ref": "uk",
+   "ref": "uk_live",
    "flag": "en",
    "slot": "left",
    "name": "ENGLAND",
-   "voice": "designed:uk"
+   "voice": "designed:uk_live"
   },
   "ma": {
    "ref": "ma",
