@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-21T16:53:08Z",
+ "updated": "2026-12-21T17:23:27Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -170,12 +170,12 @@
    "last": "2 new debates, 4 closed (retired 2D, not 9.5 passes), 11 still open",
    "needs_asem": null,
    "screen": [
-    "factory \u00b7 xmas_kfc \u00b7 9.5: real loser (USA), true 1974 ad + lie receipt",
-    "factory \u00b7 xmas_yulelads \u00b7 8.5: loser is the judge, no fanbase loses",
-    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Turkey-vs-Italy bones fight",
-    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9",
-    "factory \u00b7 xmas_cokesanta \u00b7 9: 1881 Nast Santa was B&W",
-    "comments \u00b7 YT settings check on xmas_tree \u00b7 9: due before noon ET"
+    "factory · xmas_kfc · 9.5: real loser (USA), true 1974 ad + lie receipt",
+    "factory · xmas_yulelads · 8.5: loser is the judge, no fanbase loses",
+    "factory · xmas_whatif_nicholas · 8.5: skips the real Turkey-vs-Italy bones fight",
+    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9",
+    "factory · xmas_cokesanta · 9: 1881 Nast Santa was B&W",
+    "comments · YT settings check on xmas_tree · 9: due before noon ET"
    ],
    "good": [
     "Mon/Tue xmas posts all 8.5+ (Christmas bar)",
@@ -189,17 +189,17 @@
    "looks_bad": []
   },
   "backup": {
-   "at": "2026-12-21T14:23:44Z",
-   "doing": "next check 12:22 PM ET",
+   "at": "2026-12-21T17:23:27Z",
+   "doing": "next check 3:22 PM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "all workers ran OK on schedule",
-    "Actions: nothing stuck; last renders ok",
-    "Mon-Wed: 20 Metricool posts, no dupes",
-    "Tue+Wed mp4s rendered (cc2/)",
-    "watch: Dec 24 not built, factory off",
-    "emergency off"
+    "Mon: YT 10:00 + IG 12:00 tree PUBLISHED (Metricool)",
+    "13:00/18:00 YT, 18:00 IG+TT pending in Metricool",
+    "Tue+Wed all scheduled, renders in cc2/ present",
+    "voicewed3 fail 11:28Z superseded (Wed rendered+queued)",
+    "all worker runs succeeded; factory disabled on purpose",
+    "village.json 10.7KB > 6KB limit (not mine to trim)"
    ]
   },
   "growthlab": {
@@ -208,7 +208,7 @@
    "last": "#1: check YT embeddable+public stats on Mon Metricool uploads (2 & 24 views vs 1,020 median)",
    "needs_asem": null,
    "screen": [
-    "1\u2605 YT upload settings check",
+    "1★ YT upload settings check",
     "2 settle 8.5 vs 9.5 gate (Asem)",
     "3 TikTok 60s+ court sessions"
    ]
