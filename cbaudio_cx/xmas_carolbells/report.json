@@ -1,0 +1,1283 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "ua": "ua",
+  "us": "us",
+  "pl": "pl"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "ua",
+   "tts": "carol of the bells has zero bells, it's about a bird!",
+   "text": "carol of the bells has zero bells, it's about a bird!",
+   "heard": "Carol of the Bells has zero bells. It's about a bird.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 6.6,
+    "energy": 6.3,
+    "timing": 6.7,
+    "overall": 6.6,
+    "note": "Best balance of natural timing and character inflection.",
+    "model": "gemini-3.7-flash"
+   },
+   "audio_s": 3.96,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.86,
+     "audio_s": 4.2,
+     "cpu_s": 21.1,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false,
+     "listen": {
+      "human": 5.0,
+      "energy": 5.3,
+      "timing": 4.8,
+      "overall": 5.0,
+      "note": "Slightly disjointed rhythm around the final phrase.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.03,
+     "audio_s": 3.96,
+     "cpu_s": 10.2,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false,
+     "listen": {
+      "human": 6.6,
+      "energy": 6.3,
+      "timing": 6.7,
+      "overall": 6.6,
+      "note": "Best balance of natural timing and character inflection.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.33,
+     "audio_s": 3.6,
+     "cpu_s": 9.5,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false,
+     "listen": {
+      "human": 6.4,
+      "energy": 6.5,
+      "timing": 6.3,
+      "overall": 6.4,
+      "note": "Lively cartoon pace with a smooth, natural delivery.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 4.56,
+     "cpu_s": 11.5,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false,
+     "listen": {
+      "human": 4.5,
+      "energy": 4.6,
+      "timing": 4.1,
+      "overall": 4.3,
+      "note": "Noticeable robotic pauses that break sentence flow.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.26,
+     "audio_s": 3.68,
+     "cpu_s": 9.9,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false,
+     "listen": {
+      "human": 6.1,
+      "energy": 5.9,
+      "timing": 6.2,
+      "overall": 6.1,
+      "note": "Clean and neutral articulation, though slightly plain.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.61,
+     "audio_s": 4.6,
+     "cpu_s": 11.8,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.09,
+     "audio_s": 3.88,
+     "cpu_s": 10.3,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.59,
+     "audio_s": 4.64,
+     "cpu_s": 11.8,
+     "heard": "Carol of the Bells has zero bells. It's about a bird.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "tts": "[angry] objection! bells are right there in the name!",
+   "text": "objection! bells are right there in the name!",
+   "heard": "Objection. Bells are right there in the name.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 6.7,
+    "energy": 6.5,
+    "timing": 6.6,
+    "overall": 6.6,
+    "note": "Balanced delivery with natural flow and the most convincing inflection.",
+    "model": "gemini-3.7-flash"
+   },
+   "audio_s": 2.44,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.86,
+     "audio_s": 2.8,
+     "cpu_s": 7.8,
+     "heard": "Objection. Bells are right there in the name.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 5.7,
+      "timing": 5.5,
+      "overall": 5.6,
+      "note": "A bit abrupt on the phrasing with uneven rhythm toward the end.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.03,
+     "audio_s": 2.64,
+     "cpu_s": 7.4,
+     "heard": "Objection. Bells are right there in the name.",
+     "bad": false,
+     "listen": {
+      "human": 6.4,
+      "energy": 6.3,
+      "timing": 6.2,
+      "overall": 6.3,
+      "note": "Brisk cartoon cadence with solid clarity and comedic timing.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.375,
+     "live": 7.0,
+     "wps": 2.6,
+     "audio_s": 3.08,
+     "cpu_s": 8.3,
+     "heard": "Objection!  The L's are right there in the name.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.74,
+     "audio_s": 2.92,
+     "cpu_s": 7.9,
+     "heard": "Objection. Bells are right there in the name.",
+     "bad": false,
+     "listen": {
+      "human": 6.1,
+      "energy": 5.4,
+      "timing": 5.8,
+      "overall": 5.7,
+      "note": "Adequately neutral, though delivery feels slightly flat and restrained.",
+      "model": "gemini-3.7-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.28,
+     "audio_s": 2.44,
+     "cpu_s": 7.1,
+     "heard": "Objection. Bells are right there in the name.",
+     "bad": false,
+     "listen": {
+      "human": 6.7,
+      "energy": 6.5,
+      "timing": 6.6,
+      "overall": 6.6,
+      "note": "Balanced delivery with natural flow and the most convincing inflection.",
+      "model": "gemini-3.7-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "pl",
+   "tts": "[dramatic] order! ukraine, prove it.",
+   "text": "order! ukraine, prove it.",
+   "heard": "Order. Ukraine. Prove it.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.0,
+    "timing": 9.0,
+    "overall": 8.7,
+    "note": "Strong, clear delivery with great pacing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.32,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.25,
+     "live": 9.4,
+     "wps": 1.47,
+     "audio_s": 2.72,
+     "cpu_s": 7.5,
+     "heard": "Order. Ocrain. Prove it.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "A bit too drawn out on the pause.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.25,
+     "live": 4.2,
+     "wps": 1.37,
+     "audio_s": 2.92,
+     "cpu_s": 7.7,
+     "heard": "Order. Ocrain. Prove it.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Good authoritative tone, fits the neutral judge persona well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.5,
+     "live": 8.8,
+     "wps": 1.47,
+     "audio_s": 2.72,
+     "cpu_s": 7.3,
+     "heard": "Order who crane prove it.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.72,
+     "audio_s": 2.32,
+     "cpu_s": 6.8,
+     "heard": "Order. Ukraine. Prove it.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.0,
+      "timing": 9.0,
+      "overall": 8.7,
+      "note": "Strong, clear delivery with great pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.25,
+     "live": 2.9,
+     "wps": 1.37,
+     "audio_s": 2.92,
+     "cpu_s": 7.8,
+     "heard": "Order. Ocrain. Prove it.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "ua",
+   "tts": "it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year!",
+   "text": "it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year!",
+   "heard": "It's our song, Cedric, 1916, a little swallow singing about a rich new year.",
+   "wer": 0.062,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "Best flow, most natural feeling and timing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 6.12,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.16,
+     "audio_s": 7.4,
+     "cpu_s": 17.1,
+     "heard": "It's our song, Sheejick.  1916, a little swallow singing about a rich new year.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.0,
+      "overall": 7.5,
+      "note": "Pacing on the year feels slightly elongated.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.55,
+     "audio_s": 6.28,
+     "cpu_s": 15.8,
+     "heard": "It's our song, Sheidrick, 1916, a little swallow singing about a rich new year.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit similar to take 1, slightly less punchy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.48,
+     "audio_s": 6.44,
+     "cpu_s": 15.3,
+     "heard": "It's our song, Sheidrick. 1916, a little swallow singing about a rich new year.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Very natural cadence and warm tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.61,
+     "audio_s": 6.12,
+     "cpu_s": 14.2,
+     "heard": "It's our song, Cedric, 1916, a little swallow singing about a rich new year.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "Best flow, most natural feeling and timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.58,
+     "audio_s": 6.2,
+     "cpu_s": 14.5,
+     "heard": "It's our song, Shudrick, 1916, a little swallow singing about a rich new year.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery, good neutral tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.4,
+     "audio_s": 6.68,
+     "cpu_s": 15.4,
+     "heard": "It's our song, Sheidrick, 1916, a little swallow singing about a rich new year.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.44,
+     "audio_s": 6.56,
+     "cpu_s": 15.3,
+     "heard": "It's our song, Shudrick. 1916, a little swallow singing about a rich new year.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.062,
+     "live": 10.0,
+     "wps": 2.16,
+     "audio_s": 7.4,
+     "cpu_s": 16.5,
+     "heard": "It's our song, Sheidrick. 1916, a little swallow singing about a rich new year.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "ua",
+   "tts": "my choir brought it to new york in nineteen twenty two!",
+   "text": "my choir brought it to new york in nineteen twenty two!",
+   "heard": "My choir brought it to New York in 1922.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 8.8,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "The most natural and dynamic performance of the lot.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.8,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.89,
+     "audio_s": 3.8,
+     "cpu_s": 9.9,
+     "heard": "My choir brought it to New York in 1922.",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 8.8,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "The most natural and dynamic performance of the lot.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 2.96,
+     "audio_s": 3.72,
+     "cpu_s": 9.7,
+     "heard": "My choir brought it to New York in 1922.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit more monotone, but still believable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.35,
+     "audio_s": 3.28,
+     "cpu_s": 8.9,
+     "heard": "My choir brought it to New York in 1922.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Very clear and expressive, great comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 3.35,
+     "audio_s": 3.28,
+     "cpu_s": 8.7,
+     "heard": "My Choir brought it to New York in 1922.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery with good energy, natural flow.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.8,
+     "wps": 3.24,
+     "audio_s": 3.4,
+     "cpu_s": 9.2,
+     "heard": "My choir brought it to New York in 1922.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Consistent and fits the neutral yet fun cartoon tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ua",
+   "tts": "then in nineteen thirty six, an american wrote english words. about bells.",
+   "text": "then in nineteen thirty six, an american wrote english words. about bells.",
+   "heard": "Then in 1936, an American wrote English words about bells.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.5,
+    "timing": 9.0,
+    "overall": 8.5,
+    "note": "Very natural pause structure and fitting neutral tone.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 5.68,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.0,
+     "audio_s": 6.0,
+     "cpu_s": 14.0,
+     "heard": "Then in 1936 an American wrote English words about bells.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Good delivery, natural cadence and neutral feel.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.4,
+     "audio_s": 5.0,
+     "cpu_s": 12.5,
+     "heard": "Then in 1936 an American wrote English words about bells.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "Pacing is a bit rushed in the middle clause.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.38,
+     "audio_s": 5.04,
+     "cpu_s": 12.7,
+     "heard": "Then in 1936 an American wrote English words about bells.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.0,
+      "timing": 8.2,
+      "overall": 8.0,
+      "note": "Solid take, good clarity throughout.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.33,
+     "audio_s": 5.16,
+     "cpu_s": 12.6,
+     "heard": "Then in 1936 an American wrote English words about bells.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Slightly robotic emphasis on dates, but acceptable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.11,
+     "audio_s": 5.68,
+     "cpu_s": 13.4,
+     "heard": "Then in 1936, an American wrote English words about bells.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 9.0,
+      "overall": 8.5,
+      "note": "Very natural pause structure and fitting neutral tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "tts": "...wait. the bells were me.",
+   "text": " wait. the bells were me.",
+   "heard": "Wait, the bells were me.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Best comedic timing on the realization.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.8,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.23,
+     "audio_s": 2.24,
+     "cpu_s": 6.7,
+     "heard": "Wait, the bells were me.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Clear and steady, works well for a neutral tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 1.8,
+     "cpu_s": 5.8,
+     "heard": "Wait, the bells were me.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Best comedic timing on the realization.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.98,
+     "audio_s": 2.52,
+     "cpu_s": 7.2,
+     "heard": "Wait, the bells were me.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit more rushed on the ellipsis, but decent.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.2,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 6.6,
+     "heard": "Wait, the bills were me.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.4,
+     "audio_s": 2.08,
+     "cpu_s": 6.5,
+     "heard": "Wait, the bells were me.  //",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.4,
+     "audio_s": 2.08,
+     "cpu_s": 6.2,
+     "heard": "Wait, the bells were me.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery, good pause before the reveal.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 6.5,
+     "heard": "Wait, the bells were me.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "Slightly weird emphasis on the word 'me'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.72,
+     "audio_s": 1.84,
+     "cpu_s": 5.9,
+     "heard": "Wait, the bells were me.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "pl",
+   "tts": "[dramatic] ruling! the song is ukrainian. the bells are american.",
+   "text": "ruling! the song is ukrainian. the bells are american.",
+   "heard": "Ruling, the song is Ukrainian, the bells are American.  //  //",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.0,
+    "timing": 9.0,
+    "overall": 8.5,
+    "note": "Very crisp voice acting, great comedic deadpan timing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 4.84,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.03,
+     "audio_s": 4.44,
+     "cpu_s": 10.9,
+     "heard": "Ruling the song is Ukrainian, the bells are American.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Clean and professional, fits the neutral tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 1.86,
+     "audio_s": 4.84,
+     "cpu_s": 11.8,
+     "heard": "Ruling, the song is Ukrainian, the bells are American.  //  //",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.0,
+      "timing": 9.0,
+      "overall": 8.5,
+      "note": "Very crisp voice acting, great comedic deadpan timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 1.84,
+     "audio_s": 4.88,
+     "cpu_s": 11.7,
+     "heard": "Ruling, the song is Ukrainian, the bells are American.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit drier delivery, but decent cadence.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 1.8,
+     "audio_s": 5.0,
+     "cpu_s": 11.8,
+     "heard": "Ruling the song is Ukrainian, the bells are American.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Good pacing and neutral judicial feel.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 1.77,
+     "audio_s": 5.08,
+     "cpu_s": 12.5,
+     "heard": "Ruling, the song is Ukrainian, the bells are American.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery, flows nicely.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "tts": "fine. but my version made it into the movies!",
+   "text": "fine. but my version made it into the movies!",
+   "heard": "Fine, but my version made it into the movies.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.6,
+    "energy": 7.8,
+    "timing": 8.2,
+    "overall": 8.2,
+    "note": "Best blend of snark and character energy.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.04,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.96,
+     "audio_s": 3.04,
+     "cpu_s": 11.4,
+     "heard": "Fine, but my version made it into the movies.",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 7.8,
+      "timing": 8.2,
+      "overall": 8.2,
+      "note": "Best blend of snark and character energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 3.21,
+     "audio_s": 2.8,
+     "cpu_s": 14.4,
+     "heard": "Fine, but my version made it into the movies.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery, good attitude.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 3.12,
+     "audio_s": 2.88,
+     "cpu_s": 12.0,
+     "heard": "Fine, but my version made it into the movies.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.2,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Clean audio and good cadence.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 2.85,
+     "audio_s": 3.16,
+     "cpu_s": 8.6,
+     "heard": "Fine, but my version made it into the movies.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit more punchy, works well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 3.0,
+     "audio_s": 3.0,
+     "cpu_s": 16.6,
+     "heard": "Fine, but my version made it into the movies.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "Standard read, slightly lower energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "pl",
+   "tts": "...is that bird singing it better than both of you?",
+   "text": " is that bird singing it better than both of you?",
+   "heard": "Is that bird singing it better than both of you?",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.8,
+    "energy": 7.0,
+    "timing": 9.2,
+    "overall": 8.5,
+    "note": "Best overall inflection, sounds very natural and engaging.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.96,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 5.9,
+     "wps": 3.29,
+     "audio_s": 3.04,
+     "cpu_s": 8.4,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 3.85,
+     "audio_s": 2.6,
+     "cpu_s": 7.4,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 6.5,
+      "timing": 9.0,
+      "overall": 8.0,
+      "note": "Solid and natural delivery, fits the neutral tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.6,
+     "wps": 3.38,
+     "audio_s": 2.96,
+     "cpu_s": 8.1,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.0,
+     "wps": 3.38,
+     "audio_s": 2.96,
+     "cpu_s": 7.9,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 7.0,
+      "timing": 9.2,
+      "overall": 8.5,
+      "note": "Best overall inflection, sounds very natural and engaging.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 3.62,
+     "audio_s": 2.76,
+     "cpu_s": 7.7,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.0,
+      "timing": 8.5,
+      "overall": 7.5,
+      "note": "A bit similar to take one, slightly less punchy delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 3.73,
+     "audio_s": 2.68,
+     "cpu_s": 7.6,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 5.5,
+      "timing": 8.0,
+      "overall": 7.0,
+      "note": "A bit flat in inflection compared to the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 3.68,
+     "audio_s": 2.72,
+     "cpu_s": 7.5,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 6.5,
+      "timing": 8.8,
+      "overall": 8.0,
+      "note": "Good pacing, reads well for a neutral judge.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.5,
+     "wps": 4.03,
+     "audio_s": 2.48,
+     "cpu_s": 7.2,
+     "heard": "Is that bird singing it better than both of you?",
+     "bad": false
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.21,
+ "flagged": []
+}
