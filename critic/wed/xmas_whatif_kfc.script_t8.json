@@ -1,0 +1,23 @@
+{
+ "score": 8.8,
+ "verdict": "Fast-paced, highly visual, and well-sourced, but the opening line doesn't quite match the required clash and the loop transition relies on dialogue logic rather than a visual match.",
+ "arguments_against": [
+  "The opening line 'japan! your christmas chicken ends today!' is an attack rather than an undeniable claim or direct thematic clash.",
+  "The loop relies on a cognitive flip-flop rather than an identical visual framing, which breaks the seamless rewatch illusion slightly.",
+  "At 28.7 seconds, it pushes the upper limit for a short-form video before retention usually drops off."
+ ],
+ "rule_breaks": [
+  "rule 1 + line 0: 'japan! your christmas chicken ends today!' is an aggressive declaration/threat rather than a bold general claim or clash.",
+  "rule 4 + line 11: the loop jumps from USA pulling the lever back to the exact frame 0 action, but line 11's text ('bring back the chicken') contradicts the immediate reset to line 0's dialogue ('ends today!')."
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Change line 0 to a stark factual or thematic clash like 'japan makes billions on christmas chicken, and it has to stop.'",
+  "Adjust line 11 to match frame 0's exact dialogue setup so the loop flows seamlessly without a conversational mismatch."
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t8"
+}
