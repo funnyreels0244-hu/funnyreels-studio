@@ -26,10 +26,11 @@ function glassMap() {   // our own plotting map; the sleigh gets drawn in on lin
     x.fillStyle = '#9fe0ff'; x.font = `${Wd * 0.03}px Anton`; x.textAlign = 'center'; x.fillText('NORTH POLE', Wd * 0.47, Hd * 0.07);
     if (k > 0) {   // dashed route from the pole + a drawn sleigh at its head
       const n = 40, m = Math.max(1, Math.round(n * k)); x.setLineDash([16, 12]); x.strokeStyle = '#ff5a5a'; x.lineWidth = 8; x.beginPath();
-      let px = 0, py = 0; for (let i = 0; i <= m; i++) { const u = i / n; px = Wd * (0.47 - 0.12 * u + 0.05 * Math.sin(u * 5)); py = Hd * (0.1 + 0.55 * u); i ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke(); x.setLineDash([]);
-      x.save(); x.translate(px, py); x.scale(1.7, 1.7); x.strokeStyle = '#ffd23f'; x.lineWidth = 7; x.lineCap = 'round';
+      let px = 0, py = 0; for (let i = 0; i <= m; i++) { const u = i / n; px = Wd * (0.47 - 0.02 * u + 0.05 * Math.sin(u * 5)); py = Hd * (0.1 + 0.55 * u); i ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke(); x.setLineDash([]);
+      x.save(); x.translate(px, py); x.scale(2.0, 2.0); x.strokeStyle = '#ffd23f'; x.lineWidth = 7; x.lineCap = 'round'; x.lineJoin = 'round';
+      x.fillStyle = '#d6262e'; x.beginPath(); x.moveTo(-44, -28); x.lineTo(-40, 6); x.lineTo(34, 6); x.lineTo(46, -20); x.lineTo(24, -12); x.lineTo(-14, -12); x.lineTo(-22, -28); x.closePath(); x.fill(); x.stroke();
+      x.fillStyle = '#b5773a'; x.beginPath(); x.ellipse(-26, -36, 17, 15, 0, 0, 7); x.fill(); x.stroke();
       x.beginPath(); x.moveTo(-60, 0); x.quadraticCurveTo(-70, 30, -30, 30); x.lineTo(40, 30); x.quadraticCurveTo(60, 30, 66, 14); x.stroke();
-      x.beginPath(); x.moveTo(-40, 0); x.lineTo(30, 0); x.lineTo(40, -26); x.lineTo(-40, -26); x.closePath(); x.stroke();
       for (let r = 0; r < 3; r++) { x.beginPath(); x.moveTo(80 + r * 46, -10); x.lineTo(100 + r * 46, -34); x.moveTo(92 + r * 46, -22); x.lineTo(112 + r * 46, -40); x.stroke(); }
       x.restore();
     }
@@ -134,6 +135,7 @@ export default {
     const hs = st.ph.userData.handset; hs.position.set(0.1 * lift, 0.55 + 0.6 * lift, -0.05 - 1.05 * lift); hs.rotation.set(0, 0, 1.4 * lift);
     // map: sleigh drawn in during line 5, then stays (blinks a dot from line 7)
     const mk = i >= 5 ? smooth(c.W(5, /drew/), c.EN(5) - 0.2, t) : 0; st.map.userData.draw(mk, today && (t % 0.6) < 0.3);
+    st.sign.visible = !(t < 1.5 || t > c.T - 0.75 || (sh.today && t > c.W(7, /1958/) - 0.05));   // never behind the hook title or the 1958 stamp
     st.lamp.visible = !!sh.alarm ? (t % 0.4) < 0.22 : true; st.lamp.material.color.set(sh.alarm ? 0xff3030 : 0x5a1a1a);
     st.rd.userData.update(t, i >= 8 && i <= 9 ? [0.05, -0.35] : (i >= 10 ? [0.0, 0.0] : null));
     const empty = i >= 10; st.ck.visible = !empty; st.ck0.visible = empty; st.lefthat.visible = empty;
@@ -151,7 +153,7 @@ export default {
     if (sh.card || sh.map) return { yb: 1560, cx: 540 };
     if (sh.kid) return i === 1 ? { yb: 1560, cx: 540, name: 'KID ON THE PHONE', chipC: '#D6262E', bg: '#fff9d6' } : { yb: 1560, cx: 540 };
     if (sh.radar || sh.plate) return { yb: 1560, cx: 540 };
-    if (sh.hatshot) return { yb: 470, cx: 540 };
+    if (sh.hatshot) return { yb: 900, cx: 540 };
     if (sh.alarm) return { yb: 1500, cx: 540 };
     return null;
   },
