@@ -1,0 +1,1383 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us",
+  "kid": "kid",
+  "ca": "ca"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "nobody ever calls this secret military line!",
+   "text": "nobody ever calls this secret military line!",
+   "heard": "Nobody ever calls this secret military line.",
+   "wer": 0.0,
+   "picked": 7,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.7,
+    "energy": 8.5,
+    "timing": 8.8,
+    "overall": 8.6,
+    "note": "Great comedic punch and energy.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.68,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.143,
+     "live": 8.1,
+     "wps": 2.57,
+     "audio_s": 2.72,
+     "cpu_s": 18.1,
+     "heard": "Nobody ever calls the secret military line.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 7.7,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.7,
+      "note": "Slightly flatter tone than the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 8.5,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Solid delivery with good confidence.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 2.3,
+     "audio_s": 3.04,
+     "cpu_s": 8.7,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.4,
+     "audio_s": 2.92,
+     "cpu_s": 8.4,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 8.0,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.3,
+      "overall": 8.1,
+      "note": "Good emphasis on 'EVER'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.57,
+     "audio_s": 2.72,
+     "cpu_s": 7.8,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit more casual, decent read.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 8.3,
+     "heard": "Nobody ever calls this secret military line.",
+     "bad": false,
+     "listen": {
+      "human": 8.7,
+      "energy": 8.5,
+      "timing": 8.8,
+      "overall": 8.6,
+      "note": "Great comedic punch and energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "kid",
+   "tts": "...hi santa! i've been really good!",
+   "text": " hi santa! i've been really good!",
+   "heard": "Hi, Sonna! I've been really good!",
+   "wer": 0.143,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 9.2,
+    "overall": 9.0,
+    "note": "Cute, bubbly, and sounds very natural for a kid character.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.143,
+     "live": 8.4,
+     "wps": 2.16,
+     "audio_s": 3.24,
+     "cpu_s": 9.5,
+     "heard": "Hey Santa, I've been really good.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.429,
+     "live": 8.8,
+     "wps": 2.13,
+     "audio_s": 3.28,
+     "cpu_s": 9.3,
+     "heard": "He sent down! I've been really good!",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.27,
+     "audio_s": 3.08,
+     "cpu_s": 9.0,
+     "heard": "Hi Santa! I've been really good!",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 7.0,
+      "timing": 7.0,
+      "overall": 6.8,
+      "note": "Slightly forced delivery, sounds more like a standard text-to-speech tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.857,
+     "live": 7.5,
+     "wps": 2.24,
+     "audio_s": 3.12,
+     "cpu_s": 9.4,
+     "heard": "He's so bad. I think really good.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.143,
+     "live": 9.1,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 8.6,
+     "heard": "Hi, Sonna! I've been really good!",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 9.2,
+      "overall": 9.0,
+      "note": "Cute, bubbly, and sounds very natural for a kid character.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.286,
+     "live": 8.8,
+     "wps": 2.3,
+     "audio_s": 3.04,
+     "cpu_s": 8.8,
+     "heard": "He's Santa! I've been really good!",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.429,
+     "live": 9.6,
+     "wps": 2.65,
+     "audio_s": 2.64,
+     "cpu_s": 8.3,
+     "heard": "His Santa, I went really good.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.143,
+     "live": 8.6,
+     "wps": 2.4,
+     "audio_s": 2.92,
+     "cpu_s": 8.6,
+     "heard": "Hey Santa, I've been really good.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.5,
+      "note": "A bit more generic sounding, but still decent energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "ca",
+   "tts": "true story. in fifty five, a sears ad told kids, call santa!",
+   "text": "true story. in fifty five, a sears ad told kids, call santa!",
+   "heard": "True story, in 55, a Sears ad told kids,  call Santa.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 9.0,
+    "timing": 8.5,
+    "overall": 9.0,
+    "note": "Great cartoon energy and good emphasis on 'Santa!'.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 5.16,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.9,
+     "wps": 2.56,
+     "audio_s": 4.68,
+     "cpu_s": 12.4,
+     "heard": "True story, in 55, a Sears ad told kids call Santa.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "A bit rushed in the middle, sounds slightly robotic.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.33,
+     "audio_s": 5.16,
+     "cpu_s": 13.3,
+     "heard": "True story, in 55, a Sears ad told kids, call Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit flat on the energy, but sounds natural.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.17,
+     "audio_s": 5.52,
+     "cpu_s": 14.0,
+     "heard": "True story, in 55, a Sears ad told kids,  call Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Decent, but a bit understated for a cartoon character.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.33,
+     "audio_s": 5.16,
+     "cpu_s": 13.5,
+     "heard": "True story, in 55, a Sears ad told kids,  call Santa.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 9.0,
+      "timing": 8.5,
+      "overall": 9.0,
+      "note": "Great cartoon energy and good emphasis on 'Santa!'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.083,
+     "live": 10.0,
+     "wps": 2.48,
+     "audio_s": 4.84,
+     "cpu_s": 12.9,
+     "heard": "True story, in 55 a Sears ad told kids, calls Santa.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Solid delivery, very clean pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "ca",
+   "tts": "the story goes, it rang air defense command.",
+   "text": "the story goes, it rang air defense command.",
+   "heard": "The story goes, it rang Air Defense Command.  //",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Good natural delivery, fits the neutral tone well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.67,
+     "audio_s": 3.0,
+     "cpu_s": 8.6,
+     "heard": "The story goes, it rang Air Defense Command.  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Good natural delivery, fits the neutral tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.5,
+     "audio_s": 3.2,
+     "cpu_s": 9.1,
+     "heard": "The story goes, it rang Air Defense Command.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.2,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit more animated, but slightly abrupt pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.8,
+     "wps": 2.78,
+     "audio_s": 2.88,
+     "cpu_s": 8.9,
+     "heard": "The story goes, it rang Air Defense Command.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid take, good flow.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.375,
+     "live": 9.3,
+     "wps": 3.03,
+     "audio_s": 2.64,
+     "cpu_s": 7.8,
+     "heard": "It was to the story goes, it rang Air Defense Command.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 3.12,
+     "cpu_s": 8.7,
+     "heard": "The story goes, it rang Air Defense Command.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.8,
+      "timing": 7.5,
+      "overall": 7.6,
+      "note": "A bit mechanical in the middle.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "tts": "...so i went, ho ho ho! yes, this is santa!",
+   "text": " so i went, ho ho ho! yes, this is santa!",
+   "heard": "So I went ho ho ho. Yes, this is Santa.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Best balance of cartoon energy and natural flow.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.68,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.43,
+     "audio_s": 4.12,
+     "cpu_s": 11.3,
+     "heard": "So I went ho ho ho. Yes, this is Santa.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.38,
+     "audio_s": 4.2,
+     "cpu_s": 11.5,
+     "heard": "So I went ho ho ho. Yes, this is Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "A bit monotone, lacks excitement.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 2.84,
+     "audio_s": 3.52,
+     "cpu_s": 9.8,
+     "heard": "So I went, ho ho ho, yes this is Santa.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.69,
+     "audio_s": 3.72,
+     "cpu_s": 10.5,
+     "heard": "So I went...  Ho ho ho! Yes, this is Santa!  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit stiff on the delivery, but sounds natural.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.72,
+     "audio_s": 3.68,
+     "cpu_s": 10.5,
+     "heard": "So I went ho ho ho. Yes, this is Santa.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Best balance of cartoon energy and natural flow.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.45,
+     "audio_s": 4.08,
+     "cpu_s": 11.0,
+     "heard": "So I went, ho ho ho. Yes, this is Santa.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.53,
+     "audio_s": 3.96,
+     "cpu_s": 10.7,
+     "heard": "So I went, ho ho ho, yes this is Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 9.0,
+      "timing": 6.5,
+      "overall": 7.5,
+      "note": "Too much over-the-top energy, loses the neutral feel.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.1,
+     "audio_s": 4.76,
+     "cpu_s": 12.6,
+     "heard": "So I went ho ho ho. Yes, this is Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 7.0,
+      "overall": 7.5,
+      "note": "Good energy on the laughter, but the pacing is a bit broken.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "ca",
+   "tts": "then his team drew santa's sleigh on the defense map!",
+   "text": "then his team drew santa's sleigh on the defense map!",
+   "heard": "Then his team drew Santa's sleigh on the defense map.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.3,
+    "note": "Solid and natural delivery.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.6,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.67,
+     "audio_s": 3.0,
+     "cpu_s": 8.7,
+     "heard": "Then his team drew Santa's sleigh on the defense map.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.7,
+      "note": "Slightly rushed.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 3.06,
+     "audio_s": 3.6,
+     "cpu_s": 9.9,
+     "heard": "Then his team drew Santa's sleigh on the defense map.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Solid and natural delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.182,
+     "live": 10.0,
+     "wps": 3.57,
+     "audio_s": 3.08,
+     "cpu_s": 8.9,
+     "heard": "Then his team drew Santas' sleigh on the defense map.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.09,
+     "audio_s": 3.56,
+     "cpu_s": 10.5,
+     "heard": "Then his team drew Santa's sleigh on the defense map.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit flat compared to take 1.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.5,
+     "wps": 3.62,
+     "audio_s": 3.04,
+     "cpu_s": 8.7,
+     "heard": "Then his team drew Santa's sleigh on the defense map.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Good pacing and energy.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "tts": "and we told the press we'd track and guard santa!",
+   "text": "and we told the press we'd track and guard santa!",
+   "heard": "And we told the press we track and guard Santa.",
+   "wer": 0.111,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Very crisp delivery, excellent pacing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.04,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.111,
+     "live": 9.2,
+     "wps": 2.96,
+     "audio_s": 3.04,
+     "cpu_s": 8.7,
+     "heard": "And we told the press we track and guard Santa.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Very crisp delivery, excellent pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.111,
+     "live": 9.9,
+     "wps": 3.36,
+     "audio_s": 2.68,
+     "cpu_s": 7.9,
+     "heard": "And we told the press we'd tracking guard Santa.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "Slightly flatter tone than the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 3.0,
+     "audio_s": 3.0,
+     "cpu_s": 8.7,
+     "heard": "And we told the press we'd track and guard Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit more rushed at the end, but still works.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.111,
+     "live": 9.3,
+     "wps": 3.0,
+     "audio_s": 3.0,
+     "cpu_s": 8.6,
+     "heard": "And we told the press we track and guard Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Good emphasis on 'track and guard'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.7,
+     "wps": 3.36,
+     "audio_s": 2.68,
+     "cpu_s": 8.1,
+     "heard": "And we told the press we'd track and guard Santa.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid, natural delivery with good neutral tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "ca",
+   "tts": "since nineteen fifty eight, that's norad. america and canada.",
+   "text": "since nineteen fifty eight, that's norad. america and canada.",
+   "heard": "since 1958 that's NORUD, America and Canada.",
+   "wer": 0.111,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.6,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.2,
+    "note": "Very strong take with great emphasis on 'America' and 'Canada'.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.72,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.03,
+     "audio_s": 4.44,
+     "cpu_s": 12.2,
+     "heard": "Since 1958, that's NORAD, America and Canada.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid, natural delivery with good emphasis on NORAD.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.111,
+     "live": 9.5,
+     "wps": 2.01,
+     "audio_s": 4.48,
+     "cpu_s": 11.6,
+     "heard": "Since 1958, that's NORED, America and Canada.  //",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 7.2,
+      "note": "A bit drier in tone, slightly robotic on the year.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.92,
+     "audio_s": 4.68,
+     "cpu_s": 12.4,
+     "heard": "since 1958, that's NORAD. America and Canada.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit more casual, but delivery is clear and steady.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.111,
+     "live": 9.1,
+     "wps": 2.42,
+     "audio_s": 3.72,
+     "cpu_s": 10.1,
+     "heard": "since 1958 that's NORUD, America and Canada.",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.2,
+      "note": "Very strong take with great emphasis on 'America' and 'Canada'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.12,
+     "audio_s": 4.24,
+     "cpu_s": 11.2,
+     "heard": "since 1958, that's NORAD, America, and Canada.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Good pacing, fits the neutral cartoon style well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "tts": "santa's over canada right now!",
+   "text": "santa's over canada right now!",
+   "heard": "Santa's over Canada right now.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.7,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.2,
+    "note": "Best energy and punchiest delivery of the bunch.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.48,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 2.42,
+     "audio_s": 2.48,
+     "cpu_s": 7.6,
+     "heard": "Santa's over Canada right now.",
+     "bad": false,
+     "listen": {
+      "human": 8.7,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.2,
+      "note": "Best energy and punchiest delivery of the bunch.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.42,
+     "audio_s": 2.48,
+     "cpu_s": 7.7,
+     "heard": "Santa's over Canada right now.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.2,
+      "timing": 8.2,
+      "overall": 7.9,
+      "note": "Good cadence and natural flow.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 2.94,
+     "audio_s": 2.04,
+     "cpu_s": 6.9,
+     "heard": "Santa's over Canada right now.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.8,
+      "timing": 7.5,
+      "overall": 7.4,
+      "note": "A bit similar to take 1, slightly less crisp on the timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.5,
+     "live": 7.8,
+     "wps": 3.0,
+     "audio_s": 2.0,
+     "cpu_s": 6.5,
+     "heard": "Santa's over can at a right now.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.38,
+     "audio_s": 2.52,
+     "cpu_s": 7.8,
+     "heard": "Santa's over Canada right now.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Solid delivery, fits the neutral line well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "ca",
+   "tts": "...i know. my radar.",
+   "text": " i know. my radar.",
+   "heard": "I know, my radar.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 6.0,
+    "timing": 8.0,
+    "overall": 7.5,
+    "note": "Solid and natural delivery, fits the neutral feeling well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.08,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.92,
+     "audio_s": 2.08,
+     "cpu_s": 7.3,
+     "heard": "I know, my radar.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 5.0,
+      "timing": 7.5,
+      "overall": 6.5,
+      "note": "A bit too plain, lacks the subtle character voice.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 6.2,
+     "heard": "I know, my radar?",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.08,
+     "audio_s": 1.92,
+     "cpu_s": 6.5,
+     "heard": "I know. My radar.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 8.5,
+      "overall": 7.5,
+      "note": "Good comedic timing, slight emphasis on radar works well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 6.1,
+     "heard": "I know, my radar.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 5.5,
+      "timing": 7.0,
+      "overall": 6.5,
+      "note": "Decent, but a bit rushed on the ellipsis.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.92,
+     "audio_s": 2.08,
+     "cpu_s": 6.6,
+     "heard": "I know, my radar.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 6.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Solid and natural delivery, fits the neutral feeling well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.89,
+     "audio_s": 2.12,
+     "cpu_s": 6.8,
+     "heard": "I know my radar.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 4.5,
+      "timing": 6.0,
+      "overall": 5.5,
+      "note": "Slightly robotic phrasing on the second half.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 1.96,
+     "audio_s": 2.04,
+     "cpu_s": 6.8,
+     "heard": "I know my radar.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 5.9,
+     "heard": "I know, my radar.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "us",
+   "tts": "...who ate the cookies?",
+   "text": " who ate the cookies?",
+   "heard": "Who ate the cookies?",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.6,
+    "energy": 7.4,
+    "timing": 8.4,
+    "overall": 8.5,
+    "note": "Best natural flow and expression for the character.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.4,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 1.52,
+     "cpu_s": 5.5,
+     "heard": "Who ate the cookies?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Natural delivery, fits the neutral tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 1.52,
+     "cpu_s": 5.5,
+     "heard": "Who ate the cookies?",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.2,
+      "timing": 8.1,
+      "overall": 8.0,
+      "note": "Consistent and clear, works nicely.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 2.86,
+     "audio_s": 1.4,
+     "cpu_s": 5.4,
+     "heard": "Who ate the cookies?",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 7.4,
+      "timing": 8.4,
+      "overall": 8.5,
+      "note": "Best natural flow and expression for the character.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 3.3,
+     "wps": 3.23,
+     "audio_s": 1.24,
+     "cpu_s": 5.2,
+     "heard": "Who ate the cookies?",
+     "bad": false,
+     "listen": {
+      "human": 8.3,
+      "energy": 7.3,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Good pacing, slightly better emphasis on cookies.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 3.03,
+     "audio_s": 1.32,
+     "cpu_s": 5.2,
+     "heard": "Who ate the cookies?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid take, good inflection at the end.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.42,
+ "flagged": []
+}
