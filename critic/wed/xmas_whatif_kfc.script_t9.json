@@ -1,0 +1,23 @@
+{
+ "score": 8.8,
+ "verdict": "Solidly structured with a clean loop and proper sources, but the first line still borders on a framing style that requires an instant viewer context shift.",
+ "arguments_against": [
+  "Line zero claims the Christmas chicken was 'built on a lie', which leans heavily on a marketing exaggeration rather than a malicious falsehood, though it is sourced.",
+  "The comedic timing in the middle relies on cartoon logic that moves very fast, which might lose younger viewers if they blink during the turkey mountain reveal.",
+  "The dialogue feels a bit utilitarian to service the strict pacing requirements rather than letting the characters breathe."
+ ],
+ "rule_breaks": [
+  "Rule 6: Line zero TTS text contains a capital letter 'J' in 'japan's' inside the table, though the markdown prompt note says 'fully lowercase' (it must be strictly lowercase for the TTS engine)."
+ ],
+ "missing_evidence": [
+  "None, the two independent sources are explicitly outlined and accurate."
+ ],
+ "fixes_for_9_5": [
+  "Ensure line zero's tts text is strictly lowercase: '[angry] japan\\'s christmas chicken was built on a lie. deleting it!'"
+ ],
+ "can_argue_further": false,
+ "_model": "gemini-3.5-flash-lite",
+ "_doc": "tools/wedcritic/scripts/xmas_whatif_kfc.script.md",
+ "_kind": "script",
+ "_tag": "t9"
+}
