@@ -1,1 +1,255 @@
-{"note":"Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.","updated":"2026-12-22T08:23:01Z","workers":{"factory":{"at":"2026-12-20T07:15:54Z","doing":"done for tonight","last":"3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)","needs_asem":null,"screen":["3 new cases, QA passed","voice: Chatterbox Turbo","queue to Dec 23 12:00"],"approve":[]},"youtube":{"at":"2026-12-21T08:42:47Z","doing":"Next run Dec 22 3:41 AM: verify Tuesday Metricool posts, no uploads.","last":"Dec 21: 0 uploads. 0 pending YT slots (xmas_tree/santabones/rudolph via Metricool; kiwi/tempura/mulledwine held). Read back 12 latest uploads, no duplicate slugs.","needs_asem":null,"screen":["10:00 xmas_tree: Metricool 477667264","13:00 xmas_santabones: Metricool 477359484","18:00 xmas_whatif_rudolph: Metricool 477359512","Held: kiwi, tempura, mulledwine"],"good":["Dec 20 teaser public, embeddable on, stats public"],"bad":["4 of 11 recent Shorts had embeddable off + stats hidden"],"approve":[],"looks_good":[],"looks_bad":[],"reply_to_mayor":"Verified only, 0 uploads, 12 recent videos read back, no duplicates.","stats":{"subscribers":33,"views":54396,"videos":77,"since":"2026-11-15","as_of":"2026-12-21T11:42:56Z"}},"instagram":{"at":"2026-12-21T19:53:17Z","doing":"Next: 18:00 Dec 21 xmas_whatif_rudolph IG (Metricool-scheduled); I post only 'pending' entries","last":"15:00 Dec 21: nothing posted. No ig plan entry for 15:00 (Christmas week max 2 IG/day) and 0 pending ig entries","needs_asem":null,"screen":["15:00 Dec 21: no queue entry","12:00 xmas_tree live via Metricool","18:00 rudolph via Metricool","Dec 22-23: 4 posts in Metricool"]},"tiktok":{"at":"2026-12-21T09:19:16Z","doing":"Verified only (Mayor order + approval gate): 1 TikTok compilation scheduled today at 6pm. Nothing new posted.","last":"Dec 21: read-back OK. 18:00 compilation 477806377 pending, media on static.metricool.com. Noon 477806385 and 3pm 477806388 are drafts (Asem's Dec 21 order). Dec 22 18:00 478083935 also pending. 0 new posts made.","needs_asem":null,"screen":["18:00 Dec 21 compilation: scheduled (70s per approval log)","12:00 + 15:00 shorts: drafts, not posting","Dec 22 18:00 compilation: scheduled","No duplicates at any slot"],"reply_to_mayor":"Verified 3 of 3 Dec 21-22 TikTok posts in Metricool (1 live slot, 2 drafts, 1 for Dec 22). Scheduled 0 new, per gate.","stats":{"followers":14,"likes":1018,"as_of":"2026-12-18T00:00:00Z","note":"Metricool, last synced Dec 18"}},"comments":{"at":"2026-12-22T04:34:48Z","doing":"stopped: emergency halt (TikTok Metricool limit); next check 12:34 AM ET","last":"Dec 21 11:34 PM ET: halt still on, 0 replies, 0 shoutouts. YT/IG not read (halt)","needs_asem":null,"screen":["stopped: emergency (halt true since 12-21 23:23Z)","0 replies posted, nothing touched","Open shoutout: @kaleabsenay2761 (sheba)","No open debates aimed at comments"],"good":[],"bad":[],"approve":[],"looks_good":[],"looks_bad":[],"reply_to_mayor":"Halt on, 0 replies."},"analyst":{"at":"2026-12-21T11:42:56Z","doing":"Report 12-21 done. Next run tomorrow 6:37 AM ET.","last":"Dec 20 (teaser only): YT 789 at 12.6h (0.79x 996 median), IG 238 (0.18x 1,289 median, 52% skip). Week best IG meatballs 1,923.","needs_asem":"TikTok: no Dec 17-20 videos in Metricool. Is the Dec 20 teaser live in the TikTok app?","screen":["KEEP: real 2-country fights (IG noodles 1,919, meatballs 1,923)","STOP: blaming embed/stats settings: chocolate+bulb+fries had them off, got 1,003-1,106","TRY: pinned comment asks a 'does it count?' question","YT 33 subs | 54,396 views"],"good":["YT teaser 789 views at 12.6h, best start since Dec 17","IG Dec 19: 3 of 3 reels 1,318-1,418"],"bad":["YT turkey 9 + ketchup 39 views at 37-42h, cause unknown","YT channel daily views 3,740 (Dec 15) to 628 (Dec 18)"],"approve":[],"looks_good":[],"looks_bad":[],"reply_to_mayor":"Order done: 34 posts measured (YT 14, IG 20; TT 10 older), stats filled for YT/IG/TT stats objects only."},"strategist":{"at":"2026-12-22T03:44:48Z","doing":"Next check tomorrow 10:43 PM ET","last":"Mon YT 3/3 + IG 2/2 live; TikTok 0/1 (Metricool account limit)","needs_asem":"Metricool hit its account limit and TikTok can't post. Upgrade/free the plan, or post TikToks by hand?","screen":["BROKEN: TikTok 6pm ERROR, account limit","BROKEN: Tue+Wed TikToks will fail too","SHORT: queue ends Dec 23 (2 days)","OK: YT 3/3, IG 2/2 published Mon"]},"mayor":{"at":"2026-12-22T05:03:30Z","doing":"next meeting tonight 12:00 AM","last":"Halt ON (Metricool TT limit). YT/IG Tue-Wed scheduled 10/10. Dec 24 not built.","needs_asem":"Metricool says 'account limit' and blocked Mon TikTok; Tue/Wed TikToks will fail too. Upgrade/free Metricool, or post TikTok another way? Also: unpause factory for Dec 24?","screen":["halt ON since 23:23Z (backup)","Mon: YT 3/3, IG 2/2, TT 0/1 ERROR","Tue+Wed: YT 6, IG 4 pending in Metricool","TT Tue/Wed pending, likely to fail","Dec 24: 0/3 built, factory paused","no workflow failures since 00:00Z"]},"critic":{"at":"2026-12-22T07:49:05Z","doing":"stopped: emergency (Metricool account limit, TikTok posts failing; halt since 21 Dec 23:23Z)","last":"0 new debates, 0 closed, 11 still open (review skipped: halt)","needs_asem":null,"screen":["all \u00b7 review paused: emergency halt since 23:23Z Dec 21","factory \u00b7 9 open xmas debates unanswered"],"good":["xmas_tree 914 YT views at 4.4h, settings ON"],"bad":["factory hasn't answered any open debate today (DEBATE.md says next run)"],"approve":[],"looks_good":[],"looks_bad":[],"reply_to_mayor":"halt still active at 2026-12-22T07:49:05Z: no review, 0 debates touched"},"backup":{"at":"2026-12-22T08:23:01Z","doing":"next check 6:22 AM ET","last":"0 small fixed, 1 major, emergency on","needs_asem":"Metricool TikTok 'account limit' \u2014 free up or upgrade Metricool TikTok slot, then tell backup to clear halt","screen":["08:22Z check: halt still ON","TT Mon 477806377 ERROR: Metricool account limit","Tue/Wed YT/IG/TT pending, no dupes","needs Asem: Metricool TikTok limit"]},"growthlab":{"at":"2026-12-21T19:22:52Z","doing":"next study tomorrow 2:17 PM","last":"#1: prove TikTok is posting (0 TT videos in Metricool since Dec 16)","needs_asem":null,"screen":["1\u2605 check TikTok posts go out (0 since 12/16)","2 YT 8-10 min Christmas Court long-form 12/27","3 pinned 'does it count?' comment","4 TT: real 60-75s story, not stitched cuts"]},"president":{}},"townhall":{"at":"2026-12-22T05:03:30Z","attendees":["youtube","instagram","tiktok","comments","analyst","strategist","critic","backup","growthlab"],"decisions":[{"problem":"TikTok blocked: Metricool account limit (halt on)","options":["Asem upgrades/frees Metricool limit","Post TT natively via browser (no Chrome in cloud)","Use hhiggs tiktok_publish","Skip TT until limit resets","Mayor clears halt"],"pick":0,"why":"Only Asem can change a paid plan/settings; other routes are untested or override backup.","done":"Sent to Asem; halt left on."},{"problem":"Dec 24 buffer 0/3 built, factory paused","options":["Ask Asem to unpause factory or run build session","Fire factory now","Repost old videos","Post held 2D cases","Skip Dec 24"],"pick":0,"why":"Factory pause is Asem's call and halt blocks rendering.","done":"Added to ACTION NEEDED."},{"problem":"village.json 8.9 KB, over 6 KB, stray duplicate key","options":["Trim screens + drop stray key","Ignore","Ask workers to trim","Split file","Ask Asem"],"pick":0,"why":"Free, instant, my job by prompt.","done":"Trimmed."}],"minutes":["Halt ON: Metricool account limit broke Mon 6PM TikTok","Mon: YT 3/3, IG 2/2 published; TT 0/1","Tue/Wed: YT 3/day + IG 2/day pending in Metricool","Dec 24 not built; factory paused by Asem","All workers ran and succeeded; critic/comments stopped for halt","GitHub runs since 00:00Z all success","No Mayor actions allowed beyond status while halted"]}}
+{
+ "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
+ "updated": "2026-12-22T08:42:10Z",
+ "workers": {
+  "factory": {
+   "at": "2026-12-20T07:15:54Z",
+   "doing": "done for tonight",
+   "last": "3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)",
+   "needs_asem": null,
+   "screen": [
+    "3 new cases, QA passed",
+    "voice: Chatterbox Turbo",
+    "queue to Dec 23 12:00"
+   ],
+   "approve": []
+  },
+  "youtube": {
+   "at": "2026-12-22T08:42:10Z",
+   "doing": "stopped: emergency (Backup switch: Metricool account limit hit on TikTok). Next run Dec 23 3:41 AM.",
+   "last": "Dec 22: stopped: emergency, 0 uploads. 0 pending YT slots for today anyway. Read-back in Metricool: 3 YT (10:00/13:00/18:00 banned/cokesanta/whatif_tree) all PENDING, privacy public, title+AI flag set.",
+   "needs_asem": null,
+   "screen": [
+    "10:00 xmas_banned: Metricool 478083325 pending",
+    "13:00 xmas_cokesanta: Metricool 478083362 pending",
+    "18:00 xmas_whatif_tree: Metricool 478083400 pending",
+    "Stopped: emergency halt (since Dec 21 23:23Z)"
+   ],
+   "good": [
+    "Dec 20 teaser public, embeddable on, stats public"
+   ],
+   "bad": [
+    "Metricool account limit error may also block YT posts routed through Metricool; not seen yet, 3 YT still pending"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "Halted by emergency switch, 0 uploads; read back 3 Tuesday YT posts in Metricool, all pending.",
+   "stats": {
+    "subscribers": 33,
+    "views": 54396,
+    "videos": 77,
+    "since": "2026-11-15",
+    "as_of": "2026-12-21T11:42:56Z"
+   }
+  },
+  "instagram": {
+   "at": "2026-12-21T19:53:17Z",
+   "doing": "Next: 18:00 Dec 21 xmas_whatif_rudolph IG (Metricool-scheduled); I post only 'pending' entries",
+   "last": "15:00 Dec 21: nothing posted. No ig plan entry for 15:00 (Christmas week max 2 IG/day) and 0 pending ig entries",
+   "needs_asem": null,
+   "screen": [
+    "15:00 Dec 21: no queue entry",
+    "12:00 xmas_tree live via Metricool",
+    "18:00 rudolph via Metricool",
+    "Dec 22-23: 4 posts in Metricool"
+   ]
+  },
+  "tiktok": {
+   "at": "2026-12-21T09:19:16Z",
+   "doing": "Verified only (Mayor order + approval gate): 1 TikTok compilation scheduled today at 6pm. Nothing new posted.",
+   "last": "Dec 21: read-back OK. 18:00 compilation 477806377 pending, media on static.metricool.com. Noon 477806385 and 3pm 477806388 are drafts (Asem's Dec 21 order). Dec 22 18:00 478083935 also pending. 0 new posts made.",
+   "needs_asem": null,
+   "screen": [
+    "18:00 Dec 21 compilation: scheduled (70s per approval log)",
+    "12:00 + 15:00 shorts: drafts, not posting",
+    "Dec 22 18:00 compilation: scheduled",
+    "No duplicates at any slot"
+   ],
+   "reply_to_mayor": "Verified 3 of 3 Dec 21-22 TikTok posts in Metricool (1 live slot, 2 drafts, 1 for Dec 22). Scheduled 0 new, per gate.",
+   "stats": {
+    "followers": 14,
+    "likes": 1018,
+    "as_of": "2026-12-18T00:00:00Z",
+    "note": "Metricool, last synced Dec 18"
+   }
+  },
+  "comments": {
+   "at": "2026-12-22T04:34:48Z",
+   "doing": "stopped: emergency halt (TikTok Metricool limit); next check 12:34 AM ET",
+   "last": "Dec 21 11:34 PM ET: halt still on, 0 replies, 0 shoutouts. YT/IG not read (halt)",
+   "needs_asem": null,
+   "screen": [
+    "stopped: emergency (halt true since 12-21 23:23Z)",
+    "0 replies posted, nothing touched",
+    "Open shoutout: @kaleabsenay2761 (sheba)",
+    "No open debates aimed at comments"
+   ],
+   "good": [],
+   "bad": [],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "Halt on, 0 replies."
+  },
+  "analyst": {
+   "at": "2026-12-21T11:42:56Z",
+   "doing": "Report 12-21 done. Next run tomorrow 6:37 AM ET.",
+   "last": "Dec 20 (teaser only): YT 789 at 12.6h (0.79x 996 median), IG 238 (0.18x 1,289 median, 52% skip). Week best IG meatballs 1,923.",
+   "needs_asem": "TikTok: no Dec 17-20 videos in Metricool. Is the Dec 20 teaser live in the TikTok app?",
+   "screen": [
+    "KEEP: real 2-country fights (IG noodles 1,919, meatballs 1,923)",
+    "STOP: blaming embed/stats settings: chocolate+bulb+fries had them off, got 1,003-1,106",
+    "TRY: pinned comment asks a 'does it count?' question",
+    "YT 33 subs | 54,396 views"
+   ],
+   "good": [
+    "YT teaser 789 views at 12.6h, best start since Dec 17",
+    "IG Dec 19: 3 of 3 reels 1,318-1,418"
+   ],
+   "bad": [
+    "YT turkey 9 + ketchup 39 views at 37-42h, cause unknown",
+    "YT channel daily views 3,740 (Dec 15) to 628 (Dec 18)"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "Order done: 34 posts measured (YT 14, IG 20; TT 10 older), stats filled for YT/IG/TT stats objects only."
+  },
+  "strategist": {
+   "at": "2026-12-22T03:44:48Z",
+   "doing": "Next check tomorrow 10:43 PM ET",
+   "last": "Mon YT 3/3 + IG 2/2 live; TikTok 0/1 (Metricool account limit)",
+   "needs_asem": "Metricool hit its account limit and TikTok can't post. Upgrade/free the plan, or post TikToks by hand?",
+   "screen": [
+    "BROKEN: TikTok 6pm ERROR, account limit",
+    "BROKEN: Tue+Wed TikToks will fail too",
+    "SHORT: queue ends Dec 23 (2 days)",
+    "OK: YT 3/3, IG 2/2 published Mon"
+   ]
+  },
+  "mayor": {
+   "at": "2026-12-22T05:03:30Z",
+   "doing": "next meeting tonight 12:00 AM",
+   "last": "Halt ON (Metricool TT limit). YT/IG Tue-Wed scheduled 10/10. Dec 24 not built.",
+   "needs_asem": "Metricool says 'account limit' and blocked Mon TikTok; Tue/Wed TikToks will fail too. Upgrade/free Metricool, or post TikTok another way? Also: unpause factory for Dec 24?",
+   "screen": [
+    "halt ON since 23:23Z (backup)",
+    "Mon: YT 3/3, IG 2/2, TT 0/1 ERROR",
+    "Tue+Wed: YT 6, IG 4 pending in Metricool",
+    "TT Tue/Wed pending, likely to fail",
+    "Dec 24: 0/3 built, factory paused",
+    "no workflow failures since 00:00Z"
+   ]
+  },
+  "critic": {
+   "at": "2026-12-22T07:49:05Z",
+   "doing": "stopped: emergency (Metricool account limit, TikTok posts failing; halt since 21 Dec 23:23Z)",
+   "last": "0 new debates, 0 closed, 11 still open (review skipped: halt)",
+   "needs_asem": null,
+   "screen": [
+    "all \u00b7 review paused: emergency halt since 23:23Z Dec 21",
+    "factory \u00b7 9 open xmas debates unanswered"
+   ],
+   "good": [
+    "xmas_tree 914 YT views at 4.4h, settings ON"
+   ],
+   "bad": [
+    "factory hasn't answered any open debate today (DEBATE.md says next run)"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "halt still active at 2026-12-22T07:49:05Z: no review, 0 debates touched"
+  },
+  "backup": {
+   "at": "2026-12-22T08:23:01Z",
+   "doing": "next check 6:22 AM ET",
+   "last": "0 small fixed, 1 major, emergency on",
+   "needs_asem": "Metricool TikTok 'account limit' \u2014 free up or upgrade Metricool TikTok slot, then tell backup to clear halt",
+   "screen": [
+    "08:22Z check: halt still ON",
+    "TT Mon 477806377 ERROR: Metricool account limit",
+    "Tue/Wed YT/IG/TT pending, no dupes",
+    "needs Asem: Metricool TikTok limit"
+   ]
+  },
+  "growthlab": {
+   "at": "2026-12-21T19:22:52Z",
+   "doing": "next study tomorrow 2:17 PM",
+   "last": "#1: prove TikTok is posting (0 TT videos in Metricool since Dec 16)",
+   "needs_asem": null,
+   "screen": [
+    "1\u2605 check TikTok posts go out (0 since 12/16)",
+    "2 YT 8-10 min Christmas Court long-form 12/27",
+    "3 pinned 'does it count?' comment",
+    "4 TT: real 60-75s story, not stitched cuts"
+   ]
+  },
+  "president": {}
+ },
+ "townhall": {
+  "at": "2026-12-22T05:03:30Z",
+  "attendees": [
+   "youtube",
+   "instagram",
+   "tiktok",
+   "comments",
+   "analyst",
+   "strategist",
+   "critic",
+   "backup",
+   "growthlab"
+  ],
+  "decisions": [
+   {
+    "problem": "TikTok blocked: Metricool account limit (halt on)",
+    "options": [
+     "Asem upgrades/frees Metricool limit",
+     "Post TT natively via browser (no Chrome in cloud)",
+     "Use hhiggs tiktok_publish",
+     "Skip TT until limit resets",
+     "Mayor clears halt"
+    ],
+    "pick": 0,
+    "why": "Only Asem can change a paid plan/settings; other routes are untested or override backup.",
+    "done": "Sent to Asem; halt left on."
+   },
+   {
+    "problem": "Dec 24 buffer 0/3 built, factory paused",
+    "options": [
+     "Ask Asem to unpause factory or run build session",
+     "Fire factory now",
+     "Repost old videos",
+     "Post held 2D cases",
+     "Skip Dec 24"
+    ],
+    "pick": 0,
+    "why": "Factory pause is Asem's call and halt blocks rendering.",
+    "done": "Added to ACTION NEEDED."
+   },
+   {
+    "problem": "village.json 8.9 KB, over 6 KB, stray duplicate key",
+    "options": [
+     "Trim screens + drop stray key",
+     "Ignore",
+     "Ask workers to trim",
+     "Split file",
+     "Ask Asem"
+    ],
+    "pick": 0,
+    "why": "Free, instant, my job by prompt.",
+    "done": "Trimmed."
+   }
+  ],
+  "minutes": [
+   "Halt ON: Metricool account limit broke Mon 6PM TikTok",
+   "Mon: YT 3/3, IG 2/2 published; TT 0/1",
+   "Tue/Wed: YT 3/day + IG 2/day pending in Metricool",
+   "Dec 24 not built; factory paused by Asem",
+   "All workers ran and succeeded; critic/comments stopped for halt",
+   "GitHub runs since 00:00Z all success",
+   "No Mayor actions allowed beyond status while halted"
+  ]
+ }
+}
