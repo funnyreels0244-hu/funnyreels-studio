@@ -1,0 +1,110 @@
+{
+ "title": "WHAT IF... NO CHICKEN CHRISTMAS?",
+ "badge": "WHAT IF · EP 4",
+ "theme": {
+  "seed": 243
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "jp": {
+   "ref": "jp",
+   "flag": "jp",
+   "name": "JAPAN",
+   "voice": "designed:jp"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "Garage + Timeline Machine (same set/framing as Ep 1-3). Frame 0 continues Ep 3's last shot (Japan at the lever). Real-history card (our drawing: calendar + queue, BOOKED WEEKS AHEAD). Alternate world = same garage as a kitchen: turkey mountain, tiny oven, '0 LEFT' board. Generic striped bucket, no logo/Colonel. Ends with the Ep 5 card: what if Austria never had Silent Night.",
+  "rules": ""
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Japan's Christmas chicken was built on a LIE. Deleting it!",
+   "tts": "[angry] japan's christmas chicken was built on a lie. deleting it!"
+  },
+  {
+   "who": "jp",
+   "text": "Hands OFF! That's Japan's Christmas dinner!",
+   "tts": "[angry] hands off! that's japan's christmas dinner!"
+  },
+  {
+   "who": "jp",
+   "text": "People book it WEEKS ahead, ever since a 1974 ad!",
+   "tts": "people book it weeks ahead, ever since a nineteen seventy four ad!"
+  },
+  {
+   "who": "us",
+   "text": "...not anymore.",
+   "tts": "...not anymore.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "Turkey world! Japan's buying American turkeys!",
+   "tts": "[happy] turkey world! japan's buying american turkeys!"
+  },
+  {
+   "who": "jp",
+   "text": "...all of them.",
+   "tts": "...all of them.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "Wait. Then I get NO turkey!",
+   "tts": "[surprised] wait. then i get no turkey!"
+  },
+  {
+   "who": "jp",
+   "text": "Nope. Enjoy your EMPTY table!",
+   "tts": "[chuckle] nope. enjoy your empty table!"
+  },
+  {
+   "who": "jp",
+   "text": "And they don't fit in my tiny oven anyway.",
+   "tts": "and they don't fit in my tiny oven anyway."
+  },
+  {
+   "who": "us",
+   "text": "Then sell me ONE turkey!",
+   "tts": "[angry] then sell me one turkey!"
+  },
+  {
+   "who": "jp",
+   "text": "...pre-orders only. Booked weeks ago.",
+   "tts": "...pre-orders only. booked weeks ago.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "...fine. Chicken stays. For now.",
+   "tts": "...fine. chicken stays. for now.",
+   "punch": true
+  }
+ ],
+ "captions": {
+  "youtube": "what if ep 4. no 1974 chicken ad means no chicken christmas in japan, so japan goes for turkey instead and usa did not think this through. ep 5 is silent night\nai voices\n#countryballs #christmas #whatif #shorts",
+  "instagram": "what if ep 4. in real life japan books christmas chicken weeks ahead, all because of a 1974 ad. take the ad away and japan wants turkey... every single one\nai voices\n#countryballs #christmas #whatif",
+  "tiktok": "usa wanted a world with no chicken christmas. it did not go well. what if ep 4. ai voices #countryballs #christmas #whatif #storytime"
+ },
+ "facts": [
+  "Christmas chicken campaign started 1974 (KFC corporate history global.kfc.com; Smithsonian Magazine; CNN Travel; GaijinPot: Dec 1, 1974)",
+  "people book Christmas chicken weeks ahead (KFC corporate: preorders from late October; Smithsonian: months in advance; Business Insider: weeks in advance)",
+  "everything after the lever is a labelled what-if world (fiction); no logo, no Colonel",
+  "series: Ep 3 ended with Japan at the lever (\"Now imagine Christmas without MY chicken...\"); Ep 4 teases Ep 5 (What if Austria never had Silent Night, Fri Dec 25)"
+ ],
+ "yt_title": "What If Japan Never Had Chicken Christmas? (What If Ep 4)",
+ "retake": [
+  0,
+  3,
+  5,
+  10
+ ]
+}
