@@ -1,7 +1,7 @@
 {
  "engine": "turbo",
  "pick": "whisper gate + gemini listening score",
- "takes": 5,
+ "takes": 8,
  "takes_retake": 8,
  "voices": {
   "us": "us",
@@ -156,26 +156,27 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 1,
    "who": "kid",
    "tts": "...hi santa! i've been really good!",
    "text": " hi santa! i've been really good!",
-   "heard": "Hi, Sonna! I've been really good!",
+   "heard": "Hey Santa, I've been really good.",
    "wer": 0.143,
-   "picked": 4,
+   "picked": 7,
    "pick_by": "listen",
    "listen": {
-    "human": 8.5,
+    "human": 9.0,
     "energy": 9.0,
     "timing": 9.2,
-    "overall": 9.0,
-    "note": "Cute, bubbly, and sounds very natural for a kid character.",
+    "overall": 9.1,
+    "note": "Great enthusiastic delivery, captures the kid-on-the-phone energy perfectly.",
     "model": "gemini-3.5-flash-lite"
    },
-   "audio_s": 3.0,
+   "audio_s": 2.92,
    "takes": [
     {
      "k": 0,
@@ -184,7 +185,7 @@
      "live": 8.4,
      "wps": 2.16,
      "audio_s": 3.24,
-     "cpu_s": 9.5,
+     "cpu_s": 19.9,
      "heard": "Hey Santa, I've been really good.",
      "bad": false
     },
@@ -195,7 +196,7 @@
      "live": 8.8,
      "wps": 2.13,
      "audio_s": 3.28,
-     "cpu_s": 9.3,
+     "cpu_s": 9.7,
      "heard": "He sent down! I've been really good!",
      "bad": false
     },
@@ -206,15 +207,15 @@
      "live": 8.9,
      "wps": 2.27,
      "audio_s": 3.08,
-     "cpu_s": 9.0,
+     "cpu_s": 9.3,
      "heard": "Hi Santa! I've been really good!",
      "bad": false,
      "listen": {
-      "human": 6.5,
-      "energy": 7.0,
-      "timing": 7.0,
-      "overall": 6.8,
-      "note": "Slightly forced delivery, sounds more like a standard text-to-speech tone.",
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Sounds natural and energetic, fits the cartoon vibe well.",
       "model": "gemini-3.5-flash-lite"
      }
     },
@@ -225,7 +226,7 @@
      "live": 7.5,
      "wps": 2.24,
      "audio_s": 3.12,
-     "cpu_s": 9.4,
+     "cpu_s": 9.3,
      "heard": "He's so bad. I think really good.",
      "bad": false
     },
@@ -236,15 +237,15 @@
      "live": 9.1,
      "wps": 2.33,
      "audio_s": 3.0,
-     "cpu_s": 8.6,
+     "cpu_s": 9.2,
      "heard": "Hi, Sonna! I've been really good!",
      "bad": false,
      "listen": {
-      "human": 8.5,
-      "energy": 9.0,
-      "timing": 9.2,
-      "overall": 9.0,
-      "note": "Cute, bubbly, and sounds very natural for a kid character.",
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit more subdued, but decent pacing.",
       "model": "gemini-3.5-flash-lite"
      }
     },
@@ -255,7 +256,7 @@
      "live": 8.8,
      "wps": 2.3,
      "audio_s": 3.04,
-     "cpu_s": 8.8,
+     "cpu_s": 9.0,
      "heard": "He's Santa! I've been really good!",
      "bad": false
     },
@@ -266,7 +267,7 @@
      "live": 9.6,
      "wps": 2.65,
      "audio_s": 2.64,
-     "cpu_s": 8.3,
+     "cpu_s": 8.4,
      "heard": "His Santa, I went really good.",
      "bad": false
     },
@@ -277,15 +278,15 @@
      "live": 8.6,
      "wps": 2.4,
      "audio_s": 2.92,
-     "cpu_s": 8.6,
+     "cpu_s": 8.9,
      "heard": "Hey Santa, I've been really good.",
      "bad": false,
      "listen": {
-      "human": 7.0,
-      "energy": 7.5,
-      "timing": 7.8,
-      "overall": 7.5,
-      "note": "A bit more generic sounding, but still decent energy.",
+      "human": 9.0,
+      "energy": 9.0,
+      "timing": 9.2,
+      "overall": 9.1,
+      "note": "Great enthusiastic delivery, captures the kid-on-the-phone energy perfectly.",
       "model": "gemini-3.5-flash-lite"
      }
     }
@@ -405,7 +406,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 3,
@@ -513,7 +515,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 4,
@@ -662,7 +665,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 5,
@@ -770,7 +774,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -886,7 +891,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 7,
@@ -1002,7 +1008,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 8,
@@ -1110,7 +1117,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 9,
@@ -1259,7 +1267,8 @@
      "heard": "I know, my radar.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 10,
@@ -1375,9 +1384,10 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   }
  ],
- "listen_mean_picked": 8.42,
+ "listen_mean_picked": 8.43,
  "flagged": []
 }
