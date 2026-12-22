@@ -4,5 +4,12 @@
  "reason": "TikTok posting is failing in Metricool with 'You have reached your Metricool account limit' (Mon 6pm compilation 477806377 = ERROR); Tue/Wed TikToks will hit the same limit.",
  "since": "2026-12-21T23:23:26Z",
  "by": "backup",
- "note": "Backup house emergency switch (Asem, Dec 20). If halt is true, EVERY worker stops posting, scheduling and rendering, writes 'stopped: emergency' in its village entry and ends its run. Only the Backup house sets or clears this, and only for a MAJOR break; small problems never set it."
+ "note": "Backup house emergency switch (Asem, Dec 20). If halt is true, EVERY worker stops posting, scheduling and rendering, writes 'stopped: emergency' in its village entry and ends its run. Only the Backup house sets or clears this, and only for a MAJOR break; small problems never set it.",
+ "fix_in_progress": {
+  "by": "Claude (main chat, Asem present)",
+  "at": "2026-12-22T23:53Z",
+  "cause": "Metricool Free allows 20 published posts per calendar month (help.metricool.com); it resets Jan 1",
+  "fix": "10 posts scheduled in Buffer (channels YT/IG/TT all connected), Dec 23 Metricool posts set to draft so nothing doubles",
+  "backup_please_check": "Buffer posts published (YT @funnyreels-s4g + IG media list). If they are live, the root cause is worked around and you may clear halt."
+ }
 }
