@@ -184,6 +184,14 @@ def _make(name, seed=0):
             ph = 2 * np.pi * np.cumsum(fr) / SR
             out.append(np.sin(ph) * env(m, 0.004, d * 0.5)); out.append(np.zeros(int(0.03 * SR)))
         return 0.3 * np.concatenate(out)
+    if name == "marker":          # grease pencil on glass: four quick squeaky strokes
+        n = int(1.25 * SR); y = np.zeros(n)
+        for k, (s0, d) in enumerate(((0.0, 0.2), (0.27, 0.16), (0.5, 0.26), (0.84, 0.3))):
+            m = int(d * SR); a = int(s0 * SR); tt = np.arange(m) / SR
+            sq = np.sin(2 * np.pi * np.cumsum(1500 + 260 * k + 380 * np.sin(2 * np.pi * 6 * tt + k)) / SR)
+            g = np.sin(np.linspace(0, math.pi, m)) ** 0.7
+            y[a:a + m] += (bandnoise(m, rng, 1800, 7000) * 0.8 + 0.10 * sq) * g
+        return 0.6 * y / (np.max(np.abs(y)) + 1e-9)
     if name == "radar":           # sonar-style ping
         n = int(0.9 * SR); t = np.arange(n) / SR
         return 0.25 * np.sin(2 * np.pi * 1320 * t) * np.exp(-t / 0.22) * (1 - np.exp(-t / 0.003))
