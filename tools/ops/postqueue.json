@@ -854,11 +854,11 @@
   },
   {
    "pf": "tt",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "time": "18:00",
    "slug": "tt_xmas_mon (tree+santabones+whatif_rudolph, 70s)",
-   "status": "failed:metricool_account_limit (477806377)",
-   "note": "Christmas week, approved by Asem Dec 20 1:49 PM; scheduled in Metricool by Claude",
+   "status": "scheduled_buffer:6b2b0af7e4cc67a486ccba69",
+   "note": "was failed:metricool_account_limit (477806377); Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
    "by": "backup 2026-12-21T23:23:26Z"
   },
   {
@@ -872,86 +872,98 @@
   {
    "pf": "yt",
    "date": "2026-12-22",
-   "time": "10:00",
+   "time": "19:10",
    "slug": "xmas_banned",
-   "status": "metricool:478083325"
+   "status": "scheduled_buffer:6b2b0aefa7f3c175859fb924",
+   "note": "was metricool:478083325; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "yt",
-   "date": "2026-12-22",
+   "date": "2026-12-25",
    "time": "13:00",
    "slug": "xmas_cokesanta",
-   "status": "metricool:478083362"
+   "status": "scheduled_buffer:6b2b0af626d3a0dbe54be17a",
+   "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "yt",
-   "date": "2026-12-22",
-   "time": "18:00",
+   "date": "2026-12-23",
+   "time": "13:00",
    "slug": "xmas_whatif_tree",
-   "status": "metricool:478083400"
+   "status": "claude_native_yt_pending",
+   "note": "was metricool:478083400; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "ig",
    "date": "2026-12-22",
-   "time": "12:00",
+   "time": "19:20",
    "slug": "xmas_banned",
-   "status": "metricool:478083866"
+   "status": "scheduled_buffer:6b2b0aefa7f3c175859fb925",
+   "note": "was metricool:478083866; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "ig",
    "date": "2026-12-22",
-   "time": "18:00",
+   "time": "21:20",
    "slug": "xmas_whatif_tree",
-   "status": "metricool:478083876"
+   "status": "scheduled_buffer:6b2b0af126d3a0dbe54be0f2",
+   "note": "was metricool:478083876; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "tt",
    "date": "2026-12-22",
-   "time": "18:00",
+   "time": "20:00",
    "slug": "tt_xmas_tue (banned+cokesanta+whatif_tree, 93s)",
-   "status": "metricool:478083935"
+   "status": "scheduled_buffer:6b2b0af0c966e5f43cef8ac5",
+   "note": "was metricool:478083935; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "yt",
    "date": "2026-12-23",
    "time": "10:00",
    "slug": "xmas_kfc",
-   "status": "metricool:478518882"
+   "status": "scheduled_buffer:6b2b0af20e2d6912ecb74386",
+   "note": "was metricool:478518882; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "yt",
-   "date": "2026-12-23",
-   "time": "13:00",
+   "date": "2026-12-25",
+   "time": "10:00",
    "slug": "xmas_yulelads",
-   "status": "metricool:478518941"
+   "status": "claude_native_yt_pending",
+   "note": "was metricool:478518941; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "yt",
    "date": "2026-12-23",
    "time": "18:00",
    "slug": "xmas_whatif_nicholas",
-   "status": "metricool:478518985"
+   "status": "claude_native_yt_pending",
+   "note": "was metricool:478518985; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "ig",
    "date": "2026-12-23",
    "time": "12:00",
    "slug": "xmas_kfc",
-   "status": "metricool:478519677"
+   "status": "scheduled_buffer:6b2b0af3e4cc67a486ccba59",
+   "note": "was metricool:478519677; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "ig",
    "date": "2026-12-23",
    "time": "18:00",
    "slug": "xmas_whatif_nicholas",
-   "status": "metricool:478519692"
+   "status": "scheduled_buffer:6b2b0af5e4cc67a486ccba65",
+   "note": "was metricool:478519692; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
    "pf": "tt",
    "date": "2026-12-23",
    "time": "18:00",
    "slug": "tt_xmas_wed (kfc+yulelads+whatif_nicholas, 106s)",
-   "status": "metricool:478519756"
+   "status": "scheduled_buffer:6b2b0af5a7f3c175859fb96e",
+   "note": "was metricool:478519756; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   }
  ],
  "tt_used": [
