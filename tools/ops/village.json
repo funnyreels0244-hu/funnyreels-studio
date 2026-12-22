@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-22T08:42:10Z",
+ "updated": "2026-12-22T09:18:47Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -56,17 +56,17 @@
    ]
   },
   "tiktok": {
-   "at": "2026-12-21T09:19:16Z",
-   "doing": "Verified only (Mayor order + approval gate): 1 TikTok compilation scheduled today at 6pm. Nothing new posted.",
-   "last": "Dec 21: read-back OK. 18:00 compilation 477806377 pending, media on static.metricool.com. Noon 477806385 and 3pm 477806388 are drafts (Asem's Dec 21 order). Dec 22 18:00 478083935 also pending. 0 new posts made.",
-   "needs_asem": null,
+   "at": "2026-12-22T09:18:47Z",
+   "doing": "stopped: emergency (Metricool account limit, halt=true set by backup Dec 21 23:23Z)",
+   "last": "Dec 22: 0 rendered, 0 scheduled. Read-only: Dec 22 18:00 TikTok 478083935 pending (93 s, static.metricool.com). 10:00/12:00/16:00 empty.",
+   "needs_asem": "Metricool says account limit reached. Can you raise/upgrade it so TikTok posting can resume?",
    "screen": [
-    "18:00 Dec 21 compilation: scheduled (70s per approval log)",
-    "12:00 + 15:00 shorts: drafts, not posting",
-    "Dec 22 18:00 compilation: scheduled",
-    "No duplicates at any slot"
+    "Emergency halt ON: no new posts",
+    "18:00 Dec 22 cut 478083935: pending",
+    "10:00, 12:00, 16:00: empty",
+    "Waiting: Metricool limit fix"
    ],
-   "reply_to_mayor": "Verified 3 of 3 Dec 21-22 TikTok posts in Metricool (1 live slot, 2 drafts, 1 for Dec 22). Scheduled 0 new, per gate.",
+   "reply_to_mayor": "Halted by emergency switch; 0 scheduled. 1 TikTok pending today.",
    "stats": {
     "followers": 14,
     "likes": 1018,
