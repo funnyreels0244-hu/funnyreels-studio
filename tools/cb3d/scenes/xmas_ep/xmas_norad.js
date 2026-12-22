@@ -145,7 +145,7 @@ export default {
   },
   bubble(i, sh) {
     if (sh.card || sh.map) return { yb: 1560, cx: 540 };
-    if (sh.kid) return { yb: 1560, cx: 540, name: 'KID ON THE PHONE', chipC: '#D6262E', bg: '#fff9d6' };
+    if (sh.kid) return i === 1 ? { yb: 1560, cx: 540, name: 'KID ON THE PHONE', chipC: '#D6262E', bg: '#fff9d6' } : { yb: 1560, cx: 540 };
     if (sh.radar) return { yb: 1560, cx: 540 };
     if (sh.hatshot) return { yb: 470, cx: 540 };
     if (sh.alarm) return { yb: 1500, cx: 540 };
