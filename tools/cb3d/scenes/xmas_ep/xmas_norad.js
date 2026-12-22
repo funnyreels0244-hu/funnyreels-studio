@@ -116,7 +116,11 @@ export default {
       // 9 Canada deadpan close
       { t0: S(9) - 0.05, t1: S(10) - 0.05, set: 'room', A: { pivot: [CA[0], 1.0 + BY, CA[1]], az: -4, el: 3, d: 6.6, sy: 1230 }, B: { d: 6.1 }, snap: true, punch: [{ t: tMY - 0.03, z: 1.1 }] },
       // 10 back to the frame-0 framing: the cookie plate is empty, Santa's hat left behind; the phone rings again -> loop
-      { t0: S(10) - 0.05, t1: T + 1, set: 'room', last: true, A: { ...F0, d: 13.6 }, B: { ...F0 }, snap: true, punch: [{ t: tCk - 0.03, z: 1.06, d: 0.5 }] },
+      { t0: S(10) - 0.05, t1: tCk + 0.15, set: 'room', last: true, A: { ...F0, d: 13.0 }, B: { ...F0, d: 12.2 }, snap: true },
+      // 10b insert: the empty plate + Santa's hat left behind (he was in the room)
+      { t0: tCk + 0.15, t1: T - 0.75, set: 'room', last: true, plate: true, A: { pivot: [CK[0] - 0.35, CK[1] + 0.2, CK[2]], az: -8, el: 24, d: 4.6, sy: 1100 }, B: { d: 3.9, az: -2 }, snap: true, punch: [{ t: tCk + 0.17, z: 1.08 }] },
+      // 10c back to the frame-0 framing; the phone rings again -> loop
+      { t0: T - 0.75, t1: T + 1, set: 'room', last: true, A: { ...F0, d: 12.0 }, B: { ...F0 }, snap: true },
     ];
   },
   shake(t) { return (t > RING0 && t < RING0 + 0.5 ? 0.03 : 0) + (t > RING1 ? 0.03 : 0); },
@@ -133,7 +137,7 @@ export default {
     st.lamp.visible = !!sh.alarm ? (t % 0.4) < 0.22 : true; st.lamp.material.color.set(sh.alarm ? 0xff3030 : 0x5a1a1a);
     st.rd.userData.update(t, i >= 8 && i <= 9 ? [0.05, -0.35] : (i >= 10 ? [0.0, 0.0] : null));
     const empty = i >= 10; st.ck.visible = !empty; st.ck0.visible = empty; st.lefthat.visible = empty;
-    if (card || sh.map || sh.radar) { st.us.root.visible = false; st.ca.root.visible = false; return; }
+    if (card || sh.map || sh.radar || sh.plate) { st.us.root.visible = false; st.ca.root.visible = false; return; }
     const mUS = ['smug', 'shock', 'neutral', 'nervous', 'happy', 'happy', 'happy', 'smug', 'happy', 'neutral', 'shock'][Math.max(0, i)];
     const mCA = ['neutral', 'smug', 'smug', 'smug', 'laugh', 'happy', 'smug', 'happy', 'smug', 'smug', 'shock'][Math.max(0, i)];
     st.us.root.visible = st.ca.root.visible = true;
@@ -146,7 +150,7 @@ export default {
   bubble(i, sh) {
     if (sh.card || sh.map) return { yb: 1560, cx: 540 };
     if (sh.kid) return i === 1 ? { yb: 1560, cx: 540, name: 'KID ON THE PHONE', chipC: '#D6262E', bg: '#fff9d6' } : { yb: 1560, cx: 540 };
-    if (sh.radar) return { yb: 1560, cx: 540 };
+    if (sh.radar || sh.plate) return { yb: 1560, cx: 540 };
     if (sh.hatshot) return { yb: 470, cx: 540 };
     if (sh.alarm) return { yb: 1500, cx: 540 };
     return null;
@@ -164,7 +168,8 @@ export default {
     if (sh.card === 'press' && t > c.W(6, /press/)) K.stamp('OFFICIAL', t, c.W(6, /press/), { y: 330, size: 110, rot: -6, sub: 'DECEMBER 1955' });
     if (sh.today && t > c.W(7, /1958/)) { K.stamp('1958: NORAD', t, c.W(7, /1958/), { y: 330, size: 110, rot: -5, sub: 'USA + CANADA' }); }
     if (sh.radar && t > S(8) + 0.2) K.chip('TODAY', 540, 330, { bg: '#062a12', fg: '#7dff9e', size: 50, rot: -0.03 });
-    if (sh.last && t > c.W(10, /cookies/)) K.symbolsFor(st.us, 'shock', t);
+    if (sh.last && !sh.plate && t > c.W(10, /cookies/)) { K.symbolsFor(st.us, 'shock', t); K.symbolsFor(st.ca, 'shock', t); }
+    if (sh.plate) K.chip('HE WAS HERE', 540, 420, { bg: '#D6262E', fg: '#fff', size: 52, rot: -0.04 });
   },
   flash(t) { return 0; },
 };

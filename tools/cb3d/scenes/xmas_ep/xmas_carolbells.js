@@ -75,7 +75,11 @@ export default {
       // 8 USA holds up a film reel (generic)
       { t0: S(8) - 0.05, t1: S(9) - 0.05, set: 'court', reel: true, A: { pivot: [US[0] - 0.2, 1.4, US[1]], az: 16, el: 5, d: 7.4, sy: 1220 }, B: { d: 6.8 }, snap: true, punch: [{ t: tMv - 0.03, z: 1.06, d: 0.4 }] },
       // 9 back to the frame-0 framing: the swallow lands on the bench and sings the motif -> loop
-      { t0: S(9) - 0.05, t1: T + 1, set: 'court', perch: true, last: true, A: { ...F0, d: 15.2 }, B: { ...F0 }, snap: true },
+      { t0: S(9) - 0.05, t1: SING + 0.25, set: 'court', perch: true, last: true, A: { ...F0, d: 15.2 }, B: { ...F0, d: 14.4 }, snap: true },
+      // 9b push in on the swallow singing the 1916 motif
+      { t0: SING + 0.25, t1: T - 0.55, set: 'court', perch: true, last: true, birdcu: true, A: { pivot: [PERCH[0], PERCH[1] + 0.3, PERCH[2]], az: -10, el: 2, d: 3.6, sy: 1050 }, B: { d: 2.8 }, snap: true, punch: [{ t: SING + 0.27, z: 1.08 }] },
+      // 9c snap back to the frame-0 framing, Ukraine + USA staring at the bird -> loop
+      { t0: T - 0.55, t1: T + 1, set: 'court', perch: true, last: true, react: true, A: { ...F0, d: 15.0 }, B: { ...F0 }, snap: true },
     ];
   },
   shake(t) { let s = 0; for (const g of [G1, G2]) { const k = t - g; if (k > 0 && k < 0.35) s = Math.max(s, 0.12 * Math.pow(1 - k / 0.35, 2)); } return s; },
@@ -109,6 +113,7 @@ export default {
   },
   bubble(i, sh) {
     if (sh.card) return { yb: 1560, cx: 540 };
+    if (sh.birdcu) return { yb: 1640, cx: 540 };
     return null;
   },
   overlay(t, st, c, sh) {
@@ -121,7 +126,9 @@ export default {
     if (i === 5 && t > c.W(5, /1936/)) K.stamp('1936', t, c.W(5, /1936/), { y: 330, size: 120, rot: -6, sub: 'NEW ENGLISH WORDS: BELLS' });
     if (i === 6 && t > c.W(6, /me/)) K.symbolsFor(st.us, 'shock', t);
     if (i === 7 && t > c.W(7, /Ukrainian/)) K.stamp('SONG: UKRAINE', t, c.W(7, /Ukrainian/), { y: 1700, size: 96, rot: -5, sub: 'BELLS: USA' });
-    if (sh.last && t > SING - 0.1) { const hi = K.headInfo(st.sw); notes(t, hi.x, hi.y - 30, 4, 110); }
+    if (sh.last && t > SING - 0.1) { const hi = K.headInfo(st.sw); notes(t, hi.x, hi.y - 30, sh.birdcu ? 6 : 4, sh.birdcu ? 220 : 110); }
+    if (sh.birdcu) K.chip('THE ORIGINAL SINGER', 540, 420, { bg: '#0057B7', fg: '#FFD700', size: 50, rot: -0.04 });
+    if (sh.react) { K.symbolsFor(st.ua, 'shock', t); K.symbolsFor(st.us, 'shock', t); }
   },
   flash(t) { for (const g of [G1, G2]) { const k = (t - g) * 30; if (k >= 0 && k < 2) return 0.25; } return 0; },
 };
