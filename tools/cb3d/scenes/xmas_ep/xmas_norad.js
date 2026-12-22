@@ -155,7 +155,7 @@ export default {
     const S = c.S, T = c.T, i = c.lineAt(t);
     if (t < 1.5) K.hookText(['A KID CALLED THE', '*MILITARY*'], { y: 390, size: 104, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t < 1.5) K.chip('1955', 880, 560, { bg: '#1a2a30', fg: '#9fe0ff', size: 44, rot: 0.06, a: 1 - smooth(1.35, 1.5, t) });
-    const ringBurst = (t0) => { if (t > t0 && t < t0 + 0.45 && !sh.card) { const [x, y] = K.scr(V(PH[0], PH[1] + 0.9, PH[2])); K.burst(K.clamp(x, 240, 840), K.clamp(y, 1440, 1620), (t - t0) / 0.45, 'RING!', { s: 0.7 }); } };
+    const ringBurst = (t0) => { if (t > t0 && t < t0 + 0.45 && !sh.card) { const [x, y] = sh.kid ? [300, 820] : K.scr(V(PH[0], PH[1] + 0.9, PH[2])); K.burst(K.clamp(x, 240, 840), sh.kid ? 820 : K.clamp(y, 1440, 1620), (t - t0) / 0.45, 'RING!', { s: 0.7 }); } };
     ringBurst(RING0); ringBurst(RING1);
     if (sh.kid) kidInset(t, sh.t0 + 0.15);
     if (sh.card === 'ad' && t > S(2)) K.stamp('1955', t, c.W(2, /Sears/), { y: 330, size: 120, rot: -6, sub: 'A STORE AD IN THE PAPER' });
