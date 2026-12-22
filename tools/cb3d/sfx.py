@@ -170,6 +170,23 @@ def _make(name, seed=0):
         n = int(0.5 * SR)
         y = bandnoise(n, rng, 200, 3000) * env(n, 0.005, 0.07)
         return 0.5 * y
+    if name == "ring":            # old desk-phone bell: two short bursts of a ~22 Hz hammer on two bells
+        n = int(1.1 * SR); t = np.arange(n) / SR
+        gate = ((t % 0.55) < 0.42) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 22 * t)))
+        y = (np.sin(2 * np.pi * 1180 * t) + 0.7 * np.sin(2 * np.pi * 1420 * t) + 0.25 * np.sin(2 * np.pi * 2950 * t)) * gate
+        return 0.32 * lp(y * env(n, 0.002, 0.9), 0.6)
+    if name == "chirp":           # bird whistle on the 1916 Shchedryk motif (Leontovych, public domain): Bb A Bb G
+        notes = [(932.3, 0.16), (880.0, 0.16), (932.3, 0.16), (784.0, 0.28)]
+        out = []
+        for f, d in notes:
+            m = int(d * SR); tt = np.arange(m) / SR
+            fr = f * 2 * (1 + 0.04 * np.sin(2 * np.pi * 28 * tt)) * (1 + 0.06 * np.exp(-tt / 0.02))
+            ph = 2 * np.pi * np.cumsum(fr) / SR
+            out.append(np.sin(ph) * env(m, 0.004, d * 0.5)); out.append(np.zeros(int(0.03 * SR)))
+        return 0.3 * np.concatenate(out)
+    if name == "radar":           # sonar-style ping
+        n = int(0.9 * SR); t = np.arange(n) / SR
+        return 0.25 * np.sin(2 * np.pi * 1320 * t) * np.exp(-t / 0.22) * (1 - np.exp(-t / 0.003))
     raise ValueError(name)
 
 

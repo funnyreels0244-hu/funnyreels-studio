@@ -94,6 +94,54 @@
    "window_st": 4,
    "tries": 6,
    "why": "Wed Dec 23 (xmas_yulelads): judge Denmark; deep target, but Qwen often ignores 'deep' (uk2/uk3 came out 190-300 Hz) -> check the stored pitch before voicing"
+  },
+  "ca": {
+   "design": {
+    "instruct": "A friendly, laid-back Canadian man in his 30s, warm medium voice, light friendly Canadian accent. Dry, deadpan humor, polite but quietly smug when he is right, quick and natural pace, big cartoon energy, never flat or monotone.",
+    "text": "True story, buddy. I was right there the whole time. Santa's on my radar too, you know. I'm literally part of this. Sorry, but it's true."
+   },
+   "seed": 71,
+   "pitch_target_hz": 150,
+   "max_shift_st": 4,
+   "window_st": 4,
+   "tries": 5,
+   "why": "Thu Dec 24 (xmas_norad): Canada; 150 Hz sits ~6 st under us (212) and ~11 st under kid"
+  },
+  "kid": {
+   "design": {
+    "instruct": "A small excited cartoon child, about six years old, high bright cheerful voice, very polite and a little shy, talks fast and breathless with big happy energy. Never flat.",
+    "text": "Hi! Is this really you? I've been really, really good this year. I cleaned my room and I shared my cookies! Okay, bye!"
+   },
+   "seed": 83,
+   "pitch_target_hz": 290,
+   "max_shift_st": 3,
+   "window_st": 4,
+   "tries": 5,
+   "why": "Thu Dec 24 (xmas_norad): the kid on the phone; >= 5 st above us (212)"
+  },
+  "ua": {
+   "design": {
+    "instruct": "A confident, warm, cheerful Ukrainian man in his 30s, clear medium voice, light friendly Ukrainian accent. Proud and playful when he proves his point, quick and lively, big cartoon energy, never flat or monotone.",
+    "text": "No, no, listen to me. It is a little bird, a swallow, and she brings a rich new year. That is the real song. Your bells came later, my friend!"
+   },
+   "seed": 97,
+   "pitch_target_hz": 155,
+   "max_shift_st": 4,
+   "window_st": 4,
+   "tries": 5,
+   "why": "Thu Dec 24 (xmas_carolbells): Ukraine; 155 Hz ~5.4 st under us (212), >= 3 st over the judge pl (~110)"
+  },
+  "pl": {
+   "design": {
+    "instruct": "A stern but warm Polish judge in his 60s, deep low voice, light friendly Polish accent. Theatrical and booming with punchy emphasis, then dry and amused. Never flat or monotone.",
+    "text": "Order! Order in my court! I have heard enough about bells. Now, the ruling. And will somebody please explain why there is a bird on my desk?"
+   },
+   "seed": 109,
+   "pitch_target_hz": 100,
+   "max_shift_st": 5,
+   "window_st": 4,
+   "tries": 6,
+   "why": "Thu Dec 24 (xmas_carolbells): judge Poland; deep target (Qwen often ignores 'deep' -> up to -5 st); must stay >= 3 st under ua"
   }
  }
 }

@@ -1,0 +1,107 @@
+{
+ "title": "CAROL OF THE BELLS HAS NO BELLS",
+ "badge": "COUNTRY COURT",
+ "theme": {
+  "seed": 242
+ },
+ "cast": {
+  "ua": {
+   "ref": "ua",
+   "flag": "ua",
+   "name": "UKRAINE",
+   "voice": "designed:ua"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "pl": {
+   "ref": "pl",
+   "flag": "pl",
+   "name": "JUDGE POLAND",
+   "voice": "designed:pl",
+   "slot": "judge"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "Country Court (series courtroom). Judge Poland (casting only), Ukraine vs USA. Music stand 'SHCHEDRYK 1916', bells in an evidence bag, a tiny cartoon swallow perched on the bench (frame 0 + last shot = loop). Inserts: our sheet-music card (1916) and concert-stage card (New York 1922). No war/politics. Audio: only our synth chirp of the 1916 motif (public domain); the 1936 English lyrics are never sung.",
+  "rules": ""
+ },
+ "lines": [
+  {
+   "who": "ua",
+   "text": "Carol of the Bells has zero bells, it's about a bird!",
+   "tts": "carol of the bells has zero bells, it's about a bird!"
+  },
+  {
+   "who": "us",
+   "text": "Objection! Bells are right there in the name!",
+   "tts": "[angry] objection! bells are right there in the name!"
+  },
+  {
+   "who": "pl",
+   "text": "Order! Ukraine, prove it.",
+   "tts": "[dramatic] order! ukraine, prove it."
+  },
+  {
+   "who": "ua",
+   "text": "It's our song, Shchedryk. 1916! A little swallow singing about a rich new year!",
+   "tts": "it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year!"
+  },
+  {
+   "who": "ua",
+   "text": "My choir brought it to New York in 1922!",
+   "tts": "my choir brought it to new york in nineteen twenty two!"
+  },
+  {
+   "who": "ua",
+   "text": "Then in 1936, an American wrote English words. About BELLS.",
+   "tts": "then in nineteen thirty six, an american wrote english words. about bells."
+  },
+  {
+   "who": "us",
+   "text": "...wait. The bells were me.",
+   "tts": "...wait. the bells were me.",
+   "punch": true
+  },
+  {
+   "who": "pl",
+   "text": "Ruling: the song is Ukrainian. The bells are American.",
+   "tts": "[dramatic] ruling! the song is ukrainian. the bells are american."
+  },
+  {
+   "who": "us",
+   "text": "Fine. But MY version made it into the movies!",
+   "tts": "fine. but my version made it into the movies!"
+  },
+  {
+   "who": "pl",
+   "text": "...is that bird singing it better than both of you?",
+   "tts": "...is that bird singing it better than both of you?",
+   "punch": true
+  }
+ ],
+ "captions": {
+  "youtube": "carol of the bells started as shchedryk, a ukrainian new year song from 1916 about a swallow. the bells only showed up in 1936 when an american wrote english words\nai voices\n#countryballs #christmas #ukraine #shorts",
+  "instagram": "carol of the bells is a ukrainian song about a swallow, written by leontovych in 1916. a ukrainian choir brought it to new york in 1922 and the english words about bells came in 1936\nai voices\n#countryballs #christmas #ukraine",
+  "tiktok": "the most famous christmas bell song has no bells in it. it's a ukrainian bird song and the bird knows it. ai voices #countryballs #christmas #ukraine #storytime"
+ },
+ "facts": [
+  "Shchedryk, Ukrainian, by Mykola Leontovych, 1916 (NPR 2022; Rice University 2004; Kyiv Independent)",
+  "original words: a swallow announces a rich, plentiful new year (Rice 2004; Kyiv Independent)",
+  "Ukrainian choir sang it at Carnegie Hall, New York, October 1922, first stop of its tour (NPR 2022; Carnegie Hall; Kyiv Independent; Rice says 1921 = outvoted)",
+  "American Peter Wilhousky wrote English words about bells in 1936 (NPR 2022; Carnegie Hall; Rice; Kyiv Independent)",
+  "English version is in films (NPR 2022; Kyiv Independent) - no title or footage shown",
+  "judge Poland = casting only; no war, politics or current events"
+ ],
+ "yt_title": "Carol of the Bells Is Really a Ukrainian Bird Song",
+ "retake": [
+  0,
+  3,
+  6,
+  9
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "title": "A KID CALLED THE MILITARY",
+ "badge": "CHRISTMAS EVE",
+ "theme": {
+  "seed": 241
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "kid": {
+   "ref": "kid",
+   "flag": "us",
+   "name": "KID ON THE PHONE",
+   "voice": "designed:kid"
+  },
+  "ca": {
+   "ref": "ca",
+   "flag": "ca",
+   "name": "CANADA",
+   "voice": "designed:ca"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "1950s air-defense command room (garage 'command' re-dress): our own glass plotting map, red rotary desk phone, radar, sign 'AIR DEFENSE COMMAND'. No NORAD / Sears / Air Force logos. USA = colonel (officer cap, Santa hat from line 4), Canada at the radar, the kid is a drawn inset. Last shot = frame-0 framing, phone rings again (loop).",
+  "rules": ""
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Nobody EVER calls this secret military line!",
+   "tts": "nobody ever calls this secret military line!"
+  },
+  {
+   "who": "kid",
+   "text": "...hi Santa! I've been REALLY good!",
+   "tts": "...hi santa! i've been really good!",
+   "punch": true
+  },
+  {
+   "who": "ca",
+   "text": "True story. In 1955, a Sears ad told kids: call Santa!",
+   "tts": "true story. in fifty five, a sears ad told kids, call santa!"
+  },
+  {
+   "who": "ca",
+   "text": "The story goes, it rang air defense command.",
+   "tts": "the story goes, it rang air defense command."
+  },
+  {
+   "who": "us",
+   "text": "...so I went: ho ho ho! Yes, this is Santa!",
+   "tts": "...so i went, ho ho ho! yes, this is santa!",
+   "punch": true
+  },
+  {
+   "who": "ca",
+   "text": "Then his team drew Santa's sleigh on the defense map!",
+   "tts": "then his team drew santa's sleigh on the defense map!"
+  },
+  {
+   "who": "us",
+   "text": "And we told the press we'd track and guard Santa!",
+   "tts": "and we told the press we'd track and guard santa!"
+  },
+  {
+   "who": "ca",
+   "text": "Since 1958, that's NORAD. America AND Canada.",
+   "tts": "since nineteen fifty eight, that's norad. america and canada."
+  },
+  {
+   "who": "us",
+   "text": "Santa's over Canada right now!",
+   "tts": "santa's over canada right now!"
+  },
+  {
+   "who": "ca",
+   "text": "...I know. MY radar.",
+   "tts": "...i know. my radar.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "...who ate the cookies?",
+   "tts": "...who ate the cookies?",
+   "punch": true
+  }
+ ],
+ "captions": {
+  "youtube": "in 1955 a store ad sent kids to the wrong number and they got the air defense command. the colonel didn't hang up, he played santa. that's why the military still tracks him every christmas eve\nai voices\n#countryballs #christmaseve #santa #shorts",
+  "instagram": "the reason the military tracks santa is one wrong number in 1955. a kid called a top secret line, the colonel said ho ho ho, and his team drew the sleigh on their map. norad still does it, usa and canada\nai voices\n#countryballs #christmaseve #santa",
+  "tiktok": "one wrong number in 1955 and now the military tracks santa every year. canada would like you to know it's his radar too. ai voices #countryballs #christmaseve #santa #storytime"
+ },
+ "facts": [
+  "1955 Sears ad told kids to call Santa (Smithsonian National Air and Space Museum; NPR 2014)",
+  "calls reached the Continental Air Defense Command (CONAD); misprint vs misdial disputed -> \"the story goes\" (Smithsonian Air&Space: misdial; NPR: misprint; Veterans Affairs Canada: number off by one digit)",
+  "top-secret line, a call \"couldn't be good news\" (History.com; NPR: secret military hotline)",
+  "Col. Harry Shoup played along as Santa (NPR: ho-ho-ho'd; History.com)",
+  "staff drew Santa's sleigh on the tracking map (Smithsonian Air&Space; NPR; History.com)",
+  "CONAD told the press it would \"continue to track and guard Santa and his sleigh\" (Smithsonian Air&Space; Smithsonian Magazine 2020)",
+  "from 1958 NORAD, the joint US-Canada command, kept the tradition (Smithsonian Air&Space; History.com; Veterans Affairs Canada)",
+  "kid's words, \"Santa over Canada\" and the cookies are comedy, not claims; no logos"
+ ],
+ "yt_title": "A Wrong Number Made the Military Track Santa (1955)",
+ "retake": [
+  0,
+  1,
+  4,
+  9
+ ]
+}
