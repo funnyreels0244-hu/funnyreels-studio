@@ -1,7 +1,15 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-22T00:13:18Z",
+ "updated": "2026-12-22T23:53Z",
  "tasks": [
+  {
+   "id": "posting_fix",
+   "name": "Get posting working again for free",
+   "who": "Claude",
+   "state": "doing",
+   "pct": 85,
+   "note": "Metricool free plan = 20 posts a month, all used, back Jan 1. TikTok + Instagram now go through Buffer, YouTube through Buffer (1 a day) + YouTube itself."
+  },
   {
    "id": "village_up",
    "name": "Upgrade the village look + house panels (working / not working / approve)",
@@ -55,16 +63,16 @@
    "name": "Wed-Sat 12 videos",
    "who": "Factory",
    "state": "doing",
-   "pct": "52",
-   "note": "Wed done + checked, waiting on Asem: KFC Japan 8.9, Iceland's 13 Santas 8.6, What if Ep 3 8.9 (critic); TikTok cut 105.6 s ready. Thu (Dec 24): scripts passed critic (NORAD 9.7, Carol of the Bells 9.6; What if Ep 4 stuck at 8.8-9.1), voices being made now, then renders. Not scheduled."
+   "pct": 60,
+   "note": "Wed ready. Thu: Carol of the Bells 8.7, What If Ep 4 8.9 pass; NORAD 8.2 being fixed + re-rendered. Fri: 2 Shorts + 1 TikTok already placed, no new video built yet."
   },
   {
    "id": "schedule_week",
    "name": "Schedule each day as it passes the check",
    "who": "Claude",
-   "state": "todo",
-   "pct": 10,
-   "note": "Mon done (8 posts). Asem approved scheduling the whole week."
+   "state": "doing",
+   "pct": 55,
+   "note": "10 posts scheduled free in Buffer (Dec 22-25). 3 more YouTube Shorts upload after the 3 AM allowance reset."
   },
   {
    "id": "audio",
