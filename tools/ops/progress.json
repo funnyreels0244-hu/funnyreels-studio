@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-23T12:03Z",
+ "updated": "2026-12-23T14:03Z",
  "tasks": [
   {
    "id": "comments_fast",
@@ -15,8 +15,8 @@
    "name": "USA moved to the wrong street: a new neighbor every night until New Year",
    "who": "Claude",
    "state": "doing",
-   "pct": 92,
-   "note": "One tough scorer for all: Italy 8.9, Denmark 8.7, Spain 8.7, finale 8.7. Japan and Brazil 8.1, being remade. Nothing posts until Asem says yes."
+   "pct": 95,
+   "note": "All 6 nights + Santa names pass on one tough scorer (8.6 to 8.9). Preview sent to Asem Dec 23, 9 AM. Nothing posts until he says yes."
   },
   {
    "id": "heist",
