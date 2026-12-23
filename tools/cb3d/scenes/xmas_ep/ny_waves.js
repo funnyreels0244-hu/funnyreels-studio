@@ -43,7 +43,7 @@ export default {
     this.W.forEach(([w, z], k) => { const q = t - w, o = s.wv[k]; o.visible = !sh.br && q > -0.5 && q < 0.75; if (!o.visible) return; o.position.set(US[0] + 0.55 - q * 6.2, LV - 0.45, US[1] - 0.25); o.scale.setScalar(z * 0.92); o.scale.y = z * 0.92 * (1 + 0.08 * Math.sin(t * 9 + k)); });
     const g = clamp((t - (E(9) - 0.55)) / (T - E(9) + 0.55)); s.big.visible = !!sh.giant && g > 0; if (s.big.visible) { const y = easeOut(clamp(g / 0.55)), f = smooth(0.62, 1, g); s.big.scale.set(3.0, 3.6 * y, 1); s.big.position.set(US[0] + 4.6 - 3.8 * f, LV - 0.5, US[1] - 1.2 + 1.2 * f); s.big.rotation.z = 0.12 * f; }
   },
-  bubble(i, sh) { return i === 10 ? { yb: 1720, cx: 540, tail: false } : null; },
+  bubble(i, sh) { return i === 10 ? { yb: 1050, cx: 430, tail: false } : null; },
   under(t, s, c, sh) {
     const S = c.S, E = c.EN;
     if (sh.dark || sh.giant) { const a = sh.dark ? 0.32 * smooth(S(8) + 0.4, E(8), t) : 0.32; K.ctx.save(); K.ctx.fillStyle = `rgba(8,18,52,${a})`; K.ctx.fillRect(0, 0, 1080, 1920); K.ctx.restore(); }

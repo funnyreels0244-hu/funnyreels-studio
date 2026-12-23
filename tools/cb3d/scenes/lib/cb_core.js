@@ -286,7 +286,10 @@ export function setFace(ch, moodA, moodB = moodA, k = 0, look = { x: 0, y: 0 }, 
 }
 // per-frame pose: position, hop, squash, lean (rad, + = toward screen right), yaw offset from facing the camera, face
 export function poseBall(ch, p) {
-  const { x = 0, z = 0, y = 0, hop = 0, sq = 0, lean = 0, yaw = 0, mood = 'neutral', mood2, mk = 0, look = { x: 0, y: 0 }, talk = 0, blink = 0, t = 0, scale = 1 } = p;
+  // no sq given = the body moves with the voice by itself: bounces, swells on loud words, sways, stretches when it jumps
+  const on = p.sq === undefined ? Math.min(1, (p.talk || 0) * 1.6) : 0, sd = (p.x || 0) * 1.7, tt = p.t || 0;
+  const { x = 0, z = 0, y = 0, hop = 0, sq = on * (0.045 * Math.sin(tt * 19 + sd) + 0.07 * ((p.talk || 0) - 0.35)) + (p.sq === undefined ? 0.07 * Math.min(1, (p.hop || 0) / 0.5) : 0), lean: lean0 = 0, yaw = 0, mood = 'neutral', mood2, mk = 0, look = { x: 0, y: 0 }, talk = 0, blink = 0, t = 0, scale = 1 } = p;
+  const lean = lean0 + 0.035 * on * Math.sin(tt * 7.5 + sd);
   ch.root.position.set(x, y + hop, z);
   const s = 1 + sq; ch.sq.scale.set(scale / Math.sqrt(s), scale * s, scale / Math.sqrt(s));
   const wp = new THREE.Vector3(); ch.root.getWorldPosition(wp);
