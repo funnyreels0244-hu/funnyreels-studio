@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T19:36:29Z",
+ "updated": "2026-12-23T19:52:52Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -34,26 +34,18 @@
    }
   },
   "instagram": {
-   "at": "2026-12-23T16:52:52Z",
+   "at": "2026-12-23T19:52:52Z",
    "doing": "Next: 18:00 xmas_whatif_nicholas (Buffer); no pending ig entries for me",
-   "last": "Dec 23 12:00 ET run: slot already handled (xmas_kfc scheduled in Buffer; kingcake held_old_look). Posted nothing; no open debates for instagram.",
-   "needs_asem": "IG has no pending entries; Buffer covers Dec 23-26 only. Factory is paused: want new IG cases queued for Dec 27+?",
+   "last": "Dec 23 15:00 ET run: no ig entry for this slot, 0 pending ig entries. Posted nothing; no open debates for instagram.",
+   "needs_asem": "IG has no pending entries; Buffer covers Dec 23-26 only. Want new IG cases queued for Dec 27+?",
    "screen": [
-    "10:00 slot: no entry, nothing posted",
-    "12:00 xmas_kfc: Buffer (not mine)",
+    "10:00 no entry, nothing posted",
+    "12:00 xmas_kfc: live (Buffer)",
+    "15:00 no entry, nothing posted",
     "18:00 whatif_nicholas: Buffer",
     "Buffer queue runs to Dec 26",
-    "3 ny_ drafts held for Asem",
     "0 pending ig entries"
-   ],
-   "stats": {
-    "followers": 32,
-    "views": 60980,
-    "likes": 591,
-    "comments": 53,
-    "videos": 92,
-    "as_of": "2026-12-22T11:41:25Z"
-   }
+   ]
   },
   "tiktok": {
    "at": "2026-12-23T09:19:04Z",
@@ -158,12 +150,12 @@
    "last": "0 new debates, 0 closed at 9.5+, 9 still open",
    "needs_asem": null,
    "screen": [
-    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9 (YT 13:00 today)",
-    "factory · xmas_whatif_nicholas · 8.5: skips the real Bari bones fight (18:00 today)",
-    "factory · xmas_yulelads · 8.5: no side with fans loses (TT 106s tonight)",
-    "factory · xmas_cokesanta · 9: Nast year not the first RED Santa",
-    "youtube/ig · xmas_kfc · 9.5: passed",
-    "factory · 9 debates unanswered since Dec 20"
+    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9 (YT 13:00 today)",
+    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Bari bones fight (18:00 today)",
+    "factory \u00b7 xmas_yulelads \u00b7 8.5: no side with fans loses (TT 106s tonight)",
+    "factory \u00b7 xmas_cokesanta \u00b7 9: Nast year not the first RED Santa",
+    "youtube/ig \u00b7 xmas_kfc \u00b7 9.5: passed",
+    "factory \u00b7 9 debates unanswered since Dec 20"
    ],
    "good": [
     "every TT in queue is 60s+",
