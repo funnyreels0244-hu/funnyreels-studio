@@ -1,8 +1,8 @@
 {
  "engine": "turbo",
  "pick": "whisper gate + gemini listening score",
- "takes": 5,
- "takes_retake": 8,
+ "takes": 6,
+ "takes_retake": 10,
  "voices": {
   "en": "uk_live",
   "sco": "sco",
@@ -658,7 +658,8 @@
       "model": "gemini-3.8-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 5,
@@ -1610,8 +1611,179 @@
     }
    ],
    "kept": true
+  },
+  {
+   "i": 12,
+   "who": "en",
+   "tts": "[angry] i appeal!",
+   "text": "i appeal!",
+   "heard": "I appeal.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 7.5,
+    "timing": 9.4,
+    "overall": 9.0,
+    "note": "The best take. It captures the neutral feeling perfectly while maintaining a professional voice-over quality.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 1.22,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 1.64,
+     "audio_s": 1.22,
+     "cpu_s": 22.7,
+     "heard": "I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 7.5,
+      "timing": 9.4,
+      "overall": 9.0,
+      "note": "The best take. It captures the neutral feeling perfectly while maintaining a professional voice-over quality.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 1.0,
+     "live": 7.9,
+     "wps": 1.89,
+     "audio_s": 1.06,
+     "cpu_s": 6.7,
+     "heard": "IPO.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.82,
+     "audio_s": 1.1,
+     "cpu_s": 6.6,
+     "heard": "I appeal.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 5.6,
+     "wps": 1.75,
+     "audio_s": 1.14,
+     "cpu_s": 6.7,
+     "heard": "I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 5.5,
+      "energy": 4.0,
+      "timing": 6.2,
+      "overall": 4.8,
+      "note": "Slightly better inflection than Take 1, but still feels very stiff and artificial.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 5.6,
+     "wps": 1.75,
+     "audio_s": 1.14,
+     "cpu_s": 6.6,
+     "heard": "I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.8,
+      "overall": 8.2,
+      "note": "Good natural flow. The timing is crisp and it feels like a real voice actor behind the mic.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 4.8,
+     "wps": 1.69,
+     "audio_s": 1.18,
+     "cpu_s": 6.7,
+     "heard": "I appeal.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.8,
+     "wps": 1.69,
+     "audio_s": 1.18,
+     "cpu_s": 6.7,
+     "heard": "I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 6.5,
+      "timing": 8.0,
+      "overall": 7.2,
+      "note": "Much more human. There is a clear attempt at a neutral, authoritative tone suitable for England.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 1.75,
+     "audio_s": 1.14,
+     "cpu_s": 6.6,
+     "heard": "I appeal.",
+     "bad": false
+    },
+    {
+     "k": 8,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 1.82,
+     "audio_s": 1.1,
+     "cpu_s": 6.5,
+     "heard": "I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 4.2,
+      "energy": 3.0,
+      "timing": 5.0,
+      "overall": 3.5,
+      "note": "Very robotic and flat. Sounds like a basic text-to-speech engine with no character.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 9,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 1.75,
+     "audio_s": 1.14,
+     "cpu_s": 6.7,
+     "heard": "I appeal.",
+     "bad": false
+    }
+   ]
   }
  ],
- "listen_mean_picked": 8.07,
+ "listen_mean_picked": 8.15,
  "flagged": []
 }
