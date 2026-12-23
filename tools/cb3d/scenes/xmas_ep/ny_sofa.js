@@ -12,7 +12,7 @@ export default {
     const us = c.ball('us'), it = c.ball('it', { R: 0.62 }); const sh = Q.shorts(0.62); it.body.add(sh);
     const hat = Q.shortsProp(); hat.scale.setScalar(1.05); us.body.add(hat); hat.position.set(0, 0.98, 0.18); hat.rotation.set(-0.35, 0, 0.12);
     const pile = c.add(st, Q.shardPile(40, 1.8), -0.4, 0, 0.3); pile.userData.fill(0.7);
-    return { st, us, it, sh, hat, sofa: c.add(st, Q.sofa(), 0, 0, 0), wc: c.add(st, Q.toilet(), 0, 0, 0), fr: c.add(st, Q.oldFridge(), 0, 0, 0), fly: c.add(st, Q.shortsProp(), 0, 0, 0), hand: c.add(st, Q.toilet(), 0, 0, 0, 0, 0.55) };
+    return { st, us, it, sh, hat, sofa: c.add(st, Q.sofa(), 0, 0, 0), wc: c.add(st, Q.toilet(), 0, 0, 0), fr: c.add(st, Q.oldFridge(), 0, 0, 0), fly: c.add(st, Q.shortsProp(), 0, 0, 0), hand: c.add(st, Q.toilet(), 0, 0, 0, 0, 0.55), puffs: [new Q.Puff(st, 0.14, SOFA[0], SOFA[1] + 0.3, 24), new Q.Puff(st, c.S(2) - 0.18, WC[0], WC[1] + 0.3, 18), new Q.Puff(st, c.EN(6) + 0.24, FR[0], FR[1] + 0.5, 26)] };
   },
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W; this.L0 = 0.14; this.L1 = S(2) - 0.18; this.L2 = EN(6) + 0.24; this.T = T;
@@ -24,16 +24,16 @@ export default {
       { t0: S(3) - 0.3, t1: S(4) - 0.05, set: 'st', itOn: true, A: it(8.4, -4), B: { d: 7.6 }, snap: true },
       { t0: S(4) - 0.05, t1: S(5) - 0.05, set: 'st', A: { pivot: [0.25, 1.15, 1.1], az: 2, el: 2, d: 13.4, sy: 1240 }, B: { d: 12.2 }, snap: true },
       { t0: S(5) - 0.05, t1: S(6) - 0.3, set: 'st', itOn: true, A: it(9.0, -10), B: { d: 7.8 }, snap: true, punch: [{ t: Wd(5, /STOPPED/) - 0.03, z: 1.06 }] },
-      { t0: S(6) - 0.3, t1: S(7) - 0.12, set: 'st', fr: true, A: { pivot: [0.5, 1.4, 1.1], az: 0, el: 1, d: 9.4, sy: 1260 }, B: { d: 12.4 }, snap: true },
+      { t0: S(6) - 0.3, t1: S(7) - 0.12, set: 'st', fr: true, A: { pivot: [0.1, 1.4, 1.1], az: 0, el: 1, d: 9.6, sy: 1260 }, B: { d: 12.6 }, snap: true },
       { t0: S(7) - 0.12, t1: S(8) - 0.05, set: 'st', itOn: true, red: true, A: { ...it(8.8, -6), pivot: [IT[0] + 0.1, 4.75, -1.0] }, B: { d: 8.0 }, snap: true, punch: [{ t: Wd(7, /UNDERWEAR/) - 0.03, z: 1.1, kick: 0.05 }] },
       { t0: S(8) - 0.05, t1: S(9) - 0.05, set: 'st', fr: true, A: { pivot: [-0.2, 1.25, 1.1], az: -3, el: 1, d: 11.4, sy: 1240 }, B: { d: 10.0 }, snap: true },
       { t0: S(9) - 0.05, t1: EN(9) + 0.1, set: 'st', itOn: true, A: it(9.0, -6), B: { d: 8.2 }, snap: true, punch: [{ t: Wd(9, /GIFT/) - 0.03, z: 1.06 }] },
       { t0: EN(9) + 0.1, t1: T + 1, set: 'st', fr: true, hat: true, A: { pivot: [0.2, 1.35, 1.1], az: 0, el: 1, d: 9.0, sy: 1250 }, B: { d: 10.6 }, snap: true },
     ];
   },
-  shake(t) { let b = 0; for (const l of [this.L0, this.L1, this.L2]) { const d = t - l; if (d > 0 && d < 0.4) b = Math.max(b, 0.2 * (1 - d / 0.4)); } return b; },
+  shake(t) { let b = 0; for (const l of [this.L0, this.L1, this.L2]) { const d = t - l; if (d > 0 && d < 0.4) b = Math.max(b, 0.32 * (1 - d / 0.4)); } return b; },
   pose(t, s, c, sh) {
-    const S = c.S, E = c.EN, i = Math.max(0, c.lineAt(t)); const j = Math.max(...[this.L0, this.L1, this.L2].map(l => t > l ? bump(t, l, 0.35) : 0));
+    const S = c.S, E = c.EN, i = Math.max(0, c.lineAt(t)); s.puffs.forEach(p => p.at(t, !sh.itOn)); const j = Math.max(...[this.L0, this.L1, this.L2].map(l => t > l ? bump(t, l, 0.35) : 0));
     s.us.root.visible = !sh.itOn; s.it.root.visible = !!sh.itOn;
     const hatOn = !!sh.hat && t > S(10) - 0.33; s.hat.visible = hatOn;
     if (!sh.itOn) K.poseBall(s.us, { x: US[0], z: US[1], mood: ['shock', 'shock', 'angry', 'shock', 'smug', 'shock', 'shock', 'shock', 'happy', 'shock', 'sad'][i], talk: c.talk('us', t), t, hop: 0.4 * j, look: i === 0 ? { x: 0.85, y: -0.1 } : i === 2 ? { x: t < this.L1 ? -0.4 : -0.85, y: t < this.L1 ? 0.8 : -0.1 } : i === 6 && t > this.L2 ? { x: -0.9, y: 0.1 } : { x: 0, y: 0 }, blink: Math.max(c.blink(t, [S(4) + 0.4, S(8) - 0.02, S(8) + 1.0]), hatOn ? bump(t, S(10) - 0.2, 0.25) : 0) });

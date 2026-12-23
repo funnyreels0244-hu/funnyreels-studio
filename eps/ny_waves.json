@@ -45,19 +45,14 @@
   },
   {
    "who": "br",
-   "text": "White clothes for PEACE. Now jump seven WAVES!",
-   "tts": "[happy] white clothes for peace. now jump seven waves!"
+   "text": "White for PEACE. Seven waves, seven WISHES!",
+   "tts": "[happy] white for peace. seven waves, seven wishes!"
   },
   {
    "who": "us",
    "text": "I look like a COTTON SWAB.",
    "tts": "i look like a cotton swab.",
    "punch": true
-  },
-  {
-   "who": "br",
-   "text": "One wish for every WAVE!",
-   "tts": "[happy] one wish for every wave!"
   },
   {
    "who": "us",
@@ -79,6 +74,12 @@
    "who": "us",
    "text": "Relax! I can jump ANYTHING!",
    "tts": "[happy] relax! i can jump anything!"
+  },
+  {
+   "who": "br",
+   "text": "...not THIS one.",
+   "tts": "...not this one.",
+   "punch": true
   }
  ],
  "captions": {
