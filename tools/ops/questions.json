@@ -78,6 +78,14 @@
   "ny_bells": {
    "q": "one bad habit the bell should take?",
    "side": "any, ours is fries"
+  },
+  "ny_waves": {
+   "q": "new year: beach or snow?",
+   "side": "beach"
+  },
+  "ny_firstfoot": {
+   "q": "best neighbor on the street, one name?",
+   "side": "any, react to it"
   }
  }
 }

@@ -1,0 +1,116 @@
+{
+ "title": "USA MOVED TO THE WRONG STREET",
+ "badge": "NEW YEAR",
+ "theme": {
+  "seed": 93
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "sco": {
+   "ref": "sco",
+   "flag": "sco",
+   "name": "SCOTLAND",
+   "voice": "designed:sco"
+  },
+  "dk": {
+   "ref": "dk",
+   "flag": "dk",
+   "name": "DENMARK",
+   "voice": "designed:dk"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "same snowy street, New Year's Eve finale: everybody comes back"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Nobody ELSE is getting in my house!",
+   "tts": "[angry] nobody else is getting in my house!"
+  },
+  {
+   "who": "sco",
+   "text": "It's midnight, pal. I'm your FIRST FOOT!",
+   "tts": "[happy] it's midnight, pal. i'm your first foot!"
+  },
+  {
+   "who": "us",
+   "text": "I don't want your FOOT!",
+   "tts": "[gasp] i don't want your foot!"
+  },
+  {
+   "who": "sco",
+   "text": "First visitor brings you LUCK! And COAL!",
+   "tts": "[chuckle] first visitor brings you luck! and coal!"
+  },
+  {
+   "who": "us",
+   "text": "Coal is for BAD kids.",
+   "tts": "coal is for bad kids.",
+   "punch": true
+  },
+  {
+   "who": "sco",
+   "text": "It keeps you WARM, ya numpty.",
+   "tts": "it keeps you warm, ya numpty."
+  },
+  {
+   "who": "sco",
+   "text": "Just never let a VIKING in first.",
+   "tts": "[dramatic] just never let a viking in first."
+  },
+  {
+   "who": "dk",
+   "text": "Happy New Year, NEIGHBOR!",
+   "tts": "[happy] happy new year, neighbor!"
+  },
+  {
+   "who": "sco",
+   "text": "...aye. You're DOOMED.",
+   "tts": "...aye. you're doomed.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "...I love this STREET.",
+   "tts": "...i love this street.",
+   "punch": true
+  },
+  {
+   "who": "sco",
+   "text": "Good. We're ALL moving in.",
+   "tts": "[chuckle] good. we're all moving in."
+  }
+ ],
+ "captions": {
+  "youtube": "in scotland the first person through your door after midnight brings the luck, usually with a lump of coal. a blond visitor was bad news, and people blame the vikings for that\nai voices\n#countryballs #hogmanay #scotland #shorts",
+  "instagram": "new year's eve on the worst street in the world. scotland brings coal so your house stays warm. then the one guy who wasn't supposed to come in first comes in first\nai voices\n#countryballs #hogmanay #scotland",
+  "tiktok": "new year's eve finale and everybody moved in. ai voices #countryballs #hogmanay #scotland #storytime"
+ },
+ "facts": [
+  "first-footing: the first visitor after midnight brings luck (Scotland.org; National Geographic; Historic UK)",
+  "they bring coal so the house stays warm (Scotland.org; Yahoo News UK; Edinburgh.org)",
+  "a fair-haired first visitor is bad luck, usually explained by the Vikings (Historic UK; Mental Floss; Yahoo News UK)"
+ ],
+ "yt_title": "scotland broke into usa's house for new year 🏴󠁧󠁢󠁳󠁣󠁴󠁿 #countryballs",
+ "first_comment": "best neighbor on the street, one name?",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ]
+}

@@ -50,8 +50,8 @@
   },
   {
    "who": "us",
-   "text": "I look like a MARSHMALLOW.",
-   "tts": "i look like a marshmallow.",
+   "text": "I look like a COTTON SWAB.",
+   "tts": "i look like a cotton swab.",
    "punch": true
   },
   {
@@ -66,19 +66,19 @@
   },
   {
    "who": "us",
-   "text": "...wait. This is kind of FUN.",
-   "tts": "...wait. this is kind of fun.",
-   "punch": true
+   "text": "...okay, this is FUN. I wish for a BIGGER one!",
+   "tts": "...okay, this is fun. i wish for a bigger one!"
   },
   {
    "who": "br",
-   "text": "Told you. Here comes number SEVEN.",
-   "tts": "[chuckle] told you. here comes number seven."
+   "text": "...you used number SEVEN on THAT.",
+   "tts": "...you used number seven on that.",
+   "punch": true
   },
   {
    "who": "us",
-   "text": "Easy! I can jump ANYTHING!",
-   "tts": "[happy] easy! i can jump anything!"
+   "text": "Relax! I can jump ANYTHING!",
+   "tts": "[happy] relax! i can jump anything!"
   }
  ],
  "captions": {

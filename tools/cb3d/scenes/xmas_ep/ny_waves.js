@@ -1,5 +1,5 @@
 // ny_waves: USA's new neighbors, night 5: Brazil. 0 US underwater | 1 BR the BEACH | 2 US freezing | 3 BR SUMMER | 4 BR white + seven WAVES
-// 5 US MARSHMALLOW | 6 BR one wish | 7 US normal NEIGHBORS | 8 US kind of FUN (twist) | 9 BR number SEVEN | 10 US jump ANYTHING (giant wave -> 0)
+// 5 US COTTON SWAB | 6 BR one wish | 7 US normal NEIGHBORS | 8 US wishes for a BIGGER one | 9 BR you used SEVEN on THAT (twist) | 10 US jump ANYTHING (giant wave -> 0)
 import * as K from '../lib/cb_core.js';
 import * as Q from './_street.js';
 const { clamp, smooth, easeOut, bump, lerp } = K;
@@ -26,7 +26,7 @@ export default {
       { t0: S(5) - 0.38, t1: S(6) - 0.05, set: 'st', A: u(0, 9.6), B: { d: 8.0 }, snap: true },
       { t0: S(6) - 0.05, t1: EN(6) - 0.06, set: 'st', br: true, sun: true, A: b(-3, 10.4), B: { d: 9.6 }, snap: true },
       { t0: EN(6) - 0.06, t1: S(8) - 0.14, set: 'st', jump: true, A: u(-2, 11.4), B: { d: 10.4 }, snap: true, punch: [{ t: Wd(7, /NEIGHBORS/) - 0.03, z: 1.06 }] },
-      { t0: S(8) - 0.14, t1: S(9) - 0.05, set: 'st', fun: true, A: { ...u(4, 10.0), el: 8 }, B: { d: 8.8 }, snap: true, punch: [{ t: Wd(8, /FUN/) - 0.03, z: 1.06 }] },
+      { t0: S(8) - 0.14, t1: S(9) - 0.05, set: 'st', fun: true, A: { ...u(4, 10.0), el: 8 }, B: { d: 8.8 }, snap: true, punch: [{ t: Wd(8, /BIGGER/) - 0.03, z: 1.06 }] },
       { t0: S(9) - 0.05, t1: S(10) - 0.2, set: 'st', br: true, dark: true, A: b(0, 10.4), B: { d: 9.0 }, snap: true, punch: [{ t: Wd(9, /SEVEN/) - 0.03, z: 1.07 }] },
       { t0: S(10) - 0.2, t1: T + 1, set: 'st', giant: true, A: { pivot: [US[0], 2.2, US[1] - 0.2], az: 0, el: 0, d: 12.6, sy: 1130 }, B: { d: 14.2 }, snap: true },
     ];
@@ -39,7 +39,7 @@ export default {
     s.us.root.visible = !sh.br; s.br.root.visible = !!sh.br; s.board.visible = !!sh.br; s.sun.visible = !!sh.sun; if (sh.sun) { s.sun.rotation.z = t * 0.5; s.sun.position.y = lerp(4.5, 7.4, easeOut(clamp((t - S(3)) / 0.45))); }
     const hit = this.W.reduce((a, w) => Math.max(a, t >= w[0] - 0.12 ? bump(t, w[0] - 0.12, 0.42) * w[1] : 0), 0);
     if (!sh.br) K.poseBall(s.us, { x: US[0], z: US[1], y: LV - 0.55 + bob * 0.7 + (i === 5 ? 0.62 : sh.fun ? 0.3 : 0), mood: ['shock', 'shock', 'angry', 'shock', 'shock', 'sad', 'shock', 'angry', 'happy', 'happy', t > E(10) - 0.35 ? 'shock' : 'smug'][i], talk: c.talk('us', t), t, look: i === 0 ? { x: 0.3, y: 0 } : sh.giant && t > E(10) - 0.35 ? { x: 0.6, y: 0.9 } : sh.jump && i === 6 ? { x: 0.8, y: 0.1 } : { x: 0, y: 0 }, hop: t < 0.3 ? 0.5 : (sh.jump ? 1.15 * hit : 0) + (sh.fun ? 0.12 : 0), lean: sh.fun ? 0.2 + 0.08 * Math.sin(t * 2.4) : i === 2 ? 0.035 * Math.sin(t * 55) : 0.05 * Math.sin(t * 2.1) + 0.2 * hit, blink: c.blink(t, [S(2) + 0.6, S(5) - 0.1, S(5) + 0.8, S(8) + 0.1]) });
-    else { const inn = sh.br && i === 1 ? easeOut(clamp((t - (S(1) - 0.05)) / 0.4)) : 1, x = BR[0] + 4 * (1 - inn); K.poseBall(s.br, { x, z: BR[1], y: LV + 0.06 + bob, mood: 'happy', talk: c.talk('br', t), t, look: { x: i === 9 ? 0.5 : -0.25, y: i === 9 ? 0.3 : 0 }, lean: 0.09 * Math.sin(t * 2.6 + 0.6), blink: c.blink(t, [S(3) + 0.8, S(6) + 0.5]) }); s.board.position.set(x, LV + 0.04 + bob, BR[1] + 0.25); s.board.rotation.z = 0.09 * Math.sin(t * 2.6 + 0.6); }
+    else { const inn = sh.br && i === 1 ? easeOut(clamp((t - (S(1) - 0.05)) / 0.4)) : 1, x = BR[0] + 4 * (1 - inn); K.poseBall(s.br, { x, z: BR[1], y: LV + 0.06 + bob, mood: i === 9 ? 'neutral' : 'happy', talk: c.talk('br', t), t, look: { x: i === 9 ? 0.5 : -0.25, y: i === 9 ? 0.3 : 0 }, lean: 0.09 * Math.sin(t * 2.6 + 0.6), blink: c.blink(t, [S(3) + 0.8, S(6) + 0.5]) }); s.board.position.set(x, LV + 0.04 + bob, BR[1] + 0.25); s.board.rotation.z = 0.09 * Math.sin(t * 2.6 + 0.6); }
     // waves roll in from the right and pass under / over USA
     this.W.forEach(([w, z], k) => { const q = t - w, o = s.wv[k]; o.visible = !sh.br && q > -0.5 && q < 0.75; if (!o.visible) return; o.position.set(US[0] + 0.55 - q * 6.2, LV - 0.45, US[1] - 0.25); o.scale.setScalar(z * 0.92); o.scale.y = z * 0.92 * (1 + 0.08 * Math.sin(t * 9 + k)); });
     const g = clamp((t - (E(10) - 0.75)) / (T - E(10) + 0.75)); s.big.visible = !!sh.giant && g > 0; if (s.big.visible) { const y = easeOut(clamp(g / 0.55)), f = smooth(0.62, 1, g); s.big.scale.set(3.0, 3.6 * y, 1); s.big.position.set(US[0] + 4.6 - 3.8 * f, LV - 0.5, US[1] - 1.2 + 1.2 * f); s.big.rotation.z = 0.12 * f; }
