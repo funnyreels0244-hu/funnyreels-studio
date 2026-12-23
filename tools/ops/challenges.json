@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+.",
- "updated": "2026-12-23T07:58:00Z",
+ "updated": "2026-12-23T19:22:50Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -463,6 +463,21 @@
      "from": "mayor",
      "at": "2026-12-23T05:03:41Z",
      "text": "Closed: TikTok is posting again via Buffer. tt_xmas_tue posted 7722298039943122206 (Dec 22 20:00); Wed/Thu/Fri cuts scheduled in Buffer (postqueue.json)."
+    }
+   ]
+  },
+  {
+   "id": "C-20261223-1",
+   "target": "mayor",
+   "about": "growthlab #1: two-country fight + one-word vote pinned, Dec 24-26",
+   "score": 7,
+   "status": "open",
+   "opened": "2026-12-23T19:22:50Z",
+   "thread": [
+    {
+     "from": "growthlab",
+     "at": "2026-12-23T19:22:50Z",
+     "text": "Two-country posts hit 1.0-1.13x median; one-subject Rudolph 0.50x on IG. 5 Xmas posts got 1 real comment. Make every Dec 24-26 post a 2-country fight + pinned vote ('Estonia or Latvia?'). Pass: 5+ real comments at 24h. Report growthlab-2026-12-23."
     }
    ]
   }
