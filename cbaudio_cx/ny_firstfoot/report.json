@@ -1,0 +1,1601 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us",
+  "sco": "sco",
+  "dk": "dk"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "[angry] nobody else is getting in my house!",
+   "text": "nobody else is getting in my house!",
+   "heard": "Nobody else is getting in my house.",
+   "wer": 0.0,
+   "picked": 5,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.4,
+    "energy": 9.0,
+    "timing": 9.3,
+    "overall": 9.2,
+    "note": "Best balance of character and clarity. The timing is snappy and professional.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 2.44,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.82,
+     "audio_s": 2.48,
+     "cpu_s": 20.8,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false,
+     "listen": {
+      "human": 9.1,
+      "energy": 8.7,
+      "timing": 9.0,
+      "overall": 8.9,
+      "note": "Strong emphasis on 'else', very natural cartoon feel with good flow.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.24,
+     "audio_s": 2.16,
+     "cpu_s": 7.6,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.18,
+     "audio_s": 2.2,
+     "cpu_s": 7.5,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 6.8,
+      "note": "A bit flat and robotic towards the end, lacks the character's personality.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 3.18,
+     "audio_s": 2.2,
+     "cpu_s": 7.2,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 3.18,
+     "audio_s": 2.2,
+     "cpu_s": 7.1,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false,
+     "listen": {
+      "human": 8.9,
+      "energy": 8.2,
+      "timing": 8.6,
+      "overall": 8.5,
+      "note": "Good energy, but slightly rushed compared to the other takes.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.87,
+     "audio_s": 2.44,
+     "cpu_s": 7.8,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false,
+     "listen": {
+      "human": 9.4,
+      "energy": 9.0,
+      "timing": 9.3,
+      "overall": 9.2,
+      "note": "Best balance of character and clarity. The timing is snappy and professional.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.5,
+     "wps": 2.73,
+     "audio_s": 2.56,
+     "cpu_s": 7.9,
+     "heard": "Nobody else is getting in my house.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.8,
+      "timing": 7.5,
+      "overall": 7.8,
+      "note": "A bit slow and deliberate, losing some of the punch needed for a short.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.429,
+     "live": 8.8,
+     "wps": 2.97,
+     "audio_s": 2.36,
+     "cpu_s": 8.3,
+     "heard": "Nobody else even came my house.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "sco",
+   "tts": "[happy] it's midnight, pal. i'm your first foot!",
+   "text": "it's midnight, pal. i'm your first foot!",
+   "heard": "It's midnight pal. I'm your first foot.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.5,
+    "energy": 9.2,
+    "timing": 9.4,
+    "overall": 9.4,
+    "note": "Excellent cartoon energy! The emphasis on 'First Foot' is punchy and fits the short perfectly.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 2.76,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.12,
+     "audio_s": 2.88,
+     "cpu_s": 7.4,
+     "heard": "It's midnight pal. I'm your first foot.",
+     "bad": false,
+     "listen": {
+      "human": 8.4,
+      "energy": 7.8,
+      "timing": 8.2,
+      "overall": 8.0,
+      "note": "Solid delivery with a nice gravelly tone, feels much more like a character.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.96,
+     "audio_s": 3.04,
+     "cpu_s": 7.5,
+     "heard": "It's midnight, pal. I'm your first foot.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.92,
+     "audio_s": 3.08,
+     "cpu_s": 7.6,
+     "heard": "It's midnight pal. I'm your first foot!",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 3.26,
+     "audio_s": 2.76,
+     "cpu_s": 7.0,
+     "heard": "It's midnight pal. I'm your first foot.",
+     "bad": false,
+     "listen": {
+      "human": 9.5,
+      "energy": 9.2,
+      "timing": 9.4,
+      "overall": 9.4,
+      "note": "Excellent cartoon energy! The emphasis on 'First Foot' is punchy and fits the short perfectly.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.12,
+     "audio_s": 2.88,
+     "cpu_s": 7.4,
+     "heard": "It's midnight, pal. I'm your first foot.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 6.8,
+      "note": "A bit stiff on the delivery of the punchline; feels slightly mechanical in the cadence.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.111,
+     "live": 9.3,
+     "wps": 2.88,
+     "audio_s": 3.12,
+     "cpu_s": 8.0,
+     "heard": "It's midnight, Paul. I'm your first foot.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.92,
+     "audio_s": 3.08,
+     "cpu_s": 7.6,
+     "heard": "It's midnight pal. I'm your first foot.",
+     "bad": false,
+     "listen": {
+      "human": 8.1,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.4,
+      "note": "The pacing is a bit slow, which drains some of the humor from the surprise arrival.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.96,
+     "audio_s": 3.04,
+     "cpu_s": 7.5,
+     "heard": "It's midnight pal, I'm your first foot!",
+     "bad": false,
+     "listen": {
+      "human": 9.1,
+      "energy": 8.8,
+      "timing": 8.9,
+      "overall": 9.0,
+      "note": "Very strong take, nearly as good as take 3 but slightly less impact on the final word.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "tts": "[gasp] i don't want your foot!",
+   "text": "i don't want your foot!",
+   "heard": "I don't want your foot.",
+   "wer": 0.0,
+   "picked": 7,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.5,
+    "energy": 9.2,
+    "timing": 9.4,
+    "overall": 9.4,
+    "note": "Excellent take. It has the punch and expressive quality perfect for a country ball animation.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 2.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.167,
+     "live": 8.8,
+     "wps": 3.57,
+     "audio_s": 1.68,
+     "cpu_s": 6.4,
+     "heard": "I don't watch your foot.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 3.06,
+     "audio_s": 1.96,
+     "cpu_s": 6.6,
+     "heard": "I don't want your foot.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.19,
+     "audio_s": 1.88,
+     "cpu_s": 6.4,
+     "heard": "I don't want your foot.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 3.0,
+      "timing": 8.5,
+      "overall": 4.5,
+      "note": "A bit too flat and monotone; lacks the personality needed for a cartoon character.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.19,
+     "audio_s": 1.88,
+     "cpu_s": 6.5,
+     "heard": "I don't want your foot",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 8.5,
+      "timing": 9.3,
+      "overall": 8.9,
+      "note": "Great energy and natural flow. This feels like a genuine reaction from a character.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.59,
+     "audio_s": 2.32,
+     "cpu_s": 7.2,
+     "heard": "I don't want your foot.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.8,
+      "overall": 7.8,
+      "note": "Much better clarity and the emphasis on 'foot' starts to bring the character to life.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.06,
+     "audio_s": 1.96,
+     "cpu_s": 6.6,
+     "heard": "I don't want your foot.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 4.5,
+      "timing": 8.2,
+      "overall": 5.5,
+      "note": "The breathy intake helps, but the delivery is still quite dry for the context.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.57,
+     "audio_s": 1.68,
+     "cpu_s": 6.0,
+     "heard": "I don't want your foot",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.0,
+     "audio_s": 2.0,
+     "cpu_s": 6.7,
+     "heard": "I don't want your foot.",
+     "bad": false,
+     "listen": {
+      "human": 9.5,
+      "energy": 9.2,
+      "timing": 9.4,
+      "overall": 9.4,
+      "note": "Excellent take. It has the punch and expressive quality perfect for a country ball animation.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "sco",
+   "tts": "[chuckle] first visitor brings you luck! and coal!",
+   "text": "first visitor brings you luck! and coal!",
+   "heard": "First visitor brings you luck and coal.",
+   "wer": 0.0,
+   "picked": 7,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.3,
+    "energy": 9.0,
+    "timing": 9.1,
+    "overall": 9.2,
+    "note": "The best take. Excellent character voice with perfect timing on the pauses for comedic effect.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 3.4,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.167,
+     "live": 8.8,
+     "wps": 1.69,
+     "audio_s": 3.56,
+     "cpu_s": 8.6,
+     "heard": "First visitor brings you wuck and coal.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 1.69,
+     "audio_s": 3.56,
+     "cpu_s": 8.5,
+     "heard": "First visitor brings you luck and coal.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.7,
+     "audio_s": 3.52,
+     "cpu_s": 8.9,
+     "heard": "First visitor brings you luck and coal.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.8,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid delivery with a natural Scottish lilt that fits the country ball persona well.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.83,
+     "audio_s": 3.28,
+     "cpu_s": 8.5,
+     "heard": "First visitor brings you luck and coal.",
+     "bad": false,
+     "listen": {
+      "human": 8.9,
+      "energy": 8.4,
+      "timing": 8.6,
+      "overall": 8.6,
+      "note": "Great energy on the keywords. The punchy delivery of 'Coal' works well for a cartoon short.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.92,
+     "audio_s": 3.12,
+     "cpu_s": 8.1,
+     "heard": "First visitor brings you luck and coal.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.85,
+     "audio_s": 3.24,
+     "cpu_s": 8.4,
+     "heard": "First visitor brings you luck and coal.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.2,
+      "timing": 7.8,
+      "overall": 7.5,
+      "note": "Much better flow, though the emphasis on 'Luck' feels a bit isolated from the rest of the sentence.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.7,
+     "audio_s": 3.52,
+     "cpu_s": 8.5,
+     "heard": "Heh, first visitor brings you luck and coal.",
+     "bad": false,
+     "listen": {
+      "human": 6.8,
+      "energy": 5.5,
+      "timing": 6.2,
+      "overall": 6.0,
+      "note": "A bit stiff and the cadence feels slightly artificial, lacking the character's soul.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 1.76,
+     "audio_s": 3.4,
+     "cpu_s": 8.4,
+     "heard": "First visitor brings you luck and coal.",
+     "bad": false,
+     "listen": {
+      "human": 9.3,
+      "energy": 9.0,
+      "timing": 9.1,
+      "overall": 9.2,
+      "note": "The best take. Excellent character voice with perfect timing on the pauses for comedic effect.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "tts": "coal is for bad kids.",
+   "text": "coal is for bad kids.",
+   "heard": "Coal is for bad kids.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.8,
+    "energy": 7.5,
+    "timing": 9.2,
+    "overall": 8.5,
+    "note": "Much better characterization. The slight emphasis on 'BAD' gives it a humorous, matter-of-fact tone that fits the USA Countryball persona perfectly.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 1.88,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.4,
+     "live": 9.4,
+     "wps": 2.66,
+     "audio_s": 1.88,
+     "cpu_s": 6.6,
+     "heard": "Cool as for bad kids.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.2,
+     "live": 9.2,
+     "wps": 2.4,
+     "audio_s": 2.08,
+     "cpu_s": 7.2,
+     "heard": "Cole is for bad kids.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.2,
+     "live": 9.4,
+     "wps": 2.84,
+     "audio_s": 1.76,
+     "cpu_s": 6.4,
+     "heard": "Cole is for bad kids.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.2,
+     "live": 8.6,
+     "wps": 2.66,
+     "audio_s": 1.88,
+     "cpu_s": 6.6,
+     "heard": "Cool is for bad kids.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.66,
+     "audio_s": 1.88,
+     "cpu_s": 6.7,
+     "heard": "Coal is for bad kids.",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 7.5,
+      "timing": 9.2,
+      "overall": 8.5,
+      "note": "Much better characterization. The slight emphasis on 'BAD' gives it a humorous, matter-of-fact tone that fits the USA Countryball persona perfectly.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.2,
+     "live": 9.4,
+     "wps": 2.55,
+     "audio_s": 1.96,
+     "cpu_s": 6.7,
+     "heard": "Cole is for bad kids.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.66,
+     "audio_s": 1.88,
+     "cpu_s": 6.6,
+     "heard": "Coal is for bad kids.",
+     "bad": false,
+     "listen": {
+      "human": 6.2,
+      "energy": 4.5,
+      "timing": 7.0,
+      "overall": 5.5,
+      "note": "The delivery is very flat and lacks the character personality expected for a cartoon short. It sounds somewhat like a standard text-to-speech engine.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.2,
+     "live": 9.4,
+     "wps": 2.91,
+     "audio_s": 1.72,
+     "cpu_s": 6.5,
+     "heard": "Cole is for bad kids.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "sco",
+   "tts": "it keeps you warm, ya numpty.",
+   "text": "it keeps you warm, ya numpty.",
+   "heard": "It keeps you warm, you numpy.",
+   "wer": 0.333,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.4,
+    "note": "Good natural delivery, fits the neutral/casual cartoon tone well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.16,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 2.16,
+     "cpu_s": 6.1,
+     "heard": "It keeps you warm, you numpy.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Good natural delivery, fits the neutral/casual cartoon tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.167,
+     "live": 8.8,
+     "wps": 3.06,
+     "audio_s": 1.96,
+     "cpu_s": 5.9,
+     "heard": "It keeps you warm, you numpty.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit similar to take 1, slightly less dynamic.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.5,
+     "live": 9.3,
+     "wps": 2.83,
+     "audio_s": 2.12,
+     "cpu_s": 6.3,
+     "heard": "It keeps you warm, you're numpy.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.333,
+     "live": 8.5,
+     "wps": 2.73,
+     "audio_s": 2.2,
+     "cpu_s": 6.4,
+     "heard": "It keeps you warm, you numpy.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.333,
+     "live": 6.6,
+     "wps": 2.34,
+     "audio_s": 2.56,
+     "cpu_s": 6.9,
+     "heard": "It keeps you warm, you numpy.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.46,
+     "audio_s": 2.44,
+     "cpu_s": 6.8,
+     "heard": "It keeps you warm, you numpy.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.5,
+      "timing": 8.0,
+      "overall": 8.2,
+      "note": "Stronger emphasis on the insult at the end, nice cartoon grit.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.667,
+     "live": 7.8,
+     "wps": 3.26,
+     "audio_s": 1.84,
+     "cpu_s": 5.8,
+     "heard": "Keeps warm your numpy",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.17,
+     "audio_s": 2.76,
+     "cpu_s": 7.2,
+     "heard": "It keeps you warm, you numpy.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "sco",
+   "tts": "[dramatic] just never let a viking in first.",
+   "text": "just never let a viking in first.",
+   "heard": "Just never let a Viking in first.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good delivery with appropriate gruff cartoon accent.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.92,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.57,
+     "audio_s": 2.72,
+     "cpu_s": 7.4,
+     "heard": "Just never let a Viking in first.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Solid comedic timing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.143,
+     "live": 7.8,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 7.3,
+     "heard": "Just never let a biking in first.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.5,
+     "audio_s": 2.8,
+     "cpu_s": 7.4,
+     "heard": "Just never let a Viking in first.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.8,
+      "note": "A bit flat compared to the others.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.143,
+     "live": 6.6,
+     "wps": 2.57,
+     "audio_s": 2.72,
+     "cpu_s": 7.0,
+     "heard": "Just never let a biking in first.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.4,
+     "audio_s": 2.92,
+     "cpu_s": 7.5,
+     "heard": "Just never let a Viking in first.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good delivery with appropriate gruff cartoon accent.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 2.46,
+     "audio_s": 2.84,
+     "cpu_s": 7.6,
+     "heard": "Just never let a Viking in first.",
+     "bad": false,
+     "listen": {
+      "human": 8.3,
+      "energy": 8.2,
+      "timing": 8.3,
+      "overall": 8.3,
+      "note": "Nice emphasis on 'never'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.2,
+     "wps": 2.87,
+     "audio_s": 2.44,
+     "cpu_s": 6.5,
+     "heard": "Just never let a Viking in first.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Slightly more rushed, but acceptable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 7.8,
+     "heard": "Just never let a Viking in first.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "dk",
+   "tts": "[happy] happy new year, neighbor!",
+   "text": "happy new year, neighbor!",
+   "heard": "Happy New Year, neighbor.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 9.0,
+    "timing": 9.0,
+    "overall": 9.1,
+    "note": "Best overall, wonderful upbeat tone that fits the animated style.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.88,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.7,
+     "audio_s": 1.48,
+     "cpu_s": 6.1,
+     "heard": "Happy New Year, neighbor!",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Great energy, feels very natural and engaging.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 2.38,
+     "audio_s": 1.68,
+     "cpu_s": 6.2,
+     "heard": "Happy New Year, neighbor.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 6.3,
+     "heard": "Happy New Year neighbor.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Solid delivery, slightly understated for a cartoon neighbor greeting.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.5,
+     "audio_s": 1.6,
+     "cpu_s": 6.3,
+     "heard": "Happy New Year, neighbor!",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit too plain, lacks the requested fun cartoon punch.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.13,
+     "audio_s": 1.88,
+     "cpu_s": 6.5,
+     "heard": "Happy New Year, neighbor.",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 9.0,
+      "timing": 9.0,
+      "overall": 9.1,
+      "note": "Best overall, wonderful upbeat tone that fits the animated style.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 6.1,
+     "heard": "Happy New Year, neighbor.",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Nice and friendly, good pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.75,
+     "live": 7.6,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 6.3,
+     "heard": "Happy new year, day, we're...",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 6.2,
+     "heard": "Happy New Year, neighbor.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "sco",
+   "tts": "...aye. you're doomed.",
+   "text": " aye. you're doomed.",
+   "heard": "Hey, you're doomed.",
+   "wer": 0.25,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good delivery, fits the neutral yet ominous tone well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.88,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.25,
+     "live": 7.7,
+     "wps": 2.13,
+     "audio_s": 1.88,
+     "cpu_s": 5.6,
+     "heard": "Hey, you're doomed.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.25,
+     "live": 3.9,
+     "wps": 2.38,
+     "audio_s": 1.68,
+     "cpu_s": 5.2,
+     "heard": "Aye, aye, you're doomed.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.25,
+     "live": 8.7,
+     "wps": 1.79,
+     "audio_s": 2.24,
+     "cpu_s": 6.3,
+     "heard": "Hey, you're doomed.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit too plain, lacks the slight punch of the first take.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.25,
+     "live": 8.8,
+     "wps": 2.13,
+     "audio_s": 1.88,
+     "cpu_s": 5.6,
+     "heard": "Hey, you're doomed.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good delivery, fits the neutral yet ominous tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.25,
+     "live": 7.4,
+     "wps": 1.85,
+     "audio_s": 2.16,
+     "cpu_s": 6.1,
+     "heard": "Hey, you're doomed.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.25,
+     "live": 8.8,
+     "wps": 2.22,
+     "audio_s": 1.8,
+     "cpu_s": 5.5,
+     "heard": "Hey, you're doomed.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Decent, but the rasp on 'doomed' feels slightly overdone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.25,
+     "live": 7.3,
+     "wps": 2.27,
+     "audio_s": 1.76,
+     "cpu_s": 5.4,
+     "heard": "Hey, you're doomed.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.25,
+     "live": 8.2,
+     "wps": 1.89,
+     "audio_s": 2.12,
+     "cpu_s": 6.1,
+     "heard": "Hey, you're doomed.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "tts": "...i love this street.",
+   "text": " i love this street.",
+   "heard": "I love this street.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.5,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "Nice emphasis on 'street', fits the neutral-happy vibe.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.52,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.7,
+     "audio_s": 1.48,
+     "cpu_s": 5.9,
+     "heard": "I love this street.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.5,
+      "note": "A bit too flat.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 1.52,
+     "cpu_s": 6.2,
+     "heard": "I love this street.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Consistent and clean voice acting.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 1.52,
+     "cpu_s": 5.9,
+     "heard": "I love this street.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Nice emphasis on 'street', fits the neutral-happy vibe.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 6.2,
+     "heard": "I love this street.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "Solid read, but slightly dry for a cartoon.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 1.44,
+     "cpu_s": 5.8,
+     "heard": "I love this street.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Good delivery, natural cadence.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 6.1,
+     "heard": "I love this street.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 6.0,
+     "heard": "I love this street.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 1.44,
+     "cpu_s": 5.7,
+     "heard": "I love this street.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "sco",
+   "tts": "[chuckle] good. we're all moving in.",
+   "text": "good. we're all moving in.",
+   "heard": "Good, we're all moving in.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.5,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "Solid delivery with a natural chuckle, fits the neutral/deadpan humor well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.32,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.31,
+     "audio_s": 2.6,
+     "cpu_s": 7.0,
+     "heard": "Good, we're all moving in.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Good pacing, laugh sounds a bit strained near the end.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.5,
+     "live": 9.4,
+     "wps": 3.06,
+     "audio_s": 1.96,
+     "cpu_s": 6.0,
+     "heard": "Good, raw moving in.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.59,
+     "audio_s": 2.32,
+     "cpu_s": 6.5,
+     "heard": "Good, we're all moving in.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery with a natural chuckle, fits the neutral/deadpan humor well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.2,
+     "wps": 2.5,
+     "audio_s": 2.4,
+     "cpu_s": 6.8,
+     "heard": "Good, we're all moving in.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.2,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Clean delivery, nice subtle chuckle before speaking.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.0,
+     "wps": 2.46,
+     "audio_s": 2.44,
+     "cpu_s": 6.7,
+     "heard": "Good, we're all moving in.",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.21,
+     "audio_s": 2.72,
+     "cpu_s": 7.0,
+     "heard": "Good, we're all moving in.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 6.8,
+      "note": "A bit too giggly at the start, slightly muffled laughing sounds.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.333,
+     "live": 6.9,
+     "wps": 2.38,
+     "audio_s": 2.52,
+     "cpu_s": 6.7,
+     "heard": "Hey kid, we're all moving in.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.42,
+     "audio_s": 2.48,
+     "cpu_s": 6.6,
+     "heard": "Huh, good. We're all moving in.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 7.8,
+      "overall": 7.6,
+      "note": "Good tone, slightly shorter laugh at the beginning.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.75,
+ "flagged": [
+  5,
+  8
+ ]
+}
