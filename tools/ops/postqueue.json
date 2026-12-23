@@ -890,8 +890,8 @@
    "date": "2026-12-23",
    "time": "13:00",
    "slug": "xmas_whatif_tree",
-   "status": "uploaded_private:FyMSH6lIBG8",
-   "note": "On YouTube as private. Claude makes it public at the slot time. Workers: do not upload or publish."
+   "status": "posted:FyMSH6lIBG8",
+   "note": "Public 1:05 PM ET, question comment posted."
   },
   {
    "pf": "ig",
@@ -920,10 +920,10 @@
   {
    "pf": "yt",
    "date": "2026-12-23",
-   "time": "10:00",
+   "time": "20:10",
    "slug": "xmas_kfc",
    "status": "scheduled_buffer:6b2b0af20e2d6912ecb74386",
-   "note": "was metricool:478518882; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
+   "note": "10 AM failed: Buffer allows 1 YouTube post per ~24 h and the last one went out 7:10 PM Dec 22. Moved to 8:10 PM. Workers: do not repost."
   },
   {
    "pf": "yt",
@@ -938,8 +938,8 @@
    "date": "2026-12-23",
    "time": "12:00",
    "slug": "xmas_kfc",
-   "status": "scheduled_buffer:6b2b0af3e4cc67a486ccba59",
-   "note": "was metricool:478519677; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
+   "status": "posted:17996742909074350",
+   "note": "Live noon ET via Buffer."
   },
   {
    "pf": "ig",
@@ -963,7 +963,7 @@
    "time": "10:00",
    "slug": "xmas_norad",
    "status": "scheduled_buffer:6b2b2c27c966e5f43cfd42e8",
-   "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
+   "note": "Buffer copy will probably be refused (24 h rule). Claude uploads it natively after 3 AM Dec 24, then sets the Buffer copy to draft. Workers: do not repost."
   },
   {
    "pf": "ig",
