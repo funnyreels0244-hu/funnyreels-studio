@@ -197,6 +197,54 @@
      "status": "voicing"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "videos": [
+    {
+     "slot": 3,
+     "slug": "ny_grapes",
+     "title": "Night 3: Spain, 12 grapes",
+     "scene": "street",
+     "status": "rendering"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "videos": [
+    {
+     "slot": 3,
+     "slug": "ny_bells",
+     "title": "Night 4: Japan, 108 bells",
+     "scene": "street",
+     "status": "rendering"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "videos": [
+    {
+     "slot": 3,
+     "slug": "ny_waves",
+     "title": "Night 5: Brazil, seven waves",
+     "scene": "street",
+     "status": "voicing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "videos": [
+    {
+     "slot": 3,
+     "slug": "ny_firstfoot",
+     "title": "New Year's Eve finale: Scotland, first footing",
+     "scene": "street",
+     "status": "voicing"
+    }
+   ]
   }
  ],
  "ig_rule": "Instagram max 2 posts a day (Asem, Dec 20 11:27): slot 1 (Christmas history) at 12:00 and slot 3 (What if) at 18:00. Slot 2 (courtroom) does NOT go on Instagram feed; null time = skip that platform.",
