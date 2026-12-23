@@ -1,0 +1,22 @@
+{
+ "score": 8.7,
+ "verdict": "A tight, punchy countryball premise with strong comedic momentum, but it violates the strict question rule in line 10 and pushes its mid-point twist slightly too late.",
+ "arguments_against": [
+  "Line 10 asks a question ('Twelve bells?') well before the end of the script, directly breaking Rule 1 which forbids questions anywhere except the very end.",
+  "The central twist ('that was the rehearsal') lands at 18.9s in a 29.4s short\u2014roughly 64% into the video rather than in the actual middle (14-15s), condensing the post-twist escalation into a rushed final third.",
+  "The Japan escalation misleads the viewer into thinking 108 grapes are coming, which works comically, but USA's concluding line gives Japan zero breathing room to establish why 108 bells matter before cutting to the loop."
+ ],
+ "rule_breaks": [
+  "Rule 1: Line 10 tts: 'twelve bells? cute. we ring a hundred and eight.' (contains a rhetorical question prior to the final line)."
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Fix Line 10 bubble/tts to eliminate the question mark: change bubble to 'Twelve bells is cute. We ring a HUNDRED AND EIGHT.' and tts to 'twelve bells is cute. we ring a hundred and eight.'",
+  "Trim lines 4-6 by 2-3 seconds total (e.g., combine lines 4 and 5 into one fast beat at 12-14s) so Spain's rehearsal twist hits right at 15s (the actual midpoint)."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.7-flash",
+ "_doc": "tools/wedcritic/scripts/ny_grapes.script.md",
+ "_kind": "script",
+ "_tag": "g1"
+}
