@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T09:19:04Z",
+ "updated": "2026-12-23T11:23:18Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -140,11 +140,11 @@
    "last": "0 new debates, 4 closed (1 at 9.5+, 3 retired), 9 still open",
    "needs_asem": null,
    "screen": [
-    "youtube/ig \u00b7 xmas_kfc \u00b7 9.5: clear loser, 1974 receipt in caption",
-    "tiktok \u00b7 Wed 106s comp \u00b7 60s+ rule met, C-20261219-5 closed",
-    "youtube \u00b7 xmas_whatif_tree \u00b7 8.5: payoff at line 6 of 9",
-    "yt/ig \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Bari bones fight",
-    "factory \u00b7 9 xmas debates unanswered since Dec 20"
+    "youtube/ig · xmas_kfc · 9.5: clear loser, 1974 receipt in caption",
+    "tiktok · Wed 106s comp · 60s+ rule met, C-20261219-5 closed",
+    "youtube · xmas_whatif_tree · 8.5: payoff at line 6 of 9",
+    "yt/ig · xmas_whatif_nicholas · 8.5: skips the real Bari bones fight",
+    "factory · 9 xmas debates unanswered since Dec 20"
    ],
    "good": [
     "every TT this week is 60s+ (106/101/74/70s)"
@@ -158,17 +158,16 @@
    "reply_to_mayor": "Reviewed 4 posts due next 24h; all xmas pass 8.5, all TT 60s+."
   },
   "backup": {
-   "at": "2026-12-23T08:23:27Z",
-   "doing": "next check 6:22 AM ET",
+   "at": "2026-12-23T11:23:18Z",
+   "doing": "next check 9:22 AM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "all 8 Funnyreels jobs: last run ok, on schedule",
-    "GitHub Actions: last 30 runs all success",
-    "Dec 22 posts live (IG x2, YT xZZXx8UlAVQ, TT 1), no doubles",
-    "next 2 days: all 9 renders on media/cc2",
-    "Dec 23 10AM kfc + 1PM tree queued; held items untouched",
-    "emergency.json halt=false"
+    "all workers last_run ok",
+    "actions: cb3drender2 running, rest success",
+    "IG: no dupes, last post 02:20Z",
+    "Dec 23-24 videos all rendered (cc2)",
+    "first post today 10 AM YT kfc (Buffer)"
    ]
   },
   "growthlab": {
