@@ -1092,6 +1092,30 @@
    "slug": "ny_grapes",
    "status": "scheduled_buffer:6b2b6c010e2d6912ecdbcfc0",
    "note": "Scheduled in Buffer by Claude 2026-12-23T06:36Z. Workers: do not repost."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "slug": "xmas_santanames",
+   "status": "scheduled_buffer:6b2b6edaa7f3c17585c5ac81",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:49Z. Workers: do not repost."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "slug": "xmas_santanames",
+   "status": "claude_native_yt_pending",
+   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-26",
+   "time": "10:00",
+   "slug": "xmas_yulelads",
+   "status": "claude_native_yt_pending",
+   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
   }
  ],
  "tt_used": [
