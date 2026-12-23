@@ -1,0 +1,6 @@
+{
+ "error": "retries exhausted",
+ "model_used": "gemini-3.5-flash",
+ "passed": false,
+ "model": "gemini-3.5-flash"
+}
