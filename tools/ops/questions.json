@@ -70,6 +70,10 @@
   "ny_sofa": {
    "q": "flying sofa or red underwear?",
    "side": "red underwear"
+  },
+  "ny_grapes": {
+   "q": "12 grapes in 12 bells: easy or impossible?",
+   "side": "easy"
   }
  }
 }
