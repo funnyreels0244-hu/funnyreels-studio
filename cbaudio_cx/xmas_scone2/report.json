@@ -1,0 +1,1606 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "en": "uk_live",
+  "sco": "sco",
+  "fr": "fr"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "en",
+   "tts": "scotland stole my royal rock on christmas. i appeal!",
+   "text": "scotland stole my royal rock on christmas. i appeal!",
+   "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+   "wer": 0.0,
+   "picked": 5,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.0,
+    "energy": 6.5,
+    "timing": 7.5,
+    "overall": 7.5,
+    "note": "Most natural phrasing and dynamic lift on 'I APPEAL!', fitting the neutral tone well.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 3.94,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 2.63,
+     "audio_s": 3.42,
+     "cpu_s": 25.2,
+     "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.66,
+     "audio_s": 3.38,
+     "cpu_s": 11.1,
+     "heard": "Scotland stole my Royal Rock on Christmas. I appeal.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 2.38,
+     "audio_s": 3.78,
+     "cpu_s": 11.7,
+     "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 2.0,
+      "energy": 2.5,
+      "timing": 3.0,
+      "overall": 2.0,
+      "note": "Extremely robotic with rigid TTS cadence and monotone pacing throughout.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.38,
+     "audio_s": 3.78,
+     "cpu_s": 11.6,
+     "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 4.5,
+      "energy": 4.0,
+      "timing": 4.5,
+      "overall": 4.0,
+      "note": "Slightly improved inflection, but still suffers from stiff synthetic stress.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.46,
+     "audio_s": 3.66,
+     "cpu_s": 11.5,
+     "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 5.0,
+      "timing": 5.0,
+      "overall": 5.2,
+      "note": "Rushed phrasing in the first clause makes the timing feel awkward.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.28,
+     "audio_s": 3.94,
+     "cpu_s": 12.2,
+     "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Most natural phrasing and dynamic lift on 'I APPEAL!', fitting the neutral tone well.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.111,
+     "live": 9.9,
+     "wps": 2.54,
+     "audio_s": 3.54,
+     "cpu_s": 11.4,
+     "heard": "Scotland store my Royal Rock on Christmas, I appeal.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.9,
+     "wps": 2.24,
+     "audio_s": 4.02,
+     "cpu_s": 12.5,
+     "heard": "Scotland stole my royal rock on Christmas. I appeal.",
+     "bad": false,
+     "listen": {
+      "human": 6.8,
+      "energy": 5.0,
+      "timing": 6.0,
+      "overall": 6.0,
+      "note": "Deeper and richer vocal tone, though delivery remains quite flat and dry.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "sco",
+   "tts": "[angry] i gave it back, ya numpty!",
+   "text": "i gave it back, ya numpty!",
+   "heard": "I gave it back ya numpty.",
+   "wer": 0.0,
+   "picked": 5,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.0,
+    "energy": 7.5,
+    "timing": 8.0,
+    "overall": 7.8,
+    "note": "Best emphasis on 'BACK' with good rhythm and subtle animated character warmth.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 2.08,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.333,
+     "live": 8.8,
+     "wps": 2.59,
+     "audio_s": 2.32,
+     "cpu_s": 7.9,
+     "heard": "I gave it back, you numpy.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.167,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 2.16,
+     "cpu_s": 7.7,
+     "heard": "I gave it back and numpty.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "Clear Scottish accent and steady flow, but a bit monotone and low energy for a cartoon short.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 2.28,
+     "cpu_s": 7.9,
+     "heard": "I gave it back, you numpy.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.0,
+      "timing": 7.0,
+      "overall": 6.7,
+      "note": "A bit flat and robotic in delivery, lacking the natural pitch variation needed for the punchline word 'numpty'.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.667,
+     "live": 7.5,
+     "wps": 2.83,
+     "audio_s": 2.12,
+     "cpu_s": 7.7,
+     "heard": "I gave it back, you're an empty.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.333,
+     "live": 2.9,
+     "wps": 2.63,
+     "audio_s": 2.28,
+     "cpu_s": 7.7,
+     "heard": "I gave it back, you're numpty!",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.88,
+     "audio_s": 2.08,
+     "cpu_s": 7.4,
+     "heard": "I gave it back ya numpty.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Best emphasis on 'BACK' with good rhythm and subtle animated character warmth.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.63,
+     "audio_s": 2.28,
+     "cpu_s": 7.7,
+     "heard": "I gave it back, you numpy.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 2.83,
+     "audio_s": 2.12,
+     "cpu_s": 7.3,
+     "heard": "I gave it back, you numpy!",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "en",
+   "tts": "[happy] exactly. so it's mine.",
+   "text": "exactly. so it's mine.",
+   "heard": "Exactly, so it's mine.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.0,
+    "energy": 7.0,
+    "timing": 8.0,
+    "overall": 7.8,
+    "note": "Natural phrasing and clear delivery that fits a neutral cartoon tone well.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 2.1,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.7,
+     "wps": 2.48,
+     "audio_s": 2.02,
+     "cpu_s": 7.6,
+     "heard": "Exactly, so it's mine.",
+     "bad": false,
+     "listen": {
+      "human": 6.8,
+      "energy": 5.8,
+      "timing": 6.2,
+      "overall": 6.2,
+      "note": "A bit too slow and lacks the lively edge needed for animation.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.38,
+     "audio_s": 2.1,
+     "cpu_s": 7.9,
+     "heard": "Exactly, so it's mine.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Natural phrasing and clear delivery that fits a neutral cartoon tone well.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.43,
+     "audio_s": 2.06,
+     "cpu_s": 7.7,
+     "heard": "Exactly, so it's mine.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 5.0,
+      "timing": 5.5,
+      "overall": 5.5,
+      "note": "Flat delivery with stiff, staccato phrasing between words.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.34,
+     "audio_s": 2.14,
+     "cpu_s": 8.0,
+     "heard": "Exactly, so it's mine.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.5,
+      "note": "Nice low tone, but the pause and stress feel somewhat robotic.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.63,
+     "audio_s": 1.9,
+     "cpu_s": 7.4,
+     "heard": "Exactly, so it's mine.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.5,
+      "timing": 6.0,
+      "overall": 6.0,
+      "note": "A bit rushed with a noticeable synthetic cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "fr",
+   "tts": "[dramatic] ruling! scotland wins!",
+   "text": "ruling! scotland wins!",
+   "heard": "Ruling Scotland wins.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 7.8,
+    "energy": 6.5,
+    "timing": 7.5,
+    "overall": 7.3,
+    "note": "Most natural flow with a clear, authoritative neutral tone fitting for a judge.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 3.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 1.17,
+     "audio_s": 2.56,
+     "cpu_s": 10.5,
+     "heard": "Ruling Scotland wins.",
+     "bad": true,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.5,
+      "timing": 6.0,
+      "overall": 6.0,
+      "note": "A bit stiff and monotone, sounding slightly robotic in its cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 0.99,
+     "audio_s": 3.04,
+     "cpu_s": 11.8,
+     "heard": "Ruling. Scotland wins.",
+     "bad": true,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.5,
+      "note": "Slightly awkward pause before 'Scotland' breaks the natural flow of the sentence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 1.0,
+     "audio_s": 3.0,
+     "cpu_s": 11.5,
+     "heard": "Ruling Scotland wins.",
+     "bad": true,
+     "listen": {
+      "human": 7.8,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.3,
+      "note": "Most natural flow with a clear, authoritative neutral tone fitting for a judge.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.06,
+     "audio_s": 2.84,
+     "cpu_s": 11.0,
+     "heard": "Ruling. Scotland wins.",
+     "bad": true
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 1.0,
+     "audio_s": 3.0,
+     "cpu_s": 11.4,
+     "heard": "Rooring Scotland wins.",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "en",
+   "tts": "[gasp] i haven't even started!",
+   "text": "i haven't even started!",
+   "heard": "I haven't even started.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 7.2,
+    "energy": 4.8,
+    "timing": 6.8,
+    "overall": 6.2,
+    "note": "Clearest pronunciation and cleanest articulation of the set, though still needs more cartoon presence.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.94,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 5.7,
+     "wps": 3.01,
+     "audio_s": 1.66,
+     "cpu_s": 7.0,
+     "heard": "I haven't even started.",
+     "bad": false,
+     "listen": {
+      "human": 6.8,
+      "energy": 4.2,
+      "timing": 6.2,
+      "overall": 5.8,
+      "note": "Decent pacing, but the emotional landing on 'STARTED' remains flat.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 4.4,
+     "wps": 2.43,
+     "audio_s": 2.06,
+     "cpu_s": 7.6,
+     "heard": "I haven't even started.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 4.3,
+     "wps": 2.43,
+     "audio_s": 2.06,
+     "cpu_s": 7.7,
+     "heard": "I haven't even started.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 2.81,
+     "audio_s": 1.78,
+     "cpu_s": 7.4,
+     "heard": "I haven't even started.",
+     "bad": false,
+     "listen": {
+      "human": 5.8,
+      "energy": 3.5,
+      "timing": 5.5,
+      "overall": 4.5,
+      "note": "Breathy intro with a muted, mumble-like quality that lacks cartoon clarity.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.0,
+     "wps": 2.58,
+     "audio_s": 1.94,
+     "cpu_s": 7.6,
+     "heard": "I haven't even started.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 4.8,
+      "timing": 6.8,
+      "overall": 6.2,
+      "note": "Clearest pronunciation and cleanest articulation of the set, though still needs more cartoon presence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.8,
+     "wps": 2.48,
+     "audio_s": 2.02,
+     "cpu_s": 7.7,
+     "heard": "I haven't even started",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 4.0,
+      "timing": 6.0,
+      "overall": 5.2,
+      "note": "Includes an initial soft breath, but the delivery is far too low-key and understated for a animated ball short.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 4.6,
+     "wps": 3.01,
+     "audio_s": 1.66,
+     "cpu_s": 6.9,
+     "heard": "I haven't even started.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.87,
+     "audio_s": 1.74,
+     "cpu_s": 7.1,
+     "heard": "I haven't even started.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 3.5,
+      "timing": 5.5,
+      "overall": 4.8,
+      "note": "Monotone and flat. Lacks distinct emphasis on 'STARTED' and feels somewhat robotic.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "sco",
+   "tts": "...cheers, mate.",
+   "text": " cheers, mate.",
+   "heard": "Cheers mate!",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.0,
+    "energy": 7.5,
+    "timing": 7.8,
+    "overall": 7.8,
+    "note": "Best vocal clarity and natural flow; captures a casual cartoon Scottish tone well.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.12,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.61,
+     "audio_s": 1.24,
+     "cpu_s": 5.6,
+     "heard": "Cheers mate!",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 6.0,
+      "timing": 6.0,
+      "overall": 6.2,
+      "note": "Clearer accent attempt, but the spacing feels a bit stiff and artificial.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.85,
+     "audio_s": 1.08,
+     "cpu_s": 5.2,
+     "heard": "Cheers mate!",
+     "bad": false,
+     "listen": {
+      "human": 5.5,
+      "energy": 5.0,
+      "timing": 5.0,
+      "overall": 5.2,
+      "note": "Rushed and slightly robotic, lacking genuine Scottish inflection and cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.85,
+     "audio_s": 1.08,
+     "cpu_s": 5.1,
+     "heard": "Cheers mate!",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 4.5,
+      "timing": 5.5,
+      "overall": 5.2,
+      "note": "Muffled and overly flat, lacks clear presence even for a neutral line.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.79,
+     "audio_s": 1.12,
+     "cpu_s": 5.3,
+     "heard": "Cheers mate!",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.8,
+      "note": "Best vocal clarity and natural flow; captures a casual cartoon Scottish tone well.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.39,
+     "audio_s": 1.44,
+     "cpu_s": 6.1,
+     "heard": "Cheers, mate.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 7.0,
+      "note": "Nice dry, relaxed delivery that fits a casual neutral response.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "en",
+   "tts": "[angry] objection! you two have been best mates since twelve ninety five!",
+   "text": "objection! you two have been best mates since twelve ninety five!",
+   "heard": "Objection, you two have been best mates since 1295.",
+   "wer": 0.0,
+   "picked": 7,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.5,
+    "overall": 8.0,
+    "note": "Best flow and natural phrasing; 1295 connects smoothly without an awkward break.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 3.82,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.94,
+     "audio_s": 3.74,
+     "cpu_s": 11.9,
+     "heard": "Objection, you two have been best mates since 1295.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.3,
+      "note": "Good natural cadence, though slightly understated for an exclamation.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.091,
+     "live": 8.2,
+     "wps": 2.76,
+     "audio_s": 3.98,
+     "cpu_s": 12.5,
+     "heard": "Objection, you two have been best-made since 1295.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.091,
+     "live": 9.8,
+     "wps": 2.88,
+     "audio_s": 3.82,
+     "cpu_s": 12.0,
+     "heard": "Objection, you two have been best made since 1295.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.5,
+      "timing": 6.0,
+      "overall": 6.0,
+      "note": "Sounds a bit rushed and robotic on the year 1295.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 3.04,
+     "audio_s": 3.62,
+     "cpu_s": 11.6,
+     "heard": "Objection, you two have been best mates since 1295.  //",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.5,
+      "note": "Decent start, but has stiff robotic stress on the date at the end.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.091,
+     "live": 9.2,
+     "wps": 2.74,
+     "audio_s": 4.02,
+     "cpu_s": 12.5,
+     "heard": "Objection, you two have been best-made since 1295.  //",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 5.0,
+      "timing": 5.5,
+      "overall": 5.5,
+      "note": "A bit flat and synthetic, with an unnatural pause right before 1295.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.091,
+     "live": 8.9,
+     "wps": 2.91,
+     "audio_s": 3.78,
+     "cpu_s": 11.8,
+     "heard": "Objection, you two have been best-made since 12.95.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.091,
+     "live": 8.3,
+     "wps": 2.49,
+     "audio_s": 4.42,
+     "cpu_s": 13.6,
+     "heard": "Objection, you too have been best mates since 1295.  //",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.6,
+     "wps": 2.88,
+     "audio_s": 3.82,
+     "cpu_s": 11.7,
+     "heard": "Objection, you two have been best mates since 1295.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Best flow and natural phrasing; 1295 connects smoothly without an awkward break.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "fr",
+   "tts": "...we were young.",
+   "text": " we were young.",
+   "heard": "We were young.",
+   "wer": 0.0,
+   "picked": 7,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.5,
+    "overall": 8.0,
+    "note": "Clear articulation with natural flow and the most believable vocal inflection.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.24,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.0,
+     "wps": 2.27,
+     "audio_s": 1.32,
+     "cpu_s": 7.4,
+     "heard": "We were young.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 5.0,
+      "timing": 6.0,
+      "overall": 5.5,
+      "note": "Very low pitch with flat robotic stress and muffled delivery.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.21,
+     "audio_s": 1.36,
+     "cpu_s": 7.4,
+     "heard": "We were young.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 5.8,
+      "timing": 7.0,
+      "overall": 6.5,
+      "note": "Deeper delivery with slight trailing vocal fry, but remains somewhat flat.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 4.9,
+     "wps": 2.5,
+     "audio_s": 1.2,
+     "cpu_s": 7.1,
+     "heard": "We were young.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 5.1,
+     "wps": 2.34,
+     "audio_s": 1.28,
+     "cpu_s": 7.2,
+     "heard": "We were young.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 5.6,
+     "wps": 2.59,
+     "audio_s": 1.16,
+     "cpu_s": 7.0,
+     "heard": "We were young.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 5.5,
+      "timing": 7.0,
+      "overall": 6.3,
+      "note": "Decent clarity but overly monotone and lacks character personality.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.42,
+     "audio_s": 1.24,
+     "cpu_s": 7.1,
+     "heard": "We were young.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 6.0,
+      "timing": 6.5,
+      "overall": 6.2,
+      "note": "Higher pitch with a slightly stiff, mechanical cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 5.3,
+     "wps": 2.88,
+     "audio_s": 1.04,
+     "cpu_s": 6.7,
+     "heard": "We were young.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.42,
+     "audio_s": 1.24,
+     "cpu_s": 7.2,
+     "heard": "We were young.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Clear articulation with natural flow and the most believable vocal inflection.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "sco",
+   "tts": "and you gave me the rock, pal. in nineteen ninety six!",
+   "text": "and you gave me the rock, pal. in nineteen ninety six!",
+   "heard": "And you gave me the rock, pal, in 1996.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.8,
+    "energy": 9.2,
+    "timing": 8.7,
+    "overall": 9.0,
+    "note": "The best character voice for a 'Scotland ball'. The gravelly tone is great and the timing on the year is much more natural than the first two takes.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 3.96,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.84,
+     "audio_s": 3.52,
+     "cpu_s": 10.9,
+     "heard": "and you gave me the rock, pal, in 1996.",
+     "bad": false,
+     "listen": {
+      "human": 4.5,
+      "energy": 3.0,
+      "timing": 3.5,
+      "overall": 3.7,
+      "note": "Very robotic cadence, especially on the year. The pause before 'In 1996' feels like a text-to-speech glitch.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 3.09,
+     "audio_s": 3.24,
+     "cpu_s": 10.2,
+     "heard": "and you gave me the rock pal in 1996.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.2,
+      "overall": 8.2,
+      "note": "Good punchy delivery. The energy is high, which fits a cartoon well, though it's less neutral than Take 3.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 2.58,
+     "audio_s": 3.88,
+     "cpu_s": 11.7,
+     "heard": "and you gave me the rock, pal, in 1996.",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 7.0,
+      "timing": 9.5,
+      "overall": 8.5,
+      "note": "Excellent flow and very natural timing. It captures the 'neutral' feeling well while sounding like a real person.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.53,
+     "audio_s": 3.96,
+     "cpu_s": 11.9,
+     "heard": "And you gave me the rock, pal, in 1996.",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 9.2,
+      "timing": 8.7,
+      "overall": 9.0,
+      "note": "The best character voice for a 'Scotland ball'. The gravelly tone is great and the timing on the year is much more natural than the first two takes.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.55,
+     "audio_s": 3.92,
+     "cpu_s": 11.7,
+     "heard": "and you gave me the rock pal in 1996.",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 7.5,
+      "timing": 6.8,
+      "overall": 7.0,
+      "note": "Better energy and character voice, but still has a slight unnatural hesitation before the date.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "en",
+   "tts": "...i was being polite.",
+   "text": " i was being polite.",
+   "heard": "I was being polite.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 7.8,
+    "timing": 9.5,
+    "overall": 9.0,
+    "note": "The most natural delivery; the timing fits the neutral-yet-defensive tone perfectly.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 1.22,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.74,
+     "audio_s": 1.46,
+     "cpu_s": 6.5,
+     "heard": "I was being polite.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.9,
+     "wps": 2.35,
+     "audio_s": 1.7,
+     "cpu_s": 7.1,
+     "heard": "I was being polite.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 5.5,
+      "timing": 6.8,
+      "overall": 6.5,
+      "note": "A bit too slow and deliberate, loses the comedic timing.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 6.0,
+     "wps": 2.74,
+     "audio_s": 1.46,
+     "cpu_s": 6.3,
+     "heard": "I was being polite.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.0,
+     "wps": 2.9,
+     "audio_s": 1.38,
+     "cpu_s": 6.3,
+     "heard": "I was being polite.",
+     "bad": false,
+     "listen": {
+      "human": 8.1,
+      "energy": 6.5,
+      "timing": 8.5,
+      "overall": 7.8,
+      "note": "Much better flow and sounds more like a character response.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 3.28,
+     "audio_s": 1.22,
+     "cpu_s": 6.0,
+     "heard": "I was being polite.",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 7.8,
+      "timing": 9.5,
+      "overall": 9.0,
+      "note": "The most natural delivery; the timing fits the neutral-yet-defensive tone perfectly.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.6,
+     "wps": 2.74,
+     "audio_s": 1.46,
+     "cpu_s": 6.5,
+     "heard": "I was being polite.",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 7.2,
+      "timing": 8.2,
+      "overall": 8.2,
+      "note": "Solid take with good emphasis on the final word, though slightly less fluid than take 4.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 6.2,
+     "wps": 2.67,
+     "audio_s": 1.5,
+     "cpu_s": 6.6,
+     "heard": "I was being polite.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 7.4,
+     "wps": 2.6,
+     "audio_s": 1.54,
+     "cpu_s": 6.8,
+     "heard": "I was being polite.",
+     "bad": false,
+     "listen": {
+      "human": 6.2,
+      "energy": 5.0,
+      "timing": 7.0,
+      "overall": 6.0,
+      "note": "A bit stiff and flat, leaning towards a text-to-speech cadence.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "fr",
+   "tts": "[dramatic] final ruling! england only gets it for coronations!",
+   "text": "final ruling! england only gets it for coronations!",
+   "heard": "Final ruling, England only gets it for coronations.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 8.5,
+    "timing": 9.4,
+    "overall": 9.1,
+    "note": "Excellent. The emphasis on 'ONLY' is perfect for the comedic timing of the short. Very human-like inflection.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 4.16,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.1,
+     "wps": 1.61,
+     "audio_s": 4.96,
+     "cpu_s": 16.9,
+     "heard": "Final ruling, England only gets it for coronations.",
+     "bad": false,
+     "listen": {
+      "human": 3.5,
+      "energy": 2.0,
+      "timing": 4.0,
+      "overall": 3.0,
+      "note": "Very robotic and flat. The pause between 'England' and 'ONLY' feels like a text-to-speech glitch rather than a stylistic choice.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.5,
+     "wps": 1.83,
+     "audio_s": 4.36,
+     "cpu_s": 15.2,
+     "heard": "Final ruling, England only gets it for coronations.",
+     "bad": false,
+     "listen": {
+      "human": 6.8,
+      "energy": 5.5,
+      "timing": 7.2,
+      "overall": 6.0,
+      "note": "Better flow, but still feels a bit stiff for a cartoon. It lacks the 'Judge France' authority.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 1.92,
+     "audio_s": 4.16,
+     "cpu_s": 14.9,
+     "heard": "Final ruling, England only gets it for coronations.",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 8.5,
+      "timing": 9.4,
+      "overall": 9.1,
+      "note": "Excellent. The emphasis on 'ONLY' is perfect for the comedic timing of the short. Very human-like inflection.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 1.85,
+     "audio_s": 4.32,
+     "cpu_s": 15.1,
+     "heard": "Final ruling, England only gets it for coronations.",
+     "bad": false,
+     "listen": {
+      "human": 8.9,
+      "energy": 8.0,
+      "timing": 8.7,
+      "overall": 8.6,
+      "note": "Good gravitas. A bit more dramatic than Take 4, which works well, but the flow in Take 4 was slightly superior.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.83,
+     "audio_s": 4.36,
+     "cpu_s": 15.6,
+     "heard": "Final ruling, England only gets it for coronations.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.8,
+      "timing": 8.9,
+      "overall": 8.4,
+      "note": "Strong delivery. The cadence is much more natural and fits the neutral but firm judge persona.",
+      "model": "gemini-3-flash-preview"
+     }
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "who": "sco",
+   "tts": "[chuckle] go on then, pal. appeal again.",
+   "text": "go on then, pal. appeal again.",
+   "heard": "Go on then pal, appeal again.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.4,
+    "energy": 8.9,
+    "timing": 9.3,
+    "overall": 9.2,
+    "note": "The most natural take. The chuckle at the start adds great personality and the timing is perfect for a comedic beat.",
+    "model": "gemini-3-flash-preview"
+   },
+   "audio_s": 2.64,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 1.95,
+     "audio_s": 3.08,
+     "cpu_s": 10.0,
+     "heard": "Go on then pal, appeal again.",
+     "bad": false
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.03,
+     "audio_s": 2.96,
+     "cpu_s": 9.9,
+     "heard": "Go on then, pal.  Appeal again.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.2,
+      "note": "Much better flow. The dismissive tone fits the 'pal' address well, though the ending is a bit rushed.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.14,
+     "audio_s": 2.8,
+     "cpu_s": 9.4,
+     "heard": "Hmm, go on then, pal.  Appeal again.",
+     "bad": false,
+     "listen": {
+      "human": 9.1,
+      "energy": 8.2,
+      "timing": 8.9,
+      "overall": 8.8,
+      "note": "Excellent gravelly character voice. It feels grounded but still has that animated spark.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 1.56,
+     "audio_s": 3.84,
+     "cpu_s": 11.8,
+     "heard": "Go on then pal, appeal again!",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 6.5,
+      "timing": 6.0,
+      "overall": 6.6,
+      "note": "A bit stilted with an unnatural pause before 'Appeal'. The inflection on the last word feels slightly synthesized.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.64,
+     "cpu_s": 8.9,
+     "heard": "Go on then pal, appeal again.",
+     "bad": false,
+     "listen": {
+      "human": 9.4,
+      "energy": 8.9,
+      "timing": 9.3,
+      "overall": 9.2,
+      "note": "The most natural take. The chuckle at the start adds great personality and the timing is perfect for a comedic beat.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 7.5,
+     "wps": 2.08,
+     "audio_s": 2.88,
+     "cpu_s": 9.5,
+     "heard": "Go on then pal, appeal again.",
+     "bad": false
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.64,
+     "cpu_s": 8.7,
+     "heard": "Go on then pal, appeal again!",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 8.4,
+      "timing": 8.7,
+      "overall": 8.6,
+      "note": "Good rhythmic delivery. The emphasis on 'AGAIN' is clear and fits the cartoon aesthetic.",
+      "model": "gemini-3-flash-preview"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.27,
+     "audio_s": 2.64,
+     "cpu_s": 8.9,
+     "heard": "Go on then pal, appeal again.",
+     "bad": false
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.06,
+ "flagged": []
+}
