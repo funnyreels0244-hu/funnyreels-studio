@@ -11,12 +11,6 @@
    "name": "USA",
    "voice": "designed:us"
   },
-  "en": {
-   "ref": "uk_live",
-   "flag": "en",
-   "name": "ENGLAND",
-   "voice": "designed:uk_live"
-  },
   "fr": {
    "ref": "fr",
    "flag": "fr",
@@ -47,11 +41,6 @@
    "tts": "[happy] his name is santa. everybody knows that!"
   },
   {
-   "who": "en",
-   "text": "Father Christmas, ACTUALLY.",
-   "tts": "father christmas, actually."
-  },
-  {
    "who": "fr",
    "text": "PÈRE NOËL!",
    "tts": "[dramatic] pair no-ell!"
@@ -63,45 +52,50 @@
   },
   {
    "who": "us",
-   "text": "Wrong! Santa's AMERICAN!",
-   "tts": "[angry] wrong! santa's american!"
+   "text": "Nope! Santa's AMERICAN! Like hamburgers!",
+   "tts": "[happy] nope! santa's american! like hamburgers!"
+  },
+  {
+   "who": "de",
+   "text": "...from HAMBURG?",
+   "tts": "...from hamburg?",
+   "punch": true
   },
   {
    "who": "nl",
-   "text": "...Santa's a DUTCH word.",
-   "tts": "...santa's a dutch word.",
+   "text": "Also, Santa's DUTCH.",
+   "tts": "also, santa's dutch."
+  },
+  {
+   "who": "us",
+   "text": "No! He's from NEW YORK!",
+   "tts": "[gasp] no! he's from new york!"
+  },
+  {
+   "who": "nl",
+   "text": "New AMSTERDAM. You're welcome.",
+   "tts": "new amsterdam. you're welcome.",
    "punch": true
   },
   {
    "who": "us",
-   "text": "No! I got it from NEW YORK!",
-   "tts": "[gasp] no! i got it from new york!"
-  },
-  {
-   "who": "nl",
-   "text": "You mean New AMSTERDAM?",
-   "tts": "[chuckle] you mean new amsterdam?",
-   "punch": true
-  },
-  {
-   "who": "us",
-   "text": "...then what IS his name?",
-   "tts": "...then what is his name?"
+   "text": "...is ANYTHING mine?!",
+   "tts": "...is anything mine?"
   }
  ],
  "captions": {
   "youtube": "usa was so sure about this one. santa claus comes from the dutch sinterklaas, and new york was new amsterdam until 1664\nai voices\n#countryballs #santa #christmas #shorts",
-  "instagram": "father christmas, père noël, weihnachtsmann, sinterklaas. usa thought santa was his. the netherlands has some bad news about new york too\nai voices\n#countryballs #santa #christmas",
+  "instagram": "père noël, weihnachtsmann, sinterklaas. usa thought santa was his. the netherlands has some bad news about new york too\nai voices\n#countryballs #santa #christmas",
   "tiktok": "santa is a dutch word and usa is not taking it well. ai voices #countryballs #santa #christmas #storytime"
  },
  "facts": [
-  "Father Christmas in the UK (Kyiv Post; Preply; Lingoda)",
   "Père Noël in France (Dictionary.com; Mental Floss; Lingoda)",
   "Weihnachtsmann in much of Germany (Dictionary.com; Mental Floss; Lingoda)",
   "Santa Claus comes from Dutch Sinterklaas (Merriam-Webster; PBS NewsHour; Dictionary.com; wordorigins.org)",
-  "the name arose in New York, formerly the Dutch New Amsterdam until 1664 (PBS NewsHour; wordorigins.org)"
+  "the name arose in New York, formerly the Dutch New Amsterdam until 1664 (PBS NewsHour; wordorigins.org)",
+  "the word hamburger means \"of Hamburg\" (Merriam-Webster; Etymonline; Saturday Evening Post); only the word is claimed"
  ],
- "yt_title": "usa finds out santa is a dutch word 🎅 #countryballs",
+ "yt_title": "usa finds out santa is dutch 🎅 #countryballs",
  "retake": [
   0,
   1,
