@@ -1,0 +1,27 @@
+{
+ "score": 5.8,
+ "verdict": "The script relies on a stale sneeze joke, fails the length guideline, lacks a genuine middle twist, and has an awkward audio loop.",
+ "arguments_against": [
+  "The central joke ('bless you' after Germany speaks) is an overused dad joke that will cringe out a 17-year-old viewer rather than drive shares.",
+  "There is no real narrative twist in the middle that flips the viewer's premise; it is just a repetitive list of names followed by an abrupt jump to Iceland.",
+  "The script is 12-14 seconds, ignoring the required 25-35 second format for talking-ball comedy shorts, leading to rushed pacing.",
+  "The audio loop does not feel seamless: ending on a direct question to the audience ('...okay, what do YOU call him?') immediately followed by USA aggressively asserting 'His name is SANTA!' disrupts conversational flow."
+ ],
+ "rule_breaks": [
+  "Rule 3: Missing a real narrative twist in the middle that changes what the viewer thought.",
+  "Rule 4: Line 6 ends with a direct question ('...okay, what do you call him?') which makes the seamless loop back to Line 0 ('his name is santa...') sound jarring instead of natural."
+ ],
+ "missing_evidence": [
+  "Iceland's Yule Lads (J\u00f3lasveinar) are historically 13 distinct mischievous trolls rather than 'Santas', which slightly overstates the equivalency without context."
+ ],
+ "fixes_for_9_5": [
+  "Expand duration to ~25 seconds by building a genuine twist: USA thinks everyone shares Santa, Germany reveals Weihnachtsmann leaves coal/switches, and Iceland reveals the 13 Yule Lads actually stalk and rob houses, turning Santa into a horror escalation.",
+  "Replace the 'bless you' sneeze punchline with a modern, character-driven joke about German word length or Icelandic chaos.",
+  "Fix the loop ending to phrase the prompt so USA's opening line sounds like a direct answer to the loop tail (e.g., Line 6: 'nobody actually agrees on this guy...' looping to Line 0: 'his name is santa!')."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.6-flash",
+ "_doc": "tools/wedcritic/scripts/xmas_santanames.script.md",
+ "_kind": "script",
+ "_tag": "n1"
+}
