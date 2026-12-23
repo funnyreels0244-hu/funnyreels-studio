@@ -108,7 +108,7 @@ class Model:
                 time.sleep(wait)
             self.last = time.time()
             payload = {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"response_mime_type": "application/json", "temperature": 0.4}}
-            for attempt in range(3):
+            for attempt in range(6):
                 try:
                     body, _ = req(f"{API}/v1beta/models/{self.name}:generateContent?key={KEY}", data=json.dumps(payload).encode(),
                                   headers={"Content-Type": "application/json"}, method="POST")
@@ -116,21 +116,21 @@ class Model:
                     return parse("".join(p.get("text", "") for p in c if not p.get("thought")))
                 except urllib.error.HTTPError as e:
                     msg = e.read().decode()[:400]
-                    if e.code == 429 and ("PerDay" in msg or "per day" in msg.lower() or "limit: 0" in msg or attempt == 2):
+                    if e.code == 429 and ("PerDay" in msg or "per day" in msg.lower() or "limit: 0" in msg or attempt >= 2):
                         print(f"[{self.name}] quota exhausted -> next model in family {self.fam}: {msg[:160]}"); break
                     if e.code == 429:
                         time.sleep(30 * (attempt + 1)); continue
                     if e.code in (400, 403, 404) and ("not found" in msg.lower() or "not supported" in msg.lower() or "free" in msg.lower() or e.code == 404):
                         print(f"[{self.name}] unusable ({e.code}) {msg[:160]}"); break
-                    if e.code >= 500:
-                        time.sleep(15); continue
+                    if e.code >= 500:  # Google overloaded: wait longer each time, then use the next free model (Dec 23)
+                        print(f"[{self.name}] HTTP {e.code} try {attempt + 1}/6: {msg[:120]}", flush=True); time.sleep(min(120, 15 * 2 ** attempt)); continue
                     return {"error": f"HTTP {e.code}: {msg}"}
                 except Exception as ex:
-                    if attempt == 2:
+                    if attempt >= 2:
                         return {"error": repr(ex)[:300]}
                     time.sleep(10)
             else:
-                return {"error": "retries exhausted"}
+                print(f"[{self.name}] still overloaded -> next free model", flush=True)
             self.cands.pop(0); self.name = self.cands[0] if self.cands else None
         self.dead = True
         return {"error": "no usable model left in family " + self.fam}
