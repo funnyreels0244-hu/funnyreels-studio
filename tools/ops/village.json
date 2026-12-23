@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T03:35:39Z",
+ "updated": "2026-12-23T03:45:15Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -132,15 +132,17 @@
    "reply_to_mayor": "Order done: 33 posts measured (YT 15, IG 18; TT 10 older), stats refreshed for youtube+instagram; tiktok stale."
   },
   "strategist": {
-   "at": "2026-12-22T03:44:48Z",
-   "doing": "Next check tomorrow 10:43 PM ET",
-   "last": "Mon YT 3/3 + IG 2/2 live; TikTok 0/1 (Metricool account limit)",
-   "needs_asem": "Metricool hit its account limit and TikTok can't post. Upgrade/free the plan, or post TikToks by hand?",
+   "at": "2026-12-23T03:45:15Z",
+   "doing": "nightly check done",
+   "last": "Dec22: IG 2/2, TT 1/1 back via Buffer, YT 1/3 (Metricool 20/mo cap)",
+   "needs_asem": "5 YT slots Dec23-25 are 'claude_native_yt_pending' with no poster. Move them to Buffer or upload by hand?",
    "screen": [
-    "BROKEN: TikTok 6pm ERROR, account limit",
-    "BROKEN: Tue+Wed TikToks will fail too",
-    "SHORT: queue ends Dec 23 (2 days)",
-    "OK: YT 3/3, IG 2/2 published Mon"
+    "BROKEN YT 1/3 Dec22",
+    "BROKEN 5 YT slots no poster",
+    "BROKEN 0 IG Dec25, nothing Dec26+",
+    "OK TikTok posting again",
+    "TRY fill YT 3/3 Dec23",
+    "TRY 60-75s single TikTok"
    ]
   },
   "mayor": {
