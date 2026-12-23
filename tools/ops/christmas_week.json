@@ -153,8 +153,10 @@
      "slug": "xmas_santanames",
      "title": "What is his real name? 16 s length test",
      "scene": "street",
-     "status": "scheduled",
-     "note": "takes YouTube 10:00 and Instagram 18:00; yulelads moves to Dec 26 10:00 on YouTube"
+     "status": "waiting for Asem to watch",
+     "note": "takes YouTube 10:00 and Instagram 18:00; yulelads moves to Dec 26 10:00 on YouTube",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   },
@@ -181,8 +183,10 @@
      "slug": "ny_plates",
      "title": "USA's new neighbors, night 1: Denmark smashes plates",
      "scene": "street",
-     "status": "scheduled",
-     "note": "the Christmas Carol What if is saved, not deleted"
+     "status": "waiting for Asem to watch",
+     "note": "the Christmas Carol What if is saved, not deleted",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   },
@@ -194,7 +198,9 @@
      "slug": "ny_sofa",
      "title": "USA's new neighbors, night 2: Italy throws the sofa",
      "scene": "street",
-     "status": "scheduled"
+     "status": "waiting for Asem to watch",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   },
@@ -206,7 +212,9 @@
      "slug": "ny_grapes",
      "title": "Night 3: Spain, 12 grapes",
      "scene": "street",
-     "status": "scheduled"
+     "status": "waiting for Asem to watch",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   },
@@ -218,7 +226,9 @@
      "slug": "ny_bells",
      "title": "Night 4: Japan, 108 bells",
      "scene": "street",
-     "status": "passed 8.6"
+     "status": "waiting for Asem to watch",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   },
@@ -230,7 +240,9 @@
      "slug": "ny_waves",
      "title": "Night 5: Brazil, seven waves",
      "scene": "street",
-     "status": "rendering"
+     "status": "waiting for Asem to watch",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   },
@@ -242,7 +254,9 @@
      "slug": "ny_firstfoot",
      "title": "New Year's Eve finale: Scotland, first footing",
      "scene": "street",
-     "status": "rendering"
+     "status": "waiting for Asem to watch",
+     "approved": false,
+     "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
   }
