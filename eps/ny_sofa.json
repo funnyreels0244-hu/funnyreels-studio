@@ -1,0 +1,109 @@
+{
+ "title": "USA MOVED TO THE WRONG STREET",
+ "badge": "NEW YEAR",
+ "theme": {
+  "seed": 89
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "it": {
+   "ref": "it",
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "designed:it"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "same snowy street, night 2: Italy's upstairs window"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "A SOFA just fell on my lawn!",
+   "tts": "[gasp] a sofa just fell on my lawn!"
+  },
+  {
+   "who": "it",
+   "text": "Out with the old! It's TRADITION!",
+   "tts": "[dramatic] out with the old! it's tradition!"
+  },
+  {
+   "who": "us",
+   "text": "You just threw a TOILET!",
+   "tts": "[angry] you just threw a toilet!"
+  },
+  {
+   "who": "it",
+   "text": "It was an UGLY toilet.",
+   "tts": "it was an ugly toilet.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "Nobody in Italy really does this.",
+   "tts": "nobody in italy really does this."
+  },
+  {
+   "who": "it",
+   "text": "Naples did! But we mostly STOPPED.",
+   "tts": "naples did! but we mostly stopped."
+  },
+  {
+   "who": "us",
+   "text": "MOSTLY?!",
+   "tts": "[gasp] mostly?",
+   "punch": true
+  },
+  {
+   "who": "it",
+   "text": "Now we just wear lucky red UNDERWEAR.",
+   "tts": "[happy] now we just wear lucky red underwear."
+  },
+  {
+   "who": "us",
+   "text": "Finally! Something NORMAL.",
+   "tts": "[sigh] finally. something normal."
+  },
+  {
+   "who": "it",
+   "text": "It only works if it's a GIFT. Catch!",
+   "tts": "[chuckle] it only works if it's a gift. catch!"
+  },
+  {
+   "who": "us",
+   "text": "...I want the SOFA back.",
+   "tts": "...i want the sofa back."
+  }
+ ],
+ "captions": {
+  "youtube": "in naples people used to throw old furniture out of the window at new year, sinks and toilets too. now it's mostly lucky red underwear, and it has to be a gift. spain moves in tomorrow\nai voices\n#countryballs #newyear #italy #shorts",
+  "instagram": "night 2 on the worst street in the world. naples used to throw old furniture out of the window for new year. these days it's red underwear, and somebody else has to give it to you\nai voices\n#countryballs #newyear #italy",
+  "tiktok": "night 2 and italy just threw a sofa at usa. ai voices #countryballs #newyear #italy #storytime"
+ },
+ "facts": [
+  "southern Italy, above all Naples, used to throw old furniture and junk out of the window at New Year, mostly stopped now (Walks of Italy; Earthly Mission; Earth911)",
+  "the junk included lavatories and kitchen sinks (Wanted in Rome; The Local lists crockery and possessions)",
+  "Italians wear red underwear on New Year's Eve for luck, traditionally new and a gift (The Local Italy; idealista; Italia.it)"
+ ],
+ "yt_title": "italy threw a sofa at usa for new year 🛋️ #countryballs",
+ "first_comment": "which country should move in next to usa?",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ]
+}

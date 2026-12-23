@@ -50,3 +50,21 @@ export function partyHat(ch) {
   g.position.set(0.1, 0.92, -0.05); g.rotation.set(-0.12, 0, -0.2); g.scale.setScalar(ch.R); ch.body.add(g); return g;
 }
 export function broom() { const g = new THREE.Group(); const h = M(new THREE.CylinderGeometry(0.045, 0.045, 2.3, 12), toon(0xa8743a), { outline: 0.015 }); h.position.y = 1.35; g.add(h); const b = M(new THREE.ConeGeometry(0.34, 0.6, 14), toon(0xe0b04a), { outline: 0.02 }); b.position.y = 0.3; g.add(b); return g; }
+export function toilet() {
+  const g = new THREE.Group(), w = toon(0xfafafa); const base = M(new THREE.CylinderGeometry(0.3, 0.42, 0.55, 24), w, { outline: 0.03 }); base.position.set(0, 0.28, 0.1); g.add(base);
+  const bowl = M(new THREE.CylinderGeometry(0.55, 0.36, 0.42, 28), w, { outline: 0.03 }); bowl.position.set(0, 0.7, 0.16); g.add(bowl); const seat = M(new THREE.TorusGeometry(0.44, 0.1, 10, 28), toon(0xe9b949), { outline: 0.02 }); seat.rotation.x = Math.PI / 2; seat.position.set(0, 0.94, 0.16); g.add(seat);
+  const tank = M(rbox(1.0, 0.95, 0.4, 0.1), w, { outline: 0.03 }); tank.position.set(0, 1.3, -0.42); g.add(tank); const lid = M(rbox(1.1, 0.12, 0.5, 0.05), toon(0xe9b949), { outline: 0.02 }); lid.position.set(0, 1.82, -0.42); g.add(lid); return g;
+}
+export function oldFridge() {
+  const g = new THREE.Group(); const b = M(rbox(1.5, 2.7, 1.2, 0.2), toon(0x7fc9c4), { outline: 0.04 }); b.position.y = 1.4; g.add(b); const l = M(rbox(1.4, 0.05, 0.05, 0.01), toon(0x4a8f8b)); l.position.set(0, 1.95, 0.6); g.add(l);
+  for (const y of [2.25, 1.5]) { const h = M(rbox(0.09, 0.42, 0.1, 0.03), toon(0xdfe6ea), { outline: 0.015 }); h.position.set(0.55, y, 0.66); g.add(h); } return g;
+}
+export function shorts(R = 1) {   // big red cartoon shorts that hug the lower half of a ball of radius R
+  const g = new THREE.Group(), red = toon(0xe01f2d); const s = M(new THREE.SphereGeometry(R * 1.05, 40, 20, 0, Math.PI * 2, Math.PI * 0.64, Math.PI * 0.36), red, { outline: 0.03 }); g.add(s);
+  const y = Math.cos(Math.PI * 0.64) * R * 1.05, r = Math.sin(Math.PI * 0.64) * R * 1.06; const band = M(new THREE.TorusGeometry(r, R * 0.07, 10, 48), toon(0xffffff), { outline: 0.02 }); band.rotation.x = Math.PI / 2; band.position.y = y; g.add(band); for (const [a, b] of [[-0.55, -0.74], [0.55, -0.74], [0, -0.86], [-0.95, -0.66], [0.95, -0.66]]) { const v = new THREE.Vector3(Math.sin(a) * Math.sqrt(1 - b * b), b, Math.cos(a) * Math.sqrt(1 - b * b)); const d = new THREE.Mesh(new THREE.SphereGeometry(R * 0.1, 12, 8), toon(0xffffff)); d.position.copy(v.multiplyScalar(R * 1.04)); d.lookAt(v.clone().multiplyScalar(3)); d.scale.z = 0.3; g.add(d); } return g;
+}
+export function shortsProp() {   // the thrown pair (flat front view, extruded)
+  const s = new THREE.Shape(); [[-0.75, 0.5], [0.75, 0.5], [0.95, -0.45], [0.28, -0.55], [0, -0.05], [-0.28, -0.55], [-0.95, -0.45]].forEach(([a, b], i) => i ? s.lineTo(a, b) : s.moveTo(a, b)); s.closePath();
+  const g = new THREE.Group(); const m = M(new THREE.ExtrudeGeometry(s, { depth: 0.3, bevelEnabled: true, bevelSize: 0.08, bevelThickness: 0.08, bevelSegments: 3 }), toon(0xe01f2d), { outline: 0.035 }); m.position.z = -0.15; g.add(m);
+  const b = M(rbox(1.68, 0.2, 0.5, 0.06), toon(0xffffff), { outline: 0.02 }); b.position.y = 0.5; g.add(b); const h = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 8), toon(0xffffff)); for (const [x, y] of [[-0.5, 0.05], [0.45, 0.15], [-0.62, -0.32], [0.62, -0.28]]) { const d = h.clone(); d.scale.z = 0.3; d.position.set(x, y, 0.25); g.add(d); } return g;
+}
