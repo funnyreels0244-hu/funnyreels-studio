@@ -60,8 +60,8 @@
    "side": "scotland"
   },
   "xmas_scone2": {
-   "q": "was the judge fair: yes or no?",
-   "side": "no, france and scotland were allies since 1295"
+   "q": "whose rock now: england or scotland?",
+   "side": "scotland"
   },
   "ny_plates": {
    "q": "plate smashed on your door: friend or enemy?",
@@ -74,6 +74,10 @@
   "ny_grapes": {
    "q": "12 grapes in 12 bells: easy or impossible?",
    "side": "easy"
+  },
+  "ny_bells": {
+   "q": "one bad habit the bell should take?",
+   "side": "any, ours is fries"
   }
  }
 }

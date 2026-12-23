@@ -31,7 +31,7 @@ export default {
       { t0: S(10) - 0.05, t1: MUS, set: 'court', ruling: true, A: { pivot: [0, 2.6, -1.2], az: 0, el: 14, d: 15.4, sy: 900 }, B: { d: 14.6 }, snap: true },
       { t0: MUS, t1: S(11) - 0.05, set: 'court', nofr: true, card: 'mus', A: { pivot: [0.1, 2.35, -1.5], az: -5, el: 0, d: 8.2, sy: 850 }, B: { d: 7.4, az: 0 }, snap: true, punch: [{ t: Wd(10, /ONLY/) - 0.03, z: 1.06, d: 0.4 }] },
       { t0: S(11) - 0.05, t1: S(12) - 0.05, set: 'court', nofr: true, last: true, A: { pivot: [0.15, 1.2, 0.7], az: -12, el: 3, d: 12.6, sy: 1230 }, B: { d: 11.8, az: -7 }, snap: true, punch: [{ t: Wd(11, /AGAIN/) - 0.03, z: 1.07 }] },
-      { t0: S(12) - 0.05, t1: T - 0.16, set: 'court', nofr: true, A: { pivot: [EN[0], 1.05, EN[1]], az: -5, el: -3, d: 8.2, sy: 1220 }, B: { d: 6.6 }, snap: true, punch: [{ t: Wd(12, /APPEAL/) - 0.02, z: 1.16, kick: 0.07 }] },
+      { t0: S(12) - 0.05, t1: T - 0.16, set: 'court', nofr: true, A: { pivot: [EN[0] + 0.45, 1.05, EN[1]], az: -5, el: -3, d: 9.2, sy: 1220 }, B: { d: 7.6 }, snap: true, punch: [{ t: Wd(12, /APPEAL/) - 0.02, z: 1.16, kick: 0.07 }] },
       { t0: T - 0.16, t1: T + 1, set: 'court', nofr: true, A: { ...two, d: 14.1 }, B: two, snap: true },
     ];
   },
@@ -55,7 +55,7 @@ export default {
   overlay(t, s, c, sh) {
     const S = c.S, i = c.lineAt(t);
     if (t < 1.6) K.hookText(['ENGLAND APPEALS', 'THE *CHRISTMAS HEIST*'], { y: 400, size: 98, a: 1 - smooth(1.45, 1.6, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
-    if (i === 1 && t > c.W(1, /BACK/)) K.stamp('APRIL 1951', t, c.W(1, /BACK/), { y: 400, size: 130, rot: -6, sub: 'LEFT IT AT AN ABBEY IN SCOTLAND' });
+    if (i === 1 && t > c.W(1, /BACK/)) K.stamp('APRIL 1951', t, c.W(1, /BACK/), { y: 270, size: 130, rot: -6, sub: 'LEFT IT AT AN ABBEY IN SCOTLAND' });
     if (sh.judge && i === 3) K.stamp('CASE CLOSED', t, S(3) + 0.1, { y: 420, size: 120, rot: -5, sub: 'SIX SECONDS IN' });
     if (sh.card === 'pho' && t > c.W(6, /1295/)) K.stamp('THE AULD ALLIANCE', t, c.W(6, /1295/), { y: 300, size: 100, rot: -5, sub: 'FRANCE + SCOTLAND · REAL TREATY' });
     if (sh.rock && t > c.W(8, /1996/)) K.stamp('1996', t, c.W(8, /1996/), { y: 400, size: 150, rot: -6, sub: 'OFFICIALLY BACK IN SCOTLAND' });
