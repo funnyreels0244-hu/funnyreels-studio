@@ -1,0 +1,75 @@
+{
+ "note": "One-word questions for the FIRST COMMENT on every post (Asem, Dec 22 voice: go ahead). Posted by the comment manager on YouTube and Instagram, never in captions (RULEBOOK A5: X-or-Y captions flopped). TikTok has no comment tool on our free official routes. 'side' = the side our replies take, so we never contradict ourselves (A16).",
+ "rules": [
+  "answerable in ONE word",
+  "about the video they just watched, or their own country",
+  "lowercase, max 10 words, no hashtags, no 'comment to win', no 'follow'",
+  "one question comment per post, never a second one"
+ ],
+ "questions": {
+  "xmas_banned": {
+   "q": "christmas costs a fine this year. pay or hide?",
+   "side": "hide"
+  },
+  "xmas_whatif_tree": {
+   "q": "christmas tree or christmas rock?",
+   "side": "tree"
+  },
+  "xmas_tree": {
+   "q": "whose christmas tree: latvia, estonia or germany?",
+   "side": "germany (the ruling)"
+  },
+  "xmas_whatif_rudolph": {
+   "q": "santa's best reindeer, one name?",
+   "side": "any"
+  },
+  "xmas_kfc": {
+   "q": "fried chicken for christmas: yes or no?",
+   "side": "yes"
+  },
+  "xmas_yulelads": {
+   "q": "one santa or thirteen?",
+   "side": "thirteen"
+  },
+  "xmas_whatif_nicholas": {
+   "q": "new santa: iceland or japan?",
+   "side": "japan, he brings chicken"
+  },
+  "xmas_norad": {
+   "q": "who really tracks santa: usa or canada?",
+   "side": "both, since 1958"
+  },
+  "xmas_carolbells": {
+   "q": "bells or birds?",
+   "side": "birds"
+  },
+  "xmas_whatif_kfc": {
+   "q": "christmas dinner: chicken or turkey?",
+   "side": "chicken"
+  },
+  "xmas_cokesanta": {
+   "q": "santa's suit: red or green?",
+   "side": "red"
+  },
+  "xmas_santanames": {
+   "q": "what's santa called in your country?",
+   "side": "any, react to the name"
+  },
+  "xmas_scone1": {
+   "q": "whose rock is it: england or scotland?",
+   "side": "scotland"
+  },
+  "xmas_scone2": {
+   "q": "was the judge fair: yes or no?",
+   "side": "no, france and scotland were allies since 1295"
+  },
+  "ny_plates": {
+   "q": "plate smashed on your door: friend or enemy?",
+   "side": "friend"
+  },
+  "ny_sofa": {
+   "q": "flying sofa or red underwear?",
+   "side": "red underwear"
+  }
+ }
+}

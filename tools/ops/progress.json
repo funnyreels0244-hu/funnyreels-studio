@@ -3,6 +3,14 @@
  "updated": "2026-12-23T02:09Z",
  "tasks": [
   {
+   "id": "comments_fast",
+   "name": "One-word question on every post + replies within 2 hours",
+   "who": "Claude + Comments",
+   "state": "doing",
+   "pct": 70,
+   "note": "Question list written, reply job moves from 5 to 8 checks a day. TikTok has no comment tool on our free routes."
+  },
+  {
    "id": "newyear",
    "name": "USA moved to the wrong street: a new neighbor every night until New Year",
    "who": "Claude",
