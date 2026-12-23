@@ -1,0 +1,44 @@
+{
+ "es": [
+  {
+   "try": 0,
+   "f0_hz": 269.7,
+   "off_st": 10.15,
+   "spread_st": 9.35,
+   "audio_s": 9.52
+  },
+  {
+   "try": 1,
+   "f0_hz": 311.7,
+   "off_st": 12.66,
+   "spread_st": 10.08,
+   "audio_s": 8.8
+  },
+  {
+   "try": 2,
+   "f0_hz": 311.7,
+   "off_st": 12.66,
+   "spread_st": 10.4,
+   "audio_s": 9.52
+  },
+  {
+   "try": 3,
+   "f0_hz": 324.3,
+   "off_st": 13.35,
+   "spread_st": 10.42,
+   "audio_s": 8.72
+  },
+  {
+   "try": 4,
+   "f0_hz": 333.3,
+   "off_st": 13.82,
+   "spread_st": 9.6,
+   "audio_s": 8.56
+  },
+  {
+   "picked_spread_st": 9.35,
+   "shift_st": -4,
+   "how": "rubberband"
+  }
+ ]
+}
