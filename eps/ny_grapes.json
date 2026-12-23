@@ -46,8 +46,8 @@
   },
   {
    "who": "es",
-   "text": "Miss one and you lose your LUCK!",
-   "tts": "[dramatic] miss one and you lose your luck!"
+   "text": "Miss one, lose your LUCK!",
+   "tts": "[dramatic] miss one, lose your luck!"
   },
   {
    "who": "us",
@@ -56,13 +56,13 @@
   },
   {
    "who": "es",
-   "text": "The clock waits for NOBODY!",
-   "tts": "[happy] the clock waits for nobody!"
+   "text": "It waits for NOBODY!",
+   "tts": "[happy] it waits for nobody!"
   },
   {
    "who": "us",
-   "text": "Done! All TWELVE! Happy New Year!",
-   "tts": "[happy] done! all twelve! happy new year!"
+   "text": "Done! All TWELVE!",
+   "tts": "[happy] done! all twelve!"
   },
   {
    "who": "es",
@@ -82,8 +82,8 @@
   },
   {
    "who": "jp",
-   "text": "Twelve bells? Cute. We ring a HUNDRED AND EIGHT.",
-   "tts": "twelve bells? cute. we ring a hundred and eight.",
+   "text": "Twelve bells is CUTE. We ring a HUNDRED AND EIGHT.",
+   "tts": "twelve bells is cute. we ring a hundred and eight.",
    "punch": true
   },
   {
