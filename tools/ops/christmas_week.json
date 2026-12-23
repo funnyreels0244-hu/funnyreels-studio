@@ -128,10 +128,10 @@
    "videos": [
     {
      "slot": 1,
-     "slug": "xmas_scone",
-     "title": "Scotland's Christmas heist: Stone of Scone 1950",
-     "scene": "street at night",
-     "status": "todo"
+     "slug": "xmas_scone1",
+     "title": "Scotland's Christmas Day heist, part 1 (Country Court, Judge France)",
+     "scene": "courtroom + night card",
+     "status": "voicing"
     },
     {
      "slot": 2,
@@ -154,10 +154,11 @@
    "videos": [
     {
      "slot": 1,
-     "slug": "xmas_goat",
-     "title": "Sweden's straw goat that keeps getting destroyed",
-     "scene": "street+goat",
-     "status": "todo"
+     "slug": "xmas_scone2",
+     "title": "England appeals the Christmas heist, part 2",
+     "scene": "courtroom + photo card",
+     "status": "voicing",
+     "note": "the straw goat idea is saved, not deleted"
     },
     {
      "slot": 2,
