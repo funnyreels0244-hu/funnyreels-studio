@@ -57,8 +57,8 @@
   },
   {
    "who": "de",
-   "text": "...from HAMBURG?",
-   "tts": "...from hamburg?",
+   "text": "HAMBURG. Germany. Nice try.",
+   "tts": "hamburg. germany. nice try.",
    "punch": true
   },
   {
@@ -79,8 +79,8 @@
   },
   {
    "who": "us",
-   "text": "...is ANYTHING mine?!",
-   "tts": "...is anything mine?"
+   "text": "...fine. What's his REAL name?",
+   "tts": "...fine. what's his real name?"
   }
  ],
  "captions": {

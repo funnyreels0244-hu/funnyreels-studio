@@ -1,6 +1,6 @@
 // xmas_santanames v3: ~17 s length test. Snowy square. USA claims Santa, then hamburgers, then New York, and loses all three.
-// 0 US his name is SANTA | 1 FR PÈRE NOËL | 2 DE WEIHNACHTSMANN | 3 US Santa's AMERICAN! Like hamburgers! | 4 DE ...from HAMBURG?
-// 5 NL also, Santa's DUTCH | 6 US he's from NEW YORK | 7 NL New AMSTERDAM. You're welcome. | 8 US ...is ANYTHING mine?
+// 0 US his name is SANTA | 1 FR PÈRE NOËL | 2 DE WEIHNACHTSMANN | 3 US Santa's AMERICAN! Like hamburgers! | 4 DE HAMBURG. Germany. Nice try.
+// 5 NL also, Santa's DUTCH | 6 US he's from NEW YORK | 7 NL New AMSTERDAM. You're welcome. | 8 US ...fine. What's his REAL name? (-> line 0 answers)
 import * as K from '../lib/cb_core.js';
 import * as P from '../lib/xmas_props.js';
 import * as THREE from 'three';
