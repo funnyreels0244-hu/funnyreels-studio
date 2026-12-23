@@ -202,6 +202,18 @@
    "window_st": 3,
    "tries": 5,
    "why": "New Year neighbors night 3 (ny_grapes, Dec 28): recurring Spain = loud party host"
+  },
+  "br": {
+   "design": {
+    "instruct": "A sunny, relaxed and happy Brazilian man in his late 20s, warm medium voice, light friendly Brazilian accent. Always smiling, sings his sentences a little, contagious joy, never in a hurry. Never flat or monotone.",
+    "text": "Hey, my friend! Take off your shoes, the water is beautiful! Come on, come on! Why so serious? It is a party, everybody is invited!"
+   },
+   "seed": 171,
+   "pitch_target_hz": 140,
+   "max_shift_st": 4,
+   "window_st": 3,
+   "tries": 5,
+   "why": "New Year neighbors night 5 (ny_waves, Dec 30): recurring Brazil = sunny, never in a hurry"
   }
  }
 }

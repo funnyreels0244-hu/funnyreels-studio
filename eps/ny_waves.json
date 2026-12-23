@@ -1,0 +1,109 @@
+{
+ "title": "USA MOVED TO THE WRONG STREET",
+ "badge": "NEW YEAR",
+ "theme": {
+  "seed": 92
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "br": {
+   "ref": "br",
+   "flag": "br",
+   "name": "BRAZIL",
+   "voice": "designed:br"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "same snowy street, flooded, night 5: Brazil"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "My whole STREET is underwater!",
+   "tts": "[gasp] my whole street is underwater!"
+  },
+  {
+   "who": "br",
+   "text": "Happy New Year! I brought the BEACH!",
+   "tts": "[happy] happy new year! i brought the beach!"
+  },
+  {
+   "who": "us",
+   "text": "I'm freezing! It's DECEMBER!",
+   "tts": "[angry] i'm freezing! it's december!"
+  },
+  {
+   "who": "br",
+   "text": "In Brazil, December is SUMMER.",
+   "tts": "in brazil, december is summer."
+  },
+  {
+   "who": "br",
+   "text": "White clothes for PEACE. Now jump seven WAVES!",
+   "tts": "[happy] white clothes for peace. now jump seven waves!"
+  },
+  {
+   "who": "us",
+   "text": "I look like a MARSHMALLOW.",
+   "tts": "i look like a marshmallow.",
+   "punch": true
+  },
+  {
+   "who": "br",
+   "text": "One wish for every WAVE!",
+   "tts": "[happy] one wish for every wave!"
+  },
+  {
+   "who": "us",
+   "text": "I wish for normal NEIGHBORS!",
+   "tts": "[angry] i wish for normal neighbors!"
+  },
+  {
+   "who": "us",
+   "text": "...wait. This is kind of FUN.",
+   "tts": "...wait. this is kind of fun.",
+   "punch": true
+  },
+  {
+   "who": "br",
+   "text": "Told you. Here comes number SEVEN.",
+   "tts": "[chuckle] told you. here comes number seven."
+  },
+  {
+   "who": "us",
+   "text": "Easy! I can jump ANYTHING!",
+   "tts": "[happy] easy! i can jump anything!"
+  }
+ ],
+ "captions": {
+  "youtube": "on new year's eve in brazil people wear white for peace and jump seven waves at midnight, one wish for each. usa did it in the snow. scotland moves in tomorrow\nai voices\n#countryballs #newyear #brazil #shorts",
+  "instagram": "night 5 on the worst street in the world. brazil spends new year's eve on the beach in white, jumping seven waves with a wish for each one. somebody tell usa it's december\nai voices\n#countryballs #newyear #brazil",
+  "tiktok": "night 5 and brazil brought the whole beach. ai voices #countryballs #newyear #brazil #storytime"
+ },
+ "facts": [
+  "Brazilians wear white on New Year's Eve for peace (Culture Trip; Rio Times; Sunset)",
+  "they jump seven waves at midnight and make a wish for each (NPR 2016, 2017; Sunset; Culture Trip)",
+  "December is summer in Brazil (TheTravel)"
+ ],
+ "yt_title": "brazil brought the beach to usa for new year 🌊 #countryballs",
+ "first_comment": "new year: beach or snow?",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ]
+}

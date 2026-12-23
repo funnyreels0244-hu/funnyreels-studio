@@ -14,8 +14,8 @@ export default {
     const d = [-0.15, 1.75, DOORZ], f = [-4.4, 2.0, 2.0];
     const hits = [{ t: 0.03, from: f, to: [0.2, 1.9, DOORZ] }, { t: Wd(0, /PLATES/) + 0.25, from: f, to: [-0.5, 2.5, DOORZ] }, { t: E(0) + 0.0, from: f, to: [0.1, 1.2, DOORZ] }, { t: E(1) + 0.12, from: f, to: d },
       { t: Wd(3, /TWO/) + 0.25, from: [COP[0], 1.5, COP[1]], to: [-1.9, 1.9, DOORZ] }, { t: E(3) + 0.12, from: [COP[0], 1.5, COP[1]], to: [-1.5, 2.6, DOORZ] },
-      { t: Wd(8, /plates/), from: f, to: [-0.6, 2.4, DOORZ] }, { t: Wd(8, /BIGGER/), from: f, to: [0.3, 1.3, DOORZ] }, { t: E(8), from: f, to: [-0.3, 2.9, DOORZ] }, { t: E(8) + 0.1, from: f, to: [2.7, 2.3, DOORZ] }, { t: E(10) + 0.56, from: [-3.2, 2.0, 2.6], to: [0.4, 1.8, 1.6], arc: 0.6 }];
-    return { st, us, dk, en, it, cop, th: new Q.Throws(st, hits), stack: c.add(st, Q.plateStack(), 0, 0, 0), pile: c.add(st, Q.shardPile(80, 2.1), -0.35, 0, 0.75), sofa: c.add(st, Q.sofa(), 0, 0, 0), broom: c.add(sb, Q.broom(), 1.35, 0, 0.9, 0, 1) };
+      { t: Wd(8, /plates/), from: f, to: [-0.6, 2.4, DOORZ] }, { t: Wd(8, /BIGGER/), from: f, to: [0.3, 1.3, DOORZ] }, { t: E(8), from: f, to: [-0.3, 2.9, DOORZ] }, { t: E(8) + 0.1, from: f, to: [2.7, 2.3, DOORZ] }, { t: E(10) + 0.5, from: f, to: [0.2, 1.9, DOORZ] }];
+    return { st, us, dk, en, it, cop, th: new Q.Throws(st, hits), stack: c.add(st, Q.plateStack(), 0, 0, 0), pile: c.add(st, Q.shardPile(80, 2.1), -0.35, 0, 0.75), sofa: c.add(st, Q.sofa(), 0, 0, 0), puff: new Q.Puff(st, S(10) - 0.32, 4.35, 1.4, 30), broom: c.add(sb, Q.broom(), 1.35, 0, 0.9, 0, 1) };
   },
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W; this.LAND = S(10) - 0.32; this.T = T;
@@ -32,16 +32,17 @@ export default {
       { t0: S(7) - 0.36, t1: S(8) - 0.05, set: 'en', A: { pivot: [0.2, 1.3, 0.6], az: 3, el: 2, d: 11.8, sy: 1230 }, B: { d: 10.6 }, snap: true },
       { t0: S(8) - 0.05, t1: S(9) - 0.05, set: 'st', grin: true, party: true, A: u(-4, 10.4), B: { d: 9.6 }, snap: true, punch: [{ t: Wd(8, /BIGGER/) - 0.03, z: 1.07 }] },
       { t0: S(9) - 0.05, t1: EN(9) + 0.08, set: 'st', itOn: true, A: { pivot: [5.25, 4.75, -1.0], az: -8, el: -8, d: 10.4, sy: 1230 }, B: { d: 9.6 }, snap: true, punch: [{ t: Wd(9, /FURNITURE/) - 0.03, z: 1.08, kick: 0.05 }] },
-      { t0: EN(9) + 0.08, t1: T + 1, set: 'st', sofaOn: true, A: { pivot: [2.75, 1.2, 0.9], az: 0, el: 2, d: 13.0, sy: 1230 }, B: { d: 11.8 }, snap: true },
+      { t0: EN(9) + 0.08, t1: T - 0.34, set: 'st', sofaOn: true, A: { pivot: [2.75, 1.2, 0.9], az: 0, el: 2, d: 14.2, sy: 1230 }, B: { d: 11.4 }, snap: true, punch: [{ t: this.LAND, z: 1.0, kick: 0.16 }, { t: Wd(10, /ANYTHING/) - 0.03, z: 1.07 }] },
+      { t0: T - 0.34, t1: T + 1, set: 'st', A: u(-4, 10.4), B: u(-4, 10.0), last: true, snap: true },
     ];
   },
-  shake(t) { const d = t - this.LAND; const b = d > 0 && d < 0.4 ? 0.22 * (1 - d / 0.4) : 0; return Math.max(b, this._th ? this._th.shake(t, 0.06) : 0); },
+  shake(t) { const d = t - this.LAND; const b = d > 0 && d < 0.4 ? 0.36 * (1 - d / 0.4) : 0; return Math.max(b, this._th ? this._th.shake(t, 0.06) : 0); },
   pose(t, s, c, sh) {
     this._th = s.th; const S = c.S, E = c.EN, i = Math.max(0, c.lineAt(t)), T = this.T; const main = sh.set === 'st';
-    s.th.at(t, main); s.pile.userData.fill(clamp(0.12 + 0.1 * (t > S(1)) + 0.2 * (t > S(3)) + 0.18 * (t > S(4)) + 0.4 * (t > S(8)) * smooth(S(8), E(8), t)));
+    s.th.at(t, main); s.puff.at(t, !!sh.sofaOn); s.pile.userData.fill(clamp(0.12 + 0.1 * (t > S(1)) + 0.2 * (t > S(3)) + 0.18 * (t > S(4)) + 0.4 * (t > S(8)) * smooth(S(8), E(8), t)));
     if (main) {
       const land = t - this.LAND, party = !!sh.party;
-      s.us.root.visible = !sh.dkOn && !sh.itOn; const mu = i === 0 || i === 9 ? 'shock' : i === 2 ? 'angry' : i === 4 ? 'sad' : i === 6 ? (t > c.W(6, /POPULAR/) - 0.1 ? 'smug' : 'neutral') : i === 8 ? 'happy' : i === 10 ? (t < c.W(10, /Nobody/) ? 'shock' : 'angry') : 'shock';
+      s.us.root.visible = !sh.dkOn && !sh.itOn; const mu = i === 0 || i === 9 ? 'shock' : i === 2 ? 'angry' : i === 4 ? 'sad' : i === 6 ? (t > c.W(6, /POPULAR/) - 0.1 ? 'smug' : 'neutral') : i === 8 ? 'happy' : i === 10 ? (sh.last || t < c.W(10, /Nobody/) ? 'shock' : 'angry') : 'shock';
       if (s.us.root.visible) K.poseBall(s.us, { x: US[0], z: US[1], y: i === 8 || i === 9 ? 0 : 0, mood: mu, talk: c.talk('us', t), t, look: i === 0 ? { x: -0.6, y: 0 } : i === 6 ? (t < c.W(6, /POPULAR/) - 0.1 ? { x: -0.8, y: -0.5 } : { x: 0, y: 0 }) : i === 4 ? { x: -0.5, y: -0.5 } : sh.sofaOn ? (land < 0 ? { x: 0.5, y: 0.9 } : t < c.W(10, /Nobody/) ? { x: 0.9, y: -0.1 } : { x: 0, y: 0 }) : { x: 0, y: 0 },
         hop: party ? 0.5 * Math.abs(Math.sin((t - S(8)) * 8)) : 0.45 * Math.max(bump(t, 0.03, 0.3), land > 0 ? bump(t, this.LAND, 0.35) : 0), lean: party ? 0.14 * Math.sin((t - S(8)) * 8) : i === 0 ? 0.1 : 0, blink: c.blink(t, [S(3) - 0.1, S(6) + 0.1, S(10) + 0.1]) });
       s.dk.root.visible = !!sh.dkOn; s.stack.visible = !!sh.dkOn;
@@ -61,6 +62,6 @@ export default {
     if (i === 5 && t > c.W(5, /plates/)) K.stamp('IT MEANS LOVE', t, c.W(5, /plates/), { y: 300, size: 124, rot: -5, sub: 'REAL DANISH NEW YEAR TRADITION' });
     if (i === 7 && sh.set === 'en') K.stamp('0 PLATES', t, S(7) + 0.1, { y: 310, size: 150, rot: -5, sub: 'ENGLAND' });
     if (i === 3 && sh.copOn && t > c.W(3, /TWO/)) K.stamp('x2', t, c.W(3, /TWO/), { y: 320, size: 170, rot: -5 });
-    if (i === 10 && t > c.W(10, /Nobody/)) K.stamp('TOMORROW: ITALY', t, c.W(10, /Nobody/), { y: 310, size: 112, rot: -5, sub: 'NEW NEIGHBOR EVERY NIGHT' });
+    if (i === 10 && t > c.W(10, /ANYTHING/)) K.stamp('TOMORROW: ITALY', t, c.W(10, /ANYTHING/), { y: 310, size: 112, rot: -5, sub: 'NEW NEIGHBOR EVERY NIGHT' });
   },
 };
