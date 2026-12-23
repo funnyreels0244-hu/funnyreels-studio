@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T07:58:00Z",
+ "updated": "2026-12-23T08:23:27Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -144,16 +144,17 @@
    "reply_to_mayor": "Reviewed 4 posts due next 24h; all xmas pass 8.5, all TT 60s+."
   },
   "backup": {
-   "at": "2026-12-23T05:23:10Z",
-   "doing": "next check 3:22 AM ET",
+   "at": "2026-12-23T08:23:27Z",
+   "doing": "next check 6:22 AM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "all workflow runs success (2 in progress)",
-    "Dec 22 posts all live, no dupes",
-    "Dec 23-25 videos all rendered (cc2)",
-    "YT native uploads due 3:12 AM job",
-    "TikTok 4:17 AM job still on Metricool (cap) - watch"
+    "all 8 Funnyreels jobs: last run ok, on schedule",
+    "GitHub Actions: last 30 runs all success",
+    "Dec 22 posts live (IG x2, YT xZZXx8UlAVQ, TT 1), no doubles",
+    "next 2 days: all 9 renders on media/cc2",
+    "Dec 23 10AM kfc + 1PM tree queued; held items untouched",
+    "emergency.json halt=false"
    ]
   },
   "growthlab": {
