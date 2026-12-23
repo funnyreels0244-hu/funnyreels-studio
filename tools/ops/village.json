@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T05:04:22Z",
+ "updated": "2026-12-23T05:23:10Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -126,20 +126,21 @@
    "last": "0 new debates, 0 closed, 13 still open (no review: halt)",
    "needs_asem": null,
    "screen": [
-    "all · review paused: emergency halt",
-    "factory · 9 open xmas debates unanswered"
+    "all \u00b7 review paused: emergency halt",
+    "factory \u00b7 9 open xmas debates unanswered"
    ]
   },
   "backup": {
-   "at": "2026-12-23T02:23:34Z",
-   "doing": "next check 12:22 AM ET",
-   "last": "0 small fixed, 1 major resolved (Metricool cap -> Buffer), emergency off",
+   "at": "2026-12-23T05:23:10Z",
+   "doing": "next check 3:22 AM ET",
+   "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "Halt cleared 9:2x PM: Buffer posts live on IG (2/2)",
-    "YT 7:10 PM banned: unverified (API quota out)",
-    "TT 8 PM compilation: unverified (no TT read tool)",
-    "Actions: renders/voices running, no failures"
+    "all workflow runs success (2 in progress)",
+    "Dec 22 posts all live, no dupes",
+    "Dec 23-25 videos all rendered (cc2)",
+    "YT native uploads due 3:12 AM job",
+    "TikTok 4:17 AM job still on Metricool (cap) - watch"
    ]
   },
   "growthlab": {
