@@ -1,14 +1,22 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-22T23:53Z",
+ "updated": "2026-12-23T01:03Z",
  "tasks": [
+  {
+   "id": "heist",
+   "name": "2-part Christmas heist: Scotland v England, then England appeals",
+   "who": "Claude",
+   "state": "doing",
+   "pct": 45,
+   "note": "Scripts 8.7 and 9.5 from the critic, scenes built, new Scotland + Judge France voices recording now. Part 1 Dec 25, appeal Dec 26."
+  },
   {
    "id": "posting_fix",
    "name": "Get posting working again for free",
    "who": "Claude",
-   "state": "doing",
-   "pct": 85,
-   "note": "Metricool free plan = 20 posts a month, all used, back Jan 1. TikTok + Instagram now go through Buffer, YouTube through Buffer (1 a day) + YouTube itself."
+   "state": "done",
+   "pct": 100,
+   "note": "LIVE Dec 22: YouTube 7:10 PM, Instagram 7:22 PM, TikTok 8:02 PM. All free, no Metricool."
   },
   {
    "id": "village_up",
@@ -63,8 +71,8 @@
    "name": "Wed-Sat 12 videos",
    "who": "Factory",
    "state": "doing",
-   "pct": 60,
-   "note": "Wed ready. Thu: Carol of the Bells 8.7, What If Ep 4 8.9 pass; NORAD 8.2 being fixed + re-rendered. Fri: 2 Shorts + 1 TikTok already placed, no new video built yet."
+   "pct": 68,
+   "note": "Thu: Ep 4 scheduled on Instagram, Carol of the Bells passed, NORAD re-rendering with Santa stealing the cookies. Fri + Sat: 2-part Christmas heist is being voiced."
   },
   {
    "id": "schedule_week",
