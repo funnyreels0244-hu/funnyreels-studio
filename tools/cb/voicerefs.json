@@ -178,6 +178,18 @@
    "window_st": 3,
    "tries": 5,
    "why": "Christmas Day 15 s test (xmas_santanames): Netherlands, recurring cast = blunt and calm, always right"
+  },
+  "it": {
+   "design": {
+    "instruct": "A very dramatic, passionate Italian man in his 40s, warm medium-high voice, light friendly Italian accent. Takes everything personally, big sweeping emotion, proud and offended at the same time, huge pitch swings. Never flat or monotone.",
+    "text": "Excuse me? You call that a party? Mamma mia, this is an insult to my family! Move over, let me show you how it is done. Beautiful!"
+   },
+   "seed": 151,
+   "pitch_target_hz": 165,
+   "max_shift_st": 4,
+   "window_st": 3,
+   "tries": 5,
+   "why": "New Year neighbors series (ny_plates, Dec 26): recurring Italy = dramatic, takes everything personally"
   }
  }
 }
