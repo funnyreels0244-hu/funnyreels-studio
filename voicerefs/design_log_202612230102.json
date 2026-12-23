@@ -1,0 +1,79 @@
+{
+ "fr": [
+  {
+   "try": 0,
+   "f0_hz": 187.5,
+   "off_st": 7.44,
+   "spread_st": 10.14,
+   "audio_s": 13.92
+  },
+  {
+   "try": 1,
+   "f0_hz": 185.4,
+   "off_st": 7.24,
+   "spread_st": 12.21,
+   "audio_s": 15.84
+  },
+  {
+   "try": 2,
+   "f0_hz": 146.3,
+   "off_st": 3.15,
+   "spread_st": 19.59,
+   "audio_s": 17.28
+  },
+  {
+   "try": 3,
+   "f0_hz": 180.5,
+   "off_st": 6.78,
+   "spread_st": 17.15,
+   "audio_s": 14.32
+  },
+  {
+   "try": 4,
+   "f0_hz": 154.3,
+   "off_st": 4.07,
+   "spread_st": 16.18,
+   "audio_s": 15.68
+  },
+  {
+   "picked_spread_st": 19.59,
+   "shift_st": -3.15,
+   "how": "rubberband"
+  }
+ ],
+ "sco": [
+  {
+   "try": 0,
+   "f0_hz": 266.7,
+   "off_st": 8.84,
+   "spread_st": 15.33,
+   "audio_s": 9.12
+  },
+  {
+   "try": 1,
+   "f0_hz": 258.1,
+   "off_st": 8.28,
+   "spread_st": 18.49,
+   "audio_s": 8.48
+  },
+  {
+   "try": 2,
+   "f0_hz": 222.2,
+   "off_st": 5.69,
+   "spread_st": 12.77,
+   "audio_s": 6.96
+  },
+  {
+   "try": 3,
+   "f0_hz": 292.7,
+   "off_st": 10.46,
+   "spread_st": 11.04,
+   "audio_s": 8.32
+  },
+  {
+   "picked_spread_st": 12.77,
+   "shift_st": -3,
+   "how": "rubberband"
+  }
+ ]
+}
