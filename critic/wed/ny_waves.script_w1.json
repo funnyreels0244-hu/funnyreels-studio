@@ -1,0 +1,31 @@
+{
+ "score": 7.2,
+ "verdict": "The script provides a technically proficient loop and clean formatting, but it is undermined by a weak emotional 'twist' and lazy sourcing that fails the independent verification rule.",
+ "arguments_against": [
+  "The 'twist' in line 8 is a simple character mood swing rather than a narrative pivot that recontextualizes the scene.",
+  "Fact 3 relies on 'basic geography' instead of a second named independent source, failing the verification requirement.",
+  "The re-hook pacing is erratic; two visual transitions occur at intervals of 2.4s and 2.1s, violating the 4-6 second tension rule.",
+  "The 'marshmallow' joke is dated and safe, lacking the punch or irony required to engage a 17-year-old demographic.",
+  "Line 9 requires a speaking speed of 2.7 words per second to fit the window, slightly exceeding the 2.6 limit and risking a rushed delivery."
+ ],
+ "rule_breaks": [
+  "Rule 2: Gap between re-hook 0 and re-hook 1 is only 2.4s",
+  "Rule 2: Gap between re-hook 2 and re-hook 3 is only 2.1s",
+  "Rule 5: 'basic geography' is not an independent source",
+  "Rule 3: Line 8 is an internal sentiment change, not a twist that changes what the viewer thought about the situation"
+ ],
+ "missing_evidence": [
+  "A second specific, named source for Southern Hemisphere seasonality (Fact 3) to replace the generic 'basic geography' placeholder."
+ ],
+ "fixes_for_9_5": [
+  "Replace 'basic geography' with a specific source like 'National Geographic' or 'NWS'.",
+  "Delay Brazil's entrance to 4.2s and the white outfit drop to 12.0s to satisfy the 4-6s re-hook interval.",
+  "Change the 'marshmallow' line to something more biting like 'i look like a giant q-tip' or a comment on his 'fit' being ruined.",
+  "Make the twist a narrative reveal: have Brazil mention the 'waves' are actually the wake from a massive party boat he parked nearby."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/scripts/ny_waves.script.md",
+ "_kind": "script",
+ "_tag": "w1"
+}
