@@ -56,7 +56,7 @@ export default {
     if (sh.judge && i === 3) K.stamp('6 SECONDS LATER', t, S(3) + 0.1, { y: 420, size: 100, rot: -5 });
     if (sh.card === 'pho' && t > c.W(6, /1295/)) K.stamp('THE AULD ALLIANCE', t, c.W(6, /1295/), { y: 300, size: 100, rot: -5, sub: 'FRANCE + SCOTLAND · REAL TREATY' });
     if (sh.rock && t > c.W(8, /1996/)) K.stamp('1996', t, c.W(8, /1996/), { y: 400, size: 150, rot: -6, sub: 'OFFICIALLY BACK IN SCOTLAND' });
-    if (sh.last && t > S(11) + 0.35) K.stamp('YOU PICK', t, S(11) + 0.35, { y: 360, size: 140, rot: -5, sub: 'WHICH TWO COUNTRIES ARE NEXT?' });
+    if (sh.last && t > S(11) + 0.35) K.stamp('WHOSE ROCK?', t, S(11) + 0.35, { y: 360, size: 140, rot: -5, sub: 'ENGLAND OR SCOTLAND' });
     if (!hideSym(sh)) { if (i === 0 || i === 6) K.symbolsFor(s.en, 'angry', t); if (i === 4) K.symbolsFor(s.en, 'shock', t); }
   },
   flash(t) { for (const g of [G1, G2]) { const k = (t - g) * 30; if (k >= 0 && k < 2) return 0.3; } return 0; },

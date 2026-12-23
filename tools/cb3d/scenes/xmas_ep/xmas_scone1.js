@@ -59,7 +59,7 @@ export default {
     if (sh.card === 'date') K.stamp('TRUE STORY', t, DATE + 0.1, { y: 360, size: 120, rot: -5, sub: 'AND HE LET THEM GO' });
     if (sh.rock && t > BRK) { K.burst(560, 1500, clamp((t - BRK) / 0.5), 'CRACK!', { s: 0.9 }); }
     if (sh.ruling && t > c.W(8, /jail/)) K.stamp('NOBODY WAS CHARGED', t, c.W(8, /jail/), { y: 905, size: 82, rot: -4, sub: 'REAL LIFE, 1951' });
-    if (sh.appeal && t > c.W(9, /Tomorrow/)) K.stamp('THE APPEAL', t, c.W(9, /Tomorrow/), { y: 350, size: 128, rot: -5, sub: 'TOMORROW · FOLLOW THE CASE' });
+    if (sh.appeal && t > c.W(9, /Tomorrow/)) K.stamp('PART 2 TOMORROW', t, c.W(9, /Tomorrow/), { y: 340, size: 126, rot: -5, sub: 'ENGLAND APPEALS' });
     if (!sh.judge && !sh.card) { if (i === 0 || i === 9) K.symbolsFor(s.en, 'angry', t); if (i === 7) K.symbolsFor(s.en, 'shock', t); }
   },
   flash(t) { for (const g of [GAV, BRK]) { const k = (t - g) * 30; if (k >= 0 && k < 2) return 0.3; } return 0; },
