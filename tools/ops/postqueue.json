@@ -874,7 +874,7 @@
    "date": "2026-12-22",
    "time": "19:10",
    "slug": "xmas_banned",
-   "status": "scheduled_buffer:6b2b0aefa7f3c175859fb924",
+   "status": "posted:xZZXx8UlAVQ",
    "note": "was metricool:478083325; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
@@ -898,7 +898,7 @@
    "date": "2026-12-22",
    "time": "19:20",
    "slug": "xmas_banned",
-   "status": "scheduled_buffer:6b2b0aefa7f3c175859fb925",
+   "status": "posted:18131152775297440",
    "note": "was metricool:478083866; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
@@ -906,7 +906,7 @@
    "date": "2026-12-22",
    "time": "21:20",
    "slug": "xmas_whatif_tree",
-   "status": "scheduled_buffer:6b2b0af126d3a0dbe54be0f2",
+   "status": "posted:18233143459336673",
    "note": "was metricool:478083876; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
@@ -914,7 +914,7 @@
    "date": "2026-12-22",
    "time": "20:00",
    "slug": "tt_xmas_tue (banned+cokesanta+whatif_tree, 93s)",
-   "status": "scheduled_buffer:6b2b0af0c966e5f43cef8ac5",
+   "status": "posted:7722298039943122206",
    "note": "was metricool:478083935; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
   },
   {
@@ -988,6 +988,30 @@
    "slug": "tt_xmas_thu (norad+carolbells+whatif_kfc, 101s)",
    "status": "scheduled_buffer:6b2b2ce4a30292cd833de6d7",
    "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "slug": "xmas_whatif_kfc",
+   "status": "scheduled_buffer:6b2b1be4c966e5f43cf6ed1b",
+   "note": "Scheduled in Buffer by Claude. Workers: do not repost."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-24",
+   "time": "13:00",
+   "slug": "xmas_carolbells",
+   "status": "claude_native_yt_pending",
+   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "slug": "xmas_whatif_kfc",
+   "status": "claude_native_yt_pending",
+   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
   }
  ],
  "tt_used": [
