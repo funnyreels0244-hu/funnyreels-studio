@@ -1044,6 +1044,22 @@
    "slug": "xmas_scone1",
    "status": "claude_native_yt_pending",
    "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "ny_plates",
+   "status": "scheduled_buffer:6b2b68330e2d6912ecda368c",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:20Z. Workers: do not repost."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "ny_plates",
+   "status": "claude_native_yt_pending",
+   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
   }
  ],
  "tt_used": [
