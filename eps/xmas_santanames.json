@@ -38,17 +38,17 @@
   {
    "who": "us",
    "text": "His name is SANTA. Everybody knows that!",
-   "tts": "[happy] his name is santa. everybody knows that!"
+   "tts": "[dramatic] his name is santa! everybody knows that!"
   },
   {
    "who": "fr",
    "text": "PÈRE NOËL!",
-   "tts": "[dramatic] pair no-ell!"
+   "tts": "[happy] pair no-el!"
   },
   {
    "who": "de",
    "text": "WEIHNACHTSMANN!",
-   "tts": "[angry] vye-nahkts-mahn!"
+   "tts": "[angry] vine-ahkts-mahn!"
   },
   {
    "who": "us",
@@ -63,8 +63,8 @@
   },
   {
    "who": "nl",
-   "text": "Also, Santa's DUTCH.",
-   "tts": "also, santa's dutch."
+   "text": "Also, Santa is DUTCH.",
+   "tts": "[chuckle] also, santa is dutch."
   },
   {
    "who": "us",
