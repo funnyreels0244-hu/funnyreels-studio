@@ -1,4 +1,4 @@
-# ny_sofa v1 - "USA's new neighbors, night 2: Italy" (posts Sun Dec 27)
+# ny_sofa v2 - "USA's new neighbors, night 2: Italy" (posts Sun Dec 27)
 COLUMNS: 'tts' is the ONLY text the voice reads and it is fully lowercase (a leading [tag] is a delivery tag, not read aloud). Capitals appear only in 'bubble' = on-screen subtitle emphasis.
 STYLE: one CAPS word per bubble is this channel's subtitle emphasis style (on screen only).
 PACE: measured channel pace is 0.345 s per spoken word.
@@ -13,10 +13,10 @@ CAST (fixed personalities): USA = loud, wrong with confidence. ITALY = dramatic,
 | 3 | ITALY | It was an UGLY toilet. | it was an ugly toilet. | 8.2-10.2 | PUNCHLINE 1: Italy deadpan at the window |
 | 4 | USA | Nobody in Italy really does this. | nobody in italy really does this. | 10.3-12.6 | USA folds up in front of the junk pile, sure he's right |
 | 5 | ITALY | Naples did! But we mostly STOPPED. | naples did! but we mostly stopped. | 12.7-15.0 | TWIST setup: stamp NAPLES, REAL TRADITION |
-| 6 | USA | MOSTLY?! | [gasp] mostly? | 15.3-15.9 | PUNCHLINE 2: freeze on USA, a fridge crashes down right behind him |
+| 6 | USA | You said MOSTLY! | [gasp] you said mostly! | 15.3-15.9 | PUNCHLINE 2: freeze on USA, a fridge crashes down right behind him |
 | 7 | ITALY | Now we just wear lucky red UNDERWEAR. | [happy] now we just wear lucky red underwear. | 16.4-19.0 | TWIST: Italy proudly wears big red cartoon shorts. Stamp LUCKY RED UNDERWEAR, REAL |
 | 8 | USA | Finally! Something NORMAL. | [sigh] finally. something normal. | 19.1-20.3 | USA relaxes for the first time |
-| 9 | ITALY | It only works if it's a GIFT. Catch! | [chuckle] it only works if it's a gift. catch! | 20.5-23.4 | escalation: Italy throws the red shorts |
+| 9 | ITALY | It only works if it's a GIFT. Catch! | [chuckle] it only works if it's a gift. catch! | 20.5-23.4 | escalation: Italy throws a brand new pair with a gold bow and a NEW tag |
 | 10 | USA | ...I want the SOFA back. | ...i want the sofa back. | 24.1-26.1 | PAYOFF: the shorts are on USA's head. Stamp TOMORROW: SPAIN. A shadow falls: the sofa is coming back, cut to frame 0 |
 
 Estimated length: 26 s.

@@ -964,6 +964,30 @@
    "slug": "tt_xmas_wed (kfc+yulelads+whatif_nicholas, 106s)",
    "status": "scheduled_buffer:6b2b0af5a7f3c175859fb96e",
    "note": "was metricool:478519756; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-24",
+   "time": "10:00",
+   "slug": "xmas_norad",
+   "status": "scheduled_buffer:6b2b2c27c966e5f43cfd42e8",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "slug": "xmas_norad",
+   "status": "scheduled_buffer:6b2b2c280e2d6912ecc4abc9",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "slug": "tt_xmas_thu (norad+carolbells+whatif_kfc, 101s)",
+   "status": "scheduled_buffer:6b2b2ce4a30292cd833de6d7",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
   }
  ],
  "tt_used": [

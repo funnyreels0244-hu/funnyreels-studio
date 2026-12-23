@@ -1,14 +1,22 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-23T01:03Z",
+ "updated": "2026-12-23T02:09Z",
  "tasks": [
+  {
+   "id": "newyear",
+   "name": "USA moved to the wrong street: a new neighbor every night until New Year",
+   "who": "Claude",
+   "state": "doing",
+   "pct": 40,
+   "note": "Night 1 Denmark (8.9) and night 2 Italy (8.8) written and built, voices recording. Spain and Scotland next."
+  },
   {
    "id": "heist",
    "name": "2-part Christmas heist: Scotland v England, then England appeals",
    "who": "Claude",
    "state": "doing",
-   "pct": 45,
-   "note": "Scripts 8.7 and 9.5 from the critic, scenes built, new Scotland + Judge France voices recording now. Part 1 Dec 25, appeal Dec 26."
+   "pct": 75,
+   "note": "Voices done, both parts rendering. Part 1 Dec 25, appeal Dec 26."
   },
   {
    "id": "posting_fix",

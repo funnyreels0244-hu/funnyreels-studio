@@ -105,7 +105,8 @@
      "slug": "xmas_norad",
      "title": "Wrong number made the military track Santa (1955)",
      "scene": "1950s command room",
-     "status": "todo"
+     "status": "scheduled",
+     "score": 9.0
     },
     {
      "slot": 2,
@@ -131,7 +132,7 @@
      "slug": "xmas_scone1",
      "title": "Scotland's Christmas Day heist, part 1 (Country Court, Judge France)",
      "scene": "courtroom + night card",
-     "status": "voicing"
+     "status": "rendering"
     },
     {
      "slot": 2,
@@ -146,6 +147,14 @@
      "title": "What if Ep5: Austria never had Silent Night",
      "scene": "street+church",
      "status": "todo"
+    },
+    {
+     "slot": 4,
+     "slug": "xmas_santanames",
+     "title": "What is his real name? 16 s length test",
+     "scene": "street",
+     "status": "voicing",
+     "note": "takes YouTube 10:00 and Instagram 18:00; yulelads moves to Dec 26 10:00 on YouTube"
     }
    ]
   },
@@ -157,7 +166,7 @@
      "slug": "xmas_scone2",
      "title": "England appeals the Christmas heist, part 2",
      "scene": "courtroom + photo card",
-     "status": "voicing",
+     "status": "rendering",
      "note": "the straw goat idea is saved, not deleted"
     },
     {
@@ -169,10 +178,23 @@
     },
     {
      "slot": 3,
-     "slug": "xmas_whatif_carol",
-     "title": "What if Ep6 finale: England never had A Christmas Carol",
-     "scene": "garage+street party",
-     "status": "todo"
+     "slug": "ny_plates",
+     "title": "USA's new neighbors, night 1: Denmark smashes plates",
+     "scene": "street",
+     "status": "voicing",
+     "note": "the Christmas Carol What if is saved, not deleted"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "videos": [
+    {
+     "slot": 3,
+     "slug": "ny_sofa",
+     "title": "USA's new neighbors, night 2: Italy throws the sofa",
+     "scene": "street",
+     "status": "voicing"
     }
    ]
   }
