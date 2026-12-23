@@ -156,7 +156,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 1,
@@ -289,7 +290,8 @@
      "heard": "I gave it back, you numpy!",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 2,
@@ -405,7 +407,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 3,
@@ -505,24 +508,25 @@
      "heard": "Rooring Scotland wins.",
      "bad": true
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 4,
    "who": "en",
-   "tts": "[gasp] i haven't even started!",
-   "text": "i haven't even started!",
-   "heard": "I haven't even started.",
+   "tts": "[angry] what? i haven't even started!",
+   "text": "what? i haven't even started!",
+   "heard": "What? I haven't even started.",
    "wer": 0.0,
-   "picked": 4,
+   "picked": 1,
    "pick_by": "listen",
    "listen": {
-    "human": 7.2,
-    "energy": 4.8,
-    "timing": 6.8,
-    "overall": 6.2,
-    "note": "Clearest pronunciation and cleanest articulation of the set, though still needs more cartoon presence.",
-    "model": "gemini-3.6-flash"
+    "human": 6.5,
+    "energy": 6.2,
+    "timing": 6.4,
+    "overall": 6.4,
+    "note": "Brisk and natural flow that best suits the cartoon format.",
+    "model": "gemini-3.8-flash"
    },
    "audio_s": 1.94,
    "takes": [
@@ -530,128 +534,128 @@
      "k": 0,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 5.7,
-     "wps": 3.01,
-     "audio_s": 1.66,
-     "cpu_s": 7.0,
-     "heard": "I haven't even started.",
+     "live": 6.3,
+     "wps": 3.09,
+     "audio_s": 1.94,
+     "cpu_s": 26.9,
+     "heard": "What? I haven't even started.",
      "bad": false,
      "listen": {
-      "human": 6.8,
-      "energy": 4.2,
-      "timing": 6.2,
-      "overall": 5.8,
-      "note": "Decent pacing, but the emotional landing on 'STARTED' remains flat.",
-      "model": "gemini-3.6-flash"
+      "human": 5.0,
+      "energy": 4.8,
+      "timing": 5.0,
+      "overall": 4.9,
+      "note": "A bit stiff with somewhat flat, robotic pacing.",
+      "model": "gemini-3.8-flash"
      }
     },
     {
      "k": 1,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 4.4,
-     "wps": 2.43,
-     "audio_s": 2.06,
-     "cpu_s": 7.6,
-     "heard": "I haven't even started.",
-     "bad": false
+     "live": 7.0,
+     "wps": 3.09,
+     "audio_s": 1.94,
+     "cpu_s": 9.2,
+     "heard": "What? I haven't even started.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 6.2,
+      "timing": 6.4,
+      "overall": 6.4,
+      "note": "Brisk and natural flow that best suits the cartoon format.",
+      "model": "gemini-3.8-flash"
+     }
     },
     {
      "k": 2,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 4.3,
-     "wps": 2.43,
-     "audio_s": 2.06,
-     "cpu_s": 7.7,
-     "heard": "I haven't even started.",
-     "bad": false
+     "live": 8.8,
+     "wps": 2.86,
+     "audio_s": 2.1,
+     "cpu_s": 16.4,
+     "heard": "What?  I haven't even started.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+     "bad": false,
+     "listen": {
+      "human": 5.8,
+      "energy": 5.5,
+      "timing": 5.6,
+      "overall": 5.6,
+      "note": "Decent delivery with clear tone, though slightly muted in expression.",
+      "model": "gemini-3.8-flash"
+     }
     },
     {
      "k": 3,
      "temp": 1.0,
      "wer": 0.0,
-     "live": 7.0,
-     "wps": 2.81,
-     "audio_s": 1.78,
-     "cpu_s": 7.4,
-     "heard": "I haven't even started.",
-     "bad": false,
-     "listen": {
-      "human": 5.8,
-      "energy": 3.5,
-      "timing": 5.5,
-      "overall": 4.5,
-      "note": "Breathy intro with a muted, mumble-like quality that lacks cartoon clarity.",
-      "model": "gemini-3.6-flash"
-     }
+     "live": 4.9,
+     "wps": 2.86,
+     "audio_s": 2.1,
+     "cpu_s": 9.6,
+     "heard": "What? I haven't even started.",
+     "bad": false
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 0.0,
-     "live": 6.0,
-     "wps": 2.58,
-     "audio_s": 1.94,
-     "cpu_s": 7.6,
-     "heard": "I haven't even started.",
-     "bad": false,
-     "listen": {
-      "human": 7.2,
-      "energy": 4.8,
-      "timing": 6.8,
-      "overall": 6.2,
-      "note": "Clearest pronunciation and cleanest articulation of the set, though still needs more cartoon presence.",
-      "model": "gemini-3.6-flash"
-     }
+     "live": 4.2,
+     "wps": 2.86,
+     "audio_s": 2.1,
+     "cpu_s": 9.4,
+     "heard": "What? I haven't even started.",
+     "bad": false
     },
     {
      "k": 5,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 6.8,
-     "wps": 2.48,
+     "live": 5.5,
+     "wps": 2.97,
      "audio_s": 2.02,
-     "cpu_s": 7.7,
-     "heard": "I haven't even started",
-     "bad": false,
-     "listen": {
-      "human": 6.5,
-      "energy": 4.0,
-      "timing": 6.0,
-      "overall": 5.2,
-      "note": "Includes an initial soft breath, but the delivery is far too low-key and understated for a animated ball short.",
-      "model": "gemini-3.6-flash"
-     }
+     "cpu_s": 9.4,
+     "heard": "What? I haven't even started.",
+     "bad": false
     },
     {
      "k": 6,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 4.6,
-     "wps": 3.01,
-     "audio_s": 1.66,
-     "cpu_s": 6.9,
-     "heard": "I haven't even started.",
-     "bad": false
+     "live": 6.8,
+     "wps": 2.56,
+     "audio_s": 2.34,
+     "cpu_s": 10.3,
+     "heard": "What? I haven't even started.",
+     "bad": false,
+     "listen": {
+      "human": 5.2,
+      "energy": 4.9,
+      "timing": 4.8,
+      "overall": 4.9,
+      "note": "Slightly sluggish tempo with segmented phrasing.",
+      "model": "gemini-3.8-flash"
+     }
     },
     {
      "k": 7,
      "temp": 0.8,
      "wer": 0.0,
      "live": 8.8,
-     "wps": 2.87,
-     "audio_s": 1.74,
-     "cpu_s": 7.1,
-     "heard": "I haven't even started.",
+     "wps": 2.61,
+     "audio_s": 2.3,
+     "cpu_s": 10.1,
+     "heard": "What? I haven't even started.",
      "bad": false,
      "listen": {
-      "human": 6.0,
-      "energy": 3.5,
-      "timing": 5.5,
-      "overall": 4.8,
-      "note": "Monotone and flat. Lacks distinct emphasis on 'STARTED' and feels somewhat robotic.",
-      "model": "gemini-3.6-flash"
+      "human": 5.3,
+      "energy": 5.0,
+      "timing": 5.1,
+      "overall": 5.1,
+      "note": "Noticeable pause after the opening word slows momentum.",
+      "model": "gemini-3.8-flash"
      }
     }
    ]
@@ -770,7 +774,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -919,7 +924,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 7,
@@ -1068,7 +1074,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 8,
@@ -1184,7 +1191,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 9,
@@ -1333,7 +1341,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 10,
@@ -1449,7 +1458,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 11,
@@ -1598,9 +1608,10 @@
      "heard": "Go on then pal, appeal again.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   }
  ],
- "listen_mean_picked": 8.06,
+ "listen_mean_picked": 8.07,
  "flagged": []
 }
