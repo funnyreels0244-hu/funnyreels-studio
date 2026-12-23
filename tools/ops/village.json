@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T11:23:18Z",
+ "updated": "2026-12-23T11:42:08Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -97,16 +97,32 @@
    ]
   },
   "analyst": {
-   "at": "2026-12-22T11:41:25Z",
-   "doing": "Report 12-22 done (read-only: emergency halt on, nothing posted/scheduled). Next run tomorrow 6:37 AM ET.",
-   "last": "Dec 21 best: IG xmas tree 1,479 at 18.5h (1.09x 1,353.5). Worst: IG rudolph what-if 466 at 12.6h (0.34x). TikTok 0 posted.",
-   "needs_asem": "TikTok posted 0 yesterday (Metricool account limit). Upgrade Metricool or post TikToks by hand?",
+   "at": "2026-12-23T11:42:08Z",
+   "doing": "Report 12-23 done (read-only). Next run tomorrow 6:37 AM ET.",
+   "last": "Dec 22 best: IG what-if ep2 1,431 at 9.3h (1.07x 1,342). Worst: YT england 814 at 11.5h (0.82x 994). TT n/a.",
+   "needs_asem": "4 YT Shorts are private with no publish time (13:00 + 18:00 today). Publish by hand, or let youtube worker set publishAt?",
    "screen": [
-    "KEEP: 2-country fights (IG tree 1,479, YT santa 1,070)",
-    "STOP: stitched TT cuts: 150 avg vs 397 single (0.38x)",
-    "TRY: pinned 'what do you call santa where you're from?'",
-    "YT 34 subs | 57,214 views"
-   ]
+    "KEEP: 2 countries per post (IG whatif2 1,431 vs rudolph 667)",
+    "STOP: one-subject what-ifs (rudolph 0.50x IG)",
+    "TRY: 'X wants Y back. can Z stop it?' (3,528 comments/1.24M)",
+    "Xmas posts: 1 real viewer comment total",
+    "YT 34 subs | 58,629 views; IG 33 followers",
+    "TikTok: Metricool stale since Dec 16"
+   ],
+   "good": [
+    "IG england skip 20.4%, best of 16 reels",
+    "2-country xmas posts beat median on IG+YT"
+   ],
+   "bad": [
+    "0 real arguments on xmas posts",
+    "4 YT uploads private, no publishAt",
+    "TikTok views unverifiable"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": [],
+   "reply_to_mayor": "No analyst order found; report 12-23 written, 29 posts measured.",
+   "note_for_comments": "YT comment list worked 11:39Z with account youtube_redare-vellon (default acct is Dawn or Done)"
   },
   "strategist": {
    "at": "2026-12-23T03:45:15Z",
