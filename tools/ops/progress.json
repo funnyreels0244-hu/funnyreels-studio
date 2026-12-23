@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-23T07:04Z",
+ "updated": "2026-12-23T08:11Z",
  "tasks": [
   {
    "id": "comments_fast",
@@ -16,7 +16,7 @@
    "who": "Claude",
    "state": "doing",
    "pct": 88,
-   "note": "Denmark 8.6, Italy 8.7, Spain 9.1 passed and scheduled Dec 26-28. Japan 8.6 waits on Brazil. Brazil 8.3 and Scotland 8.2 are being remade."
+   "note": "Denmark, Italy, Spain, Japan passed 8.5. All on hold as drafts until Asem watches the preview and says yes. Brazil and Scotland remade, waiting for a score (scoring service is failing)."
   },
   {
    "id": "heist",
@@ -24,7 +24,7 @@
    "who": "Claude",
    "state": "doing",
    "pct": 100,
-   "note": "Part 1 9.4, part 2 8.9. Part 1 posts Dec 25, part 2 Dec 26, both on TikTok Dec 26."
+   "note": "Part 1 9.4, part 2 8.9. Instagram Dec 25 and 26 and YouTube part 2 scheduled. TikTok on hold: it includes the Santa video Asem has not seen."
   },
   {
    "id": "posting_fix",
