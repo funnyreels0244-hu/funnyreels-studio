@@ -184,6 +184,12 @@ def _make(name, seed=0):
             ph = 2 * np.pi * np.cumsum(fr) / SR
             out.append(np.sin(ph) * env(m, 0.004, d * 0.5)); out.append(np.zeros(int(0.03 * SR)))
         return 0.3 * np.concatenate(out)
+    if name == "bong":            # tower bell: inharmonic partials with a soft strike
+        n = int(1.9 * SR); tt = np.arange(n) / SR; y = np.zeros(n)
+        for f, g, d in ((196, 1.0, 0.75), (98, 0.5, 0.95), (235, 0.45, 0.55), (293, 0.35, 0.45), (392, 0.55, 0.4), (523, 0.25, 0.28), (784, 0.16, 0.18), (1080, 0.1, 0.1)):
+            y += g * np.sin(2 * np.pi * f * tt + f) * np.exp(-tt / d)
+        y[:int(0.02 * SR)] *= np.linspace(0, 1, int(0.02 * SR)) ** 0.5; y *= np.minimum(1, (1.9 - tt) / 0.25)
+        return 0.6 * y / (np.max(np.abs(y)) + 1e-9)
     if name == "marker":          # grease pencil on glass: four quick squeaky strokes
         n = int(1.25 * SR); y = np.zeros(n)
         for k, (s0, d) in enumerate(((0.0, 0.2), (0.27, 0.16), (0.5, 0.26), (0.84, 0.3))):

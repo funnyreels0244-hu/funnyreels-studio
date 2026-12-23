@@ -190,6 +190,18 @@
    "window_st": 3,
    "tries": 5,
    "why": "New Year neighbors series (ny_plates, Dec 26): recurring Italy = dramatic, takes everything personally"
+  },
+  "es": {
+   "design": {
+    "instruct": "A loud, joyful Spanish man in his 30s, bright medium voice, light friendly Spanish accent. Talks fast like a party host, everything is urgent and exciting, laughs easily, big energy. Never flat or monotone.",
+    "text": "Come on, come on, the party is starting! Everybody ready? One, two, three, go! Ha ha, you are too slow, my friend! Again!"
+   },
+   "seed": 161,
+   "pitch_target_hz": 150,
+   "max_shift_st": 4,
+   "window_st": 3,
+   "tries": 5,
+   "why": "New Year neighbors night 3 (ny_grapes, Dec 28): recurring Spain = loud party host"
   }
  }
 }

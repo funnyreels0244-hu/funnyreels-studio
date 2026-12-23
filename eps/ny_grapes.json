@@ -1,0 +1,121 @@
+{
+ "title": "USA MOVED TO THE WRONG STREET",
+ "badge": "NEW YEAR",
+ "theme": {
+  "seed": 90
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "es": {
+   "ref": "es",
+   "flag": "es",
+   "name": "SPAIN",
+   "voice": "designed:es"
+  },
+  "jp": {
+   "ref": "jp",
+   "flag": "jp",
+   "name": "JAPAN",
+   "voice": "designed:jp"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "same snowy street, night 3: Spain's clock and 12 grapes"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Spain just put a GRAPE in my mouth!",
+   "tts": "[gasp] spain just put a grape in my mouth!"
+  },
+  {
+   "who": "es",
+   "text": "Eleven more! One for every BELL!",
+   "tts": "[happy] eleven more! one for every bell!"
+  },
+  {
+   "who": "us",
+   "text": "Easy. I eat fast for a LIVING.",
+   "tts": "easy. i eat fast for a living."
+  },
+  {
+   "who": "es",
+   "text": "Miss one and you lose your LUCK!",
+   "tts": "[dramatic] miss one and you lose your luck!"
+  },
+  {
+   "who": "us",
+   "text": "Slow DOWN, you crazy clock!",
+   "tts": "[angry] slow down, you crazy clock!"
+  },
+  {
+   "who": "es",
+   "text": "The clock waits for NOBODY!",
+   "tts": "[happy] the clock waits for nobody!"
+  },
+  {
+   "who": "us",
+   "text": "Done! All TWELVE! Happy New Year!",
+   "tts": "[happy] done! all twelve! happy new year!"
+  },
+  {
+   "who": "es",
+   "text": "...that was the REHEARSAL.",
+   "tts": "...that was the rehearsal.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "Nobody rehearses GRAPES!",
+   "tts": "[angry] nobody rehearses grapes!"
+  },
+  {
+   "who": "es",
+   "text": "Madrid does! Every December THIRTIETH!",
+   "tts": "[chuckle] madrid does! every december thirtieth!"
+  },
+  {
+   "who": "jp",
+   "text": "Twelve bells? Cute. We ring a HUNDRED AND EIGHT.",
+   "tts": "twelve bells? cute. we ring a hundred and eight.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "...no more GRAPES.",
+   "tts": "...no more grapes."
+  }
+ ],
+ "captions": {
+  "youtube": "in spain you eat 12 grapes at midnight, one for every bell. and madrid holds a rehearsal the night before. japan moves in tomorrow\nai voices\n#countryballs #newyear #spain #shorts",
+  "instagram": "night 3 on the worst street in the world. 12 bells, 12 grapes, and if you miss one you lose your luck. madrid really does practice it on december 30\nai voices\n#countryballs #newyear #spain",
+  "tiktok": "night 3 and spain is feeding usa grapes to the beat of a clock. ai voices #countryballs #newyear #spain #storytime"
+ },
+ "facts": [
+  "Spain eats 12 grapes at midnight on Dec 31, one per clock strike, for luck (Spain.info; CBS News; Atlas Obscura)",
+  "Madrid's Puerta del Sol has a rehearsal with a crowd on Dec 30, the 'preuvas' (Spain.info; esMadrid; don Quijote; Al Dia News)",
+  "Japanese temples ring the bell 108 times on New Year's Eve, joya no kane (Arab News Japan; Tokyo Weekender; Matcha; bells.org)"
+ ],
+ "yt_title": "spain made usa eat 12 grapes for new year 🍇 #countryballs",
+ "first_comment": "could you eat 12 grapes in 12 bells: yes or no?",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ]
+}
