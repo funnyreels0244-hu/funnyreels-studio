@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T17:37:29Z",
+ "updated": "2026-12-23T19:22:50Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -159,12 +159,12 @@
    "last": "0 new debates, 0 closed at 9.5+, 9 still open",
    "needs_asem": null,
    "screen": [
-    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9 (YT 13:00 today)",
-    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Bari bones fight (18:00 today)",
-    "factory \u00b7 xmas_yulelads \u00b7 8.5: no side with fans loses (TT 106s tonight)",
-    "factory \u00b7 xmas_cokesanta \u00b7 9: Nast year not the first RED Santa",
-    "youtube/ig \u00b7 xmas_kfc \u00b7 9.5: passed",
-    "factory \u00b7 9 debates unanswered since Dec 20"
+    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9 (YT 13:00 today)",
+    "factory · xmas_whatif_nicholas · 8.5: skips the real Bari bones fight (18:00 today)",
+    "factory · xmas_yulelads · 8.5: no side with fans loses (TT 106s tonight)",
+    "factory · xmas_cokesanta · 9: Nast year not the first RED Santa",
+    "youtube/ig · xmas_kfc · 9.5: passed",
+    "factory · 9 debates unanswered since Dec 20"
    ],
    "good": [
     "every TT in queue is 60s+",
@@ -192,13 +192,16 @@
    ]
   },
   "growthlab": {
-   "at": "2026-12-22T19:21:59Z",
-   "doing": "stopped: emergency (Metricool account limit). Next study tomorrow 2:17 PM",
-   "last": "Dec 22: halted, report only, no ideas or challenge",
-   "needs_asem": null,
+   "at": "2026-12-23T19:22:50Z",
+   "doing": "next study tomorrow 2:17 PM",
+   "last": "#1: every Dec 24-26 post = 2 countries fighting + one-word vote pinned",
+   "needs_asem": "4 YT Shorts are private with no publish time (whatif_tree, whatif_nicholas, carol, japan chicken): publish by hand or let youtube worker set publishAt",
    "screen": [
-    "stopped: emergency halt",
-    "report: growthlab-2026-12-22.md"
+    "1* 2-country fight + vote pin",
+    "2 publish 4 private YT Shorts",
+    "3 Greece/Turkey/Sweden meatballs",
+    "4 TikTok single 60-75s, no comps",
+    "5 long-form 'every Xmas fight'"
    ]
   },
   "president": {}
