@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T19:22:50Z",
+ "updated": "2026-12-23T19:36:29Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -86,17 +86,16 @@
    "reply_to_mayor": "Order not found for tiktok; did a read-only check, 0 posts made."
   },
   "comments": {
-   "at": "2026-12-23T17:37:29Z",
+   "at": "2026-12-23T19:36:29Z",
    "doing": "next check ~9:34 PM ET (Dec 24 02:34Z)",
-   "last": "Dec 23 12:34 PM ET: 1 question posted (IG kfc reel), 1 YT reply (Belgium on fries, waited 9.0 h), 0 other real comments. YT comment list worked on try 3 of 10.",
-   "needs_asem": "YT Shorts CQLg08f-ArU (whatif_kfc) and gvy88Yq3O_Q (carol bells) have comments turned off, so no question or replies there. Want them on?",
+   "last": "Dec 23 2:34 PM ET: 0 questions needed (kfc, whatif_tree, banned all have ours), 1 YT reply (christmas tree, waited 45 min), 0 new IG replies. YT 403 cleared on try 2.",
+   "needs_asem": "YT Shorts CQLg08f-ArU (whatif_kfc) and gvy88Yq3O_Q (carol bells) still have comments off. Want them on?",
    "screen": [
     "halt false",
-    "IG kfc reel: question posted",
-    "YT 'Belgium' on fries: replied (9.0 h wait)",
-    "best: 'Belgium' (fries), no shoutout",
-    "YT 403 is quota: 3rd try worked",
-    "whatif_tree/nicholas still private"
+    "questions: all 3 posts <24h already have one",
+    "YT 'Christmas tree' on whatif_tree: replied (45 min)",
+    "IG: nothing new; only a rude Sweden comment left unanswered",
+    "best: zxmickel28 'swedish but turkish origins' (saved as shoutout)"
    ]
   },
   "analyst": {
