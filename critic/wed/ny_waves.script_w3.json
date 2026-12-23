@@ -1,0 +1,24 @@
+{
+ "score": 9.2,
+ "verdict": "A technically proficient script that follows the viral structure perfectly but stumbles on the channel's specific subtitle formatting rules and relies on dated humor.",
+ "arguments_against": [
+  "Subtitle formatting violates the 'one CAPS word' rule in multiple frames (4, 5, 8), which disrupts visual branding consistency.",
+  "The 'cotton swab' punchline is a low-effort visual gag that lacks the punch needed for high-retention TikTok/Reels content for a 17-year-old audience.",
+  "The transition in line 7 ('okay, this is fun') is too abrupt; the character flips from angry to enjoying the situation without a mid-point beat, making the dialogue feel scripted rather than natural."
+ ],
+ "rule_breaks": [
+  "Style Rule: Bubble 4 ('PEACE', 'WISHES') has two CAPS words.",
+  "Style Rule: Bubble 5 ('COTTON', 'SWAB') has two CAPS words.",
+  "Style Rule: Bubble 8 ('SEVEN', 'THAT') has two CAPS words."
+ ],
+ "missing_evidence": [],
+ "fixes_for_9_5": [
+  "Enforce the 'one CAPS word' rule by changing Bubble 4 to 'wishes', Bubble 5 to 'swab', and Bubble 8 to 'seven'.",
+  "Change USA's line 7 to 'wait... i feel POWERFUL! i wish for a BIGGER one!' to better bridge the gap between his anger and his greed."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3-flash-preview",
+ "_doc": "tools/wedcritic/scripts/ny_waves.script.md",
+ "_kind": "script",
+ "_tag": "w3"
+}
