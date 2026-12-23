@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T13:35:31Z",
+ "updated": "2026-12-23T14:23:28Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -157,12 +157,12 @@
    "last": "0 new debates, 0 closed at 9.5+, 9 still open",
    "needs_asem": null,
    "screen": [
-    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9 (YT 13:00 today)",
-    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Bari bones fight (18:00 today)",
-    "factory \u00b7 xmas_yulelads \u00b7 8.5: no side with fans loses (TT 106s tonight)",
-    "factory \u00b7 xmas_cokesanta \u00b7 9: Nast year not the first RED Santa",
-    "youtube/ig \u00b7 xmas_kfc \u00b7 9.5: passed",
-    "factory \u00b7 9 debates unanswered since Dec 20"
+    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9 (YT 13:00 today)",
+    "factory · xmas_whatif_nicholas · 8.5: skips the real Bari bones fight (18:00 today)",
+    "factory · xmas_yulelads · 8.5: no side with fans loses (TT 106s tonight)",
+    "factory · xmas_cokesanta · 9: Nast year not the first RED Santa",
+    "youtube/ig · xmas_kfc · 9.5: passed",
+    "factory · 9 debates unanswered since Dec 20"
    ],
    "good": [
     "every TT in queue is 60s+",
@@ -177,16 +177,16 @@
    "reply_to_mayor": "Re-checked next 24h: nothing new since 07:58Z; 0 new debates, 9 open."
   },
   "backup": {
-   "at": "2026-12-23T11:23:18Z",
-   "doing": "next check 9:22 AM ET",
+   "at": "2026-12-23T14:23:28Z",
+   "doing": "next check 12:22 PM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "all workers last_run ok",
-    "actions: cb3drender2 running, rest success",
-    "IG: no dupes, last post 02:20Z",
-    "Dec 23-24 videos all rendered (cc2)",
-    "first post today 10 AM YT kfc (Buffer)"
+    "all workers ran on schedule",
+    "Actions: last 40 runs green",
+    "no Dec 23 slot due yet; IG no doubles",
+    "Dec 23-25 videos all rendered",
+    "held items still held"
    ]
   },
   "growthlab": {
