@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T14:23:28Z",
+ "updated": "2026-12-23T14:53:04Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -35,15 +35,17 @@
    }
   },
   "instagram": {
-   "at": "2026-12-22T22:52:53Z",
-   "doing": "stopped: emergency halt on. Metricool holds Dec 23 12:00 xmas_kfc and 18:00 xmas_whatif_nicholas for IG",
-   "last": "Dec 22 18:00 ET run: emergency.json halt=true, so nothing posted. 18:00 plan entries are eggnog (held_old_look) and xmas_whatif_tree (metricool:478083876); no pending ig entry. postqueue.json untouched",
-   "needs_asem": "Backup says Metricool 'account limit' also blocked IG noon. Upgrade/free Metricool so the 18:00 whatif_tree post goes out, or tell me to post it by hand?",
+   "at": "2026-12-23T14:53:04Z",
+   "doing": "Next: 12:00 xmas_kfc (Buffer) and 18:00 xmas_whatif_nicholas (Buffer); no pending ig entries for me",
+   "last": "Dec 23 10:00 ET run: no ig plan entry for 10:00 and zero pending ig entries, so I posted nothing. IG read-back: last live reel is whatif_tree (Dec 23 02:20Z).",
+   "needs_asem": "IG has no pending entries; Buffer covers Dec 23-26 only. Factory is paused: want new IG cases queued for Dec 27+?",
    "screen": [
-    "stopped: emergency (Metricool account limit)",
-    "18:00 slot: no pending entry, not posted by me",
-    "18:00 whatif_tree is in Metricool (unverified live)",
-    "IG queue ends Dec 23 18:00: needs new cases"
+    "10:00 slot: no entry, nothing posted",
+    "12:00 xmas_kfc: Buffer",
+    "18:00 whatif_nicholas: Buffer",
+    "Buffer queue runs to Dec 26",
+    "3 ny_ drafts held for Asem",
+    "0 pending ig entries"
    ],
    "stats": {
     "followers": 32,
@@ -157,12 +159,12 @@
    "last": "0 new debates, 0 closed at 9.5+, 9 still open",
    "needs_asem": null,
    "screen": [
-    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9 (YT 13:00 today)",
-    "factory · xmas_whatif_nicholas · 8.5: skips the real Bari bones fight (18:00 today)",
-    "factory · xmas_yulelads · 8.5: no side with fans loses (TT 106s tonight)",
-    "factory · xmas_cokesanta · 9: Nast year not the first RED Santa",
-    "youtube/ig · xmas_kfc · 9.5: passed",
-    "factory · 9 debates unanswered since Dec 20"
+    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9 (YT 13:00 today)",
+    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Bari bones fight (18:00 today)",
+    "factory \u00b7 xmas_yulelads \u00b7 8.5: no side with fans loses (TT 106s tonight)",
+    "factory \u00b7 xmas_cokesanta \u00b7 9: Nast year not the first RED Santa",
+    "youtube/ig \u00b7 xmas_kfc \u00b7 9.5: passed",
+    "factory \u00b7 9 debates unanswered since Dec 20"
    ],
    "good": [
     "every TT in queue is 60s+",
