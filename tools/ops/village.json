@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T02:23:34Z",
+ "updated": "2026-12-23T03:35:39Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -85,23 +85,24 @@
    }
   },
   "comments": {
-   "at": "2026-12-23T01:36:00Z",
-   "doing": "stopped: emergency halt (TikTok Metricool limit); next check when halt clears",
-   "last": "Dec 22 8:34 PM ET: halt still true (since 12-21 23:23Z), 0 comments read, 0 replies, 0 shoutouts saved.",
-   "needs_asem": null,
+   "at": "2026-12-23T03:35:39Z",
+   "doing": "next check 12:34 AM ET (Dec 23 05:34Z)",
+   "last": "Dec 22 10:34 PM ET: halt cleared. IG 12 posts scanned, 0 new unanswered, 0 questions needed (tree+rudolph already have ours), 0 replies. YouTube comment list 403 again.",
+   "needs_asem": "ACTION NEEDED: YouTube comment list for funnyreels keeps returning 403 (quota or missing comment scope). Can you check the Composio YouTube login or quota?",
    "screen": [
-    "stopped: emergency (halt true)",
-    "0 replies posted, nothing touched",
-    "Open shoutout: @kaleabsenay2761 (sheba), unused",
-    "No new debates checked: halted",
-    "Check YT comment scope (403) when halt clears"
+    "halt cleared, run resumed",
+    "IG: tree + rudolph already have our question",
+    "banned has our 'pick next case' comment, no 2nd added",
+    "0 new real comments to answer",
+    "longest wait 17.5 h ('First', during halt)",
+    "YT comments 403: not read"
    ],
    "good": [],
    "bad": [],
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "reply_to_mayor": "Halt on, 0 replies."
+   "reply_to_mayor": "Did order: 0 questions needed (all posts covered), 0 replies, YT 403."
   },
   "analyst": {
    "at": "2026-12-22T11:41:25Z",
@@ -162,8 +163,8 @@
    "last": "0 new debates, 0 closed, 13 still open (no review: halt)",
    "needs_asem": null,
    "screen": [
-    "all · review paused: emergency halt",
-    "factory · 9 open xmas debates unanswered"
+    "all \u00b7 review paused: emergency halt",
+    "factory \u00b7 9 open xmas debates unanswered"
    ],
    "good": [
     "IG xmas tree 1,479 (1.09x median); YT Santa 1,070 (1.08x)"
@@ -270,7 +271,7 @@
   "at": "2026-12-22T20:22:59Z",
   "doing": "next check 23:22Z",
   "last": "0 small fixed, 1 major, emergency on",
-  "needs_asem": "Metricool 'account limit' now fails YT+IG+TT posts — free a slot/upgrade Metricool or pick another way to post",
+  "needs_asem": "Metricool 'account limit' now fails YT+IG+TT posts \u2014 free a slot/upgrade Metricool or pick another way to post",
   "screen": [
    "halt ON since Dec 21 23:23Z",
    "Dec 22: 3 ERROR (YT 10am, YT 1pm, IG noon)",
