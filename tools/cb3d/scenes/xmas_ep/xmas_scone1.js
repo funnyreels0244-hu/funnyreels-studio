@@ -18,7 +18,7 @@ export default {
     return [
       { t0: 0, t1: S(1) - 0.05, set: 'court', nofr: true, A: two, B: { az: -1, d: 13.2 }, punch: [{ t: Wd(0, /CHRISTMAS/) - 0.03, z: 1.09, d: 0.4 }] },
       { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'court', nofr: true, A: { pivot: [SC[0], 1.15, SC[1]], az: -14, el: -4, d: 8.0, sy: 1230 }, B: { d: 7.3 }, snap: true, punch: [{ t: Wd(1, /MY/) - 0.02, z: 1.12 }] },
-      { t0: S(2) - 0.05, t1: S(3) - 0.05, set: 'court', nofr: true, card: 'cop', A: { pivot: [0.1, 2.35, -1.5], az: 5, el: 1, d: 10.4, sy: 850 }, B: { d: 9.7, az: 1 }, snap: true, punch: [{ t: Wd(2, /RED/) - 0.03, z: 1.07, d: 0.4 }] },
+      { t0: S(2) - 0.05, t1: S(3) - 0.05, set: 'court', nofr: true, card: 'cop', A: { pivot: [0.1, 2.35, -1.5], az: 5, el: 1, d: 10.4, sy: 850 }, B: { d: 9.7, az: 1 }, snap: true, punch: [{ t: Wd(2, /RIGHT/) - 0.03, z: 1.07, d: 0.4 }] },
       { t0: S(3) - 0.05, t1: DATE, set: 'court', nofr: true, A: { pivot: [SC[0], 1.0, SC[1]], az: -6, el: 4, d: 7.6, sy: 1230 }, B: { d: 7.2 }, snap: true },
       { t0: DATE, t1: S(4) - 0.3, set: 'court', nofr: true, card: 'date', A: { pivot: [0.1, 2.35, -1.5], az: -5, el: 0, d: 9.4, sy: 850 }, B: { d: 8.2, az: 0 }, snap: true, punch: [{ t: Wd(3, /DATE/) - 0.03, z: 1.1 }] },
       { t0: S(4) - 0.3, t1: S(5) - 0.05, set: 'court', judge: true, A: { pivot: [0, 4.4, -4.2], az: 7, el: -5, d: 8.6, sy: 1060, roll: 4 }, B: { d: 7.6, roll: 1 }, snap: true },
