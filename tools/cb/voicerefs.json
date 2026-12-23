@@ -142,6 +142,30 @@
    "window_st": 4,
    "tries": 6,
    "why": "Thu Dec 24 (xmas_carolbells): judge Poland; deep target (Qwen often ignores 'deep' -> up to -5 st); must stay >= 3 st under ua"
+  },
+  "sco": {
+   "design": {
+    "instruct": "A cheeky, warm Scottish man in his late 20s, medium voice, light friendly Glasgow accent. Quick and playful, always winding someone up, never sorry, big grin in the voice, big cartoon energy. Never flat or monotone.",
+    "text": "Aye, that was me! And I'd do it again, pal. What are you going to do about it, eh? Come on then, take me to court. I've got all day!"
+   },
+   "seed": 121,
+   "pitch_target_hz": 160,
+   "max_shift_st": 3,
+   "window_st": 3,
+   "tries": 4,
+   "why": "Fri Dec 25 heist 2-parter: Scotland; 160 Hz, ~4 st over the judge fr (125), ~10 st over England uk_live (~89)"
+  },
+  "fr": {
+   "design": {
+    "instruct": "A theatrical, snobby but romantic French judge in his 50s, smooth mid-low voice, light friendly French accent. Sighs, savours every word, dramatic announcements, amused by his own importance. Expressive pitch swings, never flat or monotone.",
+    "text": "Order! Order in my beautiful court! Mm. As a Frenchman, I must say, this is all very romantic. And now, my ruling. Listen carefully, I will only say it once."
+   },
+   "seed": 131,
+   "pitch_target_hz": 122,
+   "max_shift_st": 4,
+   "window_st": 3,
+   "tries": 5,
+   "why": "Fri Dec 25 heist 2-parter + recurring Judge France; >= 4 st over England uk_live, >= 4 st under Scotland"
   }
  }
 }

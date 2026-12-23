@@ -1,0 +1,135 @@
+{
+ "title": "ENGLAND APPEALS",
+ "badge": "COUNTRY COURT",
+ "theme": {
+  "seed": 311
+ },
+ "cast": {
+  "en": {
+   "ref": "uk_live",
+   "flag": "en",
+   "slot": "left",
+   "name": "ENGLAND",
+   "voice": "designed:uk_live"
+  },
+  "sco": {
+   "ref": "sco",
+   "flag": "sco",
+   "slot": "right",
+   "name": "SCOTLAND",
+   "voice": "designed:sco"
+  },
+  "fr": {
+   "ref": "fr",
+   "flag": "fr",
+   "slot": "judge",
+   "name": "JUDGE FRANCE",
+   "voice": "designed:fr"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "court + 1295 photo + museum card",
+  "series": "Country Court cast: England polite but furious, Scotland cheeky and never sorry, Judge France the romantic snob"
+ },
+ "lines": [
+  {
+   "who": "en",
+   "text": "Scotland stole my royal rock on Christmas. I APPEAL!",
+   "tts": "scotland stole my royal rock on christmas. i appeal!",
+   "note": "frame 0: England slams papers down. Title: ENGLAND APPEALS THE CHRISTMAS HEIST"
+  },
+  {
+   "who": "sco",
+   "text": "I gave it BACK, ya numpty!",
+   "tts": "[angry] i gave it back, ya numpty!",
+   "note": "clash: stamp LEFT AT AN ABBEY · APRIL 1951"
+  },
+  {
+   "who": "en",
+   "text": "Exactly. So it's MINE.",
+   "tts": "[happy] exactly. so it's mine.",
+   "note": "England smug"
+  },
+  {
+   "who": "fr",
+   "text": "Ruling: Scotland wins!",
+   "tts": "[dramatic] ruling! scotland wins!",
+   "note": "re-hook: gavel, far too fast",
+   "sfx": "gavel"
+  },
+  {
+   "who": "en",
+   "text": "I haven't even STARTED!",
+   "tts": "[gasp] i haven't even started!",
+   "note": "crash zoom on England"
+  },
+  {
+   "who": "sco",
+   "text": "...cheers, mate.",
+   "tts": "...cheers, mate.",
+   "note": "Scotland whispers up at the judge; the judge winks",
+   "punch": true
+  },
+  {
+   "who": "en",
+   "text": "Objection! You two have been best mates since 1295!",
+   "tts": "[angry] objection! you two have been best mates since twelve ninety five!",
+   "note": "TWIST (middle): photo card of a France ball and a Scotland ball hugging, THE AULD ALLIANCE · 1295. The bench was rigged all along"
+  },
+  {
+   "who": "fr",
+   "text": "...we were YOUNG.",
+   "tts": "...we were young.",
+   "note": "judge deadpan, hides the photo",
+   "punch": true
+  },
+  {
+   "who": "sco",
+   "text": "And YOU gave me the rock, pal. In 1996!",
+   "tts": "and you gave me the rock, pal. in nineteen ninety six!",
+   "note": "re-hook: stamp 1996 · ENGLAND GAVE IT BACK; the stone sits next to Scotland"
+  },
+  {
+   "who": "en",
+   "text": "...I was being polite.",
+   "tts": "...i was being polite.",
+   "note": "England deflates",
+   "punch": true
+  },
+  {
+   "who": "fr",
+   "text": "Final ruling: England ONLY gets it for coronations!",
+   "tts": "[dramatic] final ruling! england only gets it for coronations!",
+   "note": "gavel; card: the stone in a glass case, PERTH, SCOTLAND",
+   "sfx": "gavel"
+  },
+  {
+   "who": "sco",
+   "text": "Go on then, pal. Appeal AGAIN.",
+   "tts": "[chuckle] go on then, pal. appeal again.",
+   "note": "Scotland winks; chip YOU PICK THE NEXT CASE. Cut to frame 0: England appeals again"
+  }
+ ],
+ "captions": {
+  "youtube": "england appeals the christmas heist. problem is, the judge is france, and france and scotland have been allies since 1295\nai voices\n#countryballs #scotland #history #shorts",
+  "instagram": "1295, paris. france and scotland sign a deal against england. so guess who should not be the judge when england wants its stone back\nai voices\n#countryballs #scotland #history",
+  "tiktok": "scotland robbed england on christmas day 1950 and got away with it. then england appealed. ai voices #countryballs #scotland #history #storytime"
+ },
+ "facts": [
+  "left at Arbroath Abbey 11 April 1951, then back to Westminster (Historic Environment Scotland; Westminster Abbey; Scone Palace)",
+  "France and Scotland allied in Paris, 23 Oct 1295 = the Auld Alliance (History Scotland; University of Manchester; Cambridge University Press)",
+  "returned to Scotland in 1996 (Westminster Abbey; Historic Environment Scotland; STV)",
+  "in Perth Museum since March 2024, goes to the Abbey only for coronations (Westminster Abbey; The Art Newspaper; Historic Environment Scotland)"
+ ],
+ "yt_title": "england appeals the christmas heist (the judge is rigged) ⚖️ #countryballs",
+ "retake": [
+  0,
+  1,
+  4,
+  6,
+  7,
+  9,
+  11
+ ]
+}

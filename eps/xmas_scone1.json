@@ -1,0 +1,123 @@
+{
+ "title": "THE CHRISTMAS DAY HEIST",
+ "badge": "COUNTRY COURT",
+ "theme": {
+  "seed": 311
+ },
+ "cast": {
+  "en": {
+   "ref": "uk_live",
+   "flag": "en",
+   "slot": "left",
+   "name": "ENGLAND",
+   "voice": "designed:uk_live"
+  },
+  "sco": {
+   "ref": "sco",
+   "flag": "sco",
+   "slot": "right",
+   "name": "SCOTLAND",
+   "voice": "designed:sco"
+  },
+  "fr": {
+   "ref": "fr",
+   "flag": "fr",
+   "slot": "judge",
+   "name": "JUDGE FRANCE",
+   "voice": "designed:fr"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "court + night card (car, policeman) + breakable stone",
+  "series": "Country Court cast: England polite but furious, Scotland cheeky and never sorry, Judge France the romantic snob"
+ },
+ "lines": [
+  {
+   "who": "en",
+   "text": "Scotland robbed my church on CHRISTMAS!",
+   "tts": "scotland robbed my church on christmas!",
+   "note": "frame 0: England points at Scotland, who is hiding a huge stone behind him. Title: THE CHRISTMAS DAY HEIST. Stamp 1950 · REAL"
+  },
+  {
+   "who": "sco",
+   "text": "It's MY rock, pal! You took it in 1296!",
+   "tts": "[angry] it's my rock, pal! you took it in twelve ninety six!",
+   "note": "clash: Scotland close-up, stamp 1296 · KING EDWARD I TOOK IT"
+  },
+  {
+   "who": "en",
+   "text": "The police caught you RED-HANDED!",
+   "tts": "the police caught you red-handed!",
+   "note": "re-hook: night card, our own drawing: two tiny cars outside an abbey, a police torch"
+  },
+  {
+   "who": "sco",
+   "text": "Aye. So we told him we were on a DATE!",
+   "tts": "[chuckle] aye. so we told him we were on a date!",
+   "note": "the same card flips: two balls cuddling in a tiny car, chip TRUE STORY"
+  },
+  {
+   "who": "fr",
+   "text": "...as France, I respect this.",
+   "tts": "...as france, i respect this.",
+   "note": "first look at the snobby judge: he wipes a tear",
+   "punch": true
+  },
+  {
+   "who": "en",
+   "text": "Just give me my ROCK.",
+   "tts": "just give me my rock.",
+   "note": "England holds out for it; Scotland goes nervous and looks away"
+  },
+  {
+   "who": "sco",
+   "text": "...aye, about that. It's in two bits.",
+   "tts": "...aye, about that. it's in two bits.",
+   "note": "TWIST (middle): the priceless stone appears in two halves, crack sound",
+   "punch": true
+  },
+  {
+   "who": "en",
+   "text": "You BROKE it!",
+   "tts": "[gasp] you broke it!",
+   "note": "crash zoom on England"
+  },
+  {
+   "who": "fr",
+   "text": "Ruling: nobody goes to jail. Scotland wins!",
+   "tts": "[dramatic] ruling! nobody goes to jail. scotland wins!",
+   "note": "gavel; stamp NOBODY WAS EVER CHARGED",
+   "sfx": "gavel"
+  },
+  {
+   "who": "en",
+   "text": "I APPEAL! Tomorrow, you PAY for what you did!",
+   "tts": "[angry] i appeal! tomorrow, you pay for what you did!",
+   "note": "England storms at the camera; chip THE APPEAL: TOMORROW (the follow reason, chosen by the channel owner). What did he do? Cut to frame 0: \"Scotland robbed my church on Christmas!\""
+  }
+ ],
+ "captions": {
+  "youtube": "christmas day 1950, four scottish students took a royal stone out of westminster abbey. a policeman walked up so they pretended to be on a date. england appeals tomorrow\nai voices\n#countryballs #scotland #history #shorts",
+  "instagram": "christmas day, 1950. a scottish student hears a policeman coming in the middle of a heist, so he and his getaway driver pretend to be a couple. it worked. then the stone broke in half\nai voices\n#countryballs #scotland #christmas",
+  "tiktok": "scotland robbed england on christmas day 1950 and got away with it. then england appealed. ai voices #countryballs #scotland #history #storytime"
+ },
+ "facts": [
+  "Edward I took the stone to Westminster in 1296 (Perth Museum; Historic Environment Scotland; University of Stirling)",
+  "4 Glasgow students took it on Christmas Day 1950 (University of Glasgow; National Library of Scotland; Historic Environment Scotland)",
+  "a policeman walked up, they posed as a couple, he let them go (University of Glasgow; Scottish Daily Mail 2020; The Courier)",
+  "it crashed down and broke in two (STV; University of Glasgow; Historic Environment Scotland)",
+  "nobody was prosecuted (University of Glasgow; The Courier; Mental Floss)",
+  "student prank story: no independence politics, no jokes about the church"
+ ],
+ "yt_title": "scotland robbed england on christmas day (true story) ⚖️ #countryballs",
+ "retake": [
+  0,
+  1,
+  3,
+  4,
+  6,
+  7,
+  9
+ ]
+}

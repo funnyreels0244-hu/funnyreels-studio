@@ -1,0 +1,109 @@
+{
+      "scene": "xmas_ep",
+      "audio": {
+            "preproc": true,
+            "gap_default": 0.12,
+            "gap_before": {
+                  "0": 0.05,
+                  "1": 0.12,
+                  "3": 0.12,
+                  "4": 0.15,
+                  "5": 0.45,
+                  "7": 0.5,
+                  "9": 0.45,
+                  "10": 0.3,
+                  "11": 0.3
+            },
+            "tail": 0.45,
+            "ev": {},
+            "fx": [
+                  [
+                        "W(0, 7) - 0.1",
+                        "thud",
+                        0.45
+                  ],
+                  [
+                        "S(1) - 0.1",
+                        "swish",
+                        0.3
+                  ],
+                  [
+                        "S(3) - 0.2",
+                        "gavel",
+                        1.0
+                  ],
+                  [
+                        "S(4) - 0.08",
+                        "vineboom",
+                        0.4
+                  ],
+                  [
+                        "S(6) - 0.1",
+                        "vineboom",
+                        0.45
+                  ],
+                  [
+                        "W(6, 7) - 0.05",
+                        "sparkle",
+                        0.6
+                  ],
+                  [
+                        "S(8) - 0.1",
+                        "roll",
+                        0.35
+                  ],
+                  [
+                        "W(8, 7) - 0.05",
+                        "ding",
+                        0.35
+                  ],
+                  [
+                        "S(10) - 0.2",
+                        "gavel",
+                        1.0
+                  ],
+                  [
+                        "W(10, 6) - 0.1",
+                        "pop",
+                        0.35
+                  ],
+                  [
+                        "S(11) - 0.1",
+                        "swish",
+                        0.3
+                  ]
+            ],
+            "beds": [],
+            "room_tone": [
+                  [
+                        "0",
+                        "total"
+                  ]
+            ],
+            "music": {
+                  "fn": "music2",
+                  "level": 0.07,
+                  "duck": 0.035,
+                  "flat_level": 0.06,
+                  "mutes": [
+                        [
+                              "E(4) + 0.03",
+                              "E(5) + 0.12"
+                        ],
+                        [
+                              "E(6) + 0.03",
+                              "E(7) + 0.12"
+                        ],
+                        [
+                              "E(8) + 0.03",
+                              "E(9) + 0.12"
+                        ]
+                  ]
+            }
+      },
+      "d3": {
+            "module": "xmas_scone2"
+      },
+      "mix": "tools/voiceab/mix2.sh",
+      "note": "2-part Christmas heist (Scotland v England, Judge France). S(i)=line start, E(i)=line end, W(i,k)=word k of line i. Music mutes sit before the punchlines; the gavel lands 0.2 s before each ruling; vineboom marks the clash beats; crash = the stone breaking in two; sparkle = the date gag and the 1295 photo."
+}

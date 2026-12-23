@@ -1,4 +1,4 @@
-# xmas_scone2 v2 - "England appeals the Christmas heist" part 2 (posts Sat Dec 26)
+# xmas_scone2 v3 - "England appeals the Christmas heist" part 2 (posts Sat Dec 26)
 COLUMNS: 'tts' is the ONLY text the voice reads and it is fully lowercase (a leading [tag] is a delivery tag, not read aloud). Capitals appear only in 'bubble' = on-screen subtitle emphasis.
 STYLE: one CAPS word per bubble is this channel's subtitle emphasis style (on screen only).
 PACE: measured channel pace is 0.345 s per spoken word.
@@ -16,12 +16,12 @@ SERIES: a 2-part courtroom story (Dec 25, then the appeal on Dec 26). Fixed cast
 | 7 | JUDGE FRANCE | ...we were YOUNG. | ...we were young. | 17.6-19.0 | judge deadpan, hides the photo |
 | 8 | SCOTLAND | And YOU gave me the rock, pal. In 1996! | and you gave me the rock, pal. in nineteen ninety six! | 19.1-23.2 | re-hook: stamp 1996 · ENGLAND GAVE IT BACK; the stone sits next to Scotland |
 | 9 | ENGLAND | ...I was being polite. | ...i was being polite. | 23.7-25.4 | England deflates |
-| 10 | JUDGE FRANCE | Final ruling: you get it for coronations ONLY! | [dramatic] final ruling! you get it for coronations only! | 25.5-28.6 | gavel; card: the stone in a glass case, PERTH, SCOTLAND |
-| 11 | SCOTLAND | See you next Christmas, pal. | [chuckle] see you next christmas, pal. | 28.8-30.8 | Scotland winks; chip YOU PICK THE NEXT CASE. Cut to frame 0: England is straight back in court |
+| 10 | JUDGE FRANCE | Final ruling: England ONLY gets it for coronations! | [dramatic] final ruling! england only gets it for coronations! | 25.5-28.6 | gavel; card: the stone in a glass case, PERTH, SCOTLAND |
+| 11 | SCOTLAND | Go on then, pal. Appeal AGAIN. | [chuckle] go on then, pal. appeal again. | 28.8-31.2 | Scotland winks; chip YOU PICK THE NEXT CASE. Cut to frame 0: England appeals again |
 
-Estimated length: 30.8 s.
+Estimated length: 31.2 s.
 
-Loop: Scotland says see you next Christmas; frame 0 is England straight back in court.
+Loop: Scotland dares England to appeal again; frame 0 is England appealing.
 Twist (middle): the judge is Scotland's old ally, so the trial was rigged.
 Facts (2+ sources each):
 1. Taken from Westminster Abbey on Christmas Day 1950: University of Glasgow; National Library of Scotland.
