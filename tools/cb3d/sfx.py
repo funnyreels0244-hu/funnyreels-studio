@@ -192,6 +192,13 @@ def _make(name, seed=0):
             g = np.sin(np.linspace(0, math.pi, m)) ** 0.7
             y[a:a + m] += (bandnoise(m, rng, 1800, 7000) * 0.8 + 0.10 * sq) * g
         return 0.6 * y / (np.max(np.abs(y)) + 1e-9)
+    if name == "crunch":          # cookie bites: three short crackly chomps
+        n = int(0.8 * SR); y = np.zeros(n)
+        for k, s0 in enumerate((0.0, 0.24, 0.47)):
+            for j in range(7):
+                m = int(rng.uniform(0.008, 0.022) * SR); a = int((s0 + rng.uniform(0, 0.1)) * SR)
+                y[a:a + m] += bandnoise(m, rng, 700, 5200) * env(m, 0.0006, 0.006) * rng.uniform(0.5, 1.0) * (0.9 ** k)
+        return 0.8 * y / (np.max(np.abs(y)) + 1e-9)
     if name == "radar":           # sonar-style ping
         n = int(0.9 * SR); t = np.arange(n) / SR
         return 0.25 * np.sin(2 * np.pi * 1320 * t) * np.exp(-t / 0.22) * (1 - np.exp(-t / 0.003))

@@ -88,7 +88,13 @@ export default {
     const ca = c.ball('ca'); K.scarf(ca, 0xd52b1e, 0xf7f5f0);
     const sh = new THREE.Group(); { const h = K.M(new THREE.ConeGeometry(0.28, 0.6, 18), K.toon(0xd6262e), { outline: 0.012 }); h.position.y = 0.3; h.rotation.z = 0.5; sh.add(h); const p = K.M(new THREE.SphereGeometry(0.08, 10, 8), K.toon(0xf7f5f0)); p.position.set(0.25, 0.5, 0); sh.add(p); }
     const lefthat = c.add(st, sh, CK[0] - 0.7, CK[1], CK[2] - 0.1);
-    return { st, map, sign, lamp, ph, ck, ck0, rd, ad, press, us, cap, hat, ca, lefthat };
+    // Santa's arm: red sleeve, white cuff, mitten. It sneaks in from the right and takes the cookies while Canada talks
+    const arm = new THREE.Group(); { const red = K.toon(0xd6262e), wh = K.toon(0xf7f5f0);
+      const sl = K.M(new THREE.CapsuleGeometry(0.24, 2.6, 8, 18), red, { outline: 0.025 }); sl.rotation.z = Math.PI / 2; sl.position.x = 1.75; arm.add(sl);
+      const cu = K.M(new THREE.TorusGeometry(0.26, 0.11, 12, 24), wh, { outline: 0.02 }); cu.rotation.y = Math.PI / 2; cu.position.x = 0.36; arm.add(cu);
+      const mt = K.M(new THREE.SphereGeometry(0.27, 20, 14), wh, { outline: 0.025 }); mt.scale.set(1.15, 0.85, 1); arm.add(mt); const th = K.M(new THREE.SphereGeometry(0.11, 12, 10), wh, { outline: 0.02 }); th.position.set(-0.05, 0.22, 0.12); arm.add(th); }
+    c.add(st, arm, 9, 0, 0);
+    return { st, map, sign, lamp, ph, ck, ck0, rd, ad, press, us, cap, hat, ca, lefthat, arm };
   },
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W;
@@ -115,7 +121,7 @@ export default {
       // 8 radar close: the blip over Canada
       { t0: S(8) - 0.05, t1: S(9) - 0.05, set: 'room', radar: true, A: { pivot: [RD[0], 1.0, RD[2] + 0.5], az: 10, el: 4, d: 4.0, sy: 960 }, B: { d: 3.4, az: 6 }, snap: true },
       // 9 Canada deadpan close
-      { t0: S(9) - 0.05, t1: S(10) - 0.05, set: 'room', A: { pivot: [CA[0], 1.0 + BY, CA[1]], az: -4, el: 3, d: 6.6, sy: 1230 }, B: { d: 6.1 }, snap: true, punch: [{ t: tMY - 0.03, z: 1.1 }] },
+      { t0: S(9) - 0.05, t1: S(10) - 0.05, set: 'room', A: { pivot: [CA[0], 1.0 + BY, CA[1]], az: -4, el: 5, d: 7.8, sy: 1180 }, B: { d: 7.4 }, snap: true, punch: [{ t: tMY - 0.03, z: 1.06 }] },
       // 10 back to the frame-0 framing: the cookie plate is empty, Santa's hat left behind; the phone rings again -> loop
       { t0: S(10) - 0.05, t1: tCk + 0.15, set: 'room', last: true, A: { ...F0, d: 13.0 }, B: { ...F0, d: 12.2 }, snap: true },
       // 10b insert: the empty plate + Santa's hat left behind (he was in the room)
@@ -138,7 +144,10 @@ export default {
     st.sign.visible = !(t < 1.5 || t > c.T - 0.75 || (sh.today && t > c.W(7, /1958/) - 0.05));   // never behind the hook title or the 1958 stamp
     st.lamp.visible = !!sh.alarm ? (t % 0.4) < 0.22 : true; st.lamp.material.color.set(sh.alarm ? 0xff3030 : 0x5a1a1a);
     st.rd.userData.update(t, i >= 8 && i <= 9 ? [0.05, -0.35] : (i >= 10 ? [0.0, 0.0] : null));
-    const empty = i >= 10; st.ck.visible = !empty; st.ck0.visible = empty; st.lefthat.visible = empty;
+    const G0 = c.EN(9) - 0.95, GR = c.EN(9) - 0.5, inn = easeOut(clamp((t - G0) / 0.4)), outk = smooth(GR, GR + 0.35, t), grab = t > GR && t < S(10) - 0.05;
+    const empty = i >= 10 || t > GR + 0.02; st.ck.visible = !empty || grab; st.ck0.visible = empty; st.lefthat.visible = i >= 10;
+    st.arm.visible = t > G0 && t < S(10) - 0.05; st.arm.position.set(CK[0] + 0.2 + 2.6 * (1 - inn) + 3.0 * outk, CK[1] + 0.32 + 0.25 * outk, CK[2] + 0.1);
+    st.ck.position.set(CK[0] + (grab ? 3.0 * outk : 0), CK[1] + (grab ? 0.25 * outk : 0), CK[2]);
     if (card || sh.map || sh.radar || sh.plate) { st.us.root.visible = false; st.ca.root.visible = false; return; }
     const mUS = ['smug', 'shock', 'neutral', 'nervous', 'happy', 'happy', 'happy', 'smug', 'happy', 'neutral', 'shock'][Math.max(0, i)];
     const mCA = ['neutral', 'smug', 'smug', 'smug', 'laugh', 'happy', 'smug', 'happy', 'smug', 'smug', 'shock'][Math.max(0, i)];
