@@ -179,7 +179,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 1,
@@ -334,160 +335,161 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 2,
    "who": "de",
-   "tts": "[angry] vine-ahkts-mahn!",
-   "text": "vine-ahkts-mahn!",
-   "heard": "VINNEX MON!",
+   "tts": "[angry] vye-nahkts-mahn!",
+   "text": "vye-nahkts-mahn!",
+   "heard": "VINOC SMON",
    "wer": 1.0,
-   "picked": 2,
+   "picked": 9,
    "pick_by": "listen",
    "listen": {
-    "human": 5.0,
-    "energy": 6.0,
-    "timing": 5.5,
-    "overall": 5.0,
-    "note": "Most natural sounding of the three, though still clearly TTS.",
-    "model": "gemini-3.5-flash-lite"
+    "human": 5.2,
+    "energy": 5.5,
+    "timing": 7.8,
+    "overall": 6.2,
+    "note": "The best flow of the three; it has a slightly more natural weight to the delivery.",
+    "model": "gemini-3-flash-preview"
    },
-   "audio_s": 1.72,
+   "audio_s": 1.84,
    "takes": [
     {
      "k": 0,
      "temp": 0.85,
      "wer": 1.0,
-     "live": 9.0,
-     "wps": 1.97,
-     "audio_s": 1.52,
-     "cpu_s": 5.4,
-     "heard": "Winox mod",
+     "live": 9.4,
+     "wps": 1.74,
+     "audio_s": 1.72,
+     "cpu_s": 23.2,
+     "heard": "VINUX MON!",
      "bad": false,
      "listen": {
-      "human": 3.0,
-      "energy": 4.0,
-      "timing": 4.0,
-      "overall": 3.5,
-      "note": "Pronunciation is off and sounds heavily synthetic.",
-      "model": "gemini-3.5-flash-lite"
+      "human": 4.5,
+      "energy": 5.0,
+      "timing": 7.5,
+      "overall": 5.5,
+      "note": "Clear and coherent, but very flat and obviously synthetic.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 1,
      "temp": 0.95,
      "wer": 1.0,
-     "live": 6.8,
-     "wps": 1.74,
-     "audio_s": 1.72,
-     "cpu_s": 5.8,
-     "heard": "Why not Mon?",
+     "live": 9.0,
+     "wps": 1.7,
+     "audio_s": 1.76,
+     "cpu_s": 8.3,
+     "heard": "Why not spawn?",
      "bad": false
     },
     {
      "k": 2,
      "temp": 0.8,
      "wer": 1.0,
-     "live": 8.3,
-     "wps": 1.74,
-     "audio_s": 1.72,
-     "cpu_s": 6.9,
-     "heard": "VINNEX MON!",
+     "live": 9.2,
+     "wps": 1.44,
+     "audio_s": 2.08,
+     "cpu_s": 9.1,
+     "heard": "VINAT MON!",
      "bad": false,
      "listen": {
-      "human": 5.0,
-      "energy": 6.0,
-      "timing": 5.5,
-      "overall": 5.0,
-      "note": "Most natural sounding of the three, though still clearly TTS.",
-      "model": "gemini-3.5-flash-lite"
+      "human": 2.0,
+      "energy": 3.0,
+      "timing": 2.0,
+      "overall": 2.0,
+      "note": "The unnatural pause in the middle of the word is a major failure in timing.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
      "k": 3,
      "temp": 1.0,
-     "wer": 1.0,
-     "live": 6.4,
-     "wps": 1.39,
-     "audio_s": 2.16,
-     "cpu_s": 6.7,
-     "heard": "VINEX MON!",
-     "bad": false
+     "wer": 1.667,
+     "live": 9.4,
+     "wps": 1.67,
+     "audio_s": 1.8,
+     "cpu_s": 8.3,
+     "heard": "With the mod of Smorn",
+     "bad": true
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 1.0,
-     "live": 6.5,
-     "wps": 2.03,
-     "audio_s": 1.48,
-     "cpu_s": 7.6,
-     "heard": "Vynx Mode",
+     "live": 6.7,
+     "wps": 1.88,
+     "audio_s": 1.6,
+     "cpu_s": 9.2,
+     "heard": "Why not mom?",
      "bad": false
     },
     {
      "k": 5,
      "temp": 0.85,
      "wer": 1.0,
-     "live": 5.5,
+     "live": 8.4,
      "wps": 1.79,
      "audio_s": 1.68,
-     "cpu_s": 5.8,
-     "heard": "Vynot's Mon.",
+     "cpu_s": 8.1,
+     "heard": "V-Knox Mon",
      "bad": false
     },
     {
      "k": 6,
      "temp": 0.95,
      "wer": 1.0,
-     "live": 6.9,
-     "wps": 1.63,
-     "audio_s": 1.84,
-     "cpu_s": 6.1,
-     "heard": "Fine, Axmon!",
+     "live": 8.7,
+     "wps": 1.44,
+     "audio_s": 2.08,
+     "cpu_s": 8.9,
+     "heard": "VINOC SMON",
      "bad": false
     },
     {
      "k": 7,
      "temp": 0.8,
-     "wer": 0.667,
-     "live": 8.0,
-     "wps": 1.53,
-     "audio_s": 1.96,
-     "cpu_s": 6.3,
-     "heard": "Vine Oxmon",
-     "bad": false,
-     "listen": {
-      "human": 3.5,
-      "energy": 4.0,
-      "timing": 4.5,
-      "overall": 4.0,
-      "note": "Slightly better separation of syllables, but still robotic.",
-      "model": "gemini-3.5-flash-lite"
-     }
+     "wer": 1.333,
+     "live": 9.4,
+     "wps": 1.5,
+     "audio_s": 2.0,
+     "cpu_s": 9.1,
+     "heard": "by toad next man",
+     "bad": false
     },
     {
      "k": 8,
      "temp": 1.0,
      "wer": 1.0,
-     "live": 5.7,
-     "wps": 1.74,
-     "audio_s": 1.72,
-     "cpu_s": 6.8,
-     "heard": "Vineox Mon.",
+     "live": 2.3,
+     "wps": 2.08,
+     "audio_s": 1.44,
+     "cpu_s": 7.8,
+     "heard": "VINOC's MON!",
      "bad": false
     },
     {
      "k": 9,
      "temp": 0.9,
      "wer": 1.0,
-     "live": 8.3,
-     "wps": 1.53,
-     "audio_s": 1.96,
-     "cpu_s": 6.2,
-     "heard": "Why not spawn?",
-     "bad": false
+     "live": 9.4,
+     "wps": 1.63,
+     "audio_s": 1.84,
+     "cpu_s": 8.4,
+     "heard": "VINOC SMON",
+     "bad": false,
+     "listen": {
+      "human": 5.2,
+      "energy": 5.5,
+      "timing": 7.8,
+      "overall": 6.2,
+      "note": "The best flow of the three; it has a slightly more natural weight to the delivery.",
+      "model": "gemini-3-flash-preview"
+     }
     }
    ]
   },
@@ -960,7 +962,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -1413,7 +1416,7 @@
    "kept": true
   }
  ],
- "listen_mean_picked": 8.31,
+ "listen_mean_picked": 8.44,
  "flagged": [
   1,
   2
