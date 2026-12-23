@@ -1,0 +1,104 @@
+{
+ "title": "WHAT IS HIS NAME?",
+ "badge": "CHRISTMAS",
+ "theme": {
+  "seed": 77
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "en": {
+   "ref": "uk_live",
+   "flag": "en",
+   "name": "ENGLAND",
+   "voice": "designed:uk_live"
+  },
+  "fr": {
+   "ref": "fr",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "de": {
+   "ref": "de",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  },
+  "is": {
+   "ref": "is",
+   "flag": "is",
+   "name": "ICELAND",
+   "voice": "designed:is"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "snowy town square at night with a big Christmas tree; NOT the courtroom. 15 s length test + a question anyone can answer about their own country"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "His name is SANTA. Everybody knows that!",
+   "tts": "[happy] his name is santa. everybody knows that!"
+  },
+  {
+   "who": "en",
+   "text": "Father Christmas, ACTUALLY.",
+   "tts": "father christmas, actually."
+  },
+  {
+   "who": "fr",
+   "text": "PÈRE NOËL!",
+   "tts": "[dramatic] pair no-ell!"
+  },
+  {
+   "who": "de",
+   "text": "WEIHNACHTSMANN!",
+   "tts": "[angry] vye-nahkts-mahn!"
+  },
+  {
+   "who": "us",
+   "text": "...bless you.",
+   "tts": "...bless you.",
+   "punch": true
+  },
+  {
+   "who": "is",
+   "text": "I've got THIRTEEN of them!",
+   "tts": "[happy] i've got thirteen of them!"
+  },
+  {
+   "who": "us",
+   "text": "...okay, what do YOU call him?",
+   "tts": "...okay, what do you call him?",
+   "punch": true
+  }
+ ],
+ "captions": {
+  "youtube": "father christmas, père noël, weihnachtsmann, and iceland has thirteen of them\nai voices\n#countryballs #santa #christmas #shorts",
+  "instagram": "usa was so sure about this one. germany says weihnachtsmann, france says père noël and iceland has 13 of them\nai voices\n#countryballs #santa #christmas",
+  "tiktok": "usa thought everybody calls him santa. ai voices #countryballs #santa #christmas #storytime"
+ },
+ "facts": [
+  "Father Christmas in the UK (Kyiv Post; Lingoda; Preply)",
+  "Père Noël in France (Dictionary.com; Mental Floss; Lingoda)",
+  "Weihnachtsmann in much of Germany (Dictionary.com; Mental Floss; Lingoda)",
+  "Iceland has 13 Yule Lads (Smithsonian; History UK), see xmas_yulelads"
+ ],
+ "yt_title": "germany's name for santa sounds like a sneeze 🎅 #countryballs",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "first_comment": "what's santa called in your country?"
+}
