@@ -297,6 +297,17 @@ export function poseBall(ch, p) {
   setFace(ch, mood, mood2 || mood, mk, look, talk, blink, t);
 }
 
+// squash-and-stretch acting: hits = [[time, height], ...] = crouch, jump stretched, land squashed; talk makes the body bounce and sway with the voice
+export function act(t, { hits = [], talk = 0, seed = 0, sway = 0.05 } = {}) {
+  let hop = 0, sq = 0; const A = 0.36;
+  for (const [t0, h] of hits) { const u = t - t0, a = Math.min(1, 0.55 + h);
+    if (u > -0.13 && u <= 0) sq -= 0.17 * a * Math.sin(Math.PI * (u + 0.13) / 0.13 * 0.5);
+    else if (u > 0 && u < A) { const k = u / A; hop += h * 4 * k * (1 - k); sq += 0.15 * a * Math.abs(1 - 2 * k) - (k < 0.12 ? 0.17 * a * (1 - k / 0.12) : 0); }
+    else if (u >= A && u < A + 0.55) { const v = u - A; sq -= 0.2 * a * Math.exp(-v * 9) * Math.cos(v * 24); } }
+  const on = Math.min(1, talk * 1.6);
+  return { hop, sq: sq + 0.045 * on * Math.sin(t * 19 + seed), lean: sway * on * Math.sin(t * 7.5 + seed) };
+}
+
 // ------------------------------------------------------------ hats & accessories (attach to ch.body, scaled by R)
 export function santaHat(ch, o = {}) {
   const g = new THREE.Group(); const red = toon(o.color ?? 0xd6262e), wh = toon(0xf7f5f0);

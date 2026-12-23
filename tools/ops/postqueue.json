@@ -1012,6 +1012,38 @@
    "slug": "xmas_whatif_kfc",
    "status": "claude_native_yt_pending",
    "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "slug": "xmas_scone1",
+   "status": "scheduled_buffer:6b2b641cc966e5f43c10c3c6",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "slug": "xmas_scone2",
+   "status": "scheduled_buffer:6b2b641cc966e5f43c10c3c8",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "slug": "xmas_scone2",
+   "status": "scheduled_buffer:6b2b641d26d3a0dbe56d607a",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "slug": "xmas_scone1",
+   "status": "claude_native_yt_pending",
+   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
   }
  ],
  "tt_used": [

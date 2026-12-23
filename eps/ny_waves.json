@@ -45,12 +45,12 @@
   },
   {
    "who": "br",
-   "text": "White for PEACE. Seven waves, seven WISHES!",
+   "text": "White for peace. Seven waves, seven WISHES!",
    "tts": "[happy] white for peace. seven waves, seven wishes!"
   },
   {
    "who": "us",
-   "text": "I look like a COTTON SWAB.",
+   "text": "I look like a COTTON swab.",
    "tts": "i look like a cotton swab.",
    "punch": true
   },
@@ -61,12 +61,12 @@
   },
   {
    "who": "us",
-   "text": "...okay, this is FUN. I wish for a BIGGER one!",
+   "text": "...okay, this is fun. I wish for a BIGGER one!",
    "tts": "...okay, this is fun. i wish for a bigger one!"
   },
   {
    "who": "br",
-   "text": "...you used number SEVEN on THAT.",
+   "text": "...you used number SEVEN on that.",
    "tts": "...you used number seven on that.",
    "punch": true
   },

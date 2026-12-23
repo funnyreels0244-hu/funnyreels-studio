@@ -22,7 +22,7 @@ export default {
       { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'st', br: true, A: b(6, 12.0), B: { d: 10.8 }, snap: true, punch: [{ t: Wd(1, /BEACH/) - 0.03, z: 1.07 }] },
       { t0: S(2) - 0.05, t1: S(3) - 0.05, set: 'st', A: u(2, 9.2), B: { d: 8.0 }, snap: true, punch: [{ t: Wd(2, /DECEMBER/) - 0.03, z: 1.08, kick: 0.05 }] },
       { t0: S(3) - 0.05, t1: S(4) - 0.05, set: 'st', br: true, sun: true, A: { ...b(-6, 14.5), pivot: [BR[0] + 0.3, 2.6, BR[1]], sy: 1080 }, B: { d: 13.2 }, snap: true },
-      { t0: S(4) - 0.05, t1: S(5) - 0.38, set: 'st', br: true, sun: true, A: b(4, 10.6), B: { d: 9.6 }, snap: true, punch: [{ t: Wd(4, /WAVES/) - 0.03, z: 1.06 }] },
+      { t0: S(4) - 0.05, t1: S(5) - 0.38, set: 'st', br: true, sun: true, A: b(4, 10.6), B: { d: 9.6 }, snap: true, punch: [{ t: Wd(4, /waves/) - 0.03, z: 1.06 }] },
       { t0: S(5) - 0.38, t1: EN(5) + 0.04, set: 'st', A: u(0, 9.6), B: { d: 8.0 }, snap: true },
       { t0: EN(5) + 0.04, t1: S(7) - 0.14, set: 'st', jump: true, A: u(-2, 11.4), B: { d: 10.4 }, snap: true, punch: [{ t: Wd(6, /NEIGHBORS/) - 0.03, z: 1.06 }] },
       { t0: S(7) - 0.14, t1: S(8) - 0.05, set: 'st', fun: true, A: { ...u(4, 10.0), el: 8 }, B: { d: 8.8 }, snap: true, punch: [{ t: Wd(7, /BIGGER/) - 0.03, z: 1.06 }] },
