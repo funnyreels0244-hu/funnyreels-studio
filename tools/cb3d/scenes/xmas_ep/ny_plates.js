@@ -53,12 +53,12 @@ export default {
       // sofa: wedged on the sill while Italy shouts, then falls next to USA
       s.sofa.visible = !!sh.itOn || !!sh.sofaOn;
       if (sh.itOn) { const p = smooth(c.W(9, /used/), E(9) + 0.05, t); s.sofa.position.set(6.35 - 0.3 * p, 4.35, 0.2 + 0.5 * p); s.sofa.rotation.set(0.25 * p, -0.35, -0.12); s.sofa.scale.setScalar(0.72); }
-      else if (sh.sofaOn) { const k = clamp((t - (this.LAND - 0.42)) / 0.42); s.sofa.visible = k > 0; const b = land > 0 ? 0.35 * Math.exp(-land * 7) * Math.abs(Math.sin(land * 14)) : 0; s.sofa.position.set(4.35, 8 * (1 - k * k) + b, 1.0); s.sofa.rotation.set(0, -0.2, 0.35 * (1 - k)); s.sofa.scale.setScalar(1.0); }
-    } else { s.en.root.visible = true; const say = c.talk('en', t); K.poseBall(s.en, { x: -0.25, z: 0.95, mood: 'sad', talk: say, t, look: { x: t < S(7) ? 0.5 : 0, y: -0.4 }, blink: c.blink(t, [S(7) - 0.15]) }); s.broom.rotation.z = -0.16 + 0.03 * Math.sin(t * 2); }
+      else if (sh.sofaOn) { const k = clamp((t - (this.LAND - 0.42)) / 0.42); s.sofa.visible = k > 0; const b = land > 0 ? 0.35 * Math.exp(-land * 7) * Math.abs(Math.sin(land * 14)) : 0; s.sofa.position.set(4.6, 8 * (1 - k * k) + b, 1.0); s.sofa.rotation.set(0, -0.2, 0.35 * (1 - k)); s.sofa.scale.setScalar(1.0); }
+    } else { s.en.root.visible = true; const say = c.talk('en', t); K.poseBall(s.en, { x: -0.25, z: 0.95, mood: 'sad', talk: say, t, look: { x: t < S(7) ? 0.5 : 0, y: -0.4 }, blink: c.blink(t, [S(7) - 0.15]) }); const dr = clamp((t - E(7) - 0.12) / 0.32), dq = dr * dr; s.broom.rotation.z = K.lerp(-0.16 + 0.03 * Math.sin(t * 2), -1.5, dq) + (dr >= 1 ? 0.07 * Math.exp(-(t - E(7) - 0.44) * 9) * Math.abs(Math.sin((t - E(7) - 0.44) * 20)) : 0); }
   },
   overlay(t, s, c, sh) {
     const S = c.S, i = c.lineAt(t); K.snow(t, 0.75, 90);
-    if (t < 1.6) K.hookText(['USA MOVED TO', '*THE WRONG STREET*'], { y: 290, size: 100, a: 1 - smooth(1.45, 1.6, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
+    if (t < 1.6) K.hookText(["THEY'RE THROWING", '*PLATES AT USA*'], { y: 290, size: 112, a: 1 - smooth(1.45, 1.6, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (i === 5 && t > c.W(5, /plates/)) K.stamp('IT MEANS LOVE', t, c.W(5, /plates/), { y: 300, size: 124, rot: -5, sub: 'REAL DANISH NEW YEAR TRADITION' });
     if (i === 7 && sh.set === 'en') K.stamp('0 PLATES', t, S(7) + 0.1, { y: 310, size: 150, rot: -5, sub: 'ENGLAND' });
     if (i === 3 && sh.copOn && t > c.W(3, /TWO/)) K.stamp('x2', t, c.W(3, /TWO/), { y: 320, size: 170, rot: -5 });

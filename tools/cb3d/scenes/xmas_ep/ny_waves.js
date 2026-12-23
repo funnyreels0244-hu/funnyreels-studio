@@ -41,7 +41,7 @@ export default {
     else { const inn = sh.br && i === 1 ? easeOut(clamp((t - (S(1) - 0.05)) / 0.4)) : 1, x = BR[0] + 4 * (1 - inn); K.poseBall(s.br, { x, z: BR[1], y: LV + 0.06 + bob, mood: i === 8 ? 'neutral' : 'happy', talk: c.talk('br', t), t, look: { x: i === 8 ? 0.5 : -0.25, y: i === 8 ? 0.3 : 0 }, lean: 0.09 * Math.sin(t * 2.6 + 0.6), blink: c.blink(t, [S(3) + 0.8, S(4) + 1.4]) }); s.board.position.set(x, LV + 0.04 + bob, BR[1] + 0.25); s.board.rotation.z = 0.09 * Math.sin(t * 2.6 + 0.6); }
     // waves roll in from the right and pass under / over USA
     this.W.forEach(([w, z], k) => { const q = t - w, o = s.wv[k]; o.visible = !sh.br && q > -0.5 && q < 0.75; if (!o.visible) return; o.position.set(US[0] + 0.55 - q * 6.2, LV - 0.45, US[1] - 0.25); o.scale.setScalar(z * 0.92); o.scale.y = z * 0.92 * (1 + 0.08 * Math.sin(t * 9 + k)); });
-    const g = clamp((t - (E(9) - 0.55)) / (T - E(9) + 0.55)); s.big.visible = !!sh.giant && g > 0; if (s.big.visible) { const y = easeOut(clamp(g / 0.55)), f = smooth(0.62, 1, g); s.big.scale.set(3.0, 3.6 * y, 1); s.big.position.set(US[0] + 4.6 - 3.8 * f, LV - 0.5, US[1] - 1.2 + 1.2 * f); s.big.rotation.z = 0.12 * f; }
+    const g = clamp((t - (E(9) - 0.55)) / (T - E(9) + 0.55)); s.big.visible = !!sh.giant && g > 0; if (s.big.visible) { const y = easeOut(clamp(g / 0.55)), f = smooth(0.62, 1, g); s.big.scale.set(3.0, 3.6 * y, 1); s.big.position.set(US[0] + 4.6 - 3.8 * f, LV - 0.5, US[1] - 1.2 + 1.2 * f); s.big.rotation.z = 0.05 * Math.sin(t * 5) * (1 - f) + 0.38 * f; s.big.scale.x = 3.0 * (1 + 0.05 * Math.sin(t * 6)); s.big.position.y += 0.18 * Math.sin(t * 5.5) * (1 - f); }
   },
   bubble(i, sh) { return i === 10 ? { yb: 1050, cx: 430, tail: false } : null; },
   under(t, s, c, sh) {
@@ -54,7 +54,7 @@ export default {
     if (i === 3 && t > c.W(3, /SUMMER/) - 0.1) K.stamp('SUMMER', t, c.W(3, /SUMMER/) - 0.1, { y: 300, size: 160, rot: -5, sub: 'DECEMBER IN BRAZIL · REAL' });
     if (i === 4 && t > c.W(4, /seven/)) K.stamp('7 WAVES, 7 WISHES', t, c.W(4, /seven/), { y: 300, size: 104, rot: -5, sub: 'REAL BRAZILIAN NEW YEAR TRADITION' });
     if ((sh.jump || sh.fun) && t < S(8)) { const n = this.num(t), l = this.W.slice(1).reduce((a, w) => Math.max(a, t >= w[0] ? bump(t, w[0], 0.25) : 0), 0); K.chip(`WAVE ${n} / 7`, 540, 300, { bg: '#fff6e0', size: 78, rot: -0.04, s: 1 + 0.16 * l }); }
-    if (sh.giant && t > c.W(9, /jump/)) K.stamp('TOMORROW: SCOTLAND', t, c.W(9, /jump/), { y: 300, size: 98, rot: -5, sub: "NEW YEAR'S EVE · THE FINALE" });
+    if (sh.giant && t > E(10) - 0.15) K.stamp('TOMORROW: SCOTLAND', t, E(10) - 0.15, { y: 300, size: 98, rot: -5, sub: "NEW YEAR'S EVE · THE FINALE" });
     if (i === 5) for (let k = 0; k < 2; k++) K.drawSweat(310 + k * 460, 1000 + 60 * clamp((t - S(5)) / 1.2), 1.1);
   },
 };

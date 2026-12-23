@@ -12,7 +12,7 @@ export default {
     const us = c.ball('us'), es = c.ball('es'), jp = c.ball('jp'); Q.partyHat(es);
     const g = [0.04, E(1) + 0.1, E(2) + 0.02, E(2) + 0.3, S(3) + 0.72, E(3) + 0.06, S(4) + 0.3, S(4) + 0.62, E(4) + 0.04, E(5) - 0.35, E(5) + 0.06, S(6) - 0.12];
     this.G = g; this.B = [E(1) + 0.03, E(2), S(3) + 0.7, E(3) + 0.03, S(4) + 0.6, E(4), E(5) + 0.05, S(10) - 0.4, E(11) + 0.1];
-    return { st, tower, us, es, jp, bunch: c.add(st, Q.grapeBunch(), 0, 0, 0), bell: c.add(st, Q.templeBell(), -5.35, 0, 0.4), gr: g.map(() => c.add(st, Q.grape(0.2), 0, 0, 0)), last: c.add(st, Q.grape(0.22), 0, 0, 0), pop: c.add(st, Q.grape(0.2), 0, 0, 0) };
+    return { st, tower, us, es, jp, bunch: c.add(st, Q.grapeBunch(), 0, 0, 0), bell: c.add(st, Q.templeBell(), -5.35, 0, 0.4), gr: g.map(() => c.add(st, Q.grape(0.2), 0, 0, 0)), last: c.add(st, Q.grape(0.22), 0, 0, 0), pop: Array.from({ length: 11 }, () => c.add(st, Q.grape(0.22), 0, 0, 0)) };
   },
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W; this.T = T;
@@ -37,20 +37,20 @@ export default {
   pose(t, s, c, sh) {
     const S = c.S, E = c.EN, i = Math.max(0, c.lineAt(t)), n = this.count(t), T = this.T; const isU = !sh.es && !sh.jp;
     const ring = Math.max(0, ...this.B.map(b => t > b ? Math.exp(-(t - b) * 2.2) * Math.sin((t - b) * 11) : 0)); s.tower.userData.ring(ring); s.bell.userData.ring(Math.max(0, ...this.B.slice(7).map(b => t > b ? Math.exp(-(t - b) * 1.5) * Math.sin((t - b) * 6) : 0)));
-    const fill = clamp((n - 1) / 11), last = this.G.reduce((a, g) => t >= g ? Math.max(a, bump(t, g, 0.25)) : a, 0);
+    const spit = clamp((t - c.W(8, /GRAPES/)) / 0.3); const fill = clamp((n - 1) / 11) * (1 - 0.85 * spit), last = this.G.reduce((a, g) => t >= g ? Math.max(a, bump(t, g, 0.25)) : a, 0);
     s.us.root.visible = isU || !!sh.jp && false; s.es.root.visible = !!sh.es; s.jp.root.visible = !!sh.jp; s.bunch.visible = !!sh.es;
-    if (isU) { K.poseBall(s.us, { x: US[0], z: US[1], mood: ['shock', 'shock', 'smug', 'shock', 'nervous', 'shock', 'happy', 'happy', 'angry', 'angry', 'shock', 'sad'][i], talk: c.talk('us', t), t, look: i === 0 ? { x: 0.8, y: 0.1 } : i === 4 ? { x: 0.8, y: 0.7 } : sh.end ? { x: t < S(11) ? -0.9 : 0, y: 0 } : { x: 0, y: 0 }, hop: 0.12 * last + (i === 6 ? 0.4 * Math.abs(Math.sin((t - S(6)) * 7)) : 0), blink: c.blink(t, [S(2) + 0.7, S(8) - 0.04, S(11) - 0.2]) });
-      const w = 1 + 0.3 * fill + 0.05 * last; s.us.sq.scale.x *= w; s.us.sq.scale.z *= w; s.us.sq.scale.y *= 1 + 0.04 * fill; }
+    if (isU) { K.poseBall(s.us, { x: US[0], z: US[1], mood: ['shock', 'shock', 'smug', 'shock', 'nervous', 'shock', 'happy', 'happy', 'angry', 'angry', 'shock', 'sad'][i], talk: c.talk('us', t), t, look: i === 0 ? { x: 0.8, y: 0.1 } : i === 4 ? { x: 0.8, y: 0.7 } : sh.end ? { x: t < S(11) ? -0.9 : 0, y: 0 } : { x: 0, y: 0 }, hop: 0.24 * last + (i === 6 ? 0.4 * Math.abs(Math.sin((t - S(6)) * 7)) : 0), blink: c.blink(t, [S(2) + 0.7, S(8) - 0.04, S(11) - 0.2]) });
+      const w = 1 + 0.5 * fill + 0.09 * last + (i === 4 ? 0.02 * Math.sin(t * 38) : 0); s.us.sq.scale.x *= w; s.us.sq.scale.z *= w; s.us.sq.scale.y *= 1 + 0.04 * fill; }
     if (sh.es) { const thr = this.G.reduce((a, g) => Math.max(a, bump(t, g - 0.3, 0.3)), 0); K.poseBall(s.es, { x: ES[0], z: ES[1], mood: i === 7 ? 'neutral' : i === 9 ? 'smug' : 'happy', talk: c.talk('es', t), t, look: { x: i === 7 || i === 9 ? -0.3 : -0.8, y: 0 }, lean: 0.2 * thr, hop: i === 7 ? 0 : 0.12 * Math.abs(Math.sin(t * 6)), blink: c.blink(t, [S(7) - 0.15, S(9) + 0.6]) }); s.bunch.position.set(ES[0] - 1.55, 1.75 + 0.06 * Math.sin(t * 7), ES[1] + 0.4); s.bunch.rotation.z = 0.12 * Math.sin(t * 5); s.bunch.scale.setScalar(1.0); }
     if (sh.jp) { const d = easeOut(clamp((t - (S(10) - 0.48)) / 0.2)); K.poseBall(s.jp, { x: JP[0], z: JP[1], mood: 'smug', talk: c.talk('jp', t), t, look: { x: i === 10 && t > c.W(10, /HUNDRED/) ? 0 : 0.6, y: 0 }, blink: c.blink(t, [S(10) - 0.1, S(10) + 1.6]) }); s.bell.position.y = 3.5 * (1 - d); } else s.bell.position.y = 0;
     // grapes fly from Spain (or off screen right) into USA's mouth
     this.G.forEach((g, k) => { const q = clamp((t - (g - 0.28)) / 0.28), p = s.gr[k]; p.visible = q > 0 && q < 1 && !sh.jp && t < S(7); if (!p.visible) return; const from = sh.es ? [ES[0] - 1.5, 1.5, ES[1] + 0.5] : [US[0] + 3.2, 2.6, US[1] + 1.2]; p.position.set(lerp(from[0], sh.es ? US[0] + 0.6 : US[0], q), lerp(from[1], 0.8, q) + 0.7 * Math.sin(Math.PI * q), lerp(from[2], US[1] + 1.05, q)); p.rotation.z = q * 8; });
     const lq = clamp((t - (T - 0.28)) / 0.28); s.last.visible = !!sh.end && lq > 0; s.last.position.set(lerp(US[0] + 3.2, US[0], lq), lerp(2.6, 0.8, lq) + 0.7 * Math.sin(Math.PI * lq), lerp(US[1] + 1.2, US[1] + 1.05, lq));
-    const pq = t - c.W(8, /GRAPES/); s.pop.visible = isU && i === 8 && pq > 0 && pq < 0.7; if (s.pop.visible) s.pop.position.set(US[0] + 1.4 * pq, 0.9 + 2.4 * pq - 4 * pq * pq, US[1] + 1.1 + 2.2 * pq);
+    s.pop.forEach((g, k) => { const pq = t - c.W(8, /GRAPES/) - 0.028 * k; g.visible = isU && i === 8 && pq > 0 && pq < 0.95; if (!g.visible) return; const a = (k * 2.399) % 6.283, v = 1.1 + (k % 4) * 0.45; g.position.set(US[0] + Math.cos(a) * v * 1.5 * pq, 0.9 + (2.0 + Math.sin(a) * 1.5) * pq - 3.6 * pq * pq, US[1] + 1.15 + (3.2 + (k % 3) * 0.7) * pq); g.rotation.z = 9 * pq; });
   },
   overlay(t, s, c, sh) {
     const S = c.S, i = c.lineAt(t), n = this.count(t); K.snow(t, 0.75, 90);
-    if (t < 1.5) K.hookText(['NIGHT 3:', '*SPAIN MOVES IN*'], { y: 290, size: 112, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
+    if (t < 1.5) K.hookText(['EAT 12 GRAPES OR', '*LOSE YOUR LUCK*'], { y: 290, size: 108, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t >= 1.5 && t < S(7) - 0.42) { const l = this.G.reduce((a, g) => Math.max(a, t >= g ? bump(t, g, 0.25) : 0), 0); K.chip(`${n} / 12 GRAPES`, 540, 330, { bg: n >= 12 ? '#9bc53d' : '#fff6e0', size: 74, rot: -0.04, s: 1 + 0.18 * l }); }
     if (i === 4) for (let k = 0; k < 3; k++) K.drawSweat(300 + k * 240, 1010 + (k % 2) * 60 + 70 * clamp((t - S(4)) / 1.2), 1.1);
     if (i === 9 && t > c.W(9, /THIRTIETH/) - 0.5) { const q = easeOut(clamp((t - c.W(9, /THIRTIETH/) + 0.5) / 0.15)); K.chip('THE GRAPE REHEARSAL', 540, 270, { bg: '#c60b1e', fg: '#fff', size: 84, rot: -0.05, s: q }); K.chip('REAL · MADRID, DEC 30', 540, 400, { bg: '#1a1420', fg: '#ffd23f', size: 52, rot: -0.05, s: q }); }
