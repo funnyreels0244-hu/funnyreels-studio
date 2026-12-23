@@ -132,7 +132,7 @@
      "slug": "xmas_scone1",
      "title": "Scotland's Christmas Day heist, part 1 (Country Court, Judge France)",
      "scene": "courtroom + night card",
-     "status": "rendering"
+     "status": "scheduled"
     },
     {
      "slot": 2,
@@ -153,7 +153,7 @@
      "slug": "xmas_santanames",
      "title": "What is his real name? 16 s length test",
      "scene": "street",
-     "status": "voicing",
+     "status": "scheduled",
      "note": "takes YouTube 10:00 and Instagram 18:00; yulelads moves to Dec 26 10:00 on YouTube"
     }
    ]
@@ -166,7 +166,7 @@
      "slug": "xmas_scone2",
      "title": "England appeals the Christmas heist, part 2",
      "scene": "courtroom + photo card",
-     "status": "rendering",
+     "status": "scheduled",
      "note": "the straw goat idea is saved, not deleted"
     },
     {
@@ -181,7 +181,7 @@
      "slug": "ny_plates",
      "title": "USA's new neighbors, night 1: Denmark smashes plates",
      "scene": "street",
-     "status": "voicing",
+     "status": "scheduled",
      "note": "the Christmas Carol What if is saved, not deleted"
     }
    ]
@@ -194,7 +194,7 @@
      "slug": "ny_sofa",
      "title": "USA's new neighbors, night 2: Italy throws the sofa",
      "scene": "street",
-     "status": "voicing"
+     "status": "scheduled"
     }
    ]
   },
@@ -206,7 +206,7 @@
      "slug": "ny_grapes",
      "title": "Night 3: Spain, 12 grapes",
      "scene": "street",
-     "status": "rendering"
+     "status": "scheduled"
     }
    ]
   },
@@ -218,7 +218,7 @@
      "slug": "ny_bells",
      "title": "Night 4: Japan, 108 bells",
      "scene": "street",
-     "status": "rendering"
+     "status": "passed 8.6"
     }
    ]
   },
@@ -230,7 +230,7 @@
      "slug": "ny_waves",
      "title": "Night 5: Brazil, seven waves",
      "scene": "street",
-     "status": "voicing"
+     "status": "rendering"
     }
    ]
   },
@@ -242,7 +242,7 @@
      "slug": "ny_firstfoot",
      "title": "New Year's Eve finale: Scotland, first footing",
      "scene": "street",
-     "status": "voicing"
+     "status": "rendering"
     }
    ]
   }

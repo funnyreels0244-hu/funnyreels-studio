@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-23T04:59Z",
+ "updated": "2026-12-23T07:04Z",
  "tasks": [
   {
    "id": "comments_fast",
@@ -15,16 +15,16 @@
    "name": "USA moved to the wrong street: a new neighbor every night until New Year",
    "who": "Claude",
    "state": "doing",
-   "pct": 75,
-   "note": "All 6 nights written and built. Denmark 8.4 and being re-rendered, Italy, Spain, Japan rendering, Brazil and Scotland voicing."
+   "pct": 88,
+   "note": "Denmark 8.6, Italy 8.7, Spain 9.1 passed and scheduled Dec 26-28. Japan 8.6 waits on Brazil. Brazil 8.3 and Scotland 8.2 are being remade."
   },
   {
    "id": "heist",
    "name": "2-part Christmas heist: Scotland v England, then England appeals",
    "who": "Claude",
    "state": "doing",
-   "pct": 88,
-   "note": "Part 1 scored 9.4. Part 2 (was 8.0) is rendering with its new ending. Nothing scheduled until both pass 8.5."
+   "pct": 100,
+   "note": "Part 1 9.4, part 2 8.9. Part 1 posts Dec 25, part 2 Dec 26, both on TikTok Dec 26."
   },
   {
    "id": "posting_fix",
