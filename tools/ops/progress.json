@@ -7,16 +7,16 @@
    "name": "One-word question on every post + replies within 2 hours",
    "who": "Claude + Comments",
    "state": "doing",
-   "pct": 70,
-   "note": "Question list written, reply job moves from 5 to 8 checks a day. TikTok has no comment tool on our free routes."
+   "pct": 90,
+   "note": "Live: question posted on tonight's reel, reply job runs 8x a day. YouTube questions start after the 3 AM reset."
   },
   {
    "id": "newyear",
    "name": "USA moved to the wrong street: a new neighbor every night until New Year",
    "who": "Claude",
    "state": "doing",
-   "pct": 40,
-   "note": "Night 1 Denmark (8.9) and night 2 Italy (8.8) written and built, voices recording. Spain and Scotland next."
+   "pct": 55,
+   "note": "Night 1 Denmark rendering (voices 8.7). Night 2 Italy voicing. Night 3 Spain written (critic 8.7), built, voicing. Japan and Scotland next."
   },
   {
    "id": "heist",
