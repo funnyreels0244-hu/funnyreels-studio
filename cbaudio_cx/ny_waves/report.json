@@ -1,8 +1,8 @@
 {
  "engine": "turbo",
  "pick": "whisper gate + gemini listening score",
- "takes": 5,
- "takes_retake": 8,
+ "takes": 6,
+ "takes_retake": 10,
  "voices": {
   "us": "us",
   "br": "br"
@@ -155,26 +155,27 @@
       "model": "gemini-3.5-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 1,
    "who": "br",
    "tts": "[happy] happy new year! i brought the beach!",
    "text": "happy new year! i brought the beach!",
-   "heard": "Happy New Year. I brought the beach.",
+   "heard": "Happy New Year! I brought the beach.",
    "wer": 0.0,
-   "picked": 4,
+   "picked": 6,
    "pick_by": "listen",
    "listen": {
-    "human": 6.2,
-    "energy": 6.6,
-    "timing": 6.4,
-    "overall": 6.5,
-    "note": "Most fluid rhythm and best comedic punch on the final word.",
-    "model": "gemini-flash-latest"
+    "human": 9.2,
+    "energy": 9.0,
+    "timing": 9.2,
+    "overall": 9.1,
+    "note": "Excellent character voice. The enthusiasm for the beach is palpable and the timing is perfect for a cartoon short.",
+    "model": "gemini-3-flash-preview"
    },
-   "audio_s": 2.56,
+   "audio_s": 2.6,
    "takes": [
     {
      "k": 0,
@@ -183,7 +184,7 @@
      "live": 8.5,
      "wps": 2.57,
      "audio_s": 2.72,
-     "cpu_s": 7.8,
+     "cpu_s": 25.8,
      "heard": "Happy New Year. I brought the beach.",
      "bad": false
     },
@@ -194,16 +195,16 @@
      "live": 9.4,
      "wps": 2.87,
      "audio_s": 2.44,
-     "cpu_s": 7.1,
+     "cpu_s": 10.3,
      "heard": "Happy New Year, I brought the beach.",
      "bad": false,
      "listen": {
-      "human": 5.2,
-      "energy": 5.8,
-      "timing": 5.6,
-      "overall": 5.4,
-      "note": "Brighter pace and cartoon energy, though vocal texture remains somewhat processed.",
-      "model": "gemini-flash-latest"
+      "human": 8.5,
+      "energy": 8.2,
+      "timing": 8.7,
+      "overall": 8.4,
+      "note": "Punchy and fun. The timing on the 'BEACH' reveal is solid and fits the cartoon aesthetic well.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
@@ -213,7 +214,7 @@
      "live": 6.3,
      "wps": 2.5,
      "audio_s": 2.8,
-     "cpu_s": 8.0,
+     "cpu_s": 11.1,
      "heard": "Happy New Year! I brought the beach!",
      "bad": false
     },
@@ -224,16 +225,16 @@
      "live": 9.4,
      "wps": 2.54,
      "audio_s": 2.76,
-     "cpu_s": 7.8,
+     "cpu_s": 10.8,
      "heard": "Happy New Year. I brought the beach.",
      "bad": false,
      "listen": {
-      "human": 4.6,
+      "human": 6.5,
       "energy": 5.0,
-      "timing": 5.1,
-      "overall": 4.8,
-      "note": "Noticeable synthetic inflection with an unnatural pause before the second clause.",
-      "model": "gemini-flash-latest"
+      "timing": 7.0,
+      "overall": 6.0,
+      "note": "A bit stiff and lacks the festive energy needed for the line; sounds slightly like a standard text-to-speech output.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
@@ -243,16 +244,16 @@
      "live": 9.2,
      "wps": 2.73,
      "audio_s": 2.56,
-     "cpu_s": 7.5,
-     "heard": "Happy New Year. I brought the beach.",
+     "cpu_s": 10.5,
+     "heard": "Happy New Year! I brought the beach!",
      "bad": false,
      "listen": {
-      "human": 6.2,
-      "energy": 6.6,
-      "timing": 6.4,
-      "overall": 6.5,
-      "note": "Most fluid rhythm and best comedic punch on the final word.",
-      "model": "gemini-flash-latest"
+      "human": 8.2,
+      "energy": 7.8,
+      "timing": 8.5,
+      "overall": 8.1,
+      "note": "Good energy and clear delivery. It definitely feels more like a character performance than the first take.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
@@ -262,16 +263,16 @@
      "live": 9.4,
      "wps": 2.82,
      "audio_s": 2.48,
-     "cpu_s": 7.3,
+     "cpu_s": 10.3,
      "heard": "Happy New Year. I brought the beach.",
      "bad": false,
      "listen": {
-      "human": 5.3,
-      "energy": 5.5,
-      "timing": 5.5,
-      "overall": 5.3,
-      "note": "Clear articulation, though energy is relatively flat across both sentences.",
-      "model": "gemini-flash-latest"
+      "human": 7.8,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.6,
+      "note": "A bit more laid back and casual. It's a natural delivery but lacks the 'pop' of the other takes.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
@@ -281,16 +282,16 @@
      "live": 9.4,
      "wps": 2.69,
      "audio_s": 2.6,
-     "cpu_s": 7.4,
+     "cpu_s": 10.5,
      "heard": "Happy New Year! I brought the beach.",
      "bad": false,
      "listen": {
-      "human": 5.0,
-      "energy": 5.4,
-      "timing": 5.2,
-      "overall": 5.1,
-      "note": "Playful pitch choice, but the cadence feels slightly mechanical.",
-      "model": "gemini-flash-latest"
+      "human": 9.2,
+      "energy": 9.0,
+      "timing": 9.2,
+      "overall": 9.1,
+      "note": "Excellent character voice. The enthusiasm for the beach is palpable and the timing is perfect for a cartoon short.",
+      "model": "gemini-3-flash-preview"
      }
     },
     {
@@ -300,8 +301,30 @@
      "live": 8.8,
      "wps": 3.12,
      "audio_s": 2.24,
-     "cpu_s": 6.7,
+     "cpu_s": 9.7,
      "heard": "Happy New Year. I brought the beach.",
+     "bad": false
+    },
+    {
+     "k": 8,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 7.9,
+     "wps": 3.02,
+     "audio_s": 2.32,
+     "cpu_s": 9.9,
+     "heard": "Happy New Year. I brought the beach.",
+     "bad": false
+    },
+    {
+     "k": 9,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 6.7,
+     "wps": 2.61,
+     "audio_s": 2.68,
+     "cpu_s": 10.8,
+     "heard": "Happy new year. I brought the beach",
      "bad": false
     }
    ]
@@ -453,7 +476,8 @@
      "heard": "I'm freezing. It's December.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 3,
@@ -594,7 +618,8 @@
      "heard": "in Brazil December or summer.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 4,
@@ -743,7 +768,8 @@
      "heard": "White for peace. Seven waves, seven wishes.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 5,
@@ -892,7 +918,8 @@
      "heard": "I look like a cotton swab.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -1041,7 +1068,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 7,
@@ -1190,7 +1218,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 8,
@@ -1323,7 +1352,8 @@
      "heard": "Use number seven on that.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 9,
@@ -1472,7 +1502,8 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 10,
@@ -1621,10 +1652,11 @@
       "model": "gemini-3.5-flash-lite"
      }
     }
-   ]
+   ],
+   "kept": true
   }
  ],
- "listen_mean_picked": 8.26,
+ "listen_mean_picked": 8.5,
  "flagged": [
   8
  ]
