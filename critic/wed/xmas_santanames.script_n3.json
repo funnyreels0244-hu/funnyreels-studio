@@ -1,0 +1,26 @@
+{
+ "score": 7.4,
+ "verdict": "A snappy and well-paced 16-second gag, but it relies on stale elementary-school trivia tropes and fails to execute a seamless loop back to line zero.",
+ "arguments_against": [
+  "The loop is clunky and grammatically disconnected: ending on '...is anything mine?' cutting into 'His name is Santa! Everybody knows that!' does not read as a natural, seamless continuation\u2014it sounds like an abrupt tape reset rather than an infinite conversational loop.",
+  "The educational twist is tired Reddit-tier trivia: almost every 17-year-old on TikTok already knows Sinterklaas, Hamburg steak etymology, and New Amsterdam; it lacks a genuinely surprising fresh angle to make it viral or share-worthy.",
+  "Line 4 breaks the dialogue rhythm and question constraint mid-script ('...from hamburg?'); punchlines delivered as trailing questions weaken comedic delivery compared to an assertive shutdown."
+ ],
+ "rule_breaks": [
+  "Rule 1 & 4: Line 8 ('...is anything mine?') does not seamlessly flow into Line 0 ('His name is santa. everybody knows that!'), failing the seamless audio-loop standard.",
+  "Rule 1: Line 4 ('...from hamburg?') includes an interrogative mid-script when questions are restricted strictly to the final beat."
+ ],
+ "missing_evidence": [
+  "Claim in line 3-4 implies hamburgers are not American; while the etymology derives from Hamburg, Germany (as sourced), culinary historians credit the modern hamburger sandwich to late 19th-century America (Library of Congress; Smithsonian). The script conflates the name with the dish's origin without sourcing the food itself."
+ ],
+ "fixes_for_9_5": [
+  "Rewrite Line 8 to set up a seamless phonetic and contextual loop, e.g., '[whining] fine, but you cannot steal my favorite holiday icon\u2014' looping directly into Line 0: '[happy] his name is santa!'",
+  "Change Line 4 from a weak question to a flat, deadpan statement: 'hamburg, germany. nice try.' to obey the mid-script question restriction and punch harder.",
+  "Replace the overdone New Amsterdam trope with a sharper, lesser-known twist on Santa (e.g., St. Nicholas being born in modern-day Patara, Turkey) to give teens actual shareable trivia."
+ ],
+ "can_argue_further": true,
+ "_model": "gemini-3.7-flash",
+ "_doc": "tools/wedcritic/scripts/xmas_santanames.script.md",
+ "_kind": "script",
+ "_tag": "n3"
+}
