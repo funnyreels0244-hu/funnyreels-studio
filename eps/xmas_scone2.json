@@ -109,6 +109,12 @@
    "text": "Go on then, pal. Appeal AGAIN.",
    "tts": "[chuckle] go on then, pal. appeal again.",
    "note": "Scotland winks; chip YOU PICK THE NEXT CASE. Cut to frame 0: England appeals again"
+  },
+  {
+   "who": "en",
+   "text": "I APPEAL!",
+   "tts": "[angry] i appeal!",
+   "note": "frame 0: England slams papers down. Title: ENGLAND APPEALS THE CHRISTMAS HEIST"
   }
  ],
  "captions": {
@@ -130,6 +136,7 @@
   6,
   7,
   9,
-  11
+  11,
+  12
  ]
 }

@@ -46,6 +46,7 @@ function drawLineBubble(t, sh) {
   const l = L[i]; if (t > l.end + 0.6) return; if (i + 1 < L.length && t >= L[i + 1].start - 0.05) return;
   if (sh.noBubble && sh.noBubble.includes(i)) return;
   const ch = c.balls[l.who]; const on = ch && ch.root.visible;
+  if (!on && t > l.end + 0.05) return;
   const o = { wt: l.wt.map(w => l.start + w), size: 58, ...(EP.bubble ? EP.bubble(i, sh, t) || {} : {}) };
   if (o.skip) return;
   if (!on) { o.tail = false; o.name = o.name || (PLAN.cast[l.who] || {}).name || l.who.toUpperCase(); }

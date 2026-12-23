@@ -88,3 +88,12 @@ export function templeBell() {   // big bronze bell in a wooden frame
   const b = new THREE.Group(); b.position.y = 3.6; const br = toon(0x6f8f7c, { side: THREE.DoubleSide }); b.add(M(new THREE.LatheGeometry([[0, -0.35], [0.45, -0.4], [0.68, -0.65], [0.76, -1.2], [0.8, -2.1], [0.9, -2.45], [0.84, -2.5]].map(([x, y]) => new THREE.Vector2(x, y)), 36), br, { outline: 0.035 }));
   for (const y of [-0.95, -1.75]) { const q = M(new THREE.TorusGeometry(0.79, 0.035, 8, 40), toon(0x4f6d5c)); q.rotation.x = Math.PI / 2; q.position.y = y; b.add(q); } const loop = M(new THREE.TorusGeometry(0.16, 0.06, 8, 18), toon(0x4f6d5c), { outline: 0.015 }); loop.position.y = -0.2; b.add(loop); g.add(b); g.userData.ring = k => { b.rotation.z = 0.09 * k; }; return g;
 }
+export function burger() {
+  const g = new THREE.Group(); const lay = (r, h, y, c, sy = 1) => { const m = M(new THREE.CylinderGeometry(r, r, h, 28), toon(c), { outline: 0.02 }); m.position.y = y; m.scale.y = sy; g.add(m); };
+  lay(0.5, 0.16, 0.08, 0xd9923b); lay(0.55, 0.07, 0.2, 0x5fae3c); lay(0.5, 0.14, 0.3, 0x5a2f1a); lay(0.54, 0.05, 0.4, 0xf4bf2a);
+  const top = M(new THREE.SphereGeometry(0.52, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), toon(0xe0a04a), { outline: 0.02 }); top.scale.y = 0.72; top.position.y = 0.43; g.add(top);
+  for (let i = 0; i < 9; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.03, 8, 6), toon(0xfff3d6)); const a = i * 2.4, r = 0.1 + (i % 3) * 0.13; s.position.set(Math.cos(a) * r, 0.43 + 0.374 * Math.sqrt(1 - (r / 0.52) ** 2) + 0.005, Math.sin(a) * r); g.add(s); }
+  return g;
+}
+export function fries() { const g = new THREE.Group(); const r = rng(9), y = toon(0xf6cf4a); for (let i = 0; i < 16; i++) { const h = 0.75 + r() * 0.45; const f = M(rbox(0.12, h, 0.12, 0.02), y, { outline: 0.014 }); f.position.set(-0.36 + (i % 8) * 0.103, 0.55 + h / 2 - 0.1, (i < 8 ? -0.07 : 0.09)); f.rotation.z = (r() - 0.5) * 0.25; g.add(f); } const b = M(rbox(1.0, 0.85, 0.45, 0.08), toon(0x3b7dd8), { outline: 0.03 }); b.position.y = 0.43; g.add(b); const st = M(rbox(1.02, 0.16, 0.47, 0.03), toon(0xffffff)); st.position.y = 0.45; g.add(st); return g; }
+export function shopBag(c = 0xe85a9b) { const g = new THREE.Group(); const b = M(rbox(0.8, 0.95, 0.4, 0.04), toon(c), { outline: 0.03 }); b.position.y = 0.48; g.add(b); const h = M(new THREE.TorusGeometry(0.2, 0.035, 8, 20, Math.PI), toon(0xffffff), { outline: 0.012 }); h.position.y = 0.95; g.add(h); return g; }
