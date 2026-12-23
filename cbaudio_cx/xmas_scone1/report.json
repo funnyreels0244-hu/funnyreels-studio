@@ -156,7 +156,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 1,
@@ -305,121 +306,155 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 2,
    "who": "en",
-   "tts": "the police caught you red-handed!",
-   "text": "the police caught you red-handed!",
-   "heard": "The police caught you red-handed.",
+   "tts": "a policeman walked right up to you!",
+   "text": "a policeman walked right up to you!",
+   "heard": "A policeman walked right up to you.",
    "wer": 0.0,
-   "picked": 0,
+   "picked": 5,
    "pick_by": "listen",
    "listen": {
-    "human": 8.5,
-    "energy": 6.5,
-    "timing": 8.5,
-    "overall": 7.8,
-    "note": "Most natural timing and vocal nuance while keeping the intended neutral delivery.",
-    "model": "gemini-3.6-flash"
+    "human": 6.4,
+    "energy": 5.8,
+    "timing": 6.2,
+    "overall": 6.3,
+    "note": "Best emphasis on 'RIGHT' and fits the neutral cartoon tone well.",
+    "model": "gemini-3.8-flash"
    },
-   "audio_s": 2.14,
+   "audio_s": 2.18,
    "takes": [
     {
      "k": 0,
      "temp": 0.85,
      "wer": 0.0,
-     "live": 6.5,
-     "wps": 2.8,
-     "audio_s": 2.14,
-     "cpu_s": 6.5,
-     "heard": "The police caught you red-handed.",
-     "bad": false,
-     "listen": {
-      "human": 8.5,
-      "energy": 6.5,
-      "timing": 8.5,
-      "overall": 7.8,
-      "note": "Most natural timing and vocal nuance while keeping the intended neutral delivery.",
-      "model": "gemini-3.6-flash"
-     }
+     "live": 8.2,
+     "wps": 2.99,
+     "audio_s": 2.34,
+     "cpu_s": 18.2,
+     "heard": "A policeman walked right up to you.",
+     "bad": false
     },
     {
      "k": 1,
      "temp": 0.95,
      "wer": 0.0,
-     "live": 9.1,
-     "wps": 3.16,
-     "audio_s": 1.9,
-     "cpu_s": 6.1,
-     "heard": "The police caught you red-handed.",
+     "live": 9.0,
+     "wps": 3.33,
+     "audio_s": 2.1,
+     "cpu_s": 6.3,
+     "heard": "A policeman walked right up to you.",
      "bad": false,
      "listen": {
-      "human": 7.5,
+      "human": 5.9,
       "energy": 5.5,
-      "timing": 7.5,
-      "overall": 6.5,
-      "note": "Clear British accent with a neutral tone, though slightly understated.",
-      "model": "gemini-3.6-flash"
+      "timing": 5.7,
+      "overall": 5.8,
+      "note": "Smooth read, slightly dragged out at the end.",
+      "model": "gemini-3.8-flash"
      }
     },
     {
      "k": 2,
      "temp": 0.8,
      "wer": 0.0,
-     "live": 6.7,
-     "wps": 3.23,
-     "audio_s": 1.86,
-     "cpu_s": 6.1,
-     "heard": "The police caught you red-handed.",
-     "bad": false,
-     "listen": {
-      "human": 7.0,
-      "energy": 5.0,
-      "timing": 7.0,
-      "overall": 6.0,
-      "note": "A bit flat and monotonous, lacking character flair.",
-      "model": "gemini-3.6-flash"
-     }
+     "live": 8.6,
+     "wps": 3.15,
+     "audio_s": 2.22,
+     "cpu_s": 6.3,
+     "heard": "A policeman walked right up to you.",
+     "bad": false
     },
     {
      "k": 3,
      "temp": 1.0,
      "wer": 0.0,
-     "live": 7.4,
-     "wps": 2.97,
-     "audio_s": 2.02,
-     "cpu_s": 6.3,
-     "heard": "The police caught you red-handed.",
+     "live": 9.6,
+     "wps": 3.76,
+     "audio_s": 1.86,
+     "cpu_s": 5.7,
+     "heard": "A policeman walked right up to you.",
      "bad": false,
      "listen": {
-      "human": 6.8,
+      "human": 5.2,
       "energy": 4.8,
-      "timing": 6.8,
-      "overall": 5.5,
-      "note": "Low energy and slightly stiff inflection at the end.",
-      "model": "gemini-3.6-flash"
+      "timing": 5.0,
+      "overall": 5.0,
+      "note": "Rushed ending with a slightly flat delivery.",
+      "model": "gemini-3.8-flash"
      }
     },
     {
      "k": 4,
      "temp": 0.9,
      "wer": 0.0,
-     "live": 6.2,
-     "wps": 3.16,
+     "live": 9.4,
+     "wps": 3.68,
      "audio_s": 1.9,
-     "cpu_s": 5.9,
-     "heard": "The police caught you red-handed.",
+     "cpu_s": 5.8,
+     "heard": "A policeman walked right up to you.",
      "bad": false,
      "listen": {
-      "human": 8.0,
-      "energy": 6.0,
-      "timing": 8.0,
-      "overall": 7.0,
-      "note": "Decent clarity with subtle emphasis on red-handed.",
-      "model": "gemini-3.6-flash"
+      "human": 5.5,
+      "energy": 5.2,
+      "timing": 5.4,
+      "overall": 5.3,
+      "note": "Decent flow, though mildly synthetic in cadence.",
+      "model": "gemini-3.8-flash"
      }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 10.0,
+     "wps": 3.21,
+     "audio_s": 2.18,
+     "cpu_s": 6.2,
+     "heard": "A policeman walked right up to you.",
+     "bad": false,
+     "listen": {
+      "human": 6.4,
+      "energy": 5.8,
+      "timing": 6.2,
+      "overall": 6.3,
+      "note": "Best emphasis on 'RIGHT' and fits the neutral cartoon tone well.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.4,
+     "audio_s": 2.06,
+     "cpu_s": 6.1,
+     "heard": "A policeman walked right up to you.",
+     "bad": false,
+     "listen": {
+      "human": 5.8,
+      "energy": 5.4,
+      "timing": 5.6,
+      "overall": 5.6,
+      "note": "Clear articulation, but features a minor hesitation before 'right'.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.15,
+     "audio_s": 2.22,
+     "cpu_s": 6.2,
+     "heard": "A policeman walked right up to you.",
+     "bad": false
     }
    ]
   },
@@ -570,7 +605,8 @@
       "model": "gemini-3.6-flash"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 4,
@@ -711,7 +747,8 @@
      "heard": "As friends, I respect this.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 5,
@@ -827,7 +864,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 6,
@@ -960,7 +998,8 @@
      "heard": "Hey about that, it's in two bits.",
      "bad": false
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 7,
@@ -1109,7 +1148,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 8,
@@ -1217,7 +1257,8 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   },
   {
    "i": 9,
@@ -1366,9 +1407,10 @@
       "model": "gemini-3-flash-preview"
      }
     }
-   ]
+   ],
+   "kept": true
   }
  ],
- "listen_mean_picked": 8.6,
+ "listen_mean_picked": 8.45,
  "flagged": []
 }
