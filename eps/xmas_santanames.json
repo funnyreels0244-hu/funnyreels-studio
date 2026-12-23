@@ -29,16 +29,16 @@
    "name": "GERMANY",
    "voice": "designed:de"
   },
-  "is": {
-   "ref": "is",
-   "flag": "is",
-   "name": "ICELAND",
-   "voice": "designed:is"
+  "nl": {
+   "ref": "nl",
+   "flag": "nl",
+   "name": "NETHERLANDS",
+   "voice": "designed:nl"
   }
  },
  "v2": {
   "loop_to_start": true,
-  "scene_note": "snowy town square at night with a big Christmas tree; NOT the courtroom. 15 s length test + a question anyone can answer about their own country"
+  "scene_note": "snowy town square at night with a big Christmas tree; NOT the courtroom. 15 s length test"
  },
  "lines": [
   {
@@ -63,34 +63,45 @@
   },
   {
    "who": "us",
-   "text": "...bless you.",
-   "tts": "...bless you.",
-   "punch": true
+   "text": "Wrong! Santa's AMERICAN!",
+   "tts": "[angry] wrong! santa's american!"
   },
   {
-   "who": "is",
-   "text": "I've got THIRTEEN of them!",
-   "tts": "[happy] i've got thirteen of them!"
+   "who": "nl",
+   "text": "...Santa's a DUTCH word.",
+   "tts": "...santa's a dutch word.",
+   "punch": true
   },
   {
    "who": "us",
-   "text": "...okay, what do YOU call him?",
-   "tts": "...okay, what do you call him?",
+   "text": "No! I got it from NEW YORK!",
+   "tts": "[gasp] no! i got it from new york!"
+  },
+  {
+   "who": "nl",
+   "text": "You mean New AMSTERDAM?",
+   "tts": "[chuckle] you mean new amsterdam?",
    "punch": true
+  },
+  {
+   "who": "us",
+   "text": "...then what IS his name?",
+   "tts": "...then what is his name?"
   }
  ],
  "captions": {
-  "youtube": "father christmas, père noël, weihnachtsmann, and iceland has thirteen of them\nai voices\n#countryballs #santa #christmas #shorts",
-  "instagram": "usa was so sure about this one. germany says weihnachtsmann, france says père noël and iceland has 13 of them\nai voices\n#countryballs #santa #christmas",
-  "tiktok": "usa thought everybody calls him santa. ai voices #countryballs #santa #christmas #storytime"
+  "youtube": "usa was so sure about this one. santa claus comes from the dutch sinterklaas, and new york was new amsterdam until 1664\nai voices\n#countryballs #santa #christmas #shorts",
+  "instagram": "father christmas, père noël, weihnachtsmann, sinterklaas. usa thought santa was his. the netherlands has some bad news about new york too\nai voices\n#countryballs #santa #christmas",
+  "tiktok": "santa is a dutch word and usa is not taking it well. ai voices #countryballs #santa #christmas #storytime"
  },
  "facts": [
-  "Father Christmas in the UK (Kyiv Post; Lingoda; Preply)",
+  "Father Christmas in the UK (Kyiv Post; Preply; Lingoda)",
   "Père Noël in France (Dictionary.com; Mental Floss; Lingoda)",
   "Weihnachtsmann in much of Germany (Dictionary.com; Mental Floss; Lingoda)",
-  "Iceland has 13 Yule Lads (Smithsonian; History UK), see xmas_yulelads"
+  "Santa Claus comes from Dutch Sinterklaas (Merriam-Webster; PBS NewsHour; Dictionary.com; wordorigins.org)",
+  "the name arose in New York, formerly the Dutch New Amsterdam until 1664 (PBS NewsHour; wordorigins.org)"
  ],
- "yt_title": "germany's name for santa sounds like a sneeze 🎅 #countryballs",
+ "yt_title": "usa finds out santa is a dutch word 🎅 #countryballs",
  "retake": [
   0,
   1,
@@ -98,7 +109,9 @@
   3,
   4,
   5,
-  6
+  6,
+  7,
+  8
  ],
  "first_comment": "what's santa called in your country?"
 }

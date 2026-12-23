@@ -166,6 +166,18 @@
    "window_st": 3,
    "tries": 5,
    "why": "Fri Dec 25 heist 2-parter + recurring Judge France; >= 4 st over England uk_live, >= 4 st under Scotland"
+  },
+  "nl": {
+   "design": {
+    "instruct": "A relaxed, bone-dry Dutch man in his 30s, medium voice, light friendly Dutch accent. Blunt and completely calm, a little amused, says devastating things as if they were small talk. Clear pitch movement, never flat or monotone.",
+    "text": "No no no. That one is ours. You did not know that? Ha! We are very direct people, so I just say it. Your whole city was also ours, by the way."
+   },
+   "seed": 141,
+   "pitch_target_hz": 135,
+   "max_shift_st": 4,
+   "window_st": 3,
+   "tries": 5,
+   "why": "Christmas Day 15 s test (xmas_santanames): Netherlands, recurring cast = blunt and calm, always right"
   }
  }
 }
