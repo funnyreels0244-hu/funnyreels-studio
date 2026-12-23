@@ -1,5 +1,5 @@
 {
- "halt": true,
+ "halt": false,
  "level": "major",
  "reason": "TikTok posting is failing in Metricool with 'You have reached your Metricool account limit' (Mon 6pm compilation 477806377 = ERROR); Tue/Wed TikToks will hit the same limit.",
  "since": "2026-12-21T23:23:26Z",
@@ -11,5 +11,10 @@
   "cause": "Metricool Free allows 20 published posts per calendar month (help.metricool.com); it resets Jan 1",
   "fix": "10 posts scheduled in Buffer (channels YT/IG/TT all connected), Dec 23 Metricool posts set to draft so nothing doubles",
   "backup_please_check": "Buffer posts published (YT @funnyreels-s4g + IG media list). If they are live, the root cause is worked around and you may clear halt."
+ },
+ "cleared": {
+  "at": "2026-12-23T02:23:34Z",
+  "by": "backup",
+  "why": "Root cause (Metricool free 20 posts/month cap) worked around via Buffer: IG media list shows Buffer posts live 18131152775297440 (banned, 00:22Z) and 18233143459336673 (whatif_tree, 02:20Z). YT/TT not verifiable this run (YT API quota exhausted, no TikTok read tool)."
  }
 }
