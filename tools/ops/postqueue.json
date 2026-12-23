@@ -930,8 +930,8 @@
    "date": "2026-12-23",
    "time": "18:00",
    "slug": "xmas_whatif_nicholas",
-   "status": "uploaded_private:NuEVhJNOql8",
-   "note": "On YouTube as private. Claude makes it public at the slot time. Workers: do not upload or publish."
+   "status": "posted:NuEVhJNOql8",
+   "note": "Public 6:05 PM ET."
   },
   {
    "pf": "ig",
@@ -946,16 +946,16 @@
    "date": "2026-12-23",
    "time": "18:00",
    "slug": "xmas_whatif_nicholas",
-   "status": "scheduled_buffer:6b2b0af5e4cc67a486ccba65",
-   "note": "was metricool:478519692; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
+   "status": "posted:18355839442286906",
+   "note": "Live 6 PM ET via Buffer."
   },
   {
    "pf": "tt",
    "date": "2026-12-23",
    "time": "18:00",
    "slug": "tt_xmas_wed (kfc+yulelads+whatif_nicholas, 106s)",
-   "status": "scheduled_buffer:6b2b0af5a7f3c175859fb96e",
-   "note": "was metricool:478519756; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
+   "status": "posted:7722638525115534606",
+   "note": "Live 6 PM ET via Buffer."
   },
   {
    "pf": "yt",
