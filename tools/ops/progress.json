@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-23T08:11Z",
+ "updated": "2026-12-23T10:42Z",
  "tasks": [
   {
    "id": "comments_fast",
@@ -15,8 +15,8 @@
    "name": "USA moved to the wrong street: a new neighbor every night until New Year",
    "who": "Claude",
    "state": "doing",
-   "pct": 88,
-   "note": "Denmark, Italy, Spain, Japan passed 8.5. All on hold as drafts until Asem watches the preview and says yes. Brazil and Scotland remade, waiting for a score (scoring service is failing)."
+   "pct": 95,
+   "note": "All 6 nights passed 8.5. On hold as drafts until Asem watches them and says yes."
   },
   {
    "id": "heist",
