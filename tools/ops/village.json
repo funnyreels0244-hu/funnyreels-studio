@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-23T19:52:52Z",
+ "updated": "2026-12-23T20:23:26Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -150,12 +150,12 @@
    "last": "0 new debates, 0 closed at 9.5+, 9 still open",
    "needs_asem": null,
    "screen": [
-    "factory \u00b7 xmas_whatif_tree \u00b7 8.5: joke still at line 6 of 9 (YT 13:00 today)",
-    "factory \u00b7 xmas_whatif_nicholas \u00b7 8.5: skips the real Bari bones fight (18:00 today)",
-    "factory \u00b7 xmas_yulelads \u00b7 8.5: no side with fans loses (TT 106s tonight)",
-    "factory \u00b7 xmas_cokesanta \u00b7 9: Nast year not the first RED Santa",
-    "youtube/ig \u00b7 xmas_kfc \u00b7 9.5: passed",
-    "factory \u00b7 9 debates unanswered since Dec 20"
+    "factory · xmas_whatif_tree · 8.5: joke still at line 6 of 9 (YT 13:00 today)",
+    "factory · xmas_whatif_nicholas · 8.5: skips the real Bari bones fight (18:00 today)",
+    "factory · xmas_yulelads · 8.5: no side with fans loses (TT 106s tonight)",
+    "factory · xmas_cokesanta · 9: Nast year not the first RED Santa",
+    "youtube/ig · xmas_kfc · 9.5: passed",
+    "factory · 9 debates unanswered since Dec 20"
    ],
    "good": [
     "every TT in queue is 60s+",
@@ -170,16 +170,16 @@
    "reply_to_mayor": "Re-checked next 24h: nothing new since 07:58Z; 0 new debates, 9 open."
   },
   "backup": {
-   "at": "2026-12-23T17:23:34Z",
-   "doing": "next check 3:22 PM ET",
+   "at": "2026-12-23T20:23:26Z",
+   "doing": "next check 6:22 PM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "IG kfc noon live once",
-    "YT kfc 10am not verified (YT 403, quota?)",
-    "Actions: all green",
-    "Dec 23-25 renders all on media",
-    "held items still held"
+    "all workers last run OK",
+    "Actions: last 30 runs success",
+    "IG kfc + YT whatif_tree posted once",
+    "YT kfc moved to Buffer 8:10 PM",
+    "Dec 24-25 renders all on media cc2/"
    ]
   },
   "growthlab": {
