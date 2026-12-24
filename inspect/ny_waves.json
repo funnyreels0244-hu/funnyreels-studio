@@ -1,6 +1,6 @@
 {
  "slug": "ny_waves",
- "seconds": 28.1,
+ "seconds": 27.1,
  "passed": false,
  "skills": {
   "words": "pass",
@@ -16,90 +16,99 @@
  },
  "fix_list": [
   {
-   "skill": "accent",
-   "from": 2.3,
-   "to": 3.9,
-   "line": 1,
-   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
-   "fix": "new BRAZIL voice, then re-record this line",
+   "skill": "picture",
+   "from": 0.0,
+   "to": 0.0,
+   "line": null,
+   "problem": "USA's speech bubble is partially covered and transparent behind the title card banner",
+   "fix": "Move speech bubble down or title banner up so text is fully readable",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 6.5,
-   "to": 8.3,
-   "line": 3,
-   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
+   "from": 2.2,
+   "to": 3.7,
+   "line": 1,
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: british",
    "fix": "new BRAZIL voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 6.5,
-   "to": 8.3,
+   "from": 6.1,
+   "to": 7.6,
    "line": 3,
-   "problem": "people may swipe here (45%): feels like an educational geography fact instead of a joke",
-   "fix": "Wait, your December is summer?!",
+   "problem": "people may swipe here (45%): It sounds like a boring geography lecture instead of a joke.",
+   "fix": "Bro, it's December, I'm freezing!",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 8.7,
-   "to": 11.1,
+   "from": 8.0,
+   "to": 10.0,
    "line": 4,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 17.0,
-   "to": 17.0,
-   "line": null,
-   "problem": "The wave counter skips from 3/7 directly to 5/7, completely missing wave 4/7.",
-   "fix": "Change the text to WAVE 4 / 7 for continuity.",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 21.2,
-   "to": 22.7,
+   "from": 20.1,
+   "to": 21.4,
    "line": 8,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "accent",
-   "from": 25.7,
-   "to": 26.3,
-   "line": 10,
-   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
-   "fix": "new BRAZIL voice, then re-record this line",
+   "skill": "picture",
+   "from": 24.0,
+   "to": 24.0,
+   "line": null,
+   "problem": "Garbage characters '¡ISA' appear above the USA speech bubble",
+   "fix": "Remove the stray artifact text",
    "blocks": true
   },
   {
-   "skill": "pace",
-   "from": 13.3,
-   "to": 14.9,
-   "line": 6,
-   "problem": "nobody talks for 1.6 seconds",
-   "fix": "tighten the gap unless something big happens on screen",
-   "blocks": false
+   "skill": "accent",
+   "from": 24.6,
+   "to": 25.2,
+   "line": 10,
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: none",
+   "fix": "new BRAZIL voice, then re-record this line",
+   "blocks": true
   },
   {
    "skill": "story",
-   "from": 21.2,
-   "to": 22.7,
-   "line": 8,
-   "problem": "doesn't make sense: It mentions using number seven, but the tradition of seven wishes wasn't visually emphasized enough to make the callback instantly clear.",
+   "from": 6.1,
+   "to": 7.6,
+   "line": 3,
+   "problem": "doesn't make sense: Explaining that December is summer in Brazil breaks the fast comedy pacing and feels like school.",
    "fix": "rewrite this line",
    "blocks": false
   },
   {
+   "skill": "picture",
+   "from": 10.5,
+   "to": 10.5,
+   "line": null,
+   "problem": "USA's speech bubble is partially covered and transparent behind the window frame/house elements",
+   "fix": "Position the speech bubble properly in front of background elements",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 15.2,
+   "to": 16.8,
+   "line": 7,
+   "problem": "nobody talks for 1.7 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
    "skill": "ending",
-   "from": 25.7,
-   "to": 28.1,
+   "from": 24.6,
+   "to": 27.1,
    "line": 10,
    "problem": "it just stops",
    "fix": "end on a reaction that leads back to the first shot",
@@ -111,15 +120,15 @@
    "name": "USA",
    "lines": 6,
    "recognised": 1.0,
-   "accent": 10.0,
-   "human": 10.0
+   "accent": 9.0,
+   "human": 9.0
   },
   "br": {
    "name": "BRAZIL",
    "lines": 5,
-   "recognised": 0.0,
-   "accent": 10.0,
-   "human": 10.0
+   "recognised": 0.2,
+   "accent": 8.6,
+   "human": 8.6
   }
  },
  "lines": [
@@ -133,196 +142,185 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 1,
    "who": "br",
-   "text": "Happy New Year! I brought the BEACH!",
-   "t0": 2.28,
-   "t1": 3.94,
+   "text": "Happy New Year! I brought the OCEAN!",
+   "t0": 2.16,
+   "t1": 3.68,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "british"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 8.0,
+    "human": 8.0,
+    "fits": 9.0
    }
   },
   {
    "i": 2,
    "who": "us",
    "text": "I'm freezing! It's DECEMBER!",
-   "t0": 4.36,
-   "t1": 6.06,
+   "t0": 4.02,
+   "t1": 5.7,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 3,
    "who": "br",
    "text": "In Brazil, December is SUMMER.",
-   "t0": 6.52,
-   "t1": 8.32,
+   "t0": 6.14,
+   "t1": 7.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "brazilian"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 9.5
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 4,
    "who": "br",
    "text": "White for peace. Seven waves, seven WISHES!",
-   "t0": 8.72,
-   "t1": 11.14,
+   "t0": 8.0,
+   "t1": 10.0,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 9.5
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 5,
    "who": "us",
    "text": "I look like a COTTON swab.",
-   "t0": 11.74,
-   "t1": 13.3,
+   "t0": 10.72,
+   "t1": 12.22,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 6,
    "who": "us",
    "text": "I wish for normal NEIGHBORS!",
-   "t0": 14.92,
-   "t1": 16.26,
+   "t0": 13.82,
+   "t1": 15.16,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 7,
    "who": "us",
    "text": "...okay, this is fun. I wish for a BIGGER one!",
-   "t0": 17.8,
-   "t1": 20.62,
+   "t0": 16.82,
+   "t1": 19.5,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 8,
    "who": "br",
    "text": "...you used number SEVEN on that.",
-   "t0": 21.18,
-   "t1": 22.68,
-   "heard": 1.0,
+   "t0": 20.08,
+   "t1": 21.36,
+   "heard": 0.83,
    "wer": 0.17,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 9.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.0
    }
   },
   {
    "i": 9,
    "who": "us",
    "text": "Relax! I can jump ANYTHING!",
-   "t0": 23.0,
-   "t1": 24.86,
+   "t0": 21.98,
+   "t1": 23.88,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
      "american"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 10,
    "who": "br",
    "text": "...not THIS one.",
-   "t0": 25.66,
-   "t1": 26.26,
+   "t0": 24.64,
+   "t1": 25.22,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "none"
     ],
-    "accent": 10.0,
-    "human": 10.0,
-    "fits": 9.0
+    "accent": 8.0,
+    "human": 8.0,
+    "fits": 8.0
    }
   }
  ],
- "loudness": -14.3,
+ "loudness": -14.2,
  "peak": -2.4,
  "model": "gemini-3.5-flash-lite"
 }
