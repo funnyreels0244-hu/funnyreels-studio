@@ -4,7 +4,7 @@ Job: Builds the videos.
 Read this before every run. It holds every mistake made in this job, by you or by whoever had it before you, and how not to repeat it. Add to it, never delete from it.
 
 ## Mistakes and lessons
-- None yet in this job.
+- 2026-12-24: The new Coke Santa file was put in its slot with two problems the Critic had already listed (blank card for one frame, now at 26.0 s, and 'drew him red FIRST', which our own 1868 exhibit contradicts). LESSON: before a new version goes into a slot, read the Critic's open list for that video and check those exact seconds in the new file.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
