@@ -1,0 +1,26 @@
+{
+ "0": {
+  "id": "ny_plates:1",
+  "say": "happy new year, neighbor!",
+  "tag": "phon2",
+  "native": 0.906,
+  "wer": 0.25,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "ny_plates:3",
+  "say": "the police threw two.",
+  "tag": "phon1",
+  "native": 1.0,
+  "wer": 0.5,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "ny_plates:5",
+  "say": "nonsense! in denmark, more plates means more friends.",
+  "tag": "phon1",
+  "native": 0.965,
+  "wer": 0.0,
+  "voice": "piper"
+ }
+}
