@@ -1,0 +1,24 @@
+{
+ "0": {
+  "id": "xmas_santanames:5",
+  "say": "also, santa is dutch.",
+  "tag": "light1 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Also, Santa is Dutch."
+ },
+ "1": {
+  "id": "xmas_santanames:7",
+  "say": "new amsterdam. you're welcome.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "New Amsterdam, you're welcome."
+ }
+}

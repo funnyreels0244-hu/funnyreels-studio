@@ -1,0 +1,46 @@
+{
+ "0": {
+  "id": "xmas_carolbells:0",
+  "say": "carol of the bells has zero bells, it's about a bird!",
+  "tag": "light2 x0.92",
+  "native": 0,
+  "wer": [
+   0.08,
+   0.0
+  ],
+  "heard": "Cattle of the Bells has zero bells, it's about a bird."
+ },
+ "1": {
+  "id": "xmas_carolbells:3",
+  "say": "it's our song! a little swallow singing about a rich new year!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It's our song, a little swallow singing about a rich new year."
+ },
+ "2": {
+  "id": "xmas_carolbells:4",
+  "say": "my choir brought it to new york in nineteen twenty two!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.18,
+   0.18
+  ],
+  "heard": "Mike Fire brought it to New York in 1922."
+ },
+ "3": {
+  "id": "xmas_carolbells:5",
+  "say": "then in nineteen thirty six, an american wrote english words. about bells.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.08,
+   0.08
+  ],
+  "heard": "Then in 1936, an American wrought English words about bells."
+ }
+}
