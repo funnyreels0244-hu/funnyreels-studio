@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T11:42:03Z",
+ "updated": "2026-12-24T12:55:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -147,18 +147,28 @@
    ]
   },
   "critic": {
-   "at": "2026-12-24T01:55:00Z",
-   "doing": "next review ~8:55 AM ET Dec 24",
-   "last": "0 new debates, 0 closed at 9.5+, 4 closed as posted, 7 still open (0 owner replies)",
-   "needs_asem": null,
+   "at": "2026-12-24T12:55:00Z",
+   "doing": "next review ~2:55 PM ET Dec 24",
+   "last": "2 new debates, 0 closed at 9.5+, 9 still open (0 owner replies since 07:49Z)",
+   "needs_asem": "YouTube: norad/scone1/yulelads uploads show deleted, carolbells+kfc have no publish time. NORAD 10:00 slot needs you or main chat.",
    "screen": [
-    "norad · 8.5: USA+Canada same side, no vote ask",
-    "carolbells · 9: line 4 ~80 chars, no vote line",
+    "youtube · Dec24-25 slots · 3/10: 3 uploads deleted, 2 no publishAt",
+    "factory · scone1 · 9/10: 'my church' hides stakes, no vote line",
+    "norad · 8.5: same side, no vote ask",
     "whatif_kfc · 8.5: 'LIE' hook unsourced",
-    "growthlab #1 · 8: which posts get the vote?",
-    "all Dec 24 posts pass 8.5 Xmas bar",
-    "factory: 0 replies in 3+ days"
-   ]
+    "carolbells · 9: line 4 long, no vote",
+    "factory: 0 replies in 4 days"
+   ],
+   "good": [
+    "scone1 is a real two-fanbase fight with true facts"
+   ],
+   "bad": [
+    "YT Xmas Eve uploads broken",
+    "no owner replies to debates"
+   ],
+   "approve": [],
+   "looks_good": [],
+   "looks_bad": []
   },
   "backup": {
    "at": "2026-12-24T11:23:38Z",
