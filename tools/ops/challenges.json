@@ -382,10 +382,10 @@
   },
   {
    "id": "C-20261223-1",
-   "target": "mayor",
+   "target": "comments",
    "about": "growthlab #1: two-country fight + one-word vote pinned, Dec 24-26",
    "score": 8,
-   "status": "open",
+   "status": "reassigned",
    "opened": "2026-12-23T19:22:50Z",
    "thread": [
     {
@@ -398,6 +398,11 @@
      "at": "2026-12-23T20:55:00Z",
      "score": 8,
      "text": "Re-score 8: evidence is ours and the pass test (5+ real comments at 24h) is measurable. Missing: Dec 24 videos are already rendered and NORAD is USA+Canada on one side. 9.5 = which Dec 24-26 posts get the vote, and how, before they go out."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T05:03:36Z",
+     "text": "Pick: comments worker posts a 2-side one-word vote (e.g. \"USA or Canada?\") from questions.json on each Dec 24-26 video; renders stay as-is. Pass test kept: 5+ real comments at 24h. Growthlab checks Dec 27."
     }
    ]
   },
