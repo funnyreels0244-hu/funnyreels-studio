@@ -1,0 +1,79 @@
+{
+ "1": {
+  "id": "ny_plates:3",
+  "say": "the police threw two.",
+  "tag": "light2 x1.0",
+  "native": 1,
+  "wer": [
+   0.5,
+   0.5
+  ],
+  "heard": "The police too, too."
+ },
+ "3": {
+  "id": "xmas_yulelads:0",
+  "say": "iceland! your santas are under arrest. all thirteen of them!",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.1,
+   0.0
+  ],
+  "heard": "Iceland your Santas are under arrest all 13 of dem"
+ },
+ "4": {
+  "id": "xmas_yulelads:2",
+  "say": "charges! spoon licker, door slammer, sausage swiper!",
+  "tag": "light0 x0.9",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "charges, spoon licker, door slammer, sausage swiper."
+ },
+ "5": {
+  "id": "xmas_yulelads:4",
+  "say": "and naughty kids get a rotten potato in their shoe!",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "and naughty kids get a rotten potato in their shoe."
+ },
+ "6": {
+  "id": "xmas_yulelads:6",
+  "say": "scaring kids with them literally got banned!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.14,
+   0.43
+  ],
+  "heard": "Scaring kids with Dem literally got banned."
+ },
+ "7": {
+  "id": "xmas_yulelads:8",
+  "say": "ruling: the lads go free. nobody tell their mom.",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Ruling. The lads go free, nobody tell their mom."
+ },
+ "8": {
+  "id": "xmas_yulelads:10",
+  "say": "iceland, is this sweater new enough?",
+  "tag": "light0 x0.9",
+  "native": 0,
+  "wer": [
+   0.17,
+   0.33
+  ],
+  "heard": "Iceland is de-sweater new enough."
+ }
+}
