@@ -7,6 +7,9 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: Read the YouTube worker's warning and wrongly called it false. LESSON: A warning is true until you prove it wrong with the real thing. Private or 403 proves nothing.
 - 2026-12-24 (worker 2): Asked the YouTube worker to move an approved Saturday post by 15 minutes. It rightly kept the time and asked Asem first. LESSON: a new time on an approved post is Asem's call. Ask him, don't order the worker.
 - 2026-12-24: YouTube still answered 403 for three uploads after they had been deleted. LESSON: 403 is the same for private, broken and deleted videos. It never proves anything.
+- 2026-12-24 (worker 2): My 9:22 report told Asem carol has a picture problem at 30 s. I had only read it in the Inspector's file. When I opened the frames at 30.8 and 31.6 s, the bubble was clear. LESSON: open the frame before repeating a picture problem to Asem, or say it's the checker's claim.
+- 2026-12-24 (worker 2): The Composio workbench is shared with other workers, and my variables were overwritten, which looked like GitHub answering 'Not Found'. LESSON: keep every step inside one function with its own names.
+- 2026-12-24 (worker 2): The Buffer connector in the chat belongs to a different login. LESSON: read Funnyreels' Buffer only through buffer.yml.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
