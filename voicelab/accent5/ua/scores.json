@@ -1,0 +1,38 @@
+{
+ "0": {
+  "id": "xmas_carolbells:0",
+  "say": "carol of the bells has zero bells, it's about a bird!",
+  "tag": "ukukrainiantts-cyr1",
+  "native": 0.999,
+  "wer": 0.0,
+  "voice": "ukukrainiantts",
+  "heard": "Carol of the Bells has zero bells. It's about a bird."
+ },
+ "1": {
+  "id": "xmas_carolbells:3",
+  "say": "it's our song! a little swallow singing about a rich new year!",
+  "tag": "ukukrainiantts-cyr0",
+  "native": 0.998,
+  "wer": 0.0,
+  "voice": "ukukrainiantts",
+  "heard": "It's our song. A little swallow singing about a rich new year."
+ },
+ "2": {
+  "id": "xmas_carolbells:4",
+  "say": "my choir brought it to new york in nineteen twenty two!",
+  "tag": "ukukrainiantts-respell",
+  "native": 0.998,
+  "wer": 0.091,
+  "voice": "ukukrainiantts",
+  "heard": "I choir brought it to New York in 1922"
+ },
+ "3": {
+  "id": "xmas_carolbells:5",
+  "say": "then in nineteen thirty six, an american wrote english words. about bells.",
+  "tag": "ukukrainiantts-cyr0",
+  "native": 0.999,
+  "wer": 0.0,
+  "voice": "ukukrainiantts",
+  "heard": "Then in 1936 an American wrote English words about bells."
+ }
+}
