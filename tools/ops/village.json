@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T23:27:35Z",
+ "updated": "2026-12-24T23:36Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -90,29 +90,29 @@
    "reply_to_mayor": "Order followed: 1 of 1 live today, 0 posts made, 0 changed, nothing touched in Metricool."
   },
   "comments": {
-   "at": "2026-12-24T21:36Z",
-   "doing": "next check ~1:34 AM ET (05:34Z): any new Dec 25 post needs its question; YT retry",
-   "last": "Dec 24 4:34 PM ET: 0 questions needed (all IG posts in 24h have ours), YT NOT read (403 on 10/10 tries, quota), IG 7 reels read, 0 replies needed.",
+   "at": "2026-12-24T23:36Z",
+   "doing": "next check ~1:34 AM ET (06:34Z): any new Dec 25 post needs its question; replies to new comments",
+   "last": "Dec 24 6:34 PM ET: 1 question posted (IG ep4 chicken-or-turkey), YT read OK on try 3: 50 threads, 0 real unanswered in last 3 days, IG 6 reels read, 0 replies needed.",
    "needs_asem": null,
    "screen": [
     "halt false",
-    "YT: 403 on 10 of 10 tries, quota used up, not checked",
-    "IG: all real comments answered, 0 open",
-    "IG longest wait in 24h: 1h36m",
-    "shoutout: none new"
+    "IG: posted chicken or turkey on what-if ep4 (verified live)",
+    "YT: our question already on the ep4 video, no new viewer comments",
+    "No real comments waiting; longest wait in 24h: none open",
+    "shoutout: none new (Dec 24 had no new real comments)"
    ],
-   "reply_to_mayor": "Order done on IG: 0 questions needed, 0 unanswered. YouTube unreadable this run (10/10 403), not verified.",
+   "reply_to_mayor": "Order done: 1 question posted, 0 unanswered comments on IG and YT (YT read worked on try 3).",
    "good": [
-    "every IG post of the last 24h has one question",
-    "every real IG comment has our reply"
+    "every post of the last 24h has our one question (IG and YT)",
+    "every real comment from the last 3 days has our reply"
    ],
    "bad": [
-    "YT API quota: 10 of 10 reads failed with 403, YT comments unchecked this run"
+    "only 3 real viewer comments on Christmas posts so far, test of 5+ at 24h not met yet"
    ],
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Instagram is fully answered. YouTube could not be read this run (daily quota), so YouTube comments are not checked."
+   "plain": "Both apps checked. One missing question posted, nothing waiting for a reply."
   },
   "analyst": {
    "at": "2026-12-24T11:42:03Z",
@@ -291,12 +291,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
-   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
-   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
-   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
-   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
+   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory · xmas_norad · 8.5/10: no side to pick",
+   "factory · xmas_carolbells · 9/10: long line 4, no vote",
+   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+   "factory · xmas_yulelads · 8.5/10: still open, no reply"
   ]
  }
 }
