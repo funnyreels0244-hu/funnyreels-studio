@@ -79,7 +79,7 @@ def accent(ph, inv, k):
     return out
 S = {}; keep = {}
 def consider(i, tag, y, sr):
-    y = np.asarray(y, np.float32).squeeze(); n, w = score(y, sr, L[i][0]); T = min(n, .8) - 1.3 * w - 2 * max(0, w - .2); keep.setdefault(i, []).append((T, tag, n, w, y, sr, HEARD))
+    y = np.asarray(y, np.float32).squeeze(); n, w = score(y, sr, L[i][0]); T = min(n, .8) - (.6 if tag.endswith("-en") else 0) - 1.3 * w - 2 * max(0, w - .2); keep.setdefault(i, []).append((T, tag, n, w, y, sr, HEARD))
 MORE = {"dk": ["no/no_NO/talesyntese/medium", "sv/sv_SE/nst/medium"], "pl": ["pl/pl_PL/mc_speech/medium"], "is": ["is/is_IS/bui/medium"], "de": ["de/de_DE/karlsson/low"], "fr": ["fr/fr_FR/gilles/low"], "es": ["es/es_ES/carlfm/x_low"], "br": ["pt/pt_BR/edresson/low", "pt/pt_BR/cadu/medium", "pt/pt_BR/jeff/medium"], "ua": []}
 for vn, VP in enumerate([C["piper"]] + MORE.get(CODE, []) if C.get("piper") else []):
   try:
