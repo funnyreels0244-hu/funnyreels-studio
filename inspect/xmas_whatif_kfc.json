@@ -8,26 +8,17 @@
   "voice": "pass",
   "sound": "pass",
   "pace": "pass",
-  "picture": "fail",
+  "picture": "pass",
   "first seconds": "fail",
   "story": "fail",
-  "ending": "pass",
+  "ending": "check",
   "facts": "pass"
  },
  "fix_list": [
   {
    "skill": "accent",
-   "from": 4.3,
-   "to": 7.1,
-   "line": 1,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
-   "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
    "from": 7.4,
-   "to": 10.6,
+   "to": 10.7,
    "line": 2,
    "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
    "fix": "new JAPAN voice, then re-record this line",
@@ -36,7 +27,7 @@
   {
    "skill": "first seconds",
    "from": 7.4,
-   "to": 10.6,
+   "to": 10.7,
    "line": 2,
    "problem": "a year or big number before second 8: \"People book it WEEKS ahead, ever since a 1974 ad!\". This is where our viewers leave",
    "fix": "swap in an action or a comeback; move the fact later",
@@ -45,10 +36,10 @@
   {
    "skill": "story",
    "from": 7.4,
-   "to": 10.6,
+   "to": 10.7,
    "line": 2,
-   "problem": "people may swipe here (68%): It drops a random year 1974 which is boring history class talk right before second 10.",
-   "fix": "Japan's obsessed with it because of old ads!",
+   "problem": "people may swipe here (65%): It drops a random year 1974 before the 10-second mark, feels like a history lecture.",
+   "fix": "Since a classic viral ad started it!",
    "blocks": true
   },
   {
@@ -56,7 +47,7 @@
    "from": 15.7,
    "to": 16.4,
    "line": 5,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and british",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
@@ -65,7 +56,7 @@
    "from": 19.0,
    "to": 21.2,
    "line": 7,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: british",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
@@ -74,7 +65,7 @@
    "from": 21.6,
    "to": 23.5,
    "line": 8,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: british",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
@@ -88,21 +79,21 @@
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 26.0,
-   "to": 28.5,
-   "line": null,
-   "problem": "Japan's sign says 'RE-ORDER ONLY' instead of 'PRE-ORDER ONLY' due to text clipping off-screen.",
-   "fix": "Shift the sign text to the right so 'PRE-' is fully visible.",
-   "blocks": true
+   "skill": "story",
+   "from": 15.7,
+   "to": 16.4,
+   "line": 5,
+   "problem": "doesn't make sense: Japan says 'all of them' when USA bought American turkeys, but Japan's tiny oven line later implies they didn't even want them or couldn't cook them.",
+   "fix": "rewrite this line",
+   "blocks": false
   },
   {
-   "skill": "story",
-   "from": 7.4,
-   "to": 10.6,
-   "line": 2,
-   "problem": "doesn't make sense: Bringing up 1974 out of nowhere slows down the pacing and feels like a boring history lesson.",
-   "fix": "rewrite this line",
+   "skill": "ending",
+   "from": 28.7,
+   "to": 31.9,
+   "line": 11,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
    "blocks": false
   }
  ],
@@ -110,16 +101,16 @@
   "us": {
    "name": "USA",
    "lines": 6,
-   "recognised": 1.0,
-   "accent": 9.5,
-   "human": 10.0
+   "recognised": 0.83,
+   "accent": 8.9,
+   "human": 9.7
   },
   "jp": {
    "name": "JAPAN",
    "lines": 6,
-   "recognised": 0.0,
-   "accent": 9.3,
-   "human": 10.0
+   "recognised": 0.17,
+   "accent": 8.8,
+   "human": 9.7
   }
  },
  "lines": [
@@ -128,43 +119,43 @@
    "who": "us",
    "text": "Japan's Christmas chicken was built on a LIE. Deleting it!",
    "t0": 0.0,
-   "t1": 3.92,
+   "t1": 4.08,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
-    "accent": 9.5,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 1,
    "who": "jp",
    "text": "Hands OFF! That's Japan's Christmas dinner!",
-   "t0": 4.28,
-   "t1": 7.06,
+   "t0": 4.32,
+   "t1": 7.08,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "japanese",
      "american"
     ],
-    "accent": 9.0,
-    "human": 10.0,
-    "fits": 9.5
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 2,
    "who": "jp",
    "text": "People book it WEEKS ahead, ever since a 1974 ad!",
-   "t0": 7.42,
-   "t1": 10.64,
+   "t0": 7.4,
+   "t1": 10.66,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -172,9 +163,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 9.0
    }
   },
   {
@@ -187,12 +178,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.5,
-    "human": 10.0,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
@@ -205,12 +196,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "japanese",
+     "british"
     ],
-    "accent": 9.5,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 7.0,
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
@@ -224,18 +215,18 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
     "accent": 9.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 9.0
    }
   },
   {
    "i": 6,
    "who": "us",
    "text": "Wait. Then I get NO turkey!",
-   "t0": 16.68,
+   "t0": 16.66,
    "t1": 18.54,
    "heard": 1.0,
    "wer": 0.0,
@@ -244,9 +235,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.5
    }
   },
   {
@@ -259,12 +250,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "british",
+     "british"
     ],
-    "accent": 9.5,
-    "human": 10.0,
-    "fits": 9.0
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
@@ -272,17 +263,17 @@
    "who": "jp",
    "text": "And they don't fit in my tiny oven anyway.",
    "t0": 21.6,
-   "t1": 23.54,
+   "t1": 23.52,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "british",
+     "british"
     ],
-    "accent": 9.5,
-    "human": 10.0,
-    "fits": 10.0
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
@@ -290,15 +281,15 @@
    "who": "us",
    "text": "Then sell me ONE turkey!",
    "t0": 23.94,
-   "t1": 25.42,
+   "t1": 25.4,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
-    "accent": 9.5,
+    "accent": 9.0,
     "human": 10.0,
     "fits": 9.0
    }
@@ -308,7 +299,7 @@
    "who": "jp",
    "text": "...pre-orders only. Booked weeks ago.",
    "t0": 25.88,
-   "t1": 28.66,
+   "t1": 28.68,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -316,7 +307,7 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
     "fits": 9.0
    }
@@ -325,7 +316,7 @@
    "i": 11,
    "who": "us",
    "text": "...fine. Chicken stays. For now.",
-   "t0": 28.66,
+   "t0": 28.68,
    "t1": 31.3,
    "heard": 1.0,
    "wer": 0.0,
@@ -334,9 +325,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 10.0
    }
   }
  ],
