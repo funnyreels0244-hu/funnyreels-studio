@@ -1,0 +1,22 @@
+name: board
+# The airport board. Reads the posting queue every 30 minutes. Holds, releases or moves ONE post only when the page asks for it.
+on:
+  workflow_dispatch:
+    inputs:
+      action: { description: "refresh, hold, release or move", required: true, default: "refresh" }
+      id: { description: "Buffer post id", required: false, default: "" }
+      due: { description: "new time (UTC ISO)", required: false, default: "" }
+      req: { description: "request id", required: false, default: "" }
+  schedule: [{ cron: "11,41 * * * *" }]
+permissions: { contents: write }
+concurrency: { group: board, cancel-in-progress: false }
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: live branch
+        run: git ls-remote --exit-code origin live >/dev/null || git push -q origin HEAD:refs/heads/live
+      - env: { BUFFER_KEY: "${{ secrets.BUFFER_KEY }}", GH_TOKEN: "${{ github.token }}", ACTION: "${{ inputs.action }}", ID: "${{ inputs.id }}", DUE: "${{ inputs.due }}", REQ: "${{ inputs.req }}" }
+        run: python3 tools/ops/board.py

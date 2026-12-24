@@ -1,0 +1,172 @@
+{
+ "note": "Names for the airport board. files = Metricool file ids used as posting copies. youtube_native = scheduled inside YouTube Studio. not_approved = drafts that need Asem's yes before anyone may release them.",
+ "videos": {
+  "xmas_norad": {
+   "name": "A kid called the army looking for Santa",
+   "files": [
+    "13361187188906959703"
+   ]
+  },
+  "xmas_carolbells": {
+   "name": "Who owns Carol of the Bells?",
+   "files": []
+  },
+  "xmas_whatif_kfc": {
+   "name": "What if Japan never got KFC Christmas?",
+   "files": [
+    "583290679250998620"
+   ]
+  },
+  "xmas_yulelads": {
+   "name": "Iceland's 13 bad Santas",
+   "files": []
+  },
+  "xmas_scone1": {
+   "name": "The Christmas heist, part 1",
+   "files": [
+    "11040515032125929657"
+   ]
+  },
+  "xmas_scone2": {
+   "name": "The Christmas heist, part 2",
+   "files": [
+    "341359802133940391"
+   ]
+  },
+  "xmas_cokesanta": {
+   "name": "Coca-Cola didn't make Santa red",
+   "files": [
+    "1981522654700375268"
+   ]
+  },
+  "xmas_santanames": {
+   "name": "What do you call Santa?",
+   "files": [
+    "7643662919933933464"
+   ]
+  },
+  "ny_plates": {
+   "name": "USA moved to the wrong street",
+   "files": [
+    "14093337903677276290"
+   ]
+  },
+  "ny_sofa": {
+   "name": "Italy threw a sofa at USA",
+   "files": [
+    "6284772727722670745"
+   ]
+  },
+  "ny_grapes": {
+   "name": "Spain made USA eat 12 grapes",
+   "files": [
+    "12343307808259764640"
+   ]
+  },
+  "ny_bells": {
+   "name": "Japan rings the bell 108 times",
+   "files": [
+    "9151277005367069893"
+   ]
+  },
+  "ny_waves": {
+   "name": "Brazil brought the beach",
+   "files": [
+    "2881167192610024386"
+   ]
+  },
+  "ny_firstfoot": {
+   "name": "Scotland broke into USA's house",
+   "files": [
+    "11214371625804828011"
+   ]
+  },
+  "tt_thu": {
+   "name": "3 cases: Santa tracker, the carol, no KFC",
+   "files": [
+    "13600447355742229656"
+   ]
+  },
+  "tt_mon": {
+   "name": "3 cases: the tree, Santa, Rudolph",
+   "files": [
+    "18015341628375059022"
+   ]
+  },
+  "tt_heist": {
+   "name": "Scotland robbed England on Christmas",
+   "files": [
+    "7719532155045384186"
+   ]
+  },
+  "tt_ny1": {
+   "name": "Wrong street: Denmark, Italy, Spain",
+   "files": [
+    "6488676323538228322"
+   ]
+  },
+  "tt_ny2": {
+   "name": "Wrong street: Japan, Brazil, Scotland",
+   "files": [
+    "898697577080055701"
+   ]
+  }
+ },
+ "hide": [
+  "6b2b2c27c966e5f43cfd42e8"
+ ],
+ "not_approved": [],
+ "youtube_native": [
+  {
+   "id": "HSY4IIBwTzQ",
+   "slug": "xmas_norad",
+   "at": "2026-12-24T15:00:00Z",
+   "sec": 33
+  },
+  {
+   "id": "gvy88Yq3O_Q",
+   "slug": "xmas_carolbells",
+   "at": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "CQLg08f-ArU",
+   "slug": "xmas_whatif_kfc",
+   "at": "2026-12-24T23:00:00Z",
+   "sec": 32
+  },
+  {
+   "id": "JFD597bg0mM",
+   "slug": "xmas_yulelads",
+   "at": "2026-12-25T15:00:00Z"
+  },
+  {
+   "id": "WvEdbLEL864",
+   "slug": "xmas_scone1",
+   "at": "2026-12-25T23:00:00Z",
+   "sec": 27
+  }
+ ],
+ "goals": {
+  "as_of": "2026-12-24",
+  "rows": [
+   {
+    "app": "youtube",
+    "name": "YouTube subscribers",
+    "now": 37,
+    "goal": 500
+   },
+   {
+    "app": "instagram",
+    "name": "Instagram followers",
+    "now": 33,
+    "goal": 10000
+   },
+   {
+    "app": "tiktok",
+    "name": "TikTok followers",
+    "now": 18,
+    "goal": 10000
+   }
+  ]
+ }
+}
