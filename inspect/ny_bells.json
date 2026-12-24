@@ -1,0 +1,346 @@
+{
+ "slug": "ny_bells",
+ "seconds": 25.9,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "check",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 3.0,
+   "to": 5.0,
+   "line": 1,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 3.0,
+   "to": 5.0,
+   "line": 1,
+   "problem": "people may swipe here (25%): Random math and counting sounds boring before I even know why he is ringing it.",
+   "fix": "107 more rings to cure you!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 7.2,
+   "to": 8.6,
+   "line": 3,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 14.6,
+   "to": 16.4,
+   "line": 6,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 19.0,
+   "to": 20.4,
+   "line": 8,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 23.4,
+   "to": 25.4,
+   "line": 10,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 1.3,
+   "to": 1.7,
+   "line": null,
+   "problem": "The USA name tag on the speech bubble is cut off by the top edge of the frame.",
+   "fix": "Reposition the speech bubble lower so the name tag isn't cut off by the top frame border.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 7.2,
+   "to": 8.6,
+   "line": 3,
+   "problem": "doesn't make sense: It drops philosophical lore about 'bad desire' out of nowhere before showing what it actually does to the fries.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 10.3,
+   "to": 10.7,
+   "line": null,
+   "problem": "The USA speech bubble label is cut off at the top edge of the screen.",
+   "fix": "Move the speech bubble slightly down into the visible area.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 12.8,
+   "to": 13.2,
+   "line": null,
+   "problem": "The top of the speech bubble and name tag are cut off by the top border.",
+   "fix": "Lower the speech bubble position so all text and borders fit inside the screen.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 14.6,
+   "to": 16.4,
+   "line": 6,
+   "problem": "people may swipe here (15%): Pacing slows down after the initial punchline, feels repetitive.",
+   "fix": "Done! 107 bad desires erased.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 24.8,
+   "to": 25.2,
+   "line": null,
+   "problem": "Japan's speech bubble header is cut off at the top edge of the frame.",
+   "fix": "Shift the speech bubble downwards so the name tag is fully visible.",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "us": {
+   "name": "USA",
+   "lines": 6,
+   "recognised": 1.0,
+   "accent": 9.5,
+   "human": 9.5
+  },
+  "jp": {
+   "name": "JAPAN",
+   "lines": 5,
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 9.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "text": "Japan's ringing a giant BELL in my yard!",
+   "t0": 0.64,
+   "t1": 2.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "jp",
+   "text": "That was ONE. A hundred and SEVEN to go.",
+   "t0": 3.0,
+   "t1": 5.02,
+   "heard": 0.88,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "Nobody needs that many BELLS!",
+   "t0": 5.28,
+   "t1": 6.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "jp",
+   "text": "One for every bad DESIRE.",
+   "t0": 7.22,
+   "t1": 8.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "...whoa. I don't want FRIES anymore.",
+   "t0": 10.0,
+   "t1": 11.16,
+   "heard": 0.86,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "text": "Keep going! Take them ALL!",
+   "t0": 11.6,
+   "t1": 13.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "jp",
+   "text": "A hundred and seven. You're CLEAN.",
+   "t0": 14.64,
+   "t1": 16.42,
+   "heard": 0.83,
+   "wer": 0.17,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "text": "So CALM. I love this bell.",
+   "t0": 16.68,
+   "t1": 18.62,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "jp",
+   "text": "Last one. Happy new YEAR!",
+   "t0": 19.0,
+   "t1": 20.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "text": "...I want FRIES again.",
+   "t0": 20.96,
+   "t1": 22.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "jp",
+   "text": "New year, new desires. From the TOP!",
+   "t0": 23.44,
+   "t1": 25.42,
+   "heard": 1.0,
+   "wer": 0.14,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.3,
+ "model": "gemini-3.6-flash"
+}
