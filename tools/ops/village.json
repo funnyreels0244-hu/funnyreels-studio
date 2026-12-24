@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T18:02:23Z",
+ "updated": "2026-12-24T18:04:13Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -189,10 +189,10 @@
    "at": "2026-12-24T16:09:28Z"
   },
   "backup": {
-   "at": "2026-12-24T18:02:23Z",
+   "at": "2026-12-24T18:04:13Z",
    "plain": "Santa tracker and Carol of the Bells are out. Friday's Coke Santa video still has two mistakes to fix.",
    "doing": "next check 3:22 PM ET",
-   "last": "2 of 2 slots so far are public: Santa tracker (YouTube, Instagram) and the new carol (YouTube, 1 PM). The old carol copy is not public. Looked at frames of 8 new-voice videos: only Coke Santa has a picture fault. 23 posts read live in Buffer, 0 errors. Emergency off.",
+   "last": "2 of 2 YouTube slots and the noon reel are public. The old carol copy is not public. I looked at one frame a second of 8 new-voice videos: Coke Santa has the only real fault. Two small ones: Iceland's evidence board is empty at 11 to 14 s, and a stamp touches the bubble for a moment at 14 s in the Santa names reel. 23 unsent posts read live in Buffer, 0 errors. Emergency off.",
    "needs_asem": "Tell Claude in the main chat to change Germany's line in the Coke Santa video (Friday 1 PM) from 'drew him red FIRST' to 'WAY before that', and fix the blank card. It is being rendered again now with the wrong line still in the script.",
    "screen": [
     "10 AM and noon Santa tracker: public",
