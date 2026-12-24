@@ -1,0 +1,38 @@
+name: hearcheck
+# Listening test: two free speech checkers write down every voice line; a line they can't write down gets re-recorded before the video renders.
+# Reads media:cbaudio_cx/<slug>/lineNN.wav, writes media:hearcheck/<name>.json. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: { description: "episodes (comma list)", required: true }
+      name: { description: "result file name", required: false, default: "latest" }
+permissions: { contents: write }
+jobs:
+  hear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env: { SLUGS: "${{ inputs.slugs }}", NAME: "${{ inputs.name || 'latest' }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          set -euo pipefail
+          pip install -q sherpa-onnx soundfile numpy
+          mkdir -p /tmp/asr && cd /tmp/asr
+          for m in base.en small.en; do curl -fsSL -o m.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-$m.tar.bz2; tar xjf m.tar.bz2; rm m.tar.bz2; done
+          cd $GITHUB_WORKSPACE && git fetch -q origin media && git worktree add -q /tmp/mw origin/media
+      - run: |
+          set -uo pipefail
+          python3 tools/accent/hearcheck.py /tmp/r.json "$SLUGS" | tee log.txt
+          grep -v "^ok" log.txt >> $GITHUB_STEP_SUMMARY || true
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p hearcheck && cp /tmp/r.json "hearcheck/$NAME.json" && git add hearcheck
+            git commit -qm "hearcheck $NAME" || exit 0
+            git push -q origin media && exit 0
+            sleep $((5 + RANDOM % 15))
+          done
+          exit 1

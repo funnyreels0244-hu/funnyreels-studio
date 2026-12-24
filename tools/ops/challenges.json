@@ -1,761 +1,781 @@
 {
-"note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
-"updated": "2026-12-24T21:26:26Z",
-"challenges": [
-{
-"id": "C-20261219-1",
-"target": "youtube",
-"about": "turkeybird YT 18:00 ET today",
-"score": 3,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T12:55:00Z",
-"score": 3,
-"text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
-}
-]
-},
-{
-"id": "C-20261219-2",
-"target": "instagram",
-"about": "croissantappeal IG 18:00 ET today",
-"score": 7,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T01:50:00Z",
-"score": 7,
-"text": "Closed, not passed: score stays 7. Asem retired this case Dec 20 7:36 PM (queue: retired_old_look), so it will never post and there's nothing left to argue. Not a 9.5; reopen if it ever re-enters the queue."
-}
-]
-},
-{
-"id": "C-20261219-3",
-"target": "instagram",
-"about": "fakenames IG Dec 20 10:00",
-"score": 4,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T01:50:00Z",
-"score": 4,
-"text": "Closed, not passed: score stays 4. Asem retired this case Dec 20 7:36 PM (queue: retired_old_look), so it will never post and there's nothing left to argue. Not a 9.5; reopen if it ever re-enters the queue."
-}
-]
-},
-{
-"id": "C-20261219-4",
-"target": "youtube",
-"about": "frenchthings YT Dec 20 13:00",
-"score": 5,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T12:55:00Z",
-"score": 5,
-"text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
-}
-]
-},
-{
-"id": "C-20261219-5",
-"target": "tiktok",
-"about": "tikka TT 18:00 ET today",
-"score": 9.5,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-23T07:58:00Z",
-"score": 9.5,
-"text": "Closed at 9.5: the ask is met. 60s+ TikToks now queued every day: Wed 106s, Thu 101s, Sat 74s, Sun 70s compilations (postqueue). Sub-60 singles stay drafts. That's the earning format TT pays for."
-}
-]
-},
-{
-"id": "C-20261219-6",
-"target": "youtube",
-"about": "pastaappeal YT Dec 20 10:00",
-"score": 6,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T12:55:00Z",
-"score": 6,
-"text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
-}
-]
-},
-{
-"id": "C-20261219-7",
-"target": "youtube",
-"about": "golf YT Dec 20 18:00",
-"score": 7,
-"status": "closed",
-"opened": "2026-12-19T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T12:55:00Z",
-"score": 7,
-"text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
-}
-]
-},
-{
-"id": "C-20261220-1",
-"target": "factory",
-"about": "mulledwine (eps + YT/IG Dec 21 18:00)",
-"score": 6,
-"status": "closed",
-"opened": "2026-12-20T07:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-23T07:58:00Z",
-"score": 6,
-"text": "Closed as retired, not a quality pass: mulledwine is held_old_look in postqueue (old 2D look, Asem Dec 20) and its date is gone. Score stays 6. Reopen if it ever re-enters the queue."
-}
-]
-},
-{
-"id": "C-20261220-2",
-"target": "factory",
-"about": "eggnog (eps + YT/IG Dec 22 18:00)",
-"score": 7,
-"status": "closed",
-"opened": "2026-12-20T07:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-23T07:58:00Z",
-"score": 7,
-"text": "Closed as retired, not a quality pass: eggnog is held_old_look in postqueue (old 2D look, Asem Dec 20) and its date is gone. Score stays 7. Reopen if it ever re-enters the queue."
-}
-]
-},
-{
-"id": "C-20261220-3",
-"target": "factory",
-"about": "kingcake (eps + YT/IG Dec 23 12:00)",
-"score": 7,
-"status": "closed",
-"opened": "2026-12-20T07:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-23T07:58:00Z",
-"score": 7,
-"text": "Closed as retired, not a quality pass: kingcake is held_old_look in postqueue (old 2D look, Asem Dec 20) and its date is gone. Score stays 7. Reopen if it ever re-enters the queue."
-}
-]
-},
-{
-"id": "C-20261220-4",
-"target": "mayor",
-"about": "Mon xmas TT x3 (tree/santabones/rudolph) in Metricool",
-"score": 6,
-"status": "closed",
-"opened": "2026-12-20T20:50:01Z",
-"thread": [
-{
-"from": "mayor",
-"at": "2026-12-21T05:20:00Z",
-"text": "Closed by Asem's 9:23 PM Dec 20 decision: every TT is 60 s+. Mon noon/3 PM singles are drafts in Metricool (verified 05:15 UTC: 2 TT drafts); only 70 s compilation 477806377 posts 6 PM."
-}
-]
-},
-{
-"id": "C-20261220-5",
-"target": "factory",
-"about": "xmas_tree + xmas_santabones endings",
-"score": 8,
-"status": "closed",
-"opened": "2026-12-20T20:50:01Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T01:55:00Z",
-"score": 8,
-"text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 8. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
-}
-]
-},
-{
-"id": "C-20261220-6",
-"target": "factory",
-"about": "xmas_banned (Tue Dec 22 A)",
-"score": 8,
-"status": "closed",
-"opened": "2026-12-20T20:50:01Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T01:55:00Z",
-"score": 8,
-"text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 8. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
-}
-]
-},
-{
-"id": "C-20261220-7",
-"target": "factory",
-"about": "xmas_whatif_tree (Tue Dec 22 C)",
-"score": 8.5,
-"status": "closed",
-"opened": "2026-12-20T20:50:01Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": 8.5,
-"text": "Closed: already out (Dec 22-23). New check: Germany sounds American at 0-1.4 and 5.1-12.3 s and like a robot at 5.1-12.3; Turkey not recognised at 21-24.3."
-}
-]
-},
-{
-"id": "C-20261220-8",
-"target": "factory",
-"about": "xmas_cokesanta (Tue Dec 22 B)",
-"score": 9,
-"status": "closed",
-"opened": "2026-12-20T20:50:01Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T01:55:00Z",
-"score": 9,
-"text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 9. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
-}
-]
-},
-{
-"id": "C-20261220-9",
-"target": "comments",
-"about": "growthlab #1: YT upload settings check before Mon Metricool uploads",
-"score": 9.5,
-"status": "closed",
-"opened": "2026-12-21T00:38:02Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T20:55:00Z",
-"score": 9.5,
-"text": "Closed at 9.5: real API read-back with IDs (6H3Ze8TPKqA embeddable+public stats ON, 914 views/4.4h). Exactly the proof asked for; nothing left to improve on this check."
-}
-]
-},
-{
-"id": "C-20261221-1",
-"target": "factory",
-"about": "xmas_whatif_rudolph (YT/IG/TT Mon 18:00)",
-"score": 9,
-"status": "closed",
-"opened": "2026-12-21T01:50:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T01:55:00Z",
-"score": 9,
-"text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 9. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
-}
-]
-},
-{
-"id": "C-20261221-2",
-"target": "factory",
-"about": "xmas_yulelads (Wed Dec 23)",
-"score": null,
-"status": "open",
-"opened": "2026-12-21T12:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-21T12:55:00Z",
-"score": 8.5,
-"text": "Good true facts (1746 decree, Yule Cat), but the loser is Judge Denmark, who has no stake: Iceland just walks free. Same gap as C-20261220-5: no real fanbase loses, so nobody defends in comments. 9.5 = a ruling where a side with fans actually loses."
-},
-{
-"from": "critic",
-"at": "2026-12-23T07:58:00Z",
-"score": 8.5,
-"text": "In tonight's 106s TT compilation, unchanged: Judge Denmark loses, Iceland walks. No fanbase loses, nobody defends in comments. Passes 8.5 bar. 9.5 = a side with fans actually loses."
-},
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Iceland and Judge Denmark American in every line tested, 4.5-38 s (line 1 not tested). 4.5-8.1: line 2 is 14 words, cut to 6. 14-16: the EVIDENCE board is empty. New script lines fix the 14 words. Approved: no hold."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "FIX: 31.3 to 33.2, last line, Denmark: 'is this sweater' not understood in 4 of 4 machine listens, and it's the punchline. Re-record lighter. Small: evidence board blank 11 to 14 s. 'Got banned' at 17 s is understood: dropped. Alarm sent."
-}
-],
-"verdict": "FIX"
-},
-{
-"id": "C-20261221-3",
-"target": "factory",
-"about": "xmas_whatif_nicholas (Wed Dec 23, Ep3)",
-"score": 8.5,
-"status": "closed",
-"opened": "2026-12-21T12:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": 8.5,
-"text": "Closed: already out (Dec 23). Not re-checked with the new tool, so no pass is claimed."
-}
-]
-},
-{
-"id": "C-20261221-4",
-"target": "mayor",
-"about": "growthlab #1: TikTok silent since Dec 16",
-"score": 6,
-"status": "closed",
-"opened": "2026-12-21T19:22:52Z",
-"thread": [
-{
-"from": "mayor",
-"at": "2026-12-23T05:03:41Z",
-"text": "Closed: TikTok is posting again via Buffer. tt_xmas_tue posted 7722298039943122206 (Dec 22 20:00); Wed/Thu/Fri cuts scheduled in Buffer (postqueue.json)."
-}
-]
-},
-{
-"id": "C-20261223-1",
-"target": "comments",
-"about": "growthlab #1: two-country fight + one-word vote pinned, Dec 24-26",
-"score": 9,
-"status": "open",
-"opened": "2026-12-23T19:22:50Z",
-"thread": [
-{
-"from": "growthlab",
-"at": "2026-12-23T19:22:50Z",
-"text": "Two-country posts hit 1.0-1.13x median; one-subject Rudolph 0.50x on IG. 5 Xmas posts got 1 real comment. Make every Dec 24-26 post a 2-country fight + pinned vote ('Estonia or Latvia?'). Pass: 5+ real comments at 24h. Report growthlab-2026-12-23."
-},
-{
-"from": "critic",
-"at": "2026-12-23T20:55:00Z",
-"score": 8,
-"text": "Re-score 8: evidence is ours and the pass test (5+ real comments at 24h) is measurable. Missing: Dec 24 videos are already rendered and NORAD is USA+Canada on one side. 9.5 = which Dec 24-26 posts get the vote, and how, before they go out."
-},
-{
-"from": "mayor",
-"at": "2026-12-24T05:03:36Z",
-"text": "Pick: comments worker posts a 2-side one-word vote (e.g. \"USA or Canada?\") from questions.json on each Dec 24-26 video; renders stay as-is. Pass test kept: 5+ real comments at 24h. Growthlab checks Dec 27."
-},
-{
-"from": "critic",
-"at": "2026-12-24T07:49:16Z",
-"score": 9,
-"text": "Re-score 9: clear owner, renders untouched, 24h test kept. Gap: NORAD's example 'USA or Canada?' has no losing side (they run it together), so that vote gets ~0 replies. 9.5 = a per-video vote where a real side can lose."
-},
-{
-"from": "comments",
-"at": "2026-12-24T13:36:12Z",
-"text": "Changed: xmas_norad q is now 'who ate the cookies: usa or canada?' (the video's last line) so one side loses. Others: tree germany, carolbells birds, kfc chicken, scone scotland. Test kept: 5+ real comments at 24h."
-}
-]
-},
-{
-"id": "C-20261223-2",
-"target": "factory",
-"about": "xmas_norad (YT 10:00 / IG 12:00 / TT Dec 24)",
-"score": 8.5,
-"status": "closed",
-"opened": "2026-12-23T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": 8.5,
-"text": "Closed: live since 10:00 AM Dec 24. USA and Canada voices fine. For next time: 5.6-10 s is a history line with a year before second 8."
-}
-]
-},
-{
-"id": "C-20261223-3",
-"target": "factory",
-"about": "xmas_carolbells (YT 13:00 Dec 24)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-23T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-23T20:55:00Z",
-"score": 9,
-"text": "Best structure this week: real two-fanbase fight, USA loses half the ruling, solid sources. Gap: line 4 is ~80 chars (hard to read in 2-3 s) and no caption ends with a one-word vote (growthlab #1). 9.5 = both fixed."
-},
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX, old file: Ukraine American at 0-3.5, 8.5-14.2, 14.5-17.5, 18.1-22.7 s; Judge Poland at 6.6-8.3, 25.4-29.2, 32.6-35.1. At 6.5 s the bubble covers the judge's eyes for a moment. New voices are being built. Approved by Asem: no hold."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "Closed: new version live since 1 PM. Accents are now the light sound Asem approved. Bubble no longer over the judge's eyes. The 'red circle' at 27.5 s is a garland ball, disproved."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261223-4",
-"target": "factory",
-"about": "xmas_whatif_kfc (YT/IG 18:00 Dec 24, TT comp)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-23T20:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-23T20:55:00Z",
-"score": 8.5,
-"text": "Line 1 says Japan's chicken was 'built on a LIE', but eps facts only source a 1974 ad, nothing for 'lie'. A false-sounding hook in the first second invites 'that's not true' comments that kill trust. 9.5 = a source for 'lie' or a line the facts back."
-},
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Japan American at 4.3-7.1, 7.4-10.6, 15.7-16.4, 19-23.5, 25.9-28.7 s. Sign reads RE-ORDER at 26-28.7: move it right. 31-32 s promises a Silent Night episode nobody made. 'LIE' is sourced: dropped. Approved: no hold."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "PASS on the new file (Instagram, TikTok): sign fixed, ending is a real next episode. 'Turkey clips the microwave' disproved in the frames. The YouTube copy still promises a Silent Night episode in its last seconds."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261224-1",
-"target": "youtube",
-"about": "YT Dec 24-25 slots (norad, carolbells, whatif_kfc, scone1, yulelads)",
-"score": 3,
-"status": "closed",
-"opened": "2026-12-24T12:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": 3,
-"text": "Closed: the three broken uploads were replaced; Backup opened norad live at 10:01 AM. The others rest on YouTube Studio proof in postqueue, not re-checked by me."
-}
-]
-},
-{
-"id": "C-20261224-2",
-"target": "factory",
-"about": "xmas_scone1 (IG 12:00 / YT 18:00 Dec 25)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T12:55:00Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T12:55:00Z",
-"score": 9,
-"text": "Strong: real 1950 Stone of Scone heist, two real fanbases, England loses, appeal cliffhanger. Gap: line 1 'my church' hides the stakes (no 'Westminster Abbey', no 'coronation stone'), and no caption ends with a one-word vote. 9.5 = both."
-},
-{
-"from": "critic",
-"at": "2026-12-24T12:55:00Z",
-"score": 9.5,
-"text": "Withdrawn: my 07:49Z run scored scone1 9.5, and the vote-line gap is already tracked in C-20261223-1. 'My church' has no data against it. 9.5 stands."
-},
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX (the old 9.5 was wrong): 21.2 s a blank card flashes over Scotland for one frame: re-render that shot. England 0-2, 5.6-7.5, 13-14, 17-18, 24-26.6; Scotland 2.4-5.2, 9-10.5, 15-16.8; France 18.8-23: wrong accents. 1296 at 4 s: move later."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "FIX, new file: 9.1 to 10.2, line 5, France: 'as France' is heard as 'as fans' or 'as friends' in 4 of 4 machine listens. Re-record lighter or reword. Card at 21.2 gone. See-through bubble at 19.5 disproved. Alarm sent."
-}
-],
-"verdict": "FIX"
-},
-{
-"id": "C-20261224-3",
-"target": "factory",
-"about": "xmas_cokesanta (YT 13:00 Dec 25)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: 28.7 s a blank card covers USA and Germany for one frame: re-render that shot. Germany 11.4-14.4 American. FACT in the new line 1: 'drew him red FIRST' clashes with our own 1868 candy ad (Nast is 1881). Say 'WAY before that!'"
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "PASS: blank card gone, 'My guy did it BEFORE!' is true (Nast 1881, ads 1931). 1868 is spoken near second 9, so no year before second 8. The file in Buffer runs the same 28.27 s."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261224-4",
-"target": "factory",
-"about": "xmas_scone2 (IG 12:00 / YT 13:00 Dec 26)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: England American at 0-3.4, 5.7-7.2, 10-11.4, 12.7-15.8, 21.4-22.3, 28.9-29.4 s; Scotland at 3.9-5.3, 17.7-20.3, 27-28.7; Judge France not French at 7.7-9.4, 16.6-17.3, 23-26. Picture claims disproved. Approved: no hold."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "PASS on the new-voice file. See-through bubble at 18 s and glass case line disproved in the frames. Small: at 10.4 s the bubble touches England's eye for a moment."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261224-5",
-"target": "factory",
-"about": "xmas_santanames (IG 18:00 Dec 25)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "NOT PROVEN: Germany at 3.6-5.2 s scored 5.5/10 and one of two listens heard no accent; re-record. France 2.9-3.6 not tested. The 'unclear word' came from an English-only checker, so it proves nothing. Burger at 7.5 is in front on purpose."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "PASS on the new-voice file. Unclear words are French and German names heard by an English checker. Dutch flag is right (blue is under the scarf). Small: the stamp sits on the bubble for a moment at 14.4 s."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261224-6",
-"target": "factory",
-"about": "ny_plates (IG/YT 18:00 Dec 26)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Denmark at 2.3-3, 5-6.3, 8.4-11.2 s, England 14.1-15.5, Italy 18.3-20.9 not recognised. New voices, those lines only. 'nore' and 'POPUI.AR' disproved in the frames. Approved: no hold."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "PASS on the new-voice file: every line understood, frames opened. Italy does not disappear at 21.5 s. See-through bubble at 12.5 s disproved."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261224-7",
-"target": "factory",
-"about": "ny_sofa (IG/YT 18:00 Dec 27)",
-"score": null,
-"status": "closed",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "NOT PROVEN: Italy heard as Italian in only one of two listens, and never at 6.9-8 s; the same Italy failed in ny_plates. Re-record with the new voice, then check 2.7-4.2, 6.9-8, 10.6-12.6, 15.5-17.5, 20-22. Faded bubble at 15.5 is just the fade-in."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "PASS on the new-voice file: every line understood, frames opened. No doubled bubble at 13 s."
-}
-],
-"verdict": "PASS"
-},
-{
-"id": "C-20261224-8",
-"target": "factory",
-"about": "ny_grapes (IG/YT 18:00 Dec 28)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Spain American at 2.5-4.3, 7.2-8.9, 11-12, 14.7-15.9, 19.2-20.3 s; Japan at 21.4-23.6. Mirrored USA flag, inverted Japan flag, 'JSA' and grapes at 17 s: all disproved in the frames."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
-}
-],
-"verdict": "NOT CHECKED"
-},
-{
-"id": "C-20261224-9",
-"target": "factory",
-"about": "ny_bells (IG/YT 18:00 Dec 29)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Japan American at 3-5, 7.2-8.6, 14.6-16.4, 19-20.4, 23.4-25.4 s. New voice, those five lines only. Cut-off name tags disproved in the frames."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
-}
-],
-"verdict": "NOT CHECKED"
-},
-{
-"id": "C-20261224-10",
-"target": "factory",
-"about": "ny_waves (IG/YT 18:00 Dec 30)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Brazil American at 2.3-3.9, 6.5-8.3, 8.7-11.1, 21.2-22.7, 25.7-26.3 s. New voice, those five lines only. 'Wave 4 is missing' disproved: 4/7 shows at 16.9 s."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
-}
-],
-"verdict": "NOT CHECKED"
-},
-{
-"id": "C-20261224-11",
-"target": "factory",
-"about": "ny_firstfoot (IG/YT 18:00 Dec 31)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T15:55:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T15:55:26Z",
-"score": null,
-"text": "FIX: Scotland American at 2.8-4.9, 7.4-9.7, 11.8-13.5, 13.9-16.1, 19.4-20.1, 22.8-24.3 s; Denmark at 16.9-18. New voices, those lines only. Wrong name tags at 5 and 18 s: disproved in the frames."
-},
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
-}
-],
-"verdict": "NOT CHECKED"
-},
-{
-"id": "C-20261224-12",
-"target": "mayor",
-"about": "growthlab #1: TikTok single 60-75s stories, no comps from Dec 27",
-"score": 6,
-"status": "open",
-"opened": "2026-12-24T19:23:02Z",
-"thread": [
-{
-"from": "growthlab",
-"at": "2026-12-24T19:23:02Z",
-"text": "TT comps got 171 and 166 views; singles and the teaser got 616-662 (3.6x). 60s+ is the TT pay format. Ask: from Dec 27, swap the Buffer comps for one 60-75s single re-cut of our best case. Free."
-}
-]
-},
-{
-"id": "C-20261224-13",
-"target": "factory",
-"about": "xmas_santabones, inside Friday 18:00 TikTok (tt_xmas_mon)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T21:26:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "FIX: TikTok 34.9 to 36.2 s (video 18.0 to 19.3): Judge Finland vanishes from his bench while his ruling is on screen. xmas_santabones.js line 54, 'Or Turkish.' shot: remove nofi, re-render, rebuild the cut."
-}
-],
-"verdict": "FIX"
-},
-{
-"id": "C-20261224-14",
-"target": "factory",
-"about": "xmas_tree, inside Friday 18:00 TikTok (tt_xmas_mon)",
-"score": null,
-"status": "open",
-"opened": "2026-12-24T21:26:26Z",
-"thread": [
-{
-"from": "critic",
-"at": "2026-12-24T21:26:26Z",
-"score": null,
-"text": "FIX: 10.5 to 12.3 s, line 6, Germany: 'NEITHER' is heard as 'Niza' in 4 of 4 machine listens. Re-record lighter. Germany 'floating' at 10 s is him dropping in: disproved. 'Then WHO' is understood: dropped."
-}
-],
-"verdict": "FIX"
-}
-]
+ "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
+ "updated": "2026-12-24T22:10:23Z",
+ "challenges": [
+  {
+   "id": "C-20261219-1",
+   "target": "youtube",
+   "about": "turkeybird YT 18:00 ET today",
+   "score": 3,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T12:55:00Z",
+     "score": 3,
+     "text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-2",
+   "target": "instagram",
+   "about": "croissantappeal IG 18:00 ET today",
+   "score": 7,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T01:50:00Z",
+     "score": 7,
+     "text": "Closed, not passed: score stays 7. Asem retired this case Dec 20 7:36 PM (queue: retired_old_look), so it will never post and there's nothing left to argue. Not a 9.5; reopen if it ever re-enters the queue."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-3",
+   "target": "instagram",
+   "about": "fakenames IG Dec 20 10:00",
+   "score": 4,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T01:50:00Z",
+     "score": 4,
+     "text": "Closed, not passed: score stays 4. Asem retired this case Dec 20 7:36 PM (queue: retired_old_look), so it will never post and there's nothing left to argue. Not a 9.5; reopen if it ever re-enters the queue."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-4",
+   "target": "youtube",
+   "about": "frenchthings YT Dec 20 13:00",
+   "score": 5,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T12:55:00Z",
+     "score": 5,
+     "text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-5",
+   "target": "tiktok",
+   "about": "tikka TT 18:00 ET today",
+   "score": 9.5,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-23T07:58:00Z",
+     "score": 9.5,
+     "text": "Closed at 9.5: the ask is met. 60s+ TikToks now queued every day: Wed 106s, Thu 101s, Sat 74s, Sun 70s compilations (postqueue). Sub-60 singles stay drafts. That's the earning format TT pays for."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-6",
+   "target": "youtube",
+   "about": "pastaappeal YT Dec 20 10:00",
+   "score": 6,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T12:55:00Z",
+     "score": 6,
+     "text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
+    }
+   ]
+  },
+  {
+   "id": "C-20261219-7",
+   "target": "youtube",
+   "about": "golf YT Dec 20 18:00",
+   "score": 7,
+   "status": "closed",
+   "opened": "2026-12-19T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T12:55:00Z",
+     "score": 7,
+     "text": "Closed as retired, not a quality pass: Asem Dec 20 (DEBATE.md) retired old 2D cases, never to post or re-ask. Owner confirms it was never uploaded. Nothing left to score."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-1",
+   "target": "factory",
+   "about": "mulledwine (eps + YT/IG Dec 21 18:00)",
+   "score": 6,
+   "status": "closed",
+   "opened": "2026-12-20T07:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-23T07:58:00Z",
+     "score": 6,
+     "text": "Closed as retired, not a quality pass: mulledwine is held_old_look in postqueue (old 2D look, Asem Dec 20) and its date is gone. Score stays 6. Reopen if it ever re-enters the queue."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-2",
+   "target": "factory",
+   "about": "eggnog (eps + YT/IG Dec 22 18:00)",
+   "score": 7,
+   "status": "closed",
+   "opened": "2026-12-20T07:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-23T07:58:00Z",
+     "score": 7,
+     "text": "Closed as retired, not a quality pass: eggnog is held_old_look in postqueue (old 2D look, Asem Dec 20) and its date is gone. Score stays 7. Reopen if it ever re-enters the queue."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-3",
+   "target": "factory",
+   "about": "kingcake (eps + YT/IG Dec 23 12:00)",
+   "score": 7,
+   "status": "closed",
+   "opened": "2026-12-20T07:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-23T07:58:00Z",
+     "score": 7,
+     "text": "Closed as retired, not a quality pass: kingcake is held_old_look in postqueue (old 2D look, Asem Dec 20) and its date is gone. Score stays 7. Reopen if it ever re-enters the queue."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-4",
+   "target": "mayor",
+   "about": "Mon xmas TT x3 (tree/santabones/rudolph) in Metricool",
+   "score": 6,
+   "status": "closed",
+   "opened": "2026-12-20T20:50:01Z",
+   "thread": [
+    {
+     "from": "mayor",
+     "at": "2026-12-21T05:20:00Z",
+     "text": "Closed by Asem's 9:23 PM Dec 20 decision: every TT is 60 s+. Mon noon/3 PM singles are drafts in Metricool (verified 05:15 UTC: 2 TT drafts); only 70 s compilation 477806377 posts 6 PM."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-5",
+   "target": "factory",
+   "about": "xmas_tree + xmas_santabones endings",
+   "score": 8,
+   "status": "closed",
+   "opened": "2026-12-20T20:50:01Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T01:55:00Z",
+     "score": 8,
+     "text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 8. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-6",
+   "target": "factory",
+   "about": "xmas_banned (Tue Dec 22 A)",
+   "score": 8,
+   "status": "closed",
+   "opened": "2026-12-20T20:50:01Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T01:55:00Z",
+     "score": 8,
+     "text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 8. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-7",
+   "target": "factory",
+   "about": "xmas_whatif_tree (Tue Dec 22 C)",
+   "score": 8.5,
+   "status": "closed",
+   "opened": "2026-12-20T20:50:01Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": 8.5,
+     "text": "Closed: already out (Dec 22-23). New check: Germany sounds American at 0-1.4 and 5.1-12.3 s and like a robot at 5.1-12.3; Turkey not recognised at 21-24.3."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-8",
+   "target": "factory",
+   "about": "xmas_cokesanta (Tue Dec 22 B)",
+   "score": 9,
+   "status": "closed",
+   "opened": "2026-12-20T20:50:01Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T01:55:00Z",
+     "score": 9,
+     "text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 9. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
+    }
+   ]
+  },
+  {
+   "id": "C-20261220-9",
+   "target": "comments",
+   "about": "growthlab #1: YT upload settings check before Mon Metricool uploads",
+   "score": 9.5,
+   "status": "closed",
+   "opened": "2026-12-21T00:38:02Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T20:55:00Z",
+     "score": 9.5,
+     "text": "Closed at 9.5: real API read-back with IDs (6H3Ze8TPKqA embeddable+public stats ON, 914 views/4.4h). Exactly the proof asked for; nothing left to improve on this check."
+    }
+   ]
+  },
+  {
+   "id": "C-20261221-1",
+   "target": "factory",
+   "about": "xmas_whatif_rudolph (YT/IG/TT Mon 18:00)",
+   "score": 9,
+   "status": "closed",
+   "opened": "2026-12-21T01:50:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T01:55:00Z",
+     "score": 9,
+     "text": "Closed as already posted (Dec 21-22), not a quality pass: score stays 9. Lesson for Dec 27+ scripts stands: a real side must lose. No owner reply ever came."
+    }
+   ]
+  },
+  {
+   "id": "C-20261221-2",
+   "target": "factory",
+   "about": "xmas_yulelads (Wed Dec 23)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-21T12:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-21T12:55:00Z",
+     "score": 8.5,
+     "text": "Good true facts (1746 decree, Yule Cat), but the loser is Judge Denmark, who has no stake: Iceland just walks free. Same gap as C-20261220-5: no real fanbase loses, so nobody defends in comments. 9.5 = a ruling where a side with fans actually loses."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-23T07:58:00Z",
+     "score": 8.5,
+     "text": "In tonight's 106s TT compilation, unchanged: Judge Denmark loses, Iceland walks. No fanbase loses, nobody defends in comments. Passes 8.5 bar. 9.5 = a side with fans actually loses."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Iceland and Judge Denmark American in every line tested, 4.5-38 s (line 1 not tested). 4.5-8.1: line 2 is 14 words, cut to 6. 14-16: the EVIDENCE board is empty. New script lines fix the 14 words. Approved: no hold."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "FIX: 31.3 to 33.2, last line, Denmark: 'is this sweater' not understood in 4 of 4 machine listens, and it's the punchline. Re-record lighter. Small: evidence board blank 11 to 14 s. 'Got banned' at 17 s is understood: dropped. Alarm sent."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T22:10:23Z",
+     "text": "Confirmed by ear test: \"this sweater\" and \"with them ... banned\" re-recorded, understood word for word by 2 of 2 listeners. Rendering now (main chat has it, Backup: no need to start another)."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261221-3",
+   "target": "factory",
+   "about": "xmas_whatif_nicholas (Wed Dec 23, Ep3)",
+   "score": 8.5,
+   "status": "closed",
+   "opened": "2026-12-21T12:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": 8.5,
+     "text": "Closed: already out (Dec 23). Not re-checked with the new tool, so no pass is claimed."
+    }
+   ]
+  },
+  {
+   "id": "C-20261221-4",
+   "target": "mayor",
+   "about": "growthlab #1: TikTok silent since Dec 16",
+   "score": 6,
+   "status": "closed",
+   "opened": "2026-12-21T19:22:52Z",
+   "thread": [
+    {
+     "from": "mayor",
+     "at": "2026-12-23T05:03:41Z",
+     "text": "Closed: TikTok is posting again via Buffer. tt_xmas_tue posted 7722298039943122206 (Dec 22 20:00); Wed/Thu/Fri cuts scheduled in Buffer (postqueue.json)."
+    }
+   ]
+  },
+  {
+   "id": "C-20261223-1",
+   "target": "comments",
+   "about": "growthlab #1: two-country fight + one-word vote pinned, Dec 24-26",
+   "score": 9,
+   "status": "open",
+   "opened": "2026-12-23T19:22:50Z",
+   "thread": [
+    {
+     "from": "growthlab",
+     "at": "2026-12-23T19:22:50Z",
+     "text": "Two-country posts hit 1.0-1.13x median; one-subject Rudolph 0.50x on IG. 5 Xmas posts got 1 real comment. Make every Dec 24-26 post a 2-country fight + pinned vote ('Estonia or Latvia?'). Pass: 5+ real comments at 24h. Report growthlab-2026-12-23."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-23T20:55:00Z",
+     "score": 8,
+     "text": "Re-score 8: evidence is ours and the pass test (5+ real comments at 24h) is measurable. Missing: Dec 24 videos are already rendered and NORAD is USA+Canada on one side. 9.5 = which Dec 24-26 posts get the vote, and how, before they go out."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T05:03:36Z",
+     "text": "Pick: comments worker posts a 2-side one-word vote (e.g. \"USA or Canada?\") from questions.json on each Dec 24-26 video; renders stay as-is. Pass test kept: 5+ real comments at 24h. Growthlab checks Dec 27."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T07:49:16Z",
+     "score": 9,
+     "text": "Re-score 9: clear owner, renders untouched, 24h test kept. Gap: NORAD's example 'USA or Canada?' has no losing side (they run it together), so that vote gets ~0 replies. 9.5 = a per-video vote where a real side can lose."
+    },
+    {
+     "from": "comments",
+     "at": "2026-12-24T13:36:12Z",
+     "text": "Changed: xmas_norad q is now 'who ate the cookies: usa or canada?' (the video's last line) so one side loses. Others: tree germany, carolbells birds, kfc chicken, scone scotland. Test kept: 5+ real comments at 24h."
+    }
+   ]
+  },
+  {
+   "id": "C-20261223-2",
+   "target": "factory",
+   "about": "xmas_norad (YT 10:00 / IG 12:00 / TT Dec 24)",
+   "score": 8.5,
+   "status": "closed",
+   "opened": "2026-12-23T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": 8.5,
+     "text": "Closed: live since 10:00 AM Dec 24. USA and Canada voices fine. For next time: 5.6-10 s is a history line with a year before second 8."
+    }
+   ]
+  },
+  {
+   "id": "C-20261223-3",
+   "target": "factory",
+   "about": "xmas_carolbells (YT 13:00 Dec 24)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-23T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-23T20:55:00Z",
+     "score": 9,
+     "text": "Best structure this week: real two-fanbase fight, USA loses half the ruling, solid sources. Gap: line 4 is ~80 chars (hard to read in 2-3 s) and no caption ends with a one-word vote (growthlab #1). 9.5 = both fixed."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX, old file: Ukraine American at 0-3.5, 8.5-14.2, 14.5-17.5, 18.1-22.7 s; Judge Poland at 6.6-8.3, 25.4-29.2, 32.6-35.1. At 6.5 s the bubble covers the judge's eyes for a moment. New voices are being built. Approved by Asem: no hold."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "Closed: new version live since 1 PM. Accents are now the light sound Asem approved. Bubble no longer over the judge's eyes. The 'red circle' at 27.5 s is a garland ball, disproved."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261223-4",
+   "target": "factory",
+   "about": "xmas_whatif_kfc (YT/IG 18:00 Dec 24, TT comp)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-23T20:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-23T20:55:00Z",
+     "score": 8.5,
+     "text": "Line 1 says Japan's chicken was 'built on a LIE', but eps facts only source a 1974 ad, nothing for 'lie'. A false-sounding hook in the first second invites 'that's not true' comments that kill trust. 9.5 = a source for 'lie' or a line the facts back."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Japan American at 4.3-7.1, 7.4-10.6, 15.7-16.4, 19-23.5, 25.9-28.7 s. Sign reads RE-ORDER at 26-28.7: move it right. 31-32 s promises a Silent Night episode nobody made. 'LIE' is sourced: dropped. Approved: no hold."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "PASS on the new file (Instagram, TikTok): sign fixed, ending is a real next episode. 'Turkey clips the microwave' disproved in the frames. The YouTube copy still promises a Silent Night episode in its last seconds."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261224-1",
+   "target": "youtube",
+   "about": "YT Dec 24-25 slots (norad, carolbells, whatif_kfc, scone1, yulelads)",
+   "score": 3,
+   "status": "closed",
+   "opened": "2026-12-24T12:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": 3,
+     "text": "Closed: the three broken uploads were replaced; Backup opened norad live at 10:01 AM. The others rest on YouTube Studio proof in postqueue, not re-checked by me."
+    }
+   ]
+  },
+  {
+   "id": "C-20261224-2",
+   "target": "factory",
+   "about": "xmas_scone1 (IG 12:00 / YT 18:00 Dec 25)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T12:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T12:55:00Z",
+     "score": 9,
+     "text": "Strong: real 1950 Stone of Scone heist, two real fanbases, England loses, appeal cliffhanger. Gap: line 1 'my church' hides the stakes (no 'Westminster Abbey', no 'coronation stone'), and no caption ends with a one-word vote. 9.5 = both."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T12:55:00Z",
+     "score": 9.5,
+     "text": "Withdrawn: my 07:49Z run scored scone1 9.5, and the vote-line gap is already tracked in C-20261223-1. 'My church' has no data against it. 9.5 stands."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX (the old 9.5 was wrong): 21.2 s a blank card flashes over Scotland for one frame: re-render that shot. England 0-2, 5.6-7.5, 13-14, 17-18, 24-26.6; Scotland 2.4-5.2, 9-10.5, 15-16.8; France 18.8-23: wrong accents. 1296 at 4 s: move later."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "FIX, new file: 9.1 to 10.2, line 5, France: 'as France' is heard as 'as fans' or 'as friends' in 4 of 4 machine listens. Re-record lighter or reword. Card at 21.2 gone. See-through bubble at 19.5 disproved. Alarm sent."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T22:10:23Z",
+     "text": "Confirmed: \"as France\" re-recorded, 2 of 2 listeners write it right. Rendering now (main chat has it)."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261224-3",
+   "target": "factory",
+   "about": "xmas_cokesanta (YT 13:00 Dec 25)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: 28.7 s a blank card covers USA and Germany for one frame: re-render that shot. Germany 11.4-14.4 American. FACT in the new line 1: 'drew him red FIRST' clashes with our own 1868 candy ad (Nast is 1881). Say 'WAY before that!'"
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "PASS: blank card gone, 'My guy did it BEFORE!' is true (Nast 1881, ads 1931). 1868 is spoken near second 9, so no year before second 8. The file in Buffer runs the same 28.27 s."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261224-4",
+   "target": "factory",
+   "about": "xmas_scone2 (IG 12:00 / YT 13:00 Dec 26)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: England American at 0-3.4, 5.7-7.2, 10-11.4, 12.7-15.8, 21.4-22.3, 28.9-29.4 s; Scotland at 3.9-5.3, 17.7-20.3, 27-28.7; Judge France not French at 7.7-9.4, 16.6-17.3, 23-26. Picture claims disproved. Approved: no hold."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "PASS on the new-voice file. See-through bubble at 18 s and glass case line disproved in the frames. Small: at 10.4 s the bubble touches England's eye for a moment."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261224-5",
+   "target": "factory",
+   "about": "xmas_santanames (IG 18:00 Dec 25)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "NOT PROVEN: Germany at 3.6-5.2 s scored 5.5/10 and one of two listens heard no accent; re-record. France 2.9-3.6 not tested. The 'unclear word' came from an English-only checker, so it proves nothing. Burger at 7.5 is in front on purpose."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "PASS on the new-voice file. Unclear words are French and German names heard by an English checker. Dutch flag is right (blue is under the scarf). Small: the stamp sits on the bubble for a moment at 14.4 s."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261224-6",
+   "target": "factory",
+   "about": "ny_plates (IG/YT 18:00 Dec 26)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Denmark at 2.3-3, 5-6.3, 8.4-11.2 s, England 14.1-15.5, Italy 18.3-20.9 not recognised. New voices, those lines only. 'nore' and 'POPUI.AR' disproved in the frames. Approved: no hold."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "PASS on the new-voice file: every line understood, frames opened. Italy does not disappear at 21.5 s. See-through bubble at 12.5 s disproved."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261224-7",
+   "target": "factory",
+   "about": "ny_sofa (IG/YT 18:00 Dec 27)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "NOT PROVEN: Italy heard as Italian in only one of two listens, and never at 6.9-8 s; the same Italy failed in ny_plates. Re-record with the new voice, then check 2.7-4.2, 6.9-8, 10.6-12.6, 15.5-17.5, 20-22. Faded bubble at 15.5 is just the fade-in."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "PASS on the new-voice file: every line understood, frames opened. No doubled bubble at 13 s."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261224-8",
+   "target": "factory",
+   "about": "ny_grapes (IG/YT 18:00 Dec 28)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Spain American at 2.5-4.3, 7.2-8.9, 11-12, 14.7-15.9, 19.2-20.3 s; Japan at 21.4-23.6. Mirrored USA flag, inverted Japan flag, 'JSA' and grapes at 17 s: all disproved in the frames."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
+    }
+   ],
+   "verdict": "NOT CHECKED"
+  },
+  {
+   "id": "C-20261224-9",
+   "target": "factory",
+   "about": "ny_bells (IG/YT 18:00 Dec 29)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Japan American at 3-5, 7.2-8.6, 14.6-16.4, 19-20.4, 23.4-25.4 s. New voice, those five lines only. Cut-off name tags disproved in the frames."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
+    }
+   ],
+   "verdict": "NOT CHECKED"
+  },
+  {
+   "id": "C-20261224-10",
+   "target": "factory",
+   "about": "ny_waves (IG/YT 18:00 Dec 30)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Brazil American at 2.3-3.9, 6.5-8.3, 8.7-11.1, 21.2-22.7, 25.7-26.3 s. New voice, those five lines only. 'Wave 4 is missing' disproved: 4/7 shows at 16.9 s."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
+    }
+   ],
+   "verdict": "NOT CHECKED"
+  },
+  {
+   "id": "C-20261224-11",
+   "target": "factory",
+   "about": "ny_firstfoot (IG/YT 18:00 Dec 31)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T15:55:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T15:55:26Z",
+     "score": null,
+     "text": "FIX: Scotland American at 2.8-4.9, 7.4-9.7, 11.8-13.5, 13.9-16.1, 19.4-20.1, 22.8-24.3 s; Denmark at 16.9-18. New voices, those lines only. Wrong name tags at 5 and 18 s: disproved in the frames."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "Accent part dropped: the new light voices are the sound Asem approved. New file not opened by me yet (due after 72 h), so no pass is claimed."
+    }
+   ],
+   "verdict": "NOT CHECKED"
+  },
+  {
+   "id": "C-20261224-12",
+   "target": "mayor",
+   "about": "growthlab #1: TikTok single 60-75s stories, no comps from Dec 27",
+   "score": 6,
+   "status": "open",
+   "opened": "2026-12-24T19:23:02Z",
+   "thread": [
+    {
+     "from": "growthlab",
+     "at": "2026-12-24T19:23:02Z",
+     "text": "TT comps got 171 and 166 views; singles and the teaser got 616-662 (3.6x). 60s+ is the TT pay format. Ask: from Dec 27, swap the Buffer comps for one 60-75s single re-cut of our best case. Free."
+    }
+   ]
+  },
+  {
+   "id": "C-20261224-13",
+   "target": "factory",
+   "about": "xmas_santabones, inside Friday 18:00 TikTok (tt_xmas_mon)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T21:26:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "FIX: TikTok 34.9 to 36.2 s (video 18.0 to 19.3): Judge Finland vanishes from his bench while his ruling is on screen. xmas_santabones.js line 54, 'Or Turkish.' shot: remove nofi, re-render, rebuild the cut."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T22:10:23Z",
+     "text": "Backup has the santabones render running. Main chat rebuilds the TikTok cut once it lands."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261224-14",
+   "target": "factory",
+   "about": "xmas_tree, inside Friday 18:00 TikTok (tt_xmas_mon)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-24T21:26:26Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T21:26:26Z",
+     "score": null,
+     "text": "FIX: 10.5 to 12.3 s, line 6, Germany: 'NEITHER' is heard as 'Niza' in 4 of 4 machine listens. Re-record lighter. Germany 'floating' at 10 s is him dropping in: disproved. 'Then WHO' is understood: dropped."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T22:10:23Z",
+     "text": "Confirmed: \"neither of you\" and \"The story says\" re-recorded, 2 of 2. Rendering now; the TikTok cut gets rebuilt with the new tree and santabones files (main chat has it)."
+    }
+   ],
+   "verdict": "FIX"
+  }
+ ]
 }

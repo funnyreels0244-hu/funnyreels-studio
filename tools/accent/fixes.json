@@ -1,0 +1,45 @@
+{
+ "note": "Exact sounds for lines the normal light accent made hard to understand (Dec 24). Use these, never regenerate the line with light() alone.",
+ "lines": {
+  "xmas_yulelads:6": [
+   "dk",
+   "skˈɛʁɪŋ kˈɪdz wɪð ðˌɛm lˈɪtəɹəli ɡɑːt bˈænd!"
+  ],
+  "xmas_yulelads:10": [
+   "dk",
+   "ˈaɪslənd, ɪz ðɪs swˈɛtəʁ nˈuː ɪnˈʌf?"
+  ],
+  "xmas_scone1:4": [
+   "fr",
+   "æz fʁˈɑːns, aɪ ʁɪspˈɛkt ðˈɪs."
+  ],
+  "xmas_scone2:11": [
+   "sco",
+   "ɡˌoː ˌɔn ðˈɛn, pˈæl! ɐpˈiːl ɐɡˈɛn!"
+  ],
+  "xmas_tree:3": [
+   "ee",
+   "kjˈuːt! ðə stˈɔːri sˈɛz juː sˈɛt ɪt ˌɔn fˈaɪər."
+  ],
+  "xmas_tree:5": [
+   "de",
+   "lˈatviə, ˈiːvən jʊʁ hɪstˈɔːʁiən sˈɛz nˈiːðəɹ əv jˈuː."
+  ],
+  "ny_plates:5": [
+   "dk",
+   "nˈɑːnsəns! ɪn dˈɛnmɑːʁk, mˈɔːʁ plˈeɪts mˈiːnz mˈɔːʁ fɹˈɛnds."
+  ],
+  "ny_waves:8": [
+   "br",
+   "juː jˈuːzd nˈʌmbəɾ sˈɛvən ˌɔn ðˈæt."
+  ],
+  "ny_firstfoot:1": [
+   "sco",
+   "ɪts mˈɪdnaɪt, pˈæl. aɪm jʊr fˈɜːrst fˈʊt!"
+  ],
+  "ny_firstfoot:3": [
+   "sco",
+   "fˈɜːrst vˈɪzɪtər brˈɪŋz juː lˈʌk! ænd kˈoʊl!"
+  ]
+ }
+}
