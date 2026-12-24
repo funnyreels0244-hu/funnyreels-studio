@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T23:12:12Z",
+ "updated": "2026-12-24T23:27:35Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -56,36 +56,38 @@
    "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram."
   },
   "tiktok": {
-   "at": "2026-12-24T09:19:02Z",
-   "doing": "Dec 24: checked plan; nothing new scheduled (TikTok = 1 cut at 6pm via Buffer)",
-   "last": "0 new scheduled, on purpose. 18:00 tt_xmas_thu (101 s) is in Buffer per queue; Metricool is at its 20/month cap, its Dec 24 posts are drafts/link holders.",
-   "needs_asem": null,
-   "screen": [
-    "18:00 tt_xmas_thu 101 s: in Buffer (queue says so)",
-    "10:00/12:00/16:00: none (Dec 20 rule)",
-    "Metricool: capped until Jan 1, 0 posts made",
-    "Not verified: Buffer post itself, TikTok views"
-   ],
+   "at": "2026-12-24T23:27:35Z",
+   "plain": "Tonight's TikTok is live, and Friday's and Saturday's are loaded for 6 PM.",
+   "doing": "Next check 4:17 AM: Friday, Saturday and Sunday, plus the numbers.",
+   "last": "Opened tonight's TikTok on tiktok.com: live, 1:33 long, AI label on, 3 likes (it went out at 6:04 PM). Friday (66 s) and Saturday (71 s) are scheduled for 6 PM with real videos, right tags and AI label on. Friday's booked file is the rebuilt one; I looked at its frames and the judge stays on screen. I did not listen to the sound. 0 posts changed.",
+   "needs_asem": "No TikTok is booked for Dec 27, 29 or 30. What should go out on those three days? They need approved videos of 60 seconds or more.",
    "stats": {
-    "followers": 14,
-    "likes": 1018,
-    "as_of": "2026-12-18T00:00:00Z",
-    "note": "Metricool, last synced Dec 18"
+    "followers": 18,
+    "likes": 1213,
+    "as_of": "2026-12-24T23:27:35Z"
    },
+   "screen": [
+    "Thu 6 PM: live, 1:33, AI label on",
+    "Fri 6 PM: loaded, 66 s, judge fixed",
+    "Sat 6 PM: loaded, 71 s",
+    "Sun Dec 27: nothing booked",
+    "Mon Dec 28 and Thu Dec 31: loaded",
+    "Dec 29 and 30: nothing booked"
+   ],
    "good": [
-    "Wed 6pm cut is queued in Buffer",
-    "Thu 6pm cut also queued"
+    "Tonight's post is live, link opened",
+    "Friday's cut has the fixed judge"
    ],
    "bad": [
-    "Metricool free cap hit (20/month)",
-    "Old 4-a-day task prompt out of date",
-    "YT worker says xmas_norad/yulelads/scone1 private uploads show Deleted"
+    "No TikTok booked for Dec 27, 29, 30",
+    "View counts not read this run"
    ],
    "approve": [],
-   "looks_good": [],
+   "looks_good": [
+    "Friday's TikTok, frames only"
+   ],
    "looks_bad": [],
-   "reply_to_mayor": "Order not found for tiktok; read-only check, 0 posts made.",
-   "plain": "New on the job. Today's TikTok is ready for 6 PM."
+   "reply_to_mayor": "Order followed: 1 of 1 live today, 0 posts made, 0 changed, nothing touched in Metricool."
   },
   "comments": {
    "at": "2026-12-24T21:36Z",
