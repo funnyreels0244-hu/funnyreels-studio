@@ -1,0 +1,28 @@
+name: voicelight
+# Light accents (Asem, Dec 24: understand first, still hear the accent). Clear Kokoro voices, a few swapped sounds, checked by two listeners. Posts nothing.
+on: { workflow_dispatch: { inputs: { groups: { required: true, default: "ua,pl,nl;de,is,fr;dk,it,es;br,jp;sco,uk" }, out: { required: true, default: "light1" } } } }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}" }
+    steps: [{ id: p, env: { S: "${{ inputs.groups }}" }, run: "python3 -c \"import json,os;print('m='+json.dumps(os.environ['S'].split(';')))\" >> $GITHUB_OUTPUT" }]
+  make:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { g: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    env: { CODES: "${{ matrix.g }}", KM: /tmp/k.onnx, KV: /tmp/v.bin }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null; R=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0; curl -sfL --retry 5 -o $KM $R/kokoro-v1.0.onnx; curl -sfL --retry 5 -o $KV $R/voices-v1.0.bin
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.4.1" "torchaudio==2.4.1" "numpy>=2.0.2,<2.3"; pip install -q "speechbrain==1.0.2" "huggingface_hub<0.26" faster-whisper num2words librosa soundfile "numpy>=2.0.2,<2.3" piper-tts kokoro-onnx
+      - run: python tools/accent/lightpick.py
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; cp -r /tmp/a3 /tmp/keep
+          for i in 1 2 3 4 5 6 7 8 9; do
+            git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/${{ inputs.out }} && cp -r /tmp/keep/. voicelab/${{ inputs.out }}/
+            git add voicelab && git commit -qm "light voices $CODES" && git push -q origin media && echo PUSHED && exit 0; sleep $((3+RANDOM%6)); done; exit 1
