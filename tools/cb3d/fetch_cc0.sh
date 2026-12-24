@@ -8,7 +8,11 @@ JIN="https://raw.githubusercontent.com/Boyquotes/kenney-music-jingles-for-godot/
 while read -r name sha; do
   [ -f "$name.wav" ] && continue
   case $name in impact_*) u="$IMP/$name.ogg";; jingles_pizzi_*) u="$JIN/Pizzicato%20jingles/$name.ogg";; jingles_sax_*) u="$JIN/Sax%20jingles/$name.ogg";; esac
-  curl -sfL --retry 3 </dev/null -o "$name.ogg" "$u" || { echo "::error::could not fetch $u"; exit 1; }
+  # our own copy first (media branch, CC0), then the public mirror: one missing sound stopped a whole render on Dec 24
+  OWN="https://raw.githubusercontent.com/${GITHUB_REPOSITORY:-funnyreels0244-hu/funnyreels-studio}/media/cc0/$name.ogg"
+  if [ -f "/tmp/mw/cc0/$name.ogg" ]; then cp "/tmp/mw/cc0/$name.ogg" "$name.ogg"
+  else ok=0; for try in 1 2 3 4; do for l in "$OWN" "$u"; do curl -sfL -m 40 </dev/null -o "$name.ogg" "$l" && { ok=1; break 2; }; done; sleep $((try * 3)); done
+    [ $ok = 1 ] || { echo "::error::could not fetch $name"; exit 1; }; fi
   ffmpeg -nostdin -v error -y -i "$name.ogg" -ac 1 -ar 48000 "$name.wav" && rm -f "$name.ogg"
   # compare the audio samples (the WAV header carries the ffmpeg version string)
   got=$(ffmpeg -nostdin -v error -i "$name.wav" -f s16le - | sha256sum | cut -c1-64)
