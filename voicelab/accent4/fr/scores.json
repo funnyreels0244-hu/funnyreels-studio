@@ -1,0 +1,47 @@
+{
+ "0": {
+  "id": "xmas_scone1:4",
+  "say": "as france, i respect this.",
+  "tag": "frtom-phon0",
+  "native": 0.992,
+  "wer": 0.0,
+  "voice": "frtom",
+  "heard": "As France, I respect this."
+ },
+ "1": {
+  "id": "xmas_scone1:8",
+  "say": "ruling! nobody goes to jail. scotland wins!",
+  "tag": "frtom-phon1",
+  "native": 0.989,
+  "wer": 0.143,
+  "voice": "frtom",
+  "heard": "Hurry! Nobody goes to jail Scotland wins!"
+ },
+ "2": {
+  "id": "xmas_scone2:3",
+  "say": "ruling! scotland wins!",
+  "tag": "frtom-phon0",
+  "native": 0.985,
+  "wer": 0.333,
+  "voice": "frtom",
+  "heard": "Holy Scotland wins!"
+ },
+ "3": {
+  "id": "xmas_scone2:7",
+  "say": "we were young.",
+  "tag": "frtom-phon0",
+  "native": 1.0,
+  "wer": 0.0,
+  "voice": "frtom",
+  "heard": "We were young."
+ },
+ "4": {
+  "id": "xmas_scone2:10",
+  "say": "final ruling! england only gets it for coronations!",
+  "tag": "frtom-phon0",
+  "native": 1.0,
+  "wer": 0.0,
+  "voice": "frtom",
+  "heard": "Final ruling. England only gets it for coronations."
+ }
+}
