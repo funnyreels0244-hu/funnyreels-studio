@@ -39,6 +39,26 @@
     "it only works if it's a gift. catch!",
     "It ònli uòrcs if its a ghift. Checc!",
     "ny_sofa:9"
+   ],
+   [
+    "give back? we rescued him. in ten eighty seven.",
+    "give back? we rescued him. in ten eighty seven.",
+    "xmas_santabones:1"
+   ],
+   [
+    "and we built him a gorgeous basilica.",
+    "and we built him a gorgeous basilica.",
+    "xmas_santabones:3"
+   ],
+   [
+    "the what?",
+    "the what?",
+    "xmas_santabones:5"
+   ],
+   [
+    "finland. give back santa.",
+    "finland. give back santa.",
+    "xmas_santabones:9"
    ]
   ],
   "piper": "it/it_IT/riccardo/x_low"
@@ -587,6 +607,21 @@
     "hamburg. germany. nice try.",
     "Hamburg. Dschörmeni. Neis trei.",
     "xmas_santanames:4"
+   ],
+   [
+    "latvia, even your historian says neither of you.",
+    "latvia, even your historian says neither of you.",
+    "xmas_tree:5"
+   ],
+   [
+    "probably germany. so this tree belongs to",
+    "probably germany. so this tree belongs to",
+    "xmas_tree:7"
+   ],
+   [
+    "don't. touch. that lever.",
+    "don't. touch. that lever.",
+    "xmas_whatif_rudolph:10"
    ]
   ],
   "piper": "de/de_DE/thorsten/high"
@@ -609,6 +644,106 @@
     "new amsterdam. you're welcome.",
     "Njoe Amsterdam. Joer welkom.",
     "xmas_santanames:7"
+   ]
+  ]
+ },
+ "lv": {
+  "group": [
+   0,
+   0,
+   0
+  ],
+  "thick": "",
+  "lines": [
+   [
+    "me! estonia, get off my tree!",
+    "me! estonia, get off my tree!",
+    "xmas_tree:0"
+   ],
+   [
+    "riga claims fifteen ten. and we have a plaque!",
+    "riga claims fifteen ten. and we have a plaque!",
+    "xmas_tree:2"
+   ],
+   [
+    "it was a festive fire, bro.",
+    "it was a festive fire, bro.",
+    "xmas_tree:4"
+   ]
+  ]
+ },
+ "ee": {
+  "group": [
+   0,
+   0,
+   0
+  ],
+  "thick": "",
+  "lines": [
+   [
+    "your tree? tallinn claims fourteen forty one. you're sixty nine years late.",
+    "your tree? tallinn claims fourteen forty one. you're sixty nine years late.",
+    "xmas_tree:1"
+   ],
+   [
+    "cute. the story says you set it on fire.",
+    "cute. the story says you set it on fire.",
+    "xmas_tree:3"
+   ],
+   [
+    "then who?!",
+    "then who?!",
+    "xmas_tree:6"
+   ]
+  ]
+ },
+ "tr": {
+  "group": [
+   0,
+   0,
+   0
+  ],
+  "thick": "",
+  "lines": [
+   [
+    "italy. give back santa.",
+    "italy. give back santa.",
+    "xmas_santabones:0"
+   ],
+   [
+    "he was bishop of myra. that's turkey.",
+    "he was bishop of myra. that's turkey.",
+    "xmas_santabones:2"
+   ],
+   [
+    "our archaeologists say you maybe took the wrong remains.",
+    "our archaeologists say you maybe took the wrong remains.",
+    "xmas_santabones:4"
+   ],
+   [
+    "and in twenty twenty four, we found maybe his original tomb.",
+    "and in twenty twenty four, we found maybe his original tomb.",
+    "xmas_santabones:6"
+   ]
+  ]
+ },
+ "fi": {
+  "group": [
+   0,
+   0,
+   0
+  ],
+  "thick": "",
+  "lines": [
+   [
+    "order! ruling: santa's not italian. or turkish.",
+    "order! ruling: santa's not italian. or turkish.",
+    "xmas_santabones:7"
+   ],
+   [
+    "official hometown? finland. he's mine.",
+    "official hometown? finland. he's mine.",
+    "xmas_santabones:8"
    ]
   ]
  }
