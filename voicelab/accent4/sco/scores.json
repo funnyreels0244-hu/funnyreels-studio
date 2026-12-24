@@ -1,0 +1,65 @@
+{
+ "6": {
+  "id": "xmas_scone1:1",
+  "say": "it's my rock, pal! you took it in twelve ninety six!",
+  "tag": "p272-x-rp",
+  "native": 0.0,
+  "wer": 0.167,
+  "voice": "p272",
+  "heard": "It's me rock pal.  He took it in 1296."
+ },
+ "7": {
+  "id": "xmas_scone1:3",
+  "say": "aye. so we told him we were on a date!",
+  "tag": "p272-x-rp",
+  "native": 0.965,
+  "wer": 0.2,
+  "voice": "p272",
+  "heard": "Ace so he told him we were on a date."
+ },
+ "8": {
+  "id": "xmas_scone1:6",
+  "say": "aye, about that. it's in two bits.",
+  "tag": "p272-x-rp",
+  "native": 0.288,
+  "wer": 0.375,
+  "voice": "p272",
+  "heard": "Hey, I bought that, it's in two bits."
+ },
+ "9": {
+  "id": "xmas_scone2:1",
+  "say": "i gave it back, ya numpty!",
+  "tag": "p272-x-rp",
+  "native": 0.025,
+  "wer": 0.333,
+  "voice": "p272",
+  "heard": "He gave it back, you numpty."
+ },
+ "10": {
+  "id": "xmas_scone2:5",
+  "say": "cheers, mate.",
+  "tag": "p272-scotland",
+  "native": 0.004,
+  "wer": 0.0,
+  "voice": "p272",
+  "heard": "Cheers mate"
+ },
+ "11": {
+  "id": "xmas_scone2:8",
+  "say": "and you gave me the rock, pal. in nineteen ninety six!",
+  "tag": "p272-scotland",
+  "native": 0.129,
+  "wer": 0.3,
+  "voice": "p272",
+  "heard": "And you gave me the lock, for the 1996."
+ },
+ "12": {
+  "id": "xmas_scone2:11",
+  "say": "go on then, pal. appeal again.",
+  "tag": "p272-x-rp",
+  "native": 0.97,
+  "wer": 0.333,
+  "voice": "p272",
+  "heard": "Go on then, Palipul again."
+ }
+}
