@@ -1,0 +1,434 @@
+{
+ "slug": "xmas_scone2",
+ "seconds": 30.0,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 0.0,
+   "to": 3.4,
+   "line": 0,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american and scottish",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 2.0,
+   "to": 2.5,
+   "line": null,
+   "problem": "England's name label in the speech bubble is corrupted and reads 'ADDEAL' instead of 'ENGLAND'",
+   "fix": "Change the label text back to ENGLAND",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 3.9,
+   "to": 5.3,
+   "line": 1,
+   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
+   "fix": "new SCOTLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 5.7,
+   "to": 7.2,
+   "line": 2,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 7.7,
+   "to": 9.4,
+   "line": 3,
+   "problem": "JUDGE FRANCE doesn't sound like Judge France here. A blind listener heard: scottish",
+   "fix": "new JUDGE FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 10.0,
+   "to": 11.4,
+   "line": 4,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 12.7,
+   "to": 15.8,
+   "line": 6,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 12.7,
+   "to": 15.8,
+   "line": 6,
+   "problem": "people may swipe here (45%): History lesson with a random year 1295 ruins the pacing.",
+   "fix": "You two have been besties forever!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 16.6,
+   "to": 17.3,
+   "line": 7,
+   "problem": "JUDGE FRANCE doesn't sound like Judge France here. A blind listener heard: american",
+   "fix": "new JUDGE FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 17.7,
+   "to": 20.3,
+   "line": 8,
+   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
+   "fix": "new SCOTLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 17.7,
+   "to": 20.3,
+   "line": 8,
+   "problem": "people may swipe here (50%): Another random year 1996 feels like school.",
+   "fix": "And you got the rock from me!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.4,
+   "to": 22.3,
+   "line": 9,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 23.0,
+   "to": 26.0,
+   "line": 10,
+   "problem": "JUDGE FRANCE doesn't sound like Judge France here. A blind listener heard: british",
+   "fix": "new JUDGE FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 27.0,
+   "to": 28.7,
+   "line": 11,
+   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
+   "fix": "new SCOTLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 28.9,
+   "to": 29.4,
+   "line": 12,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 0.0,
+   "to": 3.4,
+   "line": 0,
+   "problem": "doesn't make sense: Starts right into British stuff without hooking fast enough.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 20.0,
+   "to": 20.0,
+   "line": null,
+   "problem": "Scotland's speech bubble label has corrupted, semi-transparent overlapping text",
+   "fix": "Fix the speech bubble text formatting",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "en": {
+   "name": "ENGLAND",
+   "lines": 6,
+   "recognised": 0.0,
+   "accent": 9.2,
+   "human": 9.6
+  },
+  "sco": {
+   "name": "SCOTLAND",
+   "lines": 4,
+   "recognised": 0.25,
+   "accent": 9.2,
+   "human": 9.5
+  },
+  "fr": {
+   "name": "JUDGE FRANCE",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 9.2,
+   "human": 9.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "en",
+   "text": "Scotland stole my royal rock on Christmas. I APPEAL!",
+   "t0": 0.0,
+   "t1": 3.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "scottish"
+    ],
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "sco",
+   "text": "I gave it BACK, ya numpty!",
+   "t0": 3.86,
+   "t1": 5.32,
+   "heard": 0.83,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "en",
+   "text": "Exactly. So it's MINE.",
+   "t0": 5.7,
+   "t1": 7.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "fr",
+   "text": "Ruling: Scotland wins!",
+   "t0": 7.66,
+   "t1": 9.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "scottish",
+     "scottish"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "en",
+   "text": "What? I haven't even STARTED!",
+   "t0": 9.98,
+   "t1": 11.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "sco",
+   "text": "...cheers, mate.",
+   "t0": 11.98,
+   "t1": 12.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "scottish",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "en",
+   "text": "Objection! You two have been best mates since 1295!",
+   "t0": 12.74,
+   "t1": 15.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "fr",
+   "text": "...we were YOUNG.",
+   "t0": 16.56,
+   "t1": 17.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "sco",
+   "text": "And YOU gave me the rock, pal. In 1996!",
+   "t0": 17.7,
+   "t1": 20.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 9,
+   "who": "en",
+   "text": "...I was being polite.",
+   "t0": 21.38,
+   "t1": 22.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "fr",
+   "text": "Final ruling: England ONLY gets it for coronations!",
+   "t0": 23.0,
+   "t1": 26.0,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 11,
+   "who": "sco",
+   "text": "Go on then, pal. Appeal AGAIN.",
+   "t0": 27.04,
+   "t1": 28.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 12,
+   "who": "en",
+   "text": "I APPEAL!",
+   "t0": 28.92,
+   "t1": 29.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.3,
+ "peak": -2.1,
+ "model": "gemini-3.5-flash-lite"
+}
