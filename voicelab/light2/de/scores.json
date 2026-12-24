@@ -1,0 +1,24 @@
+{
+ "0": {
+  "id": "xmas_cokesanta:1",
+  "say": "objection! my guy drew him red first!",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Objection my guy drew him red first"
+ },
+ "3": {
+  "id": "xmas_santanames:4",
+  "say": "hamburg. germany. nice try.",
+  "tag": "light0 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Hamburg Germany nice try."
+ }
+}
