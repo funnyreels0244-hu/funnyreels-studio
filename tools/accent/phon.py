@@ -21,7 +21,7 @@ from faster_whisper import WhisperModel
 from speechbrain.inference.classifiers import EncoderClassifier
 torch.set_num_threads(4)
 asr = WhisperModel("small.en", device="cpu", compute_type="int8"); lid = EncoderClassifier.from_hparams("speechbrain/lang-id-voxlingua107-ecapa", savedir="/tmp/lid"); LL = [lid.hparams.label_encoder.ind2lab[i].split(":")[0] for i in range(107)]
-NEAR = {"ua": ["uk", "ru", "be"], "is": ["is", "fo", "no", "nn", "sv", "da"], "dk": ["da", "no", "nn", "sv"], "br": ["pt", "gl", "es"], "de": ["de", "lb", "yi", "nl"], "pl": ["pl", "cs", "sk", "ru", "uk", "be"], "jp": ["ja"], "it": ["it"], "es": ["es", "gl", "ca"], "fr": ["fr", "oc", "br"]}
+NEAR = {"ua": ["uk", "ru", "be"], "is": ["is", "fo", "no", "nn", "sv", "da"], "dk": ["da", "no", "nn", "sv"], "br": ["pt", "gl", "es"], "de": ["de", "lb", "yi", "nl"], "pl": ["pl", "cs", "sk", "ru", "uk", "be"], "jp": ["ja"], "it": ["it"], "es": ["es", "gl", "ca"], "fr": ["fr", "oc", "br"], "nl": ["nl", "af", "fy", "de", "lb"]}
 UKS = CODE in ("sco", "uk")
 if UKS: acc = EncoderClassifier.from_hparams("Jzuluaga/accent-id-commonaccent_ecapa", savedir="/tmp/acc"); AL = [acc.hparams.label_encoder.ind2lab[i] for i in range(len(acc.hparams.label_encoder.ind2lab))]
 def score(y, sr, say):
@@ -48,11 +48,11 @@ def en(t, v="en-us"):
     for a, b in SAYAS: t = t.replace(a, b)
     return [unicodedata.normalize("NFC", "".join(s)) for s in ES.phonemize(v, t)]
 # sound -> what this country says instead (first one the native voice really knows is used)
-TH = {"ua": "zs", "pl": "zs", "fr": "zs", "de": "zs", "it": "dt", "br": "dt", "es": "dt", "dk": "dt", "is": "ðθ", "jp": "zs"}
-W_ = {"ua": "v", "pl": "w", "de": "v", "is": "v", "dk": "v", "it": "w", "es": "w", "br": "w", "fr": "w"}
-AE = {"ua": "ɛ", "pl": "ɛ", "de": "ɛ", "it": "ɛ", "es": "a", "br": "ɛ", "fr": "a", "is": "a", "dk": "a"}
-SW = {"ua": "ɛ", "pl": "ɛ", "de": "ə", "it": "a", "es": "a", "br": "a", "fr": "ə", "is": "ɛ", "dk": "ə"}
-HH = {"ua": "x", "pl": "x", "de": "h", "it": "", "es": "x", "br": "h", "fr": "", "is": "h", "dk": "h"}
+TH = {"ua": "zs", "pl": "zs", "fr": "zs", "de": "zs", "it": "dt", "br": "dt", "es": "dt", "dk": "dt", "is": "ðθ", "jp": "zs", "nl": "dt"}
+W_ = {"nl": "ʋ", "ua": "v", "pl": "w", "de": "v", "is": "v", "dk": "v", "it": "w", "es": "w", "br": "w", "fr": "w"}
+AE = {"nl": "ɛ", "ua": "ɛ", "pl": "ɛ", "de": "ɛ", "it": "ɛ", "es": "a", "br": "ɛ", "fr": "a", "is": "a", "dk": "a"}
+SW = {"nl": "ə", "ua": "ɛ", "pl": "ɛ", "de": "ə", "it": "a", "es": "a", "br": "a", "fr": "ə", "is": "ɛ", "dk": "ə"}
+HH = {"nl": "h", "ua": "x", "pl": "x", "de": "h", "it": "", "es": "x", "br": "h", "fr": "", "is": "h", "dk": "h"}
 FB = {"e": "eɛ", "ɛ": "ɛeæ", "o": "oɔ", "ɔ": "ɔo", "v": "vʋβ", "ʋ": "ʋv", "x": "xhɦχ", "h": "hɦx", "r": "rɾʁʀɹ", "ʃ": "ʃʂɕs", "ʒ": "ʒʐzʃ", "z": "zs", "w": "wʊuv", "i": "iɪ", "ɪ": "ɪi", "u": "uʊ", "a": "aɑä", "ŋ": "ŋn", "j": "ji", "ɡ": "ɡkɣ", "b": "bpβ", "d": "dtð", "ə": "əɐɛea", "ð": "ðd", "θ": "θs", "f": "f", "s": "s", "t": "t", "k": "k", "p": "p", "m": "m", "n": "n", "l": "lɫ", "ː": "ː", "ˈ": "ˈ", "ˌ": "ˌ"}
 def accent(ph, inv, k):
     if k == 0: ph = ph.replace("ɪ", "ɪ") if CODE in ("de", "is", "dk") else ph; ph = ph.replace("ɑː", "aː") if CODE in ("dk", "is", "de") else ph
@@ -62,7 +62,7 @@ def accent(ph, inv, k):
     s = re.sub("r+", "r", s); ws = []
     for w in s.split(" "):
         m = re.match(r"^(.*?)([^\wˈˌː]*)$", w); w, tail = (m.group(1), m.group(2)) if m else (w, "")
-        if c in ("de", "pl") and w: w = w[:-1] + {"b": "p", "d": "t", "ɡ": "k", "v": "f", "z": "s", "ʒ": "ʃ"}.get(w[-1], w[-1])
+        if c in ("de", "pl", "nl") and w: w = w[:-1] + {"b": "p", "d": "t", "ɡ": "k", "v": "f", "z": "s", "ʒ": "ʃ"}.get(w[-1], w[-1])
         if k >= 2 and w:
             if c == "it" and w[-1] in "tdkɡpbf" and len(w) > 2: w += "e" if len(w) % 2 else "a"
             if c == "br" and w[-1] in "tdkɡpb" and len(w) > 2: w += "i"
@@ -80,17 +80,17 @@ def accent(ph, inv, k):
 S = {}; keep = {}
 def consider(i, tag, y, sr):
     y = np.asarray(y, np.float32).squeeze(); n, w = score(y, sr, L[i][0]); T = min(n, .8) - (.6 if tag.endswith("-en") else 0) - 1.3 * w - 2 * max(0, w - .2); keep.setdefault(i, []).append((T, tag, n, w, y, sr, HEARD))
-MORE = {"dk": ["no/no_NO/talesyntese/medium", "sv/sv_SE/nst/medium"], "pl": ["pl/pl_PL/mc_speech/medium"], "is": ["is/is_IS/bui/medium"], "de": ["de/de_DE/karlsson/low"], "fr": ["fr/fr_FR/gilles/low"], "es": ["es/es_ES/carlfm/x_low"], "br": ["pt/pt_BR/edresson/low", "pt/pt_BR/cadu/medium", "pt/pt_BR/jeff/medium"], "ua": []}
+MORE = {"nl": ["nl/nl_NL/pim/medium", "nl/nl_BE/nathalie/medium"][:1], "dk": ["no/no_NO/talesyntese/medium", "sv/sv_SE/nst/medium"], "pl": ["pl/pl_PL/mc_speech/medium"], "is": ["is/is_IS/bui/medium"], "de": ["de/de_DE/karlsson/low"], "fr": ["fr/fr_FR/gilles/low"], "es": ["es/es_ES/carlfm/x_low"], "br": ["pt/pt_BR/edresson/low", "pt/pt_BR/cadu/medium", "pt/pt_BR/jeff/medium"], "ua": []}
 for vn, VP in enumerate([C["piper"]] + MORE.get(CODE, []) if C.get("piper") else []):
   try:
     n = VP.split("/"); H = f"https://huggingface.co/rhasspy/piper-voices/resolve/main/{VP}/{n[1]}-{n[2]}-{n[3]}.onnx"; pv = PiperVoice.load(get(H, f"/tmp/pv{vn}.onnx"), config_path=get(H + ".json", f"/tmp/pv{vn}.onnx.json")); VT = n[0] + n[2].replace("_", "")
   except Exception as e: print("fail voice", VP, repr(e)[:120]); continue
   if 1:
-    nat = " ".join(l[1] for l in L) + " " + {"ua": "Щедрик щедрик щедрівочка, прилетіла ластівочка, стала собі щебетати, господаря викликати. Жінка їхала до хати, г'янтарний ґудзик.", "pl": "Chrząszcz brzmi w trzcinie w Szczebrzeszynie. Żółta łódka płynie, dzień dobry, gdzie jest wódka? Być może, źle.", "is": "Það er mjög kalt í dag. Þetta er húsið mitt og hérna eru börnin að leika sér við hundinn. Góðan daginn, hvað er klukkan?", "dk": "Rødgrød med fløde. Jeg hedder Anders og bor i København. Hvad hedder du? Vi går en tur i skoven med hunden.", "fr": "Bonjour, je m'appelle Jean. Un bon vin blanc, s'il vous plaît, et du pain. Quelle heure est-il? Le gâteau, la vigne, huit, oui.", "de": "Guten Tag, ich heiße Hans. Das Mädchen schläft schön über dem Haus. Achtung, Zeitung, Dschungel, Garage, jung, wir gehen.", "it": "Buongiorno, mi chiamo Giovanni. La famiglia mangia gli gnocchi, che bello! Zucchero, scienza, acqua, uomo, sogno.", "es": "Buenos días, me llamo Juan. El perro corre rápido, la niña come queso. Guerra, zapato, hueso, yo, chico, cada dedo.", "br": "Bom dia, meu nome é João. A gente gosta de dançar, não é? Tchau, dia, rio, carro, coração, linha, folha, água, jeito."}[CODE]
+    nat = " ".join(l[1] for l in L) + " " + {"nl": "Goedemorgen, ik heet Jan en ik woon in Amsterdam. Het water is koud, wij gaan schaatsen met de kinderen. Gezellig, hoor!", "ua": "Щедрик щедрик щедрівочка, прилетіла ластівочка, стала собі щебетати, господаря викликати. Жінка їхала до хати, г'янтарний ґудзик.", "pl": "Chrząszcz brzmi w trzcinie w Szczebrzeszynie. Żółta łódka płynie, dzień dobry, gdzie jest wódka? Być może, źle.", "is": "Það er mjög kalt í dag. Þetta er húsið mitt og hérna eru börnin að leika sér við hundinn. Góðan daginn, hvað er klukkan?", "dk": "Rødgrød med fløde. Jeg hedder Anders og bor i København. Hvad hedder du? Vi går en tur i skoven med hunden.", "fr": "Bonjour, je m'appelle Jean. Un bon vin blanc, s'il vous plaît, et du pain. Quelle heure est-il? Le gâteau, la vigne, huit, oui.", "de": "Guten Tag, ich heiße Hans. Das Mädchen schläft schön über dem Haus. Achtung, Zeitung, Dschungel, Garage, jung, wir gehen.", "it": "Buongiorno, mi chiamo Giovanni. La famiglia mangia gli gnocchi, che bello! Zucchero, scienza, acqua, uomo, sogno.", "es": "Buenos días, me llamo Juan. El perro corre rápido, la niña come queso. Guerra, zapato, hueso, yo, chico, cada dedo.", "br": "Bom dia, meu nome é João. A gente gosta de dançar, não é? Tchau, dia, rio, carro, coração, linha, folha, água, jeito."}[CODE]
     inv = set("".join("".join(s) for s in pv.phonemize(nat))) & set(pv.config.phoneme_id_map); print("sounds this voice knows:", "".join(sorted(inv)))
     mk = lambda ids, ls, ns: pv.phoneme_ids_to_audio(ids, SynthesisConfig(speaker_id=C.get("spk") if vn == 0 else None, length_scale=ls, noise_scale=ns))
     for i in IDX:
-        for k in ((0, 1, 2) if "vye-nahkts" not in L[i][0] else ()):
+        for k in ((0, 1, 2) if "vye-nahkts" not in L[i][0] and "no-el" not in L[i][0] else ()):
             P = [accent(s, inv, k) for s in en(L[i][0])]
             if CODE == "ua":   # this voice reads letters, not sound signs: write the accent in Cyrillic
                 def cy(p):

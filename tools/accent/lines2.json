@@ -549,6 +549,11 @@
     "final ruling! england only gets it for coronations!",
     "Faïnal rouling! Inglande onli guette-se ite for coronéchonne-ze!",
     "xmas_scone2:10"
+   ],
+   [
+    "pair no-el!",
+    "Père Noël!",
+    "xmas_santanames:1"
    ]
   ],
   "piper": "fr/fr_FR/tom/medium"
@@ -585,5 +590,26 @@
    ]
   ],
   "piper": "de/de_DE/thorsten/high"
+ },
+ "nl": {
+  "group": [
+   0,
+   1,
+   1
+  ],
+  "thick": "",
+  "piper": "nl/nl_NL/ronnie/medium",
+  "lines": [
+   [
+    "also, santa is dutch.",
+    "Olso, Santa is Dutsj.",
+    "xmas_santanames:5"
+   ],
+   [
+    "new amsterdam. you're welcome.",
+    "Njoe Amsterdam. Joer welkom.",
+    "xmas_santanames:7"
+   ]
+  ]
  }
 }
