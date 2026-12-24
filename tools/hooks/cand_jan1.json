@@ -1,0 +1,182 @@
+[
+ {
+  "id": "mocha_A",
+  "title": "your mocha is a city",
+  "style": "country balls arguing",
+  "lines": [
+   "YEMEN: That's my CITY you're drinking!",
+   "USA: It's a MOCHA, bro!"
+  ]
+ },
+ {
+  "id": "mocha_B",
+  "title": "who stole yemen's coffee?",
+  "style": "country balls arguing",
+  "lines": [
+   "YEMEN: Netherlands STOLE my coffee!",
+   "NETHERLANDS: What coffee? (a coffee tree is sticking out of his coat)"
+  ]
+ },
+ {
+  "id": "mocha_C",
+  "title": "the coffee smuggler",
+  "style": "country balls arguing",
+  "lines": [
+   "YEMEN: What's under your COAT?",
+   "NETHERLANDS: ...I ate a lot. (a tree is under his coat)"
+  ]
+ },
+ {
+  "id": "bird_A",
+  "title": "turkey is sick of the bird",
+  "style": "country balls arguing",
+  "lines": [
+   "USA: Time to eat TURKEY!",
+   "TURKEY: Excuse ME?!"
+  ]
+ },
+ {
+  "id": "bird_B",
+  "title": "turkey changed its name because of a bird",
+  "style": "country balls arguing",
+  "lines": [
+   "TURKEY: Stop calling me a BIRD!",
+   "USA: But you ARE a turkey!"
+  ]
+ },
+ {
+  "id": "bird_C",
+  "title": "why turkey changed its name",
+  "style": "country balls arguing",
+  "lines": [
+   "TURKEY: Your dictionary calls me a FAILURE!",
+   "ENGLAND: It also calls you DINNER."
+  ]
+ },
+ {
+  "id": "queen_A",
+  "title": "egypt wants its queen back",
+  "style": "country balls arguing",
+  "lines": [
+   "EGYPT: Germany locked my QUEEN in a box!",
+   "GERMANY: What queen? It's cheap PLASTER!"
+  ]
+ },
+ {
+  "id": "queen_B",
+  "title": "how germany got egypt's queen",
+  "style": "country balls arguing",
+  "lines": [
+   "GERMANY: Nothing to see. Just cheap PLASTER.",
+   "EGYPT: That's my QUEEN!"
+  ]
+ },
+ {
+  "id": "queen_C",
+  "title": "who owns the queen: egypt or germany?",
+  "style": "country balls arguing",
+  "lines": [
+   "EGYPT: Give me back my QUEEN!",
+   "GERMANY: She LIKES it here."
+  ]
+ },
+ {
+  "id": "iceland_A",
+  "title": "iceland wants its name back",
+  "style": "country balls arguing",
+  "lines": [
+   "ICELAND: Why is there a price tag on my NAME?",
+   "ENGLAND: Welcome to Iceland! Frozen peas?"
+  ]
+ },
+ {
+  "id": "iceland_B",
+  "title": "a supermarket stole iceland's name",
+  "style": "country balls arguing",
+  "lines": [
+   "ICELAND: A supermarket STOLE my name!",
+   "ENGLAND: I trademarked it, mate."
+  ]
+ },
+ {
+  "id": "iceland_C",
+  "title": "who owns the word iceland?",
+  "style": "country balls arguing",
+  "lines": [
+   "ENGLAND: I own the word ICELAND!",
+   "ICELAND: I AM Iceland!"
+  ]
+ },
+ {
+  "id": "stone_A",
+  "title": "he stole two meters of france",
+  "style": "country balls arguing",
+  "lines": [
+   "BELGIUM: Stupid ROCK! (throws it away)",
+   "FRANCE: That was the BORDER!"
+  ]
+ },
+ {
+  "id": "stone_B",
+  "title": "belgium stole france's field",
+  "style": "country balls arguing",
+  "lines": [
+   "FRANCE: Belgium just STOLE my field!",
+   "BELGIUM: I moved one ROCK!"
+  ]
+ },
+ {
+  "id": "stone_C",
+  "title": "the farmer who made belgium bigger",
+  "style": "country balls arguing",
+  "lines": [
+   "BELGIUM: I'm BIGGER than yesterday!",
+   "FRANCE: Where's my FIELD?!"
+  ]
+ },
+ {
+  "id": "rice_A",
+  "title": "nigeria vs ghana: the rice war",
+  "style": "country balls arguing",
+  "lines": [
+   "GHANA: Nigeria's rice tastes like WATER!",
+   "NIGERIA: Say that AGAIN!"
+  ]
+ },
+ {
+  "id": "rice_B",
+  "title": "who makes the best jollof?",
+  "style": "country balls arguing",
+  "lines": [
+   "NIGERIA: Ghana put WHAT in my rice?!",
+   "GHANA: FLAVOR."
+  ]
+ },
+ {
+  "id": "rice_C",
+  "title": "senegal wants its rice back",
+  "style": "country balls arguing",
+  "lines": [
+   "SENEGAL: You're both cooking MY rice!",
+   "NIGERIA: WHO invited you?"
+  ]
+ },
+ {
+  "id": "swiss_A",
+  "title": "switzerland invaded by mistake",
+  "style": "country balls arguing",
+  "lines": [
+   "LIECHTENSTEIN: Why is your ARMY in my garden?",
+   "SWITZERLAND: ...this isn't Switzerland?"
+  ]
+ },
+ {
+  "id": "swiss_B",
+  "title": "the most polite invasion ever",
+  "style": "country balls arguing",
+  "lines": [
+   "SWITZERLAND: We invaded WHO?!",
+   "LIECHTENSTEIN: Me. Nobody noticed."
+  ]
+ }
+]
