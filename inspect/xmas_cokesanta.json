@@ -1,33 +1,24 @@
 {
  "slug": "xmas_cokesanta",
- "seconds": 29.5,
+ "seconds": 28.3,
  "passed": false,
  "skills": {
   "words": "pass",
   "accent": "fail",
-  "voice": "fail",
+  "voice": "pass",
   "sound": "pass",
   "pace": "pass",
-  "picture": "fail",
-  "first seconds": "pass",
+  "picture": "check",
+  "first seconds": "fail",
   "story": "fail",
-  "ending": "check",
+  "ending": "pass",
   "facts": "pass"
  },
  "fix_list": [
   {
-   "skill": "story",
-   "from": 0.0,
-   "to": 3.0,
-   "line": 0,
-   "problem": "people may swipe here (75%): It drops a random year 1931 right away like a boring history class.",
-   "fix": "Coca-Cola didn't invent the red Santa suit!",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 3.8,
-   "to": 5.6,
+   "from": 2.7,
+   "to": 4.2,
    "line": 1,
    "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: american",
    "fix": "new GERMANY voice, then re-record this line",
@@ -35,65 +26,47 @@
   },
   {
    "skill": "accent",
-   "from": 8.5,
-   "to": 11.0,
+   "from": 7.1,
+   "to": 9.7,
    "line": 3,
-   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: british and english",
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: british",
    "fix": "new GERMANY voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 14.0,
-   "to": 15.0,
-   "line": null,
-   "problem": "Judge UK is speaking important lines ('ORDER, order!'), but his character is positioned too low behind the podium, cutting off the bottom part of his face and mouth.",
-   "fix": "Raise the UK character higher so his full face and mouth are visible while speaking.",
-   "blocks": true
-  },
-  {
-   "skill": "voice",
-   "from": 17.9,
-   "to": 22.0,
-   "line": 6,
-   "problem": "sounds like a robot (5.0/10). Somewhat mechanical pacing.",
-   "fix": "re-record this line with more takes",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 17.9,
-   "to": 22.0,
-   "line": 6,
-   "problem": "JUDGE UK doesn't sound like Judge Uk here. A blind listener heard: american",
-   "fix": "new JUDGE UK voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 24.3,
-   "to": 27.0,
-   "line": 8,
-   "problem": "JUDGE UK doesn't sound like Judge Uk here. A blind listener heard: american",
-   "fix": "new JUDGE UK voice, then re-record this line",
+   "skill": "first seconds",
+   "from": 7.1,
+   "to": 9.7,
+   "line": 3,
+   "problem": "a year or big number before second 8: \"Nein! Exhibit B: a candy ad from 1868!\". This is where our viewers leave",
+   "fix": "swap in an action or a comeback; move the fact later",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 27.7,
-   "to": 29.1,
+   "from": 7.1,
+   "to": 9.7,
+   "line": 3,
+   "problem": "people may swipe here (75%): It drops a random old year 1868 and sounds like school history homework.",
+   "fix": "Old ads already had red Santas!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 26.4,
+   "to": 27.7,
    "line": 9,
-   "problem": "doesn't make sense: It switches topics to who made him green instead of landing the punchline about red Santa.",
+   "problem": "doesn't make sense: Ending asks who made him green, but the whole video was about red Santa.",
    "fix": "rewrite this line",
    "blocks": false
   },
   {
-   "skill": "ending",
-   "from": 27.7,
-   "to": 29.5,
-   "line": 9,
-   "problem": "it just stops",
-   "fix": "end on a reaction that leads back to the first shot",
+   "skill": "picture",
+   "from": 26.5,
+   "to": 28.0,
+   "line": null,
+   "problem": "A random green-hatted character suddenly appears on the right edge of the screen without being part of the dialogue or scene setup.",
+   "fix": "Remove the extra character from the background if not interacting.",
    "blocks": false
   }
  ],
@@ -102,31 +75,31 @@
    "name": "USA",
    "lines": 5,
    "recognised": 1.0,
-   "accent": 8.1,
-   "human": 7.3
+   "accent": 8.9,
+   "human": 10.0
   },
   "de": {
    "name": "GERMANY",
    "lines": 2,
    "recognised": 0.0,
-   "accent": 7.5,
+   "accent": 8.2,
    "human": 7.2
   },
   "uk": {
    "name": "JUDGE UK",
    "lines": 3,
-   "recognised": 0.33,
-   "accent": 7.5,
-   "human": 5.5
+   "recognised": 1.0,
+   "accent": 8.0,
+   "human": 8.3
   }
  },
  "lines": [
   {
    "i": 0,
    "who": "us",
-   "text": "Coca-Cola made Santa Claus red in 1931!",
+   "text": "Coca-Cola made Santa Claus RED!",
    "t0": 0.0,
-   "t1": 2.98,
+   "t1": 2.12,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -135,22 +108,58 @@
      "american"
     ],
     "accent": 8.5,
-    "human": 6.5,
-    "fits": 7.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 1,
    "who": "de",
-   "text": "OBJECTION! My guy drew him red FIRST!",
-   "t0": 3.78,
-   "t1": 5.64,
+   "text": "OBJECTION! My guy did it BEFORE!",
+   "t0": 2.66,
+   "t1": 4.2,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
      "american"
+    ],
+    "accent": 8.5,
+    "human": 7.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "One guy? Doesn't count, man.",
+   "t0": 4.9,
+   "t1": 6.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "de",
+   "text": "Nein! Exhibit B: a candy ad from 1868!",
+   "t0": 7.14,
+   "t1": 9.7,
+   "heard": 0.9,
+   "wer": 0.1,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
     ],
     "accent": 8.0,
     "human": 7.0,
@@ -158,47 +167,11 @@
    }
   },
   {
-   "i": 2,
-   "who": "us",
-   "text": "One guy? Doesn't count, man.",
-   "t0": 6.18,
-   "t1": 7.8,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "american"
-    ],
-    "accent": 8.0,
-    "human": 7.5,
-    "fits": 7.5
-   }
-  },
-  {
-   "i": 3,
-   "who": "de",
-   "text": "Nein! Exhibit B: a candy ad from 1868!",
-   "t0": 8.46,
-   "t1": 11.02,
-   "heard": 0.9,
-   "wer": 0.1,
-   "voice": {
-    "heard": [
-     "british",
-     "english"
-    ],
-    "accent": 7.0,
-    "human": 7.5,
-    "fits": 7.5
-   }
-  },
-  {
    "i": 4,
    "who": "us",
    "text": "...candy is basically soda, bro.",
-   "t0": 11.8,
-   "t1": 13.46,
+   "t0": 10.42,
+   "t1": 12.14,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -206,59 +179,41 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 7.5,
-    "fits": 7.5
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 5,
    "who": "uk",
    "text": "ORDER, order! I have Coca-Cola's own website right here.",
-   "t0": 14.26,
-   "t1": 17.64,
+   "t0": 12.92,
+   "t1": 16.32,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "english"
+     "british",
+     "british"
     ],
-    "accent": 6.5,
-    "human": 5.5,
-    "fits": 6.5
+    "accent": 7.5,
+    "human": 7.5,
+    "fits": 8.5
    }
   },
   {
    "i": 6,
    "who": "uk",
    "text": "It says Coca-Cola did not create the legend of Santa Claus!",
-   "t0": 17.88,
-   "t1": 22.02,
+   "t0": 16.56,
+   "t1": 20.7,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
-    ],
-    "accent": 8.0,
-    "human": 5.0,
-    "fits": 6.0
-   }
-  },
-  {
-   "i": 7,
-   "who": "us",
-   "text": "They snitched on THEMSELVES?!",
-   "t0": 22.54,
-   "t1": 23.72,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "american"
+     "british",
+     "british"
     ],
     "accent": 8.0,
     "human": 7.5,
@@ -266,11 +221,11 @@
    }
   },
   {
-   "i": 8,
-   "who": "uk",
-   "text": "Ruling: red Santa is older than the ads!",
-   "t0": 24.34,
-   "t1": 27.04,
+   "i": 7,
+   "who": "us",
+   "text": "They snitched on THEMSELVES?!",
+   "t0": 21.26,
+   "t1": 22.4,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -278,17 +233,35 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 6.0,
-    "fits": 7.0
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "uk",
+   "text": "Ruling: red Santa is older than the ads!",
+   "t0": 23.02,
+   "t1": 25.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 9,
    "who": "us",
    "text": "...then who made him GREEN?",
-   "t0": 27.74,
-   "t1": 29.06,
+   "t0": 26.44,
+   "t1": 27.74,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -296,13 +269,13 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 7.5,
-    "fits": 7.5
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 8.5
    }
   }
  ],
  "loudness": -14.0,
- "peak": -2.5,
+ "peak": -2.6,
  "model": "gemini-3.5-flash-lite"
 }
