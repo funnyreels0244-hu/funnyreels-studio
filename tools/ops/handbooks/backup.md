@@ -18,6 +18,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 (worker 2): I retried YouTube in a loop with pauses inside the Composio workbench and it hung for 3 minutes, the same mistake as this morning. LESSON: at most 4 quick tries in one call, no pauses. Wait outside the workbench.
 - 2026-12-24 (worker 2): I started a check on Santa bones when the Critic had saved one 4 minutes earlier. LESSON: fetch branch media again right before starting a check.
 - 2026-12-24 (worker 2): The Critic's alarm text didn't reach me. LESSON: on a run outside the 3-hour times, read the Critic's newest village entry and challenges.json first.
+- 2026-12-24 5 PM: main chat took over the re-renders of yulelads, scone1, scone2, tree, plates, waves and first foot. LESSON: read the newest thread note in challenges.json before you start a render, so two houses don't build the same video.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.

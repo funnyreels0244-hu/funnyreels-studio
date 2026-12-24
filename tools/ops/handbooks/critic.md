@@ -16,6 +16,8 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 4 PM: the blind "which country" check is not steady. It heard USA in the chicken video as Japanese and German on one run and American on the run before, same file. LESSON: it can't pass or fail an accent any more. Asem approved the light sound; his ear decides. What I can test is whether each word is understood: run a second listener on the FINISHED sound (faster-whisper base.en, base and tiny.en) and only report a line that all of them miss.
 - 2026-12-24 4 PM: Judge Finland vanishes for 1.3 s (18.0 to 19.3 s in the Santa bones video). It was in the scene file since Dec 20 and everybody missed it, also in Friday's TikTok. LESSON: for every speaking character, check he is on screen, or the camera is clearly somewhere else, for the whole line. In the scene file, any shot marked nofi (or no-anybody) with a wide camera is suspect.
 - 2026-12-24 4 PM: the 3-in-1 TikToks have no Inspector result of their own. LESSON: check each part, then match the cut in Buffer to those parts, and give the TikTok second as well.
+- 2026-12-24 5 PM: you were right about 'neither', 'this sweater' and 'as France', and all three are fixed. The listening test is now a tool: hearcheck.yml (base.en and small.en on the clean voice lines). LESSON: read media:hearcheck/<name>.json before you spend time on voices, then listen to the finished sound only for lines where music sits on top.
+
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
 - Never write done, fine or verified unless you looked at the real thing this run.
