@@ -29,7 +29,7 @@
    "from": 6.6,
    "to": 8.3,
    "line": 2,
-   "problem": "JUDGE POLAND doesn't sound like Judge Poland here. A blind listener heard: american and eastern european",
+   "problem": "JUDGE POLAND doesn't sound like Judge Poland here. A blind listener heard: american and ukraine",
    "fix": "new JUDGE POLAND voice, then re-record this line",
    "blocks": true
   },
@@ -47,8 +47,17 @@
    "from": 8.5,
    "to": 14.2,
    "line": 3,
-   "problem": "people may swipe here (75%): Bro dropped a random year and old song title, total history lesson vibe.",
-   "fix": "Our song! A swallow singing about a rich year!",
+   "problem": "people may swipe here (75%): Bro started dropping years and history facts, instant boredom",
+   "fix": "We sang it first in 1916 about a bird!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 12.0,
+   "to": 12.5,
+   "line": null,
+   "problem": "The little bird abruptly clips through the sheet music board",
+   "fix": "Adjust the bird's animation path so it flies around the board instead of cutting through it",
    "blocks": true
   },
   {
@@ -58,6 +67,15 @@
    "line": 4,
    "problem": "UKRAINE doesn't sound like Ukraine here. A blind listener heard: american",
    "fix": "new UKRAINE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 14.5,
+   "to": 17.5,
+   "line": 4,
+   "problem": "people may swipe here (65%): More history and dates, felt like a boring school lecture",
+   "fix": "We brought it to New York in 1922!",
    "blocks": true
   },
   {
@@ -74,17 +92,17 @@
    "from": 25.4,
    "to": 29.2,
    "line": 7,
-   "problem": "JUDGE POLAND doesn't sound like Judge Poland here. A blind listener heard: american and eastern european",
+   "problem": "JUDGE POLAND doesn't sound like Judge Poland here. A blind listener heard: american and ukraine",
    "fix": "new JUDGE POLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "picture",
    "from": 30.0,
-   "to": 30.0,
+   "to": 32.0,
    "line": null,
-   "problem": "USA's dialogue bubble 'But MY version made it into the movies!' is semi-transparent and greyed out/washed out against the background.",
-   "fix": "Make the speech bubble fully opaque white so it is readable.",
+   "problem": "USA's speech bubble text 'But MY version made it into the movies!' is very faint and transparent, hard to read against the background",
+   "fix": "Make the speech bubble text solid white with a clear dark outline",
    "blocks": true
   },
   {
@@ -101,26 +119,8 @@
    "from": 0.0,
    "to": 1.0,
    "line": null,
-   "problem": "The word 'BELLS' on the evidence folder at the bottom is partially cut off as 'BELLS (?)' but overlapping strangely or text slightly broken.",
-   "fix": "Ensure the text 'BELLS (?)' is fully legible and centered properly.",
-   "blocks": false
-  },
-  {
-   "skill": "story",
-   "from": 8.5,
-   "to": 14.2,
-   "line": 3,
-   "problem": "doesn't make sense: Shchedryk and 1916 came out of nowhere like a history textbook.",
-   "fix": "rewrite this line",
-   "blocks": false
-  },
-  {
-   "skill": "picture",
-   "from": 11.5,
-   "to": 12.5,
-   "line": null,
-   "problem": "The little bird character floats and flies across the top of the sheet of music awkwardly.",
-   "fix": "Make the bird's flight path smoother or ground it naturally.",
+   "problem": "The word EVIDENCE on the folder is misspelled as EVIDNCE",
+   "fix": "Correct the spelling to EVIDENCE",
    "blocks": false
   }
  ],
@@ -129,21 +129,21 @@
    "name": "UKRAINE",
    "lines": 4,
    "recognised": 0.0,
-   "accent": 9.2,
+   "accent": 9.9,
    "human": 10.0
   },
   "us": {
    "name": "USA",
    "lines": 3,
    "recognised": 1.0,
-   "accent": 9.5,
+   "accent": 10.0,
    "human": 10.0
   },
   "pl": {
    "name": "JUDGE POLAND",
    "lines": 3,
    "recognised": 0.0,
-   "accent": 8.0,
+   "accent": 9.3,
    "human": 10.0
   }
  },
@@ -161,9 +161,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 8.0
+    "fits": 9.0
    }
   },
   {
@@ -179,9 +179,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
@@ -195,11 +195,11 @@
    "voice": {
     "heard": [
      "american",
-     "eastern european"
+     "ukraine"
     ],
-    "accent": 8.0,
+    "accent": 9.0,
     "human": 10.0,
-    "fits": 8.5
+    "fits": 9.0
    }
   },
   {
@@ -215,9 +215,9 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
+    "accent": 9.5,
     "human": 10.0,
-    "fits": 9.0
+    "fits": 10.0
    }
   },
   {
@@ -233,9 +233,9 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 8.5
+    "fits": 10.0
    }
   },
   {
@@ -251,9 +251,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 8.5
+    "fits": 9.0
    }
   },
   {
@@ -269,9 +269,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 8.5
+    "fits": 10.0
    }
   },
   {
@@ -285,11 +285,11 @@
    "voice": {
     "heard": [
      "american",
-     "eastern european"
+     "ukraine"
     ],
-    "accent": 7.0,
+    "accent": 9.0,
     "human": 10.0,
-    "fits": 8.0
+    "fits": 9.0
    }
   },
   {
@@ -305,9 +305,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 9.0
+    "fits": 10.0
    }
   },
   {
@@ -323,9 +323,9 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
+    "accent": 10.0,
     "human": 10.0,
-    "fits": 9.0
+    "fits": 9.5
    }
   }
  ],
