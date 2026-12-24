@@ -20,7 +20,7 @@
    "from": 0.0,
    "to": 1.3,
    "line": 0,
-   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: american and italian",
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: american",
    "fix": "new TURKEY voice, then re-record this line",
    "blocks": true
   },
@@ -29,7 +29,7 @@
    "from": 1.7,
    "to": 3.4,
    "line": 1,
-   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and american",
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
    "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
@@ -38,26 +38,26 @@
    "from": 1.7,
    "to": 3.4,
    "line": 1,
-   "problem": "people may swipe here (45%): drops random year 1087, feels like school",
-   "fix": "We stole him fair and square in 1087!",
+   "problem": "people may swipe here (65%): Year 1087 feels like boring history class right before second 10",
+   "fix": "We stole him fair and square centuries ago!",
    "blocks": true
   },
   {
    "skill": "accent",
    "from": 3.8,
-   "to": 5.6,
+   "to": 5.5,
    "line": 2,
-   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: british and american",
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: american",
    "fix": "new TURKEY voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
    "from": 3.8,
-   "to": 5.6,
+   "to": 5.5,
    "line": 2,
-   "problem": "people may swipe here (65%): saying bishop of Myra is total history class",
-   "fix": "He was our bishop first, bro!",
+   "problem": "people may swipe here (70%): Bishop of Myra sounds like textbook fluff nobody cares about",
+   "fix": "He was literally born in Turkey!",
    "blocks": true
   },
   {
@@ -79,11 +79,20 @@
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 8.0,
+   "to": 10.7,
+   "line": 4,
+   "problem": "people may swipe here (80%): Archaeologists and remains make it sound like a dry documentary",
+   "fix": "Wait, you guys stole the wrong bones?!",
+   "blocks": true
+  },
+  {
    "skill": "accent",
    "from": 11.2,
    "to": 11.4,
    "line": 5,
-   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and american",
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
    "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
@@ -92,7 +101,7 @@
    "from": 12.3,
    "to": 15.4,
    "line": 6,
-   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: british and american",
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: american",
    "fix": "new TURKEY voice, then re-record this line",
    "blocks": true
   },
@@ -101,8 +110,8 @@
    "from": 12.3,
    "to": 15.4,
    "line": 6,
-   "problem": "people may swipe here (75%): more random years and tomb lore",
-   "fix": "Wait, we just found his actual tomb!",
+   "problem": "people may swipe here (85%): Another random year 2024 and tomb talk kills the vibe",
+   "fix": "Plot twist: we found his real tomb today!",
    "blocks": true
   },
   {
@@ -110,8 +119,8 @@
    "from": 15.5,
    "to": 16.0,
    "line": null,
-   "problem": "Judge Finland's speech bubble is partially covered and obscured by the wooden bench ledge.",
-   "fix": "Move the speech bubble higher above the podium so the text is fully visible.",
+   "problem": "Judge Finland's speech bubble is placed below the podium line and is partially covered by the wooden dock border.",
+   "fix": "Move the speech bubble higher above the podium so it is fully legible.",
    "blocks": true
   },
   {
@@ -119,7 +128,7 @@
    "from": 16.1,
    "to": 19.0,
    "line": 7,
-   "problem": "JUDGE FINLAND doesn't sound like Judge Finland here. A blind listener heard: american",
+   "problem": "JUDGE FINLAND doesn't sound like Judge Finland here. A blind listener heard: british and american",
    "fix": "new JUDGE FINLAND voice, then re-record this line",
    "blocks": true
   },
@@ -128,7 +137,7 @@
    "from": 22.1,
    "to": 23.2,
    "line": 9,
-   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and finnish",
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: finnish and american",
    "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
@@ -144,9 +153,9 @@
   {
    "skill": "story",
    "from": 3.8,
-   "to": 5.6,
+   "to": 5.5,
    "line": 2,
-   "problem": "doesn't make sense: Most people don't know where Myra is without looking it up.",
+   "problem": "doesn't make sense: Myra is an unknown ancient place that breaks the fast pacing",
    "fix": "rewrite this line",
    "blocks": false
   },
@@ -155,7 +164,7 @@
    "from": 8.0,
    "to": 10.7,
    "line": 4,
-   "problem": "doesn't make sense: Wrong remains is random, comes out of nowhere.",
+   "problem": "doesn't make sense: Bones/remains subplot comes out of nowhere and slows down the joke",
    "fix": "rewrite this line",
    "blocks": false
   }
@@ -165,22 +174,22 @@
    "name": "TURKEY",
    "lines": 4,
    "recognised": 0.0,
-   "accent": 7.8,
-   "human": 8.5
+   "accent": 8.6,
+   "human": 9.4
   },
   "it": {
    "name": "ITALY",
    "lines": 4,
    "recognised": 0.0,
-   "accent": 8.0,
-   "human": 8.6
+   "accent": 8.8,
+   "human": 9.2
   },
   "fi": {
    "name": "JUDGE FINLAND",
    "lines": 2,
    "recognised": 0.5,
-   "accent": 8.2,
-   "human": 8.5
+   "accent": 8.5,
+   "human": 9.2
   }
  },
  "lines": [
@@ -195,11 +204,11 @@
    "voice": {
     "heard": [
      "american",
-     "italian"
+     "american"
     ],
-    "accent": 7.0,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
@@ -212,12 +221,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -225,43 +234,7 @@
    "who": "tr",
    "text": "He was bishop of Myra. That's TURKEY.",
    "t0": 3.84,
-   "t1": 5.56,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "british",
-     "american"
-    ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.5
-   }
-  },
-  {
-   "i": 3,
-   "who": "it",
-   "text": "And we built him a gorgeous basilica.",
-   "t0": 6.04,
-   "t1": 7.7,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "british",
-     "american"
-    ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 8.5
-   }
-  },
-  {
-   "i": 4,
-   "who": "tr",
-   "text": "Our archaeologists say you maybe took the WRONG remains.",
-   "t0": 8.0,
-   "t1": 10.74,
+   "t1": 5.54,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -269,17 +242,17 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.5
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
-   "i": 5,
+   "i": 3,
    "who": "it",
-   "text": "The WHAT?",
-   "t0": 11.18,
-   "t1": 11.44,
+   "text": "And we built him a gorgeous basilica.",
+   "t0": 6.04,
+   "t1": 7.68,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -287,9 +260,45 @@
      "british",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "tr",
+   "text": "Our archaeologists say you maybe took the WRONG remains.",
+   "t0": 8.0,
+   "t1": 10.72,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "text": "The WHAT?",
+   "t0": 11.16,
+   "t1": 11.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
@@ -302,12 +311,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -320,12 +329,12 @@
    "wer": 0.25,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 8.5,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -338,29 +347,29 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
-     "finnish"
+     "finnish",
+     "american"
     ],
     "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.0
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
    "i": 9,
    "who": "it",
    "text": "Finland. Give back Santa.",
-   "t0": 22.14,
+   "t0": 22.12,
    "t1": 23.16,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
-     "finnish"
+     "finnish",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 8.5,
+    "accent": 8.0,
+    "human": 9.0,
     "fits": 8.5
    }
   }
