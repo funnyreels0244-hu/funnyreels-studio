@@ -1,0 +1,34 @@
+{
+ "0": {
+  "id": "xmas_cokesanta:1",
+  "say": "objection! my guy drew him red first!",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.286,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "xmas_cokesanta:3",
+  "say": "nein! exhibit b, a candy ad from eighteen sixty eight!",
+  "tag": "phon2",
+  "native": 0.995,
+  "wer": 0.1,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "xmas_santanames:2",
+  "say": "vye-nahkts-mahn!",
+  "tag": "respell",
+  "native": 0.997,
+  "wer": 1.0,
+  "voice": "piper"
+ },
+ "3": {
+  "id": "xmas_santanames:4",
+  "say": "hamburg. germany. nice try.",
+  "tag": "respell",
+  "native": 0.932,
+  "wer": 0.0,
+  "voice": "piper"
+ }
+}
