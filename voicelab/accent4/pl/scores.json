@@ -1,0 +1,29 @@
+{
+ "0": {
+  "id": "xmas_carolbells:2",
+  "say": "order! ukraine, prove it.",
+  "tag": "plmcspeech-phon1",
+  "native": 0.909,
+  "wer": 0.0,
+  "voice": "plmcspeech",
+  "heard": "Order. Ukraine prove it."
+ },
+ "1": {
+  "id": "xmas_carolbells:7",
+  "say": "ruling! the song is ukrainian. the bells are american.",
+  "tag": "plmcspeech-phon0",
+  "native": 0.971,
+  "wer": 0.0,
+  "voice": "plmcspeech",
+  "heard": "ruling. The song is Ukrainian, the bells are American."
+ },
+ "2": {
+  "id": "xmas_carolbells:9",
+  "say": "is that bird singing it better than both of you?",
+  "tag": "plmcspeech-phon1",
+  "native": 0.812,
+  "wer": 0.0,
+  "voice": "plmcspeech",
+  "heard": "Is that bird singing it better than both of you?"
+ }
+}
