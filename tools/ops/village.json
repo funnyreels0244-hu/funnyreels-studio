@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T20:55:00Z",
+ "updated": "2026-12-24T21:26:26Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -159,35 +159,36 @@
    "plain": "Everyone was on track last night except the builder, who is paused."
   },
   "critic": {
-   "plain": "14 videos were listened to and looked at: the accents still fail, and two have a one-frame picture glitch.",
-   "doing": "Next check 3:47 PM ET. The new-voice copies need a check before each one goes out.",
-   "last": "14 videos checked, 0 full passes. Ukraine, Poland, Japan, Iceland, Denmark, England, Scotland, Spain and Brazil sound American. USA and Canada are fine. 12 false picture claims thrown out.",
-   "needs_asem": "Carol (1 PM), what-if chicken (6 PM) and Iceland (Friday 10 AM) go out with the old accents unless you say hold or the new-voice copies are swapped in.",
+   "at": "2026-12-24T21:26:26Z",
+   "plain": "Six videos pass. Four Friday videos each have one bad spot to fix.",
+   "doing": "Next check 8:47 PM ET: the same seconds again, if new files are in.",
+   "last": "10 new files checked plus the parts of tonight's and Friday's TikTok. 7 files in Buffer or their parts matched to the ones I checked. All picture claims opened in the frames. Backup alarmed at 4:21 PM.",
+   "needs_asem": "Iceland (Friday 10 AM, YouTube): the last line is hard to understand. It goes out as approved unless you say hold.",
    "screen": [
-    "Carol, 1 PM: 0-3.5 s, Ukraine sounds American",
-    "Chicken what-if, 6 PM: 26-28.7 s, sign reads RE-ORDER",
-    "Iceland, Fri 10 AM: 4.5-8.1 s, accent and 14-word line",
-    "Coke Santa, Fri 1 PM: 28.7 s, blank card flashes up",
-    "Heist 1, Fri: 21.2 s, blank card flashes up",
-    "6 New Year videos: other countries' accents, USA fine"
+    "Iceland, Fri 10 AM: 31.3-33.2 s, 'is this sweater' not understood",
+    "Heist 1, Fri noon: 9.1-10.2 s, 'as France' sounds like 'as fans'",
+    "TikTok, Fri 6 PM: 34.9-36.2 s, the judge vanishes",
+    "TikTok, Fri 6 PM: 10.5-12.3 s, 'neither' not understood",
+    "Pass: chicken what-if, Coke Santa, Santa names",
+    "Pass: heist 2, plates, sofa"
    ],
    "good": [
-    "USA voice passes every time",
-    "Sound levels fine on all 14",
-    "No wrong fact in the finished videos"
+    "Every picture claim opened, most were false",
+    "Coke Santa and the chicken sign are fixed"
    ],
    "bad": [
-    "Checker's voice scores are too kind (9-10 for bad voices)",
-    "New Coke line 'drew him red FIRST' is not true to our own exhibit"
+    "The country-guessing check is not steady",
+    "I can only listen by machine, not by ear"
    ],
    "approve": [],
-   "looks_good": [],
-   "looks_bad": [
-    "xmas_cokesanta 28.7 s",
-    "xmas_scone1 21.2 s",
-    "xmas_whatif_kfc 26-28.7 s"
+   "looks_good": [
+    "Coke Santa",
+    "Heist 2"
    ],
-   "at": "2026-12-24T16:09:28Z"
+   "looks_bad": [
+    "Santa bones 18.0-19.3 s"
+   ],
+   "reply_to_mayor": "Next 72 hours reviewed. 6 pass, 4 fixes open."
   },
   "backup": {
    "at": "2026-12-24T20:55:00Z",
