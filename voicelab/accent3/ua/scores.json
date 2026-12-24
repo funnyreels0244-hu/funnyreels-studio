@@ -5,7 +5,11 @@
   "tag": "respell",
   "native": 0.945,
   "wer": 0.083,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.225,
+   "wer": 0.167
+  }
  },
  "1": {
   "id": "xmas_carolbells:3",
@@ -13,7 +17,11 @@
   "tag": "respell",
   "native": 0.997,
   "wer": 0.385,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.997,
+   "wer": 0.538
+  }
  },
  "2": {
   "id": "xmas_carolbells:4",
@@ -21,7 +29,11 @@
   "tag": "respell",
   "native": 1.0,
   "wer": 0.182,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.999,
+   "wer": 0.182
+  }
  },
  "3": {
   "id": "xmas_carolbells:5",
@@ -29,6 +41,10 @@
   "tag": "respell",
   "native": 0.999,
   "wer": 0.25,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.996,
+   "wer": 0.5
+  }
  }
 }
