@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T05:23:32Z",
+ "updated": "2026-12-24T07:49:16Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -260,6 +260,20 @@
    "Comments, critic, backup, strategist ran tonight",
    "Factory paused by Asem since Dec 20",
    "Next: Dec 24 YT uploads 08:06/08:12Z tasks"
+  ]
+ },
+ "critic": {
+  "at": "2026-12-24T07:49:16Z",
+  "doing": "next review ~15:00Z Dec 24",
+  "last": "0 new debates, 0 closed at 9.5+, 6 still open",
+  "needs_asem": null,
+  "screen": [
+   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory · xmas_norad · 8.5/10: no side to pick",
+   "factory · xmas_carolbells · 9/10: long line 4, no vote",
+   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+   "factory · xmas_yulelads · 8.5/10: still open, no reply"
   ]
  }
 }
