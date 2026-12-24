@@ -1,0 +1,50 @@
+{
+ "0": {
+  "id": "ny_grapes:10",
+  "say": "twelve bells is cute. we ring a hundred and eight.",
+  "tag": "jm_kumo-kana",
+  "native": 0.998,
+  "wer": 0.111,
+  "voice": "jm_kumo"
+ },
+ "1": {
+  "id": "ny_bells:1",
+  "say": "that was one. a hundred and seven to go.",
+  "tag": "jm_kumo-kana",
+  "native": 1.0,
+  "wer": 0.125,
+  "voice": "jm_kumo"
+ },
+ "2": {
+  "id": "ny_bells:3",
+  "say": "one for every bad desire.",
+  "tag": "jm_kumo-kana",
+  "native": 0.997,
+  "wer": 0.4,
+  "voice": "jm_kumo"
+ },
+ "3": {
+  "id": "ny_bells:6",
+  "say": "a hundred and seven. you're clean.",
+  "tag": "jm_kumo-kana",
+  "native": 1.0,
+  "wer": 0.333,
+  "voice": "jm_kumo"
+ },
+ "4": {
+  "id": "ny_bells:8",
+  "say": "last one. happy new year!",
+  "tag": "jm_kumo-light",
+  "native": 0.981,
+  "wer": 0.2,
+  "voice": "jm_kumo"
+ },
+ "5": {
+  "id": "ny_bells:10",
+  "say": "new year, new desires. from the top!",
+  "tag": "jm_kumo-kana",
+  "native": 0.91,
+  "wer": 0.571,
+  "voice": "jm_kumo"
+ }
+}
