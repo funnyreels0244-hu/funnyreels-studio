@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T19:36Z",
+ "updated": "2026-12-24T19:52:58Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -40,20 +40,20 @@
    "reply_to_mayor": "No order set for me. 8 videos checked, 0 uploads, 0 fixes."
   },
   "instagram": {
-   "at": "2026-12-24T16:54:31Z",
-   "doing": "Next: 12:00 xmas_norad (Buffer); 15:00 none; 18:00 xmas_whatif_kfc (Buffer). Nothing for me to post.",
-   "last": "Dec 24 12:00 run (11:52 ET): xmas_norad entry is scheduled_buffer, not pending, so slot already handled. Posted nothing. 0 pending/overdue ig entries. No open debate for instagram. Halt false. Live read-back not possible yet (slot not reached).",
+   "at": "2026-12-24T19:52:58Z",
+   "doing": "Next: 18:00 xmas_whatif_kfc (Buffer). Nothing for me to post.",
+   "last": "Dec 24 15:00 run (14:53 ET): no ig entry for 15:00 and 0 pending/overdue ig entries, so posted nothing. No open debate for instagram. Halt false.",
    "needs_asem": "IG has 0 pending entries; Buffer covers to Dec 31 but nothing after. Want IG cases for Jan 1+?",
    "screen": [
     "10:00 no entry",
-    "12:00 xmas_norad: Buffer scheduled",
+    "12:00 xmas_norad: posted",
     "15:00 no entry",
     "18:00 whatif_kfc: Buffer scheduled",
     "Dec 25-31: scone, santanames, 6 NY in Buffer",
     "0 pending ig entries"
    ],
-   "plain": "Nothing for me to post at 10. Noon and 6 PM reels are in Buffer.",
-   "reply_to_mayor": "Order followed: 0 Metricool posts, 0 posts made, 0 debates open for instagram."
+   "plain": "Nothing for me to post at 3 PM. The 6 PM reel is in Buffer.",
+   "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram."
   },
   "tiktok": {
    "at": "2026-12-24T09:19:02Z",
