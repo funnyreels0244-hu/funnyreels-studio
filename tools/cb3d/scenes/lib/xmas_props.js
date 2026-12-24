@@ -220,8 +220,8 @@ export function musicStand(title = 'SHCHEDRYK') {
   sheet.position.set(0, 2.3, 0.05); sheet.rotation.x = -0.25; g.add(sheet); return g;
 }
 export function bells() {
-  const g = new THREE.Group(); const gold = toon(0xf2b632); const prof = [[0.001, 0.62], [0.08, 0.6], [0.16, 0.45], [0.2, 0.2], [0.3, 0.02], [0.32, 0], [0.001, 0]].map(p => new THREE.Vector2(p[0], p[1]));
-  for (const s of [-1, 1]) { const b = M(new THREE.LatheGeometry(prof, 24), gold, { outline: 0.02 }); b.position.set(s * 0.22, 0.05, 0); b.rotation.z = s * 0.3; g.add(b); }
+  const g = new THREE.Group(); const gold = toon(0xf2b632); const prof = [[0.001, 0.62], [0.08, 0.6], [0.16, 0.45], [0.2, 0.2], [0.3, 0.02], [0.32, 0], [0.001, 0]].reverse().map(p => new THREE.Vector2(p[0], p[1]));
+  for (const s of [-1, 1]) { const k = M(new THREE.SphereGeometry(0.07, 14, 10), toon(0xb8801a), { outline: 0.012 }); k.position.set(s * 0.22, 0.03, 0.02); g.add(k); const b = M(new THREE.LatheGeometry(prof, 24), gold, { outline: 0.02 }); b.position.set(s * 0.22, 0.05, 0); b.rotation.z = s * 0.3; g.add(b); }
   const bow = M(rbox(0.4, 0.2, 0.1, 0.04), toon(0xd6262e), { outline: 0.015 }); bow.position.y = 0.72; g.add(bow);
   return g;
 }

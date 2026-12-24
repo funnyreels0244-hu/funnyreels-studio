@@ -53,7 +53,7 @@ export default {
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W;
     SLAP = Wd(0, /zero/) - 0.08; G1 = S(2) - 0.12; G2 = S(7) - 0.12; SW1 = Wd(3, /swallow/) - 0.35; SING = Wd(9, /bird/);
-    const t16 = Wd(3, /1916/), t22 = Wd(4, /1922/), t36 = Wd(5, /1936/), tBe = Wd(5, /BELLS/), tMe = Wd(6, /me/), tMv = Wd(8, /movies/);
+    const t16 = Wd(3, /little/), t22 = Wd(4, /1922/), t36 = Wd(5, /1936/), tBe = Wd(5, /BELLS/), tMe = Wd(6, /me/), tMv = Wd(8, /movies/);
     return [
       // 0 frame 0: wide, judge on the bench (swallow perched), Ukraine slaps the sheet, bells in the bag
       { t0: 0, t1: S(1) - 0.05, set: 'court', perch: true, A: F0, B: { d: 14.8, az: 1 }, punch: [{ t: SLAP + 0.08, z: 1.07, kick: 0.06 }] },
@@ -113,6 +113,7 @@ export default {
   },
   bubble(i, sh) {
     if (sh.card) return { yb: 1560, cx: 540 };
+    if (sh.judge) return { yb: 1500, cx: 540 };
     if (sh.birdcu) return { yb: 1640, cx: 540 };
     return null;
   },
@@ -121,7 +122,7 @@ export default {
     if (t < 1.5) K.hookText(["IT'S NOT ABOUT", '*BELLS*'], { y: 300, size: 104, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t < 1.5) K.chip('COUNTRY COURT', 860, 455, { bg: '#0057B7', fg: '#FFD700', size: 40, rot: 0.06, a: 1 - smooth(1.35, 1.5, t) });
     if (i === 0 && t > SLAP + 0.1 && !sh.card) { const [x, y] = K.scr(V(BAG[0], 1.2, BAG[2])); ctx.save(); ctx.strokeStyle = '#E0262E'; ctx.lineWidth = 14; ctx.lineCap = 'round'; const k = clamp((t - SLAP - 0.1) / 0.15); ctx.beginPath(); ctx.moveTo(x - 70, y - 70); ctx.lineTo(x - 70 + 140 * k, y - 70 + 140 * k); ctx.stroke(); ctx.restore(); }
-    if (sh.card === 'sheet') K.stamp('1916', t, c.W(3, /1916/), { y: 330, size: 130, rot: -6, sub: 'A UKRAINIAN NEW YEAR SONG' });
+    if (sh.card === 'sheet') K.stamp('1916', t, c.W(3, /little/), { y: 330, size: 130, rot: -6, sub: 'A UKRAINIAN NEW YEAR SONG' });
     if (sh.card === 'stage' && t > c.W(4, /1922/)) K.stamp('1922', t, c.W(4, /1922/), { y: 330, size: 130, rot: -5, sub: 'FIRST STOP OF THE TOUR' });
     if (i === 5 && t > c.W(5, /1936/)) K.stamp('1936', t, c.W(5, /1936/), { y: 330, size: 120, rot: -6, sub: 'NEW ENGLISH WORDS: BELLS' });
     if (i === 6 && t > c.W(6, /me/)) K.symbolsFor(st.us, 'shock', t);

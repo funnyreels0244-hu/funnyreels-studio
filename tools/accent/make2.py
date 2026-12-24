@@ -2,8 +2,11 @@
 import json, os, sys
 import numpy as np, soundfile as sf, torch
 torch.set_num_threads(os.cpu_count() or 4); CODE = os.environ["CODE"]; C = json.load(open("tools/accent/lines2.json"))[CODE]; O = f"/tmp/a2/{CODE}"; os.makedirs(O, exist_ok=True); L = C["lines"]; NAT = "/tmp/nat/native.wav"; st = os.environ["STAGE"]
-S1 = json.load(open("tools/accent/spec.json"))["countries"][CODE]
+S1 = json.load(open("tools/accent/spec.json"))["countries"].get(CODE, {})
+ONLY = [x for x in os.environ.get("ONLY", "").split(",") if x]; LINES = [x for x in os.environ.get("LINES", "").split(",") if x]
 def tryit(tag, i, f):
+    if ONLY and tag not in ONLY and tag + "+vc" not in ONLY: return
+    if LINES and not (len(L[i]) > 2 and any(L[i][2] == x or L[i][2].startswith(x + ":") for x in LINES)): return
     try:
         w, sr = f(); w = np.asarray(w, np.float32).squeeze(); sf.write(f"{O}/{tag}_{i}.wav", w, sr); print(tag, i, round(len(w) / sr, 2), flush=True)
     except Exception as e: print("fail", tag, i, repr(e)[:200], flush=True)
@@ -53,7 +56,7 @@ if st == "small":
         n = C["piper"].split("/"); H = f"https://huggingface.co/rhasspy/piper-voices/resolve/main/{C['piper']}/{n[1]}-{n[2]}-{n[3]}.onnx"; pv = PiperVoice.load(get(H, "/tmp/pv.onnx"), config_path=get(H + ".json", "/tmp/pv.onnx.json"))
         for i, (say, resp, *_) in enumerate(L):
             def g():
-                c = list(pv.synthesize(resp, syn_config=SynthesisConfig(length_scale=1.0, noise_scale=.8))); return np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate
+                c = list(pv.synthesize(resp, syn_config=SynthesisConfig(speaker_id=C.get("spk"), length_scale=1.0, noise_scale=.8))); return np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate
             tryit("piperresp", i, g)
     if CODE == "uk":
         from kokoro_onnx import Kokoro

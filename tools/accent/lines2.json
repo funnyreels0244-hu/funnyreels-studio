@@ -449,7 +449,8 @@
     "xmas_carolbells:5"
    ]
   ],
-  "piper": "uk/uk_UA/ukrainian_tts/medium"
+  "piper": "uk/uk_UA/ukrainian_tts/medium",
+  "spk": 1
  },
  "pl": {
   "mtl": "pl",
@@ -563,8 +564,8 @@
   "thick": "Loud, strict German man in his 50s from Bavaria speaking English with a very strong, thick German accent, 'v' for 'w', 'z' for 'th', hard clipped consonants, throaty r, comedy cartoon.",
   "lines": [
    [
-    "objection! a german-born cartoonist drew red santa back in the eighteen hundreds!",
-    "Objektschen! Ä dschörmen-born kartunist dru red Säntä bäck in se äitien handreds!",
+    "objection! my guy drew him red first!",
+    "Objektschen! Mai gai dru him rett först!",
     "xmas_cokesanta:1"
    ],
    [

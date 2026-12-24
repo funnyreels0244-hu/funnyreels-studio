@@ -549,11 +549,11 @@ export function bubble(text, ch, t, t0, o = {}) {
   ctx.shadowColor = 'rgba(0,0,0,0.28)'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 8;
   ctx.lineJoin = 'round'; ctx.lineWidth = 10; ctx.strokeStyle = '#1A1420'; const bg = o.bg || '#fff'; ctx.fillStyle = bg;
   if (hi && o.tail !== false && onScreen(hi)) {
-    const below = hi.y > y0 + bh; const bx = clamp(hi.x, x0 + 60, x0 + bw - 60);
-    const base = below ? [bx, y0 + bh] : [hi.x < x0 ? x0 : x0 + bw, clamp(hi.y, y0 + 40, y0 + bh - 40)];
+    const above = hi.y < y0; const below = hi.y > y0 + bh; const bx = clamp(hi.x, x0 + 60, x0 + bw - 60);
+    const base = above ? [clamp(hi.x, x0 + bw * 0.6, x0 + bw - 60), y0] : below ? [bx, y0 + bh] : [hi.x < x0 ? x0 : x0 + bw, clamp(hi.y, y0 + 40, y0 + bh - 40)];
     const dx = base[0] - hi.x, dy = base[1] - hi.y, dl = Math.hypot(dx, dy) || 1, rr = hi.r + 16;
-    const tip = [hi.x + dx / dl * rr, hi.y + dy / dl * rr]; if (below && tip[1] < base[1] + 22) tip[1] = base[1] + 22;
-    const horiz = !below, w2 = 28, ux = horiz ? 0 : 1, uy = horiz ? 1 : 0;
+    const tip = [hi.x + dx / dl * rr, hi.y + dy / dl * rr]; if (below && tip[1] < base[1] + 22) tip[1] = base[1] + 22; if (above) { tip[0] = base[0] + clamp((hi.x - base[0]) * 0.3, -40, 40); tip[1] = y0 - 46; }
+    const horiz = !below && !above, w2 = 28, ux = horiz ? 0 : 1, uy = horiz ? 1 : 0;
     ctx.beginPath(); ctx.roundRect(x0, y0, bw, bh, 36); ctx.fill();
     ctx.shadowColor = 'transparent';
     ctx.beginPath(); ctx.moveTo(base[0] - ux * w2, base[1] - uy * w2); ctx.quadraticCurveTo((base[0] + tip[0]) / 2 - ux * 8, (base[1] + tip[1]) / 2 - uy * 8, tip[0], tip[1]);
@@ -587,7 +587,7 @@ export function stamp(txt, t, t0, { x = 540, y = 700, size = 200, rot = -7, col 
   if (t < t0) return; const k = clamp((t - t0) * 30 / 4); const s2 = lerp(2.4, 1, easeOut(k));
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot * DEG); ctx.scale(s2, s2); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   const sz = fitFont(txt, 940, size); ctx.font = `${sz}px Anton`; ctx.lineWidth = sz * 0.12; ctx.strokeStyle = '#1A1420'; ctx.strokeText(txt, 0, 0); ctx.fillStyle = col; ctx.fillText(txt, 0, 0);
-  if (sub) { const s3 = fitFont(sub, 900, 56); ctx.font = `${s3}px Anton`; ctx.lineWidth = 13; ctx.strokeText(sub, 0, -sz * 0.66); ctx.fillStyle = '#fff'; ctx.fillText(sub, 0, -sz * 0.66); }
+  if (sub) { const s3 = fitFont(sub, 900, 56); ctx.font = `${s3}px Anton`; ctx.lineWidth = 13; const dy = -(sz * 0.52 + s3 * 0.52 + 10); ctx.strokeText(sub, 0, dy); ctx.fillStyle = '#fff'; ctx.fillText(sub, 0, dy); }
   ctx.restore();
 }
 export function chip(txt, x, y, { bg = '#FFD23F', fg = '#1A1420', size = 46, a = 1, rot = 0, s = 1 } = {}) {

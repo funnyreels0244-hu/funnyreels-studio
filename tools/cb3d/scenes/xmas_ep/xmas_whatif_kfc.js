@@ -70,7 +70,7 @@ export default {
       // 9 USA close, begging for ONE turkey
       { t0: S(9) - 0.05, t1: S(10) - 0.05, set: 'alt', beg: true, A: { pivot: [A.us[0], 1.15, A.us[1]], az: -14, el: 2, d: 7.0, sy: 1230 }, B: { d: 6.4 }, snap: true, punch: [{ t: tOne - 0.03, z: 1.1, kick: 0.05 }] },
       // 10 Japan holds up the PRE-ORDER ONLY sign
-      { t0: S(10) - 0.05, t1: GRAB, set: 'alt', presign: true, A: { pivot: [-0.45, 1.5, 0.6], az: -4, el: 4, d: 11.0, sy: 1200 }, B: { d: 10.2 }, snap: true, punch: [{ t: tPre - 0.03, z: 1.1 }] },
+      { t0: S(10) - 0.05, t1: GRAB, set: 'alt', presign: true, A: { pivot: [-0.8, 1.5, 0.6], az: -4, el: 4, d: 11.6, sy: 1200 }, B: { d: 11.0 }, snap: true, punch: [{ t: tPre - 0.03, z: 1.05 }] },
       // 11 USA grabs the alt lever, same framing as frame 0 (loop) + NEXT card
       { t0: GRAB, t1: T + 1, set: 'alt', last: true, A: F0, B: { d: 11.4 }, snap: true },
     ];
@@ -107,13 +107,14 @@ export default {
     st.big.visible = i === 8; st.big.position.set(A.oven[0] + 0.05 * push, 1.62 + 0.05 * push, A.oven[1] + 0.05); st.big.rotation.set(0, -0.3, 0.05 * push);
     st.ov.userData.door && (st.ov.userData.door.rotation.y = -0.4 * push);
     st.pile.forEach(p => { p.visible = !sh.oven; });
-    st.sign.visible = !!sh.presign; st.sign.position.set(-1.55, 1.0 + 0.25 * easeOut(clamp((t - S(9)) / 0.3)), 1.0); st.sign.rotation.set(0, -0.15, 0.04 * Math.sin(t * 3));
+    st.sign.visible = !!sh.presign; st.sign.position.set(-1.42, 1.0 + 0.25 * easeOut(clamp((t - S(9)) / 0.3)), 1.0); st.sign.rotation.set(0, -0.15, 0.04 * Math.sin(t * 3));
     st.bk.visible = !!sh.presign; st.bk.position.set(0.95, 0, 1.4);
     lv.rotation.x = -0.5 + (sh.last ? 0.1 * Math.sin(t * 12) * smooth(GRAB + 0.2, GRAB + 0.4, t) : 0) + (t > CLUNK ? 1.1 : 0);
   },
   bubble(i, sh) {
     if (sh.card) return { yb: 1560, cx: 540 };
     if (sh.pileShot) return { yb: 1760, cx: 540 };
+    if (i === 4) return { cx: 770, maxW: 470, maxLines: 3 };
     return null;
   },
   overlay(t, st, c, sh) {
@@ -121,7 +122,7 @@ export default {
     if (t < 1.5) K.hookText(['A WORLD WITH', '*NO CHICKEN CHRISTMAS*'], { y: 400, size: 96, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t < 1.5) K.chip('WHAT IF · EP 4', 860, 580, { bg: '#D6262E', fg: '#fff', size: 40, rot: 0.06, a: 1 - smooth(1.35, 1.5, t) });
     if (sh.card && t > S(2) + 0.2) K.chip('REAL HISTORY', 540, 330, { bg: '#FFD23F', fg: '#1A1420', size: 50, rot: -0.03 });
-    if (sh.card && t > c.W(2, /1974/)) K.stamp('1974', t, c.W(2, /1974/), { y: 1640, size: 120, rot: -6, sub: 'THE CHRISTMAS CHICKEN AD' });
+    if (sh.card && t > c.W(2, /^ad$/)) K.stamp('1974', t, c.W(2, /^ad$/), { y: 1640, size: 120, rot: -6, sub: 'THE CHRISTMAS CHICKEN AD' });
     if (t > PULL && t < PULL + 0.3 && sh.set === 'garage') { const [x, y] = K.scr(V(LEVER[0], LEVER[1] + 0.8, LEVER[2])); K.burst(K.clamp(x, 220, 860), K.clamp(y, 700, 1300), (t - PULL) / 0.3, 'CLANK!', { s: 0.6 }); }
     if (t > WOB0 && t < WOB1 + 0.25) {
       const k = clamp((t - WOB0) / (WOB1 + 0.25 - WOB0)); const tmp = document.createElement('canvas'); tmp.width = W; tmp.height = H; tmp.getContext('2d').drawImage(K.out, 0, 0);

@@ -39,7 +39,7 @@ export default {
   shots(L, E, T, c) {
     const S = c.S, EN = c.EN, Wd = c.W;
     G0 = S(0) + 0.02; G1 = S(2) - 0.15; G2 = S(8) - 0.2; RISE = Wd(9, /cat/) - 0.1; SHADOW = S(7) + 0.1;
-    const tSp = Wd(2, /Spoon/), tDo = Wd(2, /Door/), tSa = Wd(2, /Sausage/), t46 = Wd(6, /1746/), tNew = Wd(9, /NEW/);
+    const tSp = Wd(2, /Spoon/), tDo = Wd(2, /Door/), tSa = Wd(2, /Sausage/), t46 = Wd(6, /BANNED/), tNew = Wd(9, /NEW/);
     const wide = { pivot: [-0.5, 2.2, 0.0], az: 6, el: 10, d: 16.8, sy: 1300 };
     const lad = (k) => ({ pivot: [LADS[MUG[k]][0], 0.5, LADS[MUG[k]][1]], az: 0, el: 6, d: 5.2, sy: 1180 });
     return [
@@ -108,7 +108,7 @@ export default {
     if (sh.judge) return { yb: 1500 };
     if (sh.ev) return { yb: 560, cx: 540 };
     if (sh.mom) return { yb: 560, cx: 540 };
-    if (sh.catshot) return { yb: 500, cx: 600 };
+    if (sh.catshot) return { yb: 540, cx: 540, tail: false, maxLines: 3 };
     return null;
   },
   overlay(t, st, c, sh) {
@@ -116,9 +116,9 @@ export default {
     if (t < 1.5) K.hookText(["ICELAND'S 13 SANTAS", '*UNDER ARREST*'], { y: 330, size: 96, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t > c.W(0, /THIRTEEN/) && i === 0) K.chip('×13', 900, 700, { bg: '#02529C', fg: '#fff', size: 70, rot: -0.08 });
     if (sh.mug !== undefined) { const nm = ['SPOON-LICKER', 'DOOR-SLAMMER', 'SAUSAGE-SWIPER'][sh.mug]; K.stamp(nm, t, sh.t0 + 0.05, { y: 1610, size: 92, rot: -4, sub: 'CHARGE ' + (sh.mug + 1) + ' OF 13' }); }
-    if (sh.judge && t > c.W(6, /1746/) && i === 6) K.stamp('BANNED · 1746', t, c.W(6, /1746/), { y: 420, size: 120, rot: -6, sub: 'SCARING KIDS WITH THE LADS' });
+    if (sh.judge && t > c.W(6, /BANNED/) && i === 6) K.stamp('BANNED · 1746', t, c.W(6, /BANNED/), { y: 420, size: 120, rot: -6, sub: 'SCARING KIDS WITH THE LADS' });
     if (sh.mom && t > SHADOW + 0.3) c.place('GRÝLA · THEIR MOM', t, SHADOW + 0.3, S(8) - 0.08, 1500);
-    if (sh.catshot && t > RISE + 0.3) c.place('THE YULE CAT', t, RISE + 0.3, S(10) - 0.08, 600);
+    if (sh.catshot && t > RISE + 0.3) c.place('THE YULE CAT', t, RISE + 0.3, S(10) - 0.08, 1360);
     if (i === 7 && !sh.judge) K.symbolsFor(st.is, 'nervous', t);
     if (sh.last) K.symbolsFor(st.dk, 'nervous', t);
     if (false) { const gw = new THREE.Vector3(); st.ct.userData.gavel.getWorldPosition(gw); const [gx, gy] = K.scr(gw); K.burst(K.clamp(gx + 60, 220, 860), K.clamp(gy - 60, 600, 1200), (t - G0) / 0.4, 'ORDER!', { s: 0.8 }); }

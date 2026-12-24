@@ -29,7 +29,7 @@ export default {
       { t0: 0, t1: S(1) - 0.05, set: 'sq', A: cl('us', 5, 9.6), B: { d: 8.4, az: 0 }, solo: true, punch: [{ t: Wd(0, /SANTA/) - 0.03, z: 1.12 }] },
       { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'sq', A: cl('fr', 14, 7.6), B: { d: 7.0 }, solo: true, snap: true, punch: [{ t: S(1), z: 1.1 }] },
       { t0: S(2) - 0.05, t1: S(3) - 0.05, set: 'sq', A: de0, B: { d: 6.2 }, snap: true, punch: [{ t: S(2) + 0.05, z: 1.14, kick: 0.07 }] },
-      { t0: S(3) - 0.05, t1: EN(3) + 0.1, set: 'sq', burger: true, A: { ...cl('us', -3, 10.4), pivot: [0.25, 1.1, 1.3] }, B: { d: 9.6 }, snap: true, punch: [{ t: Wd(3, /AMERICAN/) - 0.03, z: 1.08 }] },
+      { t0: S(3) - 0.05, t1: EN(3) + 0.1, set: 'sq', burger: true, A: { ...cl('us', -3, 10.8), pivot: [0.5, 1.1, 1.3] }, B: { d: 9.6 }, snap: true, punch: [{ t: Wd(3, /AMERICAN/) - 0.03, z: 1.08 }] },
       { t0: EN(3) + 0.1, t1: S(5) - 0.22, set: 'sq', burger: true, A: { pivot: [-1.6, 1.1, 1.2], az: -2, el: 2, d: 14.2, sy: 1230 }, B: { d: 13.2 }, snap: true, punch: [{ t: Wd(4, /HAMBURG/) - 0.03, z: 1.08 }] },
       { t0: S(5) - 0.22, t1: S(6) - 0.05, set: 'sq', duo: true, noBubble: [4], A: { pivot: [1.1, 1.1, 1.3], az: 2, el: 2, d: 14.0, sy: 1230 }, B: { d: 13.0 }, snap: true, punch: [{ t: Wd(5, /DUTCH/) - 0.03, z: 1.06 }] },
       { t0: S(6) - 0.05, t1: EN(6) + 0.08, set: 'sq', duo: true, A: { ...cl('us', 3, 7.6), pivot: [0.15, 1.1, 1.3] }, B: { d: 6.4 }, snap: true, punch: [{ t: Wd(6, /NEW/) - 0.03, z: 1.1 }] },
@@ -57,7 +57,7 @@ export default {
     // the hamburger USA waves around: up on "hamburgers", frozen while Germany stares at it
     const hb = c.W(3, /hamburgers/) - 0.15, h = clamp((t - hb) / 0.2), over = h < 1 ? easeOut(h) * (1 + 0.35 * Math.sin(Math.PI * h)) : 1; s.bg.visible = !!sh.burger && h > 0.02;
     const wv = i === 3 ? 0.16 * Math.sin((t - hb) * 12) : 0; const g = clamp((t - (c.W(4, /Nice/) - 0.1)) / 0.42), ge = g * g * (3 - 2 * g); // Germany takes his burger back
-    s.bg.position.set(i === 3 ? 1.0 : -0.98 - 1.85 * ge, (i === 3 ? 0.55 * over : 0.8) + wv + 1.5 * 4 * g * (1 - g) * 0.6, 2.15); s.bg.rotation.set(0.22, t * 0.3, (i === 3 ? wv * 1.4 : 0.05) + 6.283 * ge);
+    s.bg.position.set(i === 3 ? 1.22 : -0.98 - 1.85 * ge, (i === 3 ? 0.55 * over : 0.8) + wv + 1.5 * 4 * g * (1 - g) * 0.6, 2.45); s.bg.rotation.set(0.22, t * 0.3, (i === 3 ? wv * 1.4 : 0.05) + 6.283 * ge);
     s.bg.scale.setScalar(1.15 * (h < 1 ? Math.max(0.05, over) : 1));
   },
   overlay(t, s, c, sh) {

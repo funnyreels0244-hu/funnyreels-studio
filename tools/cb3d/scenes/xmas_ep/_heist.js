@@ -59,7 +59,7 @@ export function stone() {   // the stone as two halves; userData.split(k): 0 = w
 export function friendsPhoto() {   // France + Scotland hugging: THE AULD ALLIANCE, 1295
   return K.board(2.9, 2.5, (x, W, H) => { x.fillStyle = '#fbf6ea'; x.fillRect(0, 0, W, H); x.fillStyle = '#a9d3ef'; x.fillRect(W * 0.06, H * 0.06, W * 0.88, H * 0.7); x.fillStyle = '#7fb86a'; x.fillRect(W * 0.06, H * 0.6, W * 0.88, H * 0.16);
     miniBall(x, 'fr', W * 0.37, H * 0.47, W * 0.17, 'happy'); miniBall(x, 'sco', W * 0.64, H * 0.47, W * 0.17, 'happy'); heart(x, W * 0.505, H * 0.2, W * 0.055);
-    x.fillStyle = '#1a1420'; x.textAlign = 'center'; x.font = `${W * 0.085}px Anton`; x.fillText('BEST MATES · 1295', W / 2, H * 0.9); }, { depth: 0.05, back: 0xd8ccb0, pw: 900 });
+    x.fillStyle = '#1a1420'; x.textAlign = 'center'; x.font = `${W * 0.085}px Anton`; }, { depth: 0.05, back: 0xd8ccb0, pw: 900 });
 }
 export function museumCard() {
   return K.board(3.2, 2.5, (x, W, H) => { const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#23405e'); g.addColorStop(1, '#3f6d96'); x.fillStyle = g; x.fillRect(0, 0, W, H); x.fillStyle = '#d8c39a'; x.fillRect(0, H * 0.8, W, H * 0.2);

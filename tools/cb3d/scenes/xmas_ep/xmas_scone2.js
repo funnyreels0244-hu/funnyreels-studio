@@ -51,7 +51,7 @@ export default {
     s.rock.position.set(i >= 8 ? K.lerp(-0.9, 1.35, k) : i === 2 ? EN[0] + 0.15 : 0.0, 0, i >= 8 || i === 2 ? 2.2 : -1.0); s.rock.rotation.y = -0.1;
     s.ct.userData.gavel.rotation.x = H.gavelRot(t, [G1, G2]);
   },
-  bubble(i, sh) { if (sh.judge) return { yb: 1480 }; if (sh.card === 'pho') return { yb: 1560, cx: 540 }; if (sh.card) return { yb: 1440, cx: 540 }; if (sh.ruling) return { yb: 770, cx: 540 }; return null; },
+  bubble(i, sh) { if (sh.judge) return { yb: 1480 }; if (i === 1) return { yb: 700 }; if (sh.card === 'pho') return { yb: 1690, cx: 540 }; if (sh.card) return { yb: 1440, cx: 540 }; if (sh.ruling) return { yb: 770, cx: 540 }; return null; },
   overlay(t, s, c, sh) {
     const S = c.S, i = c.lineAt(t);
     if (t < 1.6) K.hookText(['ENGLAND APPEALS', 'THE *CHRISTMAS HEIST*'], { y: 400, size: 98, a: 1 - smooth(1.45, 1.6, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });

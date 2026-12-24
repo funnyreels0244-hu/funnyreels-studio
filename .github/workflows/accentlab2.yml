@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       codes: { description: "countries, comma list", required: true, default: "jp,ua,pl,is,dk,sco,uk,fr,de,it,es,br" }
+      only: { description: "methods only, comma list (empty = all)", required: false, default: "" }
+      lines: { description: "line ids or episode slugs only (empty = all)", required: false, default: "" }
       out: { description: "media:voicelab/<out>", required: true, default: "accent2" }
 permissions: { contents: write }
 jobs:
@@ -16,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy: { fail-fast: false, matrix: { code: "${{ fromJSON(needs.plan.outputs.m) }}" } }
-    env: { CODE: "${{ matrix.code }}" }
+    env: { CODE: "${{ matrix.code }}", ONLY: "${{ inputs.only }}", LINES: "${{ inputs.lines }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,14 +31,17 @@ jobs:
           python -m venv /tmp/s && /tmp/s/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch && /tmp/s/bin/pip install -q kokoro-onnx piper-tts soundfile numpy
           for t in 1 2 3; do curl -sfI https://huggingface.co >/dev/null && break; sleep 10; done; STAGE=small /tmp/s/bin/python tools/accent/make2.py || true
       - name: Chatterbox
+        if: ${{ inputs.only == '' || contains(inputs.only, 'mtl') || contains(inputs.only, 'vc') }}
         run: |
           python -m venv /tmp/b && /tmp/b/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts soundfile
           for t in 1 2 3; do STAGE=cbx /tmp/b/bin/python tools/accent/make2.py && break; sleep 30; done; rm -rf /tmp/b ~/.cache/huggingface
       - name: Qwen
+        if: ${{ inputs.only == '' || contains(inputs.only, 'design') || contains(inputs.only, 'qwen') }}
         run: |
           python -m venv /tmp/a && /tmp/a/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio && /tmp/a/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
           for t in 1 2 3; do STAGE=qwen /tmp/a/bin/python tools/accent/make2.py && break; sleep 30; done; rm -rf /tmp/a ~/.cache/huggingface; ls /tmp/a2/$CODE
       - name: judge
+        if: ${{ inputs.lines == '' }}
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
           python -m venv /tmp/j && /tmp/j/bin/pip install -q faster-whisper num2words librosa soundfile numpy
