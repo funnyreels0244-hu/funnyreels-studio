@@ -1,6 +1,6 @@
 name: voicelight
 # Light accents (Asem, Dec 24: understand first, still hear the accent). Clear Kokoro voices, a few swapped sounds, checked by two listeners. Posts nothing.
-on: { workflow_dispatch: { inputs: { groups: { required: true, default: "ua,pl,nl;de,is,fr;dk,it,es;br,jp;sco,uk" }, out: { required: true, default: "light1" } } } }
+on: { workflow_dispatch: { inputs: { groups: { required: true, default: "ua,pl,nl;de,is,fr;dk,it,es;br,jp;sco,uk" }, out: { required: true, default: "light1" }, lines: { required: false, default: "" } } } }
 permissions: { contents: write }
 jobs:
   plan:
@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy: { fail-fast: false, matrix: { g: "${{ fromJSON(needs.plan.outputs.m) }}" } }
-    env: { CODES: "${{ matrix.g }}", KM: /tmp/k.onnx, KV: /tmp/v.bin }
+    env: { CODES: "${{ matrix.g }}", LINES: "${{ inputs.lines }}", KM: /tmp/k.onnx, KV: /tmp/v.bin }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -22,7 +22,7 @@ def light(t, c, lv):
     s = en(t, "en-gb-x-rp" if c == "uk" else "en-us").replace("͡", "").replace("g", "ɡ").replace("ᵻ", "ɪ")
     if c != "uk": s = s.replace("ɾ", "t").replace("ɚ", "əɹ").replace("ɜː", "ɜːɹ").replace("ɹɹ", "ɹ")
     if c == "jp" and lv >= 2: s = s.replace("ɜːɹ", "aː").replace("əɹ", "aː")
-    prot = {"aʊ": "\x01", "aɪ": "\x02", "ɔɪ": "\x03", "eɪ": "\x04", "oʊ": "\x05"}; rr = R1[c] + (R2[c] if lv >= 2 else [])
+    prot = {"aʊ": "\x01", "aɪ": "\x02", "ɔɪ": "\x03", "eɪ": "\x04", "oʊ": "\x05"}; rr = [x for x in R1[c] if x[0] in "ðθwvz"] if lv == 0 else R1[c] + (R2[c] if lv >= 2 else [])
     for a, b in rr:                       # whole diphthongs first
         if a in prot: s = s.replace(a, b)
     for a, b in prot.items(): s = s.replace(a, b)
