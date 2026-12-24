@@ -1,13 +1,21 @@
 {
  "note": "The airport page's to-do list. state = doing | todo | done. Plain words, no codes. Claude keeps it current; Asem can add items.",
- "updated": "2026-12-24T14:05:10.790Z",
+ "updated": "2026-12-24T14:20:09Z",
  "tasks": [
+  {
+   "id": "five",
+   "name": "5-second test before any new video gets made",
+   "who": "Asem",
+   "state": "todo",
+   "pct": 0,
+   "note": "Your idea from this morning. Three openings, test them, build only the winner. Starts with January."
+  },
   {
    "id": "asem_1798121110788",
    "name": "Fix the small picture mistakes the new check found, like the floating turkey",
-   "who": "Asem",
+   "who": "Claude",
    "state": "todo",
-   "note": "You added this today at 9:05 AM"
+   "note": "Found by the new check."
   },
   {
    "id": "accents",
@@ -37,9 +45,9 @@
    "id": "airport",
    "name": "Rebuild the village as an airport",
    "who": "Claude",
-   "state": "doing",
+   "state": "done",
    "pct": 0,
-   "note": "Every button gets tested on the real thing."
+   "note": "Hold, put back, move, watch and add to the list are tested on real posts."
   },
   {
    "id": "revoice",
@@ -59,11 +67,11 @@
   },
   {
    "id": "workers",
-   "name": "YouTube, Backup and TikTok workers rewritten",
+   "name": "YouTube, Backup, Critic and TikTok fired; four new workers hired",
    "who": "Claude",
    "state": "done",
    "pct": 100,
-   "note": "They now check that uploads really work and raise an alarm if they can't fix something."
+   "note": "They start knowing every mistake the old ones made, and they can alert your phone."
   },
   {
    "id": "uploads",
@@ -96,6 +104,14 @@
    "state": "done",
    "pct": 100,
    "note": "Approved. It goes on Instagram at 6 PM once a spot opens at noon today."
+  },
+  {
+   "id": "strikes",
+   "name": "Mistake record for every worker",
+   "who": "Asem",
+   "state": "done",
+   "pct": 100,
+   "note": "You decide what counts. At three, you fire."
   }
  ]
 }
