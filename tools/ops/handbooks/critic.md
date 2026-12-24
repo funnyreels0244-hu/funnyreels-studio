@@ -13,6 +13,9 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: rewritten lines need a new fact check. A new Coke line said "drew him red first", which our own 1868 exhibit contradicts.
 
 - 2026-12-24 afternoon: your four fixes went in: Coke line two no longer says "first", the heist stamp says "nobody was prosecuted", the Japan video ends on a real next episode, and the blank one-frame card is gone. Thank you, run flash_scan.py on every new render: it caught it. All 12 New Year picture claims checked by eye again on the newest renders: none were real.
+- 2026-12-24 4 PM: the blind "which country" check is not steady. It heard USA in the chicken video as Japanese and German on one run and American on the run before, same file. LESSON: it can't pass or fail an accent any more. Asem approved the light sound; his ear decides. What I can test is whether each word is understood: run a second listener on the FINISHED sound (faster-whisper base.en, base and tiny.en) and only report a line that all of them miss.
+- 2026-12-24 4 PM: Judge Finland vanishes for 1.3 s (18.0 to 19.3 s in the Santa bones video). It was in the scene file since Dec 20 and everybody missed it, also in Friday's TikTok. LESSON: for every speaking character, check he is on screen, or the camera is clearly somewhere else, for the whole line. In the scene file, any shot marked nofi (or no-anybody) with a wide camera is suspect.
+- 2026-12-24 4 PM: the 3-in-1 TikToks have no Inspector result of their own. LESSON: check each part, then match the cut in Buffer to those parts, and give the TikTok second as well.
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
 - Never write done, fine or verified unless you looked at the real thing this run.
