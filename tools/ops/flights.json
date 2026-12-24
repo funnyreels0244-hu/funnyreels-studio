@@ -63,36 +63,54 @@
   "ny_plates": {
    "name": "USA moved to the wrong street",
    "files": [
+    "8088361154757228088"
+   ],
+   "old_files": [
     "14093337903677276290"
    ]
   },
   "ny_sofa": {
    "name": "Italy threw a sofa at USA",
    "files": [
+    "7654368173898678348"
+   ],
+   "old_files": [
     "6284772727722670745"
    ]
   },
   "ny_grapes": {
    "name": "Spain made USA eat 12 grapes",
    "files": [
+    "3887404022514583594"
+   ],
+   "old_files": [
     "12343307808259764640"
    ]
   },
   "ny_bells": {
    "name": "Japan rings the bell 108 times",
    "files": [
+    "12188937345822611821"
+   ],
+   "old_files": [
     "9151277005367069893"
    ]
   },
   "ny_waves": {
    "name": "Brazil brought the beach",
    "files": [
+    "6136016009266432140"
+   ],
+   "old_files": [
     "2881167192610024386"
    ]
   },
   "ny_firstfoot": {
    "name": "Scotland broke into USA's house",
    "files": [
+    "9220130035593263875"
+   ],
+   "old_files": [
     "11214371625804828011"
    ]
   },
@@ -123,12 +141,18 @@
   "tt_ny1": {
    "name": "Wrong street: Denmark, Italy, Spain",
    "files": [
+    "11364985819118415317"
+   ],
+   "old_files": [
     "6488676323538228322"
    ]
   },
   "tt_ny2": {
    "name": "Wrong street: Japan, Brazil, Scotland",
    "files": [
+    "10634683753208711115"
+   ],
+   "old_files": [
     "898697577080055701"
    ]
   }
