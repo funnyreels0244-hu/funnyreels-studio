@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T03:44:59Z",
+ "updated": "2026-12-24T05:03:36Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -84,7 +84,7 @@
    "needs_asem": null,
    "screen": [
     "halt false, no open debates for me",
-    "IG kfc: viewer answered 'yes \ud83d\udc4f' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
+    "IG kfc: viewer answered 'yes 👏' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
     "YT read OK: only recent viewer 'Christmas tree' was already answered",
     "re-read IG thread: our reply appears once",
     "shoutout: none new (zxmickel28 still unused)"
@@ -143,17 +143,17 @@
    ]
   },
   "mayor": {
-   "at": "2026-12-23T05:04:22Z",
+   "at": "2026-12-24T05:03:36Z",
    "doing": "next meeting tonight 12:00 AM",
-   "last": "Halt off; posting via Buffer + native YT. Closed 1 debate, trimmed board.",
-   "needs_asem": null,
+   "last": "All on track except factory (paused) and TikTok 1/day; 0 failed runs that matter; 1 debate reassigned.",
+   "needs_asem": "7 factory debates sit with a paused factory: unpause the factory, or let the Critic close them?",
    "screen": [
-    "halt OFF since 02:23Z (Buffer workaround)",
-    "Dec 22: YT 1, IG 2, TT 1 posted",
-    "Dec 23-25: 5 YT upload 3:12 AM, rest in Buffer",
-    "Dec 26+: follow-up task schedules 12:40 AM",
-    "critic prompt change blocked (needs Asem)",
-    "YT comments 403 (quota)"
+    "Halt OFF since Dec 23 02:23Z",
+    "Dec 23: YT 3/3 IG 2/2 TT 1/1 (Xmas plan)",
+    "Buffer full to Dec 31 (strategist)",
+    "cb3drender2 fail 51484901916 rerun OK 51485812847",
+    "C-20261223-1 -> comments (2-side vote)",
+    "Factory paused, 6 debates open"
    ]
   },
   "critic": {
@@ -162,10 +162,10 @@
    "last": "0 new debates, 0 closed at 9.5+, 4 closed as posted, 7 still open (0 owner replies)",
    "needs_asem": null,
    "screen": [
-    "norad \u00b7 8.5: USA+Canada same side, no vote ask",
-    "carolbells \u00b7 9: line 4 ~80 chars, no vote line",
-    "whatif_kfc \u00b7 8.5: 'LIE' hook unsourced",
-    "growthlab #1 \u00b7 8: which posts get the vote?",
+    "norad · 8.5: USA+Canada same side, no vote ask",
+    "carolbells · 9: line 4 ~80 chars, no vote line",
+    "whatif_kfc · 8.5: 'LIE' hook unsourced",
+    "growthlab #1 · 8: which posts get the vote?",
     "all Dec 24 posts pass 8.5 Xmas bar",
     "factory: 0 replies in 3+ days"
    ]
@@ -200,7 +200,7 @@
   "president": {}
  },
  "townhall": {
-  "at": "2026-12-23T05:04:22Z",
+  "at": "2026-12-24T05:03:36Z",
   "attendees": [
    "youtube",
    "instagram",
@@ -214,78 +214,52 @@
   ],
   "decisions": [
    {
-    "problem": "5 YouTube slots Dec 23-25 marked claude_native_yt_pending (strategist)",
+    "problem": "Growthlab #1: 2-country fight + vote Dec 24-26",
     "options": [
-     "Leave to the 3:12 AM upload task already scheduled",
-     "Move them to Buffer",
-     "Fire the youtube worker now",
-     "Ask Asem to upload by hand",
-     "Skip YouTube those days"
+     "Re-render Dec 24-26 as fights",
+     "Comments posts 2-side vote question",
+     "Skip",
+     "Only new Jan videos",
+     "Ask Asem"
     ],
-    "pick": 0,
-    "why": "A one-shot task (08:12Z) already uploads all 5 with account funnyreels; doubling it risks duplicates.",
-    "done": "Checked it is enabled; nothing changed"
+    "pick": 1,
+    "why": "Free, no re-render risk, tests the idea on real posts now.",
+    "done": "Reassigned to comments in challenges.json"
    },
    {
-    "problem": "No posts planned Dec 26+; IG has 1 on Dec 25",
+    "problem": "TikTok 1/day vs 4 target",
     "options": [
-     "Let the 12:40 AM follow-up task score+schedule scone/santanames/ny videos",
-     "Repost best performers",
-     "Unpause factory (Asem)",
-     "Post old 2D cases",
-     "Accept the gap"
-    ],
-    "pick": 0,
-    "why": "5 renders already finished or running tonight; the follow-up task is built to schedule them.",
-    "done": "Verified renders 51247216331, 51248439547 success; 51245287735, 51251929064 running"
-   },
-   {
-    "problem": "Critic to_mayor C-20261221-4: TikTok silent",
-    "options": [
-     "Close it: TikTok back via Buffer",
-     "Keep open until Thu",
-     "Reassign to tiktok",
-     "Reassign to backup",
+     "Accept for Xmas week",
+     "Add Buffer TT slots",
+     "Fire tiktok worker",
+     "Repost old cuts",
      "Ask Asem"
     ],
     "pick": 0,
-    "why": "TikTok posted 7722298039943122206 on Dec 22 and Wed/Thu/Fri cuts are in Buffer.",
-    "done": "Closed (commit efd9be9)"
+    "why": "Metricool cap resets Jan 1 and the Xmas plan set 1/day; extra Buffer slots risk the free-plan limit.",
+    "done": "No change"
    },
    {
-    "problem": "10 factory debates stuck while factory is paused",
+    "problem": "6 factory debates, factory paused",
     "options": [
-     "Critic closes debates on posted/retired videos (extra task)",
-     "Mayor closes them",
-     "Reassign to strategist",
-     "Unpause factory (Asem)",
+     "Critic closes stale ones",
+     "Mayor closes",
+     "Reassign strategist",
+     "Unpause factory",
      "Ignore"
     ],
     "pick": 0,
-    "why": "Critic owns scoring; most of these videos already posted.",
-    "done": "Blocked: changing a worker's prompt needs Asem's approval in a live chat"
-   },
-   {
-    "problem": "village.json 10.7 KB (cap 6 KB)",
-    "options": [
-     "Trim old screens/extra fields",
-     "Ignore",
-     "Split file",
-     "Ask workers",
-     "Ask Asem"
-    ],
-    "pick": 0,
-    "why": "Free, instant, no info lost that matters.",
-    "done": "Trimmed"
+    "why": "Cheapest cleanup, but needs a prompt change only Asem can approve live.",
+    "done": "Sent to Asem"
    }
   ],
   "minutes": [
-   "Halt cleared 02:23Z by backup; Metricool cap worked around with Buffer",
-   "Dec 22 posted: YT xZZXx8UlAVQ, IG 2, TT 1",
-   "Targets 3/4/4 vs actual ~1-3/2/1 per day (Xmas plan is 3/2/1)",
-   "GitHub Actions: last 25 runs 0 failures",
-   "YT 34 subs, IG 32, TT 14 (stale)",
-   "Factory still paused by Asem"
+   "Halt off; posting via Buffer + native YT",
+   "Dec 23 met Xmas plan: YT3 IG2 TT1",
+   "Last 30 Actions runs: 1 fail, rerun succeeded",
+   "Comments, critic, backup, strategist ran tonight",
+   "Factory paused by Asem since Dec 20",
+   "Next: Dec 24 YT uploads 08:06/08:12Z tasks"
   ]
  }
 }
