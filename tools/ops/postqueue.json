@@ -1112,9 +1112,8 @@
    "slug": "ny_plates",
    "status": "approved_needs_native_upload",
    "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. Buffer slot that day is used by scone2, so upload natively (private) on Dec 25 or 26 about 3 AM, public 6 PM Dec 26. One copy only.",
-   "todo": "2026-12-24T15:23:30Z youtube: no upload yet, due 6 PM Dec 26. File answers on media (cc2). No YouTube title existed in this file or in Buffer, so I wrote a PROPOSED one (text = the approved Instagram caption + #shorts). Needs Asem's yes before it is used.",
-   "yt_title_proposed": "denmark threw plates at usa for new year 🍽️ #countryballs",
-   "yt_desc_proposed": "usa thinks the whole street hates him. in denmark a pile of broken plates at your door means you have a lot of friends. england got none\nai voices\n#countryballs #newyear #denmark #shorts"
+   "todo": "2026-12-24T15:29:13Z youtube: not uploaded yet, due 6 PM Dec 26. DOUBLE-UPLOAD RISK: a one-time job from Claude's main chat uploads this at 3:06 AM ET Dec 25 (it may retry at 3:06 AM Dec 26). YouTube worker at 3:08: list the newest uploads first, wait until about 3:20 and list them again. Upload only if ny_plates is still not there. If it is there, just health-check it. One copy only.",
+   "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else."
   },
   {
    "pf": "ig",
