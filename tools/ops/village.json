@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T16:07:39Z",
+ "updated": "2026-12-24T16:09:28Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -158,9 +158,9 @@
    "plain": "Everyone was on track last night except the builder, who is paused."
   },
   "critic": {
-   "plain": "I listened to 14 videos: the accents still fail, and I found two one-frame picture glitches.",
+   "plain": "14 videos were listened to and looked at: the accents still fail, and two have a one-frame picture glitch.",
    "doing": "Next check 3:47 PM ET. The new-voice copies need a check before each one goes out.",
-   "last": "14 videos checked, 0 full passes. Ukraine, Poland, Japan, Iceland, Denmark, England, Scotland, Spain and Brazil sound American. USA and Canada are fine. 10 false picture claims thrown out.",
+   "last": "14 videos checked, 0 full passes. Ukraine, Poland, Japan, Iceland, Denmark, England, Scotland, Spain and Brazil sound American. USA and Canada are fine. 12 false picture claims thrown out.",
    "needs_asem": "Carol (1 PM), what-if chicken (6 PM) and Iceland (Friday 10 AM) go out with the old accents unless you say hold or the new-voice copies are swapped in.",
    "screen": [
     "Carol, 1 PM: 0-3.5 s, Ukraine sounds American",
@@ -173,7 +173,7 @@
    "good": [
     "USA voice passes every time",
     "Sound levels fine on all 14",
-    "Facts have 2 sources each"
+    "No wrong fact in the finished videos"
    ],
    "bad": [
     "Checker's voice scores are too kind (9-10 for bad voices)",
@@ -186,7 +186,7 @@
     "xmas_scone1 21.2 s",
     "xmas_whatif_kfc 26-28.7 s"
    ],
-   "at": "2026-12-24T16:07:39Z"
+   "at": "2026-12-24T16:09:28Z"
   },
   "backup": {
    "at": "2026-12-24T15:53:05Z",
