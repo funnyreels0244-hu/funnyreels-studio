@@ -1011,11 +1011,10 @@
    "date": "2026-12-24",
    "time": "18:00",
    "slug": "xmas_whatif_kfc",
-   "status": "scheduled_native:CQLg08f-ArU",
-   "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
-   "last_check": "2026-12-24T15:28:34Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No Buffer draft exists as a spare."
+   "status": "scheduled_native:WFTLjmzb93U",
+   "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy CQLg08f-ArU is PRIVATE on purpose: never publish it.",
+   "health": "HEALTHY: new version uploaded and proven in YouTube Studio Dec 24 17:05Z (HD, 31s, Checks complete, publish time set).",
+   "last_check": "replaced by new upload"
   },
   {
    "pf": "ig",

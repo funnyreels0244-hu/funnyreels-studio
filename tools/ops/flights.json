@@ -130,10 +130,10 @@
    "sec": 31
   },
   {
-   "id": "CQLg08f-ArU",
+   "id": "WFTLjmzb93U",
    "slug": "xmas_whatif_kfc",
    "at": "2026-12-24T23:00:00Z",
-   "sec": 32
+   "sec": 31
   },
   {
    "id": "JFD597bg0mM",
@@ -175,6 +175,11 @@
    "id": "gvy88Yq3O_Q",
    "slug": "xmas_carolbells",
    "why": "old voices, replaced by 5YBhYstud0o"
+  },
+  {
+   "id": "CQLg08f-ArU",
+   "slug": "xmas_whatif_kfc",
+   "why": "old voices, replaced by WFTLjmzb93U"
   }
  ]
 }
