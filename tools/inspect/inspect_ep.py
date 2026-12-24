@@ -49,7 +49,7 @@ def align(L, wav):
 def run(slug):
     vid = next(f for f in (f"media/{d}/cc_{slug}.mp4" for d in os.environ.get("DIRS", "cc2 cc").split()) if os.path.exists(f)); ep = json.load(open(f"eps/{slug}.json")); L = lines_of(ep); I = []; skills = {}
     wav = "/tmp/m.wav"; sh("ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "48000", wav); L, dur = align(L, wav); at = lambda l: (l["t0"], l["t1"])
-    def bad(skill, t, what, fix, line=None, block=True): I.append({"skill": skill, "from": round(num(t[0]), 1), "to": round(num(t[1]), 1), "line": line, "problem": what, "fix": fix, "blocks": block})
+    def bad(skill, t, what, fix, line=None, block=True): I.append({"skill": skill, "from": round(num(t[0]), 1), "to": round(num(t[1]), 1), "line": line, "problem": what, "fix": fix, "blocks": bool(block)})
     # 1. WORDS: can you understand every line in the finished mix?
     dry = f"media/{os.environ.get('AUDIO', 'cbaudio_cx')}/{slug}"
     for l in L:
