@@ -1,0 +1,24 @@
+{
+ "0": {
+  "id": "xmas_yulelads:1",
+  "say": "arrest?! those are my yule lads!",
+  "tag": "light0 x0.9",
+  "native": 2,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Arrest those are my Yule lads."
+ },
+ "4": {
+  "id": "xmas_yulelads:9",
+  "say": "deal! oh, and their cat goes after anyone without new clothes for christmas.",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.18
+  ],
+  "heard": "Deal? Oh, and their cat goes after anyone without new clothes for Christmas."
+ }
+}
