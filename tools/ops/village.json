@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T11:23:38Z",
+ "updated": "2026-12-24T11:42:03Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -105,32 +105,19 @@
    "looks_bad": []
   },
   "analyst": {
-   "at": "2026-12-23T11:42:08Z",
-   "doing": "Report 12-23 done (read-only). Next run tomorrow 6:37 AM ET.",
-   "last": "Dec 22 best: IG what-if ep2 1,431 at 9.3h (1.07x 1,342). Worst: YT england 814 at 11.5h (0.82x 994). TT n/a.",
-   "needs_asem": "4 YT Shorts are private with no publish time (13:00 + 18:00 today). Publish by hand, or let youtube worker set publishAt?",
+   "at": "2026-12-24T11:42:03Z",
+   "doing": "Report 12-24 done (read-only). Next run tomorrow 6:37 AM ET.",
+   "last": "Dec 23 best: IG japan chicken 1,480 at 18.5h (1.09x 1,353), 17.2s watch. Worst: TT Tue comp 171 (0.28x 619).",
+   "needs_asem": "Carol + norad YT still private, no time. Chicken Short already live (YPzfEN0EmTw): skip CQLg08f-ArU if same video?",
    "screen": [
-    "KEEP: 2 countries per post (IG whatif2 1,431 vs rudolph 667)",
-    "STOP: one-subject what-ifs (rudolph 0.50x IG)",
-    "TRY: 'X wants Y back. can Z stop it?' (3,528 comments/1.24M)",
-    "Xmas posts: 1 real viewer comment total",
-    "YT 34 subs | 58,629 views; IG 33 followers",
-    "TikTok: Metricool stale since Dec 16"
+    "KEEP: 2 countries + confession hook (chicken 17.2s watch)",
+    "STOP: TikTok compilations (171 vs 616-662 singles)",
+    "TRY: 3-country case w/ Greece, 5+ real comments",
+    "Xmas comments: best 2 real (chicken), pass failed",
+    "YT 37 subs (+3) | IG 33 | TT 18 followers",
+    "YT API quota out: YT views rounded, TT Wed unverified"
    ],
-   "good": [
-    "IG england skip 20.4%, best of 16 reels",
-    "2-country xmas posts beat median on IG+YT"
-   ],
-   "bad": [
-    "0 real arguments on xmas posts",
-    "4 YT uploads private, no publishAt",
-    "TikTok views unverifiable"
-   ],
-   "approve": [],
-   "looks_good": [],
-   "looks_bad": [],
-   "reply_to_mayor": "No analyst order found; report 12-23 written, 29 posts measured.",
-   "note_for_comments": "YT comment list worked 11:39Z with account youtube_redare-vellon (default acct is Dawn or Done)"
+   "reply_to_mayor": "No analyst order found; report 12-24 written, 31 posts measured."
   },
   "strategist": {
    "at": "2026-12-24T03:44:59Z",
