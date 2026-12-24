@@ -32,8 +32,8 @@
   },
   {
    "who": "is",
-   "text": "They're the Yule Lads! One comes to town every night from December 12th!",
-   "tts": "they're the yule lads! one comes to town every night from december twelfth!"
+   "text": "Arrest?! Those are my Yule Lads!",
+   "tts": "arrest?! those are my yule lads!"
   },
   {
    "who": "dk",
@@ -59,13 +59,13 @@
   },
   {
    "who": "dk",
-   "text": "Using these guys to scare kids got BANNED in 1746!",
-   "tts": "[dramatic] using these guys to scare kids got banned in seventeen forty six!"
+   "text": "Scaring kids with them literally got BANNED!",
+   "tts": "[dramatic] scaring kids with them literally got banned!"
   },
   {
    "who": "is",
-   "text": "That wasn't the lads. That was their mom, Grýla. She hunts naughty kids!",
-   "tts": "that wasn't the lads. that was their mom, gryla. she hunts naughty kids!"
+   "text": "That wasn't the lads. That was their MOM. She hunts naughty kids!",
+   "tts": "that wasn't the lads. that was their mom. she hunts naughty kids!"
   },
   {
    "who": "dk",
