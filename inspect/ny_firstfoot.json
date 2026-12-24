@@ -1,6 +1,6 @@
 {
  "slug": "ny_firstfoot",
- "seconds": 24.7,
+ "seconds": 22.0,
  "passed": false,
  "skills": {
   "words": "pass",
@@ -16,99 +16,63 @@
  },
  "fix_list": [
   {
-   "skill": "story",
-   "from": 0.0,
-   "to": 2.4,
-   "line": 0,
-   "problem": "people may swipe here (45%): Too slow to start, feels like generic cartoon drama.",
-   "fix": "Nobody is getting into my house!",
-   "blocks": true
-  },
-  {
    "skill": "accent",
    "from": 2.8,
-   "to": 4.9,
+   "to": 4.1,
    "line": 1,
-   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
+   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american and irish",
    "fix": "new SCOTLAND voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 5.0,
-   "to": 5.0,
-   "line": null,
-   "problem": "USA speaker label is floating above Scotland's line box or swapped character tag during dialogue.",
-   "fix": "Correct the speaker name tag to show USA properly above USA's dialogue.",
-   "blocks": true
-  },
-  {
-   "skill": "story",
-   "from": 5.5,
-   "to": 6.7,
-   "line": 2,
-   "problem": "people may swipe here (30%): Joke drags out and loses momentum.",
-   "fix": "I don't want your foot!",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 7.4,
-   "to": 9.7,
+   "from": 6.4,
+   "to": 8.5,
    "line": 3,
-   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
-   "fix": "new SCOTLAND voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 11.8,
-   "to": 13.5,
-   "line": 5,
    "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american and british",
    "fix": "new SCOTLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 13.9,
-   "to": 16.1,
+   "from": 12.7,
+   "to": 14.5,
    "line": 6,
-   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
+   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american and british",
    "fix": "new SCOTLAND voice, then re-record this line",
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 12.7,
+   "to": 14.5,
+   "line": 6,
+   "problem": "people may swipe here (45%): It drops a history lesson about Vikings right after the 10-second mark, feels like school.",
+   "fix": "Never let a Viking in first!",
+   "blocks": true
+  },
+  {
    "skill": "accent",
-   "from": 16.9,
-   "to": 18.0,
+   "from": 15.1,
+   "to": 16.3,
    "line": 7,
-   "problem": "DENMARK doesn't sound like Denmark here. A blind listener heard: american",
+   "problem": "DENMARK doesn't sound like Denmark here. A blind listener heard: british and irish",
    "fix": "new DENMARK voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "picture",
-   "from": 18.0,
-   "to": 18.0,
+   "from": 19.0,
+   "to": 20.0,
    "line": null,
-   "problem": "USA speaker label appears above Denmark's dialogue box.",
-   "fix": "Change the tag to DENMARK.",
+   "problem": "The group of countryballs suddenly appears stacked in a pyramid formation behind USA and Denmark with party hats, changing the scene composition abruptly.",
+   "fix": "Animate them walking into the frame together rather than popping into existence.",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 19.4,
-   "to": 20.1,
-   "line": 8,
-   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
-   "fix": "new SCOTLAND voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 22.8,
-   "to": 24.3,
+   "from": 20.4,
+   "to": 21.5,
    "line": 10,
    "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
    "fix": "new SCOTLAND voice, then re-record this line",
@@ -117,7 +81,7 @@
   {
    "skill": "first seconds",
    "from": 2.8,
-   "to": 4.9,
+   "to": 4.1,
    "line": 1,
    "problem": "line 2 is 9 words long: \"It's midnight, pal. I'm your FIRST FOOT!\"",
    "fix": "cut it to 6 words or fewer",
@@ -126,10 +90,19 @@
   {
    "skill": "story",
    "from": 2.8,
-   "to": 4.9,
+   "to": 4.1,
    "line": 1,
-   "problem": "doesn't make sense: 'First foot' sounds weird and confusing out of nowhere before context is given.",
+   "problem": "doesn't make sense: First foot sounds super weird out of nowhere, makes no sense until later lines.",
    "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 15.0,
+   "to": 15.5,
+   "line": null,
+   "problem": "Denmark is throwing a stack of plates at USA's door, but in the next frame at 16.0s the stack of plates is already sitting neatly on the snow beside Denmark before he could have placed them there.",
+   "fix": "Make Denmark appear with the plates already stacked or place them down in a continuous motion.",
    "blocks": false
   }
  ],
@@ -138,22 +111,22 @@
    "name": "USA",
    "lines": 4,
    "recognised": 1.0,
-   "accent": 9.0,
-   "human": 9.5
+   "accent": 8.9,
+   "human": 9.8
   },
   "sco": {
    "name": "SCOTLAND",
    "lines": 6,
-   "recognised": 0.0,
-   "accent": 8.9,
+   "recognised": 0.33,
+   "accent": 8.2,
    "human": 9.3
   },
   "dk": {
    "name": "DENMARK",
    "lines": 1,
    "recognised": 0.0,
-   "accent": 8.5,
-   "human": 9.0
+   "accent": 7.5,
+   "human": 8.5
   }
  },
  "lines": [
@@ -170,8 +143,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.5,
+    "accent": 9.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -179,17 +152,17 @@
    "i": 1,
    "who": "sco",
    "text": "It's midnight, pal. I'm your FIRST FOOT!",
-   "t0": 2.8,
-   "t1": 4.92,
-   "heard": 1.0,
-   "wer": 0.0,
+   "t0": 2.78,
+   "t1": 4.08,
+   "heard": 0.89,
+   "wer": 0.11,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "irish"
     ],
-    "accent": 9.0,
-    "human": 9.5,
+    "accent": 8.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -197,8 +170,8 @@
    "i": 2,
    "who": "us",
    "text": "I don't want your FOOT!",
-   "t0": 5.46,
-   "t1": 6.66,
+   "t0": 4.78,
+   "t1": 6.2,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -207,24 +180,24 @@
      "american"
     ],
     "accent": 9.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 3,
    "who": "sco",
    "text": "First visitor brings you LUCK! And COAL!",
-   "t0": 7.36,
-   "t1": 9.74,
+   "t0": 6.44,
+   "t1": 8.48,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
-    "accent": 9.5,
+    "accent": 8.5,
     "human": 9.5,
     "fits": 9.0
    }
@@ -233,17 +206,17 @@
    "i": 4,
    "who": "us",
    "text": "Coal is for BAD kids.",
-   "t0": 10.48,
-   "t1": 11.52,
+   "t0": 9.22,
+   "t1": 10.32,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "irish"
     ],
-    "accent": 9.0,
-    "human": 9.5,
+    "accent": 8.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -251,71 +224,71 @@
    "i": 5,
    "who": "sco",
    "text": "It keeps you WARM, ya numpty.",
-   "t0": 11.82,
-   "t1": 13.46,
-   "heard": 0.83,
-   "wer": 0.17,
+   "t0": 10.62,
+   "t1": 12.14,
+   "heard": 1.0,
+   "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "british"
+     "british",
+     "scottish"
     ],
     "accent": 8.5,
-    "human": 9.0,
-    "fits": 8.5
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
    "i": 6,
    "who": "sco",
    "text": "Just never let a VIKING in first.",
-   "t0": 13.92,
-   "t1": 16.12,
+   "t0": 12.66,
+   "t1": 14.46,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 7,
    "who": "dk",
    "text": "Happy New Year, NEIGHBOR!",
-   "t0": 16.88,
-   "t1": 17.98,
+   "t0": 15.14,
+   "t1": 16.28,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "british",
+     "irish"
     ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.5
    }
   },
   {
    "i": 8,
    "who": "sco",
    "text": "...aye. You're DOOMED.",
-   "t0": 19.4,
-   "t1": 20.08,
-   "heard": 0.75,
+   "t0": 17.18,
+   "t1": 17.9,
+   "heard": 1.0,
    "wer": 0.25,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "irish",
+     "scottish"
     ],
-    "accent": 9.0,
-    "human": 9.5,
+    "accent": 7.5,
+    "human": 9.0,
     "fits": 8.5
    }
   },
@@ -323,8 +296,8 @@
    "i": 9,
    "who": "us",
    "text": "...I love this STREET.",
-   "t0": 21.2,
-   "t1": 22.2,
+   "t0": 19.0,
+   "t1": 20.02,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -333,16 +306,16 @@
      "american"
     ],
     "accent": 9.0,
-    "human": 9.5,
-    "fits": 8.5
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 10,
    "who": "sco",
    "text": "Good. We're ALL moving in.",
-   "t0": 22.82,
-   "t1": 24.3,
+   "t0": 20.44,
+   "t1": 21.5,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -352,7 +325,7 @@
     ],
     "accent": 9.0,
     "human": 9.5,
-    "fits": 8.5
+    "fits": 9.0
    }
   }
  ],
