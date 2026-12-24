@@ -134,7 +134,7 @@ export default {
     if (i === 6 && t > c.W(6, /NO/)) K.stamp('NO TURKEY', t, c.W(6, /NO/), { y: 330, size: 120, rot: -6, col: '#ff5a4a' });
     if (sh.oven && t > c.W(8, /oven/)) { const [x, y] = K.scr(V(A.oven[0], 2.0, A.oven[1])); K.burst(K.clamp(x, 240, 840), K.clamp(y, 500, 1200), clamp((t - c.W(8, /oven/)) / 0.5), "WON'T FIT", { s: 0.7, fs: 54 }); }
     if (t > CLUNK) { const [x, y] = K.scr(V(LEVER[0], LEVER[1] + 0.6, LEVER[2])); K.burst(K.clamp(x, 220, 860), K.clamp(y, 900, 1350), (t - CLUNK) / 0.3, 'CLUNK!', { s: 0.8 }); }
-    if (t > T - 1.25) K.hookText(['NEXT: WHAT IF...', '*NO SILENT NIGHT?*'], { y: 400, size: 88, box: true, a: smooth(T - 1.25, T - 1.1, t) });
+    if (t > T - 1.25) K.hookText(['NEXT: THE', '*CHRISTMAS DAY HEIST*'], { y: 400, size: 88, box: true, a: smooth(T - 1.25, T - 1.1, t) });
   },
   flash(t) { return (t > PULL && t < PULL + 0.07) ? 0.4 : (t > CLUNK ? 0.35 : 0); },
 };

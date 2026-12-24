@@ -59,7 +59,7 @@ export default {
     if (sh.card === 'cop') K.chip('WESTMINSTER ABBEY · 4 AM', 540, 330, { bg: '#142149', fg: '#fff', size: 48, rot: -0.03 });
     if (sh.card === 'date') K.stamp('TRUE STORY', t, DATE + 0.1, { y: 360, size: 120, rot: -5, sub: '1950 · HE LET THEM GO' });
     if (sh.rock && t > BRK) { K.burst(560, 1500, clamp((t - BRK) / 0.5), 'CRACK!', { s: 0.9 }); }
-    if (sh.ruling && t > c.W(8, /jail/)) K.stamp('NOBODY WAS CHARGED', t, c.W(8, /jail/), { y: 905, size: 82, rot: -4, sub: 'REAL LIFE, 1951' });
+    if (sh.ruling && t > c.W(8, /jail/)) K.stamp('NOBODY WAS PROSECUTED', t, c.W(8, /jail/), { y: 905, size: 72, rot: -4, sub: 'REAL LIFE, 1951' });
     if (sh.appeal && t > c.W(9, /Tomorrow/)) K.stamp('PART 2 TOMORROW', t, c.W(9, /Tomorrow/), { y: 340, size: 126, rot: -5, sub: 'ENGLAND APPEALS' });
     if (!sh.judge && !sh.card) { if (i === 0 || i === 9) K.symbolsFor(s.en, 'angry', t); if (i === 7) K.symbolsFor(s.en, 'shock', t); }
   },
