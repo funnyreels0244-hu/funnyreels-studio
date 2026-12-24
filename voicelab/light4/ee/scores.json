@@ -1,0 +1,35 @@
+{
+ "0": {
+  "id": "xmas_tree:1",
+  "say": "your tree? tallinn claims fourteen forty one. you're sixty nine years late.",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.08,
+   0.08
+  ],
+  "heard": "Your tree, Talon claims 1441, you're 69 years late."
+ },
+ "1": {
+  "id": "xmas_tree:3",
+  "say": "cute. the story says you set it on fire.",
+  "tag": "light2 x1.0",
+  "native": 1,
+  "wer": [
+   0.11,
+   0.22
+  ],
+  "heard": "Cute de Story says you set it on fire."
+ },
+ "2": {
+  "id": "xmas_tree:6",
+  "say": "then who?!",
+  "tag": "light2 x1.0",
+  "native": 94,
+  "wer": [
+   0.5,
+   0.0
+  ],
+  "heard": "Dan Who."
+ }
+}

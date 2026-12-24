@@ -1,0 +1,35 @@
+{
+ "0": {
+  "id": "xmas_tree:0",
+  "say": "me! estonia, get off my tree!",
+  "tag": "light2 x1.0",
+  "native": 95,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Me Estonia get off my tree."
+ },
+ "1": {
+  "id": "xmas_tree:2",
+  "say": "riga claims fifteen ten. and we have a plaque!",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Riga claims 1510 and we have a plaque."
+ },
+ "2": {
+  "id": "xmas_tree:4",
+  "say": "it was a festive fire, bro.",
+  "tag": "light2 x1.0",
+  "native": 10,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It was a festive fire bro"
+ }
+}
