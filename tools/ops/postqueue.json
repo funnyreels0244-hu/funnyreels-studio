@@ -888,8 +888,8 @@
    "slug": "xmas_cokesanta",
    "status": "scheduled_buffer:6b2b0af626d3a0dbe54be17a",
    "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
-   "health": "Buffer read live 2026-12-24T18:11:25Z: status scheduled, due 2026-12-25 1:00 PM ET, public, 29.6 s, right title, no error, file opens (newest file, Dec 24 17:15Z). Not on YouTube until then. Picture and line problems in todo are NOT fixed in this file.",
-   "todo": "2026-12-24T17:38Z backup, frames opened: the new-voice file in Buffer still has 2 problems. (1) 26.0 s: a blank card covers USA and Germany for one frame. (2) 3 to 5 s: Germany says 'My guy drew him red FIRST!' (Nast 1881) but our own Exhibit B is an 1868 red-suit ad. Critic's fix: 'WAY before that!'. Re-record that line, fix the shot, render, swap the file in Buffer 6b2b0af626d3a0dbe54be17a before Fri 1:00 PM ET."
+   "health": "Buffer read live by backup 2026-12-24T20:27Z: scheduled, due 2026-12-25 1:00 PM ET, public, 28.3 s, no error. The attached file was downloaded and matches the newest render (compared 2 frames a second).",
+   "todo": "DONE, checked by backup 2026-12-24T20:30Z: the blank card is gone and Germany now says \"My guy did it BEFORE!\". Nothing left to fix."
   },
   {
    "pf": "yt",
@@ -1014,8 +1014,9 @@
    "slug": "xmas_whatif_kfc",
    "status": "scheduled_native:WFTLjmzb93U",
    "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy CQLg08f-ArU is PRIVATE on purpose: never publish it.",
-   "health": "HEALTHY: new version uploaded and proven in YouTube Studio Dec 24 17:05Z (HD, 31s, Checks complete, publish time set).",
-   "last_check": "2026-12-24T18:11:25Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No spare copy in Buffer."
+   "health": "HEALTHY: read from the YouTube API by backup 2026-12-24T20:25Z: processed, 31 s, private, publishAt 6:00 PM ET Dec 24, right title and channel.",
+   "last_check": "2026-12-24T18:11:25Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No spare copy in Buffer.",
+   "todo": "2026-12-24 backup: a one-time 6 PM reminder still names the OLD copy CQLg08f-ArU. Do NOT publish that one (it would be the same video twice). WFTLjmzb93U goes public by itself; only check it."
   },
   {
    "pf": "ig",
@@ -1050,7 +1051,7 @@
    "status": "scheduled_native:WvEdbLEL864 (old version, fallback; better one goes up Fri 11:20 AM if YouTube allows)",
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
+   "health": "HEALTHY: old fallback copy WvEdbLEL864 read from the YouTube API by backup 2026-12-24T20:25Z: processed, 28 s, private, publishAt 6:00 PM ET Dec 25.",
    "last_check": "2026-12-24T18:11:25Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No spare copy in Buffer."
   },
   {
@@ -1076,7 +1077,7 @@
    "slug": "xmas_yulelads",
    "status": "scheduled_native:XCHU3SQY7Jk",
    "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy JFD597bg0mM is PRIVATE on purpose: never publish it.",
-   "health": "HEALTHY: new version uploaded and proven in YouTube Studio Dec 24 17:33Z (HD, 34s, Checks complete, publish time set).",
+   "health": "HEALTHY: read from the YouTube API by backup 2026-12-24T20:25Z: processed, 34 s, private, publishAt 10:00 AM ET Dec 25, right title and channel.",
    "last_check": "2026-12-24T18:11:25Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No spare copy in Buffer."
   },
   {
