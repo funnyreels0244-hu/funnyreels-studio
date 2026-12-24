@@ -922,8 +922,8 @@
    "date": "2026-12-23",
    "time": "20:10",
    "slug": "xmas_kfc",
-   "status": "scheduled_buffer:6b2b0af20e2d6912ecb74386",
-   "note": "10 AM failed: Buffer allows 1 YouTube post per ~24 h and the last one went out 7:10 PM Dec 22. Moved to 8:10 PM. Workers: do not repost."
+   "status": "posted:YPzfEN0EmTw",
+   "note": "Live 8:10 PM ET via Buffer (10 AM was refused)."
   },
   {
    "pf": "yt",
