@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-23T14:03Z",
+ "updated": "2026-12-24T01:37Z",
  "tasks": [
   {
    "id": "comments_fast",
@@ -16,7 +16,7 @@
    "who": "Claude",
    "state": "doing",
    "pct": 95,
-   "note": "All 6 nights + Santa names pass on one tough scorer (8.6 to 8.9). Preview sent to Asem Dec 23, 9 AM. Nothing posts until he says yes."
+   "note": "All 7 pass. On hold until the end of the week (Asem, Dec 23). Researching better sound and picture first."
   },
   {
    "id": "heist",

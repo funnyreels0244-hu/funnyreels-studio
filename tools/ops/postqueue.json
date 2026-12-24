@@ -717,28 +717,32 @@
    "time": "12:00",
    "pf": "yt",
    "slug": "christmastreegz",
-   "status": "held_for_asem"
+   "status": "held_for_asem",
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "date": "2026-12-21",
    "time": "12:00",
    "pf": "ig",
    "slug": "christmastreegz",
-   "status": "held_for_asem"
+   "status": "held_for_asem",
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "date": "2026-12-22",
    "time": "12:00",
    "pf": "yt",
    "slug": "bestcars",
-   "status": "held_for_asem"
+   "status": "held_for_asem",
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "date": "2026-12-22",
    "time": "12:00",
    "pf": "ig",
    "slug": "bestcars",
-   "status": "held_for_asem"
+   "status": "held_for_asem",
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "date": "2026-12-21",
@@ -1043,7 +1047,7 @@
    "time": "18:00",
    "slug": "ny_plates",
    "status": "held_for_asem buffer_draft:6b2b68330e2d6912ecda368c",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "yt",
@@ -1051,7 +1055,7 @@
    "time": "18:00",
    "slug": "ny_plates",
    "status": "held_for_asem",
-   "note": "New topic Asem has not seen. Do not upload until he says yes."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "ig",
@@ -1059,7 +1063,7 @@
    "time": "18:00",
    "slug": "ny_sofa",
    "status": "held_for_asem buffer_draft:6b2b6bffa30292cd83549d7a",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "yt",
@@ -1067,7 +1071,7 @@
    "time": "18:00",
    "slug": "ny_sofa",
    "status": "held_for_asem buffer_draft:6b2b6c00a30292cd83549d7b",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "ig",
@@ -1075,7 +1079,7 @@
    "time": "18:00",
    "slug": "ny_grapes",
    "status": "held_for_asem buffer_draft:6b2b6c0026d3a0dbe57075c1",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "yt",
@@ -1083,7 +1087,7 @@
    "time": "18:00",
    "slug": "ny_grapes",
    "status": "held_for_asem buffer_draft:6b2b6c010e2d6912ecdbcfc0",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "ig",
@@ -1091,7 +1095,7 @@
    "time": "18:00",
    "slug": "xmas_santanames",
    "status": "held_for_asem buffer_draft:6b2b6edaa7f3c17585c5ac81",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "yt",
@@ -1099,15 +1103,15 @@
    "time": "10:00",
    "slug": "xmas_santanames",
    "status": "held_for_asem",
-   "note": "New topic Asem has not seen. Do not upload until he says yes."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "yt",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "time": "10:00",
    "slug": "xmas_yulelads",
    "status": "claude_native_yt_pending",
-   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
+   "note": "Approved Dec 20. Moved to Dec 25 10:00 because the Santa names video is on hold. Claude uploads it after 3 AM Dec 24. Workers: do not upload."
   },
   {
    "pf": "tt",
@@ -1115,7 +1119,7 @@
    "time": "18:00",
    "slug": "tt_heist (scone1+scone2+santanames, 74s)",
    "status": "held_for_asem buffer_draft:6b2b6f8ea7f3c17585c5e3b4",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
    "pf": "tt",
@@ -1123,7 +1127,7 @@
    "time": "18:00",
    "slug": "tt_ny1 (plates+sofa+grapes, 70s)",
    "status": "held_for_asem buffer_draft:6b2b719069204c2f7203aa3a",
-   "note": "New topic Asem has not seen. Draft in Buffer until he says yes. Workers: do not post."
+   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   }
  ],
  "tt_used": [
