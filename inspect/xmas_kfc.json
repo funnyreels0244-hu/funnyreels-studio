@@ -8,7 +8,7 @@
   "voice": "pass",
   "sound": "pass",
   "pace": "pass",
-  "picture": "fail",
+  "picture": "pass",
   "first seconds": "fail",
   "story": "fail",
   "ending": "pass",
@@ -22,24 +22,6 @@
    "line": 0,
    "problem": "JAPAN doesn't sound like Japan here (a blind listener heard: american, american; accent 10.0/10)",
    "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "picture",
-   "from": 1.5,
-   "to": 1.5,
-   "line": null,
-   "problem": "A grey rectangular artifact/mask is visible over Japan's head and the speech bubble.",
-   "fix": "Remove the artifact layer from the frame.",
-   "blocks": true
-  },
-  {
-   "skill": "picture",
-   "from": 2.0,
-   "to": 2.0,
-   "line": null,
-   "problem": "Both characters have black rendering glitches/artifacts appearing in their eyes.",
-   "fix": "Re-render the frame to fix the eye textures and layering.",
    "blocks": true
   },
   {
@@ -65,8 +47,8 @@
    "from": 6.5,
    "to": 9.6,
    "line": 2,
-   "problem": "people may swipe here (85%): history lesson before 10s with a specific year",
-   "fix": "You guys started this with a massive lie!",
+   "problem": "people may swipe here (62%): Boring history lesson with dates drops the fast visual pacing.",
+   "fix": "Your own ad started this trend years ago!",
    "blocks": true
   },
   {
@@ -83,8 +65,8 @@
    "from": 10.0,
    "to": 13.6,
    "line": 3,
-   "problem": "people may swipe here (60%): too much lore about managers and TV",
-   "fix": "A manager lied and said Americans love it!",
+   "problem": "people may swipe here (54%): Explaining TV backstories slows down comedic conflict.",
+   "fix": "A fast food boss lied on TV about it!",
    "blocks": true
   },
   {
@@ -94,15 +76,6 @@
    "line": 5,
    "problem": "JAPAN doesn't sound like Japan here (a blind listener heard: american, american; accent 10.0/10)",
    "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "story",
-   "from": 15.4,
-   "to": 17.9,
-   "line": 5,
-   "problem": "people may swipe here (40%): slow pacing and more backstory",
-   "fix": "He totally made it up for sales.",
    "blocks": true
   },
   {
@@ -116,7 +89,7 @@
   },
   {
    "skill": "accent",
-   "from": 26.7,
+   "from": 26.8,
    "to": 29.9,
    "line": 9,
    "problem": "JAPAN doesn't sound like Japan here (a blind listener heard: american, american; accent 10.0/10)",
@@ -124,39 +97,12 @@
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 0.0,
-   "to": 3.5,
-   "line": null,
-   "problem": "The turkey plate is floating in mid-air behind the USA ball with no support.",
-   "fix": "Place the plate on the ground or on a table.",
-   "blocks": false
-  },
-  {
    "skill": "story",
-   "from": 4.2,
-   "to": 6.3,
-   "line": 1,
-   "problem": "doesn't make sense: USA says 'That's MY chicken' then says 'Christmas is turkey'—makes no sense if he's a turkey guy.",
+   "from": 10.0,
+   "to": 13.6,
+   "line": 3,
+   "problem": "doesn't make sense: Refers to 'the manager' without establishing who that is.",
    "fix": "rewrite this line",
-   "blocks": false
-  },
-  {
-   "skill": "picture",
-   "from": 23.0,
-   "to": 23.0,
-   "line": null,
-   "problem": "The speech bubble tail clips through the white fur of Japan's Santa hat.",
-   "fix": "Adjust the position of the speech bubble or the tail to avoid intersection.",
-   "blocks": false
-  },
-  {
-   "skill": "picture",
-   "from": 30.5,
-   "to": 33.0,
-   "line": null,
-   "problem": "The turkey plate is floating in the air above the USA ball's head.",
-   "fix": "Place the plate on the ground or have the character hold it.",
    "blocks": false
   }
  ],
@@ -217,8 +163,8 @@
    "i": 2,
    "who": "jp",
    "text": "Your guys started it, with a Christmas ad in 1974!",
-   "t0": 6.52,
-   "t1": 9.56,
+   "t0": 6.5,
+   "t1": 9.58,
    "heard": 0.92,
    "wer": 0.0,
    "voice": {
@@ -228,14 +174,14 @@
     ],
     "accent": 10.0,
     "human": 7.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
    "i": 3,
    "who": "jp",
    "text": "Then the manager told national TV: Americans do it too!",
-   "t0": 10.02,
+   "t0": 10.0,
    "t1": 13.56,
    "heard": 0.82,
    "wer": 0.18,
@@ -246,7 +192,7 @@
     ],
     "accent": 10.0,
     "human": 7.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
@@ -271,7 +217,7 @@
    "i": 5,
    "who": "jp",
    "text": "...yeah. Years later, he admitted it was a lie.",
-   "t0": 15.36,
+   "t0": 15.4,
    "t1": 17.9,
    "heard": 1.0,
    "wer": 0.0,
@@ -300,7 +246,7 @@
     ],
     "accent": 10.0,
     "human": 7.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
@@ -310,7 +256,7 @@
    "t0": 21.24,
    "t1": 23.92,
    "heard": 1.0,
-   "wer": 0.0,
+   "wer": 0.12,
    "voice": {
     "heard": [
      "american",
@@ -343,7 +289,7 @@
    "i": 9,
    "who": "jp",
    "text": "...no pre-order, no chicken, man. Booked weeks ago.",
-   "t0": 26.74,
+   "t0": 26.76,
    "t1": 29.9,
    "heard": 0.89,
    "wer": 0.0,
@@ -361,7 +307,7 @@
    "i": 10,
    "who": "us",
    "text": "...okay. Who wants turkey?",
-   "t0": 30.44,
+   "t0": 30.42,
    "t1": 32.72,
    "heard": 1.0,
    "wer": 0.0,
@@ -372,11 +318,11 @@
     ],
     "accent": 10.0,
     "human": 7.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   }
  ],
  "loudness": -14.2,
  "peak": -2.4,
- "model": "gemini-3-flash-preview"
+ "model": "gemini-3.6-flash"
 }
