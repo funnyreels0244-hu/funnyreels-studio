@@ -1,0 +1,588 @@
+{
+ "br": {
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 0.14,
+    "model": "gemini-3.8-flash",
+    "clip": 1,
+    "accent_heard": "French",
+    "sure": 6,
+    "accent_quality": 6,
+    "human": 8,
+    "energy": 8,
+    "clear": 8,
+    "mocking": false,
+    "note": "Lively cartoonish European/French caricature with bright energy."
+   },
+   {
+    "line": 1,
+    "wer": 0.2,
+    "model": "gemini-3.7-flash",
+    "clip": 2,
+    "accent_heard": "Brazilian",
+    "sure": 8,
+    "accent_quality": 7,
+    "human": 7,
+    "energy": 6,
+    "clear": 8,
+    "mocking": false,
+    "note": "Clear Brazilian inflection, slightly more measured and flat than the first take."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.7-flash",
+    "clip": 1,
+    "accent_heard": "German",
+    "sure": 6,
+    "accent_quality": 6,
+    "human": 8,
+    "energy": 8,
+    "clear": 9,
+    "mocking": false,
+    "note": "Animated theatrical delivery with subtle Central European coloring."
+   }
+  ],
+  "qwen_nat": [
+   {
+    "line": 0,
+    "wer": 0.14,
+    "model": "gemini-3.8-flash",
+    "clip": 2,
+    "accent_heard": "French",
+    "sure": 8,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 6,
+    "clear": 8,
+    "mocking": false,
+    "note": "Drops the initial 'h' on happy with a warm, natural French lilt."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.7-flash",
+    "clip": 1,
+    "accent_heard": "Brazilian",
+    "sure": 8,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 7,
+    "clear": 8,
+    "mocking": false,
+    "note": "Lively and warm delivery with authentic Brazilian Portuguese phonology on 'Brazil' and 'summer'."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.7-flash",
+    "clip": 2,
+    "accent_heard": "German",
+    "sure": 8,
+    "accent_quality": 7,
+    "human": 8,
+    "energy": 6,
+    "clear": 8,
+    "mocking": false,
+    "note": "Clear W to V shift on waves and wishes, classic storybook villain or professor vibe."
+   }
+  ]
+ },
+ "de": {
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "german",
+    "sure": 8,
+    "accent_quality": 7,
+    "human": 8,
+    "energy": 5,
+    "clear": 9,
+    "mocking": false,
+    "note": "Slight European/German phrasing on 'have' and 'the'."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "German",
+    "sure": 8,
+    "accent_quality": 7,
+    "human": 7,
+    "energy": 6,
+    "clear": 9,
+    "mocking": false,
+    "note": "Subtle German accent pronouncing 'we' slightly like 'vi' with clear articulation."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "German",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 7,
+    "energy": 4,
+    "clear": 9,
+    "mocking": false,
+    "note": "Crisp German accent with precise, matter-of-fact articulation."
+   }
+  ],
+  "qwen_nat": [
+   {
+    "line": 0,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "american",
+    "sure": 9,
+    "accent_quality": 9,
+    "human": 8,
+    "energy": 5,
+    "clear": 9,
+    "mocking": false,
+    "note": "Clean, standard American neutral pronunciation."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "German",
+    "sure": 8,
+    "accent_quality": 7,
+    "human": 7,
+    "energy": 6,
+    "clear": 9,
+    "mocking": false,
+    "note": "Identical take with the same subtle German phrasing and clear diction."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "German",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 7,
+    "energy": 4,
+    "clear": 9,
+    "mocking": false,
+    "note": "Identical take to Clip 1 with the same precise German phrasing."
+   }
+  ]
+ },
+ "es": {
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "italian",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 8,
+    "energy": 9,
+    "clear": 9,
+    "mocking": false,
+    "note": "High-energy caricatured accent, ideal for a theatrical cartoon character."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "chinese",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 5,
+    "energy": 7,
+    "clear": 8,
+    "mocking": false,
+    "note": "Identical take with a brisk, animated cadence and noticeable East Asian cadence."
+   },
+   {
+    "line": 2,
+    "wer": 0.4,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "Spanish",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 7,
+    "clear": 8,
+    "mocking": false,
+    "note": "Warm, clear Spanish accent with steady pacing."
+   }
+  ],
+  "qwen_nat": [
+   {
+    "line": 0,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "italian",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 8,
+    "energy": 9,
+    "clear": 9,
+    "mocking": false,
+    "note": "Very similar animated delivery with crisp diction and playful energy."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "chinese",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 5,
+    "energy": 7,
+    "clear": 8,
+    "mocking": false,
+    "note": "High-pitched, staccato cartoon voice with an East Asian inflection."
+   },
+   {
+    "line": 2,
+    "wer": 0.4,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "Spanish",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 9,
+    "clear": 8,
+    "mocking": false,
+    "note": "High energy, theatrical delivery with a strong Spanish accent."
+   }
+  ]
+ },
+ "fr": {
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 0.5,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "french",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 7,
+    "energy": 6,
+    "clear": 8,
+    "mocking": false,
+    "note": "French-accented English with dropped final consonant on court and French vowel phrasing."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "french",
+    "sure": 9,
+    "accent_quality": 9,
+    "human": 9,
+    "energy": 7,
+    "clear": 9,
+    "mocking": false,
+    "note": "Expressive French accent with theatrical dramatic pacing."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "french",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 6,
+    "clear": 9,
+    "mocking": true,
+    "note": "Slightly faster deadpan delivery with clear French intonation."
+   }
+  ],
+  "qwen_nat": [
+   {
+    "line": 0,
+    "wer": 0.83,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "french",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 7,
+    "energy": 6,
+    "clear": 8,
+    "mocking": false,
+    "note": "Identical performance to Clip 1 with clear French accent characteristics."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "french",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 6,
+    "energy": 4,
+    "clear": 9,
+    "mocking": false,
+    "note": "Flatter, more monotone French accent delivery."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "french",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 5,
+    "clear": 9,
+    "mocking": true,
+    "note": "Dry, sarcastic delivery with a subtle French accent."
+   }
+  ]
+ },
+ "it": {
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 1.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "italian",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 9,
+    "clear": 9,
+    "mocking": true,
+    "note": "Lively, expressive Italian cartoon accent with dramatic flair."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "Russian",
+    "sure": 8,
+    "accent_quality": 8,
+    "human": 9,
+    "energy": 7,
+    "clear": 9,
+    "mocking": false,
+    "note": "Gruff, hearty Slavic cartoon voice with clear pronunciation."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "french",
+    "sure": 7,
+    "accent_quality": 8,
+    "human": 9,
+    "energy": 9,
+    "clear": 9,
+    "mocking": false,
+    "note": "Slightly faster, punchier take with the same warm cartoon accent."
+   }
+  ],
+  "qwen_nat": [
+   {
+    "line": 0,
+    "wer": 0.33,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "italian",
+    "sure": 9,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 9,
+    "clear": 9,
+    "mocking": true,
+    "note": "Nearly identical take with punchy Italian phrasing and theatrical energy."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "Italian",
+    "sure": 7,
+    "accent_quality": 7,
+    "human": 9,
+    "energy": 9,
+    "clear": 9,
+    "mocking": false,
+    "note": "Dramatic, theatrical cartoon accent delivered with high energy."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "french",
+    "sure": 7,
+    "accent_quality": 8,
+    "human": 9,
+    "energy": 8,
+    "clear": 9,
+    "mocking": false,
+    "note": "Animated and theatrical with a charming French-accented cadence."
+   }
+  ]
+ },
+ "jp": {
+  "qwen_nat": [
+   {
+    "line": 0,
+    "wer": 0.12,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "Eastern European",
+    "sure": 7,
+    "accent_quality": 7,
+    "human": 8,
+    "energy": 6,
+    "clear": 9,
+    "mocking": false,
+    "note": "Measured delivery with a clear Eastern European accent."
+   },
+   {
+    "line": 1,
+    "wer": 0.33,
+    "model": "gemini-3.6-flash",
+    "clip": 1,
+    "accent_heard": "Japanese",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 3,
+    "energy": 4,
+    "clear": 8,
+    "mocking": false,
+    "note": "Japanese-accented English with a somewhat stiff, robotic TTS cadence."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.5-flash",
+    "clip": 1,
+    "accent_heard": "French",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 8,
+    "energy": 6,
+    "clear": 9,
+    "mocking": false,
+    "note": "Smooth, warm delivery with a mild French lilt on 'desires'."
+   }
+  ],
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 0.12,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "Eastern European",
+    "sure": 8,
+    "accent_quality": 8,
+    "human": 8,
+    "energy": 7,
+    "clear": 9,
+    "mocking": false,
+    "note": "Slightly more animated inflections with strong clarity."
+   },
+   {
+    "line": 1,
+    "wer": 0.11,
+    "model": "gemini-3.6-flash",
+    "clip": 2,
+    "accent_heard": "Japanese",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 3,
+    "energy": 4,
+    "clear": 8,
+    "mocking": false,
+    "note": "Nearly identical to clip 1 with a Japanese accent and synthetic voice qualities."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.5-flash",
+    "clip": 2,
+    "accent_heard": "French",
+    "sure": 7,
+    "accent_quality": 6,
+    "human": 8,
+    "energy": 6,
+    "clear": 9,
+    "mocking": false,
+    "note": "Identical audio clip to Clip 1; pleasant, warm accent."
+   }
+  ]
+ },
+ "uk": {
+  "qwen_en": [
+   {
+    "line": 0,
+    "wer": 0.0,
+    "model": "gemini-3-flash-preview",
+    "clip": 1,
+    "accent_heard": "american",
+    "sure": 10,
+    "accent_quality": 10,
+    "human": 10,
+    "energy": 5,
+    "clear": 10,
+    "mocking": false,
+    "note": "Standard American accent, clear and natural delivery."
+   },
+   {
+    "line": 1,
+    "wer": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "clip": 1,
+    "accent_heard": "british",
+    "sure": 9,
+    "accent_quality": 9,
+    "human": 10,
+    "energy": 6,
+    "clear": 10,
+    "mocking": false,
+    "note": "Delivered with a classic, polite British upper-crust tone fitting for the character."
+   },
+   {
+    "line": 2,
+    "wer": 0.0,
+    "model": "gemini-3.5-flash-lite",
+    "clip": 1,
+    "accent_heard": "british",
+    "sure": 9,
+    "accent_quality": 9,
+    "human": 10,
+    "energy": 6,
+    "clear": 10,
+    "mocking": false,
+    "note": "Delivered with a warm, upper-class English accent, perfect for a cozy animated country character."
+   }
+  ]
+ }
+}
