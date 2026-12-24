@@ -82,7 +82,7 @@ def run(slug):
         if w in ("kid", "narrator", "un"): continue
         if hit < 0.6 or q < 6.5:
             for l, good, qq, _ in xs:
-                if not good or qq < 6.5: bad("accent", at(l), f"{nm} doesn't sound like {nm.title()} here (a blind listener heard: {', '.join(map(str, l['voice']['heard']))}; accent {qq}/10)", f"new {nm} voice, then re-record this line", l["i"])
+                if not good or qq < 6.5: bad("accent", at(l), (f"{nm} doesn't sound like {nm.title()} here. A blind listener heard: {' and '.join(dict.fromkeys(map(str, l['voice']['heard'])))}" if not good else f"{nm}'s accent is weak here ({qq}/10)"), f"new {nm} voice, then re-record this line", l["i"])
     # 4. SOUND LEVELS
     e = sh("ffmpeg", "-hide_banner", "-i", vid, "-af", "ebur128=peak=true", "-f", "null", "-").stderr; g = lambda p: float(re.findall(p, e)[-1]) if re.findall(p, e) else None; lufs, peak = g(r"I:\s+(-?[\d.]+) LUFS"), g(r"Peak:\s+(-?[\d.]+) dBFS")
     if peak is not None and peak > -0.5: bad("sound", (0, dur), f"the sound clips (peak {peak} dB)", "re-limit the final sound")
