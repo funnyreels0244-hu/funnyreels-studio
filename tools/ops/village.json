@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T19:52:58Z",
+ "updated": "2026-12-24T20:55:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -190,18 +190,18 @@
    "at": "2026-12-24T16:09:28Z"
   },
   "backup": {
-   "at": "2026-12-24T18:04:13Z",
-   "plain": "Santa tracker and Carol of the Bells are out. Friday's Coke Santa video still has two mistakes to fix.",
-   "doing": "next check 3:22 PM ET",
-   "last": "2 of 2 YouTube slots and the noon reel are public. The old carol copy is not public. I looked at one frame a second of 8 new-voice videos: Coke Santa has the only real fault. Two small ones: Iceland's evidence board is empty at 11 to 14 s, and a stamp touches the bubble for a moment at 14 s in the Santa names reel. 23 unsent posts read live in Buffer, 0 errors. Emergency off.",
-   "needs_asem": "Tell Claude in the main chat to change Germany's line in the Coke Santa video (Friday 1 PM) from 'drew him red FIRST' to 'WAY before that', and fix the blank card. It is being rendered again now with the wrong line still in the script.",
+   "at": "2026-12-24T20:55:00Z",
+   "plain": "Everything due tonight and tomorrow is loaded and working, and the Coke Santa video is fixed.",
+   "doing": "next check 6:22 PM ET, right after the 6 PM posts",
+   "last": "3 of 3 posts due so far are public, none twice. YouTube answered this time: tonight's chicken video, Iceland and heist part 1 are processed with the right publish times. Buffer read live: 21 posts scheduled, 0 errors. 4 files in Buffer match the newest renders. Coke Santa: blank card gone, wrong line changed. Emergency off.",
+   "needs_asem": "Before 6 PM tonight: switch off the scheduled task 'Make YouTube Japan chicken video public'. It still points at the old copy. The new one goes public by itself.",
    "screen": [
-    "10 AM and noon Santa tracker: public",
-    "1 PM carol, new voices: public",
-    "6 PM chicken: new version ready, Studio proof only",
-    "Fri 10 AM Iceland: new version ready, Studio proof only",
-    "Fri 1 PM Coke Santa: wrong line + blank card",
-    "Fri 6 PM heist on YouTube: still the old voices"
+    "10 AM, noon, 1 PM: all public, none twice",
+    "6 PM chicken on YouTube: new copy healthy, 31 s",
+    "6 PM TikTok and Instagram: loaded, no errors",
+    "Fri 1 PM Coke Santa: both mistakes fixed",
+    "Fri 6 PM heist on YouTube: old voices unless the new one goes up Friday",
+    "Watch: a 6 PM reminder points at the old chicken copy"
    ]
   },
   "growthlab": {
