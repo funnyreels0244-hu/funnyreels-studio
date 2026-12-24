@@ -1,0 +1,646 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "tested": 55,
+ "spearman_all": 0.56,
+ "spearman_country_only": 0.49,
+ "mean_abs_error": 7.5,
+ "calib": [
+  {
+   "t": "Did the Ottomans steal coffee from Yemen?",
+   "real": 76.1,
+   "pred": 56.3
+  },
+  {
+   "t": "Was the Queen of Sheba from Yemen or Ethiopia?",
+   "real": 73.1,
+   "pred": 59.3
+  },
+  {
+   "t": "Aladdin was never in the original Arabian Nights?",
+   "real": 71.8,
+   "pred": 68.7
+  },
+  {
+   "t": "Ethiopia and Yemen both claim coffee",
+   "real": 71.2,
+   "pred": 57.1
+  },
+  {
+   "t": "Best map of the Middle Ages: the scholar (al-Idrisi)",
+   "real": 69.9,
+   "pred": 54.9
+  },
+  {
+   "t": "Who found America first? Vikings or Columbus",
+   "real": 68.9,
+   "pred": 61.3
+  },
+  {
+   "t": "Hate algebra? Who do you blame, Baghdad",
+   "real": 66.1,
+   "pred": 60.2
+  },
+  {
+   "t": "how a lie gave japan fried chicken",
+   "real": 66.1,
+   "pred": 56.4
+  },
+  {
+   "t": "The Mongols were unstoppable. So who stopped them",
+   "real": 64.5,
+   "pred": 67.6
+  },
+  {
+   "t": "Greatest traveler ever: Marco Polo or Ibn Battuta",
+   "real": 64.4,
+   "pred": 67.0
+  },
+  {
+   "t": "Who invented chess? India or Persia?",
+   "real": 64.3,
+   "pred": 62.0
+  },
+  {
+   "t": "Who broke the Sphinx's nose?",
+   "real": 63.0,
+   "pred": 64.4
+  },
+  {
+   "t": "World's first university started",
+   "real": 62.8,
+   "pred": 55.8
+  },
+  {
+   "t": "Who Invented Coffee: Yemen or Ethiopia",
+   "real": 62.4,
+   "pred": 65.1
+  },
+  {
+   "t": "Noodles: Italy or China",
+   "real": 61.9,
+   "pred": 62.7
+  },
+  {
+   "t": "Meatballs: Sweden or Turkey",
+   "real": 61.6,
+   "pred": 60.6
+  },
+  {
+   "t": "Richest person ever: Mansa Musa",
+   "real": 61.5,
+   "pred": 69.3
+  },
+  {
+   "t": "Third Crusade? Saladin or Richard",
+   "real": 61.5,
+   "pred": 61.2
+  },
+  {
+   "t": "turkey vs italy: who gets santa",
+   "real": 60.3,
+   "pred": 62.7
+  },
+  {
+   "t": "Fighter Jet From Pepsi",
+   "real": 59.2,
+   "pred": 66.6
+  },
+  {
+   "t": "Chocolate: Switzerland or Mexico",
+   "real": 59.1,
+   "pred": 60.6
+  },
+  {
+   "t": "england made christmas illegal",
+   "real": 58.9,
+   "pred": 55.7
+  },
+  {
+   "t": "Was Cleopatra Egyptian or Greek?",
+   "real": 58.7,
+   "pred": 74.0
+  },
+  {
+   "t": "French Fries: Belgium or France",
+   "real": 58.3,
+   "pred": 60.2
+  },
+  {
+   "t": "what if saint nicholas",
+   "real": 57.4,
+   "pred": 57.1
+  },
+  {
+   "t": "Danish Pastry",
+   "real": 56.8,
+   "pred": 52.2
+  },
+  {
+   "t": "what if germany never had the tree",
+   "real": 55.9,
+   "pred": 44.8
+  },
+  {
+   "t": "Hawaiian Pizza",
+   "real": 55.9,
+   "pred": 63.3
+  },
+  {
+   "t": "first christmas tree",
+   "real": 54.1,
+   "pred": 50.8
+  },
+  {
+   "t": "Panama Hat",
+   "real": 53.2,
+   "pred": 52.2
+  },
+  {
+   "t": "Paper: Egypt or China",
+   "real": 52.9,
+   "pred": 56.9
+  },
+  {
+   "t": "German Chocolate Cake",
+   "real": 52.9,
+   "pred": 60.9
+  },
+  {
+   "t": "real Dracula: hero or villain",
+   "real": 52.5,
+   "pred": 69.1
+  },
+  {
+   "t": "5 Facts About Japan",
+   "real": 52.1,
+   "pred": 36.2
+  },
+  {
+   "t": "Who gave the world zero? India or the Arabs",
+   "real": 50.4,
+   "pred": 69.7
+  },
+  {
+   "t": "Is the croissant French or Austrian",
+   "real": 50.0,
+   "pred": 47.1
+  },
+  {
+   "t": "Red Paperclip",
+   "real": 49.6,
+   "pred": 42.3
+  },
+  {
+   "t": "Croissant: France or Austria",
+   "real": 49.1,
+   "pred": 58.6
+  },
+  {
+   "t": "what if rudolph",
+   "real": 47.1,
+   "pred": 54.5
+  },
+  {
+   "t": "Football: England or China",
+   "real": 46.6,
+   "pred": 56.7
+  },
+  {
+   "t": "Printing: Germany or China/Korea",
+   "real": 45.8,
+   "pred": 59.3
+  },
+  {
+   "t": "Light Bulb",
+   "real": 43.7,
+   "pred": 50.1
+  },
+  {
+   "t": "Nintendo 1889",
+   "real": 43.5,
+   "pred": 63.9
+  },
+  {
+   "t": "Telephone",
+   "real": 43.2,
+   "pred": 49.8
+  },
+  {
+   "t": "Airplane",
+   "real": 42.7,
+   "pred": 51.1
+  },
+  {
+   "t": "Fortune Cookies",
+   "real": 41.2,
+   "pred": 59.7
+  },
+  {
+   "t": "You Made Mark Clean",
+   "real": 40.8,
+   "pred": 33.9
+  },
+  {
+   "t": "christmas week starts monday",
+   "real": 40.7,
+   "pred": 36.7
+  },
+  {
+   "t": "Mark 30 days",
+   "real": 38.2,
+   "pred": 35.8
+  },
+  {
+   "t": "5 Facts About Turkey",
+   "real": 38.0,
+   "pred": 39.9
+  },
+  {
+   "t": "Scotland unicorn",
+   "real": 37.7,
+   "pred": 54.6
+  },
+  {
+   "t": "Chocolate: Aztecs or the Swiss",
+   "real": 36.6,
+   "pred": 59.1
+  },
+  {
+   "t": "Octopus",
+   "real": 35.8,
+   "pred": 39.5
+  },
+  {
+   "t": "3 facts fake",
+   "real": 34.5,
+   "pred": 34.6
+  },
+  {
+   "t": "Would You Rather",
+   "real": 32.3,
+   "pred": 35.6
+  }
+ ],
+ "cand": [
+  {
+   "id": "mocha_C",
+   "pred": 63.6,
+   "runs": [
+    63.4,
+    61.2,
+    64.3,
+    65.5
+   ],
+   "why": [
+    "Visual comedy of smuggling a tree under a coat works great.",
+    "funny visual contrast and coffee smuggling topic"
+   ],
+   "lines": [
+    "YEMEN: What's under your COAT?",
+    "NETHERLANDS: ...I ate a lot. (a tree is under his coat)"
+   ]
+  },
+  {
+   "id": "mocha_B",
+   "pred": 62.8,
+   "runs": [
+    64.9,
+    60.5,
+    65.1,
+    60.7
+   ],
+   "why": [
+    "Classic country balls theft trope with strong visual punchline.",
+    "strong accusation with funny visual punchline"
+   ],
+   "lines": [
+    "YEMEN: Netherlands STOLE my coffee!",
+    "NETHERLANDS: What coffee? (a coffee tree is sticking out of his coat)"
+   ]
+  },
+  {
+   "id": "swiss_A",
+   "pred": 62.0,
+   "runs": [
+    65.2,
+    56.2,
+    67.2,
+    59.2
+   ],
+   "why": [
+    "Incompetent military invasion is a hilarious premise.",
+    "accidental military invasion setup is hilarious"
+   ],
+   "lines": [
+    "LIECHTENSTEIN: Why is your ARMY in my garden?",
+    "SWITZERLAND: ...this isn't Switzerland?"
+   ]
+  },
+  {
+   "id": "swiss_B",
+   "pred": 59.9,
+   "runs": [
+    66.8,
+    48.2,
+    66.4,
+    58.1
+   ],
+   "why": [
+    "Absurd premise about tiny Liechtenstein drives immediate curiosity.",
+    "absurd micro-nation invasion premise"
+   ],
+   "lines": [
+    "SWITZERLAND: We invaded WHO?!",
+    "LIECHTENSTEIN: Me. Nobody noticed."
+   ]
+  },
+  {
+   "id": "queen_B",
+   "pred": 59.4,
+   "runs": [
+    61.2,
+    58.4,
+    63.8,
+    54.2
+   ],
+   "why": [
+    "Strong accusation and instantly recognizable historical artifact hooks viewers.",
+    "artifact theft drama hooks history fans"
+   ],
+   "lines": [
+    "GERMANY: Nothing to see. Just cheap PLASTER.",
+    "EGYPT: That's my QUEEN!"
+   ]
+  },
+  {
+   "id": "queen_A",
+   "pred": 59.1,
+   "runs": [
+    62.3,
+    58.9,
+    60.1,
+    55.1
+   ],
+   "why": [
+    "Humorous denial of possession creates instant engagement.",
+    "museum drama sparks instant curiosity"
+   ],
+   "lines": [
+    "EGYPT: Germany locked my QUEEN in a box!",
+    "GERMANY: What queen? It's cheap PLASTER!"
+   ]
+  },
+  {
+   "id": "rice_B",
+   "pred": 58.8,
+   "runs": [
+    61.5,
+    46.8,
+    62.9,
+    63.8
+   ],
+   "why": [
+    "Jollof rice wars are legendary for keeping viewers hooked.",
+    "intense jollof rice rivalry banter"
+   ],
+   "lines": [
+    "NIGERIA: Ghana put WHAT in my rice?!",
+    "GHANA: FLAVOR."
+   ]
+  },
+  {
+   "id": "bird_A",
+   "pred": 58.6,
+   "runs": [
+    57.1,
+    52.6,
+    60.5,
+    64.2
+   ],
+   "why": [
+    "Playful misunderstanding of a country name versus a holiday food.",
+    "immediate offensive misunderstanding"
+   ],
+   "lines": [
+    "USA: Time to eat TURKEY!",
+    "TURKEY: Excuse ME?!"
+   ]
+  },
+  {
+   "id": "queen_C",
+   "pred": 57.2,
+   "runs": [
+    59.8,
+    57.8,
+    57.6,
+    53.8
+   ],
+   "why": [
+    "High-stakes museum repatriation argument with immediate tension.",
+    "classic restitution argument over famous artifact"
+   ],
+   "lines": [
+    "EGYPT: Give me back my QUEEN!",
+    "GERMANY: She LIKES it here."
+   ]
+  },
+  {
+   "id": "stone_C",
+   "pred": 57.0,
+   "runs": [
+    58.3,
+    55.0,
+    61.2,
+    53.6
+   ],
+   "why": [
+    "Cartographic prank by a cheeky farmer keeps viewers watching.",
+    "cheeky prank narrative holds interest"
+   ],
+   "lines": [
+    "BELGIUM: I'm BIGGER than yesterday!",
+    "FRANCE: Where's my FIELD?!"
+   ]
+  },
+  {
+   "id": "stone_A",
+   "pred": 56.5,
+   "runs": [
+    56.4,
+    53.4,
+    58.2,
+    57.9
+   ],
+   "why": [
+    "Accidental border shifting via moving a single rock.",
+    "funny border mishap hook, clear stakes"
+   ],
+   "lines": [
+    "BELGIUM: Stupid ROCK! (throws it away)",
+    "FRANCE: That was the BORDER!"
+   ]
+  },
+  {
+   "id": "rice_A",
+   "pred": 56.3,
+   "runs": [
+    59.5,
+    45.6,
+    58.7,
+    61.4
+   ],
+   "why": [
+    "Food wars perform reliably well with high emotional conflict.",
+    "classic regional food rivalry clash"
+   ],
+   "lines": [
+    "GHANA: Nigeria's rice tastes like WATER!",
+    "NIGERIA: Say that AGAIN!"
+   ]
+  },
+  {
+   "id": "bird_C",
+   "pred": 55.7,
+   "runs": [
+    55.1,
+    47.9,
+    63.5,
+    56.4
+   ],
+   "why": [
+    "Linguistic insult and food pun drives initial retention.",
+    "linguistic joke works fast"
+   ],
+   "lines": [
+    "TURKEY: Your dictionary calls me a FAILURE!",
+    "ENGLAND: It also calls you DINNER."
+   ]
+  },
+  {
+   "id": "mocha_A",
+   "pred": 55.2,
+   "runs": [
+    54.2,
+    50.1,
+    53.4,
+    62.9
+   ],
+   "why": [
+    "Fun linguistic connection between a place and a food item.",
+    "etymology shocker holds casual viewers"
+   ],
+   "lines": [
+    "YEMEN: That's my CITY you're drinking!",
+    "USA: It's a MOCHA, bro!"
+   ]
+  },
+  {
+   "id": "iceland_B",
+   "pred": 55.1,
+   "runs": [
+    60.1,
+    51.5,
+    59.4,
+    49.3
+   ],
+   "why": [
+    "Direct conflict over a stolen country name grabs attention fast.",
+    "corporation vs country lawsuit hook"
+   ],
+   "lines": [
+    "ICELAND: A supermarket STOLE my name!",
+    "ENGLAND: I trademarked it, mate."
+   ]
+  },
+  {
+   "id": "bird_B",
+   "pred": 55.0,
+   "runs": [
+    53.4,
+    49.3,
+    59.8,
+    57.3
+   ],
+   "why": [
+    "Simple pun-based argument with a familiar American angle.",
+    "obvious name confusion keeps viewers engaged"
+   ],
+   "lines": [
+    "TURKEY: Stop calling me a BIRD!",
+    "USA: But you ARE a turkey!"
+   ]
+  },
+  {
+   "id": "stone_B",
+   "pred": 54.9,
+   "runs": [
+    52.8,
+    54.1,
+    56.9,
+    55.6
+   ],
+   "why": [
+    "Border dispute with a funny physical comedy angle.",
+    "relatable border rock shifting punchline"
+   ],
+   "lines": [
+    "FRANCE: Belgium just STOLE my field!",
+    "BELGIUM: I moved one ROCK!"
+   ]
+  },
+  {
+   "id": "rice_C",
+   "pred": 50.7,
+   "runs": [
+    53.9,
+    45.1,
+    51.5,
+    52.4
+   ],
+   "why": [
+    "West African rivalry adds fresh flavor to the food debate trend.",
+    "crowded food debate drops early retention"
+   ],
+   "lines": [
+    "SENEGAL: You're both cooking MY rice!",
+    "NIGERIA: WHO invited you?"
+   ]
+  },
+  {
+   "id": "iceland_A",
+   "pred": 49.9,
+   "runs": [
+    58.6,
+    44.2,
+    54.8,
+    42.1
+   ],
+   "why": [
+    "Quirky corporate trademark battle against an entire nation.",
+    "trademark absurdity grabs attention"
+   ],
+   "lines": [
+    "ICELAND: Why is there a price tag on my NAME?",
+    "ENGLAND: Welcome to Iceland! Frozen peas?"
+   ]
+  },
+  {
+   "id": "iceland_C",
+   "pred": 49.6,
+   "runs": [
+    57.9,
+    43.9,
+    52.1,
+    44.5
+   ],
+   "why": [
+    "Absurd copyright claim against a sovereign nation.",
+    "straightforward intellectual property dispute"
+   ],
+   "lines": [
+    "ENGLAND: I own the word ICELAND!",
+    "ICELAND: I AM Iceland!"
+   ]
+  }
+ ]
+}
