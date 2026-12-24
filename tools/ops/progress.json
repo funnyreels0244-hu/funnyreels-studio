@@ -1,190 +1,94 @@
 {
- "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-24T02:27Z",
+ "note": "The airport page's to-do list. state = doing | todo | done. Plain words, no codes. Claude keeps it current; Asem can add items.",
+ "updated": "2026-12-24T14:05:00Z",
  "tasks": [
   {
-   "id": "comments_fast",
-   "name": "One-word question on every post + replies within 2 hours",
-   "who": "Claude + Comments",
-   "state": "doing",
-   "pct": 90,
-   "note": "Live: question posted on tonight's reel, reply job runs 8x a day. YouTube questions start after the 3 AM reset."
-  },
-  {
-   "id": "newyear",
-   "name": "USA moved to the wrong street: a new neighbor every night until New Year",
+   "id": "accents",
+   "name": "Fix the country accents, the judge and the narrator",
    "who": "Claude",
    "state": "doing",
-   "pct": 100,
-   "note": "Asem said yes Dec 23, 9:09 PM. All six are scheduled Dec 26-31 on YouTube, Instagram and TikTok. Night 1 on YouTube uploads overnight. Finale sound fixed."
+   "pct": 0,
+   "note": "USA stays as it is. Testing 6 ways to make each voice; a blind listener has to guess the country."
   },
   {
-   "id": "heist",
-   "name": "2-part Christmas heist: Scotland v England, then England appeals",
+   "id": "critic2",
+   "name": "New security check that finds the exact second something goes wrong",
    "who": "Claude",
    "state": "doing",
-   "pct": 100,
-   "note": "Part 1 9.4, part 2 8.9. Instagram Dec 25 and 26 and YouTube part 2 scheduled. TikTok on hold: it includes the Santa video Asem has not seen."
+   "pct": 0,
+   "note": "It has to catch the voices you called bad before I trust it."
   },
   {
-   "id": "posting_fix",
-   "name": "Get posting working again for free",
-   "who": "Claude",
-   "state": "done",
-   "pct": 100,
-   "note": "LIVE Dec 22: YouTube 7:10 PM, Instagram 7:22 PM, TikTok 8:02 PM. All free, no Metricool."
-  },
-  {
-   "id": "village_up",
-   "name": "Upgrade the village look + house panels (working / not working / approve)",
-   "who": "Builder",
-   "state": "waiting",
-   "pct": 95,
-   "note": "house panels live (working / not / approve / looks good / looks bad); 5 removals waiting on Asem's ok"
-  },
-  {
-   "id": "rulebook",
-   "name": "Rulebook + Claude's step-by-step runbook",
-   "who": "Claude",
-   "state": "done",
-   "pct": 100,
-   "note": "claude/RULEBOOK.md (36 rules, all from Asem's words) + claude/RUNBOOK.md. Workers now read the rulebook."
-  },
-  {
-   "id": "growthlab",
-   "name": "Growth Lab house (grow + earn ideas daily)",
-   "who": "Growth Lab",
-   "state": "doing",
-   "pct": 20,
-   "note": "First study running now."
-  },
-  {
-   "id": "fix_who",
-   "name": "Fix 'Then WHO?!' in Monday's tree video",
-   "who": "Claude",
-   "state": "done",
-   "pct": 100,
-   "note": "Fixed video swapped into the 10am YouTube + noon Instagram/TikTok posts."
-  },
-  {
-   "id": "voices_prod",
-   "name": "Make the winning voices the default (designed voice per country)",
-   "who": "Production",
-   "state": "waiting",
-   "pct": "90",
-   "note": "Tested 5 free voice setups blind vs today's (3 AI-panel rounds + a human-rating model). None beat today's voices while keeping each country's voice; IndexTTS-2 sounded more acted to 1 judge but changed the characters' voices. Today's voices stay. Needs Asem's ear to go further."
-  },
-  {
-   "id": "tue_videos",
-   "name": "Tuesday's 3 videos (England bans Christmas, red Santa court, What if Ep 2)",
-   "who": "Production",
-   "state": "done",
-   "pct": 100,
-   "note": "scheduled in Metricool for Dec 22 (Asem ok'd at 8.1-8.2)"
-  },
-  {
-   "id": "wed_sat",
-   "name": "Wed-Sat 12 videos",
-   "who": "Factory",
-   "state": "doing",
-   "pct": 68,
-   "note": "Thu: Ep 4 scheduled on Instagram, Carol of the Bells passed, NORAD re-rendering with Santa stealing the cookies. Fri + Sat: 2-part Christmas heist is being voiced."
-  },
-  {
-   "id": "schedule_week",
-   "name": "Schedule each day as it passes the check",
+   "id": "newlook",
+   "name": "New look on the six New Year videos",
    "who": "Claude",
    "state": "doing",
-   "pct": 55,
-   "note": "10 posts scheduled free in Buffer (Dec 22-25). 3 more YouTube Shorts upload after the 3 AM allowance reset."
+   "pct": 0,
+   "note": "Being built again with better light. They get swapped in only if they pass."
   },
   {
-   "id": "audio",
-   "name": "Audio research: voices, music, sound effects, volume",
-   "who": "Researcher",
-   "state": "done",
-   "pct": 100,
-   "note": "Report done (Project doc claude/audio-research-dec20.md). Next: free 10-line voice test, then Asem picks by ear."
+   "id": "airport",
+   "name": "Rebuild the village as an airport",
+   "who": "Claude",
+   "state": "doing",
+   "pct": 0,
+   "note": "Every button gets tested on the real thing."
   },
   {
-   "id": "ab10",
-   "name": "10-line voice test (4 voice setups) + new mix",
-   "who": "Audio lead",
-   "state": "done",
-   "pct": 100,
-   "note": "Winner B (designed voices + current voice engine) ~ tied with C. Beat Monday's voices 4-0 and another channel's AI countryball short 3-1. Nothing near 9.5 by AI judges (even a human-voiced cartoon got 7.5)."
+   "id": "revoice",
+   "name": "Put the new voices into the New Year videos",
+   "who": "Claude",
+   "state": "todo",
+   "pct": 0,
+   "note": "First one goes out Dec 26 at 6 PM."
   },
   {
-   "id": "voice_research2",
-   "name": "More voice research: natural, energetic AI comedy voices",
-   "who": "Audio lead",
-   "state": "done",
-   "pct": 100,
-   "note": "Done: report section 5 (breaths, interruptions, reactions, pace, directing the voice tool)."
+   "id": "january",
+   "name": "Make the January fights",
+   "who": "Claude",
+   "state": "todo",
+   "pct": 0,
+   "note": "Waits for your picks."
   },
   {
-   "id": "teaser",
-   "name": "Christmas teaser for tonight 6pm",
+   "id": "workers",
+   "name": "YouTube, Backup and TikTok workers rewritten",
    "who": "Claude",
    "state": "done",
    "pct": 100,
-   "note": "LIVE: IG reel DhMCnMBBMiH (confirmed on Instagram 6:06pm), TikTok 7721525920347065631, YouTube Short G4qziE7h8CA, IG story."
+   "note": "They now check that uploads really work and raise an alarm if they can't fix something."
   },
   {
-   "id": "preview",
-   "name": "Remake the 18-video preview (sound, hook, loop)",
-   "who": "Builder",
-   "state": "done",
-   "pct": 100,
-   "note": "62 s preview with voices, day stickers and a loop sent to Asem. Tue–Sat shots get voices once those scripts are made."
-  },
-  {
-   "id": "mon_full",
-   "name": "Monday's 3 full 3D videos up to 8.5",
-   "who": "Finisher",
-   "state": "done",
-   "pct": 100,
-   "note": "Scheduled for Mon: YT 10/1/6, IG noon + 6pm, TikTok noon/3/6."
-  },
-  {
-   "id": "scenes_github",
-   "name": "Move the Christmas sets onto GitHub",
-   "who": "Finisher",
-   "state": "done",
-   "pct": 100,
-   "note": "18 scene files on GitHub; test build of the tree episode matched (about 41 min per episode on GitHub)."
-  },
-  {
-   "id": "week_plan",
-   "name": "Christmas week plan + 18 topics",
+   "id": "uploads",
+   "name": "Three broken YouTube uploads replaced",
    "who": "Claude",
    "state": "done",
    "pct": 100,
-   "note": "Approved by Asem 8:38 AM."
+   "note": "Good copies are booked for today and tomorrow."
   },
   {
-   "id": "mon_scripts",
-   "name": "Monday's 3 scripts written + voiced",
-   "who": "Writer",
-   "state": "done",
-   "pct": 100,
-   "note": "Fact-checked, 0 flagged lines."
-  },
-  {
-   "id": "backup",
-   "name": "Backup House + emergency switch",
+   "id": "dropoff",
+   "name": "Found where viewers leave",
    "who": "Claude",
    "state": "done",
    "pct": 100,
-   "note": "Checks every 3 hours."
+   "note": "Seconds 3 to 10, when line two turns into a history lesson. New scripts can't do that any more."
   },
   {
-   "id": "village",
-   "name": "Village: Progress House + task bar",
+   "id": "ny6",
+   "name": "Six New Year videos booked",
    "who": "Claude",
    "state": "done",
    "pct": 100,
-   "note": "Progress House + task bar live on the village page."
+   "note": "Dec 26 to 31, one a night."
+  },
+  {
+   "id": "santa",
+   "name": "Santa names video for Christmas Day",
+   "who": "Claude",
+   "state": "done",
+   "pct": 100,
+   "note": "Approved. It goes on Instagram at 6 PM once a spot opens at noon today."
   }
  ]
 }

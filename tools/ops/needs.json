@@ -1,0 +1,41 @@
+{
+ "note": "Only decisions that are really Asem's, in plain words. The airport page shows items with no 'answered'. Claude reads answers here, does them, and logs them. Never delete items.",
+ "items": [
+  {
+   "id": "jan_topics",
+   "q": "Which fights should I make for January?",
+   "why": "All true, two sources each. I'd start with the first five. Nothing gets made until you pick.",
+   "options": [
+    {
+     "name": "Iceland wants its name back",
+     "about": "A British supermarket owned the word Iceland. The country fought it for years and won."
+    },
+    {
+     "name": "A farmer stole 2 meters of France",
+     "about": "2021. A Belgian moved a rock that was in his way. The rock was the border."
+    },
+    {
+     "name": "Greece wants its cheese back",
+     "about": "Denmark kept selling feta. Europe's top court said stop."
+    },
+    {
+     "name": "Nigeria vs Ghana: the rice war",
+     "about": "Whose jollof is best? Then Senegal walks in."
+    },
+    {
+     "name": "Switzerland invaded by mistake",
+     "about": "2007. Soldiers got lost at night and walked into Liechtenstein. Nobody there noticed."
+    },
+    {
+     "name": "Norway's gift: a mountain",
+     "about": "A campaign to give Finland a mountain top for its 100th birthday."
+    }
+   ]
+  },
+  {
+   "id": "del_broken",
+   "q": "Can I delete the 3 broken YouTube uploads?",
+   "why": "They're empty copies from last night. Nobody ever saw them, and the good copies are already booked. They're just clutter."
+  }
+ ]
+}
