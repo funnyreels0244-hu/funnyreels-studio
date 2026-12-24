@@ -1,0 +1,43 @@
+name: inspect
+# The Inspector: checks every skill on its own and names the exact second something goes wrong. Never posts anything.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs: { description: "episodes (space list)", required: true }
+      dirs: { description: "media folders to look in for cc_<slug>.mp4", required: false, default: "cc2 cc" }
+      audio: { description: "media folder with the dry voice lines", required: false, default: "cbaudio_cx" }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}" }
+    steps:
+      - id: p
+        env: { S: "${{ inputs.slugs }}" }
+        run: python3 -c "import json,os;print('m='+json.dumps(os.environ['S'].replace(',',' ').split()))" >> $GITHUB_OUTPUT
+  inspect:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { slug: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: get the video and voice lines
+        env: { S: "${{ matrix.slug }}", DIRS: "${{ inputs.dirs }}", AUDIO: "${{ inputs.audio }}" }
+        run: |
+          B=https://raw.githubusercontent.com/${{ github.repository }}/media
+          for d in $DIRS; do mkdir -p media/$d; curl -sfL -o media/$d/cc_$S.mp4 $B/$d/cc_$S.mp4 && break; done
+          mkdir -p media/$AUDIO/$S; for i in $(seq -w 0 24); do curl -sfL -o media/$AUDIO/$S/line$i.wav $B/$AUDIO/$S/line$i.wav || true; done; ls media/*/ media/$AUDIO/$S
+      - name: inspect
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", SLUGS: "${{ matrix.slug }}", DIRS: "${{ inputs.dirs }}", AUDIO: "${{ inputs.audio }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q faster-whisper num2words librosa soundfile pillow numpy
+          python tools/inspect/inspect_ep.py
+      - name: save
+        run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; cp -r inspect_out /tmp/io
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p inspect && cp /tmp/io/*.json inspect/ && git add inspect && git commit -qm "inspect ${{ matrix.slug }}" && git push -q origin media && echo PUSHED && exit 0
+            sleep $((5+RANDOM%10)); done; exit 1
