@@ -1,0 +1,178 @@
+{
+ "mtl_nat": [
+  {
+   "line": 0,
+   "wer": 0.0,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 1,
+   "accent_heard": "Jamaica",
+   "sure": 8,
+   "accent_quality": 7,
+   "human": 8,
+   "energy": 8,
+   "clear": 8,
+   "mocking": false,
+   "note": "Warm Caribbean lilt, sounds like a friendly island neighbor."
+  },
+  {
+   "line": 1,
+   "wer": 0.5,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 3,
+   "accent_heard": "american",
+   "sure": 8,
+   "accent_quality": 8,
+   "human": 9,
+   "energy": 6,
+   "clear": 9,
+   "mocking": false,
+   "note": "Slightly emphasized, sounds standard American."
+  },
+  {
+   "line": 2,
+   "wer": 0.12,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 4,
+   "accent_heard": "danish",
+   "sure": 7,
+   "accent_quality": 6,
+   "human": 8,
+   "energy": 6,
+   "clear": 9,
+   "mocking": false,
+   "note": "Ends with a chuckle, fits the animated vibe well."
+  }
+ ],
+ "now": [
+  {
+   "line": 0,
+   "wer": 0.0,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 2,
+   "accent_heard": "American",
+   "sure": 9,
+   "accent_quality": 9,
+   "human": 9,
+   "energy": 7,
+   "clear": 9,
+   "mocking": false,
+   "note": "Standard friendly American greeting, solid voice actor performance."
+  },
+  {
+   "line": 1,
+   "wer": 0.5,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 2,
+   "accent_heard": "american",
+   "sure": 9,
+   "accent_quality": 9,
+   "human": 10,
+   "energy": 7,
+   "clear": 10,
+   "mocking": false,
+   "note": "Clear natural North American accent."
+  },
+  {
+   "line": 2,
+   "wer": 0.12,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 1,
+   "accent_heard": "danish",
+   "sure": 8,
+   "accent_quality": 7,
+   "human": 9,
+   "energy": 7,
+   "clear": 9,
+   "mocking": false,
+   "note": "Good Danish accent approximation, warm and natural."
+  }
+ ],
+ "mtl_en": [
+  {
+   "line": 0,
+   "wer": 0.0,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 3,
+   "accent_heard": "British",
+   "sure": 8,
+   "accent_quality": 7,
+   "human": 8,
+   "energy": 8,
+   "clear": 9,
+   "mocking": false,
+   "note": "Cheerful UK regional flavor, great cartoon energy."
+  },
+  {
+   "line": 1,
+   "wer": 0.25,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 4,
+   "accent_heard": "american",
+   "sure": 9,
+   "accent_quality": 9,
+   "human": 10,
+   "energy": 7,
+   "clear": 10,
+   "mocking": false,
+   "note": "Consistent with the previous clips, very clear."
+  },
+  {
+   "line": 2,
+   "wer": 0.0,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 2,
+   "accent_heard": "danish",
+   "sure": 8,
+   "accent_quality": 7,
+   "human": 9,
+   "energy": 7,
+   "clear": 9,
+   "mocking": false,
+   "note": "Consistent with clip 1, slightly more energetic delivery."
+  }
+ ],
+ "turbo_nat": [
+  {
+   "line": 0,
+   "wer": 0.25,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 4,
+   "accent_heard": "Scottish",
+   "sure": 8,
+   "accent_quality": 8,
+   "human": 8,
+   "energy": 9,
+   "clear": 8,
+   "mocking": false,
+   "note": "Fun, booming Scottish character voice, full of holiday cheer."
+  },
+  {
+   "line": 1,
+   "wer": 0.75,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 1,
+   "accent_heard": "american",
+   "sure": 8,
+   "accent_quality": 8,
+   "human": 9,
+   "energy": 6,
+   "clear": 9,
+   "mocking": false,
+   "note": "Flat, neutral American delivery."
+  },
+  {
+   "line": 2,
+   "wer": 2.25,
+   "model": "gemini-3.5-flash-lite",
+   "clip": 3,
+   "accent_heard": "gibberish",
+   "sure": 9,
+   "accent_quality": 1,
+   "human": 4,
+   "energy": 8,
+   "clear": 2,
+   "mocking": true,
+   "note": "Comedic gibberish version, heavily exaggerated."
+  }
+ ]
+}
