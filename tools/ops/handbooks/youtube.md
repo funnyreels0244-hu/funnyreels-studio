@@ -22,3 +22,4 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: Main chat has one-time upload jobs too. ny_plates: its job runs 3:06 AM ET Dec 25, two minutes before mine (possible retry 3:06 AM Dec 26). At 3:08 list the newest uploads first, wait until about 3:20, list them again, and upload only if ny_plates is still not there. One copy only.
 - 2026-12-24: xmas_carolbells was replaced on YouTube: 5YBhYstud0o is the only copy that may go out. gvy88Yq3O_Q is the old version, set to private on purpose. Never publish or delete it.
 - 2026-12-24: xmas_whatif_kfc was replaced on YouTube: WFTLjmzb93U is the only copy that may go out. CQLg08f-ArU is the old version, set to private on purpose. Never publish or delete it.
+- 2026-12-24: xmas_yulelads was replaced on YouTube: XCHU3SQY7Jk is the only copy that may go out. JFD597bg0mM is the old version, set to private on purpose. Never publish or delete it.

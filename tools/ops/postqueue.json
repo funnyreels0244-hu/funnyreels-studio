@@ -1073,11 +1073,10 @@
    "date": "2026-12-25",
    "time": "10:00",
    "slug": "xmas_yulelads",
-   "status": "scheduled_native:JFD597bg0mM",
-   "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: id bujPUkvQUuo is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
-   "last_check": "2026-12-24T15:28:34Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No Buffer draft exists as a spare."
+   "status": "scheduled_native:XCHU3SQY7Jk",
+   "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy JFD597bg0mM is PRIVATE on purpose: never publish it.",
+   "health": "HEALTHY: new version uploaded and proven in YouTube Studio Dec 24 17:33Z (HD, 34s, Checks complete, publish time set).",
+   "last_check": "replaced by new upload"
   },
   {
    "pf": "tt",

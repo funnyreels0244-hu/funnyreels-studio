@@ -157,9 +157,10 @@
    "sec": 31
   },
   {
-   "id": "JFD597bg0mM",
+   "id": "XCHU3SQY7Jk",
    "slug": "xmas_yulelads",
-   "at": "2026-12-25T15:00:00Z"
+   "at": "2026-12-25T15:00:00Z",
+   "sec": 34
   },
   {
    "id": "WvEdbLEL864",
@@ -201,6 +202,11 @@
    "id": "CQLg08f-ArU",
    "slug": "xmas_whatif_kfc",
    "why": "old voices, replaced by WFTLjmzb93U"
+  },
+  {
+   "id": "JFD597bg0mM",
+   "slug": "xmas_yulelads",
+   "why": "old voices, replaced by XCHU3SQY7Jk"
   }
  ]
 }
