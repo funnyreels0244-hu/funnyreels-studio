@@ -1,0 +1,38 @@
+{
+ "0": {
+  "id": "xmas_carolbells:0",
+  "say": "carol of the bells has zero bells, it's about a bird!",
+  "tag": "ukukrainiantts-respell",
+  "native": 0.999,
+  "wer": 0.083,
+  "voice": "ukukrainiantts",
+  "heard": "Arrow of the bells has zero bells. It's about a bird."
+ },
+ "1": {
+  "id": "xmas_carolbells:3",
+  "say": "it's our song! a little swallow singing about a rich new year!",
+  "tag": "ukukrainiantts-respell",
+  "native": 0.981,
+  "wer": 0.231,
+  "voice": "ukukrainiantts",
+  "heard": "our song, Little Swallow singing about a rich new year."
+ },
+ "2": {
+  "id": "xmas_carolbells:4",
+  "say": "my choir brought it to new york in nineteen twenty two!",
+  "tag": "ukukrainiantts-respell",
+  "native": 0.978,
+  "wer": 0.182,
+  "voice": "ukukrainiantts",
+  "heard": "I acquire brought it to New York in 1922."
+ },
+ "3": {
+  "id": "xmas_carolbells:5",
+  "say": "then in nineteen thirty six, an american wrote english words. about bells.",
+  "tag": "ukukrainiantts-respell",
+  "native": 0.999,
+  "wer": 0.417,
+  "voice": "ukukrainiantts",
+  "heard": "and in 1936 American rotten leash words bowed bells."
+ }
+}
