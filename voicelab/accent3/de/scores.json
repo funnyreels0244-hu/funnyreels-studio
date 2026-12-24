@@ -5,7 +5,11 @@
   "tag": "respell",
   "native": 1.0,
   "wer": 0.286,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.918,
+   "wer": 0.429
+  }
  },
  "1": {
   "id": "xmas_cokesanta:3",
@@ -13,7 +17,11 @@
   "tag": "phon2",
   "native": 0.995,
   "wer": 0.1,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.922,
+   "wer": 0.6
+  }
  },
  "2": {
   "id": "xmas_santanames:2",
@@ -21,7 +29,11 @@
   "tag": "respell",
   "native": 0.997,
   "wer": 1.0,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.661,
+   "wer": 1.0
+  }
  },
  "3": {
   "id": "xmas_santanames:4",
@@ -29,6 +41,10 @@
   "tag": "respell",
   "native": 0.932,
   "wer": 0.0,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.0,
+   "wer": 0.0
+  }
  }
 }
