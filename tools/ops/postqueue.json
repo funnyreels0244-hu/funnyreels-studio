@@ -863,7 +863,8 @@
    "slug": "tt_xmas_mon (tree+santabones+whatif_rudolph, 70s)",
    "status": "scheduled_buffer:6b2b0af7e4cc67a486ccba69",
    "note": "was failed:metricool_account_limit (477806377); Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
-   "by": "backup 2026-12-21T23:23:26Z"
+   "by": "backup 2026-12-21T23:23:26Z",
+   "todo": "2026-12-24T22:15Z backup: the booked file still has the old Santa bones part (the judge vanishes at 34.9 to 36.2 s). The fixed part is ready: media cc2/cc_xmas_santabones.mp4, commit dd467f4, frames opened. Main chat rebuilds the cut with the new tree and Santa bones files before Fri 6 PM. If it isn't rebuilt, the booked file still goes out."
   },
   {
    "pf": "all",
