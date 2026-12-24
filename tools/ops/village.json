@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T18:11:25Z",
+ "updated": "2026-12-24T19:23:02Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -204,18 +204,18 @@
    ]
   },
   "growthlab": {
-   "at": "2026-12-23T19:22:50Z",
+   "at": "2026-12-24T19:23:02Z",
    "doing": "next study tomorrow 2:17 PM",
-   "last": "#1: every Dec 24-26 post = 2 countries fighting + one-word vote pinned",
-   "needs_asem": "4 YT Shorts are private with no publish time (whatif_tree, whatif_nicholas, carol, japan chicken): publish by hand or let youtube worker set publishAt",
+   "last": "#1: TikTok = one 60-75s single story, no compilations (3.6x views)",
+   "needs_asem": null,
    "screen": [
-    "1* 2-country fight + vote pin",
-    "2 publish 4 private YT Shorts",
-    "3 Greece/Turkey/Sweden meatballs",
-    "4 TikTok single 60-75s, no comps",
-    "5 long-form 'every Xmas fight'"
+    "1* TT single 60-75s, drop comps",
+    "2 series names + next-case tease (follows)",
+    "3 Greece 3-country case",
+    "4 'guess first' before verdict",
+    "5 long video w/ chapters"
    ],
-   "plain": "Top idea: every post should be two countries fighting, with a one-word vote."
+   "plain": "IG reach stuck at ~1,070 per reel, followers flat. Top idea: TikTok singles over comps."
   },
   "president": {}
  },
@@ -288,12 +288,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
-   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
-   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
-   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
-   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
+   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory · xmas_norad · 8.5/10: no side to pick",
+   "factory · xmas_carolbells · 9/10: long line 4, no vote",
+   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+   "factory · xmas_yulelads · 8.5/10: still open, no reply"
   ]
  }
 }
