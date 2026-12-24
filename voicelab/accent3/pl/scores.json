@@ -5,7 +5,11 @@
   "tag": "phon1",
   "native": 0.662,
   "wer": 0.25,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.181,
+   "wer": 0.25
+  }
  },
  "1": {
   "id": "xmas_carolbells:7",
@@ -13,7 +17,11 @@
   "tag": "phon1",
   "native": 0.243,
   "wer": 0.111,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.675,
+   "wer": 0.556
+  }
  },
  "2": {
   "id": "xmas_carolbells:9",
@@ -21,6 +29,10 @@
   "tag": "respell",
   "native": 0.958,
   "wer": 0.1,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.231,
+   "wer": 0.3
+  }
  }
 }
