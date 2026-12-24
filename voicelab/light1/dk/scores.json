@@ -1,0 +1,101 @@
+{
+ "0": {
+  "id": "ny_plates:1",
+  "say": "happy new year, neighbor!",
+  "tag": "light2 x1.0",
+  "native": 16,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Happy New Year, neighbor!"
+ },
+ "1": {
+  "id": "ny_plates:3",
+  "say": "the police threw two.",
+  "tag": "light2 x1.0",
+  "native": 1,
+  "wer": [
+   0.5,
+   0.5
+  ],
+  "heard": "The police too, too."
+ },
+ "2": {
+  "id": "ny_plates:5",
+  "say": "nonsense! in denmark, more plates means more friends.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.12,
+   0.12
+  ],
+  "heard": "Nonsense, in Denmark, more plates means more fans."
+ },
+ "3": {
+  "id": "xmas_yulelads:0",
+  "say": "iceland! your santas are under arrest. all thirteen of them!",
+  "tag": "light2 x0.92",
+  "native": 0,
+  "wer": [
+   0.1,
+   0.7
+  ],
+  "heard": "Iceland, your sentes are under arrest, all 13 of them."
+ },
+ "4": {
+  "id": "xmas_yulelads:2",
+  "say": "charges! spoon licker, door slammer, sausage swiper!",
+  "tag": "light1 x1.0",
+  "native": 3,
+  "wer": [
+   0.14,
+   0.29
+  ],
+  "heard": "charges, spoon liquor, door slammer, sausage swiper."
+ },
+ "5": {
+  "id": "xmas_yulelads:4",
+  "say": "and naughty kids get a rotten potato in their shoe!",
+  "tag": "light2 x1.0",
+  "native": 7,
+  "wer": [
+   0.11,
+   0.11
+  ],
+  "heard": "and naughty kids get a heart and potato in their shoe."
+ },
+ "6": {
+  "id": "xmas_yulelads:6",
+  "say": "scaring kids with them literally got banned!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.43
+  ],
+  "heard": "Scaring kids with them literally got banned."
+ },
+ "7": {
+  "id": "xmas_yulelads:8",
+  "say": "ruling: the lads go free. nobody tell their mom.",
+  "tag": "light2 x1.0",
+  "native": 3,
+  "wer": [
+   0.11,
+   0.22
+  ],
+  "heard": "Hooling, the lads go free, nobody tell their mom."
+ },
+ "8": {
+  "id": "xmas_yulelads:10",
+  "say": "iceland, is this sweater new enough?",
+  "tag": "light2 x0.92",
+  "native": 3,
+  "wer": [
+   0.17,
+   0.5
+  ],
+  "heard": "Iceland is this sweater new and off."
+ }
+}
