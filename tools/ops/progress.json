@@ -1,7 +1,14 @@
 {
  "note": "The airport page's to-do list. state = doing | todo | done. Plain words, no codes. Claude keeps it current; Asem can add items.",
- "updated": "2026-12-24T14:05:00Z",
+ "updated": "2026-12-24T14:05:10.790Z",
  "tasks": [
+  {
+   "id": "asem_1798121110788",
+   "name": "Fix the small picture mistakes the new check found, like the floating turkey",
+   "who": "Asem",
+   "state": "todo",
+   "note": "You added this today at 9:05 AM"
+  },
   {
    "id": "accents",
    "name": "Fix the country accents, the judge and the narrator",
