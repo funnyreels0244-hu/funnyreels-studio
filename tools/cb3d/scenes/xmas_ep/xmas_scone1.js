@@ -48,15 +48,16 @@ export default {
     s.ct.userData.gavel.rotation.x = H.gavelRot(t, [GAV]);
   },
   bubble(i, sh) {
+    if (i === 7) return { yb: 330, cx: 540 };
     if (sh.judge) return { yb: 1480 }; if (sh.card) return { yb: 1440, cx: 540 }; if (sh.ruling) return { yb: 770, cx: 540 }; return null;
   },
   overlay(t, s, c, sh) {
     const S = c.S, i = c.lineAt(t);
-    if (t < 1.6) K.hookText(['CHRISTMAS DAY', '*HEIST* · 1950'], { y: 400, size: 108, a: 1 - smooth(1.45, 1.6, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
+    if (t < 1.6) K.hookText(['THE CHRISTMAS', '*DAY HEIST*'], { y: 400, size: 108, a: 1 - smooth(1.45, 1.6, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
     if (t > c.W(0, /CHRISTMAS/) && t < S(1) - 0.05 && t > 1.6) K.stamp('TRUE STORY', t, Math.max(1.6, c.W(0, /CHRISTMAS/)), { y: 430, size: 120, rot: -6 });
-    if (i === 1 && t > c.W(1, /1296/)) K.stamp('1296', t, c.W(1, /1296/), { y: 400, size: 150, rot: -6, sub: 'KING EDWARD I TOOK IT FROM SCOTLAND' });
+    if (i === 1 && t > c.W(1, /stole/)) K.stamp('ALSO TRUE', t, c.W(1, /stole/), { y: 400, size: 130, rot: -6, sub: 'AN ENGLISH KING TOOK IT FROM SCOTLAND' });
     if (sh.card === 'cop') K.chip('WESTMINSTER ABBEY · 4 AM', 540, 330, { bg: '#142149', fg: '#fff', size: 48, rot: -0.03 });
-    if (sh.card === 'date') K.stamp('TRUE STORY', t, DATE + 0.1, { y: 360, size: 120, rot: -5, sub: 'AND HE LET THEM GO' });
+    if (sh.card === 'date') K.stamp('TRUE STORY', t, DATE + 0.1, { y: 360, size: 120, rot: -5, sub: '1950 · HE LET THEM GO' });
     if (sh.rock && t > BRK) { K.burst(560, 1500, clamp((t - BRK) / 0.5), 'CRACK!', { s: 0.9 }); }
     if (sh.ruling && t > c.W(8, /jail/)) K.stamp('NOBODY WAS CHARGED', t, c.W(8, /jail/), { y: 905, size: 82, rot: -4, sub: 'REAL LIFE, 1951' });
     if (sh.appeal && t > c.W(9, /Tomorrow/)) K.stamp('PART 2 TOMORROW', t, c.W(9, /Tomorrow/), { y: 340, size: 126, rot: -5, sub: 'ENGLAND APPEALS' });

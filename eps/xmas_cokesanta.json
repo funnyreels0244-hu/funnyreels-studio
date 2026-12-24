@@ -62,10 +62,10 @@
  "lines": [
   {
    "who": "us",
-   "text": "Coca-Cola made Santa Claus red in 1931!",
-   "tts": "[happy] coca-cola made santa claus red in nineteen thirty one!",
+   "text": "Coca-Cola made Santa Claus RED!",
+   "tts": "[happy] coca-cola made santa claus red!",
    "mood": "smug",
-   "stamp": "1931 · FIRST SODA-AD SANTA",
+   "stamp": "SODA AD · THE FAMOUS ONE",
    "prop": "painting",
    "note": "v2b: \"Santa red\" was heard as \"Sansa Red\" in all 3 takes (base.en) -> \"Santa Claus red\""
   },
