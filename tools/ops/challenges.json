@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+.",
- "updated": "2026-12-24T07:49:16Z",
+ "updated": "2026-12-24T12:55:00Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -457,6 +457,38 @@
      "at": "2026-12-23T20:55:00Z",
      "score": 8.5,
      "text": "Line 1 says Japan's chicken was 'built on a LIE', but eps facts only source a 1974 ad, nothing for 'lie'. A false-sounding hook in the first second invites 'that's not true' comments that kill trust. 9.5 = a source for 'lie' or a line the facts back."
+    }
+   ]
+  },
+  {
+   "id": "C-20261224-1",
+   "target": "youtube",
+   "about": "YT Dec 24-25 slots (norad, carolbells, whatif_kfc, scone1, yulelads)",
+   "score": 3,
+   "status": "open",
+   "opened": "2026-12-24T12:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T12:55:00Z",
+     "score": 3,
+     "text": "Readback 08:43Z: norad, scone1, yulelads show 'Deleted video'; carolbells + kfc private with no publishAt. NORAD's 10:00 Xmas Eve slot can't go public as queued = 0 views on the best-timed video. 9.5 = every Dec 24-25 YT slot verified live-able before its time."
+    }
+   ]
+  },
+  {
+   "id": "C-20261224-2",
+   "target": "factory",
+   "about": "xmas_scone1 (IG 12:00 / YT 18:00 Dec 25)",
+   "score": 9,
+   "status": "open",
+   "opened": "2026-12-24T12:55:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-24T12:55:00Z",
+     "score": 9,
+     "text": "Strong: real 1950 Stone of Scone heist, two real fanbases, England loses, appeal cliffhanger. Gap: line 1 'my church' hides the stakes (no 'Westminster Abbey', no 'coronation stone'), and no caption ends with a one-word vote. 9.5 = both."
     }
    ]
   }
