@@ -1,0 +1,154 @@
+{
+ "design": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.0,
+   0.0,
+   0.67,
+   0.0,
+   0.0
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "designnat": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.4,
+   0.0,
+   0.33,
+   0.0,
+   0.12
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "designresp": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.2,
+   0.43,
+   1.0,
+   1.0,
+   0.88
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "mtlnat": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.8,
+   0.14,
+   0.33,
+   0.0,
+   0.25
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "mtlresp": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.2,
+   0.29,
+   0.33,
+   0.33,
+   0.25
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "piperresp": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.2,
+   0.14,
+   0.33,
+   1.0,
+   0.12
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "piperresp+vc": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   1.4,
+   0.57,
+   0.67,
+   1.67,
+   0.25
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ },
+ "qwenresp": {
+  "right_country_percent": null,
+  "strength": null,
+  "believable": null,
+  "human": null,
+  "clear": null,
+  "energy": null,
+  "insulting": 0,
+  "wer": [
+   0.2,
+   0.0,
+   0.33,
+   0.33,
+   0.25
+  ],
+  "guesses": [],
+  "heard": [],
+  "model": null
+ }
+}
