@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T14:53:08Z",
+ "updated": "2026-12-24T15:01:47Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -184,19 +184,19 @@
    "plain": "New on the job. Listens to every voice and marks the exact second something is wrong."
   },
   "backup": {
-   "at": "2026-12-24T11:23:38Z",
-   "doing": "next check 9:22 AM ET",
-   "last": "0 small fixed, 0 major, emergency off",
-   "needs_asem": null,
+   "at": "2026-12-24T15:01:47Z",
+   "plain": "The Santa tracker video is live on YouTube. Some of the next Christmas videos still have weak accents.",
+   "doing": "next check 12:22 PM ET",
+   "last": "10:02 AM: norad opened, public, 33 s. Every warning on the board answered. 2 workers started (Critic, YouTube). Emergency off. Still open: accents, one Saturday time.",
+   "needs_asem": "1) Carol of the Bells (1 PM), what-if chicken (6 PM) and Iceland (Fri 10 AM) fail the new accent check. They go out as approved unless you say hold. 2) Move Saturday's heist part 2 on YouTube from 1:00 to 1:15 PM? 3) Is Saturday's 6 PM heist TikTok approved? The queue says yes, the approval record doesn't list it.",
    "screen": [
-    "all workers last_run OK",
-    "Actions: last 25 runs OK",
-    "YT 'deleted' claim false: 5 ids answer like private (oEmbed 403, not 404)",
-    "YT funnyreels API quota spent at 11:23Z; watch 10 AM norad flip",
-    "no Dec 24 slot due yet",
-    "renders for Dec 24-26 on media"
-   ],
-   "plain": "New on the job. First check is at 9:22."
+    "10:00 Santa tracker: public, opened, 33 s",
+    "1 PM + 6 PM + Fri videos: Studio proof only, allowance used up",
+    "Accent check fails: carol, what-if chicken, Iceland",
+    "Renders for Dec 24 to 26: all there",
+    "3 heist/Coke checks still running",
+    "0 new mistakes on the record"
+   ]
   },
   "growthlab": {
    "at": "2026-12-23T19:22:50Z",
