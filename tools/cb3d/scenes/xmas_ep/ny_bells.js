@@ -7,6 +7,7 @@ import * as THREE from 'three';
 const US = [-1.15, 1.35], BELL = [1.75, 0.1], JP = [4.35, 1.45];
 const IT = [[-0.1, 0, 2.4], [-2.5, 0, 1.75], [-2.2, 0, 0.35], [0.05, 0, 0.55]];
 export default {
+  look: 2,
   build(c) {
     const S = c.S, E = c.EN; const st = c.set('st', 'street', { variant: 'snow' });
     c.add(st, Q.house({ name: 'USA', door: 0xb22234, wall: 0xdfe6f2, line: 0xb9c4d6 }), -1.9, 0, -1.6); c.add(st, Q.house({ name: 'JAPAN', door: 0x3a2a22, panel: 0x2a1c16, wall: 0xf4ead6, line: 0xd8cbb0 }), 4.5, 0, -1.6);

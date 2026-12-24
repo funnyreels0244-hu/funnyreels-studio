@@ -12,6 +12,7 @@ function plank([, , len]) { const g = new THREE.Group(); const m = K.M(new THREE
   for (const sx of [-1, 1]) for (const y of [-0.07, 0.07]) { const n = new THREE.Mesh(new THREE.SphereGeometry(0.035, 8, 6), K.toon(0x4a4a52)); n.position.set(sx * (len / 2 - 0.16), y, 0.06); g.add(n); }
   const l = new THREE.Mesh(new THREE.BoxGeometry(len * 0.6, 0.025, 0.02), K.toon(0x9a6a34)); l.position.set(0.1, 0.03, 0.055); g.add(l); return g; }
 export default {
+  look: 2,
   build(c) {
     const S = c.S, E = c.EN; const st = c.set('st', 'street', { variant: 'snow' });
     c.add(st, Q.house({ name: 'USA', door: 0xb22234, wall: 0xdfe6f2, line: 0xb9c4d6 }), 0, 0, -1.4); c.add(st, Q.house({ name: 'SCOTLAND', door: 0x0065bd, panel: 0x00509a, wall: 0x9aa7b5, line: 0x7f8d9c }), -6.4, 0, -1.4); c.add(st, Q.house({ name: 'DENMARK', door: 0x2a2a30, panel: 0x1c1c22, wall: 0xc65a4a, line: 0xa64436 }), 6.4, 0, -1.4);

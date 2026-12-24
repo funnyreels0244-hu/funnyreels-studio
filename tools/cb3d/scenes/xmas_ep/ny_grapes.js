@@ -5,6 +5,7 @@ import * as Q from './_street.js';
 const { clamp, smooth, easeOut, bump, lerp } = K;
 const US = [-0.2, 1.2], ES = [3.3, 1.5], JP = [-7.4, 1.5], TW = [2.6, -1.2];
 export default {
+  look: 2,
   build(c) {
     const S = c.S, E = c.EN; const st = c.set('st', 'street', { variant: 'snow' });
     c.add(st, Q.house({ name: 'USA', door: 0xb22234, wall: 0xdfe6f2, line: 0xb9c4d6 }), -1.9, 0, -1.6); c.add(st, Q.house({ name: 'JAPAN', door: 0x3a2a22, panel: 0x2a1c16, wall: 0xf4ead6, line: 0xd8cbb0 }), -8.3, 0, -1.6); c.add(st, Q.house({ name: 'SPAIN', door: 0xc60b1e, panel: 0x9a0816, wall: 0xffd24a, line: 0xe0b030 }), 7.2, 0, -1.6);

@@ -5,6 +5,7 @@ import * as Q from './_street.js';
 const { clamp, smooth, easeOut, bump, lerp } = K;
 const US = [-0.4, 1.3], BR = [4.6, 1.5], LV = 0.42;
 export default {
+  look: 2,
   build(c) {
     const S = c.S, E = c.EN; const st = c.set('st', 'street', { variant: 'snow' });
     c.add(st, Q.house({ name: 'USA', door: 0xb22234, wall: 0xdfe6f2, line: 0xb9c4d6 }), -1.4, 0, -1.6); c.add(st, Q.house({ name: 'BRAZIL', door: 0x009739, panel: 0x007a2e, wall: 0xffe27a, line: 0xe6c14e }), 5.0, 0, -1.6);

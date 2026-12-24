@@ -6,6 +6,7 @@ const { clamp, smooth, easeOut, bump } = K;
 const US = [0.2, 1.1], IT = [4.8, 4.0, -0.75], SOFA = [2.75, 1.0], WC = [-2.05, 1.5], FR = [-1.75, 0.35];
 const fall = (o, t, land, x, y, z, rz = 0.5, from = 9, dur = 0.42) => { const k = clamp((t - (land - dur)) / dur), d = t - land; o.visible = k > 0; const b = d > 0 ? 0.35 * Math.exp(-d * 7) * Math.abs(Math.sin(d * 14)) : 0; o.position.set(x, y + from * (1 - k * k) + b, z); o.rotation.z = rz * (1 - k); };
 export default {
+  look: 2,
   build(c) {
     const st = c.set('st', 'street', { variant: 'snow' });
     c.add(st, Q.house({ name: 'USA', door: 0xb22234, wall: 0xdfe6f2, line: 0xb9c4d6 }), 0, 0, -1.4); c.add(st, Q.house({ name: 'ITALY', door: 0x109a4f, panel: 0x0c7a3e, wall: 0xf0c48a, line: 0xd9a868, upWin: -1.6 }), 6.4, 0, -1.4); c.add(st, Q.house({ name: 'DENMARK', door: 0x2a2a30, panel: 0x1c1c22, wall: 0xc65a4a, line: 0xa64436 }), -6.4, 0, -1.4);
