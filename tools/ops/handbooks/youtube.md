@@ -17,3 +17,4 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: The Buffer connector in the chat is a different Buffer login and answers "not allowed". Read Buffer only through buffer.yml.
 - 2026-12-24: When the API allowance is gone, the public watch page still proves a live video: right title, our channel, and a view count that is going up. The player itself may ask for a sign-in there. Leave that alone.
 - 2026-12-24: A native video can also have a leftover Buffer draft (norad does: 6b2b2c27c966e5f43cfd42e8). Check for a live copy before turning any draft on.
+- 2026-12-24: The videos scheduled inside YouTube Studio for Dec 24 and 25 (carol, what-if Japan, yule lads, scone 1) have no Buffer draft, and Buffer refuses a second YouTube post within about 24 hours. When the API allowance is also gone, the only rescue is YouTube Studio, so raise the alarm right away.
