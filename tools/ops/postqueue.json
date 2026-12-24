@@ -888,7 +888,7 @@
    "slug": "xmas_cokesanta",
    "status": "scheduled_buffer:6b2b0af626d3a0dbe54be17a",
    "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
-   "health": "Buffer read live 2026-12-24T15:12Z: status scheduled, due 2026-12-25 1:00 PM ET, public, file length 32.2 s, right title, no error. Not on YouTube until then."
+   "health": "Buffer read live 2026-12-24T15:28Z: status scheduled, due 2026-12-25 1:00 PM ET, public, 32.2 s, right title, no error. Not on YouTube until then."
   },
   {
    "pf": "yt",
@@ -970,7 +970,7 @@
    "status": "posted:HSY4IIBwTzQ",
    "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id 2_X1t1NbdHA is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "2026-12-24T15:23:30Z PUBLIC: oEmbed 200 with the right title on Funnyreels; the public page showed 120 views and 2 likes 9 min after going live (seen 10:10 AM ET). API length/processing not read (quota). Same video sits in Buffer as DRAFT 6b2b2c27c966e5f43cfd42e8: never turn it on, it would post twice."
+   "health": "2026-12-24T15:28:34Z PUBLIC: watch page opened, plays, on Funnyreels, right title, 33 s long, 265 views 27 min after going live. Leftover Buffer DRAFT 6b2b2c27c966e5f43cfd42e8 is still a draft: never turn it on, it would post twice."
   },
   {
    "pf": "ig",
@@ -1005,7 +1005,7 @@
    "note": "Scheduled inside YouTube Studio for 1:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
    "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
-   "last_check": "2026-12-24T15:23:30Z youtube: NOT re-verified this run (YouTube API quotaExceeded, still private as expected). Relying on the Studio proof in health."
+   "last_check": "2026-12-24T15:28:34Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No Buffer draft exists as a spare."
   },
   {
    "pf": "yt",
@@ -1016,7 +1016,7 @@
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
    "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
-   "last_check": "2026-12-24T15:23:30Z youtube: NOT re-verified this run (YouTube API quotaExceeded, still private as expected). Relying on the Studio proof in health."
+   "last_check": "2026-12-24T15:28:34Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No Buffer draft exists as a spare."
   },
   {
    "pf": "ig",
@@ -1041,7 +1041,7 @@
    "slug": "xmas_scone2",
    "status": "scheduled_buffer:6b2b641d26d3a0dbe56d607a",
    "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost.",
-   "health": "Buffer read live 2026-12-24T15:12Z: status scheduled, due 2026-12-26 1:15 PM ET (already moved from 1:00 when I looked, not by me), no error. Now 24 h 15 min after cokesanta."
+   "health": "Buffer read live 2026-12-24T15:28Z: status scheduled, due 2026-12-26 1:15 PM ET, public, 29.9 s, right title, no error. Not on YouTube until then."
   },
   {
    "pf": "yt",
@@ -1052,7 +1052,7 @@
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
    "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
-   "last_check": "2026-12-24T15:23:30Z youtube: NOT re-verified this run (YouTube API quotaExceeded, still private as expected). Relying on the Studio proof in health."
+   "last_check": "2026-12-24T15:28:34Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No Buffer draft exists as a spare."
   },
   {
    "pf": "ig",
@@ -1079,7 +1079,7 @@
    "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id bujPUkvQUuo is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
    "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
-   "last_check": "2026-12-24T15:23:30Z youtube: NOT re-verified this run (YouTube API quotaExceeded, still private as expected). Relying on the Studio proof in health."
+   "last_check": "2026-12-24T15:28:34Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Relying on the Studio proof in health. No Buffer draft exists as a spare."
   },
   {
    "pf": "tt",
