@@ -21,6 +21,12 @@ def ask(parts, tries=3):
         if isinstance(r, dict) and r: return r
     return {}
 
+def num(x, d=0.0):
+    """numbers from the model can come back as 2.0, "2.0s", "0:14" or "7/10" """
+    if isinstance(x, (int, float)): return float(x)
+    m = re.match(r"\s*(\d+):(\d+(?:\.\d+)?)", str(x))
+    if m: return int(m[1]) * 60 + float(m[2])
+    m = re.search(r"-?\d+(?:\.\d+)?", str(x)); return float(m[0]) if m else d
 def lines_of(ep): return [dict(l, i=i, say=strip_tags(l.get("tts") or l["text"])) for i, l in enumerate(ep["lines"])]
 
 def align(L, wav):
@@ -43,7 +49,7 @@ def align(L, wav):
 def run(slug):
     vid = next(f for f in (f"media/{d}/cc_{slug}.mp4" for d in os.environ.get("DIRS", "cc2 cc").split()) if os.path.exists(f)); ep = json.load(open(f"eps/{slug}.json")); L = lines_of(ep); I = []; skills = {}
     wav = "/tmp/m.wav"; sh("ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "48000", wav); L, dur = align(L, wav); at = lambda l: (l["t0"], l["t1"])
-    def bad(skill, t, what, fix, line=None, block=True): I.append({"skill": skill, "from": round(float(t[0]), 1), "to": round(float(t[1]), 1), "line": line, "problem": what, "fix": fix, "blocks": block})
+    def bad(skill, t, what, fix, line=None, block=True): I.append({"skill": skill, "from": round(num(t[0]), 1), "to": round(num(t[1]), 1), "line": line, "problem": what, "fix": fix, "blocks": block})
     # 1. WORDS: can you understand every line in the finished mix?
     dry = f"media/{os.environ.get('AUDIO', 'cbaudio_cx')}/{slug}"
     for l in L:
@@ -59,11 +65,13 @@ def run(slug):
             sh("ffmpeg", "-v", "error", "-y", "-i", f"{dry}/line{l['i']:02d}.wav", "-af", "loudnorm=I=-16", "-ar", "24000", "-ac", "1", "/tmp/x.wav"); parts += [{"text": f"Clip {k+1}:"}, {"inline_data": {"mime_type": "audio/wav", "data": b64("/tmp/x.wav")}}]
         r = ask(parts)
         for c in r.get("clips", []):
-            k = int(c.get("clip", 0)) - 1
+            k = int(num(c.get("clip", 0))) - 1
             if 0 <= k < len(o): acc[o[k]["i"]].append(c)
-    who = {}
+    who = {}; blank = set()
+    if have and sum(len(v) for v in acc.values()) < len(have): blank |= {"accent", "voice"}  # the listener did not answer: never count that as a pass
+    have = [l for l in have if acc[l["i"]]]
     for l in have:
-        cs = acc[l["i"]]; code = ep["cast"][l["who"]].get("flag") or l["who"]; code = code if code in NAMES else l["who"]; ok = [any(n in str(c.get("accent_heard", "")).lower() for n in NAMES.get(code, [code])) for c in cs]; m = lambda k: round(float(np.mean([float(c.get(k) or 0) for c in cs])), 1) if cs else 0
+        cs = acc[l["i"]]; code = ep["cast"][l["who"]].get("flag") or l["who"]; code = code if code in NAMES else l["who"]; ok = [any(n in str(c.get("accent_heard", "")).lower() for n in NAMES.get(code, [code])) for c in cs]; m = lambda k: round(float(np.mean([num(c.get(k)) for c in cs])), 1) if cs else 0
         l["voice"] = {"heard": [c.get("accent_heard") for c in cs], "accent": m("accent_quality"), "human": m("human"), "fits": m("fits_the_line")}; who.setdefault(l["who"], []).append((l, any(ok), m("accent_quality"), m("human")))
         why = next((c.get("what_is_wrong") for c in cs if c.get("what_is_wrong")), "")
         if m("human") < 5.5: bad("voice", at(l), f"sounds like a robot ({m('human')}/10). {why}", "re-record this line with more takes", l["i"])
@@ -101,7 +109,8 @@ def run(slug):
         p = f"/tmp/sheet{s}.jpg"; S.save(p, quality=88); sheets.append(p)
     script = "\n".join(f"{l['t0']:.1f}-{l['t1']:.1f}s line {l['i']} {ep['cast'].get(l['who'], {}).get('name', l['who'])}: {l['text']}" for l in L)
     r = ask([{"text": f"You check a finished 3D countryball cartoon Short for mistakes. Frames are every {1/FPS} s; the time is printed under each frame. What is said:\n{script}\n\nList ONLY real mistakes you can point to in a specific frame: a face or eyes cut off or covered, a speaking character not visible while an important line is said, text cut off, misspelled or covered, wrong flag, objects going through each other, floating things that should not float, a scene too dark to read, a picture that contradicts the words. Do not list style opinions. If there are none, return an empty list. Return ONLY JSON: {{\"mistakes\":[{{\"from\":s,\"to\":s,\"what\":\"plain words\",\"fix\":\"plain words\",\"how_bad\":1-10 (7+ = a normal viewer notices)}}]}}"}] + [{"inline_data": {"mime_type": "image/jpeg", "data": b64(p)}} for p in sheets])
-    for m in r.get("mistakes", []): bad("picture", (m.get("from", 0), m.get("to", m.get("from", 0))), str(m.get("what")), str(m.get("fix")), block=float(m.get("how_bad") or 0) >= 7)
+    if not r: blank.add("picture")
+    for m in r.get("mistakes", []): bad("picture", (m.get("from", 0), m.get("to", m.get("from", 0))), str(m.get("what")), str(m.get("fix")), block=num(m.get("how_bad")) >= 7)
     # 6. FIRST SECONDS (rule from our own viewer graphs) + 7. STORY
     early = [l for l in L if l["t0"] < 8 and l["i"] > 0]
     for l in early:
@@ -109,8 +118,9 @@ def run(slug):
     if len(L) > 1 and L[1]["n"] > 8: bad("first seconds", at(L[1]), f"line 2 is {L[1]['n']} words long: \"{L[1]['text']}\"", "cut it to 6 words or fewer", 1, block=L[1]["n"] > 10)
     if L[0]["t0"] > 1.2: bad("first seconds", (0, L[0]["t0"]), f"first word only at {L[0]['t0']} s", "start talking in the first second")
     r = ask([{"text": f"You are a 17-year-old who scrolls Shorts for hours and swipes fast. Below is a cartoon Short, line by line with times. Go line by line. For each line say if it makes you want the NEXT line. Then name every moment you would swipe away and why. Also say if anything does not make sense or if the ending just stops. Our proven problem: people leave when a line turns into a history lesson (years, unknown towns or people) before second 10.\n{script}\nReturn ONLY JSON: {{\"swipe\":[{{\"line\":n,\"second\":s,\"why\":\"plain words\",\"fix\":\"a rewritten line, same facts, max 9 words\",\"chance\":0-100 (percent of viewers who leave here)}}],\"confusing\":[{{\"line\":n,\"why\":\"...\"}}],\"ending\":\"loops|lands|just stops\",\"best_line\":n}}"}] + [{"inline_data": {"mime_type": "image/jpeg", "data": b64(sheets[0])}}])
+    if not r: blank |= {"story"}
     for m in r.get("swipe", []):
-        k = m.get("line"); l = L[k] if isinstance(k, int) and 0 <= k < len(L) else None; bad("story", at(l) if l else (m.get("second", 0),) * 2, f"people may swipe here ({m.get('chance')}%): {m.get('why')}", str(m.get("fix")), k, block=float(m.get("chance") or 0) >= 25)
+        k = m.get("line"); l = L[k] if isinstance(k, int) and 0 <= k < len(L) else None; bad("story", at(l) if l else (m.get("second", 0),) * 2, f"people may swipe here ({m.get('chance')}%): {m.get('why')}", str(m.get("fix")), k, block=num(m.get("chance")) >= 25)
     for m in r.get("confusing", []):
         k = m.get("line"); l = L[k] if isinstance(k, int) and 0 <= k < len(L) else None; bad("story", at(l) if l else (0, dur), f"doesn't make sense: {m.get('why')}", "rewrite this line", k, block=False)
     # 8. ENDING
@@ -121,7 +131,9 @@ def run(slug):
     if not fx: bad("facts", (0, dur), "no facts with sources saved for this video", "fact-check and save 2 sources per claim", block=False)
     I.sort(key=lambda x: (not x["blocks"], x["from"]))
     for s in ["words", "accent", "voice", "sound", "pace", "picture", "first seconds", "story", "ending", "facts"]: b = [x for x in I if x["skill"] == s]; skills[s] = "fail" if any(x["blocks"] for x in b) else "check" if b else "pass"
-    if not have: skills["accent"] = skills["voice"] = "not tested"
+    if not have: blank |= {"accent", "voice"}
+    for k in blank:
+        if skills[k] != "fail": skills[k] = "not tested"
     d = {"slug": slug, "seconds": round(dur, 1), "passed": not any(v in ("fail", "not tested") for v in skills.values()), "skills": skills, "fix_list": I, "characters": chars, "lines": [{k: l.get(k) for k in ("i", "who", "text", "t0", "t1", "heard", "wer", "voice")} for l in L], "loudness": lufs, "peak": peak, "model": J.name}
     json.dump(d, open(f"{OUT}/{slug}.json", "w"), indent=1, ensure_ascii=False)
     print(f"\n#### {slug} {'PASS' if d['passed'] else 'FAIL'} {json.dumps(skills)}\n  voices {json.dumps(chars)}"); [print(f"  {'X' if x['blocks'] else '-'} {x['from']}-{x['to']}s [{x['skill']}] {x['problem']} -> {x['fix']}") for x in I]; sys.stdout.flush()
