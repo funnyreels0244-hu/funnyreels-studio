@@ -1,0 +1,202 @@
+{
+ "title": "THE WORST INVASION EVER",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "ch": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SWITZERLAND",
+   "voice": "designed:ch"
+  },
+  "ch2": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SOLDIER",
+   "voice": "designed:ch2"
+  },
+  "li": {
+   "ref": "us",
+   "flag": "li",
+   "name": "LIECHTENSTEIN",
+   "voice": "designed:li"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "night garden, two offices on the phone, ski resort, new york, forest, village, night garden again"
+ },
+ "lines": [
+  {
+   "who": "ch",
+   "text": "Who put a GNOME in Switzerland?",
+   "tts": "who put a gnome in switzerland?"
+  },
+  {
+   "who": "ch2",
+   "text": "...this isn't Switzerland.",
+   "tts": "...this isn't switzerland."
+  },
+  {
+   "who": "ch",
+   "text": "RUN!",
+   "tts": "run!"
+  },
+  {
+   "who": "li",
+   "text": "Hello?",
+   "tts": "hello?"
+  },
+  {
+   "who": "ch",
+   "text": "Hi. Um. We INVADED you last night.",
+   "tts": "hi. um. we invaded you last night."
+  },
+  {
+   "who": "li",
+   "text": "You WHAT?",
+   "tts": "you what?"
+  },
+  {
+   "who": "ch",
+   "text": "A hundred and seventy soldiers. With RIFLES.",
+   "tts": "a hundred and seventy soldiers. with rifles."
+  },
+  {
+   "who": "li",
+   "text": "I was ASLEEP!",
+   "tts": "i was asleep!"
+  },
+  {
+   "who": "ch",
+   "text": "We noticed. We met your GNOME.",
+   "tts": "we noticed. we met your gnome."
+  },
+  {
+   "who": "li",
+   "text": "I don't even HAVE an army!",
+   "tts": "i don't even have an army!"
+  },
+  {
+   "who": "ch",
+   "text": "It's okay. We had no BULLETS.",
+   "tts": "it's okay. we had no bullets."
+  },
+  {
+   "who": "li",
+   "text": "Wait. Was that you with the CHAIRS?",
+   "tts": "wait. was that you with the chairs?"
+  },
+  {
+   "who": "ch",
+   "text": "...what chairs?",
+   "tts": "...what chairs?"
+  },
+  {
+   "who": "li",
+   "text": "You bombed my SKI RESORT!",
+   "tts": "you bombed my ski resort!"
+  },
+  {
+   "who": "ch",
+   "text": "We were aiming at SWITZERLAND!",
+   "tts": "we were aiming at switzerland!"
+  },
+  {
+   "who": "li",
+   "text": "Even AMERICA got scared!",
+   "tts": "even america got scared!"
+  },
+  {
+   "who": "us",
+   "text": "Stop Switzerland! We're NEXT!",
+   "tts": "stop switzerland! we're next!"
+  },
+  {
+   "who": "li",
+   "text": "And the ROCKETS?",
+   "tts": "and the rockets?"
+  },
+  {
+   "who": "ch",
+   "text": "That was the WIND!",
+   "tts": "that was the wind!"
+  },
+  {
+   "who": "li",
+   "text": "You burned my FOREST!",
+   "tts": "you burned my forest!"
+  },
+  {
+   "who": "ch",
+   "text": "We paid for the trees.",
+   "tts": "we paid for the trees."
+  },
+  {
+   "who": "li",
+   "text": "And the soldiers in my VILLAGE?",
+   "tts": "and the soldiers in my village?"
+  },
+  {
+   "who": "ch",
+   "text": "They had ORDERS! \"Go to Triesenberg.\"",
+   "tts": "they had orders! go to triesenberg."
+  },
+  {
+   "who": "li",
+   "text": "Triesenberg is MINE!",
+   "tts": "triesenberg is mine!"
+  },
+  {
+   "who": "ch",
+   "text": "...oh.",
+   "tts": "...oh."
+  },
+  {
+   "who": "li",
+   "text": "That's FOUR times!",
+   "tts": "that's four times!"
+  },
+  {
+   "who": "ch",
+   "text": "I promise. Never AGAIN.",
+   "tts": "i promise. never again."
+  },
+  {
+   "who": "li",
+   "text": "Fine. At least you never brought HELICOPTERS.",
+   "tts": "fine. at least you never brought helicopters."
+  },
+  {
+   "who": "ch",
+   "text": "...write that down.",
+   "tts": "...write that down."
+  },
+  {
+   "who": "ch2",
+   "text": "Captain? There's a GNOME.",
+   "tts": "captain? there's a gnome."
+  }
+ ],
+ "captions": {},
+ "yt_title": "",
+ "first_comment": "",
+ "facts": [
+  "2007: about 170 Swiss soldiers got lost in the rain at night and went over a mile into Liechtenstein, rifles but no ammunition; nobody there noticed until Switzerland told them (ABC News; CBS News; CBC)",
+  "a soldier said 'hey, this isn't Switzerland' (The Local)",
+  "Liechtenstein has had no army since 1868 (NBC News; Military history of Liechtenstein)",
+  "14 Oct 1968: five Swiss practice shells landed at the ski village of Malbun, nobody hurt, Switzerland apologized (Le Temps; Swissinfo, both from the Dodis archive); a few restaurant chairs were damaged (Sarasota Herald-Tribune 1976 via Wikipedia)",
+  "26 Oct 1968: students marched at the Swiss consulate in New York as a joke, 'we must stop Switzerland before it attacks us too' (Swissinfo; Le Temps)",
+  "5 Dec 1985: Swiss rockets blew off course and burned a forest in Liechtenstein; Switzerland paid (The Local; War History Online)",
+  "13 Oct 1992: recruits were ordered to set up a post in Triesenberg, which is in Liechtenstein (The Local; New York Times 18 Oct 1992)",
+  "a Liechtenstein spokesman joked that they had not come with attack helicopters (CBS News; Guardian)"
+ ]
+}

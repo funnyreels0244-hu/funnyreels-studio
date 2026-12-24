@@ -1,0 +1,54 @@
+name: cb3drender3
+# Fast render for long episodes: the picture is cut in 8 pieces drawn at the same time, then joined with the sound (tools/cb3d/run3.sh).
+# One slug per run. Result: media:cc2/cc_<slug>.mp4 (+ .jpg). Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "episode", required: true }
+      audio: { description: "media folder with the voice clips", required: false, default: "cbaudio_cx" }
+permissions: { contents: write }
+env: { SLUG: "${{ inputs.slug }}", AUD: "${{ inputs.audio || 'cbaudio_cx' }}" }
+jobs:
+  piece:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          set -euo pipefail
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list; sudo apt-get -qq update || true; sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q numpy soundfile pyloudnorm; (cd tools/cb3d && npm ci --no-audit --no-fund)
+          git fetch -q --depth 1 origin media && git worktree add -q /tmp/mw FETCH_HEAD
+          bash tools/cb3d/run3.sh piece "$SLUG" "/tmp/mw/$AUD/$SLUG" out ${{ matrix.k }} 8
+      - uses: actions/upload-artifact@v4
+        with: { name: "piece-${{ matrix.k }}", path: "out/piece_*.mp4", retention-days: 2 }
+  join:
+    needs: piece
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "piece-*", path: out, merge-multiple: true }
+      - run: |
+          set -euo pipefail
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list; sudo apt-get -qq update || true; sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q numpy soundfile pyloudnorm
+          git fetch -q --depth 1 origin media && git worktree add -q /tmp/mw FETCH_HEAD
+          bash tools/cb3d/run3.sh join "$SLUG" "/tmp/mw/$AUD/$SLUG" out 8
+      - run: |
+          set -uo pipefail
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"; cd /tmp/mw
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q --depth 1 origin media && git checkout -q --detach FETCH_HEAD && git reset -q --hard FETCH_HEAD
+            mkdir -p cc2 && cp $GITHUB_WORKSPACE/out/cc_$SLUG.mp4 $GITHUB_WORKSPACE/out/cc_$SLUG.jpg cc2/ && git add cc2
+            git commit -qm "cb3d render v3 $SLUG" || exit 0
+            git push -q origin HEAD:media && echo PUSHED && exit 0
+            sleep $((4 + RANDOM % 12))
+          done; echo "::error::push failed"; exit 1
