@@ -1,0 +1,35 @@
+name: accentjudge
+# Listens again to the accent lab clips, one country per job, and saves each country as soon as it is done.
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: "accentlab run id", required: true }
+      codes: { description: "countries, comma list", required: true }
+      out: { description: "media:voicelab/<out>", required: true, default: "accent1" }
+      models: { description: "Gemini models to try, in order", required: false, default: "gemini-2.5-flash,gemini-2.5-flash-lite,gemini-3.5-flash-lite" }
+permissions: { contents: write, actions: read }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}" }
+    steps: [{ id: p, env: { S: "${{ inputs.codes }}" }, run: "python3 -c \"import json,os;print('m='+json.dumps(os.environ['S'].split(',')))\" >> $GITHUB_OUTPUT" }]
+  judge:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { code: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: "ac-${{ matrix.code }}", path: ac, run-id: "${{ inputs.run }}", github-token: "${{ github.token }}" }
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", CODES: "${{ matrix.code }}", MODELS: "${{ inputs.models }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q faster-whisper num2words librosa soundfile
+          ls -R ac | head -40; python tools/accent/judge.py
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; rm -f ac/scores.json; cp -r ac /tmp/ackeep
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/${{ inputs.out }} && cp -r /tmp/ackeep/. voicelab/${{ inputs.out }}/
+            git add voicelab && git commit -qm "accent judge ${{ matrix.code }}" && git push -q origin media && echo PUSHED && exit 0; sleep $((5+RANDOM%10)); done; exit 1

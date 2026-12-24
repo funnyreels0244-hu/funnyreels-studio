@@ -11,7 +11,8 @@ For EACH clip, judge only what you hear. Do not assume all clips have the same a
 Return ONLY JSON: {{"clips":[{{"clip":1,"accent_heard":"which country the speaker sounds like they are from (or 'american'/'neutral')","sure":1-10,"accent_quality":1-10 (10 = like a real native of that country speaking good English, 1 = fake or absent),
 "human":1-10 (10 = real voice actor, 1 = robot),"energy":1-10,"clear":1-10 (every word understood on a phone),"mocking":true/false,"note":"short"}}]}}"""
 R = {}
-for code in sorted(S):
+ONLY = os.environ.get("CODES", "").split()
+for code in (ONLY or sorted(S)):
     d = f"ac/{code}"
     if not os.path.isdir(d): continue
     R[code] = {}
@@ -24,6 +25,7 @@ for code in sorted(S):
         if not C: print("judge failed", code, i, str(r)[:200])
         for k, f in enumerate(fs):
             v = os.path.basename(f)[:-6]; R[code].setdefault(v, []).append({"line": i, "wer": round(wer(line, transcribe(asr, f, 1)), 2), "model": J.name, **C.get(k + 1, {})})
+    json.dump(R[code], open(f"ac/scores_{code}.json", "w"), indent=1)
     print("==", code)
     for v, rs in sorted(R[code].items()):
         g = lambda k: round(sum(float(x.get(k) or 0) for x in rs) / len(rs), 1); print(f"  {v:11s} quality {g('accent_quality')} sure {g('sure')} human {g('human')} energy {g('energy')} clear {g('clear')} wer {g('wer')} heard {[x.get('accent_heard') for x in rs]} mocking {sum(bool(x.get('mocking')) for x in rs)}", flush=True)
