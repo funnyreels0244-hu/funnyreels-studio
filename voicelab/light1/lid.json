@@ -1,0 +1,176 @@
+{
+ "ua": {
+  "NOW": {
+   "native": 100,
+   "english": 0,
+   "lang_votes": {
+    "ru": 3,
+    "be": 1
+   },
+   "accent_votes": {
+    "england": 4
+   },
+   "wer": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.09,
+    "3": 0.0
+   },
+   "wer_mean": 0.02
+  },
+  "auto": {
+   "native": 0,
+   "english": 100,
+   "lang_votes": {
+    "en": 4
+   },
+   "accent_votes": {
+    "us": 2,
+    "scotland": 1,
+    "canada": 1
+   },
+   "wer": {
+    "0": 0.08,
+    "1": 0.0,
+    "2": 0.18,
+    "3": 0.08
+   },
+   "wer_mean": 0.09
+  }
+ },
+ "pl": {
+  "NOW": {
+   "native": 82,
+   "english": 0,
+   "lang_votes": {
+    "pl": 3
+   },
+   "accent_votes": {
+    "ireland": 1,
+    "malaysia": 1,
+    "wales": 1
+   },
+   "wer": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0
+   },
+   "wer_mean": 0.0
+  },
+  "auto": {
+   "native": 0,
+   "english": 67,
+   "lang_votes": {
+    "la": 1,
+    "en": 2
+   },
+   "accent_votes": {
+    "us": 3
+   },
+   "wer": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.1
+   },
+   "wer_mean": 0.03
+  }
+ },
+ "de": {
+  "NOW": {
+   "native": 95,
+   "english": 0,
+   "lang_votes": {
+    "de": 4
+   },
+   "accent_votes": {
+    "us": 1,
+    "england": 3
+   },
+   "wer": {
+    "0": 0.14,
+    "1": 0.2,
+    "2": 1.0,
+    "3": 0.0
+   },
+   "wer_mean": 0.34
+  }
+ },
+ "jp": {
+  "NOW": {
+   "native": 0,
+   "english": 87,
+   "lang_votes": {
+    "en": 11,
+    "ba": 1
+   },
+   "accent_votes": {
+    "us": 9,
+    "england": 2,
+    "canada": 1
+   },
+   "wer": {
+    "0": 0.11,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.17,
+    "4": 0.0,
+    "5": 0.14,
+    "6": 0.0,
+    "7": 0.7,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0
+   },
+   "wer_mean": 0.09
+  }
+ },
+ "dk": {
+  "NOW": {
+   "native": 0,
+   "english": 100,
+   "lang_votes": {
+    "en": 9
+   },
+   "accent_votes": {
+    "us": 9
+   },
+   "wer": {
+    "0": 0.0,
+    "1": 0.25,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 1.43,
+    "7": 0.0,
+    "8": 0.0
+   },
+   "wer_mean": 0.19
+  },
+  "auto": {
+   "native": 0,
+   "english": 95,
+   "lang_votes": {
+    "en": 9
+   },
+   "accent_votes": {
+    "england": 5,
+    "us": 3,
+    "hongkong": 1
+   },
+   "wer": {
+    "0": 0.0,
+    "1": 0.5,
+    "2": 0.12,
+    "3": 0.7,
+    "4": 0.14,
+    "5": 0.11,
+    "6": 0.14,
+    "7": 0.11,
+    "8": 0.17
+   },
+   "wer_mean": 0.22
+  }
+ }
+}
