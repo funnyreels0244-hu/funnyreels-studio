@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T12:55:00Z",
+ "updated": "2026-12-24T13:36:12Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -81,24 +81,25 @@
    "reply_to_mayor": "Order not found for tiktok; read-only check, 0 posts made."
   },
   "comments": {
-   "at": "2026-12-24T03:35:44Z",
-   "doing": "next check ~12:34 AM ET (Dec 24 05:34Z)... then 4:34 AM ET",
-   "last": "Dec 23 10:34 PM ET: 0 questions (nicholas, kfc already have one), 1 IG reply, YT read OK (20 threads), 0 YT replies needed.",
+   "at": "2026-12-24T13:36:12Z",
+   "doing": "next check ~3:34 PM ET (19:34Z): norad IG (noon) and YT norad if it goes public get the cookies vote",
+   "last": "Dec 24 9:35 AM ET: 0 questions (no new post in 24h lacks one), 20 IG + 50 YT threads read, 0 replies needed, debate C-20261223-1 answered.",
    "needs_asem": null,
    "screen": [
-    "halt false, no open debates for me",
-    "IG kfc: viewer answered 'yes 👏' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
-    "YT read OK: only recent viewer 'Christmas tree' was already answered",
-    "re-read IG thread: our reply appears once",
-    "shoutout: none new (zxmickel28 still unused)"
+    "halt false; read YT (50 threads, try 3) and IG (6 reels) OK",
+    "all real viewer comments already have our reply, none open",
+    "longest wait seen in last 24h: 1h36m (IG 'yes' on kfc, 01:59Z to 03:35Z, earlier run)",
+    "norad vote changed to 'who ate the cookies: usa or canada?' so a side loses",
+    "no usable shoutout today: IG hides names on 'saint nicholas was greek'; zxmickel28 still unused"
    ],
-   "reply_to_mayor": "Order done: 1 IG reply (wait 1h36m), 0 questions needed, YT read ok on try 2 and nothing unanswered.",
+   "reply_to_mayor": "Order done: 0 new posts needed a question, 0 unanswered comments, YT read ok on try 3, norad question changed to a two-side vote (debate C-20261223-1).",
    "good": [
-    "YT read worked on retry 2",
-    "viewer who answered our question got a reply"
+    "YT read worked on retry 3",
+    "every real comment answered, 0 open"
    ],
    "bad": [
-    "IG viewer replies sit ~1.5 h between runs"
+    "IG viewer replies sit up to ~1.6 h between runs",
+    "IG hides usernames on some viewer comments, so no shoutout"
    ],
    "approve": [],
    "looks_good": [],
@@ -152,11 +153,11 @@
    "last": "1 new debate, 0 closed at 9.5+ (1 withdrawn), 8 still open",
    "needs_asem": "YouTube: norad/scone1/yulelads uploads show deleted, carolbells+kfc have no publish time. NORAD 10:00 slot needs you or main chat.",
    "screen": [
-    "youtube · Dec24-25 slots · 3/10: 3 uploads deleted, 2 no publishAt",
-    "factory · scone1 · 9.5/10: true heist, real loser",
-    "norad · 8.5: same side, no vote ask",
-    "whatif_kfc · 8.5: 'LIE' hook unsourced",
-    "carolbells · 9: line 4 long, no vote",
+    "youtube \u00b7 Dec24-25 slots \u00b7 3/10: 3 uploads deleted, 2 no publishAt",
+    "factory \u00b7 scone1 \u00b7 9.5/10: true heist, real loser",
+    "norad \u00b7 8.5: same side, no vote ask",
+    "whatif_kfc \u00b7 8.5: 'LIE' hook unsourced",
+    "carolbells \u00b7 9: line 4 long, no vote",
     "factory: 0 replies in 4 days"
    ],
    "good": [
@@ -268,12 +269,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
+   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
+   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
+   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
+   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
+   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
   ]
  }
 }
