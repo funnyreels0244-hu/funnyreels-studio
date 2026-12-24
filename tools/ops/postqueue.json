@@ -888,7 +888,8 @@
    "slug": "xmas_cokesanta",
    "status": "scheduled_buffer:6b2b0af626d3a0dbe54be17a",
    "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
-   "health": "Buffer read live 2026-12-24T15:28Z: status scheduled, due 2026-12-25 1:00 PM ET, public, 32.2 s, right title, no error. Not on YouTube until then."
+   "health": "Buffer read live 2026-12-24T15:28Z: status scheduled, due 2026-12-25 1:00 PM ET, public, 32.2 s, right title, no error. Not on YouTube until then.",
+   "todo": "2026-12-24T17:38Z backup, frames opened: the new-voice file in Buffer still has 2 problems. (1) 26.0 s: a blank card covers USA and Germany for one frame. (2) 3 to 5 s: Germany says 'My guy drew him red FIRST!' (Nast 1881) but our own Exhibit B is an 1868 red-suit ad. Critic's fix: 'WAY before that!'. Re-record that line, fix the shot, render, swap the file in Buffer 6b2b0af626d3a0dbe54be17a before Fri 1:00 PM ET."
   },
   {
    "pf": "yt",
