@@ -1,0 +1,39 @@
+name: accentmake
+# Accent maker 3: native voices speak English with only their own sounds; keeps the take that is foreign AND understood. Posts nothing.
+on: { workflow_dispatch: { inputs: { codes: { required: true, default: "ua,pl" }, lines: { required: false, default: "" }, out: { required: true, default: "accent3" } } } }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}" }
+    steps: [{ id: p, env: { S: "${{ inputs.codes }}" }, run: "python3 -c \"import json,os;print('m='+json.dumps(os.environ['S'].split(',')))\" >> $GITHUB_OUTPUT" }]
+  make:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: { fail-fast: false, matrix: { code: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    env: { CODE: "${{ matrix.code }}", LINES: "${{ inputs.lines }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng >/dev/null; mkdir -p /tmp/nat
+          R=https://raw.githubusercontent.com/${{ github.repository }}/media; curl -sfL --retry 5 --retry-all-errors -o /tmp/nat/native.wav $R/voicerefs/$CODE.wav || curl -sfL --retry 5 -o /tmp/nat/native.wav $R/voicelab/accent1/$CODE/native.wav || true
+          python -m venv /tmp/s; /tmp/s/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.4.1" "torchaudio==2.4.1" "numpy>=2.0.2,<2.3"; /tmp/s/bin/pip install -q "speechbrain==1.0.2" "huggingface_hub<0.26" faster-whisper num2words librosa soundfile "numpy>=2.0.2,<2.3" piper-tts kokoro-onnx
+      - run: STAGE=make /tmp/s/bin/python tools/accent/phon.py
+      - name: save 1
+        run: |
+          cat > /tmp/save.sh <<'E'
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; rm -rf /tmp/keep; cp -r /tmp/a3 /tmp/keep
+          for i in 1 2 3 4 5 6 7 8 9; do
+            git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/$OUT && cp -r /tmp/keep/. voicelab/$OUT/
+            git add voicelab && git commit -qm "accent maker $CODE" && git push -q origin media && echo PUSHED && break; sleep $((4+RANDOM%9)); done
+          git checkout -q -f $GITHUB_SHA
+          E
+          OUT=${{ inputs.out }} bash /tmp/save.sh
+      - name: our character's own voice colour
+        run: |
+          python -m venv /tmp/b && /tmp/b/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts soundfile librosa num2words
+          for t in 1 2 3; do STAGE=vc /tmp/b/bin/python tools/accent/phon.py && break; sleep 20; done
+          STAGE=score /tmp/s/bin/python tools/accent/phon.py; OUT=${{ inputs.out }} bash /tmp/save.sh
