@@ -1,0 +1,46 @@
+{
+ "0": {
+  "id": "xmas_santabones:0",
+  "say": "italy. give back santa.",
+  "tag": "light1 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Italy give back Santa."
+ },
+ "1": {
+  "id": "xmas_santabones:2",
+  "say": "he was bishop of myra. that's turkey.",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "He was Bishop of Myra that's Turkey."
+ },
+ "2": {
+  "id": "xmas_santabones:4",
+  "say": "our archaeologists say you maybe took the wrong remains.",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Our archaeologists say you maybe took the wrong remains."
+ },
+ "3": {
+  "id": "xmas_santabones:6",
+  "say": "and in twenty twenty four, we found maybe his original tomb.",
+  "tag": "light1 x1.0",
+  "native": 16,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "And in 2024, we found maybe his original tomb."
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "0": {
+  "id": "xmas_santabones:7",
+  "say": "order! ruling: santa's not italian. or turkish.",
+  "tag": "light1 x0.94",
+  "native": 21,
+  "wer": [
+   0.25,
+   0.0
+  ],
+  "heard": "Order ruling, Santus not Italian or Turkish."
+ },
+ "1": {
+  "id": "xmas_santabones:8",
+  "say": "official hometown? finland. he's mine.",
+  "tag": "light2 x1.0",
+  "native": 3,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Official hometown, Finland, he's mine."
+ }
+}
