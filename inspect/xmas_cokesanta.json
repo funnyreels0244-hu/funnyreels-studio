@@ -11,10 +11,28 @@
   "picture": "fail",
   "first seconds": "fail",
   "story": "fail",
-  "ending": "pass",
+  "ending": "check",
   "facts": "pass"
  },
  "fix_list": [
+  {
+   "skill": "story",
+   "from": 0.0,
+   "to": 3.0,
+   "line": 0,
+   "problem": "people may swipe here (65%): It drops a year (1931) right away like a boring history class.",
+   "fix": "Coke didn't invent red Santa in 1931!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 3.8,
+   "to": 8.5,
+   "line": 1,
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: american",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
   {
    "skill": "first seconds",
    "from": 3.8,
@@ -38,8 +56,8 @@
    "from": 3.8,
    "to": 8.5,
    "line": 1,
-   "problem": "people may swipe here (75%): History lesson with a vague time (1800s) and long sentence before second 10. Bro I'm out",
-   "fix": "Germany drew red Santa way earlier!",
+   "problem": "people may swipe here (75%): Says 1800s, way too textbook and slow.",
+   "fix": "Germans drew red Santa way earlier!",
    "blocks": true
   },
   {
@@ -52,21 +70,57 @@
    "blocks": true
   },
   {
+   "skill": "accent",
+   "from": 21.4,
+   "to": 25.0,
+   "line": 6,
+   "problem": "JUDGE UK doesn't sound like Judge Uk here. A blind listener heard: american",
+   "fix": "new JUDGE UK voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 26.6,
+   "to": 29.3,
+   "line": 8,
+   "problem": "JUDGE UK doesn't sound like Judge Uk here. A blind listener heard: american",
+   "fix": "new JUDGE UK voice, then re-record this line",
+   "blocks": true
+  },
+  {
    "skill": "picture",
    "from": 28.5,
    "to": 28.5,
    "line": null,
-   "problem": "A giant blank sheet/object flips up and completely covers the scene vertically.",
-   "fix": "Remove the glitching transition overlay blocking the screen.",
+   "problem": "A large brown UI artifact or page fold graphic glitches across the screen abruptly covering the characters during Judge UK's ruling.",
+   "fix": "Remove the unwanted graphic artifact overlapping the scene.",
    "blocks": true
   },
   {
+   "skill": "picture",
+   "from": 5.5,
+   "to": 8.0,
+   "line": null,
+   "problem": "The exhibit board text at the top says 'BORN IN GERMANY - \"MERRY OLD SANTA\" 1881 THOMAS NAST' but the character is speaking about 1800s in general and the visual covers multiple years.",
+   "fix": "Correct the header text to match the timeline shown on the board.",
+   "blocks": false
+  },
+  {
    "skill": "story",
-   "from": 3.8,
-   "to": 8.5,
-   "line": 1,
-   "problem": "doesn't make sense: Says 1800s which is boring history class talk. Need a specific hyped year.",
+   "from": 29.8,
+   "to": 31.7,
+   "line": 9,
+   "problem": "doesn't make sense: Randomly brings up green Santa at the very end with zero context.",
    "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 29.8,
+   "to": 32.2,
+   "line": 9,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
    "blocks": false
   }
  ],
@@ -75,22 +129,22 @@
    "name": "USA",
    "lines": 5,
    "recognised": 1.0,
-   "accent": 9.5,
+   "accent": 9.8,
    "human": 9.5
   },
   "de": {
    "name": "GERMANY",
    "lines": 2,
-   "recognised": 0.5,
+   "recognised": 0.0,
    "accent": 9.2,
    "human": 9.2
   },
   "uk": {
    "name": "JUDGE UK",
    "lines": 3,
-   "recognised": 0.67,
-   "accent": 9.2,
-   "human": 9.2
+   "recognised": 0.33,
+   "accent": 9.3,
+   "human": 9.5
   }
  },
  "lines": [
@@ -107,9 +161,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 9.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
@@ -123,11 +177,11 @@
    "voice": {
     "heard": [
      "american",
-     "german"
+     "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -143,16 +197,16 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 9.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
    "i": 3,
    "who": "de",
    "text": "Nein! Exhibit B: a candy ad from 1868!",
-   "t0": 11.36,
+   "t0": 11.4,
    "t1": 14.4,
    "heard": 0.9,
    "wer": 0.1,
@@ -161,8 +215,8 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
-    "human": 9.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -170,7 +224,7 @@
    "i": 4,
    "who": "us",
    "text": "...candy is basically soda, bro.",
-   "t0": 15.06,
+   "t0": 15.04,
    "t1": 16.68,
    "heard": 1.0,
    "wer": 0.0,
@@ -179,26 +233,26 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 9.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
    "i": 5,
    "who": "uk",
    "text": "ORDER, order! I have Coca-Cola's own website right here.",
-   "t0": 17.34,
-   "t1": 21.24,
+   "t0": 17.36,
+   "t1": 21.22,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "british"
     ],
     "accent": 9.0,
-    "human": 9.0,
+    "human": 9.5,
     "fits": 8.5
    }
   },
@@ -206,8 +260,8 @@
    "i": 6,
    "who": "uk",
    "text": "It says Coca-Cola did not create the legend of Santa Claus!",
-   "t0": 21.42,
-   "t1": 24.94,
+   "t0": 21.44,
+   "t1": 24.96,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -224,8 +278,8 @@
    "i": 7,
    "who": "us",
    "text": "They snitched on THEMSELVES?!",
-   "t0": 25.44,
-   "t1": 26.6,
+   "t0": 25.46,
+   "t1": 26.62,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -235,24 +289,24 @@
     ],
     "accent": 9.5,
     "human": 9.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   },
   {
    "i": 8,
    "who": "uk",
    "text": "Ruling: red Santa is older than the ads!",
-   "t0": 26.6,
-   "t1": 29.74,
-   "heard": 1.0,
+   "t0": 26.62,
+   "t1": 29.34,
+   "heard": 0.88,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "british"
+     "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 9.5,
+    "human": 9.5,
     "fits": 8.5
    }
   },
@@ -260,7 +314,7 @@
    "i": 9,
    "who": "us",
    "text": "...then who made him GREEN?",
-   "t0": 29.74,
+   "t0": 29.84,
    "t1": 31.7,
    "heard": 1.0,
    "wer": 0.0,
@@ -271,7 +325,7 @@
     ],
     "accent": 9.5,
     "human": 9.5,
-    "fits": 9.0
+    "fits": 9.5
    }
   }
  ],
