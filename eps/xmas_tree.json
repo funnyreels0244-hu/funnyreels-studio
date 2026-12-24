@@ -70,8 +70,8 @@
   },
   {
    "who": "ee",
-   "text": "Your tree? Tallinn claims 1441. You're 69 years late.",
-   "tts": "Your tree? Tallinn claims fourteen forty one. You're sixty nine years late.",
+   "text": "YOUR tree? We had it FIRST!",
+   "tts": "your tree? we had it first!",
    "mood": "smug",
    "place": "TALLINN · 1441 · CLAIM",
    "react": {
@@ -80,8 +80,8 @@
   },
   {
    "who": "lv",
-   "text": "Riga claims 1510. And we have a PLAQUE!",
-   "tts": "Riga claims fifteen ten. And we have a plaque!",
+   "text": "No, Riga did! We even have a PLAQUE!",
+   "tts": "no, riga did! we even have a plaque!",
    "mood": "angry",
    "place": "RIGA · 1510 · CLAIM",
    "prop": "plaque",

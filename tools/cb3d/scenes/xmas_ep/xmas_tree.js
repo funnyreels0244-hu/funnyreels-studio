@@ -35,7 +35,7 @@ export default {
   shots(L, E, T, c) {
     const S = c.S, Wd = c.W;
     const tFire = Wd(3, /FIRE/); LANDT = S(5) - 0.25 + 0.28;
-    const tYoure = Wd(1, /You're/), t69 = Wd(1, /69/), tPlq = Wd(2, /PLAQUE/), tYour = Wd(5, /YOUR/), tWho = Wd(6, /WHO/), tSo = Wd(7, /^So$/);
+    const tYoure = Wd(1, /We/), t69 = Wd(1, /FIRST/), tPlq = Wd(2, /PLAQUE/), tYour = Wd(5, /YOUR/), tWho = Wd(6, /WHO/), tSo = Wd(7, /^So$/);
     const sn = 0.75;
     return [
       // 0: hook — the tug of war over the tree, frame 0 already moving
@@ -43,7 +43,7 @@ export default {
       // 1: reverse — over Estonia's shoulder onto Latvia hugging the trunk
       { t0: 1.2, t1: S(1) - 0.05, set: 'square', A: { pivot: [LV0[0] + 0.1, 1.2, LV0[1]], az: -38, el: 6, d: 9.2, sx: 580, sy: 1200 }, B: { d: 8.4, az: -34 }, snap: true, snow: sn, punch: [{ t: Wd(0, /tree/), z: 1.12 }] },
       // 2: OTS from behind Latvia onto Estonia
-      { t0: S(1) - 0.05, t1: tYoure - 0.05, set: 'square', A: { pivot: [EE1[0], 1.1, EE1[1]], az: 36, el: 5, d: 9.6, sx: 430, sy: 1210 }, B: { d: 8.8, az: 26 }, snap: true, snow: sn, punch: [{ t: Wd(1, /1441/) - 0.03, z: 1.12 }] },
+      { t0: S(1) - 0.05, t1: tYoure - 0.05, set: 'square', A: { pivot: [EE1[0], 1.1, EE1[1]], az: 36, el: 5, d: 9.6, sx: 430, sy: 1210 }, B: { d: 8.8, az: 26 }, snap: true, snow: sn, punch: [{ t: Wd(1, /YOUR/) - 0.03, z: 1.12 }] },
       // 3: close on Estonia, punch on 69
       { t0: tYoure - 0.05, t1: S(2) - 0.05, set: 'square', A: { pivot: [EE1[0], 1.05, EE1[1]], az: 8, el: -2, d: 7.4, sy: 1230 }, B: { d: 7.0 }, snap: true, snow: sn, punch: [{ t: t69 - 0.03, z: 1.14 }] },
       // 4: Latvia low angle, angry
@@ -88,7 +88,7 @@ export default {
     const kb = t > land ? Math.exp(-(t - land) * 5) * Math.sin(Math.min(Math.PI, (t - land) * 9)) : 0;
     const lvLean = t < S(1) ? 0.3 + 0.04 * tug : i === 2 ? 0.1 + 0.12 * bump(t, c.W(2, /PLAQUE/) - 0.1, 0.4) : i === 4 ? -0.08 : i === 7 ? 0.14 : 0;
     K.poseBall(st.lv, { x: lvX - 0.25 * kb, z: lvZ, lean: lvLean - 0.35 * kb, yaw: t < S(1) ? 0.35 : 0, mood: lvMood, talk: c.talk('lv', t), look: lookDe || (t < S(1) ? { x: -0.9, y: 0.1 } : { x: -0.8, y: 0 }), t, hop: 0.3 * shockAt(S(1) + 0.9) + 0.45 * shockAt(land, 0.4), sq: i === 4 ? -0.1 : 0.04 * tug, blink: c.blink(t, [3.6, 9.4, 15.2]) });
-    const eeLean = t < S(1) ? -0.3 - 0.07 * tug : i === 1 ? 0.12 * bump(t, c.W(1, /69/) - 0.1, 0.5) : i === 3 ? 0.1 : i === 7 ? 0.14 : 0;
+    const eeLean = t < S(1) ? -0.3 - 0.07 * tug : i === 1 ? 0.12 * bump(t, c.W(1, /FIRST/) - 0.1, 0.5) : i === 3 ? 0.1 : i === 7 ? 0.14 : 0;
     K.poseBall(st.ee, { x: eeX - 0.15 * kb, z: eeZ, lean: eeLean - 0.3 * kb, yaw: t < S(1) ? 0.4 : 0, mood: eeMood, talk: c.talk('ee', t), look: lookDe || { x: 0.8, y: 0 }, t, hop: 0.4 * shockAt(land + 0.05, 0.4) + (i === 4 ? 0.14 * Math.abs(Math.sin(t * 14)) : 0), blink: c.blink(t, [2.4, 7.9, 12.7]) });
     K.poseBall(st.fr, { x: FR0[0], z: FR0[1], mood: 'smug', t, look: { x: -0.5, y: 0.1 }, hop: 0.08 * Math.abs(Math.sin(t * 3)) });
     st.de.root.visible = deOn;
@@ -112,8 +112,9 @@ export default {
   overlay(t, st, c, sh) {
     const S = c.S, T = c.T;
     if (t < 1.5) K.hookText(['WHO HAD THE', '*FIRST TREE?*'], { y: 400, size: 116, a: 1 - smooth(1.35, 1.5, t), pop: 1 + 0.08 * Math.max(0, 1 - t / 0.2) });
-    c.place('TALLINN · 1441 · CLAIM', t, S(1) + 0.6, S(2) - 0.1);
-    c.place('RIGA · 1510 · CLAIM', t, S(2) + 0.25, S(3) - 0.1);
+    c.place('TALLINN, ESTONIA', t, S(1) + 0.15, S(2) - 0.1);
+    c.place('RIGA, LATVIA', t, S(2) + 0.25, S(3) - 0.1);
+    if (t > S(3) && t < c.W(3, /FIRE/) - 0.03) K.stamp('1441 vs 1510', t, S(3), { y: 420, size: 120, rot: -5, sub: 'TALLINN vs RIGA · BOTH ARE CLAIMS' });   // years only after the opening (H6)
     if (sh.set === 'story') c.place('RIGA · THE STORY GOES', t, sh.t0 + 0.02, sh.t1, 380);
     const tp = c.W(2, /PLAQUE/) + 0.08;
     if (t > tp && t < tp + 0.35 && sh.set === 'square') { const [x, y] = K.scr(V(st.plaque.position.x, 0.2, st.plaque.position.z)); K.burst(x, y, (t - tp) / 0.35, '', { s: 0.55 }); }
