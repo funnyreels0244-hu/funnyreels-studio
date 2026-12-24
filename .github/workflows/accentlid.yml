@@ -1,0 +1,23 @@
+name: accentlid
+# Offline accent check (no quota, no key): language guess from sound + can people understand it. Posts nothing.
+on: { workflow_dispatch: { inputs: { codes: { required: true, default: "jp,ua,pl,is,dk,sco,uk,fr,de,it,es,br" }, folder: { required: true, default: "accent2" } } } }
+permissions: { contents: write }
+jobs:
+  lid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { CODES: "${{ inputs.codes }}", OUT_: "${{ inputs.folder }}", MW: /tmp/mw }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.4.1" "torchaudio==2.4.1" "numpy<2"; pip install -q "speechbrain==1.0.2" "huggingface_hub<0.26" faster-whisper num2words librosa soundfile "numpy<2"
+          git clone -q --depth 1 -b media --filter=blob:none --sparse https://github.com/${{ github.repository }} /tmp/mw && git -C /tmp/mw sparse-checkout set voicelab/$OUT_ cbaudio_cx
+          python tools/accent/lid.py
+      - run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; cp lid.json /tmp/lid.json
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/$OUT_ && cp /tmp/lid.json voicelab/$OUT_/lid.json
+            git add voicelab/$OUT_/lid.json && git commit -qm "offline accent check" && git push -q origin media && echo PUSHED && exit 0; sleep $((5+RANDOM%12)); done; exit 1
