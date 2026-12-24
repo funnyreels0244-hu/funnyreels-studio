@@ -5,7 +5,11 @@
   "tag": "phon1",
   "native": 0.999,
   "wer": 0.0,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.985,
+   "wer": 0.0
+  }
  },
  "1": {
   "id": "xmas_scone1:8",
@@ -13,7 +17,11 @@
   "tag": "respell",
   "native": 1.0,
   "wer": 0.286,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.992,
+   "wer": 0.286
+  }
  },
  "2": {
   "id": "xmas_scone2:3",
@@ -21,7 +29,11 @@
   "tag": "phon2",
   "native": 1.0,
   "wer": 0.333,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.932,
+   "wer": 0.333
+  }
  },
  "3": {
   "id": "xmas_scone2:7",
@@ -29,7 +41,11 @@
   "tag": "respell",
   "native": 1.0,
   "wer": 0.0,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 1.0,
+   "wer": 0.667
+  }
  },
  "4": {
   "id": "xmas_scone2:10",
@@ -37,6 +53,10 @@
   "tag": "respell",
   "native": 1.0,
   "wer": 0.125,
-  "voice": "piper"
+  "voice": "piper",
+  "vc": {
+   "native": 0.836,
+   "wer": 0.75
+  }
  }
 }
