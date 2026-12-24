@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T15:51:37Z",
+ "updated": "2026-12-24T15:53:05Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -183,18 +183,18 @@
    "plain": "New on the job. Listens to every voice and marks the exact second something is wrong."
   },
   "backup": {
-   "at": "2026-12-24T15:51:37Z",
-   "plain": "Everything due today is in place, and the Santa tracker video is live on YouTube.",
+   "at": "2026-12-24T15:53:05Z",
+   "plain": "Today's posts are in place. The Critic raised an alarm about weak accents, so Asem has a choice to make before 1 PM.",
    "doing": "next check 12:22 PM ET, right after the noon Instagram reel",
-   "last": "10:11 to 10:55 AM: 1 of 1 posts due so far is public. All 6 Buffer posts due by Friday night read live: scheduled, video attached, no error. All videos to Dec 26 are rendered and now have a check result. The checker's crash is fixed. A double upload of Saturday's plates video is guarded. Emergency off.",
-   "needs_asem": "1) The checker says some countries sound American or wrong in 7 of the 9 Dec 24 to 26 videos (Santa tracker and Santa names pass). They go out as approved unless you say hold. 2) Is Saturday's 6 PM heist TikTok approved? The queue says yes, the approval record doesn't list it.",
+   "last": "Critic's alarm answered at 10:55 AM. Its picture and next-episode problems in the chicken video are real, I opened the frames. Accents are the checker's result plus Asem's own words, I can't hear them. Nothing held or swapped. 1 of 1 posts due so far is public. Emergency off.",
+   "needs_asem": "1) Carol of the Bells goes out at 1 PM with the old accents: let it go, or hold it for the new voices being made now? Same choice for the chicken video at 6 PM, tonight's TikTok (has both) and Iceland Friday 10 AM. They go out as approved unless you say hold. 2) Is Saturday's 6 PM heist TikTok approved? The queue says yes, the approval record doesn't list it.",
    "screen": [
     "10:00 Santa tracker: public",
-    "1 PM and 6 PM YouTube: not verified by me, Studio proof only",
-    "Noon and 6 PM reels, 6 PM TikTok: ready in Buffer",
-    "Video checker: crashed 4 runs, fixed, working again",
-    "Saturday plates: double upload guarded",
-    "0 new mistakes on the record"
+    "1 PM carol: old accents, goes out unless held",
+    "6 PM chicken: old accent, sign cut off, promises an episode not made",
+    "Fri 10 AM Iceland: old accents, goes out unless held",
+    "YouTube uploads: Studio proof only, not verified by me",
+    "New carol voices: rendering now"
    ]
   },
   "growthlab": {
