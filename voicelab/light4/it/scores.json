@@ -1,0 +1,46 @@
+{
+ "6": {
+  "id": "xmas_santabones:1",
+  "say": "give back? we rescued him. in ten eighty seven.",
+  "tag": "light1 x1.0",
+  "native": 36,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Give back we rescued him in 1087."
+ },
+ "7": {
+  "id": "xmas_santabones:3",
+  "say": "and we built him a gorgeous basilica.",
+  "tag": "light1 x1.0",
+  "native": 6,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "and we built him a gorgeous basilica."
+ },
+ "8": {
+  "id": "xmas_santabones:5",
+  "say": "the what?",
+  "tag": "light0 x0.9",
+  "native": 100,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "The what?"
+ },
+ "9": {
+  "id": "xmas_santabones:9",
+  "say": "finland. give back santa.",
+  "tag": "light2 x1.0",
+  "native": 100,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Finland give back Santa."
+ }
+}

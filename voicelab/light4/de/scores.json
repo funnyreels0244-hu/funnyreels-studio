@@ -1,0 +1,35 @@
+{
+ "4": {
+  "id": "xmas_tree:5",
+  "say": "latvia, even your historian says neither of you.",
+  "tag": "light1 x1.0",
+  "native": 8,
+  "wer": [
+   0.25,
+   0.25
+  ],
+  "heard": "Latvia, even your historian says Nisa have you."
+ },
+ "5": {
+  "id": "xmas_tree:7",
+  "say": "probably germany. so this tree belongs to",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.14
+  ],
+  "heard": "Probably Germany, so this tree belongs to."
+ },
+ "6": {
+  "id": "xmas_whatif_rudolph:10",
+  "say": "don't. touch. that lever.",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Don't touch that lever."
+ }
+}
