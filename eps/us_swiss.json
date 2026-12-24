@@ -1,0 +1,33 @@
+{
+ "title": "USA LINES",
+ "badge": "VOICE ONLY",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Stop Switzerland! We're NEXT!",
+   "tts": "[angry] stop switzerland! we're next!"
+  },
+  {
+   "who": "us",
+   "text": "Stop Switzerland, before they get US!",
+   "tts": "stop switzerland, before they get us!"
+  }
+ ],
+ "captions": {},
+ "facts": [],
+ "test": "voice lines only, never posted"
+}
