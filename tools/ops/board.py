@@ -77,7 +77,9 @@ open("board.json", "w").write(json.dumps(out, ensure_ascii=False)); print(len(ro
 api = f"https://api.github.com/repos/{REPO}/contents/board.json"; H = {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"}
 for k in range(5):
     try:
-        try: sha = json.loads(http(api + "?ref=live", headers=H))["sha"]
+        try:
+            g = json.loads(http(api + "?ref=live", headers=H)); sha = g["sha"]; seen = json.loads(base64.b64decode(g["content"])) if g.get("content") else {}
+            out["actions"] = ([done] if done else []) + [x for x in seen.get("actions", []) if not done or x.get("req") != done["req"]][:14]; open("board.json", "w").write(json.dumps(out, ensure_ascii=False))
         except urllib.error.HTTPError as e: sha = None
         body = {"message": f"board {act}", "branch": "live", "content": base64.b64encode(open("board.json", "rb").read()).decode()}; body.update({"sha": sha} if sha else {})
         http(api, body, H, "PUT"); print("PUSHED"); break

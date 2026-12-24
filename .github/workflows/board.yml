@@ -9,7 +9,7 @@ on:
       req: { description: "request id", required: false, default: "" }
   schedule: [{ cron: "11,41 * * * *" }]
 permissions: { contents: write }
-concurrency: { group: board, cancel-in-progress: false }
+concurrency: { group: "board-${{ inputs.req || 'refresh' }}", cancel-in-progress: false }
 jobs:
   board:
     runs-on: ubuntu-latest
