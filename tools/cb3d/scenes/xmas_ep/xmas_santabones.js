@@ -100,7 +100,7 @@ export default {
     gv.rotation.x = gr;
   },
   bubble(i, sh, t) {
-    if (sh.judge) return { yb: 780 };
+    if (sh.judge) return { yb: 1500, cx: 540 };
     if (sh.ship) return { yb: 600, cx: 540 };
     if (sh.cheat) return { yb: 660 };
     if (i === 7 && !sh.judge) return { yb: 1010, cx: 540 };

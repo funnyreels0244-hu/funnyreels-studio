@@ -148,7 +148,7 @@ export default {
     if (t > c.W(1, /1939/) && t < S(2) - 0.05) K.stamp('MONTGOMERY WARD', t, c.W(1, /1939/), { y: 470, size: 104, rot: -4, sub: 'FREE STORE BOOKLET · 1939' });
     if (t > c.W(1, /Over/) && t < S(2) - 0.05) K.chip('2,000,000+ BOOKLETS', 540, 650, { bg: '#FFD23F', size: 50, rot: -0.04, s: 0.9 + 0.1 * easeOut(clamp((t - c.W(1, /Over/)) / 0.15)) });
     c.place('CHRISTMAS EVE · NO RUDOLPH', t, S(3) + 0.2, c.W(3, /^I$/) - 0.08);
-    if (t > c.W(5, /Reginald/) && t < S(6) - 0.05) K.stamp('REAL BACKUP NAME', t, c.W(5, /Reginald/), { y: 470, size: 92, rot: -5 });
+    if (t > c.W(5, /Reginald/) && t < S(6) - 0.05) K.stamp('REAL BACKUP NAME', t, c.W(5, /Reginald/), { y: 360, size: 92, rot: -5 });
     if (t > PULL && t < PULL + 0.3 && sh.set === 'garage') { const [x, y] = K.scr(V(LEVER[0], LEVER[1] + 0.8, LEVER[2])); K.burst(x, y, (t - PULL) / 0.3, 'CLANK!', { s: 0.6 }); }
     // lever wobble transition into the alternate world
     if (t > WOB0 && t < WOB1) {
