@@ -1,63 +1,99 @@
 {
  "slug": "ny_sofa",
- "seconds": 24.4,
+ "seconds": 22.3,
  "passed": false,
  "skills": {
   "words": "pass",
-  "accent": "pass",
+  "accent": "fail",
   "voice": "pass",
   "sound": "pass",
   "pace": "pass",
-  "picture": "fail",
+  "picture": "check",
   "first seconds": "pass",
   "story": "fail",
-  "ending": "check",
+  "ending": "pass",
   "facts": "pass"
  },
  "fix_list": [
   {
-   "skill": "story",
-   "from": 8.3,
-   "to": 10.0,
-   "line": 4,
-   "problem": "people may swipe here (35%): Getting too wordy and killing the fast joke vibe",
-   "fix": "Nobody actually does this!",
+   "skill": "accent",
+   "from": 2.6,
+   "to": 3.9,
+   "line": 1,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and welsh",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 6.5,
+   "to": 7.6,
+   "line": 3,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american and british",
+   "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 10.6,
-   "to": 12.6,
+   "from": 8.0,
+   "to": 9.8,
+   "line": 4,
+   "problem": "people may swipe here (45%): It sounds like a boring nerd fact check instead of keeping the joke funny.",
+   "fix": "Wait, nobody actually does this!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 10.3,
+   "to": 11.6,
    "line": 5,
-   "problem": "people may swipe here (50%): Sounds like boring history class, right before 10 seconds",
-   "fix": "Naples does!",
-   "blocks": true
-  },
-  {
-   "skill": "picture",
-   "from": 15.5,
-   "to": 15.5,
-   "line": null,
-   "problem": "The text in Italy's speech bubble is faded and nearly unreadable.",
-   "fix": "Ensure the text is fully opaque and legible as in the following frames.",
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
+   "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 8.3,
-   "to": 10.0,
-   "line": 4,
-   "problem": "doesn't make sense: Why is USA fact-checking the joke instead of reacting?",
+   "from": 10.3,
+   "to": 11.6,
+   "line": 5,
+   "problem": "people may swipe here (65%): Mentioning Naples sounds like a history lesson right before the 10-second mark, total swipe trigger.",
+   "fix": "Only Naples, but we stopped!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 14.3,
+   "to": 16.4,
+   "line": 7,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 18.5,
+   "to": 19.9,
+   "line": 9,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 10.3,
+   "to": 11.6,
+   "line": 5,
+   "problem": "doesn't make sense: Bringing up Naples out of nowhere feels like random educational trivia breaking the fast pacing.",
    "fix": "rewrite this line",
    "blocks": false
   },
   {
-   "skill": "ending",
-   "from": 22.7,
-   "to": 24.4,
-   "line": 10,
-   "problem": "it just stops",
-   "fix": "end on a reaction that leads back to the first shot",
+   "skill": "picture",
+   "from": 13.0,
+   "to": 13.0,
+   "line": null,
+   "problem": "Duplicate and overlapping dialogue tags above USA",
+   "fix": "Remove the extra duplicate dialogue tag",
    "blocks": false
   }
  ],
@@ -66,15 +102,15 @@
    "name": "USA",
    "lines": 6,
    "recognised": 1.0,
-   "accent": 8.9,
-   "human": 9.0
+   "accent": 9.3,
+   "human": 9.5
   },
   "it": {
    "name": "ITALY",
    "lines": 5,
-   "recognised": 0.8,
-   "accent": 8.3,
-   "human": 9.0
+   "recognised": 0.0,
+   "accent": 8.9,
+   "human": 9.5
   }
  },
  "lines": [
@@ -82,7 +118,7 @@
    "i": 0,
    "who": "us",
    "text": "A SOFA just fell on my lawn!",
-   "t0": 0.0,
+   "t0": 0.8,
    "t1": 2.32,
    "heard": 1.0,
    "wer": 0.0,
@@ -91,35 +127,35 @@
      "american",
      "american"
     ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
    "i": 1,
    "who": "it",
    "text": "Out with the old! It's TRADITION!",
-   "t0": 2.66,
-   "t1": 4.24,
+   "t0": 2.58,
+   "t1": 3.88,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "italian"
+     "british",
+     "welsh"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
    "i": 2,
    "who": "us",
    "text": "You just threw a TOILET!",
-   "t0": 4.9,
-   "t1": 6.32,
+   "t0": 4.58,
+   "t1": 5.96,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -127,26 +163,26 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
    "i": 3,
    "who": "it",
    "text": "It was an UGLY toilet.",
-   "t0": 6.92,
-   "t1": 7.98,
+   "t0": 6.52,
+   "t1": 7.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
     "accent": 9.0,
-    "human": 9.0,
+    "human": 9.5,
     "fits": 8.5
    }
   },
@@ -154,44 +190,26 @@
    "i": 4,
    "who": "us",
    "text": "Nobody in Italy really does this.",
-   "t0": 8.26,
-   "t1": 10.04,
+   "t0": 8.02,
+   "t1": 9.76,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "italian",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
    "i": 5,
    "who": "it",
    "text": "Naples did! But we mostly STOPPED.",
-   "t0": 10.6,
-   "t1": 12.64,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "italian"
-    ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 8.0
-   }
-  },
-  {
-   "i": 6,
-   "who": "us",
-   "text": "You said MOSTLY!",
-   "t0": 13.66,
-   "t1": 14.46,
+   "t0": 10.3,
+   "t1": 11.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -199,8 +217,26 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "You said MOSTLY!",
+   "t0": 12.62,
+   "t1": 13.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
     "fits": 9.0
    }
   },
@@ -208,26 +244,26 @@
    "i": 7,
    "who": "it",
    "text": "Now we just wear lucky red UNDERWEAR.",
-   "t0": 15.46,
-   "t1": 17.54,
+   "t0": 14.34,
+   "t1": 16.38,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "italian"
+     "british",
+     "british"
     ],
     "accent": 8.5,
-    "human": 9.0,
-    "fits": 8.0
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
    "i": 8,
    "who": "us",
    "text": "Finally! Something NORMAL.",
-   "t0": 17.84,
-   "t1": 19.34,
+   "t0": 17.08,
+   "t1": 18.22,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -235,8 +271,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 9.5,
+    "human": 9.5,
     "fits": 8.5
    }
   },
@@ -244,26 +280,26 @@
    "i": 9,
    "who": "it",
    "text": "It only works if it's a GIFT. Catch!",
-   "t0": 20.02,
-   "t1": 22.0,
+   "t0": 18.48,
+   "t1": 19.94,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "italian"
+     "british",
+     "british"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
    "i": 10,
    "who": "us",
    "text": "...I want the SOFA back.",
-   "t0": 22.74,
-   "t1": 24.06,
+   "t0": 20.76,
+   "t1": 21.92,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -271,13 +307,13 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 9.5,
+    "human": 9.5,
     "fits": 8.5
    }
   }
  ],
- "loudness": -14.3,
- "peak": -2.4,
+ "loudness": -14.0,
+ "peak": -2.5,
  "model": "gemini-3.5-flash-lite"
 }
