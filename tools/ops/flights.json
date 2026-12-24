@@ -124,9 +124,10 @@
    "sec": 33
   },
   {
-   "id": "gvy88Yq3O_Q",
+   "id": "5YBhYstud0o",
    "slug": "xmas_carolbells",
-   "at": "2026-12-24T18:00:00Z"
+   "at": "2026-12-24T18:00:00Z",
+   "sec": 31
   },
   {
    "id": "CQLg08f-ArU",
@@ -168,5 +169,12 @@
     "goal": 10000
    }
   ]
- }
+ },
+ "retired": [
+  {
+   "id": "gvy88Yq3O_Q",
+   "slug": "xmas_carolbells",
+   "why": "old voices, replaced by 5YBhYstud0o"
+  }
+ ]
 }
