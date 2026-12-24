@@ -1,6 +1,6 @@
 name: accentmake
 # Accent maker 3: native voices speak English with only their own sounds; keeps the take that is foreign AND understood. Posts nothing.
-on: { workflow_dispatch: { inputs: { codes: { required: true, default: "ua,pl" }, lines: { required: false, default: "" }, out: { required: true, default: "accent3" } } } }
+on: { workflow_dispatch: { inputs: { codes: { required: true, default: "ua,pl" }, lines: { required: false, default: "" }, out: { required: true, default: "accent3" }, vc: { required: false, default: "false" } } } }
 permissions: { contents: write }
 jobs:
   plan:
@@ -33,6 +33,7 @@ jobs:
           E
           OUT=${{ inputs.out }} bash /tmp/save.sh
       - name: our character's own voice colour
+        if: ${{ inputs.vc == 'true' }}
         run: |
           python -m venv /tmp/b && /tmp/b/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts soundfile librosa num2words
           for t in 1 2 3; do STAGE=vc /tmp/b/bin/python tools/accent/phon.py && break; sleep 20; done

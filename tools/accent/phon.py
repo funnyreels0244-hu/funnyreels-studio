@@ -25,10 +25,10 @@ NEAR = {"ua": ["uk", "ru", "be"], "is": ["is", "fo", "no", "nn", "sv", "da"], "d
 UKS = CODE in ("sco", "uk")
 if UKS: acc = EncoderClassifier.from_hparams("Jzuluaga/accent-id-commonaccent_ecapa", savedir="/tmp/acc"); AL = [acc.hparams.label_encoder.ind2lab[i] for i in range(len(acc.hparams.label_encoder.ind2lab))]
 def score(y, sr, say):
-    sf.write("/tmp/c.wav", y, sr); w = wer(say, transcribe(asr, "/tmp/c.wav", 1)); z = librosa.resample(np.asarray(y, np.float32), orig_sr=sr, target_sr=16000); z, _ = librosa.effects.trim(z, top_db=35)
+    global HEARD; sf.write("/tmp/c.wav", y, sr); HEARD = transcribe(asr, "/tmp/c.wav", 1); w = wer(say, HEARD); z = librosa.resample(np.asarray(y, np.float32), orig_sr=sr, target_sr=16000); z, _ = librosa.effects.trim(z, top_db=35)
     if len(z) < 9000: z = np.tile(z, 3)
     m = acc if UKS else lid
-    with torch.no_grad(): p = torch.softmax(m.classify_batch(torch.tensor(z)[None])[0][0], -1).numpy()
+    with torch.no_grad(): p = torch.softmax(m.classify_batch(torch.tensor(z)[None])[0][0] * (30 if UKS else 1), -1).numpy()
     n = float(p[AL.index({"sco": "scotland", "uk": "england"}[CODE])]) if UKS else sum(float(p[LL.index(k)]) for k in NEAR[CODE] if k in LL)
     return round(n, 3), round(float(w), 3)
 def get(u, p):
@@ -55,8 +55,9 @@ SW = {"ua": "ɛ", "pl": "ɛ", "de": "ə", "it": "a", "es": "a", "br": "a", "fr":
 HH = {"ua": "x", "pl": "x", "de": "h", "it": "", "es": "x", "br": "h", "fr": "", "is": "h", "dk": "h"}
 FB = {"e": "eɛ", "ɛ": "ɛeæ", "o": "oɔ", "ɔ": "ɔo", "v": "vʋβ", "ʋ": "ʋv", "x": "xhɦχ", "h": "hɦx", "r": "rɾʁʀɹ", "ʃ": "ʃʂɕs", "ʒ": "ʒʐzʃ", "z": "zs", "w": "wʊuv", "i": "iɪ", "ɪ": "ɪi", "u": "uʊ", "a": "aɑä", "ŋ": "ŋn", "j": "ji", "ɡ": "ɡkɣ", "b": "bpβ", "d": "dtð", "ə": "əɐɛea", "ð": "ðd", "θ": "θs", "f": "f", "s": "s", "t": "t", "k": "k", "p": "p", "m": "m", "n": "n", "l": "lɫ", "ː": "ː", "ˈ": "ˈ", "ˌ": "ˌ"}
 def accent(ph, inv, k):
+    if k == 0: ph = ph.replace("ɪ", "ɪ") if CODE in ("de", "is", "dk") else ph; ph = ph.replace("ɑː", "aː") if CODE in ("dk", "is", "de") else ph
     c = CODE; s = ph.replace("͡", ""); d, t = TH[c]
-    for a, b in [("ɚ", "ər" if c not in ("de",) else "a"), ("ɜː", "ɛr"), ("ᵻ", "ɪ"), ("ɑːɹ", "ar"), ("ɔːɹ", "ɔr"), ("oːɹ", "ɔr"), ("ɛɹ", "ɛr"), ("ɪɹ", "ir"), ("ʊɹ", "ur"), ("eɪ", "ɛj" if c != "fr" else "e"), ("aɪ", "aj"), ("ɔɪ", "ɔj"), ("oʊ", "o" if c in ("it", "es", "br", "fr", "de", "is", "dk") else "ɔw" if c == "pl" else "ɔu"), ("aʊ", "aw" if c in ("pl", "it", "es", "br") else "au"), ("ɑː", "ɔ"), ("ɔː", "ɔ"), ("oː", "o"), ("iː", "i"), ("uː", "u"), ("ʌ", "a"), ("ɐ", "a"), ("æ", AE[c]), ("ə", SW[c]), ("ɾ", "t"), ("ɹ", "r"), ("ɫ", "l"), ("θ", t), ("ð", d), ("w", W_[c]), ("h", HH[c]), ("g", "ɡ"), ("ʊ", "u")]: s = s.replace(a, b)
+    for a, b in [("ɚ", "ər" if c not in ("de",) else "a"), ("ɜː", "ɛr"), ("ᵻ", "ɪ"), ("ɑːɹ", "ar"), ("ɔːɹ", "ɔr"), ("oːɹ", "ɔr"), ("ɛɹ", "ɛr"), ("ɪɹ", "ir"), ("ʊɹ", "ur"), ("eɪ", "ɛj" if c != "fr" else "e"), ("aɪ", "aj"), ("ɔɪ", "ɔj"), ("oʊ", "o" if c in ("it", "es", "br", "fr", "de", "is", "dk") else "ɔw" if c == "pl" else "ɔu"), ("aʊ", "aw" if c in ("pl", "it", "es", "br") else "au"), ("ɑː", "ɔ"), ("ɔː", "ɔ"), ("oː", "o"), *([("iː", "iː"), ("uː", "uː")] if k == 0 else [("iː", "i"), ("uː", "u")]), ("ʌ", "a"), ("ɐ", "a"), ("æ", AE[c]), ("ə", SW[c]), ("ɾ", "t"), ("ɹ", "r"), ("ɫ", "l"), ("θ", t), ("ð", d), ("w", W_[c]), ("h", HH[c]), ("g", "ɡ"), ("ʊ", "u")]: s = s.replace(a, b)
     if c in ("it", "es", "br", "fr", "ua", "pl"): s = s.replace("ɪ", "i")
     s = re.sub("r+", "r", s); ws = []
     for w in s.split(" "):
@@ -78,21 +79,25 @@ def accent(ph, inv, k):
     return out
 S = {}; keep = {}
 def consider(i, tag, y, sr):
-    y = np.asarray(y, np.float32).squeeze(); n, w = score(y, sr, L[i][0]); T = n - 1.3 * w; keep.setdefault(i, []).append((T, tag, n, w, y, sr))
-if C.get("piper"):
-    n = C["piper"].split("/"); H = f"https://huggingface.co/rhasspy/piper-voices/resolve/main/{C['piper']}/{n[1]}-{n[2]}-{n[3]}.onnx"; pv = PiperVoice.load(get(H, "/tmp/pv.onnx"), config_path=get(H + ".json", "/tmp/pv.onnx.json"))
+    y = np.asarray(y, np.float32).squeeze(); n, w = score(y, sr, L[i][0]); T = min(n, .8) - 1.3 * w - 2 * max(0, w - .2); keep.setdefault(i, []).append((T, tag, n, w, y, sr, HEARD))
+MORE = {"dk": ["no/no_NO/talesyntese/medium", "sv/sv_SE/nst/medium"], "pl": ["pl/pl_PL/mc_speech/medium"], "is": ["is/is_IS/bui/medium"], "de": ["de/de_DE/karlsson/low"], "fr": ["fr/fr_FR/gilles/low"], "es": ["es/es_ES/carlfm/x_low"], "br": ["pt/pt_BR/edresson/low", "pt/pt_BR/cadu/medium", "pt/pt_BR/jeff/medium"], "ua": []}
+for vn, VP in enumerate([C["piper"]] + MORE.get(CODE, []) if C.get("piper") else []):
+  try:
+    n = VP.split("/"); H = f"https://huggingface.co/rhasspy/piper-voices/resolve/main/{VP}/{n[1]}-{n[2]}-{n[3]}.onnx"; pv = PiperVoice.load(get(H, f"/tmp/pv{vn}.onnx"), config_path=get(H + ".json", f"/tmp/pv{vn}.onnx.json")); VT = n[0] + n[2].replace("_", "")
+  except Exception as e: print("fail voice", VP, repr(e)[:120]); continue
+  if 1:
     nat = " ".join(l[1] for l in L) + " " + {"ua": "Щедрик щедрик щедрівочка, прилетіла ластівочка, стала собі щебетати, господаря викликати. Жінка їхала до хати, г'янтарний ґудзик.", "pl": "Chrząszcz brzmi w trzcinie w Szczebrzeszynie. Żółta łódka płynie, dzień dobry, gdzie jest wódka? Być może, źle.", "is": "Það er mjög kalt í dag. Þetta er húsið mitt og hérna eru börnin að leika sér við hundinn. Góðan daginn, hvað er klukkan?", "dk": "Rødgrød med fløde. Jeg hedder Anders og bor i København. Hvad hedder du? Vi går en tur i skoven med hunden.", "fr": "Bonjour, je m'appelle Jean. Un bon vin blanc, s'il vous plaît, et du pain. Quelle heure est-il? Le gâteau, la vigne, huit, oui.", "de": "Guten Tag, ich heiße Hans. Das Mädchen schläft schön über dem Haus. Achtung, Zeitung, Dschungel, Garage, jung, wir gehen.", "it": "Buongiorno, mi chiamo Giovanni. La famiglia mangia gli gnocchi, che bello! Zucchero, scienza, acqua, uomo, sogno.", "es": "Buenos días, me llamo Juan. El perro corre rápido, la niña come queso. Guerra, zapato, hueso, yo, chico, cada dedo.", "br": "Bom dia, meu nome é João. A gente gosta de dançar, não é? Tchau, dia, rio, carro, coração, linha, folha, água, jeito."}[CODE]
     inv = set("".join("".join(s) for s in pv.phonemize(nat))) & set(pv.config.phoneme_id_map); print("sounds this voice knows:", "".join(sorted(inv)))
-    mk = lambda ids, ls, ns: pv.phoneme_ids_to_audio(ids, SynthesisConfig(speaker_id=C.get("spk"), length_scale=ls, noise_scale=ns))
+    mk = lambda ids, ls, ns: pv.phoneme_ids_to_audio(ids, SynthesisConfig(speaker_id=C.get("spk") if vn == 0 else None, length_scale=ls, noise_scale=ns))
     for i in IDX:
-        for k in ((1, 2) if "vye-nahkts" not in L[i][0] else ()):
+        for k in ((0, 1, 2) if "vye-nahkts" not in L[i][0] else ()):
             P = [accent(s, inv, k) for s in en(L[i][0])]
             if k == 1: print(i, L[i][0], "->", " | ".join("".join(p) for p in P), flush=True)
-            for ls, ns in ((1.0, .667), (1.12, .8), (.95, .5), (1.05, 1.0)):
+            for ls, ns in ((1.0, .667), (1.12, .8), (1.22, .667), (1.05, .4)):
                 try:
-                    a = [np.asarray(mk(pv.phonemes_to_ids(p), ls, ns), np.float32).squeeze() for p in P if p]; g = np.zeros(int(.09 * pv.config.sample_rate), np.float32); consider(i, f"phon{k}", np.concatenate(sum([[x, g] for x in a], [])), pv.config.sample_rate)
+                    a = [np.asarray(mk(pv.phonemes_to_ids(p), ls, ns), np.float32).squeeze() for p in P if p]; g = np.zeros(int(.09 * pv.config.sample_rate), np.float32); consider(i, f"{VT}-phon{k}", np.concatenate(sum([[x, g] for x in a], [])), pv.config.sample_rate)
                 except Exception as e: print("fail", i, repr(e)[:160])
-        for _ in range(2): c = list(pv.synthesize(L[i][1], syn_config=SynthesisConfig(speaker_id=C.get("spk"), length_scale=1.05, noise_scale=.7))); consider(i, "respell", np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate)
+        for ls2 in (1.0, 1.1, 1.2): c = list(pv.synthesize(L[i][1], syn_config=SynthesisConfig(speaker_id=C.get("spk") if vn == 0 else None, length_scale=ls2, noise_scale=.7))); consider(i, f"{VT}-respell", np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate)
 KV = {"it": ["im_nicola"], "es": ["em_alex", "em_santa"], "br": ["pm_alex", "pm_santa"], "jp": ["jm_kumo"], "uk": ["bm_george", "bm_fable", "bm_lewis"]}.get(CODE, [])
 if KV:
     from kokoro_onnx import Kokoro
@@ -105,20 +110,20 @@ if KV:
             elif s[j] == "ッ": nx = KANA.get(s[j + 1:j + 3]) or KANA.get(s[j + 1:j + 2]) or ""; o += "ʔ" if nx[:1] in "" else nx[0]; j += 1
             else: o += KANA.get(s[j], s[j]); j += 1
         return o
-    def light(ph):   # Japanese speaker with decent English
+    def light(ph, m_=2):   # Japanese speaker with decent English
         s = ph.replace("͡", "")
         for a, b in [("ɚ", "aː"), ("ɜː", "aː"), ("ᵻ", "i"), ("ɑːɹ", "aː"), ("ɔːɹ", "oː"), ("oːɹ", "oː"), ("ɛɹ", "ea"), ("ɪɹ", "ia"), ("eɪ", "eː"), ("aɪ", "ai"), ("ɔɪ", "oi"), ("oʊ", "oː"), ("aʊ", "aɯ"), ("ɑː", "a"), ("ɔː", "oː"), ("iː", "iː"), ("uː", "ɯː"), ("ʌ", "a"), ("ɐ", "a"), ("æ", "a"), ("ə", "a"), ("ɔ", "o"), ("ɾ", "t"), ("ɹ", "ɾ"), ("l", "ɾ"), ("ɫ", "ɾ"), ("θ", "s"), ("ð", "z"), ("v", "b"), ("ɛ", "e"), ("ɪ", "i"), ("ʊ", "ɯ"), ("g", "ɡ"), ("tʃ", "ʨ"), ("dʒ", "ʥ"), ("ʃ", "ɕ"), ("f", "ɸ")]: s = s.replace(a, b)
         o = ""; V = "aieoɯː"
         for q, ch in enumerate(s):   # a small vowel after a consonant that has none
             o += ch; nx = next((z for z in s[q + 1:] if z not in "ˈˌ"), " ")
-            if ch in "ptkbdɡszɕʨʥmɾɸ" and nx not in V + "j": o += "o" if ch in "td" else "i" if ch in "ʨʥɕ" else "ɯ"
+            if ch in "ptkbdɡszɕʨʥmɾɸ" and nx not in V + "j" and (m_ == 2 or (m_ == 1 and nx in " .,!?" and ch not in "sz")): o += "o" if ch in "td" else "i" if ch in "ʨʥɕ" else "ɯ"
         return o.replace("ˌ", "").replace("ˈ", "")
     for i in IDX:
         for v in KV:
             for sp in (.95, 1.05):
                 try:
                     if CODE == "jp":
-                        consider(i, v + "-kana", *ko.create(jp(L[i][1]), voice=v, speed=sp, is_phonemes=True)); consider(i, v + "-light", *ko.create(" ".join(light(s) for s in en(L[i][0])), voice=v, speed=sp, is_phonemes=True)); consider(i, v + "-en", *ko.create(L[i][0], voice=v, speed=sp, lang="en-us"))
+                        consider(i, v + "-kana", *ko.create(jp(L[i][1]), voice=v, speed=sp, is_phonemes=True)); [consider(i, v + f"-light{m_}", *ko.create(" ".join(light(s, m_) for s in en(L[i][0])), voice=v, speed=sp, is_phonemes=True)) for m_ in (0, 1, 2)]; consider(i, v + "-en", *ko.create(L[i][0], voice=v, speed=sp, lang="en-us"))
                     elif CODE == "uk": consider(i, v, *ko.create(L[i][0], voice=v, speed=sp, lang="en-gb"))
                     else:
                         kin = set("aeioujklmnprstvwxzbdfhɡɪʊəɛɔʃʒŋɲʎθðβɣɾɐˈˌ ,.!?ː") 
@@ -134,12 +139,12 @@ if CODE in ("sco",):
                     P = [[x for x in s if x in v.config.phoneme_id_map] for s in en(txt, vo)]; a = [np.asarray(v.phoneme_ids_to_audio(v.phonemes_to_ids(p), SynthesisConfig(speaker_id=M[sp], length_scale=1.0, noise_scale=.7)), np.float32).squeeze() for p in P if p]; g = np.zeros(1800, np.float32); consider(i, f"{sp}-{vo[6:]}", np.concatenate(sum([[x, g] for x in a], [])), v.config.sample_rate)
                 except Exception as e: print("fail", sp, vo, repr(e)[:160])
 # one speaker for the whole country: the family (voice) with the best total, then the best take per line inside it
-fam = lambda t: "piper" if t.startswith(("phon", "respell")) else t.split("-")[0]
+fam = lambda t: t.split("-")[0]
 tot = {}
 for f in {fam(c[1]) for v_ in keep.values() for c in v_}: tot[f] = float(np.mean([max([c[0] for c in v_ if fam(c[1]) == f] or [-9]) for v_ in keep.values()]))
 best = max(tot, key=tot.get); print("voices:", {k: round(v, 2) for k, v in tot.items()}, "->", best)
 for i, v_ in keep.items():
-    b = max([c for c in v_ if fam(c[1]) == best], key=lambda c: c[0]); sf.write(f"{O}/auto_{i}.wav", b[4], b[5]); S[str(i)] = {"id": L[i][2] if len(L[i]) > 2 else None, "say": L[i][0], "tag": b[1], "native": b[2], "wer": b[3], "voice": best}; print("BEST", i, S[str(i)], flush=True)
+    b = max([c for c in v_ if fam(c[1]) == best], key=lambda c: c[0]); sf.write(f"{O}/auto_{i}.wav", b[4], b[5]); S[str(i)] = {"id": L[i][2] if len(L[i]) > 2 else None, "say": L[i][0], "tag": b[1], "native": b[2], "wer": b[3], "voice": best}; S[str(i)]["heard"] = b[6]; print("BEST", i, S[str(i)], flush=True); [print("     ", round(q[0], 2), q[1], q[2], q[3], q[6]) for q in sorted(v_, key=lambda q: -q[0])[:4]]
     for f in tot:
         if f != best and len(tot) > 1: q = max([c for c in v_ if fam(c[1]) == f] or [None], key=lambda c: c[0] if c else -9); q and sf.write(f"{O}/alt-{f}_{i}.wav", q[4], q[5])
 json.dump(S, open(f"{O}/scores.json", "w"), indent=1, ensure_ascii=False)
