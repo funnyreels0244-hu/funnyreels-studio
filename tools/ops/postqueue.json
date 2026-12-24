@@ -1050,8 +1050,8 @@
    "date": "2026-12-25",
    "time": "18:00",
    "slug": "xmas_santanames",
-   "status": "scheduled buffer:6b2b6edaa7f3c17585c5ac81",
-   "note": "Asem yes, Dec 24 8:00 AM (voice)."
+   "status": "approved_waiting_for_buffer_slot draft:6b2b6edaa7f3c17585c5ac81",
+   "note": "Asem yes, Dec 24 8:00 AM. Buffer IG queue full (10); Claude schedules it after the noon post frees a slot."
   },
   {
    "pf": "yt",
