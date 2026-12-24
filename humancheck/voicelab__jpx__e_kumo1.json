@@ -1,0 +1,12 @@
+{
+ "folder": "media/voicelab/jpx/e_kumo1",
+ "n": 3,
+ "mean": 4.22,
+ "min": 4.157,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.157,
+  "line01.wav": 4.252,
+  "line02.wav": 4.25
+ }
+}

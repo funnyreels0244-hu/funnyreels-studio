@@ -1,0 +1,12 @@
+{
+ "folder": "media/voicelab/jpx/d_puck6",
+ "n": 3,
+ "mean": 4.335,
+ "min": 4.266,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.266,
+  "line01.wav": 4.357,
+  "line02.wav": 4.382
+ }
+}

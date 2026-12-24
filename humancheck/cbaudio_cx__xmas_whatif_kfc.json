@@ -1,0 +1,21 @@
+{
+ "folder": "media/cbaudio_cx/xmas_whatif_kfc",
+ "n": 12,
+ "mean": 4.161,
+ "min": 3.527,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.175,
+  "line01.wav": 4.276,
+  "line02.wav": 4.359,
+  "line03.wav": 4.179,
+  "line04.wav": 4.349,
+  "line05.wav": 3.527,
+  "line06.wav": 3.908,
+  "line07.wav": 4.178,
+  "line08.wav": 4.101,
+  "line09.wav": 4.412,
+  "line10.wav": 4.148,
+  "line11.wav": 4.323
+ }
+}

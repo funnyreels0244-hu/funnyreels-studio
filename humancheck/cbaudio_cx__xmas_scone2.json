@@ -1,0 +1,22 @@
+{
+ "folder": "media/cbaudio_cx/xmas_scone2",
+ "n": 13,
+ "mean": 4.304,
+ "min": 3.822,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.135,
+  "line01.wav": 4.447,
+  "line02.wav": 4.341,
+  "line03.wav": 4.481,
+  "line04.wav": 4.258,
+  "line05.wav": 4.493,
+  "line06.wav": 4.391,
+  "line07.wav": 4.272,
+  "line08.wav": 4.497,
+  "line09.wav": 3.86,
+  "line10.wav": 4.476,
+  "line11.wav": 4.479,
+  "line12.wav": 3.822
+ }
+}

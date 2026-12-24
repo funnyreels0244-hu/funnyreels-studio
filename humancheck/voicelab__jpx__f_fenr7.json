@@ -1,0 +1,12 @@
+{
+ "folder": "media/voicelab/jpx/f_fenr7",
+ "n": 3,
+ "mean": 4.33,
+ "min": 4.305,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.305,
+  "line01.wav": 4.35,
+  "line02.wav": 4.337
+ }
+}

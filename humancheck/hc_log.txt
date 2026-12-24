@@ -1,16 +1,24 @@
 Downloading: "https://github.com/tarepan/SpeechMOS/zipball/v1.2.0" to /home/runner/.cache/torch/hub/v1.2.0.zip
 Downloading: "https://github.com/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt" to /home/runner/.cache/torch/hub/checkpoints/utmos22_strong_step7459_v1.pt
-media/voicelab/wed_r1/final/cur: mean MOS 3.952 min 3.318 n=6 below3.5=1
-media/voicelab/wed_r1/final/idx: mean MOS 2.966 min 1.34 n=6 below3.5=4
-media/voicelab/wed_r1/final/qvc: mean MOS 3.639 min 2.937 n=6 below3.5=3
-media/voicelab/wed_r1/final/cbx: mean MOS 3.457 min 2.582 n=6 below3.5=2
-media/voicelab/wed_r2/final/idx50: mean MOS 3.645 min 2.433 n=6 below3.5=2
-media/voicelab/wed_r2/final/idx25: mean MOS 3.687 min 2.119 n=6 below3.5=2
+media/voicelab/jpx/a_now: mean MOS 4.316 min 4.263 n=3 below3.5=0
+media/voicelab/jpx/b_mich6: mean MOS 4.257 min 4.185 n=3 below3.5=0
+media/voicelab/jpx/c_fenr5: mean MOS 4.314 min 4.261 n=3 below3.5=0
+media/voicelab/jpx/d_puck6: mean MOS 4.335 min 4.266 n=3 below3.5=0
+media/voicelab/jpx/e_kumo1: mean MOS 4.22 min 4.157 n=3 below3.5=0
+media/voicelab/jpx/f_fenr7: mean MOS 4.33 min 4.305 n=3 below3.5=0
+media/cbaudio_cx/xmas_whatif_kfc: mean MOS 4.161 min 3.527 n=12 below3.5=0
+media/cbaudio_cx/xmas_carolbells: mean MOS 4.217 min 3.969 n=10 below3.5=0
+media/cbaudio_cx/ny_sofa: mean MOS 4.102 min 3.38 n=11 below3.5=1
+media/cbaudio_cx/xmas_scone2: mean MOS 4.304 min 3.822 n=13 below3.5=0
 
 RANKING (predicted human naturalness, 1-5):
-  3.95  media/voicelab/wed_r1/final/cur  (n=6, worst=3.318)
-  3.69  media/voicelab/wed_r2/final/idx25  (n=6, worst=2.119)
-  3.65  media/voicelab/wed_r2/final/idx50  (n=6, worst=2.433)
-  3.64  media/voicelab/wed_r1/final/qvc  (n=6, worst=2.937)
-  3.46  media/voicelab/wed_r1/final/cbx  (n=6, worst=2.582)
-  2.97  media/voicelab/wed_r1/final/idx  (n=6, worst=1.34)
+  4.33  media/voicelab/jpx/d_puck6  (n=3, worst=4.266)
+  4.33  media/voicelab/jpx/f_fenr7  (n=3, worst=4.305)
+  4.32  media/voicelab/jpx/a_now  (n=3, worst=4.263)
+  4.31  media/voicelab/jpx/c_fenr5  (n=3, worst=4.261)
+  4.30  media/cbaudio_cx/xmas_scone2  (n=13, worst=3.822)
+  4.26  media/voicelab/jpx/b_mich6  (n=3, worst=4.185)
+  4.22  media/voicelab/jpx/e_kumo1  (n=3, worst=4.157)
+  4.22  media/cbaudio_cx/xmas_carolbells  (n=10, worst=3.969)
+  4.16  media/cbaudio_cx/xmas_whatif_kfc  (n=12, worst=3.527)
+  4.10  media/cbaudio_cx/ny_sofa  (n=11, worst=3.38)

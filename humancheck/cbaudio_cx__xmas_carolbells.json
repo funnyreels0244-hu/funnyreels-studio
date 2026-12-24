@@ -1,0 +1,19 @@
+{
+ "folder": "media/cbaudio_cx/xmas_carolbells",
+ "n": 10,
+ "mean": 4.217,
+ "min": 3.969,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.287,
+  "line01.wav": 3.969,
+  "line02.wav": 4.223,
+  "line03.wav": 4.086,
+  "line04.wav": 4.152,
+  "line05.wav": 4.409,
+  "line06.wav": 4.405,
+  "line07.wav": 4.009,
+  "line08.wav": 4.334,
+  "line09.wav": 4.293
+ }
+}

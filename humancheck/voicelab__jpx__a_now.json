@@ -1,0 +1,12 @@
+{
+ "folder": "media/voicelab/jpx/a_now",
+ "n": 3,
+ "mean": 4.316,
+ "min": 4.263,
+ "below_3_5": [],
+ "scores": {
+  "line00.wav": 4.286,
+  "line01.wav": 4.263,
+  "line02.wav": 4.401
+ }
+}

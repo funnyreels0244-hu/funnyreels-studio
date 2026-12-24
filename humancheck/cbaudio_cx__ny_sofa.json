@@ -1,0 +1,22 @@
+{
+ "folder": "media/cbaudio_cx/ny_sofa",
+ "n": 11,
+ "mean": 4.102,
+ "min": 3.38,
+ "below_3_5": [
+  "line00.wav"
+ ],
+ "scores": {
+  "line00.wav": 3.38,
+  "line01.wav": 4.393,
+  "line02.wav": 3.676,
+  "line03.wav": 4.354,
+  "line04.wav": 4.131,
+  "line05.wav": 4.436,
+  "line06.wav": 3.893,
+  "line07.wav": 4.332,
+  "line08.wav": 3.706,
+  "line09.wav": 4.419,
+  "line10.wav": 4.398
+ }
+}
