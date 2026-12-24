@@ -1,0 +1,35 @@
+{
+ "0": {
+  "id": "ny_grapes:10",
+  "say": "twelve bells is cute. we ring a hundred and eight.",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.11
+  ],
+  "heard": "12 Bells is cute. We ring a hundred and eight."
+ },
+ "3": {
+  "id": "ny_bells:6",
+  "say": "a hundred and seven. you're clean.",
+  "tag": "light0 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.33
+  ],
+  "heard": "A hundred and seven you're clean."
+ },
+ "8": {
+  "id": "xmas_whatif_kfc:5",
+  "say": "all of them.",
+  "tag": "light0 x1.0",
+  "native": 100,
+  "wer": [
+   0.67,
+   0.67
+  ],
+  "heard": "All Abzem."
+ }
+}
