@@ -193,7 +193,7 @@
    "at": "2026-12-24T20:55:00Z",
    "plain": "Everything due tonight and tomorrow is loaded and working, and the Coke Santa video is fixed.",
    "doing": "next check 6:22 PM ET, right after the 6 PM posts",
-   "last": "3 of 3 posts due so far are public, none twice. YouTube answered this time: tonight's chicken video, Iceland and heist part 1 are processed with the right publish times. Buffer read live: 21 posts scheduled, 0 errors. 4 files in Buffer match the newest renders. Coke Santa: blank card gone, wrong line changed. Emergency off.",
+   "last": "3 of 3 posts due so far are public, none twice. YouTube answered this time: tonight's chicken video, Iceland and heist part 1 are processed with the right publish times. Buffer read live: 22 posts scheduled, 0 errors. 4 files in Buffer match the newest renders. Coke Santa: blank card gone, wrong line changed. Emergency off.",
    "needs_asem": "Before 6 PM tonight: switch off the scheduled task 'Make YouTube Japan chicken video public'. It still points at the old copy. The new one goes public by itself.",
    "screen": [
     "10 AM, noon, 1 PM: all public, none twice",
