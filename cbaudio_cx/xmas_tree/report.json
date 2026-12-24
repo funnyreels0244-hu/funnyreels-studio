@@ -1,0 +1,98 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "lv": "am_liam",
+  "ee": "am_puck",
+  "de": "am_fenrir"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "lv",
+   "text": "ME! Estonia, get off my tree!",
+   "heard": "Me, Estonia, get off my tree.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 14.6,
+   "audio_s": 2.86,
+   "kept": true
+  },
+  {
+   "i": 1,
+   "who": "ee",
+   "text": "Your tree? Tallinn claims 1441. You're 69 years late.",
+   "heard": "Your tree, Tolling claims 1441, you're 69 years late.  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //  //",
+   "wer": 0.077,
+   "liveliness": 9.3,
+   "cpu_s": 10.1,
+   "audio_s": 4.86,
+   "kept": true
+  },
+  {
+   "i": 2,
+   "who": "lv",
+   "text": "Riga claims 1510. And we have a PLAQUE!",
+   "heard": "Riga claims 15-10 and we have a plaque.",
+   "wer": 0.0,
+   "liveliness": 9.7,
+   "cpu_s": 22.8,
+   "audio_s": 2.7,
+   "kept": true
+  },
+  {
+   "i": 3,
+   "who": "ee",
+   "text": "Cute. The story says you set it on FIRE.",
+   "heard": "Cute. The story says you set it on fire.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 7.0,
+   "audio_s": 3.06,
+   "kept": true
+  },
+  {
+   "i": 4,
+   "who": "lv",
+   "text": "...it was a festive fire, bro.",
+   "heard": "It was a festive fire, bro.",
+   "wer": 0.0,
+   "liveliness": 8.5,
+   "cpu_s": 4.7,
+   "audio_s": 1.9,
+   "kept": true
+  },
+  {
+   "i": 5,
+   "who": "de",
+   "text": "Latvia, even YOUR historian says NEITHER of you.",
+   "heard": "Latvia, even your historian says neither of you.",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 9.8,
+   "audio_s": 2.9,
+   "kept": true
+  },
+  {
+   "i": 6,
+   "who": "ee",
+   "text": "Then WHO?!",
+   "heard": "Then who?",
+   "wer": 0.0,
+   "liveliness": 8.8,
+   "cpu_s": 16.4,
+   "audio_s": 1.3
+  },
+  {
+   "i": 7,
+   "who": "de",
+   "text": "Probably Germany. So this tree belongs to...",
+   "heard": "Probably Germany, so this tree belongs to",
+   "wer": 0.0,
+   "liveliness": 9.5,
+   "cpu_s": 6.5,
+   "audio_s": 2.9,
+   "kept": true
+  }
+ ],
+ "flagged": []
+}

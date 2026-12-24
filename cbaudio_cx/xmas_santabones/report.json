@@ -1,0 +1,119 @@
+{
+ "engine": "turbo",
+ "voices": {
+  "tr": "am_eric",
+  "it": "am_michael",
+  "fi": "am_onyx"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "tr",
+   "text": "Italy. Give back Santa.",
+   "heard": "Italy. Give back Santa.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 16.6,
+   "audio_s": 1.94,
+   "kept": true
+  },
+  {
+   "i": 1,
+   "who": "it",
+   "text": "Give back? We RESCUED him. In 1087.",
+   "heard": "Give back we rescued him in 1087.",
+   "wer": 0.0,
+   "liveliness": 7.4,
+   "cpu_s": 9.7,
+   "audio_s": 2.9
+  },
+  {
+   "i": 2,
+   "who": "tr",
+   "text": "He was bishop of Myra. That's TURKEY.",
+   "heard": "He was Bishop of Myra. That's Turkey.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 6.8,
+   "audio_s": 2.66,
+   "kept": true
+  },
+  {
+   "i": 3,
+   "who": "it",
+   "text": "And we built him a gorgeous basilica.",
+   "heard": "and we built him a gorgeous basilica.",
+   "wer": 0.0,
+   "liveliness": 9.0,
+   "cpu_s": 8.6,
+   "audio_s": 2.42
+  },
+  {
+   "i": 4,
+   "who": "tr",
+   "text": "Our archaeologists say you maybe took the WRONG remains.",
+   "heard": "Our archaeologists say you maybe took the wrong remains.",
+   "wer": 0.0,
+   "liveliness": 9.5,
+   "cpu_s": 7.6,
+   "audio_s": 3.22,
+   "kept": true
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "text": "The WHAT?",
+   "heard": "The what?",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 4.7,
+   "audio_s": 1.38,
+   "kept": true
+  },
+  {
+   "i": 6,
+   "who": "tr",
+   "text": "And in 2024, we found maybe his original tomb.",
+   "heard": "And in 2024, we found maybe his original tomb.",
+   "wer": 0.0,
+   "liveliness": 10.0,
+   "cpu_s": 7.7,
+   "audio_s": 3.46,
+   "kept": true
+  },
+  {
+   "i": 7,
+   "who": "fi",
+   "text": "ORDER! Ruling: Santa's not Italian. Or Turkish.",
+   "heard": "Order. Ruling. Santa's not Italian. Or Turkish.",
+   "wer": 0.0,
+   "liveliness": 6.6,
+   "cpu_s": 8.9,
+   "audio_s": 3.76,
+   "kept": true
+  },
+  {
+   "i": 8,
+   "who": "fi",
+   "text": "Official hometown? Finland. He's mine.",
+   "heard": "Official hometown Finland. He's mine.",
+   "wer": 0.0,
+   "liveliness": 6.7,
+   "cpu_s": 6.8,
+   "audio_s": 2.64,
+   "kept": true
+  },
+  {
+   "i": 9,
+   "who": "it",
+   "text": "Finland. Give back Santa.",
+   "heard": "Finland, give back Santa.",
+   "wer": 0.0,
+   "liveliness": 9.4,
+   "cpu_s": 6.1,
+   "audio_s": 2.22,
+   "kept": true
+  }
+ ],
+ "flagged": []
+}
