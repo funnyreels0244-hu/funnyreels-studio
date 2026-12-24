@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T05:03:36Z",
+ "updated": "2026-12-24T05:23:32Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -171,17 +171,17 @@
    ]
   },
   "backup": {
-   "at": "2026-12-24T02:24:33Z",
-   "doing": "next check 12:22 AM ET",
+   "at": "2026-12-24T05:23:32Z",
+   "doing": "next check 3:22 AM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "Dec 23 IG/YT/TT all marked posted; IG verified live, no dupes",
-    "Actions: buffer ok; cb3drender2 sample rerun done 02:23Z",
-    "Dec 24-26 renders all on media/cc2",
-    "YT scone1/yulelads: upload task fires 08:12Z",
-    "7 new videos held (Asem, end of week)",
-    "halt off"
+    "all workers last run OK",
+    "Actions OK (1 3D fail, rerun passed)",
+    "Dec 23: YT 3, IG 2, TT 1 posted",
+    "Dec 24-26 renders all on media",
+    "no failed or held posts",
+    "emergency: off"
    ]
   },
   "growthlab": {
