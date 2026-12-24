@@ -1,10 +1,10 @@
 {
  "slug": "xmas_santanames",
- "seconds": 19.9,
+ "seconds": 18.2,
  "passed": false,
  "skills": {
   "words": "fail",
-  "accent": "pass",
+  "accent": "fail",
   "voice": "pass",
   "sound": "pass",
   "pace": "pass",
@@ -17,44 +17,62 @@
  "fix_list": [
   {
    "skill": "words",
-   "from": 3.6,
-   "to": 5.2,
+   "from": 2.5,
+   "to": 4.9,
+   "line": 1,
+   "problem": "the voice says it unclearly: \"pair no-el!\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 4.9,
+   "to": 4.9,
    "line": 2,
    "problem": "the voice says it unclearly: \"vye-nahkts-mahn!\"",
    "fix": "re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 7.5,
-   "to": 8.0,
-   "line": null,
-   "problem": "Hamburger clips through USA's right side/body.",
-   "fix": "Adjust the burger's position so it does not intersect with the character's body.",
-   "blocks": true
-  },
-  {
-   "skill": "story",
-   "from": 8.8,
-   "to": 10.9,
+   "skill": "accent",
+   "from": 8.6,
+   "to": 10.1,
    "line": 4,
-   "problem": "people may swipe here (85%): history lesson with Germany and Hamburg, total snooze fest",
-   "fix": "Hamburg invented him, loser!",
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: American and american",
+   "fix": "new GERMANY voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 15.7,
-   "to": 17.4,
+   "from": 8.6,
+   "to": 10.1,
+   "line": 4,
+   "problem": "people may swipe here (45%): It drops a geography history fact too early and feels like a boring school lecture.",
+   "fix": "Hamburgers literally came from Germany!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 10.5,
+   "to": 17.5,
+   "line": null,
+   "problem": "The Netherlands countryball has the wrong flag colors (red-white-red like Austria instead of red-white-blue for the Netherlands).",
+   "fix": "Change the bottom stripe of the Dutch countryball to blue.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 14.2,
+   "to": 15.6,
    "line": 7,
-   "problem": "doesn't make sense: New Amsterdam drop is way too random, feels like school.",
+   "problem": "doesn't make sense: Switching to New Amsterdam feels like a random history lesson out of nowhere.",
    "fix": "rewrite this line",
    "blocks": false
   },
   {
    "skill": "ending",
-   "from": 18.0,
-   "to": 19.9,
+   "from": 16.3,
+   "to": 18.2,
    "line": 8,
    "problem": "it just stops",
    "fix": "end on a reaction that leads back to the first shot",
@@ -64,24 +82,31 @@
  "characters": {
   "us": {
    "name": "USA",
-   "lines": 3,
+   "lines": 4,
    "recognised": 1.0,
-   "accent": 9.3,
+   "accent": 9.6,
+   "human": 9.9
+  },
+  "fr": {
+   "name": "FRANCE",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 9.0,
    "human": 9.5
   },
   "de": {
    "name": "GERMANY",
    "lines": 2,
-   "recognised": 1.0,
-   "accent": 6.5,
-   "human": 7.2
+   "recognised": 0.5,
+   "accent": 9.2,
+   "human": 9.8
   },
   "nl": {
    "name": "NETHERLANDS",
    "lines": 2,
    "recognised": 1.0,
-   "accent": 7.5,
-   "human": 8.5
+   "accent": 8.2,
+   "human": 9.5
   }
  },
  "lines": [
@@ -95,10 +120,10 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "American",
+     "Dutch"
     ],
-    "accent": 9.0,
+    "accent": 8.5,
     "human": 9.5,
     "fits": 9.0
    }
@@ -107,132 +132,148 @@
    "i": 1,
    "who": "fr",
    "text": "PÈRE NOËL!",
-   "t0": 2.94,
-   "t1": 3.62,
-   "heard": 0.67,
-   "wer": null,
-   "voice": null
+   "t0": 2.48,
+   "t1": 4.9,
+   "heard": 0.0,
+   "wer": 0.67,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
   },
   {
    "i": 2,
    "who": "de",
    "text": "WEIHNACHTSMANN!",
-   "t0": 3.62,
-   "t1": 5.24,
+   "t0": 4.9,
+   "t1": 4.9,
    "heard": 0.0,
    "wer": 1.0,
    "voice": {
     "heard": [
-     "german",
-     "none"
+     "German",
+     "German"
     ],
-    "accent": 5.5,
-    "human": 6.0,
-    "fits": 6.5
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 3,
    "who": "us",
    "text": "Nope! Santa's AMERICAN! Like hamburgers!",
-   "t0": 5.24,
-   "t1": 8.12,
+   "t0": 4.9,
+   "t1": 7.9,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "American",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
   },
   {
    "i": 4,
    "who": "de",
    "text": "HAMBURG. Germany. Nice try.",
-   "t0": 8.76,
-   "t1": 10.92,
+   "t0": 8.56,
+   "t1": 10.08,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "german",
-     "german"
+     "American",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 5,
    "who": "nl",
    "text": "Also, Santa is DUTCH.",
-   "t0": 11.72,
-   "t1": 13.38,
+   "t0": 10.58,
+   "t1": 11.84,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "dutch",
-     "dutch"
+     "Dutch",
+     "Dutch"
     ],
-    "accent": 7.5,
-    "human": 8.5,
-    "fits": 8.5
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
    "i": 6,
    "who": "us",
    "text": "No! He's from NEW YORK!",
-   "t0": 13.76,
-   "t1": 15.16,
+   "t0": 12.22,
+   "t1": 13.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "American",
      "american"
     ],
-    "accent": 9.5,
-    "human": 9.5,
-    "fits": 8.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 7,
    "who": "nl",
    "text": "New AMSTERDAM. You're welcome.",
-   "t0": 15.68,
-   "t1": 17.42,
+   "t0": 14.16,
+   "t1": 15.58,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "dutch",
-     "dutch"
+     "Dutch",
+     "Dutch"
     ],
-    "accent": 7.5,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 8,
    "who": "us",
    "text": "...fine. What's his REAL name?",
-   "t0": 18.04,
-   "t1": 19.44,
+   "t0": 16.32,
+   "t1": 17.76,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "American",
      "american"
     ],
-    "accent": 9.5,
-    "human": 9.5,
-    "fits": 8.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   }
  ],
- "loudness": -14.3,
- "peak": -2.2,
+ "loudness": -14.2,
+ "peak": -2.4,
  "model": "gemini-3.5-flash-lite"
 }
