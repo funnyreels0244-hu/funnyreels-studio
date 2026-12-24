@@ -1,0 +1,56 @@
+{
+ "6": {
+  "id": "xmas_whatif_kfc:1",
+  "say": "hands off! that's japan's christmas dinner!",
+  "tag": "jm_kumo-kana",
+  "native": 0.995,
+  "wer": 0.25,
+  "voice": "jm_kumo",
+  "heard": "Hanzo Ofu. That's Japan's Christmas dinner."
+ },
+ "7": {
+  "id": "xmas_whatif_kfc:2",
+  "say": "people book it weeks ahead! one ad did that. one!",
+  "tag": "jm_kumo-en",
+  "native": 0.0,
+  "wer": 0.1,
+  "voice": "jm_kumo",
+  "heard": "People book it weeks ahead.  One odd did that one."
+ },
+ "8": {
+  "id": "xmas_whatif_kfc:5",
+  "say": "all of them.",
+  "tag": "jm_kumo-en",
+  "native": 0.0,
+  "wer": 0.0,
+  "voice": "jm_kumo",
+  "heard": "All of them."
+ },
+ "9": {
+  "id": "xmas_whatif_kfc:7",
+  "say": "nope. enjoy your empty table!",
+  "tag": "jm_kumo-kana",
+  "native": 0.096,
+  "wer": 0.0,
+  "voice": "jm_kumo",
+  "heard": "Nope, enjoy your empty table."
+ },
+ "10": {
+  "id": "xmas_whatif_kfc:8",
+  "say": "and they don't fit in my tiny oven anyway.",
+  "tag": "jm_kumo-light0",
+  "native": 0.377,
+  "wer": 0.111,
+  "voice": "jm_kumo",
+  "heard": "and they don't fit in my tiny oven anywhere."
+ },
+ "11": {
+  "id": "xmas_whatif_kfc:10",
+  "say": "pre-orders only. booked weeks ago.",
+  "tag": "jm_kumo-en",
+  "native": 0.0,
+  "wer": 0.0,
+  "voice": "jm_kumo",
+  "heard": "pre-orders only, booked weeks ago."
+ }
+}
