@@ -61,3 +61,10 @@ When you update your entry in tools/ops/village.json, ALSO fill (short lines, ho
 ## CHRISTMAS PASS BAR (Asem, Dec 20)
 - For the Christmas week videos (slugs xmas_*), the pass bar is 8.5, not 9.5. The 9.5 debate gate does not block xmas_* posts that scored 8.5+ and passed Claude's frame check + listen.
 - Old 2D Country Court cases (golf, pastaappeal, croissantappeal, fakenames, etc.) are retired or held: never ask Asem about them again.
+
+## ALARM RULE (Dec 24, after three broken YouTube uploads sat unfixed from 3:43 AM)
+What happened: the YouTube Tower saw the broken uploads and wrote a note. Backup read the note at 6:22 AM and called it false, because a "private" answer (oEmbed 403) looked fine. Private is not proof that a file works.
+1. Every worker: if you find something broken that you can't fix in the same run, don't just write a note. Start "Funnyreels Backup house" with fire_trigger and put "ALARM from <you>: <what, when it's due, proof, what you tried>" in the text.
+2. Backup: another worker's alarm or warning is TRUE until you prove it wrong with the real thing. For YouTube the only proof is uploadStatus "processed" plus a real length, read with account "funnyreels". 403, "private", an id, or a used-up allowance prove nothing. If you can't prove it, treat it as broken, fix it, and if it is due within 24 hours and still not fixed, make the first line of your final message "ACTION NEEDED: ..." so it reaches Asem's phone.
+3. Nobody writes "done", "verified" or "0 problems" while a warning in village.json is still unanswered.
+4. village.json: every worker also writes "plain": one simple sentence about what it's doing, with no ids or codes.
