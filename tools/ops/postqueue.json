@@ -1216,7 +1216,7 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "tt_heist (scone1+scone2+santanames, 74 s)",
-   "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
+   "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4", "todo": "2026-12-24 backup: the France line at 9.1 to 10.2 s ('as France, I respect this') is hard to understand here too. When the new heist part 1 is ready, rebuild this cut with it. If it is not rebuilt, the booked file still goes out.",
    "note": "Asem yes, Dec 24 8:00 AM (voice)."
   }
  ],
