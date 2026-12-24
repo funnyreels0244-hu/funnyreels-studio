@@ -42,10 +42,10 @@ jobs:
           for t in 1 2 3; do STAGE=qwen /tmp/a/bin/python tools/accent/make2.py && break; sleep 30; done; rm -rf /tmp/a ~/.cache/huggingface; ls /tmp/a2/$CODE
       - name: save clips
         run: |
-          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; cp -r /tmp/a2 /tmp/keep || exit 0
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; rm -rf /tmp/keep; cp -r /tmp/a2 /tmp/keep || exit 0
           for i in 1 2 3 4 5 6 7 8; do
             git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/${{ inputs.out }} && cp -r /tmp/keep/. voicelab/${{ inputs.out }}/
-            git add voicelab && git commit -qm "accent lab 2 clips $CODE" && git push -q origin media && echo PUSHED && exit 0; sleep $((5+RANDOM%12)); done; true
+            git add voicelab && git commit -qm "accent lab 2 clips $CODE" && git push -q origin media && git checkout -q -f $GITHUB_SHA && echo PUSHED && exit 0; sleep $((5+RANDOM%12)); done; true
           git checkout -q -f $GITHUB_SHA
       - name: judge
         if: ${{ inputs.lines == '' }}
@@ -55,7 +55,7 @@ jobs:
           /tmp/j/bin/python tools/accent/judge2.py
       - if: always()
         run: |
-          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; cp -r /tmp/a2 /tmp/keep || exit 0
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; rm -rf /tmp/keep; cp -r /tmp/a2 /tmp/keep || exit 0
           for i in 1 2 3 4 5 6 7 8; do
             git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/${{ inputs.out }} && cp -r /tmp/keep/. voicelab/${{ inputs.out }}/
             git add voicelab && git commit -qm "accent lab 2 $CODE" && git push -q origin media && echo PUSHED && exit 0; sleep $((5+RANDOM%12)); done; exit 1
