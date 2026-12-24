@@ -1,0 +1,1878 @@
+{
+ "lines": 156,
+ "not_understood": 8,
+ "results": [
+  {
+   "slug": "xmas_yulelads",
+   "line": 0,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 0.95,
+   "want": "iceland! your santas are under arrest. all thirteen of them!",
+   "heard": [
+    "Iceland, your Santas are under arrest all 13 of them.",
+    "Iceland, your Santas are under arrest all 13 of dem."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 1,
+   "who": "is",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.83,
+   "want": "arrest?! those are my yule lads!",
+   "heard": [
+    "Arrest those are my U-Lads.",
+    "Rest those are my Yule lads."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 2,
+   "who": "dk",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.86,
+   "want": "charges! spoon licker, door slammer, sausage swiper!",
+   "heard": [
+    "charges spoon liquor door slammers sausage swiper",
+    "charges spoon licker door slammer sausage viper"
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 3,
+   "who": "is",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...they're just hungry, bro.",
+   "heard": [
+    "They're just hungry bro.",
+    "They're just hungry bro"
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 4,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "and naughty kids get a rotten potato in their shoe!",
+   "heard": [
+    "And naughty kids get a rotten potato in their shoe.",
+    "and naughty kids get a rotten potato in their shoe."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 5,
+   "who": "is",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...it's a very nice potato, honestly.",
+   "heard": [
+    "It's a very nice potato honestly.",
+    "It's a very nice potato honestly."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 6,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "scaring kids with them literally got banned!",
+   "heard": [
+    "Scaring kids with them literally got banned.",
+    "Scouring kids with them literally got banned."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 7,
+   "who": "is",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "that wasn't the lads. that was their mom. she hunts naughty kids!",
+   "heard": [
+    "That wasn't the lads that was their mom she hunts naughty kids.",
+    "That wasn't the lads that was their mom she hunts naughty kids."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 8,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...ruling: the lads go free. nobody tell their mom.",
+   "heard": [
+    "Ruling, the lads go free nobody tell their mom.",
+    "Ruling, the lads go free nobody tell their mom."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 9,
+   "who": "is",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "deal! oh, and their cat goes after anyone without new clothes for christmas.",
+   "heard": [
+    "Deal, oh, and their cat goes after any one without new clothes for Christmas.",
+    "Deal, oh, and their cat goes after anyone without new clothes for Christmas."
+   ]
+  },
+  {
+   "slug": "xmas_yulelads",
+   "line": 10,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...iceland, is this sweater new enough?",
+   "heard": [
+    "Iceland is this sweater new enough.",
+    "Iceland is this sweater new enough?"
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 0,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "scotland robbed my church on christmas!",
+   "heard": [
+    "Scotland robbed my church on Christmas.",
+    "Scotland robbed my church on Christmas."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 1,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "my rock! you stole it first!",
+   "heard": [
+    "My rock you stole it first.",
+    "My rock you stole at first."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 2,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "a policeman walked right up to you!",
+   "heard": [
+    "A policeman walked right up to you.",
+    "A policeman walked right up to you."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 3,
+   "who": "sco",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.8,
+   "want": "aye. so we told him we were on a date!",
+   "heard": [
+    "I saw we told him we were on a date.",
+    "Ayesowe told him we were on a date."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 4,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...as france, i respect this.",
+   "heard": [
+    "As France I respect this.",
+    "As France, I respect this."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 5,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "just give me my rock.",
+   "heard": [
+    "Just give me my rock.",
+    "Just give me my rock."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 6,
+   "who": "sco",
+   "verdict": "check by ear: has a number",
+   "score": 0.71,
+   "want": "...aye, about that. it's in two bits.",
+   "heard": [
+    "I aboot that it's in two bits.",
+    "I aboot that it's in 2 bits."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 7,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "you broke it!",
+   "heard": [
+    "You broke it.",
+    "You broke it!"
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 8,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "ruling! nobody goes to jail. scotland wins!",
+   "heard": [
+    "Ruling, nobody goes to jail Scotland wins.",
+    "Ruling, nobody goes to jail Scotland wins."
+   ]
+  },
+  {
+   "slug": "xmas_scone1",
+   "line": 9,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i appeal! tomorrow, you pay for what you did!",
+   "heard": [
+    "I appeal tomorrow you pay for what you did.",
+    "I appeal, tomorrow, you pay for what you did."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 0,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "scotland stole my royal rock on christmas. i appeal!",
+   "heard": [
+    "Scotland stole my Royal Rock on Christmas-eye appeal.",
+    "Scotland stole my Royal Rock on Christmas I appeal."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 1,
+   "who": "sco",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.83,
+   "want": "i gave it back, ya numpty!",
+   "heard": [
+    "I gave it back, you numpy.",
+    "I gave it back you numpty."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 2,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "exactly. so it's mine.",
+   "heard": [
+    "exactly so it's mine.",
+    "Exactly so it's mine."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 3,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "ruling! scotland wins!",
+   "heard": [
+    "Ruling Scotland wins.",
+    "Ruling Scotland wins."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 4,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "what? i haven't even started!",
+   "heard": [
+    "What I haven't even started.",
+    "What I haven't even started."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 5,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...cheers, mate.",
+   "heard": [
+    "Cheers mate",
+    "Chair's mate"
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 6,
+   "who": "en",
+   "verdict": "check by ear: has a number",
+   "score": 0.74,
+   "want": "objection! you two have been best mates since twelve ninety five!",
+   "heard": [
+    "Objection, U2 have been best mates since 1295.",
+    "Objection, you too have been best mates since 1295."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 7,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...we were young.",
+   "heard": [
+    "We were young",
+    "We were young."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 8,
+   "who": "sco",
+   "verdict": "check by ear: has a number",
+   "score": 0.84,
+   "want": "and you gave me the rock, pal. in nineteen ninety six!",
+   "heard": [
+    "and you gave me the rock, pal in 1996.",
+    "And you gave me the rock Pal in 1996."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 9,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...i was being polite.",
+   "heard": [
+    "I was being polite.",
+    "I was being polite."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 10,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "final ruling! england only gets it for coronations!",
+   "heard": [
+    "Final ruling, England only gets it for coronations.",
+    "Final ruling, England only gets it for coronations."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 11,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "go on then, pal. appeal again.",
+   "heard": [
+    "Go on then pal, appeal again.",
+    "Go on then pal, appeal again."
+   ]
+  },
+  {
+   "slug": "xmas_scone2",
+   "line": 12,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i appeal!",
+   "heard": [
+    "I appeal",
+    "I appeal."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "coca-cola made santa claus red!",
+   "heard": [
+    "Coca-Cola made Santa Claus red",
+    "Coca-Cola made Santa Claus red."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 1,
+   "who": "de",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "objection! my guy did it before!",
+   "heard": [
+    "Objection, my guy did it before.",
+    "Objection my guy did it before"
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "one guy? doesn't count, man.",
+   "heard": [
+    "One guy doesn't count, man.",
+    "One guy doesn't count, man."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 3,
+   "who": "de",
+   "verdict": "check by ear: has a number",
+   "score": 0.75,
+   "want": "nein! exhibit b, a candy ad from eighteen sixty eight!",
+   "heard": [
+    "9. Exhibit B, a candy ad from 1868.",
+    "9, Exhibit B, a candy ad from 1868."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 4,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...candy is basically soda, bro.",
+   "heard": [
+    "Candy is basically soda bro.",
+    "Candy is basically soda bro."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 5,
+   "who": "uk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "order, order! i have coca-cola's own website right here.",
+   "heard": [
+    "Order order. I have Coca-Cola's own website right here.",
+    "Order, order. I have Coca-Cola's own website right here."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 6,
+   "who": "uk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "it says coca-cola did not create the legend of santa claus!",
+   "heard": [
+    "It says Coca-Cola did not create the legend of Santa Claus.",
+    "It says Coca-Cola did not create the legend of Santa Claus."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 7,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "they snitched on themselves?!",
+   "heard": [
+    "They snitched on themselves?",
+    "They snitched on themselves?"
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 8,
+   "who": "uk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "ruling: red santa is older than the ads!",
+   "heard": [
+    "Ruling, Red Santa is older than the ads.",
+    "Ruling, Red Santa is older than the ads."
+   ]
+  },
+  {
+   "slug": "xmas_cokesanta",
+   "line": 9,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...then who made him green?",
+   "heard": [
+    "Then who made him green?",
+    "Then who made him green?"
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 0,
+   "who": "lv",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "ME! Estonia, get off my tree!",
+   "heard": [
+    "Me, Estonia, get off my tree.",
+    "Me Estonia get off my tree"
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 1,
+   "who": "ee",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "your tree? we had it first!",
+   "heard": [
+    "Your tree we had it first.",
+    "Your tree we had at first."
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 2,
+   "who": "lv",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "so what? we have a plaque!",
+   "heard": [
+    "So what, we have a plaque?",
+    "So what we have a plaque?"
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 3,
+   "who": "ee",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Cute. The story says you set it on FIRE.",
+   "heard": [
+    "Cute the story says you set it on fire.",
+    "Cute the story says you set it on fire"
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 4,
+   "who": "lv",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...it was a festive fire, bro.",
+   "heard": [
+    "It was a festive fire, bro.",
+    "It was a festive fire bro"
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 5,
+   "who": "de",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Latvia, even your historian says neither of you.",
+   "heard": [
+    "Latvia, even your historian says neither of you.",
+    "Latvia, even your historian says neither of you."
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 6,
+   "who": "ee",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "then who?!",
+   "heard": [
+    "Then who?",
+    "Dan Who"
+   ]
+  },
+  {
+   "slug": "xmas_tree",
+   "line": 7,
+   "who": "de",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Probably Germany. So this tree belongs to...",
+   "heard": [
+    "Probably Germany, so this tree belongs to",
+    "Probably Germany, so this tree belongs to."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 0,
+   "who": "tr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Italy. Give back Santa.",
+   "heard": [
+    "Italy give back Santa.",
+    "Italy give back Santa"
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 1,
+   "who": "it",
+   "verdict": "check by ear: has a number",
+   "score": 0.8,
+   "want": "Give back? We rescued him. In ten eighty seven.",
+   "heard": [
+    "Give back we rescued him in 1087.",
+    "Give back we rescued him in 1087."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 2,
+   "who": "tr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "He was bishop of Myra. That's TURKEY.",
+   "heard": [
+    "He was Bishop of Myra Dats Turkey.",
+    "He was bishop of Myra that's Turkey."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 3,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "And we built him a gorgeous basilica.",
+   "heard": [
+    "and we built him a gorgeous basilica.",
+    "We built him a gorgeous basilica."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 4,
+   "who": "tr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Our archaeologists say you maybe took the WRONG remains.",
+   "heard": [
+    "Our archaeologists say you maybe took the wrong remains.",
+    "Our archaeologists say you maybe took the wrong remains."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 5,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "The WHAT?",
+   "heard": [
+    "The what?",
+    "The what?"
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 6,
+   "who": "tr",
+   "verdict": "check by ear: has a number",
+   "score": 0.84,
+   "want": "And in twenty twenty four, we found maybe his original tomb.",
+   "heard": [
+    "and in 2024 we found maybe his original tomb.",
+    "And in 2024, we found maybe his original tomb."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 7,
+   "who": "fi",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "ORDER! Ruling: Santa's not Italian. Or Turkish.",
+   "heard": [
+    "Order ruling, Santas not Italian or Turkish.",
+    "Order ruling, Santus not Italian or Turkish."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 8,
+   "who": "fi",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Official hometown? Finland. He's mine.",
+   "heard": [
+    "official hometown Finland he's mine",
+    "Official hometown, Finland he's mine."
+   ]
+  },
+  {
+   "slug": "xmas_santabones",
+   "line": 9,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Finland. Give back Santa.",
+   "heard": [
+    "Finland give back Santa",
+    "Finland give back Santa"
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "his name is santa! everybody knows that!",
+   "heard": [
+    "His name is Santa. Everybody knows that.",
+    "His name is Santa. Everybody knows that."
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 1,
+   "who": "fr",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.0,
+   "want": "pair no-el!",
+   "heard": [
+    "Spare noelle",
+    "\"Spernuel\""
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 2,
+   "who": "de",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.0,
+   "want": "vye-nahkts-mahn!",
+   "heard": [
+    "Vineacts man",
+    "\"Vine acts man.\""
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 3,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nope! santa's american! like hamburgers!",
+   "heard": [
+    "Nope, Santa's American, like hamburgers.",
+    "Nope, Santa's American, like hamburgers."
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 4,
+   "who": "de",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "hamburg. germany. nice try.",
+   "heard": [
+    "Hamburg Germany nice try",
+    "Hamburg Germany nice try"
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 5,
+   "who": "nl",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "also, santa is dutch.",
+   "heard": [
+    "Also, Santa is Dutch.",
+    "Also, Santa is Dutch."
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 6,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "no! he's from new york!",
+   "heard": [
+    "No, he's from New York.",
+    "No! He's from New York!"
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 7,
+   "who": "nl",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "new amsterdam. you're welcome.",
+   "heard": [
+    "New Amsterdam, you're welcome.",
+    "New Amsterdam, you're welcome."
+   ]
+  },
+  {
+   "slug": "xmas_santanames",
+   "line": 8,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...fine. what's his real name?",
+   "heard": [
+    "Fine, what's his real name?",
+    "Fine. What's his real name?"
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "somebody's throwing plates at my house!",
+   "heard": [
+    "Somebody's throwing plates at my house.",
+    "Somebody's storing plates in my house!"
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 1,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "happy new year, neighbor!",
+   "heard": [
+    "Happy New Year, neighbor.",
+    "Happy New Year, neighbor."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i'm calling the police!",
+   "heard": [
+    "I'm calling the police.",
+    "I'm calling the police!"
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 3,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "the police brought two.",
+   "heard": [
+    "The police brought two.",
+    "The police brought two."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 4,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "everybody here hates me.",
+   "heard": [
+    "Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody Everybody",
+    "Everybody here hates me."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 5,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nonsense! in denmark, more plates means more friends.",
+   "heard": [
+    "Nonsense, in Denmark, more plates means more friends.",
+    "Nonsense. In Denmark, more plates means more friends."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 6,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...so i'm the most popular guy here.",
+   "heard": [
+    "So I'm the most popular guy here.",
+    "So I'm the most popular guy here."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 7,
+   "who": "en",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...i swept my step for nothing.",
+   "heard": [
+    "I swept my step for nothing.",
+    "I swept my step for nothing."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 8,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "more plates! bigger ones!",
+   "heard": [
+    "More plates, bigger ones.",
+    "More plates, bigger ones!"
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 9,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "amateurs! naples used to throw furniture!",
+   "heard": [
+    "Amateurs Naples used to throw furniture.",
+    "Amateurs Naples used to throw furniture."
+   ]
+  },
+  {
+   "slug": "ny_plates",
+   "line": 10,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...new rule. nobody throws anything!",
+   "heard": [
+    "New rule. Nobody throws anything.",
+    "New rule. Nobody froze anything."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "a sofa just fell on my lawn!",
+   "heard": [
+    "A sofa just fell on my lawn.",
+    "A sofa just fell on my lawn!"
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 1,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "out with the old! it's tradition!",
+   "heard": [
+    "Out with the older its tradition",
+    "Out with the old it's tradition."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "you just threw a toilet!",
+   "heard": [
+    "You just you just through you just through a",
+    "You just threw a toilet."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 3,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "it was an ugly toilet.",
+   "heard": [
+    "It was an ugly toilet.",
+    "It was an ugly toilet."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 4,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nobody in italy really does this.",
+   "heard": [
+    "Nobody in Italy really does this.",
+    "Nobody in Italy really does this."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 5,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "naples did! but we mostly stopped.",
+   "heard": [
+    "Naples did, but we mostly stopped.",
+    "Naples did but we mostly stopped."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 6,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "you said mostly!",
+   "heard": [
+    "You said mostly",
+    "You said mostly."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 7,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "now we just wear lucky red underwear.",
+   "heard": [
+    "Now we just were lucky red underwear.",
+    "Now we just wear lucky red underwear."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 8,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "finally. something normal.",
+   "heard": [
+    "Finally, something normal.",
+    "Finally, something normal."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 9,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "it only works if it's a gift. catch!",
+   "heard": [
+    "It only works if it's a gift catch.",
+    "It only works if it's a gift catch."
+   ]
+  },
+  {
+   "slug": "ny_sofa",
+   "line": 10,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...i want the sofa back.",
+   "heard": [
+    "I I I I I want I want I want I want I want I",
+    "I want the sofa back."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "spain just put a grape in my mouth!",
+   "heard": [
+    "Spain just put a grape in my mouth.",
+    "Spain just put a grape in my mouth."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 1,
+   "who": "es",
+   "verdict": "ok",
+   "score": 0.91,
+   "want": "eleven more! one for every bell!",
+   "heard": [
+    "11 more, one for every bell.",
+    "11 more, one for every bell."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "easy. i eat fast for a living.",
+   "heard": [
+    "Easy, I eat fast for a living.",
+    "Easy, I eat fast for a living."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 3,
+   "who": "es",
+   "verdict": "check by ear: has a number",
+   "score": 0.8,
+   "want": "miss one, lose your luck!",
+   "heard": [
+    "Miss one loose your luck",
+    "Miss 1, loose your luck."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 4,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "slow down, you crazy clock!",
+   "heard": [
+    "Slow down you crazy clock.",
+    "Slow down you crazy clock!"
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 5,
+   "who": "es",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "it waits for nobody!",
+   "heard": [
+    "It waits for nobody.",
+    "It waits for nobody."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 6,
+   "who": "us",
+   "verdict": "check by ear: has a number",
+   "score": 0.8,
+   "want": "done! all twelve!",
+   "heard": [
+    "Done, all 12.",
+    "Done! All 12."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 7,
+   "who": "es",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...that was the rehearsal.",
+   "heard": [
+    "That was the rehearsal.",
+    "That was the rehearsal."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 8,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nobody rehearses grapes!",
+   "heard": [
+    "Nobody rehearses grapes.",
+    "Nobody rehearses \"Grapes.\""
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 9,
+   "who": "es",
+   "verdict": "check by ear: has a number",
+   "score": 0.89,
+   "want": "madrid does! every december thirtieth!",
+   "heard": [
+    "Madrid does every December 30.",
+    "Madrid does every December 30."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 10,
+   "who": "jp",
+   "verdict": "ok",
+   "score": 0.95,
+   "want": "twelve bells is cute. we ring a hundred and eight.",
+   "heard": [
+    "12 bells is cute, we ring 108.",
+    "12 Bells is cute. We ring a hundred and eight."
+   ]
+  },
+  {
+   "slug": "ny_grapes",
+   "line": 11,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...no more grapes.",
+   "heard": [
+    "No more grapes",
+    "No more grapes."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "japan's ringing a giant bell in my yard!",
+   "heard": [
+    "Japan's ringing a giant bell in my yard.",
+    "Japan's ringing a giant bell in my yard."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 1,
+   "who": "jp",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "that was one. a hundred and seven to go.",
+   "heard": [
+    "That was one a hundred and seven to go.",
+    "That was 107 to go."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nobody needs that many bells!",
+   "heard": [
+    "Nobody needs that many bells.",
+    "Nobody needs that many bells."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 3,
+   "who": "jp",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "one for every bad desire.",
+   "heard": [
+    "One for every bad desire.",
+    "One for every bad desire."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 4,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...whoa. i don't want fries anymore.",
+   "heard": [
+    "Whoa, I don't want fries anymore",
+    "Whoa, I don't want fries anymore"
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 5,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "keep going! take them all!",
+   "heard": [
+    "Keep going. Take them all.",
+    "Keep going! Take them all!"
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 6,
+   "who": "jp",
+   "verdict": "check by ear: has a number",
+   "score": 0.67,
+   "want": "a hundred and seven. you're clean.",
+   "heard": [
+    "100 and 7 you're clean.",
+    "107, you're clean."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 7,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "so calm. i love this bell.",
+   "heard": [
+    "So calm. I love this bell.",
+    "So calm, I love this bell!"
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 8,
+   "who": "jp",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "last one. happy new year!",
+   "heard": [
+    "Last one Happy New Year",
+    "Last one Happy New Year"
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 9,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...i want fries again.",
+   "heard": [
+    "I want fries I want fries I want fries I want fries I want I",
+    "I want fries again."
+   ]
+  },
+  {
+   "slug": "ny_bells",
+   "line": 10,
+   "who": "jp",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "new year, new desires. from the top!",
+   "heard": [
+    "New year, new desires from the top.",
+    "New year, new desires from the top."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "my whole street is underwater!",
+   "heard": [
+    "My whole street is underwater.",
+    "My whole street is underwater."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 1,
+   "who": "br",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "happy new year! i brought the ocean!",
+   "heard": [
+    "Happy New Year I brought the ocean.",
+    "Happy New Year I brought the ocean."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i'm freezing! it's december!",
+   "heard": [
+    "I'm freezing. It's December.",
+    "I'm freezing! It's December!"
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 3,
+   "who": "br",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "in brazil, december is summer.",
+   "heard": [
+    "In Brazil, December is summer.",
+    "in Brazil December is summer."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 4,
+   "who": "br",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "white for peace. seven waves, seven wishes!",
+   "heard": [
+    "White for peace seven waves seven wishes",
+    "White for peace 7 waves 7 wishes"
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 5,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i look like a cotton swab.",
+   "heard": [
+    "I look like a cotton swab.",
+    "I look like a cotton swab."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 6,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i wish for normal neighbors!",
+   "heard": [
+    "I wish for normal neighbors.",
+    "I wish for normal neighbors."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 7,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...okay, this is fun. i wish for a bigger one!",
+   "heard": [
+    "Okay, this is fun. I wish for a bigger one.",
+    "Okay, this is fun. I wish for a bigger one."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 8,
+   "who": "br",
+   "verdict": "check by ear: has a number",
+   "score": 0.83,
+   "want": "...you used number seven on that.",
+   "heard": [
+    "You use number seven on that.",
+    "You use number 7 on that."
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 9,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "relax! i can jump anything!",
+   "heard": [
+    "Relax, I can jump anything.",
+    "Relax, I can jump anything!"
+   ]
+  },
+  {
+   "slug": "ny_waves",
+   "line": 10,
+   "who": "br",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...not this one.",
+   "heard": [
+    "Not this one.",
+    "Not this one."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nobody else is getting in my house!",
+   "heard": [
+    "Nobody else is getting in my house.",
+    "Nobody else is getting in my house."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 1,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "it's midnight, pal. i'm your first foot!",
+   "heard": [
+    "It's midnight pal, I'm your first foot.",
+    "It's midnight pal, I'm your first foot."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "i don't want your foot!",
+   "heard": [
+    "I don't want your foot",
+    "I don't want your foot!"
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 3,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "first visitor brings you luck! and coal!",
+   "heard": [
+    "First visitor brings you luck and coal.",
+    "First visitor brings you luck and coal."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 4,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "coal is for bad kids.",
+   "heard": [
+    "Coal is for bad kids.",
+    "Coal is for bad kids."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 5,
+   "who": "sco",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.73,
+   "want": "it keeps you warm, ya numpty.",
+   "heard": [
+    "It keeps you warm, yanupti.",
+    "It keeps you warm and empty."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 6,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "just never let a viking in first.",
+   "heard": [
+    "Just never let a Viking in first.",
+    "Just never let a Viking in first."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 7,
+   "who": "dk",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "happy new year, neighbor!",
+   "heard": [
+    "Happy Happy Happy Happy Happy Happy Happy Happy Happy Happy Happy Happy Happy Happy Happy",
+    "Happy New Year, neighbor!"
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 8,
+   "who": "sco",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.67,
+   "want": "...aye. you're doomed.",
+   "heard": [
+    "I you're doomed.",
+    "I, you're doomed."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 9,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...i love this street.",
+   "heard": [
+    "I love this street.",
+    "I love this street."
+   ]
+  },
+  {
+   "slug": "ny_firstfoot",
+   "line": 10,
+   "who": "sco",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "good. we're all moving in.",
+   "heard": [
+    "Good we're all moving in.",
+    "Good we're all moving in."
+   ]
+  },
+  {
+   "slug": "op_coat",
+   "line": 0,
+   "who": "ye",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "what's under your coat?",
+   "heard": [
+    "What's under your coat?",
+    "What's under your coat?"
+   ]
+  },
+  {
+   "slug": "op_coat",
+   "line": 1,
+   "who": "nl",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...i ate a lot.",
+   "heard": [
+    "I 8",
+    "I ate a lot."
+   ]
+  },
+  {
+   "slug": "op_coat",
+   "line": 2,
+   "who": "ye",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "your belly has leaves!",
+   "heard": [
+    "Your belly has leaves.",
+    "Your belly has leaves."
+   ]
+  },
+  {
+   "slug": "op_stole",
+   "line": 0,
+   "who": "ye",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "he stole my coffee!",
+   "heard": [
+    "He stole my coffee.",
+    "He stole my coffee."
+   ]
+  },
+  {
+   "slug": "op_stole",
+   "line": 1,
+   "who": "nl",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "what coffee?",
+   "heard": [
+    "What coffee?",
+    "What coffee?"
+   ]
+  },
+  {
+   "slug": "op_stole",
+   "line": 2,
+   "who": "ye",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "the one on your head!",
+   "heard": [
+    "The one on your head.",
+    "The one on your head."
+   ]
+  },
+  {
+   "slug": "op_mocha",
+   "line": 0,
+   "who": "ye",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "you're drinking my city!",
+   "heard": [
+    "You're drinking my city.",
+    "You're drinking my city."
+   ]
+  },
+  {
+   "slug": "op_mocha",
+   "line": 1,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "it's a mocha, bro!",
+   "heard": [
+    "It's a mocha, bro",
+    "It's a mocha, bro!"
+   ]
+  },
+  {
+   "slug": "op_mocha",
+   "line": 2,
+   "who": "ye",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "mocha is my city!",
+   "heard": [
+    "Mocha is my city.",
+    "Mocha is my city."
+   ]
+  },
+  {
+   "slug": "op_swiss",
+   "line": 0,
+   "who": "ch",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "who put a gnome in switzerland?",
+   "heard": [
+    "who put a gnome in Switzerland.",
+    "who put a gnome in Switzerland."
+   ]
+  },
+  {
+   "slug": "op_swiss",
+   "line": 1,
+   "who": "ch2",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...this isn't switzerland.",
+   "heard": [
+    "This isn't Switzerland.",
+    "This isn't Switzerland."
+   ]
+  },
+  {
+   "slug": "op_swiss",
+   "line": 2,
+   "who": "ch",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "run!",
+   "heard": [
+    "Run",
+    "Run"
+   ]
+  },
+  {
+   "slug": "op_queen",
+   "line": 0,
+   "who": "eg",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "germany locked my queen in a box!",
+   "heard": [
+    "Germany locked my queen in a box.",
+    "Germany locked my queen in a box."
+   ]
+  },
+  {
+   "slug": "op_queen",
+   "line": 1,
+   "who": "de",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "that? it's cheap plaster!",
+   "heard": [
+    "That it's cheap plaster.",
+    "that it's cheap plaster."
+   ]
+  },
+  {
+   "slug": "op_queen",
+   "line": 2,
+   "who": "eg",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "she's a queen!",
+   "heard": [
+    "She's a queen.",
+    "She's a queen."
+   ]
+  },
+  {
+   "slug": "op_bird",
+   "line": 0,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "time to eat turkey!",
+   "heard": [
+    "Time to eat turkey!",
+    "Time to eat turkey!"
+   ]
+  },
+  {
+   "slug": "op_bird",
+   "line": 1,
+   "who": "tr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "excuse me?!",
+   "heard": [
+    "excuse me",
+    "Excuse me."
+   ]
+  },
+  {
+   "slug": "op_bird",
+   "line": 2,
+   "who": "us",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "...the other one.",
+   "heard": [
+    "The other one.",
+    "The other one."
+   ]
+  }
+ ]
+}
