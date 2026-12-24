@@ -308,11 +308,6 @@
     "ny_firstfoot:10"
    ],
    [
-    "it's my rock, pal! you took it in twelve ninety six!",
-    "it's ma rock, pal! ye took it in twelve ninety six!",
-    "xmas_scone1:1"
-   ],
-   [
     "aye. so we told him we were on a date!",
     "aye. so we told him we were on a date!",
     "xmas_scone1:3"
@@ -341,6 +336,11 @@
     "go on then, pal. appeal again.",
     "go on then, pal. appeal again.",
     "xmas_scone2:11"
+   ],
+   [
+    "my rock! you stole it first!",
+    "ma rock! ye stole it firrst!",
+    "xmas_scone1:1"
    ]
   ]
  },
