@@ -1,0 +1,351 @@
+{
+ "slug": "xmas_whatif_tree",
+ "seconds": 27.1,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "fail",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "check",
+  "first seconds": "fail",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 0.0,
+   "to": 1.4,
+   "line": 0,
+   "problem": "GERMANY doesn't sound like Germany here (a blind listener heard: american, british; accent 8.5/10)",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "voice",
+   "from": 5.1,
+   "to": 9.3,
+   "line": 2,
+   "problem": "sounds like a robot (2.5/10). robotic AI narration with flat cadence",
+   "fix": "re-record this line with more takes",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 5.1,
+   "to": 9.3,
+   "line": 2,
+   "problem": "GERMANY doesn't sound like Germany here (a blind listener heard: american, american; accent 7.0/10)",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "first seconds",
+   "from": 5.1,
+   "to": 9.3,
+   "line": 2,
+   "problem": "a year or big number before second 8: \"In 1848, Prince Albert's tree hit a London paper!\". This is where our viewers leave",
+   "fix": "swap in an action or a comeback; move the fact later",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 5.1,
+   "to": 9.3,
+   "line": 2,
+   "problem": "people may swipe here (68%): Too much history class energy with dates and names.",
+   "fix": "London went crazy over our tree first!",
+   "blocks": true
+  },
+  {
+   "skill": "voice",
+   "from": 9.3,
+   "to": 12.3,
+   "line": 3,
+   "problem": "sounds like a robot (2.5/10). monotone synthetic AI voice",
+   "fix": "re-record this line with more takes",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 9.3,
+   "to": 12.3,
+   "line": 3,
+   "problem": "GERMANY doesn't sound like Germany here (a blind listener heard: american, american; accent 7.0/10)",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.0,
+   "to": 24.3,
+   "line": 7,
+   "problem": "TURKEY doesn't sound like Turkey here (a blind listener heard: french, italian; accent 6.5/10)",
+   "fix": "new TURKEY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 21.0,
+   "to": 24.3,
+   "line": 7,
+   "problem": "people may swipe here (54%): Random subject jump to Turkey and saints kills momentum.",
+   "fix": "At least Santa is totally safe with me!",
+   "blocks": true
+  },
+  {
+   "skill": "first seconds",
+   "from": 1.4,
+   "to": 5.1,
+   "line": 1,
+   "problem": "line 2 is 9 words long: \"Relax! What's so special about your tree anyway?\"",
+   "fix": "cut it to 6 words or fewer",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 5.5,
+   "to": 8.0,
+   "line": null,
+   "problem": "The top header text misspells 'LONDON' as 'LONDUN' ('ILLUSTRATED LONDUN NEWS').",
+   "fix": "Change 'LONDUN' to 'LONDON'.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 9.3,
+   "to": 12.3,
+   "line": 3,
+   "problem": "doesn't make sense: The mustache line feels out of nowhere without context.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 20.0,
+   "to": 20.5,
+   "line": null,
+   "problem": "The speech bubble and 'USA' label are cut off at the top edge of the frame.",
+   "fix": "Shift the speech bubble downward so it fits inside the frame.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 21.0,
+   "to": 24.3,
+   "line": 7,
+   "problem": "doesn't make sense: Unclear connection between Christmas trees and Turkey's saint.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 24.3,
+   "to": 27.1,
+   "line": 8,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "de": {
+   "name": "GERMANY",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 7.5,
+   "human": 4.7
+  },
+  "us": {
+   "name": "USA",
+   "lines": 4,
+   "recognised": 1.0,
+   "accent": 8.0,
+   "human": 7.4
+  },
+  "uk": {
+   "name": "UK",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 9.0,
+   "human": 9.0
+  },
+  "tr": {
+   "name": "TURKEY",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 6.5,
+   "human": 8.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "de",
+   "text": "Don't. Touch. That lever.",
+   "t0": 0.0,
+   "t1": 1.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "text": "Relax! What's so special about your tree anyway?",
+   "t0": 1.42,
+   "t1": 5.14,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "de",
+   "text": "In 1848, Prince Albert's tree hit a London paper!",
+   "t0": 5.14,
+   "t1": 9.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 7.0,
+    "human": 2.5,
+    "fits": 3.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "de",
+   "text": "Then YOUR magazine copied it, and erased his mustache!",
+   "t0": 9.34,
+   "t1": 12.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 7.0,
+    "human": 2.5,
+    "fits": 3.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "...it was a weird mustache, bro.",
+   "t0": 12.8,
+   "t1": 14.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 6.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "uk",
+   "text": "No German tree? Right then, everybody decorate a ROCK!",
+   "t0": 14.7,
+   "t1": 18.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "...my presents are UNDER the rock, man.",
+   "t0": 18.58,
+   "t1": 21.02,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 8.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "tr",
+   "text": "At least nobody can take MY saint, my friend.",
+   "t0": 21.02,
+   "t1": 24.34,
+   "heard": 1.0,
+   "wer": 0.11,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "...Turkey. You shouldn't have said that.",
+   "t0": 24.34,
+   "t1": 26.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "turkish"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  }
+ ],
+ "loudness": -14.3,
+ "peak": -2.4,
+ "model": "gemini-3.6-flash"
+}
