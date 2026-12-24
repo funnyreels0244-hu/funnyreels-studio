@@ -1,0 +1,42 @@
+{
+ "0": {
+  "id": "ny_waves:1",
+  "say": "happy new year! i brought the ocean!",
+  "tag": "phon1",
+  "native": 0.94,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "ny_waves:3",
+  "say": "in brazil, december is summer.",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "ny_waves:4",
+  "say": "white for peace. seven waves, seven wishes!",
+  "tag": "phon1",
+  "native": 0.999,
+  "wer": 0.143,
+  "voice": "piper"
+ },
+ "3": {
+  "id": "ny_waves:8",
+  "say": "you used number seven on that.",
+  "tag": "phon1",
+  "native": 0.998,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "4": {
+  "id": "ny_waves:10",
+  "say": "not this one.",
+  "tag": "phon2",
+  "native": 0.999,
+  "wer": 0.333,
+  "voice": "piper"
+ }
+}
