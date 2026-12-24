@@ -1,0 +1,57 @@
+{
+ "0": {
+  "id": "ny_waves:1",
+  "say": "happy new year! i brought the ocean!",
+  "tag": "light2 x1.0",
+  "native": 74,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Happy new year, I brought the ocean."
+ },
+ "1": {
+  "id": "ny_waves:3",
+  "say": "in brazil, december is summer.",
+  "tag": "light2 x1.0",
+  "native": 99,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "in Brazil December is summer."
+ },
+ "2": {
+  "id": "ny_waves:4",
+  "say": "white for peace. seven waves, seven wishes!",
+  "tag": "light2 x0.92",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.57
+  ],
+  "heard": "White for Peace 7 WAVES 7 WISHES"
+ },
+ "3": {
+  "id": "ny_waves:8",
+  "say": "you used number seven on that.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.17,
+   0.17
+  ],
+  "heard": "You used number seven on debt."
+ },
+ "4": {
+  "id": "ny_waves:10",
+  "say": "not this one.",
+  "tag": "light1 x1.0",
+  "native": 7,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Not this one."
+ }
+}

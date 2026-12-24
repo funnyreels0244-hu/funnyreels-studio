@@ -1,0 +1,134 @@
+{
+ "0": {
+  "id": "ny_grapes:10",
+  "say": "twelve bells is cute. we ring a hundred and eight.",
+  "tag": "light1 x0.94",
+  "native": 4,
+  "wer": [
+   0.22,
+   0.22
+  ],
+  "heard": "12 bears is cute, we ring 108."
+ },
+ "1": {
+  "id": "ny_bells:1",
+  "say": "that was one. a hundred and seven to go.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.25
+  ],
+  "heard": "That was one a hundred and seven to go."
+ },
+ "2": {
+  "id": "ny_bells:3",
+  "say": "one for every bad desire.",
+  "tag": "light2 x1.0",
+  "native": 100,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "One for every bad desire."
+ },
+ "3": {
+  "id": "ny_bells:6",
+  "say": "a hundred and seven. you're clean.",
+  "tag": "light2 x1.0",
+  "native": 25,
+  "wer": [
+   0.5,
+   0.5
+  ],
+  "heard": "A hundred and seven year cream."
+ },
+ "4": {
+  "id": "ny_bells:8",
+  "say": "last one. happy new year!",
+  "tag": "light2 x1.0",
+  "native": 99,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Last one, happy new year."
+ },
+ "5": {
+  "id": "ny_bells:10",
+  "say": "new year, new desires. from the top!",
+  "tag": "light2 x1.0",
+  "native": 94,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "New year, new desires from the top."
+ },
+ "6": {
+  "id": "xmas_whatif_kfc:1",
+  "say": "hands off! that's japan's christmas dinner!",
+  "tag": "light1 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Hands off, that's Japan's Christmas dinner."
+ },
+ "7": {
+  "id": "xmas_whatif_kfc:2",
+  "say": "people book it weeks ahead! one ad did that. one!",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "people book it weeks ahead, one ad did that one."
+ },
+ "8": {
+  "id": "xmas_whatif_kfc:5",
+  "say": "all of them.",
+  "tag": "light2 x1.0",
+  "native": 99,
+  "wer": [
+   1.0,
+   1.0
+  ],
+  "heard": "or Abzem."
+ },
+ "9": {
+  "id": "xmas_whatif_kfc:7",
+  "say": "nope. enjoy your empty table!",
+  "tag": "light1 x1.0",
+  "native": 41,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Nope, enjoy your empty table."
+ },
+ "10": {
+  "id": "xmas_whatif_kfc:8",
+  "say": "and they don't fit in my tiny oven anyway.",
+  "tag": "light1 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "and they don't fit in my tiny oven anyway."
+ },
+ "11": {
+  "id": "xmas_whatif_kfc:10",
+  "say": "pre-orders only. booked weeks ago.",
+  "tag": "light1 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "pre-orders only, booked weeks ago."
+ }
+}
