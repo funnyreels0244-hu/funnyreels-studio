@@ -1,0 +1,47 @@
+{
+ "0": {
+  "id": "xmas_yulelads:1",
+  "say": "arrest?! those are my yule lads!",
+  "tag": "issteinn-respell",
+  "native": 1.0,
+  "wer": 0.167,
+  "voice": "issteinn",
+  "heard": "Arrest, those are my you lads."
+ },
+ "1": {
+  "id": "xmas_yulelads:3",
+  "say": "they're just hungry, bro.",
+  "tag": "issteinn-respell",
+  "native": 0.999,
+  "wer": 0.0,
+  "voice": "issteinn",
+  "heard": "They're just hungry bro."
+ },
+ "2": {
+  "id": "xmas_yulelads:5",
+  "say": "it's a very nice potato, honestly.",
+  "tag": "issteinn-phon0",
+  "native": 0.973,
+  "wer": 0.143,
+  "voice": "issteinn",
+  "heard": "It's a very nice pay, honestly."
+ },
+ "3": {
+  "id": "xmas_yulelads:7",
+  "say": "that wasn't the lads. that was their mom. she hunts naughty kids!",
+  "tag": "issteinn-respell",
+  "native": 0.992,
+  "wer": 0.308,
+  "voice": "issteinn",
+  "heard": "That was their lads, that was their mum, she hunts naughty kids."
+ },
+ "4": {
+  "id": "xmas_yulelads:9",
+  "say": "deal! oh, and their cat goes after anyone without new clothes for christmas.",
+  "tag": "issteinn-respell",
+  "native": 0.998,
+  "wer": 0.182,
+  "voice": "issteinn",
+  "heard": "The other cat goes after anyone without new clothes for Christmas."
+ }
+}
