@@ -887,7 +887,8 @@
    "time": "13:00",
    "slug": "xmas_cokesanta",
    "status": "scheduled_buffer:6b2b0af626d3a0dbe54be17a",
-   "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost."
+   "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
+   "health": "Buffer read live 2026-12-24T14:31:26Z: status scheduled, due 2026-12-25 1:00 PM ET, public, file length 32.2 s, right title, no error. Not on YouTube until then."
   },
   {
    "pf": "yt",
@@ -969,7 +970,8 @@
    "status": "scheduled_native:HSY4IIBwTzQ",
    "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id 2_X1t1NbdHA is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
+   "last_check": "2026-12-24T14:31:26Z youtube: NOT re-verified this run (YouTube API quotaExceeded; oEmbed 403 = not public yet, proves nothing about the file). Relying on the Studio proof in health."
   },
   {
    "pf": "ig",
@@ -1003,7 +1005,8 @@
    "status": "scheduled_native:gvy88Yq3O_Q",
    "note": "Scheduled inside YouTube Studio for 1:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
+   "last_check": "2026-12-24T14:31:26Z youtube: NOT re-verified this run (YouTube API quotaExceeded; oEmbed 403 = not public yet, proves nothing about the file). Relying on the Studio proof in health."
   },
   {
    "pf": "yt",
@@ -1013,7 +1016,8 @@
    "status": "scheduled_native:CQLg08f-ArU",
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
+   "last_check": "2026-12-24T14:31:26Z youtube: NOT re-verified this run (YouTube API quotaExceeded; oEmbed 403 = not public yet, proves nothing about the file). Relying on the Studio proof in health."
   },
   {
    "pf": "ig",
@@ -1037,7 +1041,8 @@
    "time": "13:00",
    "slug": "xmas_scone2",
    "status": "scheduled_buffer:6b2b641d26d3a0dbe56d607a",
-   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost."
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost.",
+   "health": "Buffer read live 2026-12-24T14:31:26Z: status scheduled, due 2026-12-26 1:00 PM ET, file length 29.9 s, no error. RISK: exactly 24 h after cokesanta's Buffer post, and Buffer refused a YouTube post under 24 h apart on Dec 23. Time not changed; needs Asem's OK to move it later."
   },
   {
    "pf": "yt",
@@ -1047,7 +1052,8 @@
    "status": "scheduled_native:WvEdbLEL864",
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
+   "last_check": "2026-12-24T14:31:26Z youtube: NOT re-verified this run (YouTube API quotaExceeded; oEmbed 403 = not public yet, proves nothing about the file). Relying on the Studio proof in health."
   },
   {
    "pf": "ig",
@@ -1073,7 +1079,8 @@
    "status": "scheduled_native:JFD597bg0mM",
    "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id bujPUkvQUuo is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
+   "last_check": "2026-12-24T14:31:26Z youtube: NOT re-verified this run (YouTube API quotaExceeded; oEmbed 403 = not public yet, proves nothing about the file). Relying on the Studio proof in health."
   },
   {
    "pf": "tt",
@@ -1105,7 +1112,8 @@
    "time": "18:00",
    "slug": "ny_plates",
    "status": "approved_needs_native_upload",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. Buffer slot that day is used by scone2, so upload natively (private) on Dec 25 or 26 about 3 AM, public 6 PM Dec 26. One copy only."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. Buffer slot that day is used by scone2, so upload natively (private) on Dec 25 or 26 about 3 AM, public 6 PM Dec 26. One copy only.",
+   "todo": "2026-12-24T14:31:26Z youtube: no upload yet, due 6 PM Dec 26, native upload in the Dec 25 3:08 AM run or after. Video file is on media (cc2). YouTube title and description are NOT in this file and must be added first."
   },
   {
    "pf": "ig",
