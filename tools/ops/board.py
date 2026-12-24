@@ -54,6 +54,7 @@ for p in P:
     src = next((a.get("source") or "" for a in p["assets"] if a.get("source")), ""); m = re.search(r"file-(\d+)", src); slug = ids.get(p["id"]) or byfile.get(m.group(1) if m else ""); t = p["sentAt"] or p["dueAt"]
     if not t or not (now() - dt.timedelta(days=3) < dt.datetime.fromisoformat(t.replace("Z", "+00:00")) < now() + dt.timedelta(days=30)): continue
     if p["id"] in cat.get("hide", []) or "/stories/" in (p["externalLink"] or ""): continue
+    if any(n["id"] in (p["externalLink"] or "") for n in cat.get("youtube_native", [])): continue   # Buffer also lists videos we booked inside YouTube: show them once
     dur = next(((a.get("video") or {}).get("durationMs") for a in p["assets"] if a.get("video")), None)
     rows.append({"id": p["id"], "app": p["channelService"], "slug": slug, "name": (VID.get(slug) or {}).get("name") or (p.get("metadata") or {}).get("title") or p["text"].split("\n")[0][:60], "status": p["status"], "at": t, "sec": round(dur / 1000) if dur else None, "link": (p["externalLink"] or "").split("?")[0] or None, "error": (p.get("error") or {}).get("message"), "caption": p["text"], "by": "buffer"})
 def live(v):
