@@ -1,0 +1,407 @@
+{
+ "slug": "ny_grapes",
+ "seconds": 25.8,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "picture",
+   "from": 0.0,
+   "to": 0.0,
+   "line": null,
+   "problem": "The speech bubble background is almost completely transparent, making the white text nearly impossible to read against the light background.",
+   "fix": "Increase the opacity of the speech bubble background to make the text legible.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 2.5,
+   "to": 4.3,
+   "line": 1,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 7.2,
+   "to": 8.9,
+   "line": 3,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 9.5,
+   "to": 9.5,
+   "line": null,
+   "problem": "The USA flag is mirrored, with the blue star field appearing on the right side of the face.",
+   "fix": "Flip the flag texture so the stars are on the left side.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 11.0,
+   "to": 12.0,
+   "line": 5,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 14.7,
+   "to": 15.9,
+   "line": 7,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 17.0,
+   "to": 17.5,
+   "line": null,
+   "problem": "The green grapes are clipping through the body of the USA ball.",
+   "fix": "Move the grape cluster forward so it does not intersect with the character mesh.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 19.2,
+   "to": 20.3,
+   "line": 9,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 19.2,
+   "to": 20.3,
+   "line": 9,
+   "problem": "people may swipe here (65%): Boring date and city details kill the pacing.",
+   "fix": "Spain does! It is a practice run!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.4,
+   "to": 23.6,
+   "line": 10,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 21.4,
+   "to": 23.6,
+   "line": 10,
+   "problem": "people may swipe here (58%): Random switch to Japan feels like a school lecture.",
+   "fix": "Japan rings a hundred and eight bells instead!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 23.0,
+   "to": 23.5,
+   "line": null,
+   "problem": "Japan's flag is inverted, showing a white circle on a red ball instead of a red circle on a white ball.",
+   "fix": "Swap the colors to correctly represent the Japanese flag (red circle on white background).",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 1.0,
+   "to": 1.0,
+   "line": null,
+   "problem": "The character label in the top left corner is misspelled as 'JSA' instead of 'USA'.",
+   "fix": "Correct the text in the label to 'USA'.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 4.0,
+   "to": 4.0,
+   "line": null,
+   "problem": "Spain's party hat is floating in the air significantly above its head.",
+   "fix": "Adjust the hat's position so it sits directly on top of the Spain ball.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 14.7,
+   "to": 15.9,
+   "line": 7,
+   "problem": "doesn't make sense: Rehearsal punchline feels slightly sudden without visual setup.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 25.5,
+   "to": 25.5,
+   "line": null,
+   "problem": "A single green grape is floating in mid-air behind the USA ball.",
+   "fix": "Remove the floating grape or place it on the ground.",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "us": {
+   "name": "USA",
+   "lines": 6,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "es": {
+   "name": "SPAIN",
+   "lines": 5,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "jp": {
+   "name": "JAPAN",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "text": "Spain just put a GRAPE in my mouth!",
+   "t0": 0.0,
+   "t1": 2.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "es",
+   "text": "Eleven more! One for every BELL!",
+   "t0": 2.48,
+   "t1": 4.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "Easy. I eat fast for a LIVING.",
+   "t0": 4.66,
+   "t1": 6.82,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "es",
+   "text": "Miss one, lose your LUCK!",
+   "t0": 7.24,
+   "t1": 8.94,
+   "heard": 1.0,
+   "wer": 0.2,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "Slow DOWN, you crazy clock!",
+   "t0": 9.36,
+   "t1": 10.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "es",
+   "text": "It waits for NOBODY!",
+   "t0": 10.96,
+   "t1": 11.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "Done! All TWELVE!",
+   "t0": 12.7,
+   "t1": 13.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "es",
+   "text": "...that was the REHEARSAL.",
+   "t0": 14.68,
+   "t1": 15.92,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "Nobody rehearses GRAPES!",
+   "t0": 16.34,
+   "t1": 17.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "es",
+   "text": "Madrid does! Every December THIRTIETH!",
+   "t0": 19.18,
+   "t1": 20.28,
+   "heard": 0.8,
+   "wer": 0.2,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "jp",
+   "text": "Twelve bells is CUTE. We ring a HUNDRED AND EIGHT.",
+   "t0": 21.42,
+   "t1": 23.6,
+   "heard": 0.89,
+   "wer": 0.11,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "us",
+   "text": "...no more GRAPES.",
+   "t0": 24.48,
+   "t1": 25.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 8.5
+   }
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.5,
+ "model": "gemini-3.6-flash"
+}
