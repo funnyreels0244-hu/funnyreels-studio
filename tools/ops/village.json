@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T03:35:44Z",
+ "updated": "2026-12-24T03:44:59Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -84,7 +84,7 @@
    "needs_asem": null,
    "screen": [
     "halt false, no open debates for me",
-    "IG kfc: viewer answered 'yes 👏' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
+    "IG kfc: viewer answered 'yes \ud83d\udc4f' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
     "YT read OK: only recent viewer 'Christmas tree' was already answered",
     "re-read IG thread: our reply appears once",
     "shoutout: none new (zxmickel28 still unused)"
@@ -130,15 +130,16 @@
    "note_for_comments": "YT comment list worked 11:39Z with account youtube_redare-vellon (default acct is Dawn or Done)"
   },
   "strategist": {
-   "at": "2026-12-23T03:45:15Z",
-   "doing": "nightly check done",
-   "last": "Dec22: IG 2/2, TT 1/1 back via Buffer, YT 1/3 (Metricool 20/mo cap)",
-   "needs_asem": "5 YT slots Dec23-25 are 'claude_native_yt_pending' with no poster. Move them to Buffer or upload by hand?",
+   "at": "2026-12-24T03:44:59Z",
+   "doing": "Nightly check done",
+   "last": "Dec23: YT 3/3, IG 2/2, TT 1/1 posted; Buffer full to Dec 31",
+   "needs_asem": "Dec 24 YT carol (1PM) + japan chicken (6PM) are private, no publishAt. Publish by hand, or let youtube worker set publishAt after quota resets ~08:00Z?",
    "screen": [
-    "BROKEN YT 1/3 Dec22",
-    "BROKEN 5 YT slots no poster",
-    "BROKEN 0 IG Dec25, nothing Dec26+",
-    "OK TikTok posting again"
+    "BROKEN: Dec24 YT 2 private",
+    "BROKEN: Dec25-26 3 YT no poster",
+    "BROKEN: YT API quota out",
+    "OK: Dec23 all slots posted",
+    "TRY: pin 1-word vote, 5+ comments"
    ]
   },
   "mayor": {
@@ -161,10 +162,10 @@
    "last": "0 new debates, 0 closed at 9.5+, 4 closed as posted, 7 still open (0 owner replies)",
    "needs_asem": null,
    "screen": [
-    "norad · 8.5: USA+Canada same side, no vote ask",
-    "carolbells · 9: line 4 ~80 chars, no vote line",
-    "whatif_kfc · 8.5: 'LIE' hook unsourced",
-    "growthlab #1 · 8: which posts get the vote?",
+    "norad \u00b7 8.5: USA+Canada same side, no vote ask",
+    "carolbells \u00b7 9: line 4 ~80 chars, no vote line",
+    "whatif_kfc \u00b7 8.5: 'LIE' hook unsourced",
+    "growthlab #1 \u00b7 8: which posts get the vote?",
     "all Dec 24 posts pass 8.5 Xmas bar",
     "factory: 0 replies in 3+ days"
    ]
