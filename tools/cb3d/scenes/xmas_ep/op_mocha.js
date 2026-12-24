@@ -1,0 +1,15 @@
+// opening test: the coffee smuggler, version 3 (the drink in your hand). 0 YE you're drinking my CITY | 1 US it's a MOCHA, bro | 2 YE MOCHA is my CITY (the city rises out of the cream)
+import * as K from '../lib/cb_core.js'; import * as O from './_op.js'; const { clamp, easeOut, bump } = K;
+export default { look: 2,
+  build(c) { const st = O.mount(c, O.room({ wall: '#2f7f86', base: '#6b4226', floor: '#b98a5a' })); const b = O.sign(['TODAY', 'MOCHA  4.99', 'LATTE  4.49', 'TEA  2.99'], 3.0, 2.2, { bg: '#22302c', fg: '#fff3d6', bd: '#c89a5a' }); c.add(st, b, 2.75, 5.0, -5.2); const sh = K.M(K.rbox(3.2, 0.14, 0.6, 0.03), K.toon(0x8b5a2b), { outline: 0.02 }); c.add(st, sh, -2.6, 3.6, -5.0); for (let i = 0; i < 5; i++) c.add(st, K.M(new K.THREE.CylinderGeometry(0.2, 0.16, 0.36, 18), K.toon([0xfdfaf2, 0xd2402f, 0xfdfaf2, 0xe6b52c, 0xfdfaf2][i]), { outline: 0.015 }), -3.8 + i * 0.6, 3.86, -4.95);
+    const ye = c.ball('ye'), us = c.ball('us'); const cup = O.cup(); st.add(cup); const city = new K.THREE.Group(); [[-0.52, 1.5, 0.42], [-0.1, 2.3, 0.5], [0.42, 1.8, 0.44], [0.12, 1.2, 0.4]].forEach(([x, h, w], j) => { const q = O.tower(h, w * 2, { c: j % 2 ? 0xb0703a : 0xc08246 }); q.scale.setScalar(0.5); q.position.set(x, 0, j === 3 ? 0.32 : 0); city.add(q); }); cup.add(city); return { ye, us, cup, city }; },
+  shots(L, E, T, c) { const S = c.S; return [
+    { t0: 0, t1: S(1) - 0.05, set: 'st', A: { pivot: [0.0, 1.35, 0], az: 0, el: 3, d: 14.6, sy: 1240 }, B: { d: 13.2 }, punch: [{ t: c.W(0, /CITY/) - 0.03, z: 1.07 }] },
+    { t0: S(1) - 0.05, t1: S(2) - 0.12, set: 'st', A: { pivot: [1.0, 1.35, 0.3], az: 2, el: 3, d: 10.8, sy: 1230 }, B: { d: 10.2 }, snap: true },
+    { t0: S(2) - 0.12, t1: T + 1, set: 'st', A: { pivot: [0.05, 1.9, 0.4], az: 0, el: 3, d: 13.4, sy: 1240 }, B: { d: 12.2 }, snap: true, punch: [{ t: c.W(2, /MOCHA/) - 0.03, z: 1.08 }] } ]; },
+  shake(t) { const d = t - this.P; return d > 0 && d < 0.35 ? 0.2 * (1 - d / 0.35) : 0; },
+  pose(t, s, c) { O.show(c); const S = c.S, i = Math.max(0, c.lineAt(t)); this.P = c.W(2, /MOCHA/) - 0.04; s.cup.position.set(0.12, 0, 1.45); s.cup.rotation.z = i === 1 ? -0.08 * Math.sin(t * 7) : 0; s.cup.scale.setScalar(0.7); const k = clamp((t - this.P) / 0.2), a = Math.max(0, t - this.P - 0.2), up = easeOut(k) * (1 + 0.16 * Math.exp(-6 * a) * Math.sin(20 * a)); s.city.visible = k > 0; s.city.position.set(0, 2.0, 0); s.city.scale.set(1.25, Math.max(0.02, up) * 1.3, 1.25);
+    K.poseBall(s.ye, { x: -1.4, z: 0.1, hop: 0.35 * bump(t, c.W(0, /CITY/) - 0.05, 0.35), mood: 'angry', talk: c.talk('ye', t), t, look: { x: 0.9, y: -0.1 }, lean: 0.14 });
+    K.poseBall(s.us, { x: 1.62, z: -0.1, mood: i === 0 ? 'happy' : i === 1 ? 'smug' : 'shock', talk: c.talk('us', t), t, look: { x: i === 2 ? -0.75 : i === 1 ? -0.9 : -0.6, y: i === 2 ? 0.3 : i === 0 ? -0.2 : 0 }, lean: i === 0 ? -0.12 : 0 }); },
+  bubble(i) { return i === 0 ? { cx: 420, yb: 830 } : i === 1 ? { cx: 620, yb: 800 } : { cx: 410, yb: 760 }; },
+  overlay(t, s, c) { O.hook(t, 'YOUR MOCHA', 'IS A CITY'); if (t > this.P + 0.35) K.stamp('A REAL CITY', t, this.P + 0.35, { y: 420, size: 120, rot: -5, sub: 'MOCHA, YEMEN' }); } };

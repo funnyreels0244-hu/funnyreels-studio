@@ -182,6 +182,10 @@ export const FLAG_DRAW = {
   swallow: x => { x.fillStyle = '#22336e'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#c4452f'; x.beginPath(); x.ellipse(256, 330, 120, 54, 0, 0, 7); x.fill(); x.fillStyle = WHITE; x.beginPath(); x.ellipse(256, 470, 210, 110, 0, 0, 7); x.fill(); },
   jackdaw: x => { x.fillStyle = '#2a2a30'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#74747f'; x.beginPath(); x.ellipse(256, 110, 300, 110, 0, 0, 7); x.fill(); },
   ma: x => { x.fillStyle = WHITE; x.fillRect(0, 0, 512, 512); x.fillStyle = '#14327a'; x.fillRect(0, 430, 512, 82); x.fillStyle = '#5a3a1c'; x.fillRect(104, 300, 22, 70); x.fillStyle = '#1f6b34'; for (let k = 0; k < 4; k++) { const y0 = 150 + k * 48, hw = 34 + k * 16; x.beginPath(); x.moveTo(115, y0 - 40); x.lineTo(115 + hw, y0 + 46); x.lineTo(115 - hw, y0 + 46); x.closePath(); x.fill(); } },
+  ye: x => bands(x, ['#CE1126', WHITE, '#16161a']),
+  eg: x => { bands(x, ['#CE1126', WHITE, '#16161a']); x.fillStyle = '#C09300'; x.beginPath(); x.moveTo(256, 188); x.lineTo(300, 205); x.lineTo(316, 292); x.lineTo(276, 282); x.lineTo(272, 318); x.lineTo(240, 318); x.lineTo(236, 282); x.lineTo(196, 292); x.lineTo(212, 205); x.closePath(); x.fill(); x.beginPath(); x.arc(256, 192, 17, 0, 7); x.fill(); },
+  ch: x => { x.fillStyle = '#D52B1E'; x.fillRect(0, 0, 512, 512); x.fillStyle = WHITE; x.fillRect(206, 106, 100, 300); x.fillRect(106, 206, 300, 100); },
+  be: x => bands(x, ['#16161a', '#FAE042', '#ED2939'], true),
   snow: x => { x.fillStyle = '#f4f8ff'; x.fillRect(0, 0, 512, 512); },
 };
 const FLAGC = {};
@@ -190,8 +194,8 @@ export function flagCanvas(code) {
   const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
   (FLAG_DRAW[code] || FLAG_DRAW.snow)(x); return (FLAGC[code] = c);
 }
-export const KEYC = { ma: '#14327a', de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', nl: '#21468B', br: '#009739', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
-export const NAMES = { ma: 'MASSACHUSETTS', de: 'GERMANY', jp: 'JAPAN', it: 'ITALY', fr: 'FRANCE', lv: 'LATVIA', ee: 'ESTONIA', tr: 'TURKEY', fi: 'FINLAND', no: 'NORWAY', dk: 'DENMARK', is: 'ICELAND', se: 'SWEDEN', ca: 'CANADA', us: 'USA', en: 'ENGLAND', uk: 'UK', sco: 'SCOTLAND', ua: 'UKRAINE', pl: 'POLAND', at: 'AUSTRIA', nl: 'NETHERLANDS', br: 'BRAZIL', es: 'SPAIN', mx: 'MEXICO', santa: 'SANTA', santag: 'SANTA', krampus: 'KRAMPUS', cat: 'YULE CAT', mouse: 'MOUSE', swallow: 'SWALLOW', jackdaw: 'JACKDAW' };
+export const KEYC = { ye: '#CE1126', eg: '#CE1126', ch: '#D52B1E', be: '#C8A400', ma: '#14327a', de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', nl: '#21468B', br: '#009739', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
+export const NAMES = { ye: 'YEMEN', eg: 'EGYPT', ch: 'SWITZERLAND', be: 'BELGIUM', ma: 'MASSACHUSETTS', de: 'GERMANY', jp: 'JAPAN', it: 'ITALY', fr: 'FRANCE', lv: 'LATVIA', ee: 'ESTONIA', tr: 'TURKEY', fi: 'FINLAND', no: 'NORWAY', dk: 'DENMARK', is: 'ICELAND', se: 'SWEDEN', ca: 'CANADA', us: 'USA', en: 'ENGLAND', uk: 'UK', sco: 'SCOTLAND', ua: 'UKRAINE', pl: 'POLAND', at: 'AUSTRIA', nl: 'NETHERLANDS', br: 'BRAZIL', es: 'SPAIN', mx: 'MEXICO', santa: 'SANTA', santag: 'SANTA', krampus: 'KRAMPUS', cat: 'YULE CAT', mouse: 'MOUSE', swallow: 'SWALLOW', jackdaw: 'JACKDAW' };
 
 // ------------------------------------------------------------ balls
 function ballGeo() { const g = new THREE.SphereGeometry(1, 72, 54); const p = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) * 0.5 + 0.5, p.getY(i) * 0.5 + 0.5); return g; }
