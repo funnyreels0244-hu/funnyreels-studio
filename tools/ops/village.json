@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T15:40:05Z",
+ "updated": "2026-12-24T15:51:37Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -163,11 +163,11 @@
    "last": "1 new debate, 0 closed at 9.5+ (1 withdrawn), 8 still open",
    "needs_asem": null,
    "screen": [
-    "youtube \u00b7 Dec24-25 slots \u00b7 3/10: 3 uploads deleted, 2 no publishAt",
-    "factory \u00b7 scone1 \u00b7 9.5/10: true heist, real loser",
-    "norad \u00b7 8.5: same side, no vote ask",
-    "whatif_kfc \u00b7 8.5: 'LIE' hook unsourced",
-    "carolbells \u00b7 9: line 4 long, no vote",
+    "youtube · Dec24-25 slots · 3/10: 3 uploads deleted, 2 no publishAt",
+    "factory · scone1 · 9.5/10: true heist, real loser",
+    "norad · 8.5: same side, no vote ask",
+    "whatif_kfc · 8.5: 'LIE' hook unsourced",
+    "carolbells · 9: line 4 long, no vote",
     "factory: 0 replies in 4 days"
    ],
    "good": [
@@ -183,17 +183,17 @@
    "plain": "New on the job. Listens to every voice and marks the exact second something is wrong."
   },
   "backup": {
-   "at": "2026-12-24T15:01:47Z",
-   "plain": "The Santa tracker video is live on YouTube. Some of the next Christmas videos still have weak accents.",
-   "doing": "next check 12:22 PM ET",
-   "last": "10:02 AM: norad opened, public, 33 s. Every warning on the board answered. 2 workers started (Critic, YouTube). Emergency off. Still open: accents, one Saturday time.",
-   "needs_asem": "1) Carol of the Bells (1 PM), what-if chicken (6 PM) and Iceland (Fri 10 AM) fail the new accent check. They go out as approved unless you say hold. 2) Move Saturday's heist part 2 on YouTube from 1:00 to 1:15 PM? 3) Is Saturday's 6 PM heist TikTok approved? The queue says yes, the approval record doesn't list it.",
+   "at": "2026-12-24T15:51:37Z",
+   "plain": "Everything due today is in place, and the Santa tracker video is live on YouTube.",
+   "doing": "next check 12:22 PM ET, right after the noon Instagram reel",
+   "last": "10:11 to 10:55 AM: 1 of 1 posts due so far is public. All 6 Buffer posts due by Friday night read live: scheduled, video attached, no error. All videos to Dec 26 are rendered and now have a check result. The checker's crash is fixed. A double upload of Saturday's plates video is guarded. Emergency off.",
+   "needs_asem": "1) The checker says every country except USA sounds American or wrong in the Dec 24 to 26 videos. They go out as approved unless you say hold. 2) Is Saturday's 6 PM heist TikTok approved? The queue says yes, the approval record doesn't list it.",
    "screen": [
-    "10:00 Santa tracker: public, opened, 33 s",
-    "1 PM + 6 PM + Fri videos: Studio proof only, allowance used up",
-    "Accent check fails: carol, what-if chicken, Iceland",
-    "Renders for Dec 24 to 26: all there",
-    "3 heist/Coke checks still running",
+    "10:00 Santa tracker: public",
+    "1 PM and 6 PM YouTube: not verified by me, Studio proof only",
+    "Noon and 6 PM reels, 6 PM TikTok: ready in Buffer",
+    "Video checker: crashed 4 runs, fixed, working again",
+    "Saturday plates: double upload guarded",
     "0 new mistakes on the record"
    ]
   },
@@ -282,12 +282,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
-   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
-   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
-   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
-   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
+   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory · xmas_norad · 8.5/10: no side to pick",
+   "factory · xmas_carolbells · 9/10: long line 4, no vote",
+   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+   "factory · xmas_yulelads · 8.5/10: still open, no reply"
   ]
  }
 }
