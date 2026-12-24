@@ -1,0 +1,49 @@
+name: accentlab2
+# Accent test 2: native-language voices read English spelled the native way. Posts nothing. out: media:voicelab/<out>/<code>/
+on:
+  workflow_dispatch:
+    inputs:
+      codes: { description: "countries, comma list", required: true, default: "jp,ua,pl,is,dk,sco,uk,fr,de,it,es,br" }
+      out: { description: "media:voicelab/<out>", required: true, default: "accent2" }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}" }
+    steps: [{ id: p, env: { S: "${{ inputs.codes }}" }, run: "python3 -c \"import json,os;print('m='+json.dumps(os.environ['S'].split(',')))\" >> $GITHUB_OUTPUT" }]
+  lab:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: { fail-fast: false, matrix: { code: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    env: { CODE: "${{ matrix.code }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsox-fmt-all espeak-ng >/dev/null; mkdir -p /tmp/nat
+          curl -sfL --retry 5 --retry-all-errors -o /tmp/nat/native.wav https://raw.githubusercontent.com/${{ github.repository }}/media/voicelab/accent1/$CODE/native.wav || curl -sfL --retry 5 --retry-all-errors -o /tmp/nat/native.wav https://raw.githubusercontent.com/${{ github.repository }}/media/voicerefs/$CODE.wav || echo "no native ref"; ls -la /tmp/nat
+      - name: small native voices
+        run: |
+          python -m venv /tmp/s && /tmp/s/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch && /tmp/s/bin/pip install -q kokoro-onnx piper-tts soundfile numpy
+          for t in 1 2 3; do curl -sfI https://huggingface.co >/dev/null && break; sleep 10; done; STAGE=small /tmp/s/bin/python tools/accent/make2.py || true
+      - name: Chatterbox
+        run: |
+          python -m venv /tmp/b && /tmp/b/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts soundfile
+          for t in 1 2 3; do STAGE=cbx /tmp/b/bin/python tools/accent/make2.py && break; sleep 30; done; rm -rf /tmp/b ~/.cache/huggingface
+      - name: Qwen
+        run: |
+          python -m venv /tmp/a && /tmp/a/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio && /tmp/a/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
+          for t in 1 2 3; do STAGE=qwen /tmp/a/bin/python tools/accent/make2.py && break; sleep 30; done; rm -rf /tmp/a ~/.cache/huggingface; ls /tmp/a2/$CODE
+      - name: judge
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          python -m venv /tmp/j && /tmp/j/bin/pip install -q faster-whisper num2words librosa soundfile numpy
+          /tmp/j/bin/python tools/accent/judge2.py
+      - if: always()
+        run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"; cp -r /tmp/a2 /tmp/keep || exit 0
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q --depth 1 origin media && git checkout -q -f -B media FETCH_HEAD && mkdir -p voicelab/${{ inputs.out }} && cp -r /tmp/keep/. voicelab/${{ inputs.out }}/
+            git add voicelab && git commit -qm "accent lab 2 $CODE" && git push -q origin media && echo PUSHED && exit 0; sleep $((5+RANDOM%12)); done; exit 1

@@ -1,0 +1,588 @@
+{
+ "note": "Accent lab 2: a native-language voice reads English spelled the native way (resp), so the accent can't be flattened. say = what must be understood.",
+ "it": {
+  "qwen": "Italian",
+  "mtl": "it",
+  "group": [
+   1,
+   2,
+   5
+  ],
+  "thick": "Middle-aged man from Naples speaking English with a very strong, thick Italian accent: rolled r, extra vowels after final consonants, sing-song melody, passionate and proud, warm chesty voice, comedy cartoon.",
+  "lines": [
+   [
+    "amateurs! naples used to throw furniture!",
+    "Amaciùrs! Nèipols iùs tu tròu fùrniciur!",
+    "ny_plates:9"
+   ],
+   [
+    "out with the old! it's tradition!",
+    "Aut uìt di òuld! Its a tradìscion!",
+    "ny_sofa:1"
+   ],
+   [
+    "it was an ugly toilet.",
+    "It uòs an àgli tòilet.",
+    "ny_sofa:3"
+   ],
+   [
+    "naples did! but we mostly stopped.",
+    "Nèipols did! Bat ui mòustli stòpt.",
+    "ny_sofa:5"
+   ],
+   [
+    "now we just wear lucky red underwear.",
+    "Nau ui giàst uèr a lachi red anderuèr.",
+    "ny_sofa:7"
+   ],
+   [
+    "it only works if it's a gift. catch!",
+    "It ònli uòrcs if its a ghift. Checc!",
+    "ny_sofa:9"
+   ]
+  ],
+  "piper": "it/it_IT/riccardo/x_low"
+ },
+ "es": {
+  "qwen": "Spanish",
+  "mtl": "es",
+  "group": [
+   0,
+   1,
+   2
+  ],
+  "thick": "Loud joyful man in his 30s from Madrid, Spain, speaking English with a very strong, thick Spanish accent: rolled r, e before s, short pure vowels, fast and excited, comedy cartoon.",
+  "lines": [
+   [
+    "eleven more! one for every bell!",
+    "¡Ileven mor! ¡Uan for evri bel!",
+    "ny_grapes:1"
+   ],
+   [
+    "miss one, lose your luck!",
+    "¡Mis uan, lus yur lak!",
+    "ny_grapes:3"
+   ],
+   [
+    "it waits for nobody!",
+    "¡It ueits for noubadi!",
+    "ny_grapes:5"
+   ],
+   [
+    "that was the rehearsal.",
+    "Dat uas de rijérsal.",
+    "ny_grapes:7"
+   ],
+   [
+    "madrid does! every december thirtieth!",
+    "¡Madrid das! ¡Evri disember zértiez!",
+    "ny_grapes:9"
+   ]
+  ],
+  "piper": "es/es_ES/davefx/medium"
+ },
+ "jp": {
+  "qwen": "Japanese",
+  "mtl": "ja",
+  "group": [
+   1,
+   9,
+   10
+  ],
+  "thick": "Calm, dignified middle-aged Japanese man speaking English with a strong Japanese accent: vowels between consonants, soft r, even rhythm, polite and dry, deep warm voice, comedy cartoon.",
+  "lines": [
+   [
+    "twelve bells is cute. we ring a hundred and eight.",
+    "トゥエルブ ベルズ イズ キュート。ウィー リング ア ハンドレッド アンド エイト。",
+    "ny_grapes:10"
+   ],
+   [
+    "that was one. a hundred and seven to go.",
+    "ザット ワズ ワン。ア ハンドレッド アンド セブン トゥ ゴー。",
+    "ny_bells:1"
+   ],
+   [
+    "one for every bad desire.",
+    "ワン フォー エブリー バッド デザイアー。",
+    "ny_bells:3"
+   ],
+   [
+    "a hundred and seven. you're clean.",
+    "ア ハンドレッド アンド セブン。ユーアー クリーン。",
+    "ny_bells:6"
+   ],
+   [
+    "last one. happy new year!",
+    "ラスト ワン。ハッピー ニュー イヤー!",
+    "ny_bells:8"
+   ],
+   [
+    "new year, new desires. from the top!",
+    "ニュー イヤー、ニュー デザイアーズ。フロム ザ トップ!",
+    "ny_bells:10"
+   ],
+   [
+    "hands off! that's japan's christmas dinner!",
+    "ハンズ オフ! ザッツ ジャパンズ クリスマス ディナー!",
+    "xmas_whatif_kfc:1"
+   ],
+   [
+    "people book it weeks ahead, ever since a nineteen seventy four ad!",
+    "ピープル ブック イット ウィークス アヘッド、エバー シンス ア ナインティーン セブンティ フォー アド!",
+    "xmas_whatif_kfc:2"
+   ],
+   [
+    "all of them.",
+    "オール オブ ゼム。",
+    "xmas_whatif_kfc:5"
+   ],
+   [
+    "nope. enjoy your empty table!",
+    "ノープ。エンジョイ ユア エンプティ テーブル!",
+    "xmas_whatif_kfc:7"
+   ],
+   [
+    "and they don't fit in my tiny oven anyway.",
+    "アンド ゼイ ドント フィット イン マイ タイニー オーブン エニウェイ。",
+    "xmas_whatif_kfc:8"
+   ],
+   [
+    "pre-orders only. booked weeks ago.",
+    "プレオーダーズ オンリー。ブックト ウィークス アゴー。",
+    "xmas_whatif_kfc:10"
+   ]
+  ]
+ },
+ "br": {
+  "qwen": "Portuguese",
+  "mtl": "pt",
+  "group": [
+   0,
+   2,
+   3
+  ],
+  "thick": "Sunny Brazilian man in his late 20s from Rio de Janeiro speaking English with a very strong Brazilian Portuguese accent: ee sound after final consonants, soft h for r, musical swinging melody, relaxed and happy, comedy cartoon.",
+  "lines": [
+   [
+    "happy new year! i brought the ocean!",
+    "Répi niú íar! Ai brót di ôuchan!",
+    "ny_waves:1"
+   ],
+   [
+    "in brazil, december is summer.",
+    "In Braziu, dissêmber iz sâmer.",
+    "ny_waves:3"
+   ],
+   [
+    "white for peace. seven waves, seven wishes!",
+    "Uáiti for pís. Séven uêivs, séven uíchis!",
+    "ny_waves:4"
+   ],
+   [
+    "you used number seven on that.",
+    "Iú iúzd nâmber séven on déti.",
+    "ny_waves:8"
+   ],
+   [
+    "not this one.",
+    "Nóti dís uân.",
+    "ny_waves:10"
+   ]
+  ],
+  "piper": "pt/pt_BR/faber/medium"
+ },
+ "dk": {
+  "mtl": "da",
+  "group": [
+   0,
+   5,
+   7
+  ],
+  "thick": "Cheerful Danish man in his 50s speaking English with a strong Danish accent: soft d, swallowed word endings, flat friendly up-and-down melody, deep cozy voice, comedy cartoon.",
+  "lines": [
+   [
+    "happy new year, neighbor!",
+    "Hæppi nju jir, nejbor!",
+    "ny_plates:1"
+   ],
+   [
+    "the police threw two.",
+    "Dø polis tru tu.",
+    "ny_plates:3"
+   ],
+   [
+    "nonsense! in denmark, more plates means more friends.",
+    "Nånsens! In Denmark, mår plejts mins mår frends.",
+    "ny_plates:5"
+   ],
+   [
+    "iceland! your santas are under arrest. all thirteen of them!",
+    "Ajsland! Jor santas ar onder arrest. Ål thørtin åv dem!",
+    "xmas_yulelads:0"
+   ],
+   [
+    "charges! spoon licker, door slammer, sausage swiper!",
+    "Tjardjes! Spun likker, dor slemmer, såsidj svajper!",
+    "xmas_yulelads:2"
+   ],
+   [
+    "and naughty kids get a rotten potato in their shoe!",
+    "Ænd nåti kids get a råtten potejto in dær sju!",
+    "xmas_yulelads:4"
+   ],
+   [
+    "using these guys to scare kids got banned in seventeen forty six!",
+    "Jusing dis gajs tu skær kids gåt bænd in seventin forti siks!",
+    "xmas_yulelads:6"
+   ],
+   [
+    "ruling: the lads go free. nobody tell their mom.",
+    "Ruling: de læds go fri. Nobådi tell dær mom.",
+    "xmas_yulelads:8"
+   ],
+   [
+    "iceland, is this sweater new enough?",
+    "Ajsland, is dis svetter nju inåf?",
+    "xmas_yulelads:10"
+   ]
+  ],
+  "piper": "da/da_DK/talesyntese/medium"
+ },
+ "sco": {
+  "group": [
+   0,
+   1,
+   2
+  ],
+  "kind": "english",
+  "thick": "Gruff cheerful Scottish man in his 50s from Glasgow with a very strong, thick Glaswegian Scottish accent: heavily rolled r, clipped vowels, loud pub storyteller, comedy cartoon.",
+  "lines": [
+   [
+    "it's midnight, pal. i'm your first foot!",
+    "it's midnight, pal. ah'm yer firrst fit!",
+    "ny_firstfoot:1"
+   ],
+   [
+    "first visitor brings you luck! and coal!",
+    "firrst visitorr brings ye luck! an' coal!",
+    "ny_firstfoot:3"
+   ],
+   [
+    "it keeps you warm, ya numpty.",
+    "it keeps ye warrm, ya numpty.",
+    "ny_firstfoot:5"
+   ],
+   [
+    "just never let a viking in first.",
+    "jist neverr let a viking in firrst.",
+    "ny_firstfoot:6"
+   ],
+   [
+    "aye. you're doomed.",
+    "aye. yer doomed.",
+    "ny_firstfoot:8"
+   ],
+   [
+    "good. we're all moving in.",
+    "guid. we're aw movin' in.",
+    "ny_firstfoot:10"
+   ],
+   [
+    "it's my rock, pal! you took it in twelve ninety six!",
+    "it's ma rock, pal! ye took it in twelve ninety six!",
+    "xmas_scone1:1"
+   ],
+   [
+    "aye. so we told him we were on a date!",
+    "aye. so we told him we were on a date!",
+    "xmas_scone1:3"
+   ],
+   [
+    "aye, about that. it's in two bits.",
+    "aye, aboot that. it's in two bits.",
+    "xmas_scone1:6"
+   ],
+   [
+    "i gave it back, ya numpty!",
+    "ah gave it back, ya numpty!",
+    "xmas_scone2:1"
+   ],
+   [
+    "cheers, mate.",
+    "cheers, mate.",
+    "xmas_scone2:5"
+   ],
+   [
+    "and you gave me the rock, pal. in nineteen ninety six!",
+    "an' ye gave me the rock, pal. in nineteen ninety six!",
+    "xmas_scone2:8"
+   ],
+   [
+    "go on then, pal. appeal again.",
+    "go on then, pal. appeal again.",
+    "xmas_scone2:11"
+   ]
+  ]
+ },
+ "uk": {
+  "group": [
+   0,
+   1,
+   2
+  ],
+  "kind": "english",
+  "thick": "Posh upper-class English gentleman in his 60s, very strong Received Pronunciation British accent, like an old BBC newsreader, dry, wounded and proper, comedy cartoon.",
+  "lines": [
+   [
+    "i swept my step for nothing.",
+    "i swept my step for nothing.",
+    "ny_plates:7"
+   ],
+   [
+    "that is my front door, you absolute walnut.",
+    "that is my front door, you absolute walnut.",
+    "-"
+   ],
+   [
+    "i would rather like it back before tea.",
+    "i would rather like it back before tea.",
+    "-"
+   ],
+   [
+    "scotland robbed my church on christmas!",
+    "scotland robbed my church on christmas!",
+    "xmas_scone1:0"
+   ],
+   [
+    "a policeman walked right up to you!",
+    "a policeman walked right up to you!",
+    "xmas_scone1:2"
+   ],
+   [
+    "just give me my rock.",
+    "just give me my rock.",
+    "xmas_scone1:5"
+   ],
+   [
+    "you broke it!",
+    "you broke it!",
+    "xmas_scone1:7"
+   ],
+   [
+    "i appeal! tomorrow, you pay for what you did!",
+    "i appeal! tomorrow, you pay for what you did!",
+    "xmas_scone1:9"
+   ],
+   [
+    "scotland stole my royal rock on christmas. i appeal!",
+    "scotland stole my royal rock on christmas. i appeal!",
+    "xmas_scone2:0"
+   ],
+   [
+    "exactly. so it's mine.",
+    "exactly. so it's mine.",
+    "xmas_scone2:2"
+   ],
+   [
+    "what? i haven't even started!",
+    "what? i haven't even started!",
+    "xmas_scone2:4"
+   ],
+   [
+    "objection! you two have been best mates since twelve ninety five!",
+    "objection! you two have been best mates since twelve ninety five!",
+    "xmas_scone2:6"
+   ],
+   [
+    "i was being polite.",
+    "i was being polite.",
+    "xmas_scone2:9"
+   ],
+   [
+    "i appeal!",
+    "i appeal!",
+    "xmas_scone2:12"
+   ],
+   [
+    "order, order! i have coca-cola's own website right here.",
+    "order, order! i have coca-cola's own website right here.",
+    "xmas_cokesanta:5"
+   ],
+   [
+    "it says coca-cola did not create the legend of santa claus!",
+    "it says coca-cola did not create the legend of santa claus!",
+    "xmas_cokesanta:6"
+   ],
+   [
+    "ruling: red santa is older than the ads!",
+    "ruling: red santa is older than the ads!",
+    "xmas_cokesanta:8"
+   ]
+  ]
+ },
+ "ua": {
+  "group": [
+   0,
+   2,
+   3
+  ],
+  "thick": "Proud, fiery Ukrainian man in his 30s speaking English with a very strong, thick Ukrainian accent, rolled r, hard consonants, no 'th', deep warm voice, comedy cartoon.",
+  "lines": [
+   [
+    "carol of the bells has zero bells, it's about a bird!",
+    "Керол оф зе белс хез зіро белс, іц ебаут е бьорд!",
+    "xmas_carolbells:0"
+   ],
+   [
+    "it's our song, shedrik. nineteen sixteen! a little swallow singing about a rich new year!",
+    "Іц аур сонг, Щедрик. Найнтін сікстін! Е літл своло сінгін ебаут е річ нью йір!",
+    "xmas_carolbells:3"
+   ],
+   [
+    "my choir brought it to new york in nineteen twenty two!",
+    "Май квайр брот іт ту Нью Йорк ін найнтін твенті ту!",
+    "xmas_carolbells:4"
+   ],
+   [
+    "then in nineteen thirty six, an american wrote english words. about bells.",
+    "Зен ін найнтін сьорті сікс, ен Амерікан роут Інгліш вордс. Ебаут белс.",
+    "xmas_carolbells:5"
+   ]
+  ],
+  "piper": "uk/uk_UA/ukrainian_tts/medium"
+ },
+ "pl": {
+  "mtl": "pl",
+  "group": [
+   1,
+   2,
+   1
+  ],
+  "thick": "Stern, grumpy Polish judge in his 60s speaking English with a very strong, thick Polish accent, rolled r, hard clipped consonants, deep gravelly voice, comedy cartoon.",
+  "lines": [
+   [
+    "order! ukraine, prove it.",
+    "Order! Jukrejn, pruw it.",
+    "xmas_carolbells:2"
+   ],
+   [
+    "ruling! the song is ukrainian. the bells are american.",
+    "Ruling! De song is Jukrejnian. De bels ar Amerikan.",
+    "xmas_carolbells:7"
+   ],
+   [
+    "is that bird singing it better than both of you?",
+    "Is dat berd singing it beter den bołf of ju?",
+    "xmas_carolbells:9"
+   ]
+  ],
+  "piper": "pl/pl_PL/darkman/medium"
+ },
+ "is": {
+  "group": [
+   1,
+   2,
+   0
+  ],
+  "thick": "Laid-back young Icelandic man from a small fishing village speaking English with a very strong, thick Icelandic accent, rolled r, sharp s, breathy consonants, singing rise and fall, dry and deadpan, comedy cartoon.",
+  "lines": [
+   [
+    "they're the yule lads! one comes to town every night from december twelfth!",
+    "Ðer ar ðe Júl Lads! Vann kams tú tán evrí næt from Desember tvelft!",
+    "xmas_yulelads:1"
+   ],
+   [
+    "they're just hungry, bro.",
+    "Ðer djöst höngrí, bró.",
+    "xmas_yulelads:3"
+   ],
+   [
+    "it's a very nice potato, honestly.",
+    "Its a verí næs poteitó, onestlí.",
+    "xmas_yulelads:5"
+   ],
+   [
+    "that wasn't the lads. that was their mom, gryla. she hunts naughty kids!",
+    "Ðatt vosnt ðe lads. Ðatt vos ðer mom, Grýla. Sjí hönts notí kids!",
+    "xmas_yulelads:7"
+   ],
+   [
+    "deal! oh, and their cat goes after anyone without new clothes for christmas.",
+    "Díl! Ó, and ðer katt gós after enívann viðát njú klóðs for Krismas.",
+    "xmas_yulelads:9"
+   ]
+  ],
+  "piper": "is/is_IS/steinn/medium"
+ },
+ "fr": {
+  "qwen": "French",
+  "mtl": "fr",
+  "group": [
+   0,
+   2,
+   3
+  ],
+  "thick": "Bored, elegant French judge in his 50s from Paris speaking English with a very strong, thick French accent, throaty r, 'z' for 'th', nasal vowels, dramatic sighs, comedy cartoon.",
+  "lines": [
+   [
+    "as france, i respect this.",
+    "Aze Fronce, aïe rispècte zisse.",
+    "xmas_scone1:4"
+   ],
+   [
+    "ruling! nobody goes to jail. scotland wins!",
+    "Rouling! Nobodi goze tou djèle. Scotlande ouine-ze!",
+    "xmas_scone1:8"
+   ],
+   [
+    "ruling! scotland wins!",
+    "Rouling! Scotlande ouine-ze!",
+    "xmas_scone2:3"
+   ],
+   [
+    "we were young.",
+    "Oui oueur yongue.",
+    "xmas_scone2:7"
+   ],
+   [
+    "final ruling! england only gets it for coronations!",
+    "Faïnal rouling! Inglande onli guette-se ite for coronéchonne-ze!",
+    "xmas_scone2:10"
+   ]
+  ],
+  "piper": "fr/fr_FR/tom/medium"
+ },
+ "de": {
+  "qwen": "German",
+  "mtl": "de",
+  "group": [
+   0,
+   1,
+   1
+  ],
+  "thick": "Loud, strict German man in his 50s from Bavaria speaking English with a very strong, thick German accent, 'v' for 'w', 'z' for 'th', hard clipped consonants, throaty r, comedy cartoon.",
+  "lines": [
+   [
+    "objection! a german-born cartoonist drew red santa back in the eighteen hundreds!",
+    "Objektschen! Ä dschörmen-born kartunist dru red Säntä bäck in se äitien handreds!",
+    "xmas_cokesanta:1"
+   ],
+   [
+    "nein! exhibit b, a candy ad from eighteen sixty eight!",
+    "Nein! Exibit Bi, ä kändi äd from äitien sixti äit!",
+    "xmas_cokesanta:3"
+   ],
+   [
+    "vye-nahkts-mahn!",
+    "Weihnachtsmann!",
+    "xmas_santanames:2"
+   ],
+   [
+    "hamburg. germany. nice try.",
+    "Hamburg. Dschörmeni. Neis trei.",
+    "xmas_santanames:4"
+   ]
+  ],
+  "piper": "de/de_DE/thorsten/high"
+ }
+}
