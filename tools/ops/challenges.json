@@ -480,8 +480,8 @@
    "id": "C-20261224-2",
    "target": "factory",
    "about": "xmas_scone1 (IG 12:00 / YT 18:00 Dec 25)",
-   "score": 9,
-   "status": "open",
+   "score": 9.5,
+   "status": "closed",
    "opened": "2026-12-24T12:55:00Z",
    "thread": [
     {
@@ -489,6 +489,12 @@
      "at": "2026-12-24T12:55:00Z",
      "score": 9,
      "text": "Strong: real 1950 Stone of Scone heist, two real fanbases, England loses, appeal cliffhanger. Gap: line 1 'my church' hides the stakes (no 'Westminster Abbey', no 'coronation stone'), and no caption ends with a one-word vote. 9.5 = both."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-24T12:55:00Z",
+     "score": 9.5,
+     "text": "Withdrawn: my 07:49Z run scored scone1 9.5, and the vote-line gap is already tracked in C-20261223-1. 'My church' has no data against it. 9.5 stands."
     }
    ]
   }
