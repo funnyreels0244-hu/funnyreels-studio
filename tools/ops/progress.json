@@ -1,7 +1,31 @@
 {
  "note": "The airport page's to-do list. state = doing | todo | done. Plain words, no codes. Claude keeps it current; Asem can add items.",
- "updated": "2026-12-24T14:20:09Z",
+ "updated": "2026-12-24T19:48:17Z",
  "tasks": [
+  {
+   "id": "heist_yt",
+   "name": "Put the better heist video on YouTube",
+   "who": "Claude",
+   "state": "doing",
+   "pct": 50,
+   "note": "YouTube only takes so many uploads a day and today is full. Trying again Friday 11:20 AM. An older copy is booked for 6 PM in case it says no."
+  },
+  {
+   "id": "verify_yt",
+   "name": "Verify the YouTube channel",
+   "who": "Asem",
+   "state": "todo",
+   "pct": 0,
+   "note": "Only you can do it: YouTube Studio, Settings, Channel, Feature eligibility. Takes a few minutes and lifts the daily upload limit."
+  },
+  {
+   "id": "match_profiles",
+   "name": "Same name, picture and links on all three apps",
+   "who": "Asem",
+   "state": "todo",
+   "pct": 0,
+   "note": "From the video you watched. Quick one on your phone."
+  },
   {
    "id": "five",
    "name": "5-second test before any new video gets made",
@@ -11,35 +35,44 @@
    "note": "Your idea from this morning. Three openings, test them, build only the winner. Starts with January."
   },
   {
+   "id": "january",
+   "name": "Make the January fights",
+   "who": "Claude",
+   "state": "todo",
+   "pct": 0,
+   "note": "Waits for your picks."
+  },
+  {
    "id": "asem_1798121110788",
    "name": "Fix the small picture mistakes the new check found, like the floating turkey",
    "who": "Claude",
-   "state": "todo",
-   "note": "Found by the new check."
+   "state": "done",
+   "note": "Christmas and New Year videos all looked at frame by frame. Black bells, overlapping signs, a blank card that flashed for one frame: fixed.",
+   "pct": 100
   },
   {
    "id": "accents",
    "name": "Fix the country accents, the judge and the narrator",
    "who": "Claude",
-   "state": "doing",
-   "pct": 0,
-   "note": "USA stays as it is. Testing 6 ways to make each voice; a blind listener has to guess the country."
+   "state": "done",
+   "pct": 100,
+   "note": "Light accents you approved at 11:14 AM. Every booked post has them, except the heist on YouTube (see that line)."
   },
   {
    "id": "critic2",
    "name": "New security check that finds the exact second something goes wrong",
    "who": "Claude",
-   "state": "doing",
-   "pct": 0,
-   "note": "It has to catch the voices you called bad before I trust it."
+   "state": "done",
+   "pct": 100,
+   "note": "It marks the exact second. Its picture claims are often wrong, so a real look at the frame comes first."
   },
   {
    "id": "newlook",
    "name": "New look on the six New Year videos",
    "who": "Claude",
-   "state": "doing",
-   "pct": 0,
-   "note": "Being built again with better light. They get swapped in only if they pass."
+   "state": "done",
+   "pct": 100,
+   "note": "All six have the better light and are booked, Dec 26 to 31."
   },
   {
    "id": "airport",
@@ -53,17 +86,9 @@
    "id": "revoice",
    "name": "Put the new voices into the New Year videos",
    "who": "Claude",
-   "state": "todo",
-   "pct": 0,
-   "note": "First one goes out Dec 26 at 6 PM."
-  },
-  {
-   "id": "january",
-   "name": "Make the January fights",
-   "who": "Claude",
-   "state": "todo",
-   "pct": 0,
-   "note": "Waits for your picks."
+   "state": "done",
+   "pct": 100,
+   "note": "All six carry the light accents."
   },
   {
    "id": "workers",

@@ -12,6 +12,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: viewers of the Rudolph video left at two places: seconds 4 to 7 (history line) and again at about 14 to 17 (54% down to 43%), in the middle of a row of jokes with nothing at stake. LESSON: check the middle too, not only the first 10 seconds.
 - 2026-12-24: rewritten lines need a new fact check. A new Coke line said "drew him red first", which our own 1868 exhibit contradicts.
 
+- 2026-12-24 afternoon: your four fixes went in: Coke line two no longer says "first", the heist stamp says "nobody was prosecuted", the Japan video ends on a real next episode, and the blank one-frame card is gone. Thank you, run flash_scan.py on every new render: it caught it. All 12 New Year picture claims checked by eye again on the newest renders: none were real.
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
 - Never write done, fine or verified unless you looked at the real thing this run.

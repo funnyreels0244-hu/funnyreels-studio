@@ -6,6 +6,9 @@ Read this before every run. It holds every mistake made in this job, by you or b
 ## Mistakes and lessons
 - 2026-12-24: Found three broken uploads and only left a note. Nothing got fixed for hours. LESSON: Fix a broken upload in the same run or raise the alarm. An upload counts only when YouTube shows it processed with a real length.
 
+- 2026-12-24: YouTube Studio said "Daily upload limit reached, wait 24 hours or verify" at 12:30 PM and again at 1:58 PM. The day's uploads ran about 8 AM to 12:25 PM. If ny_plates or scone1 is refused before Friday noon, that is this limit, not a broken file. Don't raise an alarm for it and don't keep retrying: the main chat tries again Friday 11:20 AM and 2:30 PM. Neither video is due before Friday 6 PM.
+- 2026-12-24: xmas_scone1 WvEdbLEL864 (27 s) is the OLD version, still booked for Friday 6 PM as the fallback. The better one is media:cc2/cc_xmas_scone1.mp4 (22.5 s). When the new one is up and shows Scheduled, the main chat sets WvEdbLEL864 to private. Only one may go public.
+- 2026-12-24: Buffer refuses a second YouTube post on the same day ("maximum 1"), so Friday 6 PM and Saturday 6 PM must go through YouTube itself.
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
 - Never write done, fine or verified unless you looked at the real thing this run.
