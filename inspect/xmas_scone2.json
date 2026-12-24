@@ -1,6 +1,6 @@
 {
  "slug": "xmas_scone2",
- "seconds": 29.4,
+ "seconds": 29.5,
  "passed": false,
  "skills": {
   "words": "pass",
@@ -26,11 +26,11 @@
   },
   {
    "skill": "accent",
-   "from": 4.0,
-   "to": 5.2,
-   "line": 1,
-   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: british",
-   "fix": "new SCOTLAND voice, then re-record this line",
+   "from": 5.7,
+   "to": 7.0,
+   "line": 2,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "fix": "new ENGLAND voice, then re-record this line",
    "blocks": true
   },
   {
@@ -47,14 +47,14 @@
    "from": 9.2,
    "to": 10.7,
    "line": 4,
-   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american and scottish",
    "fix": "new ENGLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
    "from": 12.6,
-   "to": 16.3,
+   "to": 16.2,
    "line": 6,
    "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american",
    "fix": "new ENGLAND voice, then re-record this line",
@@ -63,9 +63,9 @@
   {
    "skill": "story",
    "from": 12.6,
-   "to": 16.3,
+   "to": 16.2,
    "line": 6,
-   "problem": "people may swipe here (75%): Random old year dropped before second 15 kills the vibe.",
+   "problem": "people may swipe here (75%): history lesson with a random old year drops the fast pacing",
    "fix": "You two have been besties forever!",
    "blocks": true
   },
@@ -74,17 +74,8 @@
    "from": 18.0,
    "to": 18.0,
    "line": null,
-   "problem": "Scotland's speech bubble is transparent and overlaps with the top border or background elements awkwardly, making it hard to read.",
-   "fix": "Make the speech bubble opaque white.",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 18.3,
-   "to": 20.3,
-   "line": 8,
-   "problem": "SCOTLAND doesn't sound like Scotland here. A blind listener heard: american",
-   "fix": "new SCOTLAND voice, then re-record this line",
+   "problem": "Scotland's dialogue box is empty and transparent",
+   "fix": "Fill the speech bubble with white background and text",
    "blocks": true
   },
   {
@@ -92,8 +83,8 @@
    "from": 18.3,
    "to": 20.3,
    "line": 8,
-   "problem": "people may swipe here (85%): Another history lesson date makes it feel like school.",
-   "fix": "And you gave me the rock recently!",
+   "problem": "people may swipe here (80%): another random year kills the joke vibe completely",
+   "fix": "And you got it for free recently!",
    "blocks": true
   },
   {
@@ -108,7 +99,7 @@
   {
    "skill": "accent",
    "from": 28.2,
-   "to": 28.8,
+   "to": 28.9,
    "line": 12,
    "problem": "ENGLAND doesn't sound like England here. A blind listener heard: american and scottish",
    "fix": "new ENGLAND voice, then re-record this line",
@@ -117,28 +108,19 @@
   {
    "skill": "story",
    "from": 12.6,
-   "to": 16.3,
+   "to": 16.2,
    "line": 6,
-   "problem": "doesn't make sense: Mentioning 1295 out of nowhere is random and boring.",
-   "fix": "rewrite this line",
-   "blocks": false
-  },
-  {
-   "skill": "story",
-   "from": 18.3,
-   "to": 20.3,
-   "line": 8,
-   "problem": "doesn't make sense: Dropping 1996 feels like a random history fact.",
+   "problem": "doesn't make sense: Why are we suddenly dropping 1295 out of nowhere like a history class?",
    "fix": "rewrite this line",
    "blocks": false
   },
   {
    "skill": "picture",
-   "from": 23.5,
-   "to": 26.0,
+   "from": 27.0,
+   "to": 27.0,
    "line": null,
-   "problem": "The rock display case in Perth, Scotland shows a floating/clipping line inside the glass.",
-   "fix": "Fix the object positioning inside the display case.",
+   "problem": "Scene text says 'WHOSE ROCK?' with a graphic appearing on screen out of nowhere during dialogue",
+   "fix": "Remove the title graphic or align it properly without covering context",
    "blocks": false
   }
  ],
@@ -146,23 +128,23 @@
   "en": {
    "name": "ENGLAND",
    "lines": 6,
-   "recognised": 0.33,
-   "accent": 8.1,
-   "human": 6.8
+   "recognised": 0.17,
+   "accent": 8.2,
+   "human": 9.0
   },
   "sco": {
    "name": "SCOTLAND",
    "lines": 4,
-   "recognised": 0.5,
+   "recognised": 0.75,
    "accent": 7.9,
-   "human": 6.6
+   "human": 8.9
   },
   "fr": {
    "name": "JUDGE FRANCE",
    "lines": 3,
    "recognised": 0.33,
-   "accent": 8.0,
-   "human": 6.8
+   "accent": 7.5,
+   "human": 8.5
   }
  },
  "lines": [
@@ -171,7 +153,7 @@
    "who": "en",
    "text": "Scotland stole my royal rock on Christmas. I APPEAL!",
    "t0": 0.0,
-   "t1": 3.48,
+   "t1": 3.52,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -180,7 +162,7 @@
      "scottish"
     ],
     "accent": 8.0,
-    "human": 7.0,
+    "human": 9.0,
     "fits": 8.5
    }
   },
@@ -188,36 +170,36 @@
    "i": 1,
    "who": "sco",
    "text": "I gave it BACK, ya numpty!",
-   "t0": 4.04,
+   "t0": 3.96,
    "t1": 5.22,
    "heard": 0.83,
    "wer": 0.17,
    "voice": {
     "heard": [
      "british",
-     "british"
+     "scottish"
     ],
-    "accent": 8.0,
-    "human": 6.5,
-    "fits": 8.0
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 7.5
    }
   },
   {
    "i": 2,
    "who": "en",
    "text": "Exactly. So it's MINE.",
-   "t0": 5.74,
+   "t0": 5.72,
    "t1": 7.02,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "american",
      "american"
     ],
     "accent": 8.5,
-    "human": 7.0,
-    "fits": 8.5
+    "human": 9.0,
+    "fits": 8.0
    }
   },
   {
@@ -233,9 +215,9 @@
      "scottish",
      "scottish"
     ],
-    "accent": 8.0,
-    "human": 7.0,
-    "fits": 8.5
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.0
    }
   },
   {
@@ -249,10 +231,10 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "scottish"
     ],
     "accent": 8.0,
-    "human": 6.5,
+    "human": 9.0,
     "fits": 8.0
    }
   },
@@ -261,16 +243,16 @@
    "who": "sco",
    "text": "...cheers, mate.",
    "t0": 11.58,
-   "t1": 12.14,
+   "t1": 12.12,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "australian",
-     "scottish"
+     "american",
+     "british"
     ],
-    "accent": 7.5,
-    "human": 6.5,
+    "accent": 8.0,
+    "human": 9.0,
     "fits": 8.0
    }
   },
@@ -279,7 +261,7 @@
    "who": "en",
    "text": "Objection! You two have been best mates since 1295!",
    "t0": 12.6,
-   "t1": 16.26,
+   "t1": 16.24,
    "heard": 1.0,
    "wer": 0.09,
    "voice": {
@@ -288,8 +270,8 @@
      "american"
     ],
     "accent": 8.5,
-    "human": 7.0,
-    "fits": 8.5
+    "human": 9.0,
+    "fits": 8.0
    }
   },
   {
@@ -297,7 +279,7 @@
    "who": "fr",
    "text": "...we were YOUNG.",
    "t0": 17.26,
-   "t1": 17.9,
+   "t1": 17.88,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -305,9 +287,9 @@
      "french",
      "french"
     ],
-    "accent": 7.5,
-    "human": 6.5,
-    "fits": 8.0
+    "accent": 6.5,
+    "human": 8.0,
+    "fits": 7.5
    }
   },
   {
@@ -321,10 +303,10 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "scottish"
     ],
-    "accent": 8.5,
-    "human": 7.0,
+    "accent": 8.0,
+    "human": 9.0,
     "fits": 8.5
    }
   },
@@ -332,17 +314,17 @@
    "i": 9,
    "who": "en",
    "text": "...I was being polite.",
-   "t0": 21.18,
+   "t0": 21.16,
    "t1": 22.34,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "american",
      "british"
     ],
     "accent": 8.0,
-    "human": 6.5,
+    "human": 9.0,
     "fits": 8.0
    }
   },
@@ -350,7 +332,7 @@
    "i": 10,
    "who": "fr",
    "text": "Final ruling: England ONLY gets it for coronations!",
-   "t0": 22.9,
+   "t0": 22.92,
    "t1": 25.98,
    "heard": 1.0,
    "wer": 0.0,
@@ -360,34 +342,34 @@
      "british"
     ],
     "accent": 8.5,
-    "human": 7.0,
-    "fits": 8.5
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
    "i": 11,
    "who": "sco",
    "text": "Go on then, pal. Appeal AGAIN.",
-   "t0": 26.6,
-   "t1": 27.88,
+   "t0": 26.64,
+   "t1": 27.96,
    "heard": 1.0,
-   "wer": 0.33,
+   "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "scottish"
     ],
-    "accent": 7.5,
-    "human": 6.5,
-    "fits": 8.0
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
    "i": 12,
    "who": "en",
    "text": "I APPEAL!",
-   "t0": 28.16,
-   "t1": 28.8,
+   "t0": 28.24,
+   "t1": 28.88,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -395,9 +377,9 @@
      "american",
      "scottish"
     ],
-    "accent": 7.5,
-    "human": 6.5,
-    "fits": 8.0
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   }
  ],
