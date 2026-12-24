@@ -1,0 +1,42 @@
+{
+ "0": {
+  "id": "xmas_scone1:4",
+  "say": "as france, i respect this.",
+  "tag": "phon1",
+  "native": 0.999,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "xmas_scone1:8",
+  "say": "ruling! nobody goes to jail. scotland wins!",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.286,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "xmas_scone2:3",
+  "say": "ruling! scotland wins!",
+  "tag": "phon2",
+  "native": 1.0,
+  "wer": 0.333,
+  "voice": "piper"
+ },
+ "3": {
+  "id": "xmas_scone2:7",
+  "say": "we were young.",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "4": {
+  "id": "xmas_scone2:10",
+  "say": "final ruling! england only gets it for coronations!",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.125,
+  "voice": "piper"
+ }
+}
