@@ -35,7 +35,10 @@
   {
    "id": "del_broken",
    "q": "Can I delete the 3 broken YouTube uploads?",
-   "why": "They're empty copies from last night. Nobody ever saw them, and the good copies are already booked. They're just clutter."
+   "why": "They're empty copies from last night. Nobody ever saw them, and the good copies are already booked. They're just clutter.",
+   "answered": "yes",
+   "answered_at": "2026-12-24T14:33:00Z",
+   "how": "said yes on the voice call"
   }
  ]
 }
