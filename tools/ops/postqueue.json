@@ -978,7 +978,7 @@
    "date": "2026-12-24",
    "time": "12:00",
    "slug": "xmas_norad",
-   "status": "scheduled_buffer:6b2b2c280e2d6912ecc4abc9",
+   "status": "posted:18041010491887229",
    "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
   },
   {
@@ -1047,7 +1047,7 @@
    "date": "2026-12-25",
    "time": "18:00",
    "slug": "xmas_scone1",
-   "status": "scheduled_native:WvEdbLEL864",
+   "status": "scheduled_native:WvEdbLEL864 (old version, fallback; better one goes up Fri 11:20 AM if YouTube allows)",
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
    "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
    "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up.",
@@ -1058,7 +1058,7 @@
    "date": "2026-12-25",
    "time": "18:00",
    "slug": "xmas_santanames",
-   "status": "approved_waiting_for_buffer_slot draft:6b2b6edaa7f3c17585c5ac81",
+   "status": "scheduled buffer:6b2b6edaa7f3c17585c5ac81",
    "note": "Asem yes, Dec 24 8:00 AM. Buffer IG queue full (10); Claude schedules it after the noon post frees a slot."
   },
   {
@@ -1084,7 +1084,7 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "tt_heist (scone1+scone2+santanames, 74s)",
-   "status": "held_for_asem buffer_draft:6b2b6f8ea7f3c17585c5e3b4",
+   "status": "superseded: approved and booked, see the later entry",
    "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
@@ -1092,7 +1092,7 @@
    "date": "2026-12-27",
    "time": "18:00",
    "slug": "tt_ny1 (plates+sofa+grapes, 70s)",
-   "status": "held_for_asem buffer_draft:6b2b719069204c2f7203aa3a",
+   "status": "superseded: approved and booked, see the later entry",
    "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
   },
   {
@@ -1108,7 +1108,7 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "ny_plates",
-   "status": "approved_needs_native_upload",
+   "status": "approved_needs_native_upload (YouTube daily limit until about Fri noon; main chat uploads it)",
    "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. Buffer slot that day is used by scone2, so upload natively (private) on Dec 25 or 26 about 3 AM, public 6 PM Dec 26. One copy only.",
    "todo": "2026-12-24T15:29:13Z youtube: not uploaded yet, due 6 PM Dec 26. DOUBLE-UPLOAD RISK: a one-time job from Claude's main chat uploads this at 3:06 AM ET Dec 25 (it may retry at 3:06 AM Dec 26). YouTube worker at 3:08: list the newest uploads first, wait until about 3:20 and list them again. Upload only if ny_plates is still not there. If it is there, just health-check it. One copy only.",
    "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else."
