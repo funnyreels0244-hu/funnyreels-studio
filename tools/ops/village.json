@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T15:01:47Z",
+ "updated": "2026-12-24T15:23:30Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,20 +15,20 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-24T14:31:26Z",
-   "plain": "The Santa tracker video is set for 10 AM. I check that it is really public at 10:08.",
-   "doing": "Next: 10:08 AM check that norad is public, then 1:08 PM and 6:08 PM.",
-   "last": "9:30 AM: 6 videos due by Dec 25 6 PM. 5 count as healthy only on this morning's YouTube Studio proof, not re-checked by me (YouTube allowance used up). 1 read live in Buffer: scheduled, 32 s, right time. 0 uploads, 0 fixes. Old warning about deleted uploads was about earlier copies, since replaced. Carol and Japan now have publish times per Studio.",
-   "needs_asem": "Saturday's heist appeal video is set for 1:00 PM, exactly 24 hours after Friday's Coca-Cola one, and Buffer may refuse it. OK to move it to 1:15 PM?",
+   "at": "2026-12-24T15:23:30Z",
+   "plain": "The Santa tracker video is out on YouTube and people are watching it.",
+   "doing": "Next: 1:08 PM check that Carol of the Bells is public, then 6:08 PM for the Japan one.",
+   "last": "10:08 AM: 1 of 1 slots today is public (norad, 120 views and 2 likes after 9 minutes). 1 more read live in Buffer: scheduled, 32 s, right time. 4 rest on this morning's Studio proof, not re-checked by me (YouTube allowance used up). 0 broken, 0 uploads, 0 fixes. Saturday's heist appeal is already at 1:15 PM, so the 24 hour risk is gone.",
+   "needs_asem": "Saturday's 6 PM Denmark plates video has no YouTube title yet. OK to use \"denmark threw plates at usa for new year 🍽️ #countryballs\" with the same text as Instagram?",
    "screen": [
-    "Thu 10:00 norad: healthy in Studio, not re-verified",
-    "Thu 13:00 carol of the bells: healthy in Studio, not re-verified",
-    "Thu 18:00 what if Japan: healthy in Studio, not re-verified",
-    "Fri 10:00 yule lads: healthy in Studio, not re-verified",
+    "Thu 10:00 norad: healthy, public, seen live",
+    "Thu 13:00 carol of the bells: not verified this run, healthy in Studio",
+    "Thu 18:00 what if Japan: not verified this run, healthy in Studio",
+    "Fri 10:00 yule lads: not verified this run, healthy in Studio",
     "Fri 13:00 coca-cola santa: healthy, read in Buffer",
-    "Fri 18:00 scone heist: healthy in Studio, not re-verified",
-    "Sat 13:00 heist appeal: in Buffer, 24 h limit risk",
-    "Sat 18:00 plates: not uploaded yet, title missing"
+    "Fri 18:00 scone heist: not verified this run, healthy in Studio",
+    "Sat 13:15 heist appeal: scheduled, read in Buffer",
+    "Sat 18:00 plates: not uploaded yet, title needs a yes"
    ],
    "stats": {
     "subscribers": 34,
