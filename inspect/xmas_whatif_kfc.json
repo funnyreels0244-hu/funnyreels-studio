@@ -10,18 +10,36 @@
   "pace": "pass",
   "picture": "fail",
   "first seconds": "pass",
-  "story": "pass",
+  "story": "fail",
   "ending": "pass",
   "facts": "pass"
  },
  "fix_list": [
   {
+   "skill": "picture",
+   "from": 4.0,
+   "to": 4.0,
+   "line": null,
+   "problem": "Japan's dialogue box is partially covered and obscured at the top of the frame.",
+   "fix": "Move Japan's speech bubble down slightly so it is fully visible.",
+   "blocks": true
+  },
+  {
    "skill": "accent",
    "from": 6.8,
    "to": 10.0,
    "line": 2,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and german",
    "fix": "new JAPAN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 6.8,
+   "to": 10.0,
+   "line": 2,
+   "problem": "people may swipe here (45%): too much rambling about ads and weeks, boring",
+   "fix": "One viral ad did this!",
    "blocks": true
   },
   {
@@ -29,17 +47,17 @@
    "from": 14.4,
    "to": 15.6,
    "line": 5,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and german",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 22.0,
-   "to": 22.0,
-   "line": null,
-   "problem": "The turkey is clipping and going through the microwave object in the background.",
-   "fix": "Adjust the turkey model placement to sit properly on top without intersecting.",
+   "skill": "story",
+   "from": 20.2,
+   "to": 22.5,
+   "line": 8,
+   "problem": "people may swipe here (30%): oven joke is weak and kills the pacing",
+   "fix": "My oven's too tiny anyway!",
    "blocks": true
   },
   {
@@ -47,17 +65,26 @@
    "from": 24.2,
    "to": 26.8,
    "line": 10,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: british and american",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 11.6,
+   "to": 14.4,
+   "line": 4,
+   "problem": "doesn't make sense: suddenly buying turkeys makes no sense with the context",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
    "skill": "picture",
-   "from": 4.0,
-   "to": 4.0,
+   "from": 21.5,
+   "to": 22.0,
    "line": null,
-   "problem": "Japan's dialogue box is partially covered and obscured at the top of the frame.",
-   "fix": "Reposition the speech bubble so it is fully visible.",
+   "problem": "The turkey on the counter clips through/goes into the wall and microwave structure.",
+   "fix": "Reposition the turkey model slightly forward so it doesn't intersect with the background assets.",
    "blocks": false
   }
  ],
@@ -65,16 +92,16 @@
   "us": {
    "name": "USA",
    "lines": 6,
-   "recognised": 1.0,
-   "accent": 8.6,
-   "human": 9.4
+   "recognised": 0.83,
+   "accent": 8.2,
+   "human": 7.5
   },
   "jp": {
    "name": "JAPAN",
    "lines": 6,
    "recognised": 0.5,
-   "accent": 7.9,
-   "human": 9.2
+   "accent": 8.0,
+   "human": 7.5
   }
  },
  "lines": [
@@ -89,10 +116,10 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "japanese"
     ],
-    "accent": 9.0,
-    "human": 9.5,
+    "accent": 8.0,
+    "human": 7.5,
     "fits": 9.5
    }
   },
@@ -109,9 +136,9 @@
      "japanese",
      "japanese"
     ],
-    "accent": 6.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 7.0,
+    "human": 7.5,
+    "fits": 9.0
    }
   },
   {
@@ -125,11 +152,11 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "german"
     ],
-    "accent": 9.0,
-    "human": 9.5,
-    "fits": 9.0
+    "accent": 8.0,
+    "human": 7.5,
+    "fits": 8.5
    }
   },
   {
@@ -142,11 +169,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "japanese",
      "american"
     ],
     "accent": 8.0,
-    "human": 9.0,
+    "human": 7.5,
     "fits": 8.5
    }
   },
@@ -161,10 +188,10 @@
    "voice": {
     "heard": [
      "japanese",
-     "american"
+     "japanese"
     ],
-    "accent": 8.0,
-    "human": 9.5,
+    "accent": 7.0,
+    "human": 7.5,
     "fits": 9.0
    }
   },
@@ -173,16 +200,16 @@
    "who": "jp",
    "text": "...all of them.",
    "t0": 14.42,
-   "t1": 15.62,
+   "t1": 15.6,
    "heard": 1.0,
    "wer": 0.33,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "german"
     ],
-    "accent": 8.0,
-    "human": 9.5,
+    "accent": 8.5,
+    "human": 7.5,
     "fits": 8.5
    }
   },
@@ -190,7 +217,7 @@
    "i": 6,
    "who": "us",
    "text": "Wait. Then I get NO turkey!",
-   "t0": 15.62,
+   "t0": 15.6,
    "t1": 17.94,
    "heard": 1.0,
    "wer": 0.0,
@@ -199,8 +226,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.5,
+    "accent": 9.5,
+    "human": 7.5,
     "fits": 9.5
    }
   },
@@ -214,12 +241,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
-     "japanese"
+     "japanese",
+     "german"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 7.5,
+    "human": 7.5,
+    "fits": 9.0
    }
   },
   {
@@ -236,8 +263,8 @@
      "japanese"
     ],
     "accent": 8.0,
-    "human": 9.5,
-    "fits": 8.5
+    "human": 7.5,
+    "fits": 9.0
    }
   },
   {
@@ -251,11 +278,11 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "german"
     ],
     "accent": 8.5,
-    "human": 9.5,
-    "fits": 9.0
+    "human": 7.5,
+    "fits": 8.5
    }
   },
   {
@@ -268,11 +295,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 9.0,
+    "accent": 9.0,
+    "human": 7.5,
     "fits": 8.5
    }
   },
@@ -287,11 +314,11 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "german"
     ],
-    "accent": 9.0,
-    "human": 9.5,
-    "fits": 9.0
+    "accent": 8.5,
+    "human": 7.5,
+    "fits": 8.5
    }
   }
  ],
