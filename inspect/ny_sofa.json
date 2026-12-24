@@ -1,0 +1,283 @@
+{
+ "slug": "ny_sofa",
+ "seconds": 24.4,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "pass",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "story",
+   "from": 8.3,
+   "to": 10.0,
+   "line": 4,
+   "problem": "people may swipe here (35%): Getting too wordy and killing the fast joke vibe",
+   "fix": "Nobody actually does this!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 10.6,
+   "to": 12.6,
+   "line": 5,
+   "problem": "people may swipe here (50%): Sounds like boring history class, right before 10 seconds",
+   "fix": "Naples does!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 15.5,
+   "to": 15.5,
+   "line": null,
+   "problem": "The text in Italy's speech bubble is faded and nearly unreadable.",
+   "fix": "Ensure the text is fully opaque and legible as in the following frames.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 8.3,
+   "to": 10.0,
+   "line": 4,
+   "problem": "doesn't make sense: Why is USA fact-checking the joke instead of reacting?",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 22.7,
+   "to": 24.4,
+   "line": 10,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "us": {
+   "name": "USA",
+   "lines": 6,
+   "recognised": 1.0,
+   "accent": 8.9,
+   "human": 9.0
+  },
+  "it": {
+   "name": "ITALY",
+   "lines": 5,
+   "recognised": 0.8,
+   "accent": 8.3,
+   "human": 9.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "text": "A SOFA just fell on my lawn!",
+   "t0": 0.0,
+   "t1": 2.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "it",
+   "text": "Out with the old! It's TRADITION!",
+   "t0": 2.66,
+   "t1": 4.24,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "italian"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "You just threw a TOILET!",
+   "t0": 4.9,
+   "t1": 6.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "it",
+   "text": "It was an UGLY toilet.",
+   "t0": 6.92,
+   "t1": 7.98,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "Nobody in Italy really does this.",
+   "t0": 8.26,
+   "t1": 10.04,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "text": "Naples did! But we mostly STOPPED.",
+   "t0": 10.6,
+   "t1": 12.64,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "italian"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "You said MOSTLY!",
+   "t0": 13.66,
+   "t1": 14.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "it",
+   "text": "Now we just wear lucky red UNDERWEAR.",
+   "t0": 15.46,
+   "t1": 17.54,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "italian"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "Finally! Something NORMAL.",
+   "t0": 17.84,
+   "t1": 19.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 9,
+   "who": "it",
+   "text": "It only works if it's a GIFT. Catch!",
+   "t0": 20.02,
+   "t1": 22.0,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "italian"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "us",
+   "text": "...I want the SOFA back.",
+   "t0": 22.74,
+   "t1": 24.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  }
+ ],
+ "loudness": -14.3,
+ "peak": -2.4,
+ "model": "gemini-3.5-flash-lite"
+}
