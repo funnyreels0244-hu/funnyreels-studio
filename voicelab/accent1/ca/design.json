@@ -1,0 +1,69 @@
+{
+ "cands": [
+  {
+   "k": 0,
+   "p": "/tmp/ac/ca/native_t0.wav",
+   "hz": 138.7,
+   "spread": 14.4,
+   "dur": 9.0,
+   "off": 1.3524015929923479
+  },
+  {
+   "k": 1,
+   "p": "/tmp/ac/ca/native_t1.wav",
+   "hz": 145.5,
+   "spread": 12.3,
+   "dur": 9.1,
+   "off": 0.5327294323014389
+  },
+  {
+   "k": 2,
+   "p": "/tmp/ac/ca/native_t2.wav",
+   "hz": 179.1,
+   "spread": 19.5,
+   "dur": 10.4,
+   "off": 3.0700668531550774
+  },
+  {
+   "k": 3,
+   "p": "/tmp/ac/ca/native_t3.wav",
+   "hz": 162.2,
+   "spread": 14.2,
+   "dur": 10.0,
+   "off": 1.3496967511009519
+  },
+  {
+   "k": 4,
+   "p": "/tmp/ac/ca/native_t4.wav",
+   "hz": 146.8,
+   "spread": 14.2,
+   "dur": 9.3,
+   "off": 0.3731675609399458
+  },
+  {
+   "k": 5,
+   "p": "/tmp/ac/ca/native_t5.wav",
+   "hz": 102.1,
+   "spread": 15.1,
+   "dur": 10.1,
+   "off": 6.655066220131649
+  },
+  {
+   "k": 6,
+   "p": "/tmp/ac/ca/native_t6.wav",
+   "hz": 137.5,
+   "spread": 11.7,
+   "dur": 11.8,
+   "off": 1.5017194390085096
+  },
+  {
+   "k": 7,
+   "p": "/tmp/ac/ca/native_t7.wav",
+   "hz": 137.9,
+   "spread": 11.4,
+   "dur": 10.3,
+   "off": 1.4521848115363896
+  }
+ ],
+ "pick": 0
+}
