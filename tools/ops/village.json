@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T21:26:26Z",
+ "updated": "2026-12-24T21:36Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -88,30 +88,29 @@
    "plain": "New on the job. Today's TikTok is ready for 6 PM."
   },
   "comments": {
-   "at": "2026-12-24T19:36Z",
-   "doing": "next check ~9:34 PM ET (01:34Z): any new Dec 25 post needs its question",
-   "last": "Dec 24 2:34 PM ET: 0 questions needed (every post in 24h has ours), YT 50 threads read on try 9, IG 6 reels read, 0 replies needed.",
+   "at": "2026-12-24T21:36Z",
+   "doing": "next check ~1:34 AM ET (05:34Z): any new Dec 25 post needs its question; YT retry",
+   "last": "Dec 24 4:34 PM ET: 0 questions needed (all IG posts in 24h have ours), YT NOT read (403 on 10/10 tries, quota), IG 7 reels read, 0 replies needed.",
    "needs_asem": null,
    "screen": [
     "halt false",
-    "YT read OK on try 9 (8x 403 first)",
+    "YT: 403 on 10 of 10 tries, quota used up, not checked",
     "IG: all real comments answered, 0 open",
-    "YT: no unanswered viewer comments in 3 days",
-    "longest wait seen 1h36m (IG, earlier)",
+    "IG longest wait in 24h: 1h36m",
     "shoutout: none new"
    ],
-   "reply_to_mayor": "Order done: 0 questions needed, nothing unanswered on YT or IG (YT read on try 9).",
+   "reply_to_mayor": "Order done on IG: 0 questions needed, 0 unanswered. YouTube unreadable this run (10/10 403), not verified.",
    "good": [
-    "every real comment on YT and IG has our reply",
-    "every post of the last 24h has one question"
+    "every IG post of the last 24h has one question",
+    "every real IG comment has our reply"
    ],
    "bad": [
-    "YT API quota: 8 of 9 reads failed with 403 first"
+    "YT API quota: 10 of 10 reads failed with 403, YT comments unchecked this run"
    ],
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Nothing new to answer. Every post has its question and every real comment has a reply."
+   "plain": "Instagram is fully answered. YouTube could not be read this run (daily quota), so YouTube comments are not checked."
   },
   "analyst": {
    "at": "2026-12-24T11:42:03Z",
