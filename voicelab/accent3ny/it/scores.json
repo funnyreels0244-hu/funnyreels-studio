@@ -1,0 +1,50 @@
+{
+ "0": {
+  "id": "ny_plates:9",
+  "say": "amateurs! naples used to throw furniture!",
+  "tag": "respell",
+  "native": 0.969,
+  "wer": 0.833,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "ny_sofa:1",
+  "say": "out with the old! it's tradition!",
+  "tag": "respell",
+  "native": 0.937,
+  "wer": 0.143,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "ny_sofa:3",
+  "say": "it was an ugly toilet.",
+  "tag": "respell",
+  "native": 0.294,
+  "wer": 0.2,
+  "voice": "piper"
+ },
+ "3": {
+  "id": "ny_sofa:5",
+  "say": "naples did! but we mostly stopped.",
+  "tag": "phon2",
+  "native": 0.642,
+  "wer": 0.333,
+  "voice": "piper"
+ },
+ "4": {
+  "id": "ny_sofa:7",
+  "say": "now we just wear lucky red underwear.",
+  "tag": "respell",
+  "native": 0.64,
+  "wer": 0.429,
+  "voice": "piper"
+ },
+ "5": {
+  "id": "ny_sofa:9",
+  "say": "it only works if it's a gift. catch!",
+  "tag": "phon2",
+  "native": 0.965,
+  "wer": 0.333,
+  "voice": "piper"
+ }
+}
