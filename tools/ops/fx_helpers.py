@@ -43,7 +43,7 @@ def fx_review(slug,run,wait=140):
 def fx_commit_many(files,msg):
     for k in range(3):
         head=fx_api('GET','/git/ref/heads/main')[0]['object']['sha']; tree=fx_api('GET',f'/git/commits/{head}')[0]['tree']['sha']
-        t,e=fx_api('POST','/git/trees',body={'base_tree':tree,'tree':[{'path':p,'mode':'100644','type':'blob','content':c} for p,c in files.items()]})
+        t,e=fx_api('POST','/git/trees',body={'base_tree':tree,'tree':[{'path':p,'mode':'100755' if p.endswith('.sh') else '100644','type':'blob','content':c} for p,c in files.items()]})
         if e: return ('ERR tree',e)
         c,e=fx_api('POST','/git/commits',body={'message':msg,'tree':t['sha'],'parents':[head]})
         if e: return ('ERR commit',e)

@@ -27,12 +27,13 @@ GOT=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=n
 [ "$GOT" = "$WANT" ] || { echo "::error::render has $GOT frames, expected $WANT"; exit 1; }
 # loud crashes grow a little when they are squeezed to AAC: measure the finished sound and catch the peaks lower until it is under -1 dBTP
 cp "$W/final.wav" "$W/safe.wav"
-for LIM in 0.74 0.62 0.52 0.44; do
-  [ "$LIM" = 0.74 ] || ffmpeg -v error -y -i "$W/final.wav" -af "aresample=192000,alimiter=limit=$LIM:attack=2:release=60:level=false,aresample=48000" "$W/safe.wav"
+for LIM in 0.74 0.70 0.64 0.56 end; do
   ffmpeg -v error -y -i "$W/safe.wav" -c:a aac -b:a 192k "$W/safe.m4a"
   PK=$(ffmpeg -hide_banner -i "$W/safe.m4a" -af ebur128=peak=true -f null - 2>&1 | grep "Peak:" | tail -1 | tr -cd '0-9.-')
-  echo "finished sound peak $PK dBTP (catch at $LIM)"
-  python3 -c "import sys; sys.exit(0 if float('$PK') <= -1.0 else 1)" && break
+  echo "finished sound peak $PK dBTP"
+  if python3 -c "import sys; sys.exit(0 if float('$PK') <= -1.0 else 1)" || [ "$LIM" = end ]; then break; fi
+  ffmpeg -v error -y -i "$W/safe.m4a" -af "aresample=192000,alimiter=limit=$LIM:attack=2:release=60:level=false,aresample=48000" "$W/safe2.wav"
+  mv "$W/safe2.wav" "$W/safe.wav"
 done
 ffmpeg -v error -y -i "$W/silent.mp4" -i "$W/safe.m4a" -map 0:v -map 1:a -c copy -shortest -movflags +faststart "$OUT/cc_$SLUG.mp4"
 SZ=$(stat -c %s "$OUT/cc_$SLUG.mp4")
