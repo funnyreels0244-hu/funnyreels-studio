@@ -1,0 +1,58 @@
+{
+ "6": {
+  "id": "xmas_scone1:1",
+  "say": "it's my rock, pal! you took it in twelve ninety six!",
+  "tag": "p285-x-rp",
+  "native": 0.061,
+  "wer": 0.083,
+  "voice": "p285"
+ },
+ "7": {
+  "id": "xmas_scone1:3",
+  "say": "aye. so we told him we were on a date!",
+  "tag": "p285-x-rp",
+  "native": 0.07,
+  "wer": 0.2,
+  "voice": "p285"
+ },
+ "8": {
+  "id": "xmas_scone1:6",
+  "say": "aye, about that. it's in two bits.",
+  "tag": "p285-x-rp",
+  "native": 0.078,
+  "wer": 0.125,
+  "voice": "p285"
+ },
+ "9": {
+  "id": "xmas_scone2:1",
+  "say": "i gave it back, ya numpty!",
+  "tag": "p285-scotland",
+  "native": 0.084,
+  "wer": 0.333,
+  "voice": "p285"
+ },
+ "10": {
+  "id": "xmas_scone2:5",
+  "say": "cheers, mate.",
+  "tag": "p285-scotland",
+  "native": 0.061,
+  "wer": 0.0,
+  "voice": "p285"
+ },
+ "11": {
+  "id": "xmas_scone2:8",
+  "say": "and you gave me the rock, pal. in nineteen ninety six!",
+  "tag": "p285-x-rp",
+  "native": 0.065,
+  "wer": 0.0,
+  "voice": "p285"
+ },
+ "12": {
+  "id": "xmas_scone2:11",
+  "say": "go on then, pal. appeal again.",
+  "tag": "p285-scotland",
+  "native": 0.068,
+  "wer": 0.167,
+  "voice": "p285"
+ }
+}
