@@ -1,0 +1,68 @@
+{
+ "0": {
+  "id": "ny_plates:9",
+  "say": "amateurs! naples used to throw furniture!",
+  "tag": "light1 x0.94",
+  "native": 66,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Amateurs Naples used to throw furniture"
+ },
+ "1": {
+  "id": "ny_sofa:1",
+  "say": "out with the old! it's tradition!",
+  "tag": "light2 x1.0",
+  "native": 100,
+  "wer": [
+   0.0,
+   0.14
+  ],
+  "heard": "Out with the old it's tradition."
+ },
+ "2": {
+  "id": "ny_sofa:3",
+  "say": "it was an ugly toilet.",
+  "tag": "light1 x1.0",
+  "native": 35,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It was an ugly toilet."
+ },
+ "3": {
+  "id": "ny_sofa:5",
+  "say": "naples did! but we mostly stopped.",
+  "tag": "light1 x1.0",
+  "native": 82,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Naples did, but we mostly stopped."
+ },
+ "4": {
+  "id": "ny_sofa:7",
+  "say": "now we just wear lucky red underwear.",
+  "tag": "light1 x1.0",
+  "native": 73,
+  "wer": [
+   0.0,
+   0.14
+  ],
+  "heard": "Now we just wear lucky red underwear."
+ },
+ "5": {
+  "id": "ny_sofa:9",
+  "say": "it only works if it's a gift. catch!",
+  "tag": "light2 x1.0",
+  "native": 64,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It only works if it's a gift catch."
+ }
+}
