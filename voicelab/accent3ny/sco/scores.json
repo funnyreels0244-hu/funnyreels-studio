@@ -1,0 +1,50 @@
+{
+ "0": {
+  "id": "ny_firstfoot:1",
+  "say": "it's midnight, pal. i'm your first foot!",
+  "tag": "p281-x-rp",
+  "native": 0.087,
+  "wer": 0.222,
+  "voice": "p281"
+ },
+ "1": {
+  "id": "ny_firstfoot:3",
+  "say": "first visitor brings you luck! and coal!",
+  "tag": "p281-x-rp",
+  "native": 0.092,
+  "wer": 0.167,
+  "voice": "p281"
+ },
+ "2": {
+  "id": "ny_firstfoot:5",
+  "say": "it keeps you warm, ya numpty.",
+  "tag": "p281-scotland",
+  "native": 0.069,
+  "wer": 0.333,
+  "voice": "p281"
+ },
+ "3": {
+  "id": "ny_firstfoot:6",
+  "say": "just never let a viking in first.",
+  "tag": "p281-scotland",
+  "native": 0.09,
+  "wer": 0.0,
+  "voice": "p281"
+ },
+ "4": {
+  "id": "ny_firstfoot:8",
+  "say": "aye. you're doomed.",
+  "tag": "p281-x-rp",
+  "native": 0.082,
+  "wer": 0.25,
+  "voice": "p281"
+ },
+ "5": {
+  "id": "ny_firstfoot:10",
+  "say": "good. we're all moving in.",
+  "tag": "p281-x-rp",
+  "native": 0.059,
+  "wer": 0.0,
+  "voice": "p281"
+ }
+}
