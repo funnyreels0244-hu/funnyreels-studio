@@ -966,8 +966,8 @@
    "date": "2026-12-24",
    "time": "10:00",
    "slug": "xmas_norad",
-   "status": "scheduled_buffer:6b2b2c27c966e5f43cfd42e8",
-   "note": "Buffer copy will probably be refused (24 h rule). Claude uploads it natively after 3 AM Dec 24, then sets the Buffer copy to draft. Workers: do not repost."
+   "status": "uploaded_private:2_X1t1NbdHA",
+   "note": "On YouTube as private. Claude makes it public at 10:00 AM Dec 24. Workers: do not upload or publish."
   },
   {
    "pf": "ig",
@@ -1038,8 +1038,8 @@
    "date": "2026-12-25",
    "time": "18:00",
    "slug": "xmas_scone1",
-   "status": "claude_native_yt_pending",
-   "note": "Claude uploads this after the 3 AM quota reset. Workers: do not upload."
+   "status": "uploaded_private:j38v7pMLgU8",
+   "note": "On YouTube as private. Claude makes it public at 6:00 PM Dec 25. Workers: do not upload or publish."
   },
   {
    "pf": "ig",
@@ -1062,8 +1062,8 @@
    "date": "2026-12-25",
    "time": "10:00",
    "slug": "xmas_yulelads",
-   "status": "claude_native_yt_pending",
-   "note": "Approved Dec 20. Moved to Dec 25 10:00 because the Santa names video is on hold. Claude uploads it after 3 AM Dec 24. Workers: do not upload."
+   "status": "uploaded_private:bujPUkvQUuo",
+   "note": "On YouTube as private. Claude makes it public at 10:00 AM Dec 25. Workers: do not upload or publish."
   },
   {
    "pf": "tt",
