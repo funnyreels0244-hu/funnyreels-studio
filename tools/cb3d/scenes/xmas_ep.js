@@ -35,10 +35,11 @@ c.emph = (code, t) => { let e = 0; for (const l of L) { if (l.who !== code || t 
 c.S = i => L[i].start; c.EN = i => L[i].end;
 c.W = (i, re) => { const l = L[i]; const k = l.words.findIndex(w => re.test(w)); return l.start + l.wt[Math.max(0, k)]; };
 
+if (EP.look) K.setLook(EP.look);
 const st = EP.build(c);
 const SHOTS = EP.shots(L, E, T, c);
 function shotAt(t) { for (const s of SHOTS) if (t >= s.t0 && t < s.t1) return s; return SHOTS[SHOTS.length - 1]; }
-function light(Lg) { K.hemi.intensity = Lg.hemi; K.hemi.color.set(Lg.hemiC); K.hemi.groundColor.set(Lg.groundC); K.sun.intensity = Lg.sun; K.sun.color.set(Lg.sunC); K.sun.position.set(5, 11, 8); K.sun.target.position.set(0, 0, -1); }
+function light(Lg) { K.hemi.intensity = Lg.hemi; K.hemi.color.set(Lg.hemiC); K.hemi.groundColor.set(Lg.groundC); K.sun.intensity = Lg.sun; K.sun.color.set(Lg.sunC); K.sun.position.set(5, 11, 8); K.sun.target.position.set(0, 0, -1); if (K.lookV >= 2) { K.hemi.intensity *= 0.86; K.sun.intensity *= 1.16; } }
 
 // one bubble at a time: the current line, words revealed with the voice; held until the next line starts (max end+0.6 s)
 function drawLineBubble(t, sh) {

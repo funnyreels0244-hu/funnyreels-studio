@@ -6,6 +6,8 @@
 # usage: tools/cb3d/run2.sh <slug> <audio_dir with lineNN.wav> <out_dir>
 set -euo pipefail
 SLUG=$1; AUD=$2; OUT=$3
+# look2_<slug> = a picture-test copy of <slug>: same voices, new look
+[ -d "$AUD" ] || AUD=${AUD/look2_/}
 HERE=$(cd "$(dirname "$0")" && pwd); REPO=$(cd "$HERE/../.." && pwd)
 EP=$REPO/eps/$SLUG.json; D3=$REPO/eps/$SLUG.3d.json
 for f in "$EP" "$D3"; do [ -f "$f" ] || { echo "::error::missing $f"; exit 1; }; done
@@ -23,7 +25,16 @@ echo "RENDER_SECONDS=$(( $(date +%s) - T0 ))"
 WANT=$(python3 -c "import json,sys;p=json.load(open(sys.argv[1]));print(round(p['total']*p['fps']))" "$W/plan.json")
 GOT=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of default=nw=1:nk=1 "$W/silent.mp4" | head -1 | tr -cd 0-9)
 [ "$GOT" = "$WANT" ] || { echo "::error::render has $GOT frames, expected $WANT"; exit 1; }
-ffmpeg -v error -y -i "$W/silent.mp4" -i "$W/final.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT/cc_$SLUG.mp4"
+# loud crashes grow a little when they are squeezed to AAC: measure the finished sound and catch the peaks lower until it is under -1 dBTP
+cp "$W/final.wav" "$W/safe.wav"
+for LIM in 0.74 0.62 0.52 0.44; do
+  [ "$LIM" = 0.74 ] || ffmpeg -v error -y -i "$W/final.wav" -af "aresample=192000,alimiter=limit=$LIM:attack=2:release=60:level=false,aresample=48000" "$W/safe.wav"
+  ffmpeg -v error -y -i "$W/safe.wav" -c:a aac -b:a 192k "$W/safe.m4a"
+  PK=$(ffmpeg -hide_banner -i "$W/safe.m4a" -af ebur128=peak=true -f null - 2>&1 | grep "Peak:" | tail -1 | tr -cd '0-9.-')
+  echo "finished sound peak $PK dBTP (catch at $LIM)"
+  python3 -c "import sys; sys.exit(0 if float('$PK') <= -1.0 else 1)" && break
+done
+ffmpeg -v error -y -i "$W/silent.mp4" -i "$W/safe.m4a" -map 0:v -map 1:a -c copy -shortest -movflags +faststart "$OUT/cc_$SLUG.mp4"
 SZ=$(stat -c %s "$OUT/cc_$SLUG.mp4")
 if [ "$SZ" -gt 90000000 ]; then ffmpeg -v error -y -i "$OUT/cc_$SLUG.mp4" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a copy -movflags +faststart "$W/soft.mp4"; mv "$W/soft.mp4" "$OUT/cc_$SLUG.mp4"; fi
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/cc_$SLUG.mp4")

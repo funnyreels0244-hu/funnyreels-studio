@@ -59,6 +59,23 @@ const gradTex = (() => {
   for (let i = 0; i < N; i++) { const x = i / (N - 1); const k = Math.min(1, Math.max(0, (x - 0.36) / 0.16)); const v = Math.round(255 * (0.64 + 0.36 * k * k * (3 - 2 * k))); d.set([v, v, v, 255], i * 4); }
   const t = new THREE.DataTexture(d, N, 1); t.minFilter = t.magFilter = THREE.LinearFilter; t.needsUpdate = true; return t;
 })();
+// ------------------------------------------------------------ LOOK 2 (sample, Dec 23): deeper shadow side, light edge on every shape, soft floor shade, glow on lights.
+// Off by default. An episode turns it on with `look: 2`; everything else renders exactly as before.
+export const LOOK = { on: { value: 0 }, rim: { value: new THREE.Color(0xcfe2ff) }, spec: { value: 0.16 } }; export let lookV = 1;
+export function setLook(v) { lookV = v; LOOK.on.value = v >= 2 ? 1 : 0; if (v >= 2) { const d = gradTex.image.data, N = d.length / 4; for (let i = 0; i < N; i++) { const x = i / (N - 1), k = Math.min(1, Math.max(0, (x - 0.44) / 0.1)), k2 = Math.min(1, Math.max(0, (x - 0.86) / 0.06)); const q = Math.round(255 * (0.46 + 0.46 * k * k * (3 - 2 * k) + 0.08 * k2)); d.set([q, q, q, 255], i * 4); } gradTex.needsUpdate = true; } }
+export function lookMat(m, ball = 0) {
+  m.onBeforeCompile = sh => { sh.uniforms.uLook = LOOK.on; sh.uniforms.uRim = LOOK.rim; sh.uniforms.uSpec = LOOK.spec;
+    sh.fragmentShader = 'uniform float uLook; uniform vec3 uRim; uniform float uSpec;\n' + sh.fragmentShader.replace('#include <opaque_fragment>', `if (uLook > 0.5) {
+      vec3 vN = normalize(normal), vV = normalize(vViewPosition); vec3 upV = normalize((viewMatrix * vec4(0.0, 1.0, 0.0, 0.0)).xyz);
+      float fr = pow(1.0 - clamp(dot(vN, vV), 0.0, 1.0), ${ball ? '2.2' : '3.2'}), up = dot(vN, upV);
+      outgoingLight *= mix(${ball ? '0.62' : '0.8'}, 1.0, smoothstep(-0.95, 0.15, up));
+      ${ball ? '' : 'vec3 wP = cameraPosition - transpose(mat3(viewMatrix)) * vViewPosition; float dk = smoothstep(0.55, 1.5, -wP.z) * smoothstep(0.0, 1.0, wP.y) * (0.7 + 0.3 * smoothstep(1.5, 6.5, wP.y)); outgoingLight = mix(outgoingLight, outgoingLight * vec3(0.44, 0.47, 0.74), dk * 0.85);'}
+      outgoingLight += uRim * fr * smoothstep(-0.25, 0.75, up + vN.x * 0.55) * ${ball ? '0.62' : '0.22'};
+      ${ball ? 'vec3 hV = normalize(vV + normalize(upV * 1.1 + vec3(0.75, 0.0, 0.5))); float sp = pow(clamp(dot(vN, hV), 0.0, 1.0), 42.0); outgoingLight += vec3(1.0, 0.97, 0.9) * smoothstep(0.35, 0.75, sp) * uSpec;' : ''}
+    }
+    #include <opaque_fragment>`); };
+  m.customProgramCacheKey = () => 'look' + ball; return m;
+}
 const TOONC = {};
 export function toon(color, o = {}) {
   const key = !o.map && !o.emissive && !o.transparent && !o.side ? String(color) : null;
@@ -67,6 +84,7 @@ export function toon(color, o = {}) {
   if (o.emissive) { m.emissive = new THREE.Color(o.emissive); m.emissiveIntensity = o.ei ?? 1; }
   if (o.transparent) { m.transparent = true; m.opacity = o.opacity ?? 1; }
   if (o.side) m.side = o.side;
+  lookMat(m);
   if (key) TOONC[key] = m;
   return m;
 }
@@ -226,7 +244,7 @@ const MOUTH_SH = new THREE.ShaderMaterial({
 });
 const INK = new THREE.MeshBasicMaterial({ color: 0x120e14 });
 const FLAGMAT = {};
-export function flagMat(code) { if (!FLAGMAT[code]) { const t = new THREE.CanvasTexture(flagCanvas(code)); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; FLAGMAT[code] = toon(0xffffff, { map: t }); } return FLAGMAT[code]; }
+export function flagMat(code) { if (!FLAGMAT[code]) { const t = new THREE.CanvasTexture(flagCanvas(code)); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; FLAGMAT[code] = lookMat(toon(0xffffff, { map: t }), 1); } return FLAGMAT[code]; }
 export function makeBall(code, o = {}) {
   const R = o.R || 1;
   const root = new THREE.Group(), lean = new THREE.Group(); root.add(lean);
@@ -444,7 +462,18 @@ export const onScreen = hi => hi.x > -hi.r && hi.x < W + hi.r && hi.y > -hi.r &&
 export function drawGL(filter = 'saturate(1.06) contrast(1.03)') {
   scene.updateMatrixWorld();
   renderer.setClearColor(0x000000, 1); composer.render();
+  if (lookV >= 2) { drawLook2(); return; }
   ctx.save(); ctx.filter = filter; ctx.drawImage(renderer.domElement, 0, 0); ctx.restore();
+}
+const glowC = document.createElement('canvas'); glowC.width = 270; glowC.height = 480; const gx = glowC.getContext('2d');
+function drawLook2() {
+  ctx.save(); ctx.filter = 'saturate(1.2) contrast(1.09)'; ctx.drawImage(renderer.domElement, 0, 0); ctx.restore();
+  // glow: only the brightest warm parts (windows, lamps, fairy lights), blurred and added back
+  gx.save(); gx.filter = 'brightness(0.62) contrast(3.4) blur(9px)'; gx.drawImage(renderer.domElement, 0, 0, 270, 480); gx.restore();
+  gx.save(); gx.globalCompositeOperation = 'multiply'; gx.fillStyle = '#ffb45a'; gx.fillRect(0, 0, 270, 480); gx.restore();
+  ctx.save(); ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = 0.5; ctx.imageSmoothingQuality = 'high'; ctx.drawImage(glowC, 0, 0, W, H); ctx.restore();
+  // night grade: cool top, warm floor
+  ctx.save(); ctx.globalCompositeOperation = 'soft-light'; const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(40,60,150,0.5)'); g.addColorStop(0.45, 'rgba(90,80,140,0.12)'); g.addColorStop(1, 'rgba(255,190,120,0.22)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
 }
 export function vignette(a = 0.28, col = '0,0,0') { const vg = ctx.createRadialGradient(W / 2, H * 0.48, H * 0.32, W / 2, H * 0.5, H * 0.74); vg.addColorStop(0, `rgba(${col},0)`); vg.addColorStop(1, `rgba(${col},${a})`); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); }
 const GRAIN = Array.from({ length: 4 }, (_, gi) => { const c = document.createElement('canvas'); c.width = 540; c.height = 960; const x = c.getContext('2d'); const im = x.createImageData(540, 960); const r = rng(101 + gi); for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (r() + r() + r() - 1.5) * 120; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } x.putImageData(im, 0, 0); return c; });
