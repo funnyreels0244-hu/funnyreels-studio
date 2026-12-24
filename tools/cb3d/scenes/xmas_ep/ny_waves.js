@@ -20,7 +20,7 @@ export default {
     const u = (az, d) => ({ pivot: [US[0], 1.35, US[1]], az, el: 3, d, sy: 1230 }), b = (az, d) => ({ pivot: [BR[0] + 0.15, 1.6, BR[1]], az, el: 3, d, sy: 1230 });
     return [
       { t0: 0, t1: S(1) - 0.05, set: 'st', A: u(-3, 11.6), B: { d: 10.2 }, punch: [{ t: Wd(0, /STREET/) - 0.03, z: 1.07 }] },
-      { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'st', br: true, A: b(6, 12.0), B: { d: 10.8 }, snap: true, punch: [{ t: Wd(1, /BEACH/) - 0.03, z: 1.07 }] },
+      { t0: S(1) - 0.05, t1: S(2) - 0.05, set: 'st', br: true, A: b(6, 12.0), B: { d: 10.8 }, snap: true, punch: [{ t: Wd(1, /OCEAN/) - 0.03, z: 1.07 }] },
       { t0: S(2) - 0.05, t1: S(3) - 0.05, set: 'st', A: u(2, 9.2), B: { d: 8.0 }, snap: true, punch: [{ t: Wd(2, /DECEMBER/) - 0.03, z: 1.08, kick: 0.05 }] },
       { t0: S(3) - 0.05, t1: S(4) - 0.05, set: 'st', br: true, sun: true, A: { ...b(-6, 14.5), pivot: [BR[0] + 0.3, 2.6, BR[1]], sy: 1080 }, B: { d: 13.2 }, snap: true },
       { t0: S(4) - 0.05, t1: S(5) - 0.38, set: 'st', br: true, sun: true, A: b(4, 10.6), B: { d: 9.6 }, snap: true, punch: [{ t: Wd(4, /waves/) - 0.03, z: 1.06 }] },
