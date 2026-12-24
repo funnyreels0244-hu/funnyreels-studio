@@ -1,0 +1,42 @@
+{
+ "0": {
+  "id": "xmas_yulelads:1",
+  "say": "arrest?! those are my yule lads!",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.167,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "xmas_yulelads:3",
+  "say": "they're just hungry, bro.",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "xmas_yulelads:5",
+  "say": "it's a very nice potato, honestly.",
+  "tag": "respell",
+  "native": 0.948,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "3": {
+  "id": "xmas_yulelads:7",
+  "say": "that wasn't the lads. that was their mom. she hunts naughty kids!",
+  "tag": "respell",
+  "native": 0.998,
+  "wer": 0.385,
+  "voice": "piper"
+ },
+ "4": {
+  "id": "xmas_yulelads:9",
+  "say": "deal! oh, and their cat goes after anyone without new clothes for christmas.",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.273,
+  "voice": "piper"
+ }
+}
