@@ -1,0 +1,107 @@
+{
+ "rule": "Asem, Dec 24: three mistakes and you are out. It counts for every house. The new worker starts already knowing every mistake the old one made.",
+ "updated": "2026-12-24T14:12:35Z",
+ "workers": {
+  "mayor": {
+   "job": "Runs the crew and the midnight meeting",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "youtube": {
+   "job": "YouTube uploads and health",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [
+    {
+     "at": "2026-12-24T08:43:15Z",
+     "what": "Found three broken uploads and only left a note. Nothing got fixed for hours.",
+     "proof": "its own village.json entry, 3:43 AM ET",
+     "lesson": "Fix a broken upload in the same run or raise the alarm. An upload counts only when YouTube shows it processed with a real length.",
+     "by": "claude"
+    }
+   ],
+   "past": []
+  },
+  "instagram": {
+   "job": "Instagram reels",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "tiktok": {
+   "job": "One TikTok a day at 6 PM",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "critic": {
+   "job": "Checks every video, exact seconds",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [
+    {
+     "at": "2026-12-24T12:00:00Z",
+     "what": "Passed videos with bad accents because it never listened to the sound.",
+     "proof": "Asem's own ears: Turkey, Iceland, Japan, Germany, the judge and the narrator were bad",
+     "lesson": "Test each skill on its own, listen, and name the exact second.",
+     "by": "claude"
+    }
+   ],
+   "past": []
+  },
+  "backup": {
+   "job": "Finds and fixes what breaks",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [
+    {
+     "at": "2026-12-24T11:23:38Z",
+     "what": "Read the YouTube worker's warning and wrongly called it false.",
+     "proof": "claude/daily-reports/backup-2026-12-24.md, 11:22Z entry",
+     "lesson": "A warning is true until you prove it wrong with the real thing. Private or 403 proves nothing.",
+     "by": "claude"
+    }
+   ],
+   "past": []
+  },
+  "comments": {
+   "job": "Questions and replies",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "analyst": {
+   "job": "Morning numbers",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "strategist": {
+   "job": "Nightly plan check",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "growthlab": {
+   "job": "Growth and money ideas",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  },
+  "factory": {
+   "job": "Builds the videos",
+   "worker_no": 1,
+   "since": "2026-12-24T14:12:35Z",
+   "strikes": [],
+   "past": []
+  }
+ }
+}
