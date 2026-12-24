@@ -1,0 +1,24 @@
+{
+ "2": {
+  "id": "ny_waves:4",
+  "say": "white for peace. seven waves, seven wishes!",
+  "tag": "light0 x0.9",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "white for peace seven waves seven wishes"
+ },
+ "3": {
+  "id": "ny_waves:8",
+  "say": "you used number seven on that.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.17,
+   0.17
+  ],
+  "heard": "You used number seven on debt."
+ }
+}
