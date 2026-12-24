@@ -12,6 +12,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 (worker 2): The Buffer connector in the chat belongs to a different login. LESSON: read Funnyreels' Buffer only through buffer.yml.
 - 2026-12-24 (worker 2): I waited for a Buffer run inside the Composio workbench with a loop, and it hung for 3 minutes twice. LESSON: start the run, then look at it in a separate short call. Read job logs with the GitHub log tool.
 - 2026-12-24 (worker 2): One-time 'make public' reminders can still name an old copy after a video is replaced. LESSON: after any swap, compare every reminder's video id with postqueue. After the slot, check that the new copy is public AND the old one is not.
+- 2026-12-24 (worker 2): I wrote 'only one video has a picture fault' on the board before I had opened the last of the 8 videos, and left out two small faults. Fixed 3 minutes later. LESSON: open everything first, then write the status.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
