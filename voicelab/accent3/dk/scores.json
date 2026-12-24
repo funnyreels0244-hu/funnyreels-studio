@@ -1,0 +1,50 @@
+{
+ "3": {
+  "id": "xmas_yulelads:0",
+  "say": "iceland! your santas are under arrest. all thirteen of them!",
+  "tag": "phon1",
+  "native": 0.999,
+  "wer": 0.6,
+  "voice": "piper"
+ },
+ "4": {
+  "id": "xmas_yulelads:2",
+  "say": "charges! spoon licker, door slammer, sausage swiper!",
+  "tag": "phon2",
+  "native": 1.0,
+  "wer": 0.714,
+  "voice": "piper"
+ },
+ "5": {
+  "id": "xmas_yulelads:4",
+  "say": "and naughty kids get a rotten potato in their shoe!",
+  "tag": "phon1",
+  "native": 0.998,
+  "wer": 0.333,
+  "voice": "piper"
+ },
+ "6": {
+  "id": "xmas_yulelads:6",
+  "say": "scaring kids with them literally got banned!",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.571,
+  "voice": "piper"
+ },
+ "7": {
+  "id": "xmas_yulelads:8",
+  "say": "ruling: the lads go free. nobody tell their mom.",
+  "tag": "respell",
+  "native": 1.0,
+  "wer": 0.444,
+  "voice": "piper"
+ },
+ "8": {
+  "id": "xmas_yulelads:10",
+  "say": "iceland, is this sweater new enough?",
+  "tag": "respell",
+  "native": 0.995,
+  "wer": 0.333,
+  "voice": "piper"
+ }
+}
