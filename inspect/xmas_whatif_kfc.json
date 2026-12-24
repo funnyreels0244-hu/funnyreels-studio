@@ -5,68 +5,23 @@
  "skills": {
   "words": "pass",
   "accent": "fail",
-  "voice": "fail",
+  "voice": "pass",
   "sound": "pass",
   "pace": "pass",
   "picture": "fail",
   "first seconds": "pass",
-  "story": "fail",
+  "story": "pass",
   "ending": "pass",
   "facts": "pass"
  },
  "fix_list": [
   {
-   "skill": "voice",
-   "from": 4.0,
-   "to": 6.8,
-   "line": 1,
-   "problem": "sounds like a robot (4.5/10). empty",
-   "fix": "re-record this line with more takes",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 4.0,
-   "to": 6.8,
-   "line": 1,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and German",
-   "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "story",
-   "from": 4.0,
-   "to": 6.8,
-   "line": 1,
-   "problem": "people may swipe here (45%): It slows down right after the hook and feels like a generic cartoon argument.",
-   "fix": "Japan wants all the chicken!",
-   "blocks": true
-  },
-  {
-   "skill": "voice",
-   "from": 6.8,
-   "to": 10.0,
-   "line": 2,
-   "problem": "sounds like a robot (4.5/10). empty",
-   "fix": "re-record this line with more takes",
-   "blocks": true
-  },
-  {
    "skill": "accent",
    "from": 6.8,
    "to": 10.0,
    "line": 2,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and German",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
    "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "voice",
-   "from": 14.4,
-   "to": 15.6,
-   "line": 5,
-   "problem": "sounds like a robot (4.5/10). short",
-   "fix": "re-record this line with more takes",
    "blocks": true
   },
   {
@@ -74,89 +29,35 @@
    "from": 14.4,
    "to": 15.6,
    "line": 5,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and German",
-   "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "voice",
-   "from": 17.9,
-   "to": 19.5,
-   "line": 7,
-   "problem": "sounds like a robot (4.5/10). empty",
-   "fix": "re-record this line with more takes",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 17.9,
-   "to": 19.5,
-   "line": 7,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and German",
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "picture",
-   "from": 20.0,
+   "from": 22.0,
    "to": 22.0,
    "line": null,
-   "problem": "Japan's dialogue says 'tiny oven' while sitting next to a microwave oven with a massive roasted turkey sitting directly on top of it.",
-   "fix": "Change the prop to a tiny oven or adjust the dialogue/visual context.",
-   "blocks": true
-  },
-  {
-   "skill": "voice",
-   "from": 20.2,
-   "to": 22.5,
-   "line": 8,
-   "problem": "sounds like a robot (4.5/10). empty",
-   "fix": "re-record this line with more takes",
+   "problem": "The turkey is clipping and going through the microwave object in the background.",
+   "fix": "Adjust the turkey model placement to sit properly on top without intersecting.",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 20.2,
-   "to": 22.5,
-   "line": 8,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and German",
+   "from": 24.2,
+   "to": 26.8,
+   "line": 10,
+   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: british and american",
    "fix": "new JAPAN voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "story",
-   "from": 20.2,
-   "to": 22.5,
-   "line": 8,
-   "problem": "people may swipe here (50%): Oven size joke is weak and kills the pacing before the punchline.",
-   "fix": "My oven is way too small!",
-   "blocks": true
-  },
-  {
-   "skill": "voice",
-   "from": 25.2,
-   "to": 26.8,
-   "line": 10,
-   "problem": "sounds like a robot (4.5/10). empty",
-   "fix": "re-record this line with more takes",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 25.2,
-   "to": 26.8,
-   "line": 10,
-   "problem": "JAPAN doesn't sound like Japan here. A blind listener heard: american and German",
-   "fix": "new JAPAN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "story",
-   "from": 15.6,
-   "to": 17.9,
-   "line": 6,
-   "problem": "doesn't make sense: Wait, why does USA suddenly not get a turkey if USA was the one buying them?",
-   "fix": "rewrite this line",
+   "skill": "picture",
+   "from": 4.0,
+   "to": 4.0,
+   "line": null,
+   "problem": "Japan's dialogue box is partially covered and obscured at the top of the frame.",
+   "fix": "Reposition the speech bubble so it is fully visible.",
    "blocks": false
   }
  ],
@@ -165,15 +66,15 @@
    "name": "USA",
    "lines": 6,
    "recognised": 1.0,
-   "accent": 9.5,
-   "human": 6.8
+   "accent": 8.6,
+   "human": 9.4
   },
   "jp": {
    "name": "JAPAN",
    "lines": 6,
-   "recognised": 0.0,
-   "accent": 8.0,
-   "human": 4.5
+   "recognised": 0.5,
+   "accent": 7.9,
+   "human": 9.2
   }
  },
  "lines": [
@@ -182,35 +83,35 @@
    "who": "us",
    "text": "Japan's Christmas chicken was built on a LIE. Deleting it!",
    "t0": 0.0,
-   "t1": 3.96,
+   "t1": 3.98,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "American"
+     "american"
     ],
-    "accent": 9.5,
-    "human": 7.0,
-    "fits": 9.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
    "i": 1,
    "who": "jp",
    "text": "Hands OFF! That's Japan's Christmas dinner!",
-   "t0": 3.96,
+   "t0": 3.98,
    "t1": 6.76,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "japanese",
+     "japanese"
     ],
-    "accent": 8.0,
-    "human": 4.5,
-    "fits": 7.0
+    "accent": 6.5,
+    "human": 9.0,
+    "fits": 8.0
    }
   },
   {
@@ -218,34 +119,34 @@
    "who": "jp",
    "text": "People book it WEEKS ahead! One ad did that. ONE!",
    "t0": 6.76,
-   "t1": 10.02,
+   "t1": 9.98,
    "heard": 0.9,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "american"
     ],
-    "accent": 8.0,
-    "human": 4.5,
-    "fits": 7.5
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 3,
    "who": "us",
    "text": "...not anymore.",
-   "t0": 10.02,
+   "t0": 9.98,
    "t1": 11.06,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "American"
+     "british",
+     "american"
     ],
-    "accent": 9.5,
-    "human": 6.5,
+    "accent": 8.0,
+    "human": 9.0,
     "fits": 8.5
    }
   },
@@ -253,36 +154,36 @@
    "i": 4,
    "who": "us",
    "text": "Turkey world! Japan's buying American turkeys!",
-   "t0": 11.06,
-   "t1": 14.44,
+   "t0": 11.64,
+   "t1": 14.42,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "American"
+     "japanese",
+     "american"
     ],
-    "accent": 9.5,
-    "human": 7.0,
-    "fits": 8.5
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 5,
    "who": "jp",
    "text": "...all of them.",
-   "t0": 14.44,
+   "t0": 14.42,
    "t1": 15.62,
    "heard": 1.0,
    "wer": 0.33,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "american"
     ],
     "accent": 8.0,
-    "human": 4.5,
-    "fits": 6.5
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
@@ -296,11 +197,11 @@
    "voice": {
     "heard": [
      "american",
-     "American"
+     "american"
     ],
-    "accent": 9.5,
-    "human": 7.0,
-    "fits": 9.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
@@ -313,12 +214,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "british",
+     "japanese"
     ],
     "accent": 8.0,
-    "human": 4.5,
-    "fits": 7.0
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
@@ -332,11 +233,11 @@
    "voice": {
     "heard": [
      "american",
-     "German"
+     "japanese"
     ],
     "accent": 8.0,
-    "human": 4.5,
-    "fits": 7.5
+    "human": 9.5,
+    "fits": 8.5
    }
   },
   {
@@ -350,29 +251,29 @@
    "voice": {
     "heard": [
      "american",
-     "American"
+     "american"
     ],
-    "accent": 9.5,
-    "human": 6.5,
-    "fits": 8.5
+    "accent": 8.5,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
    "i": 10,
    "who": "jp",
    "text": "...pre-orders only. Booked weeks ago.",
-   "t0": 25.2,
+   "t0": 24.16,
    "t1": 26.84,
-   "heard": 0.67,
+   "heard": 0.83,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "british",
+     "american"
     ],
     "accent": 8.0,
-    "human": 4.5,
-    "fits": 7.0
+    "human": 9.0,
+    "fits": 8.5
    }
   },
   {
@@ -380,17 +281,17 @@
    "who": "us",
    "text": "...fine. Chicken stays. For now.",
    "t0": 26.84,
-   "t1": 29.38,
+   "t1": 29.36,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "American"
+     "american"
     ],
-    "accent": 9.5,
-    "human": 7.0,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   }
  ],
