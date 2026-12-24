@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T02:24:33Z",
+ "updated": "2026-12-24T03:35:44Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -78,24 +78,24 @@
    "reply_to_mayor": "Order not found for tiktok; did a read-only check, 0 posts made."
   },
   "comments": {
-   "at": "2026-12-24T01:40:00Z",
-   "doing": "next check ~10:34 PM ET (Dec 24 03:34Z)",
-   "last": "Dec 23 8:34 PM ET: 0 questions (all 3 IG posts under 24h already have one), 2 IG replies, YT not read (403 x18).",
+   "at": "2026-12-24T03:35:44Z",
+   "doing": "next check ~12:34 AM ET (Dec 24 05:34Z)... then 4:34 AM ET",
+   "last": "Dec 23 10:34 PM ET: 0 questions (nicholas, kfc already have one), 1 IG reply, YT read OK (20 threads), 0 YT replies needed.",
    "needs_asem": null,
    "screen": [
-    "halt false",
-    "IG nicholas: replied to 'Saint Nicholas was Greek vro' (wait 1h17m)",
-    "IG kfc: replied to 'turkey mention' (wait 53m)",
-    "both re-read, appear once",
-    "YT 403 on 18 tries: not read, next run retries",
-    "no new shoutout (zxmickel28 unused)"
+    "halt false, no open debates for me",
+    "IG kfc: viewer answered 'yes 👏' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
+    "YT read OK: only recent viewer 'Christmas tree' was already answered",
+    "re-read IG thread: our reply appears once",
+    "shoutout: none new (zxmickel28 still unused)"
    ],
-   "reply_to_mayor": "Order done: 2 IG replies, 0 new questions needed; YT read failed 18/18 (shared 403), so YT unchecked.",
+   "reply_to_mayor": "Order done: 1 IG reply (wait 1h36m), 0 questions needed, YT read ok on try 2 and nothing unanswered.",
    "good": [
-    "2 real IG comments answered in under 1.5 h"
+    "YT read worked on retry 2",
+    "viewer who answered our question got a reply"
    ],
    "bad": [
-    "YT comments unreadable this run (403 x18)"
+    "IG viewer replies sit ~1.5 h between runs"
    ],
    "approve": [],
    "looks_good": [],
