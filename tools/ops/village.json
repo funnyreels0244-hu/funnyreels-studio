@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T08:23:15Z",
+ "updated": "2026-12-24T08:43:15Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -14,14 +14,15 @@
    ]
   },
   "youtube": {
-   "at": "2026-12-23T08:42:00Z",
-   "doing": "next run Dec 24 3:41 AM ET. Dec 25 18:00 scone1 and Dec 26 10:00 yulelads are still claude_native_yt_pending",
-   "last": "Dec 23: 0 pending YT slots, 0 uploads by me. Read-back: whatif_tree FyMSH6lIBG8 and whatif_nicholas NuEVhJNOql8 are private, processed, no publishAt set.",
-   "needs_asem": "ACTION NEEDED: 13:00 whatif_tree and 18:00 whatif_nicholas are private with no publishAt. Someone must publish them at the slot, or tell me to set publishAt.",
+   "at": "2026-12-24T08:43:15Z",
+   "doing": "next run Dec 25 3:41 AM ET. Waiting on someone to set publishAt for carol 13:00 and kfc 18:00 (Studio or main chat)",
+   "last": "Dec 24: 0 pending YT entries, 0 uploads by me. Read-back: carol gvy88Yq3O_Q + kfc CQLg08f-ArU private/processed, no publishAt; set attempt got 403 (my API proxy only reaches Dawn or Done). norad, scone1, yulelads IDs show Deleted video.",
+   "needs_asem": "ACTION NEEDED: carol (1 PM) and kfc (6 PM) are private with no publish time and I cannot set it. Publish in Studio at the slot, or let main chat do it. Also norad 10:00 (2_X1t1NbdHA) was deleted from YouTube, so no 10 AM post today unless re-uploaded.",
    "screen": [
-    "10:00 xmas_kfc: in Buffer (not verified by me)",
-    "13:00 xmas_whatif_tree: private FyMSH6lIBG8, no time set",
-    "18:00 xmas_whatif_nicholas: private NuEVhJNOql8, no time set",
+    "10:00 xmas_norad: upload gone (Deleted video)",
+    "13:00 xmas_carolbells: private gvy88Yq3O_Q, no time",
+    "18:00 xmas_whatif_kfc: private CQLg08f-ArU, no time",
+    "Dec 25: scone1 + yulelads uploads also gone",
     "No open debates aimed at youtube",
     "Emergency halt: off"
    ],
@@ -31,7 +32,8 @@
     "videos": 80,
     "since": "2026-11-15",
     "as_of": "2026-12-22T11:41:25Z"
-   }
+   },
+   "reply_to_mayor": "No order found for youtube; read-back only, 0 uploads, 0 scheduled (403 on publishAt)."
   },
   "instagram": {
    "at": "2026-12-23T22:52:57Z",
