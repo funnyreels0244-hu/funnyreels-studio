@@ -183,9 +183,9 @@
      "slug": "ny_plates",
      "title": "USA's new neighbors, night 1: Denmark smashes plates",
      "scene": "street",
-     "status": "waiting for Asem to watch",
+     "status": "approved by Asem Dec 23 9:09 PM (voice), scheduled",
      "note": "the Christmas Carol What if is saved, not deleted",
-     "approved": false,
+     "approved": true,
      "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
@@ -198,8 +198,8 @@
      "slug": "ny_sofa",
      "title": "USA's new neighbors, night 2: Italy throws the sofa",
      "scene": "street",
-     "status": "waiting for Asem to watch",
-     "approved": false,
+     "status": "approved by Asem Dec 23 9:09 PM (voice), scheduled",
+     "approved": true,
      "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
@@ -212,8 +212,8 @@
      "slug": "ny_grapes",
      "title": "Night 3: Spain, 12 grapes",
      "scene": "street",
-     "status": "waiting for Asem to watch",
-     "approved": false,
+     "status": "approved by Asem Dec 23 9:09 PM (voice), scheduled",
+     "approved": true,
      "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
@@ -226,8 +226,8 @@
      "slug": "ny_bells",
      "title": "Night 4: Japan, 108 bells",
      "scene": "street",
-     "status": "waiting for Asem to watch",
-     "approved": false,
+     "status": "approved by Asem Dec 23 9:09 PM (voice), scheduled",
+     "approved": true,
      "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
@@ -240,8 +240,8 @@
      "slug": "ny_waves",
      "title": "Night 5: Brazil, seven waves",
      "scene": "street",
-     "status": "waiting for Asem to watch",
-     "approved": false,
+     "status": "approved by Asem Dec 23 9:09 PM (voice), scheduled",
+     "approved": true,
      "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]
@@ -254,8 +254,8 @@
      "slug": "ny_firstfoot",
      "title": "New Year's Eve finale: Scotland, first footing",
      "scene": "street",
-     "status": "waiting for Asem to watch",
-     "approved": false,
+     "status": "approved by Asem Dec 23 9:09 PM (voice), scheduled",
+     "approved": true,
      "added_by": "Claude, not on the list Asem approved Dec 20"
     }
    ]

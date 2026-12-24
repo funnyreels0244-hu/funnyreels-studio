@@ -1,6 +1,6 @@
 {
  "note": "Progress House + task bar on the village page. Claude (and workers) update this: state = doing | done | waiting | blocked | todo, pct 0-100.",
- "updated": "2026-12-24T01:37Z",
+ "updated": "2026-12-24T02:27Z",
  "tasks": [
   {
    "id": "comments_fast",
@@ -15,8 +15,8 @@
    "name": "USA moved to the wrong street: a new neighbor every night until New Year",
    "who": "Claude",
    "state": "doing",
-   "pct": 95,
-   "note": "All 7 pass. On hold until the end of the week (Asem, Dec 23). Researching better sound and picture first."
+   "pct": 100,
+   "note": "Asem said yes Dec 23, 9:09 PM. All six are scheduled Dec 26-31 on YouTube, Instagram and TikTok. Night 1 on YouTube uploads overnight. Finale sound fixed."
   },
   {
    "id": "heist",

@@ -1043,54 +1043,6 @@
   },
   {
    "pf": "ig",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "slug": "ny_plates",
-   "status": "held_for_asem buffer_draft:6b2b68330e2d6912ecda368c",
-   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
-  },
-  {
-   "pf": "yt",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "slug": "ny_plates",
-   "status": "held_for_asem",
-   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
-  },
-  {
-   "pf": "ig",
-   "date": "2026-12-27",
-   "time": "18:00",
-   "slug": "ny_sofa",
-   "status": "held_for_asem buffer_draft:6b2b6bffa30292cd83549d7a",
-   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
-  },
-  {
-   "pf": "yt",
-   "date": "2026-12-27",
-   "time": "18:00",
-   "slug": "ny_sofa",
-   "status": "held_for_asem buffer_draft:6b2b6c00a30292cd83549d7b",
-   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
-  },
-  {
-   "pf": "ig",
-   "date": "2026-12-28",
-   "time": "18:00",
-   "slug": "ny_grapes",
-   "status": "held_for_asem buffer_draft:6b2b6c0026d3a0dbe57075c1",
-   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
-  },
-  {
-   "pf": "yt",
-   "date": "2026-12-28",
-   "time": "18:00",
-   "slug": "ny_grapes",
-   "status": "held_for_asem buffer_draft:6b2b6c010e2d6912ecdbcfc0",
-   "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
-  },
-  {
-   "pf": "ig",
    "date": "2026-12-25",
    "time": "18:00",
    "slug": "xmas_santanames",
@@ -1128,6 +1080,118 @@
    "slug": "tt_ny1 (plates+sofa+grapes, 70s)",
    "status": "held_for_asem buffer_draft:6b2b719069204c2f7203aa3a",
    "note": "Asem, Dec 23 8:30 PM: wait to the end of the week. Do not post or upload until he says yes."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "ny_plates",
+   "status": "scheduled buffer:6b2b68330e2d6912ecda368c",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "ny_plates",
+   "status": "approved_needs_native_upload",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. Buffer slot that day is used by scone2, so upload natively (private) on Dec 25 or 26 about 3 AM, public 6 PM Dec 26. One copy only."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "slug": "ny_sofa",
+   "status": "scheduled buffer:6b2b6bffa30292cd83549d7a",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "slug": "ny_sofa",
+   "status": "scheduled buffer:6b2b6c00a30292cd83549d7b",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "slug": "ny_grapes",
+   "status": "scheduled buffer:6b2b6c0026d3a0dbe57075c1",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-28",
+   "time": "18:05",
+   "slug": "ny_grapes",
+   "status": "scheduled buffer:6b2b6c010e2d6912ecdbcfc0",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "slug": "ny_bells",
+   "status": "scheduled buffer:6b2c822719ced2050a87db5b",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-29",
+   "time": "18:10",
+   "slug": "ny_bells",
+   "status": "scheduled buffer:6b2c8227cf4001168b4b0f77",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "slug": "ny_waves",
+   "status": "scheduled buffer:6b2c82283bd26f9f1312fabc",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-30",
+   "time": "18:15",
+   "slug": "ny_waves",
+   "status": "scheduled buffer:6b2c8229cf4001168b4b0f7a",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "slug": "ny_firstfoot",
+   "status": "scheduled buffer:6b2c8229f4651c6202cc5183",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-31",
+   "time": "18:20",
+   "slug": "ny_firstfoot",
+   "status": "scheduled buffer:6b2c822ab187c1e57c91cc84",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "slug": "tt_ny1 (plates+sofa+grapes, 74.6 s)",
+   "status": "scheduled buffer:6b2b719069204c2f7203aa3a",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "slug": "tt_ny2 (bells+waves+firstfoot, 78.7 s)",
+   "status": "scheduled buffer:6b2c822b2880381f192b59cc",
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
   }
  ],
  "tt_used": [
