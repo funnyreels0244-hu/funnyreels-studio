@@ -1,0 +1,114 @@
+{
+ "3": {
+  "id": "xmas_scone1:0",
+  "say": "scotland robbed my church on christmas!",
+  "tag": "bm_lewis",
+  "native": 0.104,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "4": {
+  "id": "xmas_scone1:2",
+  "say": "a policeman walked right up to you!",
+  "tag": "bm_lewis",
+  "native": 0.11,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "5": {
+  "id": "xmas_scone1:5",
+  "say": "just give me my rock.",
+  "tag": "bm_lewis",
+  "native": 0.093,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "6": {
+  "id": "xmas_scone1:7",
+  "say": "you broke it!",
+  "tag": "bm_lewis",
+  "native": 0.092,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "7": {
+  "id": "xmas_scone1:9",
+  "say": "i appeal! tomorrow, you pay for what you did!",
+  "tag": "bm_lewis",
+  "native": 0.096,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "8": {
+  "id": "xmas_scone2:0",
+  "say": "scotland stole my royal rock on christmas. i appeal!",
+  "tag": "bm_lewis",
+  "native": 0.105,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "9": {
+  "id": "xmas_scone2:2",
+  "say": "exactly. so it's mine.",
+  "tag": "bm_lewis",
+  "native": 0.105,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "10": {
+  "id": "xmas_scone2:4",
+  "say": "what? i haven't even started!",
+  "tag": "bm_lewis",
+  "native": 0.106,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "11": {
+  "id": "xmas_scone2:6",
+  "say": "objection! you two have been best mates since twelve ninety five!",
+  "tag": "bm_lewis",
+  "native": 0.106,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "12": {
+  "id": "xmas_scone2:9",
+  "say": "i was being polite.",
+  "tag": "bm_lewis",
+  "native": 0.101,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "13": {
+  "id": "xmas_scone2:12",
+  "say": "i appeal!",
+  "tag": "bm_lewis",
+  "native": 0.085,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "14": {
+  "id": "xmas_cokesanta:5",
+  "say": "order, order! i have coca-cola's own website right here.",
+  "tag": "bm_lewis",
+  "native": 0.109,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "15": {
+  "id": "xmas_cokesanta:6",
+  "say": "it says coca-cola did not create the legend of santa claus!",
+  "tag": "bm_lewis",
+  "native": 0.115,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ },
+ "16": {
+  "id": "xmas_cokesanta:8",
+  "say": "ruling: red santa is older than the ads!",
+  "tag": "bm_lewis",
+  "native": 0.104,
+  "wer": 0.0,
+  "voice": "bm_lewis"
+ }
+}
