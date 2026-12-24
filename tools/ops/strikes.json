@@ -1,6 +1,6 @@
 {
- "rule": "Asem, Dec 24: three mistakes and you are out. It counts for every house. The new worker starts already knowing every mistake the old one made.",
- "updated": "2026-12-24T14:12:35Z",
+ "rule": "Every mistake is tracked and put on the worker that caused it. Asem decides if it counts. At three that count, he fires, and the new one starts with every lesson.",
+ "updated": "2026-12-24T14:19:15Z",
  "workers": {
   "mayor": {
    "job": "Runs the crew and the midnight meeting",
@@ -11,18 +11,25 @@
   },
   "youtube": {
    "job": "YouTube uploads and health",
-   "worker_no": 1,
-   "since": "2026-12-24T14:12:35Z",
-   "strikes": [
+   "worker_no": 2,
+   "since": "2026-12-24T14:19:15Z",
+   "strikes": [],
+   "past": [
     {
-     "at": "2026-12-24T08:43:15Z",
-     "what": "Found three broken uploads and only left a note. Nothing got fixed for hours.",
-     "proof": "its own village.json entry, 3:43 AM ET",
-     "lesson": "Fix a broken upload in the same run or raise the alarm. An upload counts only when YouTube shows it processed with a real length.",
-     "by": "claude"
+     "worker_no": 1,
+     "fired": "2026-12-24T14:19:15Z",
+     "by": "Asem",
+     "mistakes": [
+      {
+       "at": "2026-12-24T08:43:15Z",
+       "what": "Found three broken uploads and only left a note. Nothing got fixed for hours.",
+       "proof": "its own village.json entry, 3:43 AM ET",
+       "lesson": "Fix a broken upload in the same run or raise the alarm. An upload counts only when YouTube shows it processed with a real length.",
+       "by": "claude"
+      }
+     ]
     }
-   ],
-   "past": []
+   ]
   },
   "instagram": {
    "job": "Instagram reels",
@@ -33,40 +40,69 @@
   },
   "tiktok": {
    "job": "One TikTok a day at 6 PM",
-   "worker_no": 1,
-   "since": "2026-12-24T14:12:35Z",
+   "worker_no": 2,
+   "since": "2026-12-24T14:19:15Z",
    "strikes": [],
-   "past": []
+   "past": [
+    {
+     "worker_no": 1,
+     "fired": "2026-12-24T14:19:15Z",
+     "by": "Asem",
+     "mistakes": [
+      {
+       "at": "2026-12-24T09:19:02Z",
+       "what": "Still had the old 4-a-day plan in its job after Asem changed it to one a day, and waited for someone else to fix it.",
+       "proof": "its own entry in village.json, 4:19 AM ET",
+       "lesson": "The newest order from Asem always wins. If the job description fights with it, say so and follow Asem the same run.",
+       "by": "claude"
+      }
+     ]
+    }
+   ]
   },
   "critic": {
    "job": "Checks every video, exact seconds",
-   "worker_no": 1,
-   "since": "2026-12-24T14:12:35Z",
-   "strikes": [
+   "worker_no": 2,
+   "since": "2026-12-24T14:19:15Z",
+   "strikes": [],
+   "past": [
     {
-     "at": "2026-12-24T12:00:00Z",
-     "what": "Passed videos with bad accents because it never listened to the sound.",
-     "proof": "Asem's own ears: Turkey, Iceland, Japan, Germany, the judge and the narrator were bad",
-     "lesson": "Test each skill on its own, listen, and name the exact second.",
-     "by": "claude"
+     "worker_no": 1,
+     "fired": "2026-12-24T14:19:15Z",
+     "by": "Asem",
+     "mistakes": [
+      {
+       "at": "2026-12-24T12:00:00Z",
+       "what": "Passed videos with bad accents because it never listened to the sound.",
+       "proof": "Asem's own ears: Turkey, Iceland, Japan, Germany, the judge and the narrator were bad",
+       "lesson": "Test each skill on its own, listen, and name the exact second.",
+       "by": "claude"
+      }
+     ]
     }
-   ],
-   "past": []
+   ]
   },
   "backup": {
    "job": "Finds and fixes what breaks",
-   "worker_no": 1,
-   "since": "2026-12-24T14:12:35Z",
-   "strikes": [
+   "worker_no": 2,
+   "since": "2026-12-24T14:19:15Z",
+   "strikes": [],
+   "past": [
     {
-     "at": "2026-12-24T11:23:38Z",
-     "what": "Read the YouTube worker's warning and wrongly called it false.",
-     "proof": "claude/daily-reports/backup-2026-12-24.md, 11:22Z entry",
-     "lesson": "A warning is true until you prove it wrong with the real thing. Private or 403 proves nothing.",
-     "by": "claude"
+     "worker_no": 1,
+     "fired": "2026-12-24T14:19:15Z",
+     "by": "Asem",
+     "mistakes": [
+      {
+       "at": "2026-12-24T11:23:38Z",
+       "what": "Read the YouTube worker's warning and wrongly called it false.",
+       "proof": "claude/daily-reports/backup-2026-12-24.md, 11:22Z entry",
+       "lesson": "A warning is true until you prove it wrong with the real thing. Private or 403 proves nothing.",
+       "by": "claude"
+      }
+     ]
     }
-   ],
-   "past": []
+   ]
   },
   "comments": {
    "job": "Questions and replies",

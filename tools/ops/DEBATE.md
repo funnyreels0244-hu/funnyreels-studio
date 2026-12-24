@@ -69,11 +69,13 @@ What happened: the YouTube Tower saw the broken uploads and wrote a note. Backup
 3. Nobody writes "done", "verified" or "0 problems" while a warning in village.json is still unanswered.
 4. village.json: every worker also writes "plain": one simple sentence about what it's doing, with no ids or codes.
 
-## THREE STRIKES RULE (Asem, Dec 24, his words: "If they make 3 mistakes, they're out.")
-It counts for every house. The count is in tools/ops/strikes.json. Your own handbook is tools/ops/handbooks/<your key>.md: read it before every run.
-1. A STRIKE is a mistake in your own job that hurt or could have hurt us: a post missed, broken, wrong or doubled; a problem you should have caught and didn't; a warning ignored or wrongly dismissed; "done" written for something that wasn't; an order from Asem not followed; a shift skipped with no reason.
-2. NOT a strike: something outside your control (an app down, a used-up allowance) that you reported right away, or a slip you found yourself, fixed and wrote down in the same run. Being honest is always cheaper than hiding it. Hiding a mistake is a strike of its own.
-3. WHO GIVES THEM: Backup, Critic, Mayor or Claude, never the worker itself, and only with proof (a time, a link or a file). One mistake is one strike. Add {"at","what","proof","lesson","by"} to that worker's "strikes" (read-modify-write with sha) and add the same line to its handbook. If the worker proves the strike wrong, the Mayor removes it and says why.
-4. STRIKE 3: fired. At the next town meeting, or sooner if Claude sees it, the job goes to a new worker. The Mayor writes a new job description from scratch: the job, the rules that still apply, and every lesson from the handbook turned into a step it must do. It has to be better than the old one, not the old one with a line added. Then move the 3 strikes into "past" with the old worker's number, add 1 to "worker_no", set "strikes" to [] and "since" to now.
-5. The new worker's first run is a test: Backup checks its work against every lesson in the handbook. If it repeats an old mistake, that is a strike right away.
-6. Firing never deletes the job, its history or its handbook, and never changes the safety rules: no spending, no deleting, nothing posted without Asem's OK.
+## THREE STRIKES RULE (Asem, Dec 24)
+His words: "You track all the things they do. If three things happen that's wrong, you blame it on the person that caused it. And I will decide if that should count as a mistake or not. And you'll keep it on top of them. So then when I fire them, it shuts them off, so that the other new one can learn."
+It covers every house. The record is tools/ops/strikes.json. Each worker's handbook is tools/ops/handbooks/<your key>.md: read it before every run.
+1. WHAT GOES ON THE RECORD: a mistake in a worker's own job that hurt or could have hurt us: a post missed, broken, wrong or doubled; a problem it should have caught and didn't; a warning ignored or wrongly dismissed; "done" written for something that wasn't; an order from Asem not followed; a shift skipped.
+2. BLAME THE ONE THAT CAUSED IT, with proof (a time, a link or a file). If two caused it, write one entry on each, saying what each did. Something outside a worker's control (an app down, a used-up allowance) that it reported right away is not its mistake. A slip a worker found itself, fixed and wrote down goes in the handbook, not on the record. Hiding a mistake is always recorded.
+3. HOW: Backup, Critic, Mayor or Claude adds {"id","at","what","proof","lesson","by","status":"waiting"} to that worker's "strikes" (read-modify-write with sha) and adds the lesson to its handbook. "what" is one plain sentence Asem can judge without opening anything.
+4. ASEM ALONE DECIDES if it counts. He sets "status" to "counts" or "no" on the airport page or in the chat. Nobody else changes it. A worker that disagrees writes one line in "answer" with proof.
+5. THREE THAT COUNT: the Mayor or Claude tells Asem that day: who, the three mistakes, and "fire?". Only Asem fires. Firing switches the old job off (never erased) and hires a new one that starts with the whole handbook built into its job.
+6. A new worker's first run is checked against every lesson in its handbook.
+7. None of this changes the safety rules: no spending, no deleting, nothing posted without Asem's OK.
