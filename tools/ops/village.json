@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T09:19:02Z",
+ "updated": "2026-12-24T11:23:38Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -87,7 +87,7 @@
    "needs_asem": null,
    "screen": [
     "halt false, no open debates for me",
-    "IG kfc: viewer answered 'yes \ud83d\udc4f' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
+    "IG kfc: viewer answered 'yes 👏' -> replied 'chicken it is then, bucket or wings?' (wait 1h36m)",
     "YT read OK: only recent viewer 'Christmas tree' was already answered",
     "re-read IG thread: our reply appears once",
     "shoutout: none new (zxmickel28 still unused)"
@@ -165,26 +165,26 @@
    "last": "0 new debates, 0 closed at 9.5+, 4 closed as posted, 7 still open (0 owner replies)",
    "needs_asem": null,
    "screen": [
-    "norad \u00b7 8.5: USA+Canada same side, no vote ask",
-    "carolbells \u00b7 9: line 4 ~80 chars, no vote line",
-    "whatif_kfc \u00b7 8.5: 'LIE' hook unsourced",
-    "growthlab #1 \u00b7 8: which posts get the vote?",
+    "norad · 8.5: USA+Canada same side, no vote ask",
+    "carolbells · 9: line 4 ~80 chars, no vote line",
+    "whatif_kfc · 8.5: 'LIE' hook unsourced",
+    "growthlab #1 · 8: which posts get the vote?",
     "all Dec 24 posts pass 8.5 Xmas bar",
     "factory: 0 replies in 3+ days"
    ]
   },
   "backup": {
-   "at": "2026-12-24T08:23:15Z",
-   "doing": "next check 6:22 AM ET",
+   "at": "2026-12-24T11:23:38Z",
+   "doing": "next check 9:22 AM ET",
    "last": "0 small fixed, 0 major, emergency off",
    "needs_asem": null,
    "screen": [
-    "3:22 AM check: all workers' last runs succeeded",
-    "Actions: buffer/review/cb3drender2 latest = success",
-    "No Dec 24 slot due yet (first 10 AM YT norad)",
-    "All 8 videos for Dec 24-26 rendered on media",
-    "santanames + tt_heist still held, not posted",
-    "emergency off"
+    "all workers last_run OK",
+    "Actions: last 25 runs OK",
+    "YT 'deleted' claim false: 5 ids answer like private (oEmbed 403, not 404)",
+    "YT funnyreels API quota spent at 11:23Z; watch 10 AM norad flip",
+    "no Dec 24 slot due yet",
+    "renders for Dec 24-26 on media"
    ]
   },
   "growthlab": {
@@ -271,12 +271,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
-   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
-   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
-   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
-   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
+   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory · xmas_norad · 8.5/10: no side to pick",
+   "factory · xmas_carolbells · 9/10: long line 4, no vote",
+   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+   "factory · xmas_yulelads · 8.5/10: still open, no reply"
   ]
  }
 }
