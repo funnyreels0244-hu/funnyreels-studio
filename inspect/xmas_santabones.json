@@ -1,0 +1,371 @@
+{
+ "slug": "xmas_santabones",
+ "seconds": 23.7,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "check",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 0.0,
+   "to": 1.3,
+   "line": 0,
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: american and italian",
+   "fix": "new TURKEY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 1.7,
+   "to": 3.4,
+   "line": 1,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and american",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 1.7,
+   "to": 3.4,
+   "line": 1,
+   "problem": "people may swipe here (45%): drops random year 1087, feels like school",
+   "fix": "We stole him fair and square in 1087!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 3.8,
+   "to": 5.6,
+   "line": 2,
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: british and american",
+   "fix": "new TURKEY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 3.8,
+   "to": 5.6,
+   "line": 2,
+   "problem": "people may swipe here (65%): saying bishop of Myra is total history class",
+   "fix": "He was our bishop first, bro!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 6.0,
+   "to": 7.7,
+   "line": 3,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and american",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 8.0,
+   "to": 10.7,
+   "line": 4,
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: american",
+   "fix": "new TURKEY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 11.2,
+   "to": 11.4,
+   "line": 5,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and american",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 12.3,
+   "to": 15.4,
+   "line": 6,
+   "problem": "TURKEY doesn't sound like Turkey here. A blind listener heard: british and american",
+   "fix": "new TURKEY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 12.3,
+   "to": 15.4,
+   "line": 6,
+   "problem": "people may swipe here (75%): more random years and tomb lore",
+   "fix": "Wait, we just found his actual tomb!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 15.5,
+   "to": 16.0,
+   "line": null,
+   "problem": "Judge Finland's speech bubble is partially covered and obscured by the wooden bench ledge.",
+   "fix": "Move the speech bubble higher above the podium so the text is fully visible.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 16.1,
+   "to": 19.0,
+   "line": 7,
+   "problem": "JUDGE FINLAND doesn't sound like Judge Finland here. A blind listener heard: american",
+   "fix": "new JUDGE FINLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 22.1,
+   "to": 23.2,
+   "line": 9,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and finnish",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "first seconds",
+   "from": 1.7,
+   "to": 3.4,
+   "line": 1,
+   "problem": "line 2 is 9 words long: \"Give back? We RESCUED him. In 1087.\"",
+   "fix": "cut it to 6 words or fewer",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 3.8,
+   "to": 5.6,
+   "line": 2,
+   "problem": "doesn't make sense: Most people don't know where Myra is without looking it up.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 8.0,
+   "to": 10.7,
+   "line": 4,
+   "problem": "doesn't make sense: Wrong remains is random, comes out of nowhere.",
+   "fix": "rewrite this line",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "tr": {
+   "name": "TURKEY",
+   "lines": 4,
+   "recognised": 0.0,
+   "accent": 7.8,
+   "human": 8.5
+  },
+  "it": {
+   "name": "ITALY",
+   "lines": 4,
+   "recognised": 0.0,
+   "accent": 8.0,
+   "human": 8.6
+  },
+  "fi": {
+   "name": "JUDGE FINLAND",
+   "lines": 2,
+   "recognised": 0.5,
+   "accent": 8.2,
+   "human": 8.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "tr",
+   "text": "Italy. Give back Santa.",
+   "t0": 0.0,
+   "t1": 1.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "it",
+   "text": "Give back? We RESCUED him. In 1087.",
+   "t0": 1.66,
+   "t1": 3.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "tr",
+   "text": "He was bishop of Myra. That's TURKEY.",
+   "t0": 3.84,
+   "t1": 5.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "it",
+   "text": "And we built him a gorgeous basilica.",
+   "t0": 6.04,
+   "t1": 7.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "tr",
+   "text": "Our archaeologists say you maybe took the WRONG remains.",
+   "t0": 8.0,
+   "t1": 10.74,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "it",
+   "text": "The WHAT?",
+   "t0": 11.18,
+   "t1": 11.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "tr",
+   "text": "And in 2024, we found maybe his original tomb.",
+   "t0": 12.34,
+   "t1": 15.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "fi",
+   "text": "ORDER! Ruling: Santa's not Italian. Or Turkish.",
+   "t0": 16.08,
+   "t1": 19.04,
+   "heard": 1.0,
+   "wer": 0.25,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "fi",
+   "text": "Official hometown? Finland. He's mine.",
+   "t0": 19.6,
+   "t1": 21.72,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "finnish"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "it",
+   "text": "Finland. Give back Santa.",
+   "t0": 22.14,
+   "t1": 23.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "finnish"
+    ],
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.6,
+ "model": "gemini-3.5-flash-lite"
+}
