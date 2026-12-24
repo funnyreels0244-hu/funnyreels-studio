@@ -1,0 +1,35 @@
+name: postcopy
+# Makes the files we actually post: whole finished episodes joined in order, or one episode on its own, in the size the apps like.
+# jobs = name=slug+slug;name=slug   e.g.  tt_mon=xmas_tree+xmas_santabones+xmas_whatif_rudolph;scone1=xmas_scone1
+# Reads media:cc2/cc_<slug>.mp4, writes media:post/<name>.mp4. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      jobs: { description: "name=slug+slug;name=slug", required: true }
+permissions: { contents: write }
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { JOBS: "${{ inputs.jobs }}" }
+    steps:
+      - run: |
+          set -euo pipefail
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list; which ffmpeg || { sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg >/dev/null; }
+          git clone -q --depth 1 --filter=blob:none --no-checkout -b media "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" mw
+          cd mw; git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          IFS=';' read -ra J <<< "$JOBS"; mkdir -p /tmp/o
+          for j in "${J[@]}"; do
+            n=${j%%=*}; p=${j#*=}; [[ "$n" =~ ^[a-z0-9_]+$ && "$p" =~ ^[a-z0-9_+]+$ ]] || { echo "::error::bad job $j"; exit 1; }
+            IFS='+' read -ra S <<< "$p"; IN=(); F=""; k=0; W=0
+            for s in "${S[@]}"; do git show "HEAD:cc2/cc_$s.mp4" > "/tmp/$s.mp4"; IN+=(-i "/tmp/$s.mp4"); F+="[$k:v]fps=30,setsar=1,format=yuv420p[v$k];[$k:a]aresample=48000,aformat=channel_layouts=stereo[a$k];"; k=$((k+1)); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/$s.mp4"); W=$(python3 -c "print($W+$d)"); done
+            C=""; for ((i=0;i<k;i++)); do C+="[v$i][a$i]"; done
+            ffmpeg -v error -y "${IN[@]}" -filter_complex "$F${C}concat=n=$k:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 20 -maxrate 6M -bufsize 12M -c:a aac -b:a 192k -movflags +faststart "/tmp/o/$n.mp4"
+            G=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/o/$n.mp4"); python3 -c "import sys; sys.exit(0 if abs($G-$W)<0.4 else 1)" || { echo "::error::$n is $G s, parts are $W s"; exit 1; }
+            echo "$n $G s $(stat -c %s /tmp/o/$n.mp4) bytes" | tee -a $GITHUB_STEP_SUMMARY
+          done
+          for t in 1 2 3 4 5 6; do
+            git fetch -q --depth 1 origin media; git update-ref refs/heads/media FETCH_HEAD; git read-tree FETCH_HEAD
+            for f in /tmp/o/*.mp4; do b=$(git hash-object -w "$f"); git update-index --add --cacheinfo 100644,$b,"post/$(basename $f)"; done
+            c=$(git commit-tree $(git write-tree) -p FETCH_HEAD -m "posting copies: $(ls /tmp/o | tr '\n' ' ')"); git push -q origin "$c:refs/heads/media" && exit 0; sleep $((3 + RANDOM % 9))
+          done; echo "::error::push failed"; exit 1
