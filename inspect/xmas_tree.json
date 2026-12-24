@@ -1,0 +1,290 @@
+{
+ "slug": "xmas_tree",
+ "seconds": 16.9,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 0.0,
+   "to": 1.9,
+   "line": 0,
+   "problem": "LATVIA doesn't sound like Latvia here. A blind listener heard: russian and estonian",
+   "fix": "new LATVIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 2.3,
+   "to": 3.4,
+   "line": 1,
+   "problem": "ESTONIA doesn't sound like Estonia here. A blind listener heard: british and american",
+   "fix": "new ESTONIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 4.0,
+   "to": 5.2,
+   "line": 2,
+   "problem": "LATVIA doesn't sound like Latvia here. A blind listener heard: indian and american",
+   "fix": "new LATVIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 6.0,
+   "to": 7.6,
+   "line": 3,
+   "problem": "ESTONIA doesn't sound like Estonia here. A blind listener heard: american",
+   "fix": "new ESTONIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 8.2,
+   "to": 9.8,
+   "line": 4,
+   "problem": "LATVIA doesn't sound like Latvia here. A blind listener heard: jamaican and american",
+   "fix": "new LATVIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 10.0,
+   "to": 10.0,
+   "line": null,
+   "problem": "Germany is floating high in the air without support",
+   "fix": "Place Germany on the ground next to the others",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 10.5,
+   "to": 12.3,
+   "line": 5,
+   "problem": "people may swipe here (78%): It brings in Germany out of nowhere and uses the word historian like school.",
+   "fix": "Wait, your own book says NOPE.",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 13.6,
+   "to": 13.9,
+   "line": 6,
+   "problem": "the voice says it unclearly: \"then who?!\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 13.6,
+   "to": 13.9,
+   "line": 6,
+   "problem": "ESTONIA doesn't sound like Estonia here. A blind listener heard: american and none",
+   "fix": "new ESTONIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 10.5,
+   "to": 12.3,
+   "line": 5,
+   "problem": "doesn't make sense: Why is Germany here? The argument was just between Latvia and Estonia about the tree.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 14.2,
+   "to": 16.9,
+   "line": 7,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "lv": {
+   "name": "LATVIA",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 7.5,
+   "human": 9.0
+  },
+  "ee": {
+   "name": "ESTONIA",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 7.8,
+   "human": 8.8
+  },
+  "de": {
+   "name": "GERMANY",
+   "lines": 2,
+   "recognised": 1.0,
+   "accent": 7.8,
+   "human": 8.8
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "lv",
+   "text": "ME! Estonia, get off my tree!",
+   "t0": 0.0,
+   "t1": 1.92,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "russian",
+     "estonian"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "ee",
+   "text": "YOUR tree? We had it FIRST!",
+   "t0": 2.34,
+   "t1": 3.44,
+   "heard": 1.0,
+   "wer": 0.17,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "lv",
+   "text": "So what? We have a PLAQUE!",
+   "t0": 4.0,
+   "t1": 5.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "indian",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "ee",
+   "text": "Cute. The story says you set it on FIRE.",
+   "t0": 6.0,
+   "t1": 7.58,
+   "heard": 0.78,
+   "wer": 0.11,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "lv",
+   "text": "...it was a festive fire, bro.",
+   "t0": 8.16,
+   "t1": 9.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "jamaican",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "de",
+   "text": "Latvia, even YOUR historian says NEITHER of you.",
+   "t0": 10.48,
+   "t1": 12.28,
+   "heard": 0.62,
+   "wer": 0.12,
+   "voice": {
+    "heard": [
+     "german",
+     "latvian"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "ee",
+   "text": "Then WHO?!",
+   "t0": 13.56,
+   "t1": 13.88,
+   "heard": 0.5,
+   "wer": 0.5,
+   "voice": {
+    "heard": [
+     "american",
+     "none"
+    ],
+    "accent": 7.0,
+    "human": 8.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "de",
+   "text": "Probably Germany. So this tree belongs to...",
+   "t0": 14.24,
+   "t1": 16.6,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "german",
+     "german"
+    ],
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  }
+ ],
+ "loudness": -14.0,
+ "peak": -2.5,
+ "model": "gemini-3.5-flash-lite"
+}
