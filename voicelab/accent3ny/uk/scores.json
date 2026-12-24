@@ -5,6 +5,10 @@
   "tag": "bm_george",
   "native": 0.097,
   "wer": 0.0,
-  "voice": "bm_george"
+  "voice": "bm_george",
+  "vc": {
+   "native": 0.094,
+   "wer": 0.0
+  }
  }
 }
