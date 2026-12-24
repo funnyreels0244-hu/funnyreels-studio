@@ -968,7 +968,8 @@
    "slug": "xmas_norad",
    "status": "scheduled_native:HSY4IIBwTzQ",
    "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: id 2_X1t1NbdHA is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me."
+   "readback": "2026-12-24T08:43:15Z youtube worker: id 2_X1t1NbdHA is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
   },
   {
    "pf": "ig",
@@ -1001,7 +1002,8 @@
    "slug": "xmas_carolbells",
    "status": "scheduled_native:gvy88Yq3O_Q",
    "note": "Scheduled inside YouTube Studio for 1:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat."
+   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
   },
   {
    "pf": "yt",
@@ -1010,7 +1012,8 @@
    "slug": "xmas_whatif_kfc",
    "status": "scheduled_native:CQLg08f-ArU",
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 24; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat."
+   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat.",
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
   },
   {
    "pf": "ig",
@@ -1043,7 +1046,8 @@
    "slug": "xmas_scone1",
    "status": "scheduled_native:WvEdbLEL864",
    "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me."
+   "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
   },
   {
    "pf": "ig",
@@ -1068,7 +1072,8 @@
    "slug": "xmas_yulelads",
    "status": "scheduled_native:JFD597bg0mM",
    "note": "Scheduled inside YouTube Studio for 10:00 AM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: id bujPUkvQUuo is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me."
+   "readback": "2026-12-24T08:43:15Z youtube worker: id bujPUkvQUuo is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
+   "health": "HEALTHY: proven in YouTube Studio Dec 24 about 8:30 AM ET (HD processed, real length, Checks complete, publish time set). This counts as proof while the API allowance is used up."
   },
   {
    "pf": "tt",
