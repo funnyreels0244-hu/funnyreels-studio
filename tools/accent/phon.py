@@ -92,6 +92,15 @@ for vn, VP in enumerate([C["piper"]] + MORE.get(CODE, []) if C.get("piper") else
     for i in IDX:
         for k in ((0, 1, 2) if "vye-nahkts" not in L[i][0] else ()):
             P = [accent(s, inv, k) for s in en(L[i][0])]
+            if CODE == "ua":   # this voice reads letters, not sound signs: write the accent in Cyrillic
+                def cy(p):
+                    t = "".join(p).replace("ˈ", "").replace("ˌ", "").replace("ː", "")
+                    for a_, b_ in [("dʒ", "дж"), ("tʃ", "ч"), ("ju", "ю"), ("ja", "я"), ("ji", "ї"), ("jɛ", "є"), ("jɔ", "йо")] + list(zip("abvɡdɛeʒziɪjklmnɔoprstufxʃəw", "абвґдеежзіийклмноопрстуфхшев")) + [("ŋ", "нґ")]: t = t.replace(a_, b_)
+                    return t
+                P0 = [accent(s, set("abvɡdɛeʒziɪjklmnɔoprstufxʃŋəwˈˌː"), k) for s in en(L[i][0])]; tx = " ".join(cy(p) for p in P0); print(i, "cyr", tx, flush=True)
+                for ls in (1.0, 1.1, 1.2):
+                    c = list(pv.synthesize(tx, syn_config=SynthesisConfig(speaker_id=C.get("spk"), length_scale=ls, noise_scale=.6))); consider(i, f"{VT}-cyr{k}", np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate)
+                continue
             if k == 1: print(i, L[i][0], "->", " | ".join("".join(p) for p in P), flush=True)
             for ls, ns in ((1.0, .667), (1.12, .8), (1.22, .667), (1.05, .4)):
                 try:
