@@ -1,0 +1,38 @@
+{
+ "0": {
+  "id": "xmas_cokesanta:1",
+  "say": "objection! my guy drew him red first!",
+  "tag": "dethorsten-phon0",
+  "native": 0.93,
+  "wer": 0.143,
+  "voice": "dethorsten",
+  "heard": "Objection. My guide drew him red first."
+ },
+ "1": {
+  "id": "xmas_cokesanta:3",
+  "say": "nein! exhibit b, a candy ad from eighteen sixty eight!",
+  "tag": "dethorsten-phon1",
+  "native": 0.958,
+  "wer": 0.1,
+  "voice": "dethorsten",
+  "heard": "Man, Exhibit B, a candy ad from 1868."
+ },
+ "2": {
+  "id": "xmas_santanames:2",
+  "say": "vye-nahkts-mahn!",
+  "tag": "dethorsten-respell",
+  "native": 0.319,
+  "wer": 1.0,
+  "voice": "dethorsten",
+  "heard": "Bye, Nataman."
+ },
+ "3": {
+  "id": "xmas_santanames:4",
+  "say": "hamburg. germany. nice try.",
+  "tag": "dethorsten-respell",
+  "native": 0.989,
+  "wer": 0.0,
+  "voice": "dethorsten",
+  "heard": "Hamburg, Germany. Nice try."
+ }
+}
