@@ -1,0 +1,167 @@
+{
+ "0": {
+  "id": "ny_plates:7",
+  "say": "i swept my step for nothing.",
+  "tag": "light2 x1.0",
+  "native": 19,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "I swept my step for nothing."
+ },
+ "3": {
+  "id": "xmas_scone1:0",
+  "say": "scotland robbed my church on christmas!",
+  "tag": "light2 x1.0",
+  "native": 16,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Scotland robbed my church on Christmas."
+ },
+ "4": {
+  "id": "xmas_scone1:2",
+  "say": "a policeman walked right up to you!",
+  "tag": "light2 x1.0",
+  "native": 56,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "A policeman walked right up to you."
+ },
+ "5": {
+  "id": "xmas_scone1:5",
+  "say": "just give me my rock.",
+  "tag": "light2 x1.0",
+  "native": 12,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Just give me my rock."
+ },
+ "6": {
+  "id": "xmas_scone1:7",
+  "say": "you broke it!",
+  "tag": "light2 x1.0",
+  "native": 47,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "You broke it."
+ },
+ "7": {
+  "id": "xmas_scone1:9",
+  "say": "i appeal! tomorrow, you pay for what you did!",
+  "tag": "light2 x1.0",
+  "native": 63,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "I appeal, tomorrow, you pay for what you did."
+ },
+ "8": {
+  "id": "xmas_scone2:0",
+  "say": "scotland stole my royal rock on christmas. i appeal!",
+  "tag": "light2 x1.0",
+  "native": 28,
+  "wer": [
+   0.0,
+   0.11
+  ],
+  "heard": "Scotland stole my royal rock on Christmas I appeal."
+ },
+ "9": {
+  "id": "xmas_scone2:2",
+  "say": "exactly. so it's mine.",
+  "tag": "light2 x1.0",
+  "native": 2,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Exactly, so it's mine."
+ },
+ "10": {
+  "id": "xmas_scone2:4",
+  "say": "what? i haven't even started!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "What I haven't even started."
+ },
+ "11": {
+  "id": "xmas_scone2:6",
+  "say": "objection! you two have been best mates since twelve ninety five!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.09,
+   0.09
+  ],
+  "heard": "Objection, you too have been best mates since 1295."
+ },
+ "12": {
+  "id": "xmas_scone2:9",
+  "say": "i was being polite.",
+  "tag": "light2 x1.0",
+  "native": 6,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "I was being polite."
+ },
+ "13": {
+  "id": "xmas_scone2:12",
+  "say": "i appeal!",
+  "tag": "light2 x1.0",
+  "native": 99,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "I appeal."
+ },
+ "14": {
+  "id": "xmas_cokesanta:5",
+  "say": "order, order! i have coca-cola's own website right here.",
+  "tag": "light2 x1.0",
+  "native": 54,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Order, order. I have Coca-Cola's own website right here."
+ },
+ "15": {
+  "id": "xmas_cokesanta:6",
+  "say": "it says coca-cola did not create the legend of santa claus!",
+  "tag": "light2 x1.0",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It says Coca-Cola did not create the legend of Santa Claus."
+ },
+ "16": {
+  "id": "xmas_cokesanta:8",
+  "say": "ruling: red santa is older than the ads!",
+  "tag": "light2 x1.0",
+  "native": 3,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Ruling, Red Santa is older than the ads."
+ }
+}

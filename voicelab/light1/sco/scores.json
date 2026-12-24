@@ -1,0 +1,145 @@
+{
+ "0": {
+  "id": "ny_firstfoot:1",
+  "say": "it's midnight, pal. i'm your first foot!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.11,
+   0.11
+  ],
+  "heard": "It's midnight, pal, I'm your first food."
+ },
+ "1": {
+  "id": "ny_firstfoot:3",
+  "say": "first visitor brings you luck! and coal!",
+  "tag": "light1 x0.94",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "First visitor brings you luck and coal."
+ },
+ "2": {
+  "id": "ny_firstfoot:5",
+  "say": "it keeps you warm, ya numpty.",
+  "tag": "light2 x0.92",
+  "native": 1,
+  "wer": [
+   0.0,
+   0.5
+  ],
+  "heard": "It keeps you warm, ya numpty."
+ },
+ "3": {
+  "id": "ny_firstfoot:6",
+  "say": "just never let a viking in first.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Just never let a Viking in first."
+ },
+ "4": {
+  "id": "ny_firstfoot:8",
+  "say": "aye. you're doomed.",
+  "tag": "light2 x1.0",
+  "native": 4,
+  "wer": [
+   0.0,
+   0.25
+  ],
+  "heard": "Aye you're doomed"
+ },
+ "5": {
+  "id": "ny_firstfoot:10",
+  "say": "good. we're all moving in.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Good we're all moving in."
+ },
+ "6": {
+  "id": "xmas_scone1:1",
+  "say": "it's my rock, pal! you took it in twelve ninety six!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It's my rock pal, you took it in 1296."
+ },
+ "7": {
+  "id": "xmas_scone1:3",
+  "say": "aye. so we told him we were on a date!",
+  "tag": "light2 x1.0",
+  "native": 6,
+  "wer": [
+   0.2,
+   0.2
+  ],
+  "heard": "ISO we told him we were on a date."
+ },
+ "8": {
+  "id": "xmas_scone1:6",
+  "say": "aye, about that. it's in two bits.",
+  "tag": "light2 x1.0",
+  "native": 2,
+  "wer": [
+   0.25,
+   0.25
+  ],
+  "heard": "I aboot that it's in 2 bits."
+ },
+ "9": {
+  "id": "xmas_scone2:1",
+  "say": "i gave it back, ya numpty!",
+  "tag": "light2 x0.92",
+  "native": 0,
+  "wer": [
+   0.17,
+   0.5
+  ],
+  "heard": "I gave it back you numpty."
+ },
+ "10": {
+  "id": "xmas_scone2:5",
+  "say": "cheers, mate.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "Cheers mate!"
+ },
+ "11": {
+  "id": "xmas_scone2:8",
+  "say": "and you gave me the rock, pal. in nineteen ninety six!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "and you gave me the rock pal in 1996."
+ },
+ "12": {
+  "id": "xmas_scone2:11",
+  "say": "go on then, pal. appeal again.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.33,
+   0.33
+  ],
+  "heard": "Go on then, Palapeal again."
+ }
+}
