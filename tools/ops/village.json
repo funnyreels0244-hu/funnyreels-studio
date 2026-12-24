@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T13:36:12Z",
+ "updated": "2026-12-24T14:31:26Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,17 +15,20 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-24T08:43:15Z",
-   "doing": "next run Dec 25 3:41 AM ET. Waiting on someone to set publishAt for carol 13:00 and kfc 18:00 (Studio or main chat)",
-   "last": "Dec 24: 0 pending YT entries, 0 uploads by me. Read-back: carol gvy88Yq3O_Q + kfc CQLg08f-ArU private/processed, no publishAt; set attempt got 403 (my API proxy only reaches Dawn or Done). norad, scone1, yulelads IDs show Deleted video.",
-   "needs_asem": null,
+   "at": "2026-12-24T14:31:26Z",
+   "plain": "The Santa tracker video is set for 10 AM. I check that it is really public at 10:08.",
+   "doing": "Next: 10:08 AM check that norad is public, then 1:08 PM and 6:08 PM.",
+   "last": "9:30 AM: 6 videos due by Dec 25 6 PM. 5 count as healthy only on this morning's YouTube Studio proof, not re-checked by me (YouTube allowance used up). 1 read live in Buffer: scheduled, 32 s, right time. 0 uploads, 0 fixes. Old warning about deleted uploads was about earlier copies, since replaced. Carol and Japan now have publish times per Studio.",
+   "needs_asem": "Saturday's heist appeal video is set for 1:00 PM, exactly 24 hours after Friday's Coca-Cola one, and Buffer may refuse it. OK to move it to 1:15 PM?",
    "screen": [
-    "10:00 xmas_norad: upload gone (Deleted video)",
-    "13:00 xmas_carolbells: private gvy88Yq3O_Q, no time",
-    "18:00 xmas_whatif_kfc: private CQLg08f-ArU, no time",
-    "Dec 25: scone1 + yulelads uploads also gone",
-    "No open debates aimed at youtube",
-    "Emergency halt: off"
+    "Thu 10:00 norad: healthy in Studio, not re-verified",
+    "Thu 13:00 carol of the bells: healthy in Studio, not re-verified",
+    "Thu 18:00 what if Japan: healthy in Studio, not re-verified",
+    "Fri 10:00 yule lads: healthy in Studio, not re-verified",
+    "Fri 13:00 coca-cola santa: healthy, read in Buffer",
+    "Fri 18:00 scone heist: healthy in Studio, not re-verified",
+    "Sat 13:00 heist appeal: in Buffer, 24 h limit risk",
+    "Sat 18:00 plates: not uploaded yet, title missing"
    ],
    "stats": {
     "subscribers": 34,
@@ -34,8 +37,7 @@
     "since": "2026-11-15",
     "as_of": "2026-12-22T11:41:25Z"
    },
-   "reply_to_mayor": "No order found for youtube; read-back only, 0 uploads, 0 scheduled (403 on publishAt).",
-   "plain": "New on the job. First check is at 10:08, right after the Santa tracker video goes out."
+   "reply_to_mayor": "Order followed: 0 Metricool posts, 6 videos checked, 0 uploads."
   },
   "instagram": {
    "at": "2026-12-23T22:52:57Z",
