@@ -1,0 +1,46 @@
+{
+ "0": {
+  "id": "xmas_cokesanta:1",
+  "say": "objection! my guy drew him red first!",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.43,
+   0.43
+  ],
+  "heard": "Objection, my guide to him hat first."
+ },
+ "1": {
+  "id": "xmas_cokesanta:3",
+  "say": "nein! exhibit b, a candy ad from eighteen sixty eight!",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.1,
+   0.1
+  ],
+  "heard": "9. Exhibit B, a candy ad from 1868."
+ },
+ "2": {
+  "id": "xmas_santanames:2",
+  "say": "vye-nahkts-mahn!",
+  "tag": "light2 x0.92",
+  "native": 46,
+  "wer": [
+   1.0,
+   1.33
+  ],
+  "heard": "Homan 6, Nachtsmann."
+ },
+ "3": {
+  "id": "xmas_santanames:4",
+  "say": "hamburg. germany. nice try.",
+  "tag": "light1 x1.0",
+  "native": 3,
+  "wer": [
+   0.25,
+   0.25
+  ],
+  "heard": "Hamburg, Germany nice tie."
+ }
+}

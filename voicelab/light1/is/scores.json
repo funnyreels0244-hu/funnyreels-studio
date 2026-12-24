@@ -1,0 +1,57 @@
+{
+ "0": {
+  "id": "xmas_yulelads:1",
+  "say": "arrest?! those are my yule lads!",
+  "tag": "light2 x0.92",
+  "native": 86,
+  "wer": [
+   0.17,
+   0.0
+  ],
+  "heard": "Arrest, those are my you lads."
+ },
+ "1": {
+  "id": "xmas_yulelads:3",
+  "say": "they're just hungry, bro.",
+  "tag": "light2 x1.0",
+  "native": 53,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "They're just hungry bro."
+ },
+ "2": {
+  "id": "xmas_yulelads:5",
+  "say": "it's a very nice potato, honestly.",
+  "tag": "light2 x1.0",
+  "native": 2,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "It's a very nice potato, honestly."
+ },
+ "3": {
+  "id": "xmas_yulelads:7",
+  "say": "that wasn't the lads. that was their mom. she hunts naughty kids!",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "That wasn't the lads that was their mom she hunts naughty kids."
+ },
+ "4": {
+  "id": "xmas_yulelads:9",
+  "say": "deal! oh, and their cat goes after anyone without new clothes for christmas.",
+  "tag": "light2 x1.0",
+  "native": 0,
+  "wer": [
+   0.09,
+   0.09
+  ],
+  "heard": "Deal, oh, and their cat goes after Ennivon without new clothes for Christmas."
+ }
+}

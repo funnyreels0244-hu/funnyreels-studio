@@ -1,0 +1,68 @@
+{
+ "0": {
+  "id": "xmas_scone1:4",
+  "say": "as france, i respect this.",
+  "tag": "light2 x1.0",
+  "native": 42,
+  "wer": [
+   0.0,
+   0.2
+  ],
+  "heard": "As France, I respect this."
+ },
+ "1": {
+  "id": "xmas_scone1:8",
+  "say": "ruling! nobody goes to jail. scotland wins!",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.14,
+   0.14
+  ],
+  "heard": "Hooling, nobody goes to jail Scotland wins."
+ },
+ "2": {
+  "id": "xmas_scone2:3",
+  "say": "ruling! scotland wins!",
+  "tag": "light1 x1.0",
+  "native": 0,
+  "wer": [
+   0.33,
+   0.33
+  ],
+  "heard": "Hooling Scotland wins."
+ },
+ "3": {
+  "id": "xmas_scone2:7",
+  "say": "we were young.",
+  "tag": "light2 x0.92",
+  "native": 78,
+  "wer": [
+   0.0,
+   0.0
+  ],
+  "heard": "We were young."
+ },
+ "4": {
+  "id": "xmas_scone2:10",
+  "say": "final ruling! england only gets it for coronations!",
+  "tag": "light2 x1.0",
+  "native": 49,
+  "wer": [
+   0.12,
+   0.38
+  ],
+  "heard": "Final hooling, England only gets it for Coronations."
+ },
+ "5": {
+  "id": "xmas_santanames:1",
+  "say": "pair no-el!",
+  "tag": "light2 x1.0",
+  "native": 100,
+  "wer": [
+   1.0,
+   1.0
+  ],
+  "heard": "Per Noel"
+ }
+}
