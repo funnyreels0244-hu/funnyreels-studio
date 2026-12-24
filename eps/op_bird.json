@@ -1,0 +1,46 @@
+{
+ "title": "TURKEY IS SICK OF THE BIRD",
+ "badge": "5-SECOND TEST",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "tr": {
+   "ref": "tr",
+   "flag": "tr",
+   "name": "TURKEY",
+   "voice": "designed:tr"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Time to eat TURKEY!",
+   "tts": "time to eat turkey!"
+  },
+  {
+   "who": "tr",
+   "text": "Excuse ME?!",
+   "tts": "excuse me?!"
+  },
+  {
+   "who": "us",
+   "text": "...the other one.",
+   "tts": "...the other one."
+  }
+ ],
+ "captions": {},
+ "facts": [
+  "Turkey asked the UN to call it Türkiye in 2022, partly to stop being mixed up with the bird (NPR; CBC; RNZ)"
+ ],
+ "test": "opening only, never posted"
+}

@@ -1,0 +1,46 @@
+{
+ "title": "THE WORST INVASION EVER",
+ "badge": "5-SECOND TEST",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "ch": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SWITZERLAND",
+   "voice": "designed:ch"
+  },
+  "ch2": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SWISS ARMY",
+   "voice": "designed:ch2"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "ch",
+   "text": "Who put a GNOME in Switzerland?",
+   "tts": "who put a gnome in switzerland?"
+  },
+  {
+   "who": "ch2",
+   "text": "...this isn't Switzerland.",
+   "tts": "...this isn't switzerland."
+  },
+  {
+   "who": "ch",
+   "text": "RUN!",
+   "tts": "run!"
+  }
+ ],
+ "captions": {},
+ "facts": [
+  "2007: about 170 Swiss soldiers walked into Liechtenstein by mistake and nobody there noticed (ABC News; The Local). Gnome and dialogue are jokes"
+ ],
+ "test": "opening only, never posted"
+}

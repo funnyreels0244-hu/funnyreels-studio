@@ -1,0 +1,54 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "op_queen"
+ },
+ "mix": "tools/voiceab/mix2.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "0": 0.1,
+   "1": 0.14,
+   "2": 0.3
+  },
+  "tail": 0.6,
+  "ev": {},
+  "fx": [
+   [
+    "0.0",
+    "boom",
+    0.5
+   ],
+   [
+    "S(1) - 0.1",
+    "whoosh",
+    0.3
+   ],
+   [
+    "W(2, 2) - 0.05",
+    "vineboom",
+    0.5
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music2",
+   "level": 0.07,
+   "duck": 0.035,
+   "flat_level": 0.06,
+   "mutes": [
+    [
+     "S(1) - 0.05",
+     "S(2) - 0.02"
+    ]
+   ]
+  }
+ }
+}

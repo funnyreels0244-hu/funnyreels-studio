@@ -1,0 +1,46 @@
+{
+ "title": "YOUR MOCHA IS A CITY",
+ "badge": "5-SECOND TEST",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "ye": {
+   "ref": "us",
+   "flag": "ye",
+   "name": "YEMEN",
+   "voice": "designed:ye"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "ye",
+   "text": "You're drinking my CITY!",
+   "tts": "you're drinking my city!"
+  },
+  {
+   "who": "us",
+   "text": "It's a MOCHA, bro!",
+   "tts": "it's a mocha, bro!"
+  },
+  {
+   "who": "ye",
+   "text": "MOCHA is my CITY!",
+   "tts": "mocha is my city!"
+  }
+ ],
+ "captions": {},
+ "facts": [
+  "mocha = Al-Mukha, a port city in Yemen that gave the coffee its name (Smithsonian Magazine; Al Arabiya)"
+ ],
+ "test": "opening only, never posted"
+}

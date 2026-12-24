@@ -1,0 +1,46 @@
+{
+ "title": "EGYPT WANTS ITS QUEEN BACK",
+ "badge": "5-SECOND TEST",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "eg": {
+   "ref": "us",
+   "flag": "eg",
+   "name": "EGYPT",
+   "voice": "designed:eg"
+  },
+  "de": {
+   "ref": "de",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "eg",
+   "text": "Germany locked my QUEEN in a box!",
+   "tts": "germany locked my queen in a box!"
+  },
+  {
+   "who": "de",
+   "text": "That? It's cheap PLASTER!",
+   "tts": "that? it's cheap plaster!"
+  },
+  {
+   "who": "eg",
+   "text": "She's a QUEEN!",
+   "tts": "she's a queen!"
+  }
+ ],
+ "captions": {},
+ "facts": [
+  "Nefertiti's bust was listed in 1913 as painted plaster of a princess; it's limestone and a queen; Egypt wants it back, Germany says it was legal (Ahram Weekly; Smithsonian Magazine)"
+ ],
+ "test": "opening only, never posted"
+}

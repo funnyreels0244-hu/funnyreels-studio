@@ -1,0 +1,46 @@
+{
+ "title": "THE COFFEE THIEF",
+ "badge": "5-SECOND TEST",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "ye": {
+   "ref": "us",
+   "flag": "ye",
+   "name": "YEMEN",
+   "voice": "designed:ye"
+  },
+  "nl": {
+   "ref": "nl",
+   "flag": "nl",
+   "name": "NETHERLANDS",
+   "voice": "designed:nl"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "ye",
+   "text": "What's under your COAT?",
+   "tts": "what's under your coat?"
+  },
+  {
+   "who": "nl",
+   "text": "...I ate a lot.",
+   "tts": "...i ate a lot."
+  },
+  {
+   "who": "ye",
+   "text": "Your belly has LEAVES!",
+   "tts": "your belly has leaves!"
+  }
+ ],
+ "captions": {},
+ "facts": [
+  "the Dutch took a coffee plant out of Mocha, Yemen (Down To Earth; checking a second strong source before any full video)"
+ ],
+ "test": "opening only, never posted"
+}
