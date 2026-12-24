@@ -967,7 +967,8 @@
    "time": "10:00",
    "slug": "xmas_norad",
    "status": "uploaded_private:2_X1t1NbdHA",
-   "note": "On YouTube as private. Claude makes it public at 10:00 AM Dec 24. Workers: do not upload or publish."
+   "note": "On YouTube as private. Claude makes it public at 10:00 AM Dec 24. Workers: do not upload or publish.",
+   "readback": "2026-12-24T08:43:15Z youtube worker: id 2_X1t1NbdHA is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me."
   },
   {
    "pf": "ig",
@@ -999,7 +1000,8 @@
    "time": "13:00",
    "slug": "xmas_carolbells",
    "status": "uploaded_private:gvy88Yq3O_Q",
-   "note": "On YouTube as private. Claude makes it public at the slot time. Workers: do not upload or publish."
+   "note": "On YouTube as private. Claude makes it public at the slot time. Workers: do not upload or publish.",
+   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat."
   },
   {
    "pf": "yt",
@@ -1007,7 +1009,8 @@
    "time": "18:00",
    "slug": "xmas_whatif_kfc",
    "status": "uploaded_private:CQLg08f-ArU",
-   "note": "On YouTube as private. Claude makes it public at the slot time. Workers: do not upload or publish."
+   "note": "On YouTube as private. Claude makes it public at the slot time. Workers: do not upload or publish.",
+   "readback": "2026-12-24T08:43:15Z youtube worker: private+processed, NO publishAt. Worker cannot set it (API proxy only reaches Dawn or Done login, 403). Needs Studio or main chat."
   },
   {
    "pf": "ig",
@@ -1039,7 +1042,8 @@
    "time": "18:00",
    "slug": "xmas_scone1",
    "status": "uploaded_private:j38v7pMLgU8",
-   "note": "On YouTube as private. Claude makes it public at 6:00 PM Dec 25. Workers: do not upload or publish."
+   "note": "On YouTube as private. Claude makes it public at 6:00 PM Dec 25. Workers: do not upload or publish.",
+   "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me."
   },
   {
    "pf": "ig",
@@ -1063,7 +1067,8 @@
    "time": "10:00",
    "slug": "xmas_yulelads",
    "status": "uploaded_private:bujPUkvQUuo",
-   "note": "On YouTube as private. Claude makes it public at 10:00 AM Dec 25. Workers: do not upload or publish."
+   "note": "On YouTube as private. Claude makes it public at 10:00 AM Dec 25. Workers: do not upload or publish.",
+   "readback": "2026-12-24T08:43:15Z youtube worker: id bujPUkvQUuo is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me."
   },
   {
    "pf": "tt",
