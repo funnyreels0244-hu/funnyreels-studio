@@ -1,0 +1,299 @@
+{
+ "slug": "xmas_norad",
+ "seconds": 32.6,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "pass",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "check",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "story",
+   "from": 5.6,
+   "to": 10.0,
+   "line": 2,
+   "problem": "people may swipe here (75%): Boring history lesson with dates and store names before 10s kill momentum.",
+   "fix": "A typo printed this secret line in a newspaper!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 22.7,
+   "to": 25.9,
+   "line": 7,
+   "problem": "people may swipe here (45%): Feels like a textbook lore dump about acronyms and dates.",
+   "fix": "That single mistake created the real Santa tracker!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 5.6,
+   "to": 10.0,
+   "line": 2,
+   "problem": "doesn't make sense: Canada randomly turns into a documentary narrator mid-scene.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 11.5,
+   "to": 13.0,
+   "line": null,
+   "problem": "The 'AIR DEFENSE COMMAND' sign at the top is cut off on the left edge, hiding the word 'AIR'.",
+   "fix": "Adjust camera framing or scale the sign so 'AIR DEFENSE COMMAND' is completely visible within the frame.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 30.2,
+   "to": 31.9,
+   "line": 10,
+   "problem": "doesn't make sense: The cookie line is random and doesn't connect to line 0 or wrap up the plot.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 30.2,
+   "to": 32.6,
+   "line": 10,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "us": {
+   "name": "USA",
+   "lines": 5,
+   "recognised": 1.0,
+   "accent": 9.5,
+   "human": 9.2
+  },
+  "kid": {
+   "name": "KID ON THE PHONE",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 9.5,
+   "human": 9.0
+  },
+  "ca": {
+   "name": "CANADA",
+   "lines": 5,
+   "recognised": 1.0,
+   "accent": 9.5,
+   "human": 9.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "text": "Nobody EVER calls this secret military line!",
+   "t0": 0.0,
+   "t1": 2.36,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "kid",
+   "text": "...hi Santa! I've been REALLY good!",
+   "t0": 3.0,
+   "t1": 5.14,
+   "heard": 0.86,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "ca",
+   "text": "True story. In 1955, a Sears ad told kids: call Santa!",
+   "t0": 5.62,
+   "t1": 10.02,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "ca",
+   "text": "The story goes, it rang air defense command.",
+   "t0": 10.38,
+   "t1": 12.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "...so I went: ho ho ho! Yes, this is Santa!",
+   "t0": 13.5,
+   "t1": 16.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "ca",
+   "text": "Then his team drew Santa's sleigh on the defense map!",
+   "t0": 16.68,
+   "t1": 19.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "And we told the press we'd track and guard Santa!",
+   "t0": 20.08,
+   "t1": 22.5,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "ca",
+   "text": "Since 1958, that's NORAD. America AND Canada.",
+   "t0": 22.66,
+   "t1": 25.9,
+   "heard": 0.89,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "Santa's over Canada right now!",
+   "t0": 26.3,
+   "t1": 28.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 9,
+   "who": "ca",
+   "text": "...I know. MY radar.",
+   "t0": 28.1,
+   "t1": 30.24,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "us",
+   "text": "...who ate the cookies?",
+   "t0": 30.24,
+   "t1": 31.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.4,
+ "model": "gemini-3.5-flash"
+}
