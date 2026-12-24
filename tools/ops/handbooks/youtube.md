@@ -12,3 +12,8 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - Never call another worker's warning false without proof.
 - For YouTube always use the account named funnyreels. The default account is a different channel.
 - Follow the newest order from Asem, not an old routine.
+
+## Working notes (worker 2)
+- 2026-12-24: The Buffer connector in the chat is a different Buffer login and answers "not allowed". Read Buffer only through buffer.yml.
+- 2026-12-24: When the API allowance is gone, the public watch page still proves a live video: right title, our channel, and a view count that is going up. The player itself may ask for a sign-in there. Leave that alone.
+- 2026-12-24: A native video can also have a leftover Buffer draft (norad does: 6b2b2c27c966e5f43cfd42e8). Check for a live copy before turning any draft on.
