@@ -1,0 +1,42 @@
+{
+ "0": {
+  "id": "ny_grapes:1",
+  "say": "eleven more! one for every bell!",
+  "tag": "respell",
+  "native": 0.995,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "1": {
+  "id": "ny_grapes:3",
+  "say": "miss one, lose your luck!",
+  "tag": "respell",
+  "native": 0.085,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "2": {
+  "id": "ny_grapes:5",
+  "say": "it waits for nobody!",
+  "tag": "phon2",
+  "native": 0.011,
+  "wer": 0.25,
+  "voice": "piper"
+ },
+ "3": {
+  "id": "ny_grapes:7",
+  "say": "that was the rehearsal.",
+  "tag": "phon2",
+  "native": 0.5,
+  "wer": 0.0,
+  "voice": "piper"
+ },
+ "4": {
+  "id": "ny_grapes:9",
+  "say": "madrid does! every december thirtieth!",
+  "tag": "phon1",
+  "native": 0.741,
+  "wer": 0.6,
+  "voice": "piper"
+ }
+}
