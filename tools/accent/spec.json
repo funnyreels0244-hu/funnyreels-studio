@@ -1,43 +1,202 @@
 {
  "note": "Accent lab (Asem, Dec 24: 'some of the country accents are bad'). Each country gets a designed voice (text description only, nobody real) that speaks its OWN language, then speaks English. Accents stay warm, never mocking, no broken English.",
  "countries": {
-  "it": {"name": "Italy", "qwen": "Italian", "mtl": "it", "hz": 160,
+  "it": {
+   "name": "Italy",
+   "qwen": "Italian",
+   "mtl": "it",
+   "hz": 160,
    "instruct": "A passionate, theatrical Italian man in his 40s from Naples, warm chesty voice, big emotional pitch swings, fast and proud, like an actor in a comedy cartoon.",
    "native": "Ma come? Questa la chiami una festa? Mamma mia, è un insulto alla mia famiglia! Spostati, adesso ti faccio vedere io come si fa!",
-   "lines": ["amateurs! naples used to throw furniture!", "out with the old! it's tradition!", "it only works if it's a gift. catch!"]},
-  "es": {"name": "Spain", "qwen": "Spanish", "mtl": "es", "hz": 150,
+   "lines": [
+    "amateurs! naples used to throw furniture!",
+    "out with the old! it's tradition!",
+    "it only works if it's a gift. catch!"
+   ]
+  },
+  "es": {
+   "name": "Spain",
+   "qwen": "Spanish",
+   "mtl": "es",
+   "hz": 150,
    "instruct": "A loud, joyful man in his 30s from Madrid, Spain, bright voice, talks fast like a party host, everything is urgent and exciting, laughs easily, comedy cartoon energy.",
    "native": "¡Venga, venga, que empieza la fiesta! ¿Estamos todos listos? ¡Uno, dos, tres, ya! ¡Ja, ja, eres demasiado lento, amigo mío! ¡Otra vez!",
-   "lines": ["eleven more! one for every bell!", "miss one, lose your luck!", "madrid does! every december thirtieth!"]},
-  "br": {"name": "Brazil", "qwen": "Portuguese", "mtl": "pt", "hz": 140,
+   "lines": [
+    "eleven more! one for every bell!",
+    "miss one, lose your luck!",
+    "madrid does! every december thirtieth!"
+   ]
+  },
+  "br": {
+   "name": "Brazil",
+   "qwen": "Portuguese",
+   "mtl": "pt",
+   "hz": 140,
    "instruct": "A sunny, happy Brazilian man in his late 20s from Rio de Janeiro, warm voice, sings his sentences a little, contagious joy, always smiling, comedy cartoon energy.",
    "native": "E aí, meu amigo! Tira o sapato, a água está maravilhosa! Vem, vem! Por que tão sério? É festa, gente, todo mundo está convidado!",
-   "lines": ["happy new year! i brought the beach!", "in brazil, december is summer.", "white for peace. seven waves, seven wishes!"]},
-  "jp": {"name": "Japan", "qwen": "Japanese", "mtl": "ja", "hz": 120,
+   "lines": [
+    "happy new year! i brought the beach!",
+    "in brazil, december is summer.",
+    "white for peace. seven waves, seven wishes!"
+   ]
+  },
+  "jp": {
+   "name": "Japan",
+   "qwen": "Japanese",
+   "mtl": "ja",
+   "hz": 120,
    "instruct": "A confident, playful Japanese man in his 30s from Tokyo, warm mid-low voice, calm but smug, clearly amused, comedy cartoon energy, never flat.",
    "native": "え、予約してないの？大丈夫、僕はしたよ。何週間も前にね！うーん、いい匂いでしょう？次は、最初に僕に電話してね。",
-   "lines": ["that was one. a hundred and seven to go.", "twelve bells is cute. we ring a hundred and eight.", "new year, new desires. from the top!"]},
-  "dk": {"name": "Denmark", "mtl": "da", "hz": 105,
+   "lines": [
+    "that was one. a hundred and seven to go.",
+    "twelve bells is cute. we ring a hundred and eight.",
+    "new year, new desires. from the top!"
+   ]
+  },
+  "dk": {
+   "name": "Denmark",
+   "mtl": "da",
+   "hz": 105,
    "native": "Nej, nej, nej! Hør nu her, min ven. Jo flere tallerkener, jo flere venner. Sådan gør vi i Danmark, og det er helt normalt! Rigtig godt nytår!",
-   "lines": ["happy new year, neighbor!", "the police threw two.", "nonsense! in denmark, more plates means more friends."]},
-  "sco": {"name": "Scotland", "english": true, "hz": 150,
+   "lines": [
+    "happy new year, neighbor!",
+    "the police threw two.",
+    "nonsense! in denmark, more plates means more friends."
+   ]
+  },
+  "sco": {
+   "name": "Scotland",
+   "english": true,
+   "hz": 150,
    "instruct": "A cheeky Glaswegian man in his 30s with a strong, thick, unmistakable Scottish accent from Glasgow: rolled r's, short clipped vowels, 'aye', 'wee', 'cannae'. Warm, playful, winding someone up, comedy cartoon energy.",
    "native": "Och aye, that was me, pal! And I'd dae it again! It's a braw bricht nicht, ya wee numpty, so dinnae greet about it. Come on then, take me tae court!",
-   "lines": ["it's midnight, pal. i'm your first foot!", "it keeps you warm, ya numpty.", "first visitor brings you luck! and coal!"]},
-  "uk": {"name": "England", "english": true, "hz": 105,
+   "lines": [
+    "it's midnight, pal. i'm your first foot!",
+    "it keeps you warm, ya numpty.",
+    "first visitor brings you luck! and coal!"
+   ]
+  },
+  "uk": {
+   "name": "England",
+   "english": true,
+   "hz": 105,
    "instruct": "A very posh, polite but quietly furious English gentleman in his 50s, unmistakable upper-class British received pronunciation, crisp consonants, long 'ah' vowels, theatrical and offended, comedy cartoon energy. Not American.",
    "native": "I beg your pardon? I have been standing in this queue since half past four, and you simply walked in front of me. I'm not cross. I'm rather disappointed. Good afternoon!",
-   "lines": ["i swept my step for nothing.", "that is rather rude, isn't it?", "i can't possibly ask for a bath at half past four."]},
-  "fr": {"name": "France", "qwen": "French", "mtl": "fr", "hz": 125,
+   "lines": [
+    "i swept my step for nothing.",
+    "that is rather rude, isn't it?",
+    "i can't possibly ask for a bath at half past four."
+   ]
+  },
+  "fr": {
+   "name": "France",
+   "qwen": "French",
+   "mtl": "fr",
+   "hz": 125,
    "instruct": "A theatrical, snobby but romantic Parisian man in his 50s, smooth mid-low voice, sighs, savours every word, amused by his own importance, comedy cartoon energy.",
    "native": "Silence, s'il vous plaît! Oh là là, mais quelle horreur. En tant que Français, je trouve tout cela très romantique. Écoutez bien, je ne le dirai qu'une seule fois.",
-   "lines": ["order! order in my beautiful court!", "this is not cheese. this is a crime.", "very romantic. now give it back."]},
-  "de": {"name": "Germany", "qwen": "German", "mtl": "de", "hz": 105,
+   "lines": [
+    "order! order in my beautiful court!",
+    "this is not cheese. this is a crime.",
+    "very romantic. now give it back."
+   ]
+  },
+  "de": {
+   "name": "Germany",
+   "qwen": "German",
+   "mtl": "de",
+   "hz": 105,
    "instruct": "A precise, dry German man in his 40s, firm low voice, very sure of himself, brings evidence for everything, secretly very pleased, comedy cartoon energy, never flat.",
    "native": "Moment mal! Das ist falsch, und ich habe hier die Unterlagen. Punkt eins: Wir waren zuerst da. Punkt zwei: Ich habe es dreimal überprüft. Noch Fragen?",
-   "lines": ["wrong. i have the receipts.", "we did it first, and we wrote it down.", "that is very inefficient."]},
-  "nl": {"name": "Netherlands", "mtl": "nl", "hz": 135,
+   "lines": [
+    "wrong. i have the receipts.",
+    "we did it first, and we wrote it down.",
+    "that is very inefficient."
+   ]
+  },
+  "nl": {
+   "name": "Netherlands",
+   "mtl": "nl",
+   "hz": 135,
    "native": "Nee hoor, die is van ons. Wist je dat niet? Ach, wij zijn heel direct, dus ik zeg het gewoon. Jullie hele stad was trouwens ook van ons. Gezellig, toch?",
-   "lines": ["no. that one is ours.", "we are very direct people, so i just say it.", "good question. the answer is still no."]}
+   "lines": [
+    "no. that one is ours.",
+    "we are very direct people, so i just say it.",
+    "good question. the answer is still no."
+   ]
+  },
+  "tr": {
+   "name": "Turkey",
+   "mtl": "tr",
+   "hz": 145,
+   "native": "Hayır hayır, bir dakika! Bu bizim, dostum. Biz bunu yüzyıllardır yapıyoruz! Gel, otur, bir çay iç, sana her şeyi anlatayım. Ama önce özür dile!",
+   "lines": [
+    "no no no, my friend. that is ours.",
+    "sit down, drink some tea, i will explain everything.",
+    "saint nicholas lived in my house!"
+   ]
+  },
+  "is": {
+   "name": "Iceland",
+   "english": true,
+   "mtl": "no",
+   "hz": 170,
+   "instruct": "A cheerful, mischievous Icelandic man in his 20s from Reykjavik with a strong, unmistakable Icelandic Nordic accent in English: rolled r's, crisp hissing s, sing-song rising melody, hard clear t's. Always grinning, comedy cartoon energy.",
+   "native": "Okay, okay, they lick a few spoons! It is tradition! Thirteen brothers, one every night, totally normal. Ha! You will love them, I promise you, my friend.",
+   "lines": [
+    "thirteen brothers, one every night. totally normal!",
+    "they only lick a few spoons!",
+    "in iceland, this is just tuesday."
+   ]
+  },
+  "pl": {
+   "name": "Poland",
+   "mtl": "pl",
+   "hz": 110,
+   "native": "Cisza! Cisza na sali! Słyszałem już dość o tych dzwonach. A teraz wyrok. I niech mi ktoś wreszcie wytłumaczy, dlaczego na moim biurku siedzi ptak?",
+   "lines": [
+    "order! order in my court!",
+    "why is there a bird on my desk?",
+    "i have heard enough about bells."
+   ]
+  },
+  "ca": {
+   "name": "Canada",
+   "english": true,
+   "hz": 150,
+   "instruct": "A friendly, laid-back Canadian man in his 30s with an unmistakable rural Canadian accent: raised 'oot and aboot' vowels, long o's, ends sentences with 'eh'. Dry, deadpan, polite but smug, comedy cartoon energy.",
+   "native": "Oh, sorry about that, eh? I was out and about on the boat, and there was this moose just standing there, so I said sorry to him too. Pretty good day, eh?",
+   "lines": [
+    "sorry, but it's true, eh?",
+    "i was out and about the whole time, buddy.",
+    "santa's on my radar too, you know."
+   ]
+  },
+  "judge": {
+   "name": "the Judge",
+   "english": true,
+   "old": "uk_live",
+   "hz": 95,
+   "instruct": "A grand old courtroom judge in his 60s, very deep, rich, resonant chest voice, theatrical and warm like a classic stage actor playing a comedy judge. Booming on the big words, then dry and quiet for the punchline. Slow confident timing.",
+   "native": "Order! ORDER in my court! I have heard this argument for three hundred years, and I am extremely tired. Here is my ruling. You are both wrong. Next case!",
+   "lines": [
+    "order! order in my court!",
+    "here is my ruling. you are both wrong.",
+    "i have heard enough. next case!"
+   ]
+  },
+  "narrator": {
+   "name": "the Narrator",
+   "english": true,
+   "old": "us",
+   "hz": 125,
+   "instruct": "A young, natural, funny male storyteller in his 20s telling his best friend an unbelievable true story. Relaxed American voice, real conversational rhythm, speeds up when excited, drops to a near whisper before the twist. Not an announcer, not an audiobook.",
+   "native": "Okay so, this is real. Christmas Day, nineteen fifty. Four students walk into a church and steal a king's rock. And the cop outside? He gives them a light for their cigarette.",
+   "lines": [
+    "okay so, this actually happened.",
+    "four students stole a king's rock, and nobody stopped them.",
+    "and that's when it got weird."
+   ]
+  }
  }
 }

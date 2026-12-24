@@ -3,7 +3,7 @@ name: accentlab
 on:
   workflow_dispatch:
     inputs:
-      codes: { description: "JSON list of countries", required: false, default: '["it","es","br","jp","dk","sco","uk","fr","de","nl"]' }
+      codes: { description: "JSON list of countries", required: false, default: '["it","es","br","jp","dk","sco","uk","fr","de","nl","tr","is","pl","ca","judge","narrator"]' }
       out: { description: "folder under media:voicelab", required: false, default: "accent1" }
 permissions: { contents: write }
 jobs:
@@ -18,15 +18,15 @@ jobs:
         with: { python-version: '3.11' }
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsox-fmt-all >/dev/null
-          git fetch -q --depth 1 origin media; mkdir -p /tmp/old /tmp/ac/$CODE; c=$CODE; [ $c = uk ] && c=uk_live; git show FETCH_HEAD:voicerefs/$c.wav > /tmp/old/$c.wav; ls -la /tmp/old
+          git fetch -q --depth 1 origin media; mkdir -p /tmp/old /tmp/ac/$CODE; c=$(python3 -c "import json,os;c=os.environ['CODE'];x=json.load(open('tools/accent/spec.json'))['countries'][c];print(x.get('old') or {'uk':'uk_live'}.get(c,c))"); git show FETCH_HEAD:voicerefs/$c.wav > /tmp/old/$c.wav; ls -la /tmp/old
       - name: native voice + Qwen
         run: |
           python -m venv /tmp/a && /tmp/a/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio && /tmp/a/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts soundfile
-          /tmp/a/bin/python tools/accent/design.py; rm -rf /tmp/a ~/.cache/huggingface
+          sleep $((RANDOM%60)); for t in 1 2 3; do /tmp/a/bin/python tools/accent/design.py && break; [ $t = 3 ] && exit 1; sleep 30; done; rm -rf /tmp/a ~/.cache/huggingface
       - name: Chatterbox
         run: |
           python -m venv /tmp/b && /tmp/b/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts soundfile
-          /tmp/b/bin/python tools/accent/cb.py; ls -la /tmp/ac/$CODE
+          for t in 1 2 3; do /tmp/b/bin/python tools/accent/cb.py && break; [ $t = 3 ] && exit 1; sleep 30; done; ls -la /tmp/ac/$CODE
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "ac-${{ matrix.code }}", path: "/tmp/ac", retention-days: 7 }
