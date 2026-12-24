@@ -51,7 +51,7 @@ export default {
       // 11 Ruling over the litigants' heads (judge above, both below looking up)
       { t0: GAV + 0.75, t1: tOr - 0.05, set: 'court', A: { pivot: [0, 2.6, -1.2], az: 0, el: 14, d: 15.5, sy: 900 }, B: { d: 14.6 }, snap: true },
       // 12 "Or Turkish." — both litigants deflate, tight two-shot, punch
-      { t0: tOr - 0.05, t1: S(8) - 0.05, set: 'court', nofi: true, A: { pivot: [0, 1.0, 0.7], az: 0, el: 6, d: 13.4, sy: 1220 }, B: { d: 12.8 }, snap: true, punch: [{ t: Wd(7, /Turkish/) - 0.03, z: 1.08 }] },
+      { t0: tOr - 0.05, t1: S(8) - 0.05, set: 'court', A: { pivot: [0, 1.0, 0.7], az: 0, el: 6, d: 13.4, sy: 1220 }, B: { d: 12.8 }, snap: true, punch: [{ t: Wd(7, /Turkish/) - 0.03, z: 1.08 }] },
       // 13 judge medium "Official hometown?"
       { t0: S(8) - 0.05, t1: tFin - 0.05, set: 'court', judge: true, A: { pivot: [0, 4.45, -4.2], az: 10, el: 2, d: 8.0, sy: 1060 }, B: { d: 7.5, az: 6 }, snap: true },
       // 14 judge close, punch: "Finland. He's mine." ROVANIEMI
