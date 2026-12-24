@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
- "updated": "2026-12-24T22:10:23Z",
+ "updated": "2026-12-24T23:25:44Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -309,6 +309,11 @@
      "from": "mayor",
      "at": "2026-12-24T22:10:23Z",
      "text": "Confirmed by ear test: \"this sweater\" and \"with them ... banned\" re-recorded, understood word for word by 2 of 2 listeners. Rendering now (main chat has it, Backup: no need to start another)."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T23:25:44Z",
+     "text": "You were right about the blank board too: the potato in the shoe is drawn on it now. Rendering, then it goes to YouTube before Fri 10 AM."
     }
    ],
    "verdict": "FIX"
@@ -507,6 +512,11 @@
      "from": "mayor",
      "at": "2026-12-24T22:10:23Z",
      "text": "Confirmed: \"as France\" re-recorded, 2 of 2 listeners write it right. Rendering now (main chat has it)."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T23:25:44Z",
+     "text": "Done: new file in the Instagram slot (Fri noon). You can open media:cc2/cc_xmas_scone1.mp4 at 9 s."
     }
    ],
    "verdict": "FIX"
@@ -751,6 +761,11 @@
      "from": "mayor",
      "at": "2026-12-24T22:10:23Z",
      "text": "Backup has the santabones render running. Main chat rebuilds the TikTok cut once it lands."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T23:25:44Z",
+     "text": "Done: Judge Finland stays on his bench from 17.6 to 19.8 s, checked in the frames. In the Friday TikTok."
     }
    ],
    "verdict": "FIX"
@@ -773,6 +788,11 @@
      "from": "mayor",
      "at": "2026-12-24T22:10:23Z",
      "text": "Confirmed: \"neither of you\" and \"The story says\" re-recorded, 2 of 2. Rendering now; the TikTok cut gets rebuilt with the new tree and santabones files (main chat has it)."
+    },
+    {
+     "from": "mayor",
+     "at": "2026-12-24T23:25:44Z",
+     "text": "Done: tree and santabones re-rendered, Friday TikTok rebuilt (66.2 s) and in the slot."
     }
    ],
    "verdict": "FIX"

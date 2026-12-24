@@ -862,9 +862,10 @@
    "time": "18:00",
    "slug": "tt_xmas_mon (tree+santabones+whatif_rudolph, 70s)",
    "status": "scheduled_buffer:6b2b0af7e4cc67a486ccba69",
-   "note": "was failed:metricool_account_limit (477806377); Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
+   "note": "was failed:metricool_account_limit (477806377); Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost. New file 5440325416635921767 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
    "by": "backup 2026-12-21T23:23:26Z",
-   "todo": "2026-12-24T22:15Z backup: the booked file still has the old Santa bones part (the judge vanishes at 34.9 to 36.2 s). The fixed part is ready: media cc2/cc_xmas_santabones.mp4, commit dd467f4, frames opened. Main chat rebuilds the cut with the new tree and Santa bones files before Fri 6 PM. If it isn't rebuilt, the booked file still goes out."
+   "todo": "2026-12-24T22:15Z backup: the booked file still has the old Santa bones part (the judge vanishes at 34.9 to 36.2 s). The fixed part is ready: media cc2/cc_xmas_santabones.mp4, commit dd467f4, frames opened. Main chat rebuilds the cut with the new tree and Santa bones files before Fri 6 PM. If it isn't rebuilt, the booked file still goes out.",
+   "file": "5440325416635921767"
   },
   {
    "pf": "all",
@@ -988,7 +989,7 @@
    "date": "2026-12-24",
    "time": "18:00",
    "slug": "tt_xmas_thu (norad+carolbells+whatif_kfc, 101s)",
-   "status": "scheduled_buffer:6b2b2ce4a30292cd833de6d7",
+   "status": "posted_buffer:6b2b2ce4a30292cd833de6d7",
    "note": "Scheduled in Buffer by Claude 2026-12-23T02:09Z. Workers: do not repost."
   },
   {
@@ -996,7 +997,7 @@
    "date": "2026-12-24",
    "time": "18:00",
    "slug": "xmas_whatif_kfc",
-   "status": "scheduled_buffer:6b2b1be4c966e5f43cf6ed1b",
+   "status": "posted_buffer:6b2b1be4c966e5f43cf6ed1b",
    "note": "Scheduled in Buffer by Claude. Workers: do not repost."
   },
   {
@@ -1026,7 +1027,8 @@
    "time": "12:00",
    "slug": "xmas_scone1",
    "status": "scheduled_buffer:6b2b641cc966e5f43c10c3c6",
-   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost."
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost. New file 2254074082603470377 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "2254074082603470377"
   },
   {
    "pf": "ig",
@@ -1034,7 +1036,8 @@
    "time": "12:00",
    "slug": "xmas_scone2",
    "status": "scheduled_buffer:6b2b641cc966e5f43c10c3c8",
-   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost."
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost. New file 5523862483357415598 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "5523862483357415598"
   },
   {
    "pf": "yt",
@@ -1042,9 +1045,10 @@
    "time": "13:15",
    "slug": "xmas_scone2",
    "status": "scheduled_buffer:6b2b641d26d3a0dbe56d607a",
-   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost.",
+   "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost. New file 5523862483357415598 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
    "health": "Buffer read live 2026-12-24T23:11:56Z: scheduled, due 2026-12-26 1:15 PM ET, public, 29.4 s, right title, no error, file opens. Not on YouTube until then.",
-   "last_check": "2026-12-24T23:11:56Z youtube"
+   "last_check": "2026-12-24T23:11:56Z youtube",
+   "file": "5523862483357415598"
   },
   {
    "pf": "yt",
@@ -1079,7 +1083,7 @@
    "time": "10:00",
    "slug": "xmas_yulelads",
    "status": "scheduled_native:XCHU3SQY7Jk",
-   "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy JFD597bg0mM is PRIVATE on purpose: never publish it.",
+   "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy JFD597bg0mM is PRIVATE on purpose: never publish it. Main chat is rendering a better copy tonight (the evidence board had no picture, two lines re-recorded). XCHU3SQY7Jk stays as the fallback until the new one shows Scheduled.",
    "health": "HEALTHY: read from the YouTube API by backup 2026-12-24T20:25Z: processed, 34 s, private, publishAt 10:00 AM ET Dec 25, right title and channel.",
    "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET."
   },
@@ -1105,7 +1109,8 @@
    "time": "18:00",
    "slug": "ny_plates",
    "status": "scheduled buffer:6b2b68330e2d6912ecda368c",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 11034192464123225641 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "11034192464123225641"
   },
   {
    "pf": "yt",
@@ -1171,7 +1176,8 @@
    "time": "18:00",
    "slug": "ny_waves",
    "status": "scheduled buffer:6b2c82283bd26f9f1312fabc",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 4047860711018882994 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "4047860711018882994"
   },
   {
    "pf": "yt",
@@ -1179,7 +1185,8 @@
    "time": "18:15",
    "slug": "ny_waves",
    "status": "scheduled buffer:6b2c8229cf4001168b4b0f7a",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 4047860711018882994 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "4047860711018882994"
   },
   {
    "pf": "ig",
@@ -1187,7 +1194,8 @@
    "time": "18:00",
    "slug": "ny_firstfoot",
    "status": "scheduled buffer:6b2c8229f4651c6202cc5183",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 8658530012483423346 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "8658530012483423346"
   },
   {
    "pf": "yt",
@@ -1195,7 +1203,8 @@
    "time": "18:20",
    "slug": "ny_firstfoot",
    "status": "scheduled buffer:6b2c822ab187c1e57c91cc84",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 8658530012483423346 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "8658530012483423346"
   },
   {
    "pf": "tt",
@@ -1203,7 +1212,8 @@
    "time": "18:00",
    "slug": "tt_ny1 (plates+sofa+grapes, 74.6 s)",
    "status": "scheduled buffer:6b2b719069204c2f7203aa3a",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 2566705314920934873 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "2566705314920934873"
   },
   {
    "pf": "tt",
@@ -1211,15 +1221,18 @@
    "time": "18:00",
    "slug": "tt_ny2 (bells+waves+firstfoot, 78.7 s)",
    "status": "scheduled buffer:6b2c822b2880381f192b59cc",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 8927368532314575025 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "8927368532314575025"
   },
   {
    "pf": "tt",
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "tt_heist (scone1+scone2+santanames, 74 s)",
-   "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4", "todo": "2026-12-24 backup: the France line at 9.1 to 10.2 s ('as France, I respect this') is hard to understand here too. When the new heist part 1 is ready, rebuild this cut with it. If it is not rebuilt, the booked file still goes out.",
-   "note": "Asem yes, Dec 24 8:00 AM (voice)."
+   "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
+   "todo": "2026-12-24 backup: the France line at 9.1 to 10.2 s ('as France, I respect this') is hard to understand here too. When the new heist part 1 is ready, rebuild this cut with it. If it is not rebuilt, the booked file still goes out.",
+   "note": "Asem yes, Dec 24 8:00 AM (voice). New file 197446302876629443 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
+   "file": "197446302876629443"
   }
  ],
  "tt_used": [
