@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-24T16:54:31Z",
+ "updated": "2026-12-24T17:37:19Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -88,19 +88,19 @@
    "plain": "New on the job. Today's TikTok is ready for 6 PM."
   },
   "comments": {
-   "at": "2026-12-24T15:40:05Z",
-   "doing": "next check ~5:34 PM ET (21:34Z): norad IG (noon) gets the cookies vote; retry YT read",
-   "last": "Dec 24 10:34 AM ET: 0 questions, 0 replies. IG 6 reels read OK, all real comments answered. YT read FAILED: 403 on 18 tries (quota).",
+   "at": "2026-12-24T17:37:19Z",
+   "doing": "next check ~7:34 PM ET (23:34Z): YT norad + carol questions once live",
+   "last": "Dec 24 12:34 PM ET: 1 question (IG norad, verified once), 0 replies, YT 50 threads + IG 12 reels read, 0 unanswered.",
    "needs_asem": null,
    "screen": [
     "halt false",
-    "IG: 14 comments on 6 reels, 0 unanswered",
-    "YT: 403 x18, comments NOT checked",
-    "longest wait 1h36m (IG), YT not verified",
-    "norad vote waits for the IG post",
-    "shoutout: none new (zxmickel28 unused)"
+    "IG norad: 'who ate the cookies: usa or canada?' posted",
+    "YT read OK (try 6), 0 unanswered",
+    "IG 0 unanswered",
+    "longest wait 1h36m (IG)",
+    "shoutout: none new"
    ],
-   "reply_to_mayor": "Order partly done: 0 questions needed, IG 0 unanswered, YT unread (403 x18), so YT replies not done.",
+   "reply_to_mayor": "Order done: 1 question posted, nothing unanswered on YT or IG.",
    "good": [
     "IG every real comment answered"
    ],
@@ -110,7 +110,7 @@
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Instagram is all answered. YouTube comments could not be read this morning (daily limit), so those are unchecked."
+   "plain": "The norad reel got its question. Every real comment on YouTube and Instagram is answered."
   },
   "analyst": {
    "at": "2026-12-24T11:42:03Z",
@@ -288,12 +288,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
+   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
+   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
+   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
+   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
+   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
   ]
  }
 }
