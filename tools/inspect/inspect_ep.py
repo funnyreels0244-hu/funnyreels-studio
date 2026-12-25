@@ -27,7 +27,10 @@ def num(x, d=0.0):
     m = re.match(r"\s*(\d+):(\d+(?:\.\d+)?)", str(x))
     if m: return int(m[1]) * 60 + float(m[2])
     m = re.search(r"-?\d+(?:\.\d+)?", str(x)); return float(m[0]) if m else d
-def lines_of(ep): return [dict(l, i=i, say=strip_tags(l.get("tts") or l["text"])) for i, l in enumerate(ep["lines"])]
+def lines_of(ep, slug=""):
+    """a shorter cut leaves lines out (audio.drop in eps/<slug>.3d.json): never test lines that aren't in the video"""
+    f = f"eps/{slug}.3d.json"; drop = set((json.load(open(f)).get("audio") or {}).get("drop") or []) if os.path.exists(f) else set()
+    return [dict(l, i=i, say=strip_tags(l.get("tts") or l["text"])) for i, l in enumerate(ep["lines"]) if i not in drop]
 
 def align(L, wav):
     """when is each line said, in the finished video"""
@@ -47,7 +50,7 @@ def align(L, wav):
     return L, len(y) / 16000
 
 def run(slug):
-    vid = next(f for f in (f"media/{d}/cc_{slug}.mp4" for d in os.environ.get("DIRS", "cc2 cc").split()) if os.path.exists(f)); ep = json.load(open(f"eps/{slug}.json")); L = lines_of(ep); I = []; skills = {}
+    vid = next(f for f in (f"media/{d}/cc_{slug}.mp4" for d in os.environ.get("DIRS", "cc2 cc").split()) if os.path.exists(f)); ep = json.load(open(f"eps/{slug}.json")); L = lines_of(ep, slug); I = []; skills = {}
     wav = "/tmp/m.wav"; sh("ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "48000", wav); L, dur = align(L, wav); at = lambda l: (l["t0"], l["t1"])
     def bad(skill, t, what, fix, line=None, block=True): I.append({"skill": skill, "from": round(num(t[0]), 1), "to": round(num(t[1]), 1), "line": line, "problem": what, "fix": fix, "blocks": bool(block)})
     # 1. WORDS: can you understand every line in the finished mix?
@@ -120,9 +123,9 @@ def run(slug):
     r = ask([{"text": f"You are a 17-year-old who scrolls Shorts for hours and swipes fast. Below is a cartoon Short, line by line with times. Go line by line. For each line say if it makes you want the NEXT line. Then name every moment you would swipe away and why. Also say if anything does not make sense or if the ending just stops. Our proven problem: people leave when a line turns into a history lesson (years, unknown towns or people) before second 10.\n{script}\nReturn ONLY JSON: {{\"swipe\":[{{\"line\":n,\"second\":s,\"why\":\"plain words\",\"fix\":\"a rewritten line, same facts, max 9 words\",\"chance\":0-100 (percent of viewers who leave here)}}],\"confusing\":[{{\"line\":n,\"why\":\"...\"}}],\"ending\":\"loops|lands|just stops\",\"best_line\":n}}"}] + [{"inline_data": {"mime_type": "image/jpeg", "data": b64(sheets[0])}}])
     if not r: blank |= {"story"}
     for m in r.get("swipe", []):
-        k = m.get("line"); l = L[k] if isinstance(k, int) and 0 <= k < len(L) else None; bad("story", at(l) if l else (m.get("second", 0),) * 2, f"people may swipe here ({m.get('chance')}%): {m.get('why')}", str(m.get("fix")), k, block=num(m.get("chance")) >= 25)
+        k = m.get("line"); l = next((x for x in L if x["i"] == k), None); bad("story", at(l) if l else (m.get("second", 0),) * 2, f"people may swipe here ({m.get('chance')}%): {m.get('why')}", str(m.get("fix")), k, block=num(m.get("chance")) >= 25)
     for m in r.get("confusing", []):
-        k = m.get("line"); l = L[k] if isinstance(k, int) and 0 <= k < len(L) else None; bad("story", at(l) if l else (0, dur), f"doesn't make sense: {m.get('why')}", "rewrite this line", k, block=False)
+        k = m.get("line"); l = next((x for x in L if x["i"] == k), None); bad("story", at(l) if l else (0, dur), f"doesn't make sense: {m.get('why')}", "rewrite this line", k, block=False)
     # 8. ENDING
     if dur - L[-1]["t1"] < 0.12: bad("ending", (L[-1]["t0"], dur), "the last word is cut off", "add a quarter second after the last word", L[-1]["i"])
     if r.get("ending") == "just stops": bad("ending", (L[-1]["t0"], dur), "it just stops", "end on a reaction that leads back to the first shot", L[-1]["i"], block=False)

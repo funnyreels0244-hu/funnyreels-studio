@@ -29,7 +29,7 @@ jobs:
         run: |
           B=https://raw.githubusercontent.com/${{ github.repository }}/media
           for d in $DIRS; do mkdir -p media/$d; curl -sfL --retry 4 --retry-delay 8 --retry-all-errors -o media/$d/cc_$S.mp4 $B/$d/cc_$S.mp4 && break; done; ls media/*/cc_$S.mp4 || { echo "::error::video not found"; exit 1; }
-          mkdir -p media/$AUDIO/$S; for i in $(seq -w 0 24); do curl -sfL --retry 1 --retry-delay 2 -o media/$AUDIO/$S/line$i.wav $B/$AUDIO/$S/line$i.wav || true; done; ls media/*/ media/$AUDIO/$S
+          mkdir -p media/$AUDIO/$S; for i in $(seq -w 0 59); do curl -sfL --retry 1 --retry-delay 2 -o media/$AUDIO/$S/line$i.wav $B/$AUDIO/$S/line$i.wav || true; done; ls media/*/ media/$AUDIO/$S
       - name: inspect
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", SLUGS: "${{ matrix.slug }}", DIRS: "${{ inputs.dirs }}", AUDIO: "${{ inputs.audio }}" }
         run: |
