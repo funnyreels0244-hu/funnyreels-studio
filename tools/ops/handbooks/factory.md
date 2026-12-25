@@ -13,3 +13,6 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - Never call another worker's warning false without proof.
 - For YouTube always use the account named funnyreels. The default account is a different channel.
 - Follow the newest order from Asem, not an old routine.
+
+## Fast render for long episodes (Dec 24, 2026)
+Use cb3drender3.yml (inputs: slug, audio) for anything over 35 s. It draws the picture in 8 pieces at once and joins them: 65 s took about 22 minutes instead of nearly 2 hours. Output is the same place: media:cc2/cc_<slug>.mp4. swissinvasion (The Worst Invasion Ever) is finished and WAITING FOR ASEM: never book or post it until he says yes to the finished video.
