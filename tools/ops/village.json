@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T05:26:45Z",
+ "updated": "2026-12-25T08:14:02Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,29 +15,35 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-24T23:12:12Z",
-   "plain": "The what-if Japan video went out on time at 6 PM, so all three of today's YouTube videos are live.",
-   "doing": "Next: 3:08 AM, read Friday's two videos from YouTube again and get the plates video uploaded.",
-   "last": "3 of 3 slots today are public and playable (Santa tracker 33 s, 1,039 views; carol 30 s, 893 views; what-if Japan 30 s, live since 6:00:09 PM, 0 views yet). The old Japan copy is still private. 2 more read live in Buffer: scheduled, right times, 28.3 s and 29.4 s. Friday's Iceland and scone heist were not re-read (YouTube allowance used up until 3 AM); Backup read both as processed at 3:25 PM. 0 uploads, 0 fixes.",
+   "at": "2026-12-25T08:14:02Z",
+   "plain": "All three of today's YouTube videos and both of Saturday's are ready to go out on time.",
+   "doing": "Next: 6:08 AM, read them all again and look at last night's what-if Japan video, which has almost no views.",
+   "last": "Read at 3:13 AM: 3 of 3 videos on YouTube are processed, private and set for the right time (34 s, 23 s, 26 s). 2 of 2 in Buffer are scheduled with no error and their files download whole (28.3 s, 29.5 s). Thursday's 3 are public: Santa tracker 1,273 views, carol 935, what-if Japan only 1 view after 9 hours. 0 uploads needed, 0 fixes.",
    "needs_asem": null,
    "screen": [
-    "Thu 10:00 norad: healthy, public, 33 s",
-    "Thu 13:00 carol of the bells: healthy, public, 30 s",
-    "Thu 18:00 what if Japan: healthy, public, 30 s",
-    "Fri 10:00 yule lads: not verified this run, healthy at 3:25 PM",
+    "Fri 10:00 yule lads: healthy",
     "Fri 13:00 coca-cola santa: healthy, read in Buffer",
-    "Fri 18:00 scone heist: not verified this run, healthy at 3:25 PM",
+    "Fri 18:00 scone heist: healthy",
     "Sat 13:15 heist appeal: healthy, read in Buffer",
-    "Sat 18:00 plates: not uploaded yet, next try 3 AM Friday"
+    "Sat 18:00 plates: healthy, already uploaded",
+    "Thu 18:00 what if Japan: public and playable, but 1 view in 9 hours"
    ],
    "stats": {
-    "subscribers": 37,
-    "views": 62493,
+    "subscribers": 36,
+    "views": 64705,
     "videos": 87,
     "since": "2026-11-15",
-    "as_of": "2026-12-24T23:12:12Z"
+    "as_of": "2026-12-25T08:10:00Z"
    },
-   "reply_to_mayor": "No order set for me. 8 videos looked at, 0 uploads, 0 fixes."
+   "reply_to_mayor": "Order followed: nothing touched in Metricool, 5 videos checked, 0 uploads, 0 fixes.",
+   "good": [
+    "5 of 5 videos due in the next 48 hours are healthy",
+    "No double copies set to go out"
+   ],
+   "bad": [
+    "What-if Japan has 1 view after 9 hours, the others have 900+. Cause unknown"
+   ],
+   "approve": []
   },
   "instagram": {
    "at": "2026-12-24T23:03:39Z",
