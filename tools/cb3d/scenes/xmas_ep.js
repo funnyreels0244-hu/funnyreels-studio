@@ -34,14 +34,14 @@ c.emph = (code, t) => { let e = 0; for (const l of L) { if (l.who !== code || t 
   l.words.forEach((w, j) => { if (K.isKey(w) || /!$/.test(w)) e = Math.max(e, K.bump(t, l.start + l.wt[j] - 0.05, 0.28)); }); } return e; };
 c.soft = (ch, obj, o = {}) => { (ch.softs = ch.softs || []).push({ obj, y: obj.position.y, rz: obj.rotation.z, g: 0.3, kick: 0.9, lag: 0.05, ...o }); return obj; };
 c.S = i => L[i].start; c.EN = i => L[i].end;
-c.W = (i, re) => { const l = L[i]; const k = l.words.findIndex(w => re.test(w)); return l.start + l.wt[Math.max(0, k)]; };
+c.W = (i, re) => { const l = L[i]; if (l.drop) return 1e6; const k = l.words.findIndex(w => re.test(w)); return l.start + l.wt[Math.max(0, k)]; };
 
 if (EP.look) K.setLook(EP.look);
 const st = EP.build(c);
 let SHOTS = EP.shots(L, E, T, c);
 // a shorter cut leaves lines out: their camera shots collapse to slivers of a few frames (a flash). Throw those away and hold the shot before.
 if (L.some(l => l.drop)) { const gaps = []; for (let i = 0; i < L.length; i++) if (L[i].drop && !(i && L[i - 1].drop)) { const j = nextKept(i); gaps.push([L[i].start - 0.36, j < L.length ? L[j].start - 0.36 : T]); }
-  const out = []; for (const h of SHOTS) { const sliver = h.t1 - h.t0 < 0.45 && gaps.some(([a, b]) => h.t0 >= a - 0.01 && h.t0 <= b + 0.35); if (sliver && out.length) { out[out.length - 1].t1 = Math.max(out[out.length - 1].t1, h.t1); continue; } if (out.length) out[out.length - 1].t1 = Math.min(out[out.length - 1].t1, h.t0) || h.t0; out.push(h); } SHOTS = out; }
+  const out = []; for (const h of SHOTS) { const heard = L.some(l => !l.drop && l.start >= h.t0 - 0.12 && l.start < h.t1 - 0.3), sliver = (h.t1 - h.t0 < 0.45 && gaps.some(([a, b]) => h.t0 >= a - 0.01 && h.t0 <= b + 0.35)) || (!heard && gaps.some(([a, b]) => h.t0 >= a - 1.2 && h.t1 <= b + 0.42)); if (sliver && out.length) { out[out.length - 1].t1 = Math.max(out[out.length - 1].t1, h.t1); continue; } if (out.length) out[out.length - 1].t1 = Math.min(out[out.length - 1].t1, h.t0) || h.t0; out.push(h); } SHOTS = out; }
 function shotAt(t) { for (const s of SHOTS) if (t >= s.t0 && t < s.t1) return s; return SHOTS[SHOTS.length - 1]; }
 function light(Lg) { K.hemi.intensity = Lg.hemi; K.hemi.color.set(Lg.hemiC); K.hemi.groundColor.set(Lg.groundC); K.sun.intensity = Lg.sun; K.sun.color.set(Lg.sunC); K.sun.position.set(5, 11, 8); K.sun.target.position.set(0, 0, -1); if (K.lookV >= 2) { K.hemi.intensity *= 0.86; K.sun.intensity *= 1.16; } }
 
@@ -125,7 +125,7 @@ function frameOf(sh, t) { const k = clamp((t - sh.t0) / (sh.t1 - sh.t0)), e = (s
 // big words in the middle, one to three at a time, in the talker's colour (EP.caps)
 const CAPC = { mc: '#FF7A90', id: '#FFFFFF', pl: '#FFC2CC', es: '#FFE02E', br: '#4BE36B', fr: '#6CC0FF', de: '#FFB13B', us: '#FF5468', nl: '#FF8A1E', uk: '#9FC2FF', it: '#5FE08A', ch: '#FFFFFF', be: '#FFE14A', pe: '#FFFFFF', li: '#8FB8FF', au: '#8FD0FF', gun: '#C6E27A', pm: '#FFFFFF', nz: '#FF8F8F', em: '#FFC24A', adm: '#FFE08A', tour: '#FFFFFF', ca: '#FFFFFF', ch2: '#FFB0A0' };
 const CH = L.map(l => { const o = []; let cur = null; l.words.forEach((w, k) => { const n = cur ? (cur.s + ' ' + w).length : 0; if (!cur || cur.n >= 3 || n > 13 || /[.!?,]$/.test(cur.s)) { cur = { s: w, k, n: 1 }; o.push(cur); } else { cur.s += ' ' + w; cur.n++; } }); return o.map(q => ({ s: q.s.replace(/^\.\.\./, '').toUpperCase(), t: l.start + l.wt[q.k], key: q.s.split(' ').some(w => K.isKey(w)) })); });
-function drawCaps(t) { const i = c.lineAt(t); if (i < 0) return; const l = L[i]; if (t > l.end + 0.32 || (nextKept(i) < L.length && t >= L[nextKept(i)].start - 0.05)) return; const q = CH[i]; let k = 0; for (let j = 0; j < q.length; j++) if (t >= q[j].t - 0.04) k = j; const w = q[k]; if (t < l.start - 0.04) return;
+function drawCaps(t) { const i = c.lineAt(t); if (i < 0) return; const l = L[i]; if (t > l.end - 0.05 && shotAt(t).set !== shotAt(l.end - 0.1).set) return; if (t > l.end + 0.32 || (nextKept(i) < L.length && t >= L[nextKept(i)].start - 0.05)) return; const q = CH[i]; let k = 0; for (let j = 0; j < q.length; j++) if (t >= q[j].t - 0.04) k = j; const w = q[k]; if (t < l.start - 0.04) return;
   const u = clamp((t - w.t + 0.04) / 0.13), z = 1 + 0.34 * (1 - easeOut(u)) + 0.02 * Math.sin(t * 30) * (w.key ? 1 : 0), bb = EP.caps === 'top' && EP.bubble ? EP.bubble(i, shotAt(t), t) || {} : {}, y = bb.yb ? bb.yb - 105 : (EP.capsY ?? 1330); ctx.save(); ctx.translate(W / 2, y); ctx.rotate((i % 2 ? 1 : -1) * 0.022); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; const sz = K.fitFont(w.s, 960, w.key ? 168 : 132); ctx.scale(z, z); ctx.font = `${sz}px Anton`;
   ctx.lineWidth = sz * 0.2; ctx.strokeStyle = '#150f1c'; ctx.strokeText(w.s, 0, sz * 0.045); ctx.strokeText(w.s, 0, 0); ctx.fillStyle = CAPC[l.who] || CAPC[(PLAN.cast[l.who] || {}).flag] || '#fff'; ctx.fillText(w.s, 0, 0); ctx.restore(); }
 window.renderAt = function (t, fmt = 'jpeg') {

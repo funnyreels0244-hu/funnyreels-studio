@@ -5,6 +5,7 @@
 #        run3.sh sound <slug> <audio_dir> <out_dir> <old.mp4> -> new sound under a finished picture (same line timing), 1 minute instead of 25
 set -euo pipefail
 MODE=$1; SLUG=$2; AUD=$3; OUT=$4; HERE=$(cd "$(dirname "$0")" && pwd); REPO=$(cd "$HERE/../.." && pwd); EP=$REPO/eps/$SLUG.json; D3=$REPO/eps/$SLUG.3d.json
+[ -d "$AUD" ] || AUD=$(dirname "$AUD")/$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('voices_of','missing'))" "$EP")   # a shorter cut uses the voices of the long one
 NL=$(python3 -c "import json,sys;print(len(json.load(open(sys.argv[1]))['lines']))" "$EP"); mkdir -p "$OUT"; OUT=$(cd "$OUT" && pwd); W=$OUT/work_$SLUG; mkdir -p "$W"
 export CHROME_PATH=${CHROME_PATH:-$(command -v google-chrome || command -v google-chrome-stable || echo /usr/bin/google-chrome)}
 bash "$HERE/fetch_cc0.sh"
