@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T03:44:59Z",
+ "updated": "2026-12-25T05:04:09Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -147,19 +147,19 @@
    ]
   },
   "mayor": {
-   "at": "2026-12-24T05:03:36Z",
+   "at": "2026-12-25T05:04:09Z",
+   "plain": "All crew jobs ran fine last night; three questions are waiting for Asem.",
    "doing": "next meeting tonight 12:00 AM",
-   "last": "All on track except factory (paused) and TikTok 1/day; 0 failed runs that matter; 1 debate reassigned.",
-   "needs_asem": "7 factory debates sit with a paused factory: unpause the factory, or let the Critic close them?",
+   "last": "Roll call 9/9 running jobs succeeded, factory paused. 0 failed GitHub runs. 2 mistakes waiting for Asem. TikTok has no posts Dec 27, 29, 30.",
+   "needs_asem": "Fill TikTok Dec 27/29/30 with single stories, or skip? And check the chicken Short (1 view) in YouTube Studio.",
    "screen": [
-    "Halt OFF since Dec 23 02:23Z",
-    "Dec 23: YT 3/3 IG 2/2 TT 1/1 (Xmas plan)",
-    "Buffer full to Dec 31 (strategist)",
-    "cb3drender2 fail 51484901916 rerun OK 51485812847",
-    "C-20261223-1 -> comments (2-side vote)",
-    "Factory paused, 6 debates open"
-   ],
-   "plain": "Everyone was on track last night except the builder, who is paused."
+    "Crew: all ran OK, factory paused",
+    "Posts Dec 24: YT 3/3, IG 2/2, TT 1/1",
+    "Queue: YT+IG to Dec 31, TT gaps 27/29/30",
+    "Chicken Short: 1 view at 3 h",
+    "2 mistakes waiting (main chat as factory)",
+    "YT allowance runs out every night"
+   ]
   },
   "critic": {
    "at": "2026-12-25T02:50:12Z",
@@ -225,7 +225,7 @@
   "president": {}
  },
  "townhall": {
-  "at": "2026-12-24T05:03:36Z",
+  "at": "2026-12-25T05:04:09Z",
   "attendees": [
    "youtube",
    "instagram",
@@ -239,52 +239,65 @@
   ],
   "decisions": [
    {
-    "problem": "Growthlab #1: 2-country fight + vote Dec 24-26",
+    "problem": "TikTok has no posts Dec 27, 29, 30",
     "options": [
-     "Re-render Dec 24-26 as fights",
-     "Comments posts 2-side vote question",
-     "Skip",
-     "Only new Jan videos",
-     "Ask Asem"
+     "ask Asem for single stories",
+     "skip those days",
+     "repost old cuts",
+     "3-in-1 cuts of approved videos",
+     "wait for factory"
     ],
-    "pick": 1,
-    "why": "Free, no re-render risk, tests the idea on real posts now.",
-    "done": "Reassigned to comments in challenges.json"
+    "pick": "ask Asem for single stories",
+    "why": "Only he can approve new posts and singles get 3.6x the views.",
+    "done": "needs.json tt_gaps_dec27_29_30"
    },
    {
-    "problem": "TikTok 1/day vs 4 target",
+    "problem": "Chicken Short 1 view at 3 h",
     "options": [
-     "Accept for Xmas week",
-     "Add Buffer TT slots",
-     "Fire tiktok worker",
-     "Repost old cuts",
-     "Ask Asem"
+     "Asem checks Studio",
+     "YouTube worker re-reads at 3:08",
+     "re-upload",
+     "leave it",
+     "ask on comments"
     ],
-    "pick": 0,
-    "why": "Metricool cap resets Jan 1 and the Xmas plan set 1/day; extra Buffer slots risk the free-plan limit.",
-    "done": "No change"
+    "pick": "Asem checks Studio",
+    "why": "A restriction label is only visible in Studio; the 3:08 run reads the views anyway.",
+    "done": "needs.json chicken_short_1view"
    },
    {
-    "problem": "6 factory debates, factory paused",
+    "problem": "YouTube allowance used up every night",
     "options": [
-     "Critic closes stale ones",
-     "Mayor closes",
-     "Reassign strategist",
-     "Unpause factory",
-     "Ignore"
+     "move stat reads to 3:08 run",
+     "cut reads in other jobs",
+     "Studio by hand",
+     "ask Google for more",
+     "accept"
     ],
-    "pick": 0,
-    "why": "Cheapest cleanup, but needs a prompt change only Asem can approve live.",
-    "done": "Sent to Asem"
+    "pick": "move stat reads to 3:08 run",
+    "why": "Free, and the YouTube worker already writes stats into village.",
+    "done": "strategist reads village stats; no prompt change tonight"
+   },
+   {
+    "problem": "Factory paused, no IG after Dec 31",
+    "options": [
+     "ask Asem to unpause",
+     "main chat keeps building",
+     "strategist refills",
+     "growthlab plans",
+     "ignore"
+    ],
+    "pick": "ask Asem to unpause",
+    "why": "Turning a worker on is his call.",
+    "done": "needs.json factory_paused"
    }
   ],
   "minutes": [
-   "Halt off; posting via Buffer + native YT",
-   "Dec 23 met Xmas plan: YT3 IG2 TT1",
-   "Last 30 Actions runs: 1 fail, rerun succeeded",
-   "Comments, critic, backup, strategist ran tonight",
-   "Factory paused by Asem since Dec 20",
-   "Next: Dec 24 YT uploads 08:06/08:12Z tasks"
+   "9 of 9 running jobs succeeded; factory paused by Asem",
+   "0 failed GitHub runs in the last 30",
+   "Dec 24: YT 3/3, IG 2/2, TT 1/1",
+   "Santa tracker 1,039 views day 1; chicken Short 1 view at 3 h",
+   "2 mistakes on factory (main chat) wait for Asem",
+   "3 questions added for Asem"
   ]
  },
  "critic": {
@@ -293,12 +306,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
-   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
-   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
-   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
-   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
+   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory · xmas_norad · 8.5/10: no side to pick",
+   "factory · xmas_carolbells · 9/10: long line 4, no vote",
+   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+   "factory · xmas_yulelads · 8.5/10: still open, no reply"
   ]
  }
 }
