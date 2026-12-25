@@ -1,0 +1,430 @@
+{
+ "ref_ch": {
+  "phon": "h uː p ʊ ɾ ɐ n oʊ m ɪ n s v ɪ ts s ɚ l ə n d v iː n oʊ ɾ ɪ s t v iː m ɛ t j oʊ n oʊ m v iː v ɜː ɹ eɪ m ɪ ŋ æ t s v ɪ t s ɚ l ə n d v iː p eɪ d f ɜː ð ə t ɹ iː s ð æ t v ʌ z ð ə w ɪ n d",
+  "heard": "who put a gnome in Switzerland. We noticed. We met your gnome. We were aiming at Switzerland. We paid for the trees. That was the wind."
+ },
+ "ref_li": {
+  "phon": "aɪ d oʊ t iː v ə n h æ v ə n ɑːɹ m i j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t iː v ə n ɐ m ɛ ɹ ɪ k ə ɡ ɑː t s k ɛɹ d j uː b ɜː n d m aɪ f ɔːɹ ɹ ɪ s t v eɪ t v ʌ z ð æ t j uː v ɪ ð ð ə tʃ ɛ z",
+  "heard": "I don't even have an army. You bombed my ski resort. Even America got scared. You burned my forest. Wait, was that you with the chairs?"
+ },
+ "tspell_0_0": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Nervous. Hi, um, be invaded you last night",
+  "phon": "n ɜː v ə s h aɪ ʌ m b iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 4.7,
+  "cpu": 22
+ },
+ "tspell_0_1": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Nervous. Aye, um, VE invaded you last night.",
+  "phon": "n ɜː v ɪ s aɪ ʌ m v iː ɪ n v eɪ d ᵻ d uː l æ s t n aɪ t",
+  "s": 4.14,
+  "cpu": 18
+ },
+ "tspell_0_2": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Nervous. Hi, um, V invaded you last night.",
+  "phon": "n ɜː v ə s h aɪ ʌ m v iː ɪ n v eɪ ɾ ᵻ dʒ uː l æ s t n aɪ t",
+  "s": 3.62,
+  "cpu": 17
+ },
+ "tspell_1_0": {
+  "want": "i was asleep!",
+  "heard": "I'd rather sleep.",
+  "phon": "aɪ v ɹ aʊ z ɐ s l iː p",
+  "s": 1.52,
+  "cpu": 12
+ },
+ "tspell_1_1": {
+  "want": "i was asleep!",
+  "heard": "I vas asleep.",
+  "phon": "aɪ v ɑː s ɐ s l iː p",
+  "s": 1.56,
+  "cpu": 11
+ },
+ "tspell_1_2": {
+  "want": "i was asleep!",
+  "heard": "I've asked to sleep.",
+  "phon": "aɪ v æ s ə s l iː p",
+  "s": 1.56,
+  "cpu": 11
+ },
+ "tspell_2_0": {
+  "want": "that was the wind!",
+  "heard": "Scared, did Vast event.",
+  "phon": "s k eɪ d d ɪ d v æ s t ə v ɛ n d",
+  "s": 2.98,
+  "cpu": 15
+ },
+ "tspell_2_1": {
+  "want": "that was the wind!",
+  "heard": "Scared, that vais de vind.",
+  "phon": "s k eɪ d ð æ t v eɪ z d ə v ɪ n d",
+  "s": 2.54,
+  "cpu": 14
+ },
+ "tspell_2_2": {
+  "want": "that was the wind!",
+  "heard": "Scared it, vast event.",
+  "phon": "s k eɪ d ɪ t v ɑː s t ə v ɛ n d",
+  "s": 2.26,
+  "cpu": 13
+ },
+ "tspell_3_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.28,
+  "cpu": 13
+ },
+ "tspell_3_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.2,
+  "cpu": 13
+ },
+ "tspell_3_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.24,
+  "cpu": 13
+ },
+ "tspell_4_0": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "Proud. 170 soldiers. Veet rifles.",
+  "phon": "p ɹ aʊ d ɐ h ʌ n d ɹ ɚ d æ n d s ɛ v ə n t i s oʊ l dʒ ɚ z v iː t ɹ aɪ f əl z",
+  "s": 3.66,
+  "cpu": 17
+ },
+ "tspell_4_1": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "Proud, 170 soldiers, VIT rifles.",
+  "phon": "p ɹ aʊ d ɐ h ʌ n d ɹ ᵻ d æ n d s ɛ v ə n t i s oʊ l dʒ ɚ z v ɪ t ɹ aɪ f əl z",
+  "s": 4.18,
+  "cpu": 18
+ },
+ "tspell_4_2": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "Proud. 170 soldiers. Vite rifles.",
+  "phon": "p ɹ aʊ d ɐ h ʌ n d ɹ ᵻ d ə n d s ɛ v ə n t i s oʊ l dʒ ɚ z v aɪ t ɹ aɪ f əl z",
+  "s": 3.62,
+  "cpu": 16
+ },
+ "tplain_0_0": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Nervous. Hi. Um. We invaded you last night.",
+  "phon": "n ɜː v ə s h aɪ ʌ m w iː ɪ n v eɪ d ᵻ d dʒ uː l æ s t n aɪ t",
+  "s": 3.46,
+  "cpu": 17
+ },
+ "tplain_0_1": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Nervous. Hi, um, we invaded you last night.",
+  "phon": "n ɜː v ə s h aɪ ʌ m w iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 3.74,
+  "cpu": 17
+ },
+ "tplain_0_2": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Nervous. Hi. Um, we invaded you last night.",
+  "phon": "n ɜː v ə s h aɪ ʌ m w iː ɪ n v eɪ d ᵻ d dʒ uː l æ s t n aɪ t",
+  "s": 3.7,
+  "cpu": 17
+ },
+ "tplain_1_0": {
+  "want": "i was asleep!",
+  "heard": "I was asleep.",
+  "phon": "aɪ w ʌ z ɐ s l iː p",
+  "s": 1.16,
+  "cpu": 10
+ },
+ "tplain_1_1": {
+  "want": "i was asleep!",
+  "heard": "I was asleep.",
+  "phon": "aɪ w ʌ z ɐ s l iː p",
+  "s": 1.64,
+  "cpu": 12
+ },
+ "tplain_1_2": {
+  "want": "i was asleep!",
+  "heard": "I was asleep.",
+  "phon": "aɪ w ʌ z ɐ s l iː p",
+  "s": 1.24,
+  "cpu": 11
+ },
+ "tplain_2_0": {
+  "want": "that was the wind!",
+  "heard": "Scared, that was the wind.",
+  "phon": "s k eɪ d ð æ t w ʌ z ð ə w ɪ n d",
+  "s": 2.9,
+  "cpu": 15
+ },
+ "tplain_2_1": {
+  "want": "that was the wind!",
+  "heard": "Scared, that was the wind.",
+  "phon": "s k eɪ d ð æ t w ʌ z ð ə w ɪ n d",
+  "s": 2.38,
+  "cpu": 13
+ },
+ "tplain_2_2": {
+  "want": "that was the wind!",
+  "heard": "Huh. Scared. That was the wind.",
+  "phon": "s k eɪ d ð æ t w ʌ z ð ə w ɪ n d",
+  "s": 2.46,
+  "cpu": 14
+ },
+ "tplain_3_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.28,
+  "cpu": 13
+ },
+ "tplain_3_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.2,
+  "cpu": 13
+ },
+ "tplain_3_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.24,
+  "cpu": 13
+ },
+ "tplain_4_0": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "Proud, 170 soldiers with rifles.",
+  "phon": "p ɹ aʊ d h ʌ n d ɹ ᵻ d ə n s ɛ v ə n d i s oʊ l dʒ ɚ z w ɪ ð ɹ aɪ f əl z",
+  "s": 3.42,
+  "cpu": 16
+ },
+ "tplain_4_1": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "proud a hundred and seventy soldiers with rifles",
+  "phon": "p ɹ aʊ d ɐ h ʌ n d ɹ ᵻ d æ n d s ɛ v ə n t i s oʊ l dʒ ɚ z w ɪ ð ɹ aɪ f əl z",
+  "s": 3.82,
+  "cpu": 17
+ },
+ "tplain_4_2": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "Proud, 170 soldiers with rifles.",
+  "phon": "p ɹ aʊ d ɐ h ʌ n d ɹ ᵻ d ə n s ɛ v ə n t i s oʊ l dʒ ɚ z w ɪ ð ɹ aɪ f əl z",
+  "s": 2.9,
+  "cpu": 15
+ },
+ "mspell_0_0": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Hi, um, V invaded you last night. Um, agwe be embedded.",
+  "phon": "h aɪ ʌ m v iː ɪ n v eɪ d ᵻ dʒ uː l æ s t n aɪ t ʌ m aɪ ɡ w eɪ b iː ʌ m b eɪ d ᵻ",
+  "s": 4.7,
+  "cpu": 53
+ },
+ "mspell_0_1": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Hi, um, V invaded you last night.",
+  "phon": "h aɪ ʌ m v iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 3.34,
+  "cpu": 44
+ },
+ "mspell_0_2": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Hi, um, V invaded you last night.",
+  "phon": "aɪ ə m v iː ɪ n v eɪ d ᵻ dʒ uː l æ s t n aɪ t",
+  "s": 4.86,
+  "cpu": 54
+ },
+ "mspell_1_0": {
+  "want": "i was asleep!",
+  "heard": "I vas asleep. I vas asleep.",
+  "phon": "aɪ v æ z ɐ s l iː p aɪ v æ z ɐ s l",
+  "s": 2.44,
+  "cpu": 38
+ },
+ "mspell_1_1": {
+  "want": "i was asleep!",
+  "heard": "I base asleep. I base asleep.",
+  "phon": "aɪ v eɪ z ɐ s l i p aɪ v eɪ z æ s l i",
+  "s": 2.68,
+  "cpu": 39
+ },
+ "mspell_1_2": {
+  "want": "i was asleep!",
+  "heard": "I vas asleep.",
+  "phon": "aɪ v æ z ɐ s l iː p",
+  "s": 1.84,
+  "cpu": 34
+ },
+ "mspell_2_0": {
+  "want": "that was the wind!",
+  "heard": "That was divine.",
+  "phon": "d ɑː t v ɑː z d ɪ v aɪ n d",
+  "s": 1.62,
+  "cpu": 32
+ },
+ "mspell_2_1": {
+  "want": "that was the wind!",
+  "heard": "that vast a vine.",
+  "phon": "d æ t v æ s d ə v aɪ n d",
+  "s": 1.54,
+  "cpu": 31
+ },
+ "mspell_2_2": {
+  "want": "that was the wind!",
+  "heard": "That vast wind.",
+  "phon": "d æ t v ɑː s t ə v ɪ n d",
+  "s": 1.38,
+  "cpu": 30
+ },
+ "mspell_3_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort!",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.24,
+  "cpu": 36
+ },
+ "mspell_3_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː l m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.68,
+  "cpu": 39
+ },
+ "mspell_3_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.24,
+  "cpu": 36
+ },
+ "mspell_4_0": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "a hundred and seventy soldiers white rifles that right",
+  "phon": "ɐ h ʌ n d ɹ ə d ə n d s ɛ v ə n d i s oʊ l dʒ ɚ z v aɪ t ɹ aɪ f əl z b ɪ t ɹ aɪ",
+  "s": 3.86,
+  "cpu": 48
+ },
+ "mspell_4_1": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "170 soldiers. Vite rifles.",
+  "phon": "ɐ h ʌ n d ɹ ᵻ d ə n d s ɛ v ə n t i s oʊ l dʒ ɚ z v aɪ t ɹ aɪ f əl z",
+  "s": 3.78,
+  "cpu": 47
+ },
+ "mspell_4_2": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "A hundred and seventy soldiers. VIT Rifles.",
+  "phon": "ɐ h ʌ n d ɹ ᵻ d æ n d s ɛ v ə n t i s oʊ l dʒ ɚ z v ɪ t ɹ aɪ f əl z",
+  "s": 3.66,
+  "cpu": 46
+ },
+ "mde_0_0": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Hi. Ombwe invaded you last night.",
+  "phon": "h aɪ ʊ m v eɪ ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 3.46,
+  "cpu": 44
+ },
+ "mde_0_1": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "I. Ohm. V invaded you last night.",
+  "phon": "aɪ ʊ m v iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 3.7,
+  "cpu": 46
+ },
+ "mde_0_2": {
+  "want": "hi. um. we invaded you last night.",
+  "heard": "Hi, Om, V invaded you last night.",
+  "phon": "aɪ ʊ m v iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 3.38,
+  "cpu": 44
+ },
+ "mde_1_0": {
+  "want": "i was asleep!",
+  "heard": "I was asleep.",
+  "phon": "aɪ v ʌ s ɐ s l iː p",
+  "s": 1.68,
+  "cpu": 32
+ },
+ "mde_1_1": {
+  "want": "i was asleep!",
+  "heard": "I was asleep.",
+  "phon": "ɡ ɚ iː v ɑː s ɐ s l iː p aɪ v ɑː s a",
+  "s": 3.0,
+  "cpu": 41
+ },
+ "mde_1_2": {
+  "want": "i was asleep!",
+  "heard": "I was asleep. I was asleep. I was asleep.",
+  "phon": "m aɪ v ɑː z ɐ s l iː p aɪ v ɑː s a",
+  "s": 2.32,
+  "cpu": 37
+ },
+ "mde_2_0": {
+  "want": "that was the wind!",
+  "heard": "that fast the wind.",
+  "phon": "d a t f a s d ə v ɪ n d",
+  "s": 1.1,
+  "cpu": 28
+ },
+ "mde_2_1": {
+  "want": "that was the wind!",
+  "heard": "that fust of wind.",
+  "phon": "d ɛ t f a s t ə v ɪ n t",
+  "s": 1.34,
+  "cpu": 30
+ },
+ "mde_2_2": {
+  "want": "that was the wind!",
+  "heard": "That fast event.",
+  "phon": "d a t f a s t ə v ɪ n t",
+  "s": 1.54,
+  "cpu": 31
+ },
+ "mde_3_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː n d m aɪ s k iː ɹ ᵻ z oːɹ t",
+  "s": 2.16,
+  "cpu": 35
+ },
+ "mde_3_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɔ m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.52,
+  "cpu": 38
+ },
+ "mde_3_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.2,
+  "cpu": 36
+ },
+ "mde_4_0": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "a hundred and seventy soldiers fit rifles",
+  "phon": "ɐ h ʌ n d ɹ ɚ d æ n d s ɛ v ə n t i s oʊ l dʒ ɚ z f ɪ t ɹ aɪ f əl z",
+  "s": 3.46,
+  "cpu": 44
+ },
+ "mde_4_1": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "A hundred and seventy soldiers, feet rifles.",
+  "phon": "ɐ h ʌ n d ɹ ᵻ d ə n d s ɛ v ə n t i s oʊ l d ɚ z f iː t ɹ aɪ f əl z",
+  "s": 3.74,
+  "cpu": 47
+ },
+ "mde_4_2": {
+  "want": "a hundred and seventy soldiers. with rifles.",
+  "heard": "A hundred and seventy soldiers. Veet rifles.",
+  "phon": "ɐ h ʌ n d ɹ ᵻ d æ n d s ɛ v ə n t i s oʊ l d dʒ ɚ z v iː t ɹ aɪ f əl z",
+  "s": 3.82,
+  "cpu": 47
+ }
+}
