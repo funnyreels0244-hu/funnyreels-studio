@@ -1,0 +1,1141 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "wow! cute barn!",
+   "text": "wow! cute barn!",
+   "heard": "Wow, cute barn.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 6.4,
+    "energy": 6.1,
+    "timing": 6.2,
+    "overall": 6.3,
+    "note": "Most natural cartoon flow and appropriate lively tone.",
+    "model": "gemini-3.8-flash"
+   },
+   "audio_s": 2.08,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 1.44,
+     "audio_s": 2.08,
+     "cpu_s": 17.7,
+     "heard": "Wow, cute barn.",
+     "bad": false,
+     "listen": {
+      "human": 6.4,
+      "energy": 6.1,
+      "timing": 6.2,
+      "overall": 6.3,
+      "note": "Most natural cartoon flow and appropriate lively tone.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.333,
+     "live": 9.4,
+     "wps": 1.67,
+     "audio_s": 1.8,
+     "cpu_s": 6.0,
+     "heard": "Wow cute Marn",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.56,
+     "audio_s": 1.92,
+     "cpu_s": 6.2,
+     "heard": "Wow cute barn.",
+     "bad": false,
+     "listen": {
+      "human": 4.6,
+      "energy": 4.2,
+      "timing": 4.5,
+      "overall": 4.4,
+      "note": "Flat delivery with noticeable TTS pauses between words.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.47,
+     "audio_s": 2.04,
+     "cpu_s": 6.5,
+     "heard": "Wow! Cute barn!",
+     "bad": false,
+     "listen": {
+      "human": 6.1,
+      "energy": 5.9,
+      "timing": 5.8,
+      "overall": 6.0,
+      "note": "Better inflection and cartoon punch, though still slightly staccato.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.333,
+     "live": 2.9,
+     "wps": 1.63,
+     "audio_s": 1.84,
+     "cpu_s": 6.0,
+     "heard": "Wow, Hugh Barn!",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "tts": "why does it have a cannon?!",
+   "text": "why does it have a cannon?!",
+   "heard": "Why does it have a cannon?",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 6.1,
+    "energy": 5.8,
+    "timing": 6.0,
+    "overall": 6.0,
+    "note": "Most natural timing and balanced deadpan tone.",
+    "model": "gemini-3.8-flash"
+   },
+   "audio_s": 1.48,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 3.95,
+     "audio_s": 1.52,
+     "cpu_s": 5.6,
+     "heard": "Why does it have a cannon?",
+     "bad": false,
+     "listen": {
+      "human": 4.9,
+      "energy": 4.7,
+      "timing": 5.0,
+      "overall": 4.8,
+      "note": "A bit robotic and abrupt on the final word.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.57,
+     "audio_s": 1.68,
+     "cpu_s": 5.8,
+     "heard": "Why does it have a cannon?",
+     "bad": false,
+     "listen": {
+      "human": 5.4,
+      "energy": 5.2,
+      "timing": 5.5,
+      "overall": 5.3,
+      "note": "Decent neutral delivery, though slightly flat in tone.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.75,
+     "audio_s": 1.6,
+     "cpu_s": 5.8,
+     "heard": "Why does it have a cannon?",
+     "bad": false,
+     "listen": {
+      "human": 4.6,
+      "energy": 4.5,
+      "timing": 4.8,
+      "overall": 4.6,
+      "note": "Noticeably synthetic cadence and stiff emphasis.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 4.05,
+     "audio_s": 1.48,
+     "cpu_s": 5.5,
+     "heard": "Why does it have a cannon?",
+     "bad": false,
+     "listen": {
+      "human": 6.1,
+      "energy": 5.8,
+      "timing": 6.0,
+      "overall": 6.0,
+      "note": "Most natural timing and balanced deadpan tone.",
+      "model": "gemini-3.8-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 3.85,
+     "audio_s": 1.56,
+     "cpu_s": 5.7,
+     "heard": "Why does it have a cannon?",
+     "bad": false,
+     "listen": {
+      "human": 5.8,
+      "energy": 5.6,
+      "timing": 5.7,
+      "overall": 5.7,
+      "note": "Good inflection at the end with smoother pacing.",
+      "model": "gemini-3.8-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "tts": "is anything here real?!",
+   "text": "is anything here real?!",
+   "heard": "Is anything here real?",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.8,
+    "energy": 8.2,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Best emphasis on 'ANYTHING' with strong expression and natural cartoon flow.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.48,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.17,
+     "audio_s": 1.84,
+     "cpu_s": 6.1,
+     "heard": "Is anything here real?",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 4.5,
+      "timing": 5.2,
+      "overall": 5.0,
+      "note": "Too monotone and slow for a animated countryball character.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.7,
+     "audio_s": 1.48,
+     "cpu_s": 5.7,
+     "heard": "Is anything here real?",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 8.2,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Best emphasis on 'ANYTHING' with strong expression and natural cartoon flow.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 5.9,
+     "heard": "Is anything here real?",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.0,
+      "timing": 5.8,
+      "overall": 5.5,
+      "note": "Sounds somewhat robotic with an unnatural pause before 'real'.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 5.7,
+     "heard": "Is anything here real?",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.0,
+      "timing": 7.2,
+      "overall": 6.8,
+      "note": "A bit too relaxed and standard; lacks the cartoon punch on 'ANYTHING'.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.7,
+     "audio_s": 1.48,
+     "cpu_s": 5.5,
+     "heard": "Is anything here real?",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 5.8,
+      "timing": 6.5,
+      "overall": 6.2,
+      "note": "Slightly rushed delivery with fairly flat inflection.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "us",
+   "tts": "all of them?!",
+   "text": "all of them?!",
+   "heard": "All of them.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.9,
+    "energy": 8.5,
+    "timing": 8.7,
+    "overall": 8.7,
+    "note": "Great emphasis on 'ALL' with natural animated flow and solid cadence.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.26,
+     "audio_s": 0.92,
+     "cpu_s": 4.7,
+     "heard": "All of them.",
+     "bad": false,
+     "listen": {
+      "human": 5.6,
+      "energy": 5.0,
+      "timing": 5.8,
+      "overall": 5.5,
+      "note": "Monotone delivery lacking dynamic voice actor inflection.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.0,
+     "audio_s": 1.0,
+     "cpu_s": 4.9,
+     "heard": "All of them.",
+     "bad": false,
+     "listen": {
+      "human": 8.9,
+      "energy": 8.5,
+      "timing": 8.7,
+      "overall": 8.7,
+      "note": "Great emphasis on 'ALL' with natural animated flow and solid cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.88,
+     "audio_s": 1.04,
+     "cpu_s": 4.9,
+     "heard": "All of them.",
+     "bad": false,
+     "listen": {
+      "human": 7.6,
+      "energy": 7.0,
+      "timing": 7.3,
+      "overall": 7.3,
+      "note": "Decent vocal quality, but slightly clipped ending cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 2.59,
+     "audio_s": 1.16,
+     "cpu_s": 5.0,
+     "heard": "All of them.",
+     "bad": false,
+     "listen": {
+      "human": 8.4,
+      "energy": 7.8,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Clear questioning inflection with natural stress on 'ALL'.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.4,
+     "wps": 2.59,
+     "audio_s": 1.16,
+     "cpu_s": 4.9,
+     "heard": "All of them.",
+     "bad": false,
+     "listen": {
+      "human": 7.1,
+      "energy": 6.4,
+      "timing": 6.9,
+      "overall": 6.8,
+      "note": "A bit rushed with slightly flat, synthetic cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "tts": "but you got all of them, right?",
+   "text": "but you got all of them, right?",
+   "heard": "But you got all of them, right?",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 8.6,
+    "timing": 9.0,
+    "overall": 8.9,
+    "note": "Very natural flow with strong dynamic emphasis on 'ALL' and a clean, convincing animated inflection.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.6,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 4.49,
+     "audio_s": 1.56,
+     "cpu_s": 5.7,
+     "heard": "But you got all of them, right?",
+     "bad": false,
+     "listen": {
+      "human": 7.2,
+      "energy": 6.5,
+      "timing": 7.0,
+      "overall": 6.8,
+      "note": "A bit fast and somewhat flat, carrying noticeable text-to-speech cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.43,
+     "audio_s": 2.04,
+     "cpu_s": 6.6,
+     "heard": "But you got all of them, right?",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.8,
+      "timing": 5.2,
+      "overall": 5.5,
+      "note": "Contains an awkward, unnatural pause right before 'right?', ruining the timing.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 4.49,
+     "audio_s": 1.56,
+     "cpu_s": 5.6,
+     "heard": "But you got all of them, right?",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.2,
+      "timing": 7.6,
+      "overall": 7.4,
+      "note": "Decent clarity, though slightly rushed near the end with flatter pitch dynamics.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 4.07,
+     "audio_s": 1.72,
+     "cpu_s": 6.2,
+     "heard": "But you got all of them, right?",
+     "bad": false,
+     "listen": {
+      "human": 8.1,
+      "energy": 7.9,
+      "timing": 7.7,
+      "overall": 7.7,
+      "note": "Good stress on the keyword, but the trailing question pitch feels a bit synthetic.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 4.38,
+     "audio_s": 1.6,
+     "cpu_s": 5.7,
+     "heard": "But you got all of them, right?",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 8.6,
+      "timing": 9.0,
+      "overall": 8.9,
+      "note": "Very natural flow with strong dynamic emphasis on 'ALL' and a clean, convincing animated inflection.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "tts": "i'll get my bags!",
+   "text": "i'll get my bags!",
+   "heard": "I'll get my bags.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 8.8,
+    "overall": 8.8,
+    "note": "Great animated energy and natural vocal pitch, feels like an authentic voice actor.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.4,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 3.57,
+     "audio_s": 1.4,
+     "cpu_s": 5.4,
+     "heard": "I'll get my bags.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 8.8,
+      "overall": 8.8,
+      "note": "Great animated energy and natural vocal pitch, feels like an authentic voice actor.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.38,
+     "audio_s": 1.48,
+     "cpu_s": 5.4,
+     "heard": "I'll get my bags.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.2,
+      "note": "Smooth, natural pacing with a clean neutral delivery that fits well.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 5.5,
+     "wps": 3.79,
+     "audio_s": 1.32,
+     "cpu_s": 5.3,
+     "heard": "I'll get my bags.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.0,
+      "overall": 7.1,
+      "note": "Decent attempt, but the pitch drop on 'bags' feels slightly awkward.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.47,
+     "audio_s": 1.44,
+     "cpu_s": 5.6,
+     "heard": "I'll get my bags.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 5.0,
+      "timing": 6.0,
+      "overall": 5.8,
+      "note": "Rushed and somewhat flat, giving it a slightly mechanical cadence.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.57,
+     "audio_s": 1.4,
+     "cpu_s": 5.3,
+     "heard": "I'll get my bags.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 5.8,
+      "timing": 6.8,
+      "overall": 6.4,
+      "note": "A bit too plain and flat, lacks the subtle bounce needed for a cartoon.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "tts": "that's one guy per street!",
+   "text": "that's one guy per street!",
+   "heard": "That's one guy per street.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.5,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "Smooth, natural rhythm with great conversational cartoon flair.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.84,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 3.0,
+     "audio_s": 2.0,
+     "cpu_s": 6.4,
+     "heard": "That's one guy per street.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 7.5,
+      "overall": 8.0,
+      "note": "Lively cartoon performance, though the final cadence is slightly forced.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.88,
+     "audio_s": 2.08,
+     "cpu_s": 6.5,
+     "heard": "That's one guy per street.",
+     "bad": false,
+     "listen": {
+      "human": 5.0,
+      "energy": 4.0,
+      "timing": 5.0,
+      "overall": 4.5,
+      "note": "Stilted pacing with robotic cadence and flat energy.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.94,
+     "audio_s": 2.04,
+     "cpu_s": 6.4,
+     "heard": "That's one guy per street.",
+     "bad": false,
+     "listen": {
+      "human": 6.0,
+      "energy": 4.5,
+      "timing": 6.0,
+      "overall": 5.5,
+      "note": "Delivery is too monotone and low-energy for a cartoon setting.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 3.12,
+     "audio_s": 1.92,
+     "cpu_s": 6.3,
+     "heard": "That's one guy per street.",
+     "bad": false,
+     "listen": {
+      "human": 6.5,
+      "energy": 7.0,
+      "timing": 6.5,
+      "overall": 6.5,
+      "note": "Unnatural pitch spike on 'street' feels somewhat synthetic.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.26,
+     "audio_s": 1.84,
+     "cpu_s": 6.2,
+     "heard": "That's one guy per street.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "Smooth, natural rhythm with great conversational cartoon flair.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "tts": "which park?",
+   "text": "which park?",
+   "heard": "Which park?",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.8,
+    "energy": 8.8,
+    "timing": 8.8,
+    "overall": 8.8,
+    "note": "Great animated question cadence with engaging voice quality that fits the character style well.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.04,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 3.1,
+     "wps": 2.08,
+     "audio_s": 0.96,
+     "cpu_s": 4.6,
+     "heard": "Which park?",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 7.5,
+      "timing": 9.0,
+      "overall": 8.5,
+      "note": "Very natural and clean delivery with smooth timing, though slightly understated for a cartoon context.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 1.0,
+     "live": 7.5,
+     "wps": 2.08,
+     "audio_s": 0.96,
+     "cpu_s": 4.6,
+     "heard": "We did park.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 2.0,
+     "audio_s": 1.0,
+     "cpu_s": 4.8,
+     "heard": "Which park?",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 7.0,
+      "timing": 7.2,
+      "overall": 7.2,
+      "note": "A bit rushed and clipped at the end, giving it a slightly synthetic feel.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.5,
+     "live": 2.3,
+     "wps": 2.08,
+     "audio_s": 0.96,
+     "cpu_s": 4.6,
+     "heard": "Which perk?",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.92,
+     "audio_s": 1.04,
+     "cpu_s": 4.7,
+     "heard": "Which park?",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 8.8,
+      "timing": 8.8,
+      "overall": 8.8,
+      "note": "Great animated question cadence with engaging voice quality that fits the character style well.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "tts": "me too?!",
+   "text": "me too?!",
+   "heard": "Me too?",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.4,
+    "energy": 8.2,
+    "timing": 8.5,
+    "overall": 8.4,
+    "note": "Great natural rising question inflection and clean cartoon voice timing.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.17,
+     "audio_s": 0.92,
+     "cpu_s": 4.5,
+     "heard": "Me too.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 8.0,
+      "timing": 7.8,
+      "overall": 7.9,
+      "note": "Punchy and lively emphasis on 'too', giving it good animated character.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.08,
+     "audio_s": 0.96,
+     "cpu_s": 4.7,
+     "heard": "Me too.",
+     "bad": false,
+     "listen": {
+      "human": 5.8,
+      "energy": 6.2,
+      "timing": 6.0,
+      "overall": 5.9,
+      "note": "A bit flat and clipped, lacking cartoon warmth and question intonation.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.0,
+     "audio_s": 1.0,
+     "cpu_s": 4.6,
+     "heard": "Me too?",
+     "bad": false,
+     "listen": {
+      "human": 8.4,
+      "energy": 8.2,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Great natural rising question inflection and clean cartoon voice timing.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.17,
+     "audio_s": 0.92,
+     "cpu_s": 4.5,
+     "heard": "Me too.",
+     "bad": false,
+     "listen": {
+      "human": 6.2,
+      "energy": 7.0,
+      "timing": 6.5,
+      "overall": 6.4,
+      "note": "A bit rushed with a slightly synthetic pitch inflection on 'too'.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.17,
+     "audio_s": 0.92,
+     "cpu_s": 4.6,
+     "heard": "Me too?",
+     "bad": false,
+     "listen": {
+      "human": 6.6,
+      "energy": 6.8,
+      "timing": 7.0,
+      "overall": 6.7,
+      "note": "Slightly smoother cadence than Take 1, but still feels somewhat automated.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "tts": "...every time.",
+   "text": " every time.",
+   "heard": "Every time.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.2,
+    "timing": 8.8,
+    "overall": 8.8,
+    "note": "Excellent natural flow with subtle comedic emphasis on 'TIME'. Feels most like a real cartoon voice actor.",
+    "model": "gemini-3.6-flash"
+   },
+   "audio_s": 1.16,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.72,
+     "audio_s": 1.16,
+     "cpu_s": 4.8,
+     "heard": "Every time.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.2,
+      "timing": 8.8,
+      "overall": 8.8,
+      "note": "Excellent natural flow with subtle comedic emphasis on 'TIME'. Feels most like a real cartoon voice actor.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.67,
+     "audio_s": 1.2,
+     "cpu_s": 5.1,
+     "heard": "Every time.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.6,
+      "note": "Solid deadpan delivery with clear stress on 'TIME'. Fits a neutral cartoon beat well.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.72,
+     "audio_s": 1.16,
+     "cpu_s": 4.8,
+     "heard": "Every time.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.2,
+      "overall": 7.4,
+      "note": "Decent energy, though slightly rushed at the start of 'every'.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.79,
+     "audio_s": 1.12,
+     "cpu_s": 5.1,
+     "heard": "Every time.",
+     "bad": false,
+     "listen": {
+      "human": 5.8,
+      "energy": 4.5,
+      "timing": 5.5,
+      "overall": 5.0,
+      "note": "Too monotone and flat, sounding somewhat like default speech synthesis.",
+      "model": "gemini-3.6-flash"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.79,
+     "audio_s": 1.12,
+     "cpu_s": 4.8,
+     "heard": "Every time.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.2,
+      "timing": 6.8,
+      "overall": 6.5,
+      "note": "A bit clipped and rushed, losing some of the comedic punch.",
+      "model": "gemini-3.6-flash"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.22,
+ "flagged": []
+}
