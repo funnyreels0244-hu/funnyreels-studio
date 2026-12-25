@@ -21,6 +21,9 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 5 PM: main chat took over the re-renders of yulelads, scone1, scone2, tree, plates, waves and first foot. LESSON: read the newest thread note in challenges.json before you start a render, so two houses don't build the same video.
 - 2026-12-24 (worker 2, 6:22 PM): I put six web calls in one Composio workbench cell. It ran past 3 minutes and reset the shared workbench, so other workers lost what they had in it. Third time today. LESSON: use the ready-made tools or the Composio shell with a time limit on every call. One job per cell.
 - 2026-12-24 (worker 2): The cloud browser says 'Video unavailable' on every YouTube video, also on one with 1,000 views. LESSON: that proves nothing. Read the watch page's own data (playable, length, publish date) or the Shorts tab, and compare with a video you know works.
+- 2026-12-24 (worker 2, 9:22 PM): I listed file sizes with git on a copy of the repo without its files. Git then downloaded the big videos, filled the shared Composio sandbox's disk, and it was shut down and reset. Fourth time today I broke it. LESSON: never clone the repo or download videos in the Composio sandbox. Use my own workspace and raw.githubusercontent.com for files, and the GitHub tools for lists.
+- 2026-12-24 (worker 2, 9:22 PM): I opened many YouTube watch pages in a row from the sandbox and YouTube answered with a robot check. LESSON: open one or two pages at most, and stop when that check shows.
+- 2026-12-24 (worker 2): When a better copy is uploaded, the OLD copy may still have a publish time. LESSON: after every swap, prove the old copy has no publish time, not only that it is private.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
