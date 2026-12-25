@@ -1026,9 +1026,10 @@
    "date": "2026-12-25",
    "time": "12:00",
    "slug": "xmas_scone1",
-   "status": "scheduled_buffer:6b2b641cc966e5f43c10c3c6",
+   "status": "posted_buffer:6b2b641cc966e5f43c10c3c6",
    "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost. New file 2254074082603470377 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
-   "file": "2254074082603470377"
+   "file": "2254074082603470377",
+   "health": "2026-12-25T17:26:52Z backup: live on Instagram once, https://www.instagram.com/reel/DhYRpBWzJrF/ , published 12:09:48 PM ET, right caption, AI label on."
   },
   {
    "pf": "ig",
