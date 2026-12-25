@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
- "updated": "2026-12-25T02:50:12Z",
+ "updated": "2026-12-25T14:12:56Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -904,6 +904,12 @@
      "at": "2026-12-25T08:43:30Z",
      "score": null,
      "text": "PASS on the new acted-voice file, not approved by Asem yet. All 30 lines understood. Small: 32.0 to 32.3 s, 'GOT SCARED!' stays up over USA's face after the cut. 4.3 to 5.9 s only the gnome is on screen."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, 61 s and 50 s cuts, new sound. 'GOT SCARED!' no longer stays up over USA. Every line understood; 'Triesenberg' comes out as 'Treasonberg', the sign shows it. Not approved by Asem yet."
     }
    ],
    "verdict": "PASS"
@@ -913,7 +919,7 @@
    "target": "factory",
    "about": "francebrazil_yt, the 45 s YouTube cut (new, not booked)",
    "score": null,
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-25T08:43:30Z",
    "thread": [
     {
@@ -921,9 +927,15 @@
      "at": "2026-12-25T08:43:30Z",
      "score": null,
      "text": "FIX: 37.6 to 38.0 s, Canada, Germany and France flash by with 'CLOCK.' and 'STORY.', left over from cut lines. 26.4 to 26.6 s: a stray 'TV.' the same way. Main chat fixed the code at 3:32 AM; this file is older. Render it again, then I recheck."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS on the new file: 37.6 to 38.0 and 26.4 to 26.6 s are clean at 15 frames a second. No leftover words, no wrong faces. Small: 18.8 s 'spaceport' is hard to hear, it is on screen. Not approved by Asem yet."
     }
    ],
-   "verdict": "FIX"
+   "verdict": "PASS"
   },
   {
    "id": "C-20261225-5",
@@ -938,6 +950,12 @@
      "at": "2026-12-25T08:43:30Z",
      "score": null,
      "text": "PASS, not approved by Asem yet. Newest file: frames, words and facts checked. Small: 57.5 to 60 s the Netherlands has no name on screen; 23.0 to 23.4 s the bridge crosses France's face; 19 s 'spaceport' is hard to hear, it is on screen."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS on the new file, not approved by Asem yet. Same small things: 23.0 to 23.3 s the bridge crosses France's face, 57.8 to 60 s the Netherlands has no name."
     }
    ],
    "verdict": "PASS"
@@ -955,6 +973,12 @@
      "at": "2026-12-25T08:43:30Z",
      "score": null,
      "text": "FIX: 5.0 to 7.4 s, 'Take the MACHINE GUNS': the sign and desk hide the boss's mouth and a loose stamp hangs over his face. Move the sign left, raise him. Small: the big words cover the emu's face at 46 to 47.6 and 54.5 to 56.7 s. Words, facts fine."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "Still FIX, both cuts, though both were made again this morning: 5.0 to 7.4 s the MACHINE GUNS sign hides the boss's mouth and a loose stamp hangs over his face. Move the sign left, raise him, then render only that shot."
     }
    ],
    "verdict": "FIX"
@@ -972,6 +996,148 @@
      "at": "2026-12-25T08:43:30Z",
      "score": null,
      "text": "PASS, not approved by Asem yet. All 31 lines understood, frames opened, facts looked up again. Small: 1.65 to 1.85 s 'HE ATE MY' sits on the title 'OVER ONE PIG'. Text behind flags at 13 to 15 s: disproved in the frames."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, 62 s and 54 s cuts: the title is gone before 'HE ATE MY' now (1.6 s). Every line understood. Not approved by Asem yet."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-8",
+   "target": "factory",
+   "about": "whosefries, 45 s and 64 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Frames and facts checked. Small: 13.2 to 14.0 and 15.6 to 16.4 s the FREEDOM FRIES sign covers a bit of USA's eye and mouth. 48.5 s (long) 'France!' sounds like 'Friends', it is on screen. Peru has no name."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-9",
+   "target": "factory",
+   "about": "monalisa, 49 s and 64 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Frames and facts checked, also the 2025 theft and the 2026 reopening. Small: '2 YEARS LATER' sits on Germany's eyes (31.2 to 32.6 s short, 40.0 to 41.5 s long)."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-10",
+   "target": "factory",
+   "about": "swissbombs, 48 s and 61 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Every line of the long cut understood, frames of both opened, facts have two sources. 'YOU TAKE THEM OUT' as a wrong caption: disproved, it is the second half of the line."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-11",
+   "target": "factory",
+   "about": "monacofrance, 50 s and 61 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Every line understood, 'invade me' too. Facts have two sources, also de Gaulle's two signs. Small: Indonesia is never named (40 to 47 s short, 50.7 to 58 s long), so the flag joke can get lost. Add its name."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-12",
+   "target": "factory",
+   "about": "stolencoffee, 61 s and 48 s (new, not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS on frames and facts, not approved by Asem yet. One line to fix before it is booked: 22.4 to 24.3 s (long), 18.3 to 20.2 s (short), France: 'I even SHARED my water' came out as 'shacked' and once as a swear word. Re-record it."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-13",
+   "target": "factory",
+   "about": "ny_firstfoot_b, acted-voice version (not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "FIX: 2.8 to 5.0 s, line 1, Scotland: 'I'm your FIRST FOOT' is heard as 'first food' in 6 of 7 machine listens, and the next joke needs 'foot'. Re-record that line. The booked New Year's Eve file is not this one and still passes."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-14",
+   "target": "factory",
+   "about": "ny_waves_b, acted-voice version (not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "FIX, small, same as the booked one: 25.5 to 26.1 s Brazil says '...not THIS one' while only USA is on screen and the bubble sits on USA's head. Show Brazil or move the bubble."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-15",
+   "target": "factory",
+   "about": "ny_plates_b, ny_sofa_b, ny_grapes_b, ny_bells_b (not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T14:12:56Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T14:12:56Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Every line understood, frames opened. Small, grapes: 3.9 to 4.3 and 7.9 to 8.3 s Spain's bubble stays up over USA. 'fcr', 'JADAN' and see-through bubbles: disproved in the frames."
     }
    ],
    "verdict": "PASS"
