@@ -1103,7 +1103,7 @@
      "from": "critic",
      "at": "2026-12-25T14:12:56Z",
      "score": null,
-     "text": "FIX: 2.8 to 5.0 s, line 1, Scotland: 'I'm your FIRST FOOT' is heard as 'first food' in 6 of 7 machine listens, and the next joke needs 'foot'. Re-record that line. The booked New Year's Eve file is not this one and still passes."
+     "text": "FIX: 2.8 to 5.0 s, line 1, Scotland: 'I'm your FIRST FOOT' is heard as 'first food' in 7 of 8 machine listens, and the next joke needs 'foot'. Re-record that line. The booked New Year's Eve file is not this one and still passes."
     }
    ],
    "verdict": "FIX"
