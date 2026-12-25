@@ -1,0 +1,26 @@
+{
+ "title": "us lines fries 2 (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "No! Chips come in BAGS!",
+   "tts": "no! chips come in bags!"
+  },
+  {
+   "who": "us",
+   "text": "Wait. PERUVIAN fries?!",
+   "tts": "wait. peruvian fries?!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "mood": {
+  "0": "panic",
+  "1": "shy",
+  "2": "panic",
+  "3": "flat",
+  "4": "confused",
+  "5": "angry",
+  "6": "flat",
+  "7": "angry",
+  "8": "shock",
+  "9": "angry",
+  "10": "panic",
+  "12": "shock",
+  "14": "angry",
+  "15": "panic",
+  "16": "angry",
+  "17": "shy",
+  "18": "warm",
+  "19": "whisper",
+  "20": "shock",
+  "21": "proud",
+  "22": "panic",
+  "23": "angry",
+  "24": "angry",
+  "25": "angry",
+  "26": "panic",
+  "27": "shy",
+  "28": "shock",
+  "29": "panic"
+ }
+}

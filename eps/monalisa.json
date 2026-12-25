@@ -1,0 +1,221 @@
+{
+ "title": "WHO STOLE THE MONA LISA?",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 23
+ },
+ "cast": {
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "it": {
+   "ref": "us",
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "designed:it"
+  },
+  "de": {
+   "ref": "us",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  },
+  "es": {
+   "ref": "us",
+   "flag": "es",
+   "name": "SPAIN",
+   "voice": "designed:es"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "it2": {
+   "ref": "us",
+   "flag": "it",
+   "name": "ART DEALER",
+   "voice": "designed:it2"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "fr",
+   "text": "WHERE is my MONA LISA?!",
+   "tts": "where is my mona lisa?!"
+  },
+  {
+   "who": "it",
+   "text": "...who?",
+   "tts": "...who?"
+  },
+  {
+   "who": "fr",
+   "text": "The PAINTING! The SMILE!",
+   "tts": "the painting! the smile!"
+  },
+  {
+   "who": "it",
+   "text": "Never SEEN her.",
+   "tts": "never seen her."
+  },
+  {
+   "who": "de",
+   "text": "Did you lock the DOOR?",
+   "tts": "did you lock the door?"
+  },
+  {
+   "who": "fr",
+   "text": "It was MONDAY! We were CLOSED!",
+   "tts": "it was monday! we were closed!"
+  },
+  {
+   "who": "de",
+   "text": "So, NO.",
+   "tts": "so, no."
+  },
+  {
+   "who": "fr",
+   "text": "EVERYBODY is a suspect!",
+   "tts": "everybody is a suspect!"
+  },
+  {
+   "who": "es",
+   "text": "Why are you looking at ME?!",
+   "tts": "why are you looking at me?!"
+  },
+  {
+   "who": "fr",
+   "text": "Where is PICASSO?!",
+   "tts": "where is picasso?!"
+  },
+  {
+   "who": "es",
+   "text": "He makes his OWN paintings!",
+   "tts": "he makes his own paintings!"
+  },
+  {
+   "who": "us",
+   "text": "Hey! Can I see the empty WALL?",
+   "tts": "hey! can i see the empty wall?"
+  },
+  {
+   "who": "fr",
+   "text": "The empty WHAT?!",
+   "tts": "the empty what?!"
+  },
+  {
+   "who": "us",
+   "text": "There's a LINE outside!",
+   "tts": "there's a line outside!"
+  },
+  {
+   "who": "fr",
+   "text": "ITALY! You worked in my MUSEUM!",
+   "tts": "italy! you worked in my museum!"
+  },
+  {
+   "who": "it",
+   "text": "I only made the GLASS!",
+   "tts": "i only made the glass!"
+  },
+  {
+   "who": "fr",
+   "text": "Did you see ANYTHING?",
+   "tts": "did you see anything?"
+  },
+  {
+   "who": "it",
+   "text": "...no.",
+   "tts": "...no."
+  },
+  {
+   "who": "fr",
+   "text": "Okay! Thank you!",
+   "tts": "okay! thank you!"
+  },
+  {
+   "who": "it",
+   "text": "Psst. Want to buy a PAINTING?",
+   "tts": "psst. want to buy a painting?"
+  },
+  {
+   "who": "it2",
+   "text": "Is that the MONA LISA?!",
+   "tts": "is that the mona lisa?!"
+  },
+  {
+   "who": "it",
+   "text": "I'm bringing her HOME!",
+   "tts": "i'm bringing her home!"
+  },
+  {
+   "who": "fr",
+   "text": "ITALYYY!",
+   "tts": "italy!"
+  },
+  {
+   "who": "it",
+   "text": "LEONARDO was ITALIAN!",
+   "tts": "leonardo was italian!"
+  },
+  {
+   "who": "fr",
+   "text": "And we BOUGHT her!",
+   "tts": "and we bought her!"
+  },
+  {
+   "who": "it",
+   "text": "With what? CROISSANTS?!",
+   "tts": "with what? croissants?!"
+  },
+  {
+   "who": "fr",
+   "text": "Give her BACK!",
+   "tts": "give her back!"
+  },
+  {
+   "who": "it",
+   "text": "...can I keep the FRAME?",
+   "tts": "...can i keep the frame?"
+  },
+  {
+   "who": "fr",
+   "text": "And WHERE are my JEWELS?!",
+   "tts": "and where are my jewels?!"
+  },
+  {
+   "who": "it",
+   "text": "THAT wasn't me!",
+   "tts": "that wasn't me!"
+  },
+  {
+   "who": "us",
+   "text": "Can I see the empty ROOM?",
+   "tts": "can i see the empty room?"
+  }
+ ],
+ "captions": {
+  "youtube": "in 1911 someone walked out of the louvre with the mona lisa. the police even talked to the thief and let him go\nai voices\n#countryballs #italy #shorts",
+  "instagram": "1911. a man takes the mona lisa off the wall and walks out. police question picasso, talk to the real thief and leave. thousands line up to see the empty wall\nai voices\n#countryballs #italy #france",
+  "tiktok": "italy did not take the mona lisa. okay maybe. ai voices #countryballs #italy #france #storytime"
+ },
+ "yt_title": "Italy Did NOT Take the Mona Lisa",
+ "first_comment": "who should have the mona lisa, italy or france?",
+ "facts": [
+  "Aug 21, 1911, a Monday when the Louvre was closed: the Mona Lisa was stolen (Slate, wikipedia Vincenzo Peruggia, TIME)",
+  "The thief, Vincenzo Peruggia, had worked at the Louvre and helped make her glass case; police spoke to him twice and moved on (history.com, thecollector.com)",
+  "Pablo Picasso was questioned by the police (NPR, history.com)",
+  "Thousands lined up to see the empty wall (Smithsonian, history.com)",
+  "More than two years later he tried to sell her to a dealer in Florence, saying he was returning her to Italy (TIME, NPR, Smithsonian)",
+  "The French king bought her in the 1500s: say 'bought', no price",
+  "The Louvre's crown jewels were stolen on Oct 19, 2025 and most are still missing (france24.com Oct 2026, wikipedia); the gallery reopened empty in July 2026 (abcnews.com)"
+ ]
+}

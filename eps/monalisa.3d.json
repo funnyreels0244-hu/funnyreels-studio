@@ -1,0 +1,465 @@
+{
+"scene": "xmas_ep",
+"d3": {
+"module": "mapauto",
+"stage": {
+"sets": {
+"eu": {
+"lon": 5.0,
+"lat": 46.2,
+"s": 0.43,
+"labels": [
+[
+"FRANCE",
+1.0,
+44.2,
+0.42
+],
+[
+"ITALY",
+14.2,
+40.2,
+0.36
+],
+[
+"GERMANY",
+10.4,
+49.3,
+0.36
+],
+[
+"SPAIN",
+-3.8,
+37.2,
+0.42
+],
+[
+"UK",
+-1.6,
+52,
+0.3
+]
+]
+}
+},
+"cast": {
+"fr": {
+"at": {
+"eu": [
+1.6,
+46.6
+]
+},
+"hat": "beret"
+},
+"it": {
+"at": {
+"eu": [
+11.6,
+43.2
+]
+},
+"R": 0.95
+},
+"de": {
+"at": {
+"eu": [
+10.6,
+51.6
+]
+},
+"R": 0.95
+},
+"es": {
+"at": {
+"eu": [
+-4.2,
+40.2
+]
+},
+"R": 0.95
+},
+"us": {
+"at": {
+"eu": [
+-7.6,
+49.4
+]
+},
+"hat": "cowboy",
+"R": 1.0
+},
+"it2": {
+"at": {
+"eu": [
+17.6,
+40.6
+]
+},
+"hat": "bowler",
+"R": 0.72,
+"flag": "it"
+}
+},
+"lines": {
+"0": {
+"shot": "close",
+"d": 13.2,
+"moods": {
+"it": "nervous"
+},
+"mood": "shock",
+"prop": [
+[
+"emptyframe",
+"fr",
+0.95,
+null,
+1.35,
+0.5
+]
+],
+"px": 0.72,
+"propTo": 9,
+"az": 0
+},
+"1": {
+"shot": "slow",
+"mood": "nervous",
+"moods": {
+"fr": "shock"
+}
+},
+"3": {
+"mood": "neutral",
+"moods": {
+"fr": "angry"
+}
+},
+"5": {
+"stamp": [
+"MONDAY",
+"AUGUST 21, 1911",
+"TRUE STORY"
+]
+},
+"7": {
+"shot": "close",
+"mood": "angry"
+},
+"9": {
+"stamp": [
+"PICASSO",
+"POLICE REALLY ASKED HIM",
+"TRUE"
+]
+},
+"11": {
+"enter": {
+"us": "drop"
+},
+"mood": "happy"
+},
+"13": {
+"mood": "happy",
+"stamp": [
+"LINE",
+"THOUSANDS CAME TO SEE IT",
+"TRUE"
+]
+},
+"14": {
+"shot": "two",
+"with": "it",
+"moods": {
+"it": "nervous"
+}
+},
+"15": {
+"stamp": [
+"GLASS",
+"HE REALLY BUILT HER GLASS CASE",
+"TRUE"
+]
+},
+"16": {
+"shot": "two",
+"with": "it",
+"moods": {
+"it": "nervous"
+}
+},
+"17": {
+"mood": "nervous",
+"shot": "slow",
+"prop": [
+[
+"monalisa",
+"it",
+0.72,
+null,
+1.15,
+-0.75
+]
+],
+"propTo": 18
+},
+"18": {
+"mood": "happy",
+"stamp": [
+"Thank",
+"POLICE ASKED HIM TWICE",
+"TRUE"
+]
+},
+"19": {
+"shot": "two",
+"with": "it2",
+"enter": {
+"it2": "pop"
+},
+"mood": "smug",
+"prop": [
+[
+"monalisa",
+"it",
+0.72,
+null,
+1.25,
+0.6
+]
+],
+"propTo": 27,
+"stamp": [
+"Psst",
+"2 YEARS LATER",
+" "
+]
+},
+"20": {
+"mood": "shock"
+},
+"21": {
+"mood": "happy"
+},
+"22": {
+"exit": [
+"it2"
+],
+"mood": "shock",
+"shot": "mega"
+},
+"23": {
+"mood": "angry"
+},
+"27": {
+"mood": "nervous"
+},
+"28": {
+"mood": "shock",
+"shot": "close",
+"moods": {
+"it": "nervous"
+},
+"stamp": [
+"JEWELS",
+"THE LOUVRE, 2025",
+"TRUE"
+]
+},
+"29": {
+"mood": "shock",
+"shot": "mega"
+},
+"30": {
+"mood": "happy",
+"stamp": [
+"ROOM",
+"IT REOPENED EMPTY IN 2026",
+"TRUE"
+]
+}
+}
+},
+"mood": {
+"0": "panic",
+"1": "shy",
+"2": "panic",
+"3": "flat",
+"4": "confused",
+"5": "angry",
+"6": "flat",
+"7": "angry",
+"8": "shock",
+"9": "angry",
+"10": "panic",
+"12": "shock",
+"14": "angry",
+"15": "panic",
+"16": "angry",
+"17": "shy",
+"18": "warm",
+"19": "whisper",
+"20": "shock",
+"21": "proud",
+"22": "panic",
+"23": "angry",
+"24": "angry",
+"25": "angry",
+"26": "panic",
+"27": "shy",
+"28": "shock",
+"29": "panic"
+}
+},
+"mix": "tools/voiceab/mix2.sh",
+"audio": {
+"preproc": true,
+"gap_default": 0.12,
+"gap_before": {
+"1": 0.32,
+"2": 0.14,
+"3": 0.24,
+"4": 0.2,
+"6": 0.24,
+"11": 0.36,
+"12": 0.18,
+"14": 0.26,
+"17": 0.42,
+"18": 0.3,
+"19": 1.0,
+"20": 0.2,
+"22": 0.24,
+"27": 0.42,
+"28": 0.4,
+"30": 0.3
+},
+"tail": 0.5,
+"ev": {},
+"fx": [
+[
+"S(1) - 0.3",
+"crunch",
+0.25
+],
+[
+"S(5) - 0.05",
+"snap",
+0.3
+],
+[
+"E(6)",
+"r_ooh",
+0.3
+],
+[
+"S(9) - 0.05",
+"gavel",
+0.4
+],
+[
+"E(9)",
+"r_gasp",
+0.4
+],
+[
+"S(11) - 0.25",
+"whoosh",
+0.6
+],
+[
+"S(11) + 0.07",
+"crash",
+0.6
+],
+[
+"E(12)",
+"r_huh",
+0.3
+],
+[
+"S(14) - 0.05",
+"snap",
+0.3
+],
+[
+"S(17) - 0.35",
+"vineboom",
+0.4
+],
+[
+"S(18) - 0.05",
+"ding",
+0.4
+],
+[
+"S(19) - 0.8",
+"whoosh",
+0.5
+],
+[
+"S(20) - 0.05",
+"r_gasp",
+0.5
+],
+[
+"S(22) - 0.05",
+"vineboom",
+0.5
+],
+[
+"E(25)",
+"r_ooh",
+0.4
+],
+[
+"E(27)",
+"r_aww",
+0.4
+],
+[
+"S(28) - 0.3",
+"r_gasp",
+0.5
+],
+[
+"E(29) - 0.1",
+"r_what",
+0.4
+]
+],
+"beds": [
+[
+"crickets",
+"S(1) - 0.3",
+"S(2) - 0.05",
+0.5
+],
+[
+"crickets",
+"S(17) - 0.35",
+"S(18) - 0.05",
+0.5
+]
+],
+"music": {
+"fn": "music3",
+"level": 0.12,
+"duck": 0.045,
+"flat_level": 0.1,
+"mutes": [
+[
+"S(1) - 0.3",
+"S(2) - 0.05"
+],
+[
+"S(17) - 0.38",
+"S(18) - 0.08"
+]
+]
+},
+"moves": {
+"gain": 1.0
+}
+}
+}
