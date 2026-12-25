@@ -1,0 +1,831 @@
+{
+ "slug": "emuwar",
+ "seconds": 60.7,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "check",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 2.1,
+   "to": 3.2,
+   "line": 1,
+   "problem": "THE BOSS doesn't sound like The Boss here. A blind listener heard: american and australian",
+   "fix": "new THE BOSS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 5.2,
+   "to": 7.0,
+   "line": 3,
+   "problem": "THE BOSS doesn't sound like The Boss here. A blind listener heard: american and australian",
+   "fix": "new THE BOSS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 7.0,
+   "to": 7.0,
+   "line": null,
+   "problem": "The 'MACHINE GUNS' sign is clipping through the desk as it falls.",
+   "fix": "Adjust the sign's physics or position so it rests on top of the desk surface.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 7.7,
+   "to": 10.1,
+   "line": 4,
+   "problem": "people may swipe here (55%): Specific bullet counts feel like a history lesson.",
+   "fix": "Load the guns. We're ending this now.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 10.8,
+   "to": 10.9,
+   "line": 5,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american and australian",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 12.5,
+   "to": 13.0,
+   "line": 6,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american and australian",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 14.1,
+   "to": 14.6,
+   "line": 7,
+   "problem": "EMU GENERAL doesn't sound like Emu General here. A blind listener heard: american and australian",
+   "fix": "new EMU GENERAL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 19.0,
+   "to": 28.0,
+   "line": null,
+   "problem": "The soldier ball is clipping through the side panel of the truck.",
+   "fix": "Move the soldier ball slightly toward the center of the truck bed to avoid intersecting with the vehicle's geometry.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.2,
+   "to": 21.8,
+   "line": 10,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american and australian",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 24.8,
+   "to": 25.2,
+   "line": 12,
+   "problem": "the voice says it unclearly: \"evening.\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 24.8,
+   "to": 25.2,
+   "line": 12,
+   "problem": "EMU GENERAL doesn't sound like Emu General here. A blind listener heard: british and australian",
+   "fix": "new EMU GENERAL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 25.0,
+   "to": 25.0,
+   "line": null,
+   "problem": "The Emu General's legs are clipping through the side of the truck.",
+   "fix": "Reposition the emu character so its legs are either fully inside or outside the truck frame.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 26.0,
+   "to": 27.3,
+   "line": 13,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american and australian",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 28.1,
+   "to": 30.4,
+   "line": 14,
+   "problem": "NEW ZEALAND doesn't sound like New Zealand here. A blind listener heard: australian",
+   "fix": "new NEW ZEALAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 30.9,
+   "to": 31.4,
+   "line": 15,
+   "problem": "hard to hear over the music or effects: \"they're emus!\"",
+   "fix": "lower the music/effects under this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 31.4,
+   "to": 33.0,
+   "line": 16,
+   "problem": "NEW ZEALAND doesn't sound like New Zealand here. A blind listener heard: american and australian",
+   "fix": "new NEW ZEALAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 33.0,
+   "to": 36.0,
+   "line": 17,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american and australian",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 33.0,
+   "to": 36.0,
+   "line": 17,
+   "problem": "people may swipe here (45%): Repetitive dialogue slows down the action.",
+   "fix": "They are literally unstoppable monsters!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 37.6,
+   "to": 40.3,
+   "line": 19,
+   "problem": "THE BOSS doesn't sound like The Boss here. A blind listener heard: british and australian",
+   "fix": "new THE BOSS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 40.3,
+   "to": 41.7,
+   "line": 20,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american and australian",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 41.7,
+   "to": 42.8,
+   "line": 21,
+   "problem": "THE BOSS doesn't sound like The Boss here. A blind listener heard: american and australian",
+   "fix": "new THE BOSS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 45.3,
+   "to": 47.2,
+   "line": 23,
+   "problem": "THE BOSS doesn't sound like The Boss here. A blind listener heard: american and australian",
+   "fix": "new THE BOSS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 47.0,
+   "to": 47.0,
+   "line": null,
+   "problem": "The caption text 'A POLITICIAN REALLY SAID IT' is cut off on both the left and right sides of the frame.",
+   "fix": "Center the text and ensure it fits within the safe area of the frame.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 47.2,
+   "to": 50.1,
+   "line": 24,
+   "problem": "EMU GENERAL doesn't sound like Emu General here. A blind listener heard: american and australian",
+   "fix": "new EMU GENERAL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 53.4,
+   "to": 56.6,
+   "line": 27,
+   "problem": "people may swipe here (60%): Niche trivia requires outside knowledge to be funny.",
+   "fix": "Wait, why are they on your official seal?",
+   "blocks": true
+  },
+  {
+   "skill": "pace",
+   "from": 10.9,
+   "to": 12.5,
+   "line": 6,
+   "problem": "nobody talks for 1.6 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 14.6,
+   "to": 16.7,
+   "line": 8,
+   "problem": "nobody talks for 2.2 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 19.5,
+   "to": 21.2,
+   "line": 10,
+   "problem": "nobody talks for 1.7 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 23.2,
+   "to": 24.8,
+   "line": 12,
+   "problem": "nobody talks for 1.7 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 53.4,
+   "to": 56.6,
+   "line": 27,
+   "problem": "doesn't make sense: Most viewers won't know the emu is on the coat of arms.",
+   "fix": "rewrite this line",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "au": {
+   "name": "AUSTRALIA",
+   "lines": 9,
+   "recognised": 1.0,
+   "accent": 8.4,
+   "human": 6.0
+  },
+  "pm": {
+   "name": "THE BOSS",
+   "lines": 5,
+   "recognised": 0.0,
+   "accent": 8.4,
+   "human": 5.8
+  },
+  "gun": {
+   "name": "SOLDIER",
+   "lines": 6,
+   "recognised": 0.0,
+   "accent": 8.3,
+   "human": 6.0
+  },
+  "em": {
+   "name": "EMU GENERAL",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 8.3,
+   "human": 5.7
+  },
+  "nz": {
+   "name": "NEW ZEALAND",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 8.2,
+   "human": 6.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "au",
+   "text": "Send the ARMY! The BIRDS are winning!",
+   "t0": 0.0,
+   "t1": 1.76,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 9.0,
+    "human": 6.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "pm",
+   "text": "...did you say BIRDS?",
+   "t0": 2.14,
+   "t1": 3.22,
+   "heard": 1.0,
+   "wer": 0.25,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 9.0,
+    "human": 6.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "au",
+   "text": "BIG ones!",
+   "t0": 3.78,
+   "t1": 4.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "pm",
+   "text": "Fine. Take the MACHINE GUNS.",
+   "t0": 5.18,
+   "t1": 6.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "au",
+   "text": "Ten THOUSAND bullets. This ends today.",
+   "t0": 7.72,
+   "t1": 10.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "gun",
+   "text": "FIRE!",
+   "t0": 10.8,
+   "t1": 10.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "gun",
+   "text": "...it's stuck.",
+   "t0": 12.48,
+   "t1": 12.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "em",
+   "text": "Scatter.",
+   "t0": 14.08,
+   "t1": 14.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 5.5,
+    "fits": 6.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "au",
+   "text": "They have a GENERAL?!",
+   "t0": 16.72,
+   "t1": 18.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "au",
+   "text": "Put the gun on the TRUCK!",
+   "t0": 18.58,
+   "t1": 19.54,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "gun",
+   "text": "Go FASTER!",
+   "t0": 21.22,
+   "t1": 21.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "au",
+   "text": "This IS faster!",
+   "t0": 22.38,
+   "t1": 23.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 6.5
+   }
+  },
+  {
+   "i": 12,
+   "who": "em",
+   "text": "Evening.",
+   "t0": 24.84,
+   "t1": 25.22,
+   "heard": 1.0,
+   "wer": 1.0,
+   "voice": {
+    "heard": [
+     "british",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 5.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "gun",
+   "text": "Did that bird just say EVENING?",
+   "t0": 26.0,
+   "t1": 27.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 14,
+   "who": "nz",
+   "text": "Mate. Are you losing to CHICKENS?",
+   "t0": 28.14,
+   "t1": 30.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "australian",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 15,
+   "who": "au",
+   "text": "They're EMUS!",
+   "t0": 30.9,
+   "t1": 31.44,
+   "heard": 0.33,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 16,
+   "who": "nz",
+   "text": "...so, big chickens.",
+   "t0": 31.44,
+   "t1": 32.98,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "gun",
+   "text": "They're faster than us. They're smarter than us.",
+   "t0": 32.98,
+   "t1": 36.04,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 9.0,
+    "human": 6.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "au",
+   "text": "And they're built like TANKS!",
+   "t0": 36.46,
+   "t1": 37.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 19,
+   "who": "pm",
+   "text": "Report! Who is WINNING?",
+   "t0": 37.56,
+   "t1": 40.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 5.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 20,
+   "who": "gun",
+   "text": "...the chickens, sir.",
+   "t0": 40.26,
+   "t1": 41.7,
+   "heard": 0.67,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "pm",
+   "text": "Come HOME.",
+   "t0": 41.7,
+   "t1": 42.82,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.0,
+    "human": 5.5,
+    "fits": 6.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "au",
+   "text": "Do we at least get MEDALS?",
+   "t0": 42.82,
+   "t1": 45.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 23,
+   "who": "pm",
+   "text": "The medals go to the BIRDS.",
+   "t0": 45.3,
+   "t1": 47.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 6.5
+   }
+  },
+  {
+   "i": 24,
+   "who": "em",
+   "text": "It was a team effort.",
+   "t0": 47.18,
+   "t1": 50.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "australian"
+    ],
+    "accent": 8.5,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 25,
+   "who": "nz",
+   "text": "So the birds WON?",
+   "t0": 50.12,
+   "t1": 51.92,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 26,
+   "who": "au",
+   "text": "We call it a DRAW.",
+   "t0": 51.92,
+   "t1": 53.38,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 27,
+   "who": "nz",
+   "text": "It gets worse. Look at your coat of ARMS.",
+   "t0": 53.38,
+   "t1": 56.6,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 28,
+   "who": "au",
+   "text": "...no.",
+   "t0": 56.6,
+   "t1": 58.68,
+   "heard": 0.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 29,
+   "who": "em",
+   "text": "Evening.",
+   "t0": 58.68,
+   "t1": 59.08,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -1.7,
+ "model": "gemini-3-flash-preview"
+}
