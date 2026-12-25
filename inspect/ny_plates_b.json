@@ -1,0 +1,360 @@
+{
+ "slug": "ny_plates_b",
+ "seconds": 25.7,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 2.4,
+   "to": 3.7,
+   "line": 1,
+   "problem": "DENMARK doesn't sound like Denmark here. A blind listener heard: russian and russia",
+   "fix": "new DENMARK voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 5.7,
+   "to": 7.3,
+   "line": 3,
+   "problem": "DENMARK doesn't sound like Denmark here. A blind listener heard: american",
+   "fix": "new DENMARK voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 9.4,
+   "to": 12.6,
+   "line": 5,
+   "problem": "DENMARK's accent is weak here (5.5/10)",
+   "fix": "new DENMARK voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 9.4,
+   "to": 12.6,
+   "line": 5,
+   "problem": "people may swipe here (68%): Turns into a cultural fact lesson.",
+   "fix": "In Denmark, more broken plates mean more friends!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 9.5,
+   "to": 9.5,
+   "line": null,
+   "problem": "The speech bubble for Denmark is almost entirely transparent, making the text nearly impossible to read against the background.",
+   "fix": "Increase the opacity of the speech bubble background to solid white.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 15.5,
+   "to": 17.1,
+   "line": 7,
+   "problem": "ENGLAND doesn't sound like England here. A blind listener heard: russian and american",
+   "fix": "new ENGLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 15.5,
+   "to": 17.1,
+   "line": 7,
+   "problem": "people may swipe here (45%): Random character appears without setup.",
+   "fix": "Wait, I cleaned my porch for nothing?!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 20.0,
+   "to": 22.2,
+   "line": 9,
+   "problem": "people may swipe here (58%): Historical reference slows the pacing down.",
+   "fix": "Weak! In Italy we throw actual furniture!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 24.5,
+   "to": 25.0,
+   "line": null,
+   "problem": "The speech bubble for the USA is positioned too low, covering the top part of the character's eyes.",
+   "fix": "Move the speech bubble higher so it does not overlap with the character's face.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 5.7,
+   "to": 7.3,
+   "line": 3,
+   "problem": "doesn't make sense: Unclear how police bringing plates fits visually.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 15.5,
+   "to": 17.1,
+   "line": 7,
+   "problem": "doesn't make sense: England visual setup feels disconnected from story.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 23.1,
+   "to": 25.7,
+   "line": 10,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "us": {
+   "name": "USA",
+   "lines": 6,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 7.3
+  },
+  "dk": {
+   "name": "DENMARK",
+   "lines": 3,
+   "recognised": 0.33,
+   "accent": 7.3,
+   "human": 7.0
+  },
+  "en": {
+   "name": "ENGLAND",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 8.5,
+   "human": 7.0
+  },
+  "it": {
+   "name": "ITALY",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 6.5,
+   "human": 7.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "text": "Somebody's throwing PLATES at my house!",
+   "t0": 0.76,
+   "t1": 1.98,
+   "heard": 0.86,
+   "wer": 0.29,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "dk",
+   "text": "Happy New Year, NEIGHBOR!",
+   "t0": 2.38,
+   "t1": 3.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "russian",
+     "russia"
+    ],
+    "accent": 6.5,
+    "human": 7.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "text": "I'm calling the POLICE!",
+   "t0": 4.14,
+   "t1": 5.04,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "dk",
+   "text": "The police brought TWO.",
+   "t0": 5.72,
+   "t1": 7.26,
+   "heard": 1.0,
+   "wer": 0.25,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "text": "Everybody here HATES me.",
+   "t0": 7.62,
+   "t1": 8.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "dk",
+   "text": "Nonsense! In Denmark, more plates means more FRIENDS.",
+   "t0": 9.42,
+   "t1": 12.62,
+   "heard": 1.0,
+   "wer": 0.12,
+   "voice": {
+    "heard": [
+     "danish",
+     "denmark"
+    ],
+    "accent": 5.5,
+    "human": 7.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "text": "...so I'm the most POPULAR guy here.",
+   "t0": 13.32,
+   "t1": 14.98,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "en",
+   "text": "...I swept my step for NOTHING.",
+   "t0": 15.48,
+   "t1": 17.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "russian",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 7.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "MORE plates! BIGGER ones!",
+   "t0": 18.0,
+   "t1": 19.5,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "it",
+   "text": "Amateurs! Naples used to throw FURNITURE!",
+   "t0": 19.96,
+   "t1": 22.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "italian",
+     "italy"
+    ],
+    "accent": 6.5,
+    "human": 7.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "us",
+   "text": "...new rule. Nobody throws ANYTHING!",
+   "t0": 23.12,
+   "t1": 25.0,
+   "heard": 1.0,
+   "wer": 0.2,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.0,
+    "fits": 8.5
+   }
+  }
+ ],
+ "loudness": -14.0,
+ "peak": -2.5,
+ "model": "gemini-3.6-flash"
+}
