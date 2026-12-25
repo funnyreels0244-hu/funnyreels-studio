@@ -6,6 +6,7 @@ import json, sys
 import numpy as np, soundfile as sf
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 import sfx as SFX
+import moves as MV
 SR = 48000
 W, d3p, aud = sys.argv[1:4]
 P = json.load(open(f"{W}/plan.json")); A = json.load(open(d3p))["audio"]; L = P["lines"]; total = P["total"]; n = int(total * SR)
@@ -23,11 +24,16 @@ for l in L:
     a, _ = sf.read(f"{aud}/line{l['i']:02d}.wav", dtype="float32")
     a = np.concatenate([pad, a, pad]); s = int(l["start"] * SR); e = min(n, s + len(a)); voice[s:e] += a[: e - s]
 fx = np.zeros(n, np.float32)
-for st, name, g in A.get("fx", []):
+for st, name, g in list(A.get("fx", [])) + MV.sounds(P.get("moves", []), A):
     st = X(st); a = SFX.make(name, seed=int(abs(st) * 1000) % 9973)
     s = max(0, int(st * SR)); e = min(n, s + len(a))
     if e > s:
         fx[s:e] += a[: e - s] * g * (0.7 if name in ("gavel", "crash", "vineboom") else 0.45)
+for name, a0, a1, g in (A.get("beds", []) if A.get("moves") else []):   # rain, wind, fire, city, marching: quiet, faded in and out
+    s = max(0, int(X(a0) * SR)); e = min(n, int(X(a1) * SR))
+    if e > s:
+        a = SFX.bed(name, (e - s) / SR, seed=s % 997)[: e - s]; r = np.arange(e - s) / SR
+        fx[s:e] += (a * np.minimum(1, np.minimum(r / 0.06, r[::-1] / 0.06)) * g).astype(np.float32)
 if A.get("room_tone"):
     rt = np.convolve(np.random.default_rng(9).standard_normal(n), np.ones(200) / 200, mode="same").astype(np.float32)
     rt *= 0.0035 / (np.sqrt((rt ** 2).mean()) + 1e-9)

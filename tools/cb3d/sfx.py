@@ -110,6 +110,12 @@ def _make(name, seed=0):
     if name == "thud":
         n = int(0.3 * SR); t = np.arange(n) / SR
         return 0.85 * np.sin(2 * np.pi * np.cumsum(95 * np.exp(-t * 10) + 48) / SR) * env(n, 0.002, 0.07)
+    if name == "land":            # ball lands: a drum you feel more than hear, plus a little skin
+        n = int(0.42 * SR); t = np.arange(n) / SR
+        y = np.sin(2 * np.pi * np.cumsum(78 * np.exp(-t * 16) + 50) / SR) * env(n, 0.0015, 0.1)
+        y += 0.35 * np.sin(2 * np.pi * np.cumsum(190 * np.exp(-t * 30) + 105) / SR) * env(n, 0.001, 0.035)
+        y += bandnoise(n, rng, 150, 2200) * env(n, 0.0004, 0.014) * 0.35
+        return 0.95 * np.tanh(1.5 * y)
     if name == "boing":
         n = int(0.38 * SR); t = np.arange(n) / SR
         f = 330 + 140 * np.sin(2 * np.pi * 13 * t) * np.exp(-t * 5) + 120 * np.exp(-t * 8)
@@ -232,6 +238,29 @@ def bed(name, dur, seed=0):
             m = 1800
             y[s:s + m] += bandnoise(m, rng, 50, 700) * env(m, 0.001, 0.015)
         return y * 0.9
+    if name == "rain":            # steady rain on grass + close drops
+        y = bandnoise(n, rng, 700, 7000) * 0.22 * (0.9 + 0.1 * np.sin(2 * np.pi * 0.23 * t))
+        for _ in range(int(dur * 16)):
+            s = int(rng.uniform(0, max(1, n - 900))); m = int(rng.uniform(200, 700)); f = rng.uniform(900, 2600)
+            y[s:s + m] += np.sin(2 * np.pi * f * np.arange(m) / SR) * env(m, 0.0004, 0.004) * rng.uniform(0.05, 0.22)
+        return y
+    if name == "march":           # boots in step, about two and a half steps a second
+        y = np.zeros(n); per = int(SR * 0.38)
+        for j, s in enumerate(range(0, max(1, n - 5000), per)):
+            m = 4800; tt = np.arange(m) / SR
+            for q in range(5):    # five men, not perfectly together
+                o = s + int(rng.uniform(0, 0.02) * SR); k = min(m, n - o)
+                if k > 0: y[o:o + k] += ((bandnoise(m, rng, 90, 1500) * env(m, 0.001, 0.022) * 0.5 + np.sin(2 * np.pi * 72 * tt) * env(m, 0.001, 0.045) * 0.6) * rng.uniform(0.6, 1.0))[:k] * 0.35
+        return y
+    if name == "city":            # far traffic + a chanting crowd murmur
+        y = bandnoise(n, rng, 60, 420) * 0.3 + bandnoise(n, rng, 350, 1400) * 0.16 * (0.55 + 0.45 * np.sin(2 * np.pi * 2.55 * t) ** 2)
+        for s0, f in ((0.35, 392), (0.95, 330)):
+            s = int(s0 * SR); m = int(0.22 * SR)
+            if s + m < n: tt = np.arange(m) / SR; y[s:s + m] += 0.05 * np.sign(np.sin(2 * np.pi * f * tt)) * np.minimum(1, np.minimum(tt / 0.01, tt[::-1] / 0.03))
+        return y
+    if name == "gust":            # strong wind with a whistle in it
+        w = 0.55 + 0.45 * np.sin(2 * np.pi * 0.9 * t); f = 520 + 160 * np.sin(2 * np.pi * 0.7 * t)
+        return bandnoise(n, rng, 120, 1300) * 0.42 * w + 0.05 * w * np.sin(2 * np.pi * np.cumsum(f) / SR)
     if name == "wind":
         return bandnoise(n, rng, 100, 900) * 0.3 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.3 * t))
     raise ValueError(name)

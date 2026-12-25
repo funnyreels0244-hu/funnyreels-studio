@@ -32,6 +32,7 @@ c.vis = (code, t) => { for (const l of L) { if (l.who !== code || t < l.start ||
 // emphasis: caps words, numbers and words ending in ! get a hop + stretch when they are said
 c.emph = (code, t) => { let e = 0; for (const l of L) { if (l.who !== code || t < l.start - 0.1 || t > l.end + 0.3) continue;
   l.words.forEach((w, j) => { if (K.isKey(w) || /!$/.test(w)) e = Math.max(e, K.bump(t, l.start + l.wt[j] - 0.05, 0.28)); }); } return e; };
+c.soft = (ch, obj, o = {}) => { (ch.softs = ch.softs || []).push({ obj, y: obj.position.y, rz: obj.rotation.z, g: 0.3, kick: 0.9, lag: 0.05, ...o }); return obj; };
 c.S = i => L[i].start; c.EN = i => L[i].end;
 c.W = (i, re) => { const l = L[i]; const k = l.words.findIndex(w => re.test(w)); return l.start + l.wt[Math.max(0, k)]; };
 
@@ -57,6 +58,63 @@ function drawLineBubble(t, sh) {
 function drawLabel() { ctx.save(); ctx.font = '800 28px Nunito'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = '#000'; ctx.shadowBlur = 4; ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.fillText('@funnyreels · ai voices', W / 2, 1876); ctx.restore(); }
 c.place = (txt, t, t0, t1, y = 360) => { if (t < t0 || t > t1) return; const a = smooth(t0, t0 + 0.12, t) * (1 - smooth(t1 - 0.12, t1, t)); ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2, y); ctx.rotate(-0.03); ctx.font = '62px Anton'; const tw = ctx.measureText(txt).width; ctx.fillStyle = '#f3e6c4'; ctx.strokeStyle = '#3a2a14'; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-tw / 2 - 34, -52, tw + 68, 104, 12); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#3a2a14'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore(); };
 
+// ------------------------------------------------------------ motion v3 (EP.motion = 3), Dec 24
+// slow in and slow out, a crouch before every jump, a squash and a dust puff on every landing, hats that keep moving after the head stops,
+// a blink between two moods, eyes that travel instead of teleporting. Jumps come from PLAN.moves (moves.py), so the drum lands on the same frame.
+const M3 = EP.motion === 3, MV = PLAN.moves || [], DT = 1 / 60;
+c.envS = (code, t) => { let s = 0, w = 0; for (let k = -3; k <= 3; k++) { const q = 4 - Math.abs(k); s += q * c.talk(code, t + k / 30); w += q; } return s / w; };
+function act3(code, ch, t) {
+  let hop = 0, sq = 0, rock = 0, wide = 0; const me = ch.root.position.x;
+  for (const m of MV) { const u = t - m.t, a = clamp(0.45 + m.h * 1.2, 0, 1.15);
+    if (m.who === code) { const C = 0.18, v = u - m.d;
+      if (u > -C && u <= 0) sq -= 0.2 * a * smooth(0, 1, (u + C) / C);
+      else if (u > 0 && v < 0) { const k = u / m.d; hop += m.h * 4 * k * (1 - k); sq += K.lerp(-0.2 * a, 0.17 * a * Math.abs(1 - 2 * k), clamp(u / 0.05)); wide = Math.max(wide, Math.sin(Math.PI * k)); }
+      else if (v >= 0 && v < 0.9) sq -= 0.25 * a * Math.exp(-v * 8) * Math.cos(v * 21); }
+    else if (m.h >= 0.3) { const v = u - m.d; if (v >= 0 && v < 0.7) { sq -= 0.055 * a * Math.exp(-v * 8) * Math.cos(v * 24); hop += 0.05 * a * Math.max(0, Math.sin(Math.PI * clamp(v / 0.16))); } } }
+  for (const l of L) { if (t < l.start - 0.3 || t > l.end + 0.7) continue; const still = l.text.startsWith('...');
+    if (l.who === code) { const u = t - l.start, v = t - l.end, dir = Math.sign((ch._look || {}).x || 0);
+      if (!still && u > -0.16 && u < 0.05) sq -= 0.05 * Math.sin(Math.PI * (u + 0.16) / 0.21);        // breath in
+      rock -= dir * (still ? 0.03 : 0.065) * smooth(0, 0.2, u) * (1 - smooth(0, 0.35, v));             // lean into what you say, ease back out
+      if (v > 0) sq -= 0.035 * Math.exp(-v * 7) * Math.cos(v * 17); }
+    else if (/!$/.test(l.text) && c.balls[l.who] && c.balls[l.who].root.visible) { const u = t - l.start; rock += 0.07 * Math.sign(c.balls[l.who].root.position.x - me) * smooth(0.02, 0.16, u) * (1 - smooth(0.35, 0.95, u)); } }
+  return { hop, sq, rock, wide };
+}
+function perform(t, sh) {
+  for (const code in c.balls) { c.balls[code].root.visible = false; c.balls[code]._vis = c.vis(code, t); }
+  EP.pose(t, st, c, sh);
+  for (const code in c.balls) { const ch = c.balls[code]; if (!ch.root.visible || ch.noAct) continue;
+    const ph = code.charCodeAt(0) * 0.7 + (code.charCodeAt(1) || 0) * 0.3, env = c.envS(code, t), A = act3(code, ch, t);
+    ch.root.position.y += ch.R * (0.03 * env + A.hop);
+    const s2 = Math.max(0.6, 1 + 0.018 * Math.sin(t * 2.5 + ph) + 0.05 * env + A.sq);
+    ch.sq.scale.y *= s2; ch.sq.scale.x /= Math.sqrt(s2); ch.sq.scale.z /= Math.sqrt(s2);
+    ch.sq.rotation.z = (ch.rockBase || 0) + A.rock + 0.045 * env * Math.sin(t * 5.2 + ph) + 0.014 * Math.sin(t * 1.3 + ph);
+    if (A.wide > 0) for (const e of ch.eyes) e.eye.scale.y *= 1 + 0.12 * A.wide; }
+}
+// replay the last 0.7 s of this shot (cheap: no drawing) and let everything loose follow the body like a spring
+function follow(t, sh) {
+  const n = Math.min(42, Math.max(0, Math.floor((t - sh.t0) / DT))), rec = {};
+  for (let k = n; k >= 0; k--) { const tt = t - k * DT; perform(tt, sh); for (const code in c.balls) { const ch = c.balls[code]; if (!ch.root.visible) continue; const p = ch.root.position, u = ch.eyes[0].em.uniforms.pup.value; (rec[code] = rec[code] || []).push([p.x, p.y, u.x, u.y, ch._mood]); } }
+  for (const code in rec) { const ch = c.balls[code], r = rec[code], N = r.length; if (!ch.root.visible) continue;
+    const w = r.slice(-8); let px = 0, py = 0; w.forEach(q => { px += q[2]; py += q[3]; }); for (const e of ch.eyes) e.em.uniforms.pup.value.set(px / w.length, py / w.length);
+    for (let k = N - 1; k > 0 && N - k < 12; k--) if (r[k][4] !== r[k - 1][4]) { const b = clamp(1 - (N - 1 - k) * DT / 0.17); for (const e of ch.eyes) { const q = e.em.uniforms.lidT; q.value = K.lerp(q.value, 1, Math.sin(Math.PI * 0.5 * b)); } break; }
+    for (const o of ch.softs || []) { let l = 0, lv = 0, a = 0, av = 0;
+      for (let k = 2; k < N; k++) { const vy = (r[k][1] - r[k - 1][1]) / DT, vy0 = (r[k - 1][1] - r[k - 2][1]) / DT, vx = (r[k][0] - r[k - 1][0]) / DT, vx0 = (r[k - 1][0] - r[k - 2][0]) / DT, dy = vy - vy0, dx = vx - vx0;
+        lv += -o.g * dy - (34 * l + 3.2 * lv) * DT; l += lv * DT; if (l < 0) { l = 0; lv = Math.abs(lv) * 0.3; }
+        av += o.lag * 9 * dx + (dy > 1.2 ? o.kick * 0.35 * dy * (code.length % 2 ? 1 : -1) : 0) - (90 * a + 6.5 * av) * DT; a += av * DT; }
+      o.obj.position.y = o.y + Math.min(l, 0.6) * ch.R; o.obj.rotation.z = o.rz + clamp(a, -0.38, 0.38); } }
+}
+const DUST = M3 ? Array.from({ length: 14 }, () => { const m = K.M(new THREE.SphereGeometry(1, 14, 10), K.toon(0xffffff), { cast: false, recv: false, outline: 0.1, olc: 0xb9a58c }); m.visible = false; K.scene.add(m); return m; }) : [];
+function dust(t, sh) {
+  DUST.forEach(m => { m.visible = false; }); let q = 0, bump = 0; if (sh.dust === false) return 0;
+  for (const m of MV) { const u = t - m.t - m.d, ch = c.balls[m.who]; if (u < 0 || u > 0.42 || !ch || !ch.root.visible || m.t + m.d < sh.t0) continue; bump = Math.max(bump, 0.16 * m.h * Math.max(0, 1 - u / 0.2)); if (m.h < 0.2) continue;
+    for (let j = 0; j < 7 && q < DUST.length; j++) { const d = DUST[q++], a = -0.35 + j / 6 * (Math.PI + 0.7), k = easeOut(clamp(u / 0.42)), rr = ch.R * (0.8 + 0.7 * k), s = ch.R * (0.2 + 0.09 * (j % 3)) * (1 - k * k) * Math.min(1.3, 0.62 + m.h); d.visible = s > 0.01; d.position.set(ch.root.position.x + Math.cos(a) * rr, 0.1 + 0.16 * k * (1 + j % 2), ch.root.position.z + Math.max(0.15, Math.sin(a) * rr * 0.75)); d.scale.set(s * 1.15, s * 0.8, s); d.material.color.set(sh.dust || 0xefe6d6); } }
+  return bump;
+}
+// brightest spot = whoever is talking; it glides from one speaker to the next
+let spotOf = (t, sh) => { const at = i => { const l = L[i], ch = l && c.balls[l.who]; if (ch && ch.root.visible) { const h = K.headInfo(ch); return [h.x, h.y, h.r]; } return null; };
+  const i = c.lineAt(t), dflt = sh.focus ? (() => { const [x, y] = K.scr(V(...sh.focus)); return [x, y, 230]; })() : null; const A = (i >= 0 && !(sh.focusOnly) && at(i)) || dflt; if (!A) return null;
+  const B = (i > 0 && L[i].start - 0.05 > sh.t0 && at(i - 1)) || A, k = smooth(0, 0.24, t - (i >= 0 ? L[i].start - 0.05 : 0)); return A.map((v, j) => K.lerp(B[j], v, k)); };
+
 window.renderAt = function (t, fmt = 'jpeg') {
   const sh = shotAt(t);
   for (const k in SETS) SETS[k].visible = k === sh.set;
@@ -69,10 +127,10 @@ window.renderAt = function (t, fmt = 'jpeg') {
     const kin = clamp((t - p.t) / (2 / 30)), kout = smooth(p.t + d, p.t + d + 0.25, t); F.fov = F.fov / (1 + (z - 1) * kin * (1 - kout)); }
   let pk = 0; for (const p of (sh.punch || [])) pk = Math.max(pk, (p.kick ?? 0.08) * Math.max(0, 1 - (t - p.t) / 0.25) * (t >= p.t ? 1 : 0));
   K.applyCam(F, (EP.shake ? EP.shake(t, sh) : 0) + pk, t);
-  for (const code in c.balls) { c.balls[code].root.visible = false; c.balls[code]._vis = c.vis(code, t); }
-  EP.pose(t, st, c, sh);
+  if (M3) { follow(t, sh); if (EP.after) EP.after(t, st, c, sh); const b = dust(t, sh); if (b > 0) K.applyCam({ ...F, sy: (F.sy ?? 960) + 90 * b * Math.cos(t * 70) }, 0, t); }
+  else { for (const code in c.balls) { c.balls[code].root.visible = false; c.balls[code]._vis = c.vis(code, t); } EP.pose(t, st, c, sh); }
   // generic acting on top of the episode's poses: breathing, talk bob + rock, emphasis hops with stretch
-  for (const code in c.balls) { const ch = c.balls[code]; if (!ch.root.visible || ch.noAct) continue;
+  if (!M3) for (const code in c.balls) { const ch = c.balls[code]; if (!ch.root.visible || ch.noAct) continue;
     const ph = code.charCodeAt(0) * 0.7 + (code.charCodeAt(1) || 0) * 0.3; const env = c.talk(code, t), em = c.emph(code, t);
     ch.root.position.y += ch.R * (0.045 * env + 0.2 * em);
     const s2 = 1 + 0.016 * Math.sin(t * 2.5 + ph) + 0.035 * env + 0.09 * em;
@@ -80,7 +138,8 @@ window.renderAt = function (t, fmt = 'jpeg') {
     ch.sq.rotation.z = (ch.rockBase || 0) + 0.06 * env * Math.sin(t * 6.3 + ph) + 0.012 * Math.sin(t * 1.3 + ph); }
   for (const code in c.balls) { const ch = c.balls[code]; K.blobUnder(ch.blob, ch, ch.floorY || 0); }
   K.drawGL(sh.filter || 'saturate(1.08) contrast(1.04)');
-  K.vignette(0.26);
+  if (M3 && sh.dark !== 0) { const q = spotOf(t, sh); if (q) K.spotlight(q[0], q[1], q[2], sh.dark ?? 0.42, sh.warm ?? 0.3); }
+  K.vignette(M3 ? 0.2 : 0.26);
   if (sh.snow) K.snow(t, sh.snow);
   if (EP.under) EP.under(t, st, c, sh);
   drawLineBubble(t, sh);

@@ -14,6 +14,7 @@ import soundfile as sf
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sfx as SFX  # noqa: E402
+import moves as MV  # noqa: E402
 
 SR = 48000
 FPS = 30
@@ -128,7 +129,7 @@ def main():
         ev[k] = X(e)
     plan = {"fps": FPS, "total": total, "title": ep["title"], "lines": lines, "ev": ev,
             "cast": {k: {"name": v["name"]} for k, v in ep["cast"].items()},
-            "scene": D["scene"], "d3": D.get("d3", {})}
+            "scene": D["scene"], "d3": D.get("d3", {}), "moves": MV.build(lines, A, X)}
     json.dump(plan, open(os.path.join(work, "plan.json"), "w"), indent=1)
 
     # ---------------------------------------------------------------- audio
@@ -139,7 +140,7 @@ def main():
         s = int(l["start"] * SR); e = min(n, s + len(a))
         voice[s:e] += a[: e - s]; act[s:e] = 1
     mix = voice.copy()
-    for st, name, g in A.get("fx", []):
+    for st, name, g in list(A.get("fx", [])) + MV.sounds(plan["moves"], A):
         st = X(st)
         a = SFX.make(name, seed=int(abs(st) * 1000) % 9973)
         s = max(0, int(st * SR)); e = min(n, s + len(a))

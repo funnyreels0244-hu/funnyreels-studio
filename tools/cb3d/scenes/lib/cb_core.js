@@ -284,6 +284,7 @@ export function setFace(ch, moodA, moodB = moodA, k = 0, look = { x: 0, y: 0 }, 
   const A = MOODS[moodA] || MOODS.neutral, B = MOODS[moodB] || MOODS.neutral;
   const mix = key => lerp(A[key], B[key], k);
   const mood = k > 0.5 ? moodB : moodA;
+  ch._mood = mood; ch._look = look;
   for (const e of ch.eyes) {
     const u = e.em.uniforms; let lidT = mix('lidT'); if (blink > 0) lidT = lerp(lidT, 1.0, blink);
     u.lidT.value = lidT; u.lidTilt.value = mix('lidTilt'); u.lowT.value = mix('lowT'); u.lowArc.value = mix('lowArc'); u.pupR.value = mix('pupR');
@@ -479,6 +480,12 @@ function drawLook2() {
   ctx.save(); ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = 0.5; ctx.imageSmoothingQuality = 'high'; ctx.drawImage(glowC, 0, 0, W, H); ctx.restore();
   // night grade: cool top, warm floor
   ctx.save(); ctx.globalCompositeOperation = 'soft-light'; const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(40,60,150,0.5)'); g.addColorStop(0.45, 'rgba(90,80,140,0.12)'); g.addColorStop(1, 'rgba(255,190,120,0.22)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+}
+export function spotlight(x, y, r, a = 0.42, warm = 0.3) {
+  const r0 = Math.max(250, r * 1.25), r1 = Math.max(860, r * 3.3);
+  ctx.save(); ctx.globalCompositeOperation = 'multiply'; const g = ctx.createRadialGradient(x, y, r0, x, y, r1); const m = (k) => `rgb(${255 - 175 * a * k | 0},${255 - 185 * a * k | 0},${255 - 120 * a * k | 0})`;
+  g.addColorStop(0, m(0)); g.addColorStop(0.35, m(0.55)); g.addColorStop(0.7, m(1)); g.addColorStop(1, m(1.25)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+  ctx.save(); ctx.globalCompositeOperation = 'soft-light'; const q = ctx.createRadialGradient(x, y - r * 0.4, r * 0.1, x, y, r1 * 0.72); q.addColorStop(0, `rgba(255,236,196,${warm})`); q.addColorStop(1, 'rgba(255,236,196,0)'); ctx.fillStyle = q; ctx.fillRect(0, 0, W, H); ctx.restore();
 }
 export function vignette(a = 0.28, col = '0,0,0') { const vg = ctx.createRadialGradient(W / 2, H * 0.48, H * 0.32, W / 2, H * 0.5, H * 0.74); vg.addColorStop(0, `rgba(${col},0)`); vg.addColorStop(1, `rgba(${col},${a})`); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); }
 const GRAIN = Array.from({ length: 4 }, (_, gi) => { const c = document.createElement('canvas'); c.width = 540; c.height = 960; const x = c.getContext('2d'); const im = x.createImageData(540, 960); const r = rng(101 + gi); for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (r() + r() + r() - 1.5) * 120; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } x.putImageData(im, 0, 0); return c; });
