@@ -21,5 +21,7 @@ export function mapSet(c, key, { lon, lat, s = 0.3, box = 30, over = {}, light =
 }
 // country names painted on the ground
 export function label(g, txt, at, size = 0.42, rot = 0, col = '#ffffff') { const t = K.canvasTex(1024, 160, (x, w, h) => { x.clearRect(0, 0, w, h); x.font = '128px Anton'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineJoin = 'round'; x.lineWidth = 26; x.strokeStyle = '#2a1c3a'; x.strokeText(txt, w / 2, h / 2 + 4); x.fillStyle = col; x.fillText(txt, w / 2, h / 2 + 4); });
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(size * 6.4, size), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.rotation.z = rot; m.position.set(at[0], TOP + 0.02, at[2]); m.renderOrder = 2; g.add(m); return m; }
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(size * 6.4, size), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.rotation.z = rot; m.position.set(at[0], TOP + 0.02, at[2]); m.renderOrder = 2; g.add(m); (g.userData.lab = g.userData.lab || []).push(m); return m; }
 export function waves(g, t) { g.userData.wv.forEach((w, i) => { const k = 0.5 + 0.5 * Math.sin(t * 1.6 + i * 1.7); w.scale.setScalar(0.55 + 0.5 * k); }); }
+// a country name fades out while the big words pass over it (call after the camera is set)
+export function fadeLabels(g, capsY = 1375) { for (const m of g.userData.lab || []) { const p = m.getWorldPosition(new THREE.Vector3()), [x, y] = K.scr(p); const near = Math.max(Math.abs(y - capsY) - 120, (Math.abs(x - 540) - 640) * 0.8); m.material.opacity = clamp(near / 70); } }
