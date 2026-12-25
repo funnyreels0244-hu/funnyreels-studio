@@ -55,6 +55,9 @@ def run(slug):
     def bad(skill, t, what, fix, line=None, block=True): I.append({"skill": skill, "from": round(num(t[0]), 1), "to": round(num(t[1]), 1), "line": line, "problem": what, "fix": fix, "blocks": bool(block)})
     # 1. WORDS: can you understand every line in the finished mix?
     dry = f"media/{os.environ.get('AUDIO', 'cbaudio_cx')}/{slug}"
+    if ep.get("voices_of") and not glob.glob(f"{dry}/line*.wav"):  # a cut that uses another episode's voice lines
+        base = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'funnyreels0244-hu/funnyreels-studio')}/media/{os.environ.get('AUDIO', 'cbaudio_cx')}/{ep['voices_of']}"; os.makedirs(dry, exist_ok=True)
+        for l in L: sh("curl", "-sfL", "--retry", "3", "-o", f"{dry}/line{l['i']:02d}.wav", f"{base}/line{l['i']:02d}.wav")
     for l in L:
         f = f"{dry}/line{l['i']:02d}.wav"; l["wer"] = round(wer(l["say"], transcribe(asr, f, 5)), 2) if os.path.exists(f) else None
         if l["wer"] is not None and l["wer"] > 0.34: bad("words", at(l), f"the voice says it unclearly: \"{l['say']}\"", "re-record this line", l["i"])
