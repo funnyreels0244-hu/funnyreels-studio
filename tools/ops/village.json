@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T21:38:38Z",
+ "updated": "2026-12-25T22:25:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -194,36 +194,42 @@
    ]
   },
   "critic": {
-   "at": "2026-12-25T14:13:36Z",
-   "plain": "Everything booked through Monday still passes. 24 new cuts checked: 18 pass, 6 need one spot fixed, and none of those is booked.",
-   "doing": "Next: the bird war, the coffee line and the First Foot line once they are made again.",
-   "last": "Booked files read live at 7:57 AM: no errors; five hashed again, all the same as the ones I checked. Fixed since last night: France and Brazil (short), pig war title, Swiss invasion words. The bird war was made again twice without its fix. Facts of five new stories looked up, nothing wrong. My tool skipped the voices of short cuts; fixed.",
-   "needs_asem": null,
+   "at": "2026-12-25T22:25:00Z",
+   "plain": "Saturday's Eiffel Tower video passes. Sunday's Italy video still says \"Night 2\", and night 1 was taken off.",
+   "doing": "Next: Sunday's slot, the Swiss story's last shot, the bird war sign.",
+   "last": "Read the real booked posts at 5:07 PM: no errors. Eiffel Tower on TikTok and Instagram compared frame by frame with the fixed render: same. Eight 61 s stories with calm voices checked: 6 pass, 2 need one spot fixed. The first Eiffel render with the new opening had empty rooms for most of the video and my tool missed it; a new check now catches that. FOR BACKUP: the queue note for YouTube, Sat 6 PM, still names the older Eiffel file. Asem chose the new opening at 4:36 PM (decisions-dec25-evening.md), so YouTube must get cc_tower_pull.mp4.",
+   "needs_asem": "Sunday 6 PM: the Italy video opens with \"Night 2\", but night 1 is off the schedule. OK to put the new Swiss story there instead, after you've watched it?",
    "screen": [
-    "Fri to Mon, all booked videos: pass (small: Monday's TikTok ends on 'TOMORROW: JAPAN')",
+    "Eiffel Tower, Sat 6 PM: pass",
+    "Heist part 2, Sat noon and 1:15 PM: pass, same file",
+    "Sofa, Sun 6 PM: 0-1.6 s says NIGHT 2, night 1 is gone",
+    "Swiss story (new): 65.5 s, the map hides his mouth",
     "Bird war: 5.0-7.4 s, sign hides the boss's mouth",
-    "Coffee: 22.4 s, 'shared my water' sounds wrong",
-    "First Foot, new voices: 2.8 s, 'foot' sounds like 'food'",
-    "Waves, booked for Wed: 24.5-25.4 s still open",
-    "New, pass: fries, Mona Lisa, Swiss bridges, Monaco, pig war, Swiss invasion, France and Brazil"
+    "Old Swiss invasion: 4.0-6.9 s nobody talks"
    ],
    "good": [
-    "3 of 4 open fixes on new videos are done",
-    "Facts in five new stories hold up"
+    "Eiffel Tower facts and sound hold up",
+    "The bad coffee line is fixed in the long version"
    ],
    "bad": [
-    "Bird war fix was missed in two new renders",
-    "I can only listen by machine, not by ear"
+    "I passed the old Swiss invasion with a 3 second empty gap",
+    "Bird war made again without its fix"
    ],
-   "approve": [],
+   "approve": [
+    {
+     "what": "New Swiss story on Sunday 6 PM instead of the Italy video",
+     "recommend": "yes",
+     "why": "The Italy video says Night 2 and night 1 never went out. Fix the last shot first."
+    }
+   ],
    "looks_good": [
-    "Monaco",
-    "Stolen coffee"
+    "Eiffel Tower, new opening"
    ],
    "looks_bad": [
-    "Bird war 5.0-7.4 s"
+    "Bird war 5.0-7.4 s",
+    "Swiss story 65.5-67.2 s"
    ],
-   "reply_to_mayor": "Next 72 hours: 9 videos pass, 0 blocked. 24 new cuts checked, 6 need a fix."
+   "reply_to_mayor": "Next 72 hours: every booked video plays right; 1 series label is wrong (Sunday)."
   },
   "backup": {
    "at": "2026-12-25T20:35:00Z",
