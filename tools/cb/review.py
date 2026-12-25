@@ -24,6 +24,20 @@ Scores are 1-10 with one decimal. Name exact timestamps. Check: blank or half-em
 characters cut off by the frame edge, faces hard to read, busy background, robotic or mumbled voice,
 silence or audio out of sync with text, things hidden under the app UI (bottom 20%, right 15%), boring repeated shots."""
 
+VOICE = """You are a casting director and sound editor for viral animated comedy Shorts. Flag-balls (countries) talk. Watch the WHOLE video with sound.
+Judge ONLY the voices and the sounds, not the picture and not the story. Be harsh and exact. The voices are computer made: say where that shows.
+10 = could be a real funny voice actor. 7 = fine but forgettable. 5 = robotic, flat, mumbled or annoying.
+Return ONLY JSON with this shape:
+{"voices": [{"country": "France", "score": n, "easy_to_understand": n, "sounds_like_a_real_person": n, "funny_and_alive": n, "accent": "what accent you hear, or none", "problem": "the one worst thing, or none", "fix": "..."}],
+ "lines": [{"time": "0:03", "country": "...", "heard": "the exact words you hear", "score": n, "problem": "robotic / flat / rushed / mumbled / too loud / too quiet / wrong feeling / none"}],
+ "worst_three_lines": ["time + words + why"],
+ "best_three_lines": ["time + words + why"],
+ "sounds": [{"time": "0:07", "sounds_like": "what you think the sound effect is", "fits_the_joke": "yes/no", "too_loud_or_quiet": "ok/too loud/too quiet"}],
+ "music": "one sentence: does it help, is it too loud, is it annoying",
+ "two_voices_that_sound_too_alike": "names or none",
+ "biggest_voice_improvement": "one sentence"}
+List EVERY spoken line in order."""
+
 
 def req(url, data=None, headers=None, method=None):
     r = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
@@ -58,7 +72,7 @@ def review(path):
     fl = av if isinstance(av, list) else av.get("flash", []) + av.get("lite", [])
     cands = [MODEL] + [m for m in fl if m != MODEL]
     J = Lm.Model(cands, "review")
-    r = J.call([{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}}, {"text": RUBRIC}], gap=3.0)
+    r = J.call([{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}}, {"text": VOICE if os.environ.get("MODE") == "voices" else RUBRIC}], gap=3.0)
     try:
         req(f"{API}/v1beta/{f['name']}?key={KEY}", method="DELETE")
     except Exception:
@@ -76,6 +90,8 @@ def main():
         if not os.path.exists(p):
             print("missing", p); bad.append(slug); continue
         r = review(p)
+        if os.environ.get("MODE") == "voices":
+            json.dump(r, open(f"review/voices_{slug}.json", "w"), indent=1, ensure_ascii=False); print(slug, "voices", json.dumps([(v.get("country"), v.get("score")) for v in r.get("voices", [])] if isinstance(r, dict) else r)); continue
         sc = r.get("scores", {}) if isinstance(r, dict) else {}
         r["passed"] = bool(sc) and min(sc.values()) >= 9.5
         r["model"] = r.get("model_used") or MODEL
