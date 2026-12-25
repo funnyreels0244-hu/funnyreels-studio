@@ -1,0 +1,278 @@
+{
+ "title": "WHO STOLE THE COFFEE?",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 47
+ },
+ "cast": {
+  "ye": {
+   "ref": "us",
+   "flag": "ye",
+   "name": "YEMEN",
+   "voice": "designed:ye"
+  },
+  "in": {
+   "ref": "us",
+   "flag": "in",
+   "name": "INDIA",
+   "voice": "designed:in"
+  },
+  "nl": {
+   "ref": "us",
+   "flag": "nl",
+   "name": "NETHERLANDS",
+   "voice": "designed:nl"
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "br": {
+   "ref": "us",
+   "flag": "br",
+   "name": "BRAZIL",
+   "voice": "designed:br"
+  },
+  "it": {
+   "ref": "us",
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "designed:it"
+  },
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "BRITAIN",
+   "voice": "designed:uk"
+  },
+  "cn": {
+   "ref": "us",
+   "flag": "cn",
+   "name": "CHINA",
+   "voice": "designed:cn"
+  },
+  "et": {
+   "ref": "us",
+   "flag": "et",
+   "name": "ETHIOPIA",
+   "voice": "designed:et"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "yemen boiled the beans so nobody could grow them. then india, the dutch, france and brazil all got some anyway\nai voices\n#countryballs #coffee #shorts",
+  "instagram": "coffee might be the most stolen thing in history. a dutch trader took a tree out of yemen in 1616, amsterdam gave one to the french king, and brazil got its beans hidden in flowers (that one's a legend)\nai voices\n#countryballs #coffee #yemen",
+  "tiktok": "everybody stole coffee from everybody. ai voices #countryballs #coffee #yemen #storytime"
+ },
+ "yt_title": "Everybody STOLE Coffee From Everybody",
+ "first_comment": "coffee or tea?",
+ "facts": [
+  "Coffee leaving Yemen was boiled or part-roasted so the beans could not grow (saveur.com, homegrounds.co, brewminate.com)",
+  "Baba Budan and the seven beans in his beard, 1600s: always called a legend on screen (wikipedia, downtoearth.org.in 'apocryphal', foxnews.com)",
+  "Pieter van den Broecke took coffee plants from Mocha in 1616 (thejakartapost.com, downtoearth.org.in, thevintagenews.com)",
+  "Amsterdam gave Louis XIV a coffee plant in 1714 (brewminate.com, modernfarmer.com, espressocoffeeguide.com)",
+  "Captain de Clieu took a seedling to Martinique about 1720 to 1723 and wrote that he shared his water with it (modernfarmer.com, coffeereview.com, wikipedia)",
+  "Palheta and the flowers, 1727: called a legend on screen (wikipedia, bluebottlecoffee.com, baristahustle.com)",
+  "Brazil grows about a third of the world's coffee (wikipedia; beanbox.com says about 40 percent)",
+  "Robert Fortune was sent by the British East India Company in 1848 and smuggled tea plants out of China to India (smithsonianmag.com 'The Great British Tea Heist', npr.org, scmp.com)",
+  "The coffee plant is native to Ethiopia; the first solid proof of the drink is in Yemen in the 1400s (wikipedia History of coffee, bluebottlecoffee.com, everything-everywhere.com)"
+ ],
+ "lines": [
+  {
+   "who": "ye",
+   "text": "WHO took my COFFEE?!",
+   "tts": "who took my coffee?!"
+  },
+  {
+   "who": "in",
+   "text": "...not ME.",
+   "tts": "...not me."
+  },
+  {
+   "who": "ye",
+   "text": "What's in your BEARD?",
+   "tts": "what's in your beard?"
+  },
+  {
+   "who": "in",
+   "text": "...seven BEANS.",
+   "tts": "...seven beans."
+  },
+  {
+   "who": "ye",
+   "text": "I BOILED them so nobody could grow them!",
+   "tts": "i boiled them so nobody could grow them!"
+  },
+  {
+   "who": "in",
+   "text": "Not these SEVEN.",
+   "tts": "not these seven."
+  },
+  {
+   "who": "ye",
+   "text": "Who ELSE?!",
+   "tts": "who else?!"
+  },
+  {
+   "who": "nl",
+   "text": "I took the whole TREE.",
+   "tts": "i took the whole tree."
+  },
+  {
+   "who": "ye",
+   "text": "A TREE?! HOW?!",
+   "tts": "a tree?! how?!"
+  },
+  {
+   "who": "nl",
+   "text": "It was just STANDING there.",
+   "tts": "it was just standing there."
+  },
+  {
+   "who": "nl",
+   "text": "So I gave one to FRANCE.",
+   "tts": "so i gave one to france."
+  },
+  {
+   "who": "fr",
+   "text": "A GIFT! For the KING!",
+   "tts": "a gift! for the king!"
+  },
+  {
+   "who": "ye",
+   "text": "You gave away MY tree?!",
+   "tts": "you gave away my tree?!"
+  },
+  {
+   "who": "fr",
+   "text": "Then I took it across the OCEAN.",
+   "tts": "then i took it across the ocean."
+  },
+  {
+   "who": "fr",
+   "text": "I even shared my WATER with it.",
+   "tts": "i even shared my water with it."
+  },
+  {
+   "who": "us",
+   "text": "You gave your water to a PLANT?!",
+   "tts": "you gave your water to a plant?!"
+  },
+  {
+   "who": "fr",
+   "text": "It was THIRSTY!",
+   "tts": "it was thirsty!"
+  },
+  {
+   "who": "br",
+   "text": "And THEN I got it!",
+   "tts": "and then i got it!"
+  },
+  {
+   "who": "ye",
+   "text": "HOW?!",
+   "tts": "how?!"
+  },
+  {
+   "who": "br",
+   "text": "The governor's WIFE gave me flowers.",
+   "tts": "the governor's wife gave me flowers."
+  },
+  {
+   "who": "fr",
+   "text": "WHAT flowers?!",
+   "tts": "what flowers?!"
+  },
+  {
+   "who": "br",
+   "text": "The ones with BEANS inside!",
+   "tts": "the ones with beans inside!"
+  },
+  {
+   "who": "fr",
+   "text": "...I never get FLOWERS.",
+   "tts": "...i never get flowers."
+  },
+  {
+   "who": "br",
+   "text": "Now I grow a THIRD of all the coffee!",
+   "tts": "now i grow a third of all the coffee!"
+  },
+  {
+   "who": "it",
+   "text": "And I made it TINY!",
+   "tts": "and i made it tiny!"
+  },
+  {
+   "who": "us",
+   "text": "I made it HUGE! With ICE!",
+   "tts": "i made it huge! with ice!"
+  },
+  {
+   "who": "it",
+   "text": "ICE?!",
+   "tts": "ice?!"
+  },
+  {
+   "who": "us",
+   "text": "And PUMPKIN!",
+   "tts": "and pumpkin!"
+  },
+  {
+   "who": "it",
+   "text": "...somebody call a DOCTOR.",
+   "tts": "...somebody call a doctor."
+  },
+  {
+   "who": "uk",
+   "text": "I only drink TEA.",
+   "tts": "i only drink tea."
+  },
+  {
+   "who": "ye",
+   "text": "And where did you get the TEA?",
+   "tts": "and where did you get the tea?"
+  },
+  {
+   "who": "uk",
+   "text": "...next QUESTION.",
+   "tts": "...next question."
+  },
+  {
+   "who": "cn",
+   "text": "HEY!",
+   "tts": "hey!"
+  },
+  {
+   "who": "ye",
+   "text": "THIEVES! Coffee started with ME!",
+   "tts": "thieves! coffee started with me!"
+  },
+  {
+   "who": "et",
+   "text": "...did it?",
+   "tts": "...did it?"
+  },
+  {
+   "who": "ye",
+   "text": "...oh NO.",
+   "tts": "...oh no."
+  },
+  {
+   "who": "et",
+   "text": "WHO took my PLANT?!",
+   "tts": "who took my plant?!"
+  }
+ ],
+ "voices_of": "stolencoffee"
+}

@@ -1,0 +1,837 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "mapauto",
+  "stage": {
+   "sets": {
+    "ye": {
+     "lon": 50,
+     "lat": 15.5,
+     "s": 0.3,
+     "labels": [
+      [
+       "YEMEN",
+       48.5,
+       12.6,
+       0.34
+      ],
+      [
+       "ETHIOPIA",
+       39.5,
+       6.2,
+       0.36
+      ],
+      [
+       "INDIA",
+       78.5,
+       14.0,
+       0.4
+      ]
+     ]
+    },
+    "eu": {
+     "lon": 4.0,
+     "lat": 48.4,
+     "s": 0.46,
+     "labels": [
+      [
+       "FRANCE",
+       2.2,
+       45.0,
+       0.4
+      ],
+      [
+       "ITALY",
+       13.4,
+       40.6,
+       0.34
+      ],
+      [
+       "GERMANY",
+       10.8,
+       49.0,
+       0.34
+      ],
+      [
+       "UK",
+       -1.6,
+       51.4,
+       0.3
+      ]
+     ]
+    },
+    "am": {
+     "lon": -56,
+     "lat": 2,
+     "s": 0.2,
+     "labels": [
+      [
+       "BRAZIL",
+       -50,
+       -15.5,
+       0.5
+      ]
+     ]
+    },
+    "na": {
+     "lon": -98,
+     "lat": 39,
+     "s": 0.17,
+     "labels": [
+      [
+       "USA",
+       -98,
+       31.5,
+       0.5
+      ]
+     ]
+    },
+    "cn": {
+     "lon": 104,
+     "lat": 34,
+     "s": 0.2,
+     "labels": [
+      [
+       "CHINA",
+       104,
+       27.5,
+       0.5
+      ]
+     ]
+    }
+   },
+   "cast": {
+    "ye": {
+     "at": {
+      "ye": [
+       47.6,
+       15.6
+      ]
+     },
+     "R": 1.0
+    },
+    "in": {
+     "at": {
+      "ye": [
+       77.0,
+       19.0
+      ]
+     },
+     "R": 1.05,
+     "hat": "beardhat"
+    },
+    "et": {
+     "at": {
+      "ye": [
+       38.6,
+       9.2
+      ]
+     },
+     "R": 1.0
+    },
+    "nl": {
+     "at": {
+      "eu": [
+       5.8,
+       53.2
+      ]
+     },
+     "R": 0.9
+    },
+    "fr": {
+     "at": {
+      "eu": [
+       1.8,
+       47.0
+      ],
+      "am": [
+       -60.5,
+       13.0
+      ]
+     },
+     "hat": "beret"
+    },
+    "it": {
+     "at": {
+      "eu": [
+       12.4,
+       43.0
+      ]
+     },
+     "R": 0.95
+    },
+    "uk": {
+     "at": {
+      "eu": [
+       -3.6,
+       54.4
+      ]
+     },
+     "R": 0.92,
+     "hat": "bowler"
+    },
+    "br": {
+     "at": {
+      "am": [
+       -52,
+       -9
+      ]
+     },
+     "R": 1.1
+    },
+    "us": {
+     "at": {
+      "na": [
+       -98,
+       39
+      ]
+     },
+     "R": 1.15,
+     "hat": "cowboy"
+    },
+    "cn": {
+     "at": {
+      "cn": [
+       104,
+       34
+      ]
+     },
+     "R": 1.15
+    }
+   },
+   "lines": {
+    "0": {
+     "shot": "wide",
+     "d": 13.5,
+     "prop": [
+      [
+       "dallah",
+       "ye",
+       1.0,
+       null,
+       1.35,
+       0.55
+      ]
+     ],
+     "propTo": 9,
+     "mood": "angry"
+    },
+    "1": {
+     "enter": {
+      "in": "pop"
+     },
+     "mood": "nervous",
+     "shot": "close"
+    },
+    "2": {
+     "mood": "angry",
+     "shot": "close",
+     "on": "in",
+     "d": 10.6
+    },
+    "3": {
+     "mood": "nervous",
+     "d": 11.5,
+     "prop": [
+      [
+       "beans",
+       "in",
+       1.0,
+       "BEANS",
+       0.05,
+       1.35
+      ]
+     ],
+     "propTo": 5,
+     "stamp": [
+      "BEANS",
+      "SEVEN BEANS HIDDEN IN A BEARD",
+      "THE LEGEND"
+     ]
+    },
+    "4": {
+     "mood": "shock",
+     "stamp": [
+      "BOILED",
+      "YEMEN REALLY DID THAT",
+      "TRUE"
+     ]
+    },
+    "5": {
+     "mood": "smug"
+    },
+    "6": {
+     "mood": "angry",
+     "shot": "mega"
+    },
+    "7": {
+     "set": "eu",
+     "enter": {
+      "nl": "pop"
+     },
+     "mood": "smug",
+     "d": 11.6,
+     "px": 0.4,
+     "prop": [
+      [
+       "coffeetree",
+       "nl",
+       0.85,
+       "TREE",
+       1.3,
+       0.5
+      ]
+     ],
+     "propTo": 10,
+     "stamp": [
+      "TREE",
+      "THE DUTCH, 1616",
+      "TRUE"
+     ]
+    },
+    "8": {
+     "set": "ye",
+     "mood": "shock",
+     "shot": "close"
+    },
+    "9": {
+     "set": "eu",
+     "mood": "neutral",
+     "d": 11.6,
+     "px": 0.4
+    },
+    "10": {
+     "set": "eu",
+     "mood": "happy",
+     "shot": "two",
+     "with": "fr",
+     "enter": {
+      "fr": "pop"
+     }
+    },
+    "11": {
+     "mood": "happy",
+     "d": 11.6,
+     "px": 0.35,
+     "prop": [
+      [
+       "coffeetree",
+       "fr",
+       0.8,
+       null,
+       1.4,
+       0.5
+      ]
+     ],
+     "propTo": 11,
+     "stamp": [
+      "KING",
+      "AMSTERDAM TO LOUIS XIV, 1714",
+      "TRUE"
+     ]
+    },
+    "12": {
+     "set": "ye",
+     "mood": "shock"
+    },
+    "13": {
+     "set": "am",
+     "enter": {
+      "fr": "pop"
+     },
+     "mood": "smug",
+     "d": 12.4,
+     "px": 0.35,
+     "prop": [
+      [
+       "water",
+       "fr",
+       0.85,
+       "OCEAN",
+       1.45,
+       0.5
+      ]
+     ],
+     "propTo": 17
+    },
+    "14": {
+     "mood": "happy",
+     "d": 12.0,
+     "px": 0.35,
+     "stamp": [
+      "WATER",
+      "THE CAPTAIN REALLY DID, 1723",
+      "TRUE"
+     ]
+    },
+    "15": {
+     "set": "na",
+     "mood": "shock",
+     "shot": "close"
+    },
+    "16": {
+     "set": "am",
+     "mood": "angry",
+     "d": 12.0,
+     "px": 0.35
+    },
+    "17": {
+     "enter": {
+      "br": "pop"
+     },
+     "mood": "happy",
+     "shot": "close"
+    },
+    "18": {
+     "set": "ye",
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "19": {
+     "set": "am",
+     "mood": "smug",
+     "d": 11.8,
+     "px": 0.35,
+     "prop": [
+      [
+       "flowers",
+       "br",
+       1.0,
+       "flowers",
+       1.35,
+       0.5
+      ]
+     ],
+     "propTo": 23,
+     "stamp": [
+      "WIFE",
+      "FRENCH GUIANA, 1727",
+      "THE LEGEND"
+     ]
+    },
+    "20": {
+     "mood": "shock",
+     "shot": "close"
+    },
+    "21": {
+     "mood": "happy",
+     "d": 11.8,
+     "px": 0.35
+    },
+    "22": {
+     "mood": "sad",
+     "shot": "slow"
+    },
+    "23": {
+     "mood": "happy",
+     "d": 12.4,
+     "stamp": [
+      "THIRD",
+      "OF THE WHOLE WORLD",
+      "TRUE"
+     ]
+    },
+    "24": {
+     "set": "eu",
+     "enter": {
+      "it": "pop"
+     },
+     "mood": "smug",
+     "d": 11.4,
+     "px": 0.3,
+     "prop": [
+      [
+       "espresso",
+       "it",
+       1.0,
+       "TINY",
+       1.3,
+       0.6
+      ]
+     ],
+     "propTo": 29
+    },
+    "25": {
+     "set": "na",
+     "mood": "happy",
+     "d": 12.6,
+     "px": 0.5,
+     "prop": [
+      [
+       "icedcup",
+       "us",
+       0.85,
+       "HUGE",
+       1.65,
+       0.5
+      ]
+     ],
+     "propTo": 28
+    },
+    "26": {
+     "set": "eu",
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "27": {
+     "set": "na",
+     "mood": "happy",
+     "d": 13.6,
+     "px": 0.12,
+     "prop": [
+      [
+       "pumpkin",
+       "us",
+       1.0,
+       "PUMPKIN",
+       -1.35,
+       0.75
+      ]
+     ],
+     "propTo": 28
+    },
+    "28": {
+     "set": "eu",
+     "mood": "sad",
+     "shot": "slow"
+    },
+    "29": {
+     "enter": {
+      "uk": "pop"
+     },
+     "mood": "smug",
+     "d": 11.4,
+     "px": 0.3,
+     "prop": [
+      [
+       "tea",
+       "uk",
+       1.0,
+       "TEA",
+       1.3,
+       0.6
+      ]
+     ],
+     "propTo": 32
+    },
+    "30": {
+     "set": "ye",
+     "mood": "angry"
+    },
+    "31": {
+     "set": "eu",
+     "mood": "nervous",
+     "d": 11.4,
+     "px": 0.3,
+     "stamp": [
+      "QUESTION",
+      "SMUGGLED OUT OF CHINA, 1848",
+      "TRUE"
+     ]
+    },
+    "32": {
+     "set": "cn",
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "33": {
+     "set": "ye",
+     "mood": "angry",
+     "shot": "close"
+    },
+    "34": {
+     "enter": {
+      "et": "pop"
+     },
+     "mood": "smug",
+     "shot": "slow"
+    },
+    "35": {
+     "mood": "nervous",
+     "shot": "two",
+     "with": "et"
+    },
+    "36": {
+     "mood": "angry",
+     "shot": "close",
+     "stamp": [
+      "PLANT",
+      "THE PLANT COMES FROM ETHIOPIA",
+      "TRUE"
+     ]
+    }
+   }
+  },
+  "mood": {
+   "0": "angry",
+   "1": "shy",
+   "2": "angry",
+   "3": "shy",
+   "4": "panic",
+   "5": "proud",
+   "6": "panic",
+   "7": "proud",
+   "8": "shock",
+   "9": "flat",
+   "10": "warm",
+   "11": "proud",
+   "12": "panic",
+   "13": "proud",
+   "14": "warm",
+   "16": "panic",
+   "17": "warm",
+   "18": "shock",
+   "19": "proud",
+   "20": "shock",
+   "21": "warm",
+   "22": "sad",
+   "23": "proud",
+   "24": "proud",
+   "26": "shock",
+   "28": "sad",
+   "29": "proud",
+   "30": "angry",
+   "31": "shy",
+   "32": "shock",
+   "33": "panic",
+   "34": "flat",
+   "35": "shy",
+   "36": "angry"
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "1": 0.36,
+   "2": 0.2,
+   "3": 0.42,
+   "6": 0.2,
+   "7": 0.26,
+   "8": 0.16,
+   "10": 0.2,
+   "12": 0.18,
+   "13": 0.2,
+   "15": 0.2,
+   "17": 0.24,
+   "18": 0.12,
+   "19": 0.24,
+   "20": 0.14,
+   "22": 0.42,
+   "23": 0.24,
+   "24": 0.22,
+   "26": 0.14,
+   "28": 0.42,
+   "29": 0.24,
+   "30": 0.18,
+   "31": 0.42,
+   "32": 0.12,
+   "33": 0.2,
+   "34": 0.5,
+   "35": 0.4,
+   "36": 0.26
+  },
+  "tail": 0.5,
+  "ev": {},
+  "fx": [
+   [
+    "0.02",
+    "vineboom",
+    0.4
+   ],
+   [
+    "S(1) - 0.3",
+    "pop",
+    0.5
+   ],
+   [
+    "W(3, 1) - 0.05",
+    "pop",
+    0.4
+   ],
+   [
+    "E(3)",
+    "r_gasp",
+    0.4
+   ],
+   [
+    "E(5)",
+    "r_ooh",
+    0.35
+   ],
+   [
+    "S(7) - 0.12",
+    "whoosh",
+    0.5
+   ],
+   [
+    "E(7)",
+    "r_what",
+    0.35
+   ],
+   [
+    "S(8) - 0.12",
+    "whoosh",
+    0.4
+   ],
+   [
+    "S(9) - 0.12",
+    "whoosh",
+    0.4
+   ],
+   [
+    "E(9)",
+    "r_huh",
+    0.3
+   ],
+   [
+    "S(11) - 0.05",
+    "sparkle",
+    0.35
+   ],
+   [
+    "S(13) - 0.12",
+    "whoosh",
+    0.5
+   ],
+   [
+    "E(14)",
+    "r_aww",
+    0.4
+   ],
+   [
+    "S(15) - 0.12",
+    "whoosh",
+    0.4
+   ],
+   [
+    "S(17) - 0.2",
+    "pop",
+    0.55
+   ],
+   [
+    "S(18) - 0.04",
+    "vineboom",
+    0.4
+   ],
+   [
+    "E(19)",
+    "r_ooh",
+    0.45
+   ],
+   [
+    "S(20) - 0.03",
+    "r_gasp",
+    0.4
+   ],
+   [
+    "E(22)",
+    "r_aww",
+    0.45
+   ],
+   [
+    "S(24) - 0.12",
+    "whoosh",
+    0.4
+   ],
+   [
+    "W(24, 4) - 0.05",
+    "ding",
+    0.4
+   ],
+   [
+    "W(25, 3) - 0.08",
+    "crash",
+    0.4
+   ],
+   [
+    "S(26) - 0.03",
+    "r_gasp",
+    0.45
+   ],
+   [
+    "W(27, 1) - 0.05",
+    "pop",
+    0.5
+   ],
+   [
+    "E(28) - 0.1",
+    "r_aww",
+    0.35
+   ],
+   [
+    "S(29) - 0.2",
+    "pop",
+    0.4
+   ],
+   [
+    "E(31)",
+    "r_ooh",
+    0.35
+   ],
+   [
+    "S(32) - 0.03",
+    "vineboom",
+    0.5
+   ],
+   [
+    "S(34) - 0.28",
+    "pop",
+    0.5
+   ],
+   [
+    "S(35) - 0.3",
+    "r_gasp",
+    0.45
+   ],
+   [
+    "S(36) - 0.04",
+    "vineboom",
+    0.45
+   ],
+   [
+    "E(36) - 0.1",
+    "r_ooh",
+    0.4
+   ]
+  ],
+  "beds": [
+   [
+    "crickets",
+    "S(1) - 0.32",
+    "S(2) - 0.05",
+    0.5
+   ],
+   [
+    "crickets",
+    "S(34) - 0.4",
+    "S(36) - 0.05",
+    0.5
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.12,
+   "duck": 0.045,
+   "flat_level": 0.1,
+   "mutes": [
+    [
+     "S(1) - 0.32",
+     "S(2) - 0.05"
+    ],
+    [
+     "S(3) - 0.38",
+     "E(3)"
+    ],
+    [
+     "S(34) - 0.45",
+     "S(36) - 0.05"
+    ]
+   ]
+  },
+  "moves": {
+   "gain": 1.0
+  }
+ }
+}

@@ -1,7 +1,7 @@
 // mapauto.js: the auto-director for map episodes. A new video = a script + a small "stage" block in <slug>.3d.json (d3.stage). No new code needed.
 // stage = { sets: { eu: { lon, lat, s, labels: [[text, lon, lat, size]] } }, cast: { fr: { at: { eu: [lon, lat] }, hat: 'beret', R: 1 } },
 //   lines: { "4": { set, shot: 'wide'|'close'|'two'|'mega'|'slow', with: 'fr', mood, moods: {de: 'happy'}, look: 'br', enter: {br: 'drop'|'pop'}, exit: ['br'],
-//            punch: 'WORD', stamp: ['WORD', 'BIG TEXT', 'TRUE'], prop: [['fries', 'be', 0.9, 'WORD']], az, d } } }
+//            punch: 'WORD', stamp: ['WORD', 'BIG TEXT', 'TRUE'], prop: [['fries', 'be', 0.9, 'WORD']], az, d } } } (q.on = look at somebody else while this one talks)
 // Rules it follows by itself: the talker is close and in the middle, the listener is looked at, sides alternate, the camera glides on the same map and whips to another one,
 // "..." lines push in slowly, everybody watches whoever talks, a stamp never covers a face (it sits at the top).
 import * as K from '../lib/cb_core.js'; import * as MP from './_map.js'; import * as PR from './_props.js';
@@ -16,8 +16,8 @@ const EP = { look: 2, motion: 3, caps: true, mouth: 1.6, capsY: 1375,
     s.ln.forEach((q, i) => { for (const [name, who, size, word, dx, dz, arg] of q.prop || []) { const g = PR[name](arg); if (!g) continue; s.sets[q.set].add(g); s.props.push({ g, i, to: q.propTo ?? i, who, size: size || 1, word, dx: dx ?? 1.15, dz: dz ?? 0.75, set: q.set }); } });
     return s; },
   word(c, i, w) { return w ? c.W(i, new RegExp(w, 'i')) : c.S(i); },
-  shots(L, E, T, c) { const s = EP.st, S = c.S; const out = []; L.forEach((l, i) => { if (l.drop) return; const q = s.ln[i], sp = s.spot[q.set], me = sp[l.who] || [0, 0]; let p = i - 1; while (p >= 0 && (L[p].drop || L[p].who === l.who)) p--; const other = q.with || (p >= 0 && s.ln[p].set === q.set ? L[p].who : null), ot = other && sp[other];
-      const t0 = out.length ? S(i) - (q.set !== s.ln[Math.max(0, i - 1)].set ? 0.13 : l.text.startsWith('...') ? 0.3 : 0.05) : 0; if (out.length) out[out.length - 1].t1 = t0; const kind = q.shot || (l.text.startsWith('...') ? 'slow' : i === 0 ? 'wide' : 'close'); const R = (c.balls[l.who] || { R: 1 }).R; let A, B;
+  shots(L, E, T, c) { const s = EP.st, S = c.S; const out = []; L.forEach((l, i) => { if (l.drop) return; const q = s.ln[i], sp = s.spot[q.set], tg = q.on || l.who, me = sp[tg] || [0, 0]; let p = i - 1; while (p >= 0 && (L[p].drop || L[p].who === l.who)) p--; const other = q.with || (p >= 0 && s.ln[p].set === q.set ? L[p].who : null), ot = other && sp[other];
+      const t0 = out.length ? S(i) - (q.set !== s.ln[Math.max(0, i - 1)].set ? 0.13 : l.text.startsWith('...') ? 0.3 : 0.05) : 0; if (out.length) out[out.length - 1].t1 = t0; const kind = q.shot || (l.text.startsWith('...') ? 'slow' : i === 0 ? 'wide' : 'close'); const R = (c.balls[tg] || { R: 1 }).R; let A, B;
       if (kind === 'wide') { const vis = Object.keys(sp).filter(k => s.live[i][k]), xs = vis.map(k => sp[k][0]), zs = vis.map(k => sp[k][1]); const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cz = (Math.min(...zs) + Math.max(...zs)) / 2, span = Math.max(Math.max(...xs) - Math.min(...xs) + 2.2, (Math.max(...zs) - Math.min(...zs)) * 0.5 + 2); A = { pivot: [cx, 1.0, cz], d: Math.min(24, Math.max(12, span * 2.9)) }; B = { d: A.d * 0.94 }; }
       else if (kind === 'two' && ot) { const dx = Math.abs(me[0] - ot[0]); A = { pivot: [(me[0] + ot[0]) / 2, 1.0, (me[1] + ot[1]) / 2], d: Math.max(11, (dx + 2.3) * 3.0) }; B = { d: A.d * 0.93 }; }
       else { const d0 = (kind === 'mega' ? 8.0 : kind === 'slow' ? 9.8 : 9.5) * (0.55 + 0.45 * R); A = { pivot: [me[0], R, me[1]], d: d0, az: q.az ?? (me[0] < -0.4 ? 7 : me[0] > 0.4 ? -7 : (i % 2 ? 4 : -4)) }; B = { d: d0 * (kind === 'slow' ? 0.84 : 0.92) }; }

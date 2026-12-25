@@ -1,0 +1,31 @@
+{
+ "title": "us lines stolencoffee (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "You gave your water to a PLANT?!",
+   "tts": "you gave your water to a plant?!"
+  },
+  {
+   "who": "us",
+   "text": "I made it HUGE! With ICE!",
+   "tts": "i made it huge! with ice!"
+  },
+  {
+   "who": "us",
+   "text": "And PUMPKIN!",
+   "tts": "and pumpkin!"
+  }
+ ]
+}
