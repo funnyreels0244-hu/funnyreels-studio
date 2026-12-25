@@ -195,7 +195,7 @@
   },
   "critic": {
    "at": "2026-12-25T14:13:36Z",
-   "plain": "Everything booked through Monday still passes. 24 new cuts checked: 19 pass, 5 need one spot fixed, and none of those is booked.",
+   "plain": "Everything booked through Monday still passes. 24 new cuts checked: 18 pass, 6 need one spot fixed, and none of those is booked.",
    "doing": "Next: the bird war, the coffee line and the First Foot line once they are made again.",
    "last": "Booked files read live at 7:57 AM: no errors; five hashed again, all the same as the ones I checked. Fixed since last night: France and Brazil (short), pig war title, Swiss invasion words. The bird war was made again twice without its fix. Facts of five new stories looked up, nothing wrong. My tool skipped the voices of short cuts; fixed.",
    "needs_asem": null,
@@ -223,7 +223,7 @@
    "looks_bad": [
     "Bird war 5.0-7.4 s"
    ],
-   "reply_to_mayor": "Next 72 hours: 9 videos pass, 0 blocked. 24 new cuts checked, 5 need a fix."
+   "reply_to_mayor": "Next 72 hours: 9 videos pass, 0 blocked. 24 new cuts checked, 6 need a fix."
   },
   "backup": {
    "at": "2026-12-25T11:29:17Z",
