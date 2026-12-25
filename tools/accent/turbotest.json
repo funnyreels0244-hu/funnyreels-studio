@@ -1,0 +1,6 @@
+{"refs": ["ch", "li"], "lines": [
+ {"who": "ch", "plain": "hi. um. we invaded you last night.", "tagged": "[nervous] hi. um. we invaded you last night.", "spell": "[nervous] hi. um. vee invaded you last night.", "spell_notag": "hi. um. vee invaded you last night."},
+ {"who": "li", "plain": "i was asleep!", "tagged": "[angry] i was asleep!", "spell": "[angry] i vas asleep!", "spell_notag": "I vas asleep!"},
+ {"who": "ch", "plain": "that was the wind!", "tagged": "[scared] that was the wind!", "spell": "[scared] dat vas de vind!", "spell_notag": "dat vas de vind!"},
+ {"who": "li", "plain": "you bombed my ski resort!", "tagged": "[angry] you bombed my ski resort!", "spell": "[angry] you bombed my ski resort!", "spell_notag": "You bombed my ski resort!"},
+ {"who": "ch", "plain": "a hundred and seventy soldiers. with rifles.", "tagged": "[proud] a hundred and seventy soldiers. with rifles.", "spell": "[proud] a hundred and seventy soldiers. vit rifles.", "spell_notag": "a hundred and seventy soldiers. vit rifles."}]}

@@ -1,0 +1,26 @@
+name: accenttest
+on: { workflow_dispatch: { inputs: { takes: { default: "3" }, out: { default: "acc1" } } } }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q chatterbox-tts soundfile faster-whisper librosa
+          git fetch -q origin media; mkdir -p /tmp/refs; for f in $(git ls-tree --name-only origin/media voicelab/accrefs/); do git show origin/media:$f > /tmp/refs/$(basename $f); done; ls /tmp/refs
+      - env: { TAKES: "${{ inputs.takes }}" }
+        run: python3 tools/accent/turbotest.py
+      - if: always()
+        run: |
+          git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
+          git worktree add -q /tmp/mw origin/media && cd /tmp/mw
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin media && git checkout -q -B media origin/media && git reset -q --hard origin/media
+            mkdir -p voicelab/${{ inputs.out }} && cp /tmp/out/* voicelab/${{ inputs.out }}/ && git add -A voicelab/${{ inputs.out }} && git commit -qm "voicelab ${{ inputs.out }}" || exit 0
+            git push -q origin media && exit 0; sleep $((3 + RANDOM % 8))
+          done
