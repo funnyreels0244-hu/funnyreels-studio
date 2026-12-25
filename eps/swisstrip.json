@@ -1,0 +1,196 @@
+{
+ "title": "THE WORST INVASION EVER",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 31
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "voice": "designed:n"
+  },
+  "ch": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SWITZERLAND",
+   "voice": "designed:ch"
+  },
+  "ch2": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SOLDIER",
+   "voice": "designed:ch2"
+  },
+  "li": {
+   "ref": "us",
+   "flag": "li",
+   "name": "LIECHTENSTEIN",
+   "voice": "designed:li"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "170 swiss soldiers got lost in the rain and walked into another country. it wasn't even the first time\nai voices\n#countryballs #switzerland #shorts",
+  "instagram": "170 swiss soldiers got lost in the rain and walked into liechtenstein by accident. nobody noticed until switzerland called to confess\nai voices\n#countryballs #switzerland #liechtenstein",
+  "tiktok": "switzerland invaded a country by accident and nobody noticed. ai voices #countryballs #switzerland #liechtenstein #storytime"
+ },
+ "yt_title": "He Invaded a Country by Accident",
+ "first_comment": "who gets fired, the captain or the rocket guy?",
+ "facts": [
+  "2007: about 170 Swiss soldiers got lost in the rain at night and went over a mile into Liechtenstein; nobody there noticed until Switzerland told them (ABC News; CBS News)",
+  "a soldier said 'hey, this isn't Switzerland' (The Local)",
+  "a company commander was leading them (War History Online; We Are The Mighty)",
+  "Liechtenstein has no army (ABC News; CBS News)",
+  "14 Oct 1968: five Swiss shells landed at the ski village of Malbun, nobody hurt, a few restaurant chairs damaged (Le Temps and Blick 2018 via Dodis; Wikipedia citing Sarasota Herald-Tribune)",
+  "26 Aug 1976, just before midnight: 75 Swiss soldiers with horses took a wrong turn into Iradug, Liechtenstein; locals reportedly offered them drinks, they said no (A Progressive on the Prairie; Wikipedia citing Sarasota Herald-Tribune, 1 Sept 1976), so it carries THE STORY GOES",
+  "5 Dec 1985: Swiss rockets fired during a winter storm started a forest fire in Liechtenstein; Switzerland paid several million francs (We Are The Mighty; The Local; Wikipedia)",
+  "about 2007 a Liechtenstein spokesman said it's not like they stormed over with attack helicopters (NBC News; CBS News)",
+  "2007: the soldiers had rifles but no ammunition (NBC News; CBS News)"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just INVADED a country. By ACCIDENT.",
+   "tts": "This guy just invaded a country. By accident."
+  },
+  {
+   "who": "ch2",
+   "text": "Sir? Are we LOST?",
+   "tts": "Sir? Are we lost?"
+  },
+  {
+   "who": "ch",
+   "text": "No.",
+   "tts": "No."
+  },
+  {
+   "who": "n",
+   "text": "They are VERY lost.",
+   "tts": "They are very lost."
+  },
+  {
+   "who": "n",
+   "text": "And this isn't even the FIRST time.",
+   "tts": "And this isn't even the first time."
+  },
+  {
+   "who": "n",
+   "text": "It's raining. It's DARK. And he's leading a hundred and SEVENTY soldiers the WRONG way.",
+   "tts": "It's raining. It's dark. And he's leading a hundred and seventy soldiers the wrong way."
+  },
+  {
+   "who": "n",
+   "text": "Right into LIECHTENSTEIN. A country so SMALL, it doesn't even have an ARMY.",
+   "tts": "Right into Liechtenstein. A country so small, it doesn't even have an army."
+  },
+  {
+   "who": "n",
+   "text": "They march for over a MILE, until one guy finally says it.",
+   "tts": "They march for over a mile, until one guy finally says it."
+  },
+  {
+   "who": "ch2",
+   "text": "Sir. This isn't SWITZERLAND.",
+   "tts": "Sir. This isn't Switzerland."
+  },
+  {
+   "who": "ch",
+   "text": "...nobody SAW us.",
+   "tts": "...nobody saw us."
+  },
+  {
+   "who": "n",
+   "text": "And nobody DID.",
+   "tts": "And nobody did."
+  },
+  {
+   "who": "n",
+   "text": "So now, Switzerland has to CALL them, and CONFESS.",
+   "tts": "So now, Switzerland has to call them, and confess."
+  },
+  {
+   "who": "ch",
+   "text": "Hi. We INVADED you last night.",
+   "tts": "Hi. We invaded you last night."
+  },
+  {
+   "who": "li",
+   "text": "You did WHAT?!",
+   "tts": "You did what?!"
+  },
+  {
+   "who": "ch",
+   "text": "It's okay. We had no BULLETS.",
+   "tts": "It's okay. We had no bullets."
+  },
+  {
+   "who": "n",
+   "text": "And this keeps HAPPENING. One time, they hit a SKI RESORT. With ARTILLERY.",
+   "tts": "And this keeps happening. One time, they hit a ski resort. With artillery."
+  },
+  {
+   "who": "li",
+   "text": "My CHAIRS!",
+   "tts": "My chairs!"
+  },
+  {
+   "who": "n",
+   "text": "Another time, SEVENTY-FIVE soldiers show up at MIDNIGHT. With HORSES.",
+   "tts": "Another time, seventy-five soldiers show up at midnight. With horses."
+  },
+  {
+   "who": "li",
+   "text": "...anybody THIRSTY?",
+   "tts": "...anybody thirsty?"
+  },
+  {
+   "who": "ch",
+   "text": "...no thanks.",
+   "tts": "...no thanks."
+  },
+  {
+   "who": "n",
+   "text": "Then they fire some ROCKETS. In a STORM.",
+   "tts": "Then they fire some rockets. In a storm."
+  },
+  {
+   "who": "li",
+   "text": "My FOREST!",
+   "tts": "My forest!"
+  },
+  {
+   "who": "n",
+   "text": "They set his FOREST on FIRE. That one cost MILLIONS.",
+   "tts": "They set his forest on fire. That one cost millions."
+  },
+  {
+   "who": "n",
+   "text": "So what does Liechtenstein say about the hundred and SEVENTY soldiers?",
+   "tts": "So what does Liechtenstein say about the hundred and seventy soldiers?"
+  },
+  {
+   "who": "li",
+   "text": "It's not like they brought HELICOPTERS.",
+   "tts": "It's not like they brought helicopters."
+  },
+  {
+   "who": "ch",
+   "text": "...write that DOWN.",
+   "tts": "...write that down."
+  },
+  {
+   "who": "n",
+   "text": "And somewhere in the RAIN...",
+   "tts": "And somewhere in the rain..."
+  },
+  {
+   "who": "ch",
+   "text": "Trust me. It's THIS way.",
+   "tts": "Trust me. It's this way."
+  }
+ ]
+}
