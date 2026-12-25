@@ -608,10 +608,13 @@ export function burst(x, y, k, txt, { s = 1, col = '#FFD23F', tc = '#E0262E', fs
   if (txt) { ctx.fillStyle = tc; const fz = fitFont(txt, 280, fs); ctx.font = `${fz}px Anton`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 8; ctx.strokeStyle = '#121014'; ctx.strokeText(txt, 0, 4); ctx.fillText(txt, 0, 4); }
   ctx.restore();
 }
-export function stamp(txt, t, t0, { x = 540, y = 700, size = 200, rot = -7, col = '#FFD23F', sub = null } = {}) {
+export function stamp(txt, t, t0, { x = 540, y = 700, size = 200, rot = -7, col = '#FFD23F', sub = null, plate = false } = {}) {
   if (t < t0) return; const k = clamp((t - t0) * 30 / 4); const s2 = lerp(2.4, 1, easeOut(k));
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot * DEG); ctx.scale(s2, s2); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-  const sz = fitFont(txt, 940, size); ctx.font = `${sz}px Anton`; ctx.lineWidth = sz * 0.12; ctx.strokeStyle = '#1A1420'; ctx.strokeText(txt, 0, 0); ctx.fillStyle = col; ctx.fillText(txt, 0, 0);
+  const sz = fitFont(txt, plate ? 880 : 940, size); ctx.font = `${sz}px Anton`;
+  if (plate) { const s3 = sub ? fitFont(sub, 900, 56) : 0; ctx.font = `${sz}px Anton`; const w = ctx.measureText(txt).width + 56, up = sub ? sz * 0.52 + s3 * 1.04 + 26 : sz * 0.62 + 12, h = up + sz * 0.62 + 12; // dark plate: the fact stays readable over any flag
+    ctx.save(); ctx.globalAlpha *= 0.86; ctx.fillStyle = '#1A1420'; ctx.beginPath(); ctx.roundRect(-w / 2, -up, w, h, 26); ctx.fill(); ctx.restore(); }
+  ctx.lineWidth = sz * 0.12; ctx.strokeStyle = '#1A1420'; ctx.strokeText(txt, 0, 0); ctx.fillStyle = col; ctx.fillText(txt, 0, 0);
   if (sub) { const s3 = fitFont(sub, 900, 56); ctx.font = `${s3}px Anton`; ctx.lineWidth = 13; const dy = -(sz * 0.52 + s3 * 0.52 + 10); ctx.strokeText(sub, 0, dy); ctx.fillStyle = '#fff'; ctx.fillText(sub, 0, dy); }
   ctx.restore();
 }
