@@ -1,6 +1,6 @@
 {
  "rule": "Every mistake is tracked and put on the worker that caused it. Asem decides if it counts. At three that count, he fires, and the new one starts with every lesson.",
- "updated": "2026-12-25T02:50:12Z",
+ "updated": "2026-12-25T20:24:00Z",
  "workers": {
   "mayor": {
    "job": "Runs the crew and the midnight meeting",
@@ -108,7 +108,17 @@
    "job": "Questions and replies",
    "worker_no": 1,
    "since": "2026-12-24T14:12:35Z",
-   "strikes": [],
+   "strikes": [
+    {
+     "id": "comments-20261225-1",
+     "at": "2026-12-25T20:24:00Z",
+     "what": "Wrote that every post has our question, but two YouTube videos that went public today had none: Iceland's 13 Santas (public since 10 AM) and Coca-Cola Santa (since 1 PM). It looked at old private copies of other videos instead.",
+     "proof": "Its 2:34 PM entry in claude/daily-reports/comments-2026-12-25.md names the old copies WvEdbLEL864 and JFD597bg0mM and says YouTube could be read that time. Backup read the comments of oOrVtFrnoRM and GehzC3DisSE on YouTube at 3:24 PM: 0 on both.",
+     "lesson": "Take the video ids from the posted: entries in tools/ops/postqueue.json, never from old notes. Open each video that went public today before writing that every post has its question.",
+     "by": "backup",
+     "status": "waiting"
+    }
+   ],
    "past": []
   },
   "analyst": {
