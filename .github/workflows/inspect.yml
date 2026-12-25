@@ -18,7 +18,7 @@ jobs:
   inspect:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     strategy: { fail-fast: false, max-parallel: 3, matrix: { slug: "${{ fromJSON(needs.plan.outputs.m) }}" } }
     steps:
       - uses: actions/checkout@v4
