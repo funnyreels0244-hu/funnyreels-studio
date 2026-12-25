@@ -117,6 +117,20 @@ def run(slug):
     r = ask([{"text": f"You check a finished 3D countryball cartoon Short for mistakes. Frames are every {1/FPS} s; the time is printed under each frame. What is said:\n{script}\n\nList ONLY real mistakes you can point to in a specific frame: a face or eyes cut off or covered, a speaking character not visible while an important line is said, text cut off, misspelled or covered, wrong flag, objects going through each other, floating things that should not float, a scene too dark to read, a picture that contradicts the words. Do not list style opinions. If there are none, return an empty list. Return ONLY JSON: {{\"mistakes\":[{{\"from\":s,\"to\":s,\"what\":\"plain words\",\"fix\":\"plain words\",\"how_bad\":1-10 (7+ = a normal viewer notices)}}]}}"}] + [{"inline_data": {"mime_type": "image/jpeg", "data": b64(p)}} for p in sheets])
     if not r: blank.add("picture")
     for m in r.get("mistakes", []): bad("picture", (m.get("from", 0), m.get("to", m.get("from", 0))), str(m.get("what")), str(m.get("fix")), block=num(m.get("how_bad")) >= 7)
+    # 5b. WHO IS ON SCREEN (Critic, Dec 25: a cut with no characters for 45 s passed, because the question above never asked). One small job per sheet: which frames have no ball with eyes?
+    empty = []; seen = 0
+    for s, p in zip(range(0, len(F), 12), sheets):
+        n = min(12, len(F) - s); r = ask([{"text": f"This picture is a grid of {n} frames from a cartoon, read left to right, top row first. Characters are round balls with two big eyes; animals with eyes count too. For EACH frame count the characters whose eyes you can see. Posters, signs, hats, furniture, money bags, scenery and speed-line blurs are not characters. Return ONLY JSON: {{\"count\":[{n} numbers in order]}}"}, {"inline_data": {"mime_type": "image/jpeg", "data": b64(p)}}]); c = r.get("count") or []
+        if len(c) != n: continue
+        seen += n; empty += [s + k for k, v in enumerate(c) if num(v, 1) == 0]
+    if seen < len(F): blank.add("picture")
+    runs = []
+    for k in empty:
+        if runs and k == runs[-1][1] + 1: runs[-1][1] = k
+        else: runs.append([k, k])
+    for a, b in runs:
+        t0, t1 = a / FPS, (b + 1) / FPS; who_ = next((l for l in L if l["who"] not in ("n", "narrator") and l["t0"] < t1 and l["t1"] > t0), None)
+        if t1 - t0 >= 1.5 or who_: bad("picture", (t0, t1), "no character on screen" + (f" while {ep['cast'].get(who_['who'], {}).get('name', who_['who'])} is talking" if who_ else ""), "open the frame; if it is really empty, put the character back", who_["i"] if who_ else None, block=t1 - t0 >= 1.5)
     # 6. FIRST SECONDS (rule from our own viewer graphs) + 7. STORY
     early = [l for l in L if l["t0"] < 8 and l["i"] > 0]
     for l in early:
