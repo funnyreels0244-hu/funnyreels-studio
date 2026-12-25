@@ -1,0 +1,30 @@
+{
+ "title": "us lines tower (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 3
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "It prints MONEY?!",
+   "tts": "it prints money?!"
+  },
+  {
+   "who": "us",
+   "text": "Your box is BROKEN!",
+   "tts": "your box is broken!"
+  }
+ ],
+ "retake": [
+  0,
+  1
+ ]
+}
