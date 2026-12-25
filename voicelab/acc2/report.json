@@ -1,0 +1,723 @@
+{
+ "ref_es": {
+  "phon": "k ʌ m ɔ n k ʌ m n ð ə p ɑːɹ ɾ i ɪ z s t ɾ ɪ ŋ ɛ v i b ʌ d i ɹ ɛ d i w ʌ n t uː θ ɹ iː ɡ oʊ h æ h h j uː w ɑːɹ t uː s l oʊ m aɪ f ɹ ɛ n d ɐ ɡ ɛ n",
+  "heard": "Come on, come on! The party is starting! Everybody ready? One, two, three, go! Ah, you are too slow, my friend, again!"
+ },
+ "ref_br": {
+  "phon": "h eɪ m aɪ f ɹ ɛ n d t eɪ k ɑː f j ɚ ʃ uː z ð ə w ɑː ɾ ɚ ɹ ɪ z b j uː ɾ ɪ f əl k ʌ m ɑː n k ʌ m n w aɪ s oʊ s ɪ ɹ i ə s ɪ ɾ ɪ z ð ə p ɑːɹ ɾ i ɛ v ɹ i b ʌ ɾ i ɪ z ɪ n v aɪ ɾ ᵻ d",
+  "heard": "Hey, my friend, take off your shoes. The water is beautiful. Come on, come on, why so serious? It is a party, everybody is invited."
+ },
+ "ref_fr": {
+  "phon": "h oʊ k eɪ oʊ k eɪ ð eɪ l ɪ k ɐ f j uː s p uː n z ɪ t s t ɹ ə d ɪ ʃ ə n ð ɛ t iː n m b ɹ ʌ ð ɚ z w ʌ n ɛ v ɹ i n aɪ t t oʊ ɾ əl l i n ɔːɹ m əl a j uː l ʌ v ð ɛ m aɪ p ɹ ɑː m ɪ s",
+  "heard": "Okay, okay, they lick a few spoons, it's tradition! 13 brothers, one every night, totally normal. Ha, you'll love them, I promise."
+ },
+ "ref_de": {
+  "phon": "n oʊ n oʊ l ɪ s ə n t ə m iː ɪ ɾ ɪ z ɐ l ɪ ɾ əl b ɜː d ɐ s w ɑː l oʊ æ n d ʃ iː b ɹ ɪ ŋ z ɐ ɹ ɪ tʃ n uː j ɪ ð æ t ɪ z ð ə ɹ iː l s ɔ ŋ j oʊ b ɛ l z k eɪ m l eɪ ɾ ɚ",
+  "heard": "No, no, listen to me, it's a little bird, a swallow, and she brings a rich new year. That is the real song. Your bells came later."
+ },
+ "ref_ch": {
+  "phon": "ɹ ᵻ l æ k s m aɪ f ɹ ɛ n d ɹ ᵻ l æ k s ɛ v ɹ i b ʌ ɾ i w ʌ n t s w ʌ ɾ aɪ h æ v b ʌ t n oʊ b ʌ ɾ i k ə n t eɪ k ɪ t ð æ ɾ ɪ z dʒ ʌ s t h aʊ ɪ ɾ ɪ z t iː n oʊ j ɔːɹ ɹ l ɑː s",
+  "heard": "Relax, my friend. Relax! Everybody wants what I have, but nobody can take it. That is just how it is. T? No? Your loss."
+ },
+ "ref_li": {
+  "phon": "oʊ k eɪ l ɪ s ə n ʌ p b ɪ k ʌ z æ m oʊ n l i s eɪ ɪ n ð ɪ s w ʌ n s w iː d ɪ d ɪ t f ɜː s t w i d ɪ d ɪ t b ɪ ɡ ɚ ɹ æ n d ɑː n ə s t l i n oʊ b ɾ i ɛ l s iː v ə n k eɪ m k l oʊ s p uː m",
+  "heard": "Okay, listen up, because I'm only saying this once. We did it first, we did it bigger, and honestly, nobody else even came close. Boom!"
+ },
+ "ref_nl": {
+  "phon": "aɪ ɪ z ð ɪ s ɹ iː l i j aɪ v b ɪ n ɹ ɪ l i ɹ ɪ l i ɡ ʊ d ð ɪ s j ɪɹ ɹ aɪ k l eɪ m n d m aɪ ɹ ɪ m æ n d aɪ ʃ ɛɹ d m aɪ k ʌ k i z h oʊ k eɪ b aɪ",
+  "heard": "Hi! Is this really you? I've been really really good this year. I cleaned my room and I shared my cookies. Okay, bye!"
+ },
+ "tspell_0_0": {
+  "want": "you live in south america!",
+  "heard": "You live in South America.",
+  "phon": "dʒ uː l ɪ v ɪ n s aʊ ɾ ɐ m ɛ ɹ ɪ k ɐ",
+  "s": 3.36,
+  "cpu": 13
+ },
+ "tspell_0_1": {
+  "want": "you live in south america!",
+  "heard": "Jooladeen South America!",
+  "phon": "dʒ uː l ə d iː n s aʊ ɾ ə m ɛ ɹ ɪ k ɐ",
+  "s": 2.52,
+  "cpu": 9
+ },
+ "tspell_0_2": {
+  "want": "you live in south america!",
+  "heard": "Cule Iveen to Out America!",
+  "phon": "k uː l aɪ v iː n t aʊ t ɐ m ɛ ɹ ɪ k ɐ",
+  "s": 2.64,
+  "cpu": 14
+ },
+ "tspell_1_0": {
+  "want": "two hundred years?!",
+  "heard": "It's you, 100 Chairs!",
+  "phon": "s j uː h ʌ n d ɹ ə dʒ eɪ z",
+  "s": 1.12,
+  "cpu": 7
+ },
+ "tspell_1_1": {
+  "want": "two hundred years?!",
+  "heard": "200 Cheers!",
+  "phon": "tɕ y5 h ʌ n d ɹ ᵻ tɕ i5 z",
+  "s": 1.64,
+  "cpu": 8
+ },
+ "tspell_1_2": {
+  "want": "two hundred years?!",
+  "heard": "Two hundred jeers?",
+  "phon": "t uː h ʌ n d ɹ ᵻ d dʒ ɪɹ z",
+  "s": 1.4,
+  "cpu": 7
+ },
+ "tspell_2_0": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle tojor!",
+  "phon": "w iː h ɐ v ɐ dʒ ʌ ŋ ɡ əl t oʊ dʒ ɚ",
+  "s": 1.96,
+  "cpu": 8
+ },
+ "tspell_2_1": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle tub chair!",
+  "phon": "w iː h æ v ɐ dʒ ʌ ŋ ɡ əl t ʌ b dʒ eɪ",
+  "s": 2.08,
+  "cpu": 9
+ },
+ "tspell_2_2": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle torture!",
+  "phon": "w i h æ v ɐ dʒ ʌ ŋ ɡ əl th oʊ tʃ ɚ",
+  "s": 1.6,
+  "cpu": 8
+ },
+ "tspell_3_0": {
+  "want": "it took six years to open!",
+  "heard": "It takes six years to open!",
+  "phon": "ɪ t t ɪ k s s ɪ k s j z t ə oʊ p ə n",
+  "s": 2.28,
+  "cpu": 9
+ },
+ "tspell_3_1": {
+  "want": "it took six years to open!",
+  "heard": "Eat tough sexier's helping!",
+  "phon": "iː t h ɔ v s ɛ k s j ɪ s a l b ɪ n",
+  "s": 1.96,
+  "cpu": 8
+ },
+ "tspell_3_2": {
+  "want": "it took six years to open!",
+  "heard": "It took CX years to open!",
+  "phon": "ɪ iː t t ʊ k s iː æ k s j iː z t ɚ oʊ p ə n",
+  "s": 2.64,
+  "cpu": 9
+ },
+ "tspell_4_0": {
+  "want": "i can explain.",
+  "heard": "I can explain.",
+  "phon": "aɪ k ə n ɛ k s p l eɪ n",
+  "s": 1.12,
+  "cpu": 6
+ },
+ "tspell_4_1": {
+  "want": "i can explain.",
+  "heard": "I can explain.",
+  "phon": "aɪ k ə n ɛ k s p l eɪ n",
+  "s": 1.16,
+  "cpu": 6
+ },
+ "tspell_4_2": {
+  "want": "i can explain.",
+  "heard": "I can't explain.",
+  "phon": "aɪ k æ n ɛ k s p l eɪ n",
+  "s": 1.28,
+  "cpu": 6
+ },
+ "tspell_5_0": {
+  "want": "why does he have penguins?!",
+  "heard": "Vi, does he have penguins?",
+  "phon": "v aɪ d ɐ z h iː h æ v p ɛ ŋ ɡ w ɪ n z",
+  "s": 2.08,
+  "cpu": 8
+ },
+ "tspell_5_1": {
+  "want": "why does he have penguins?!",
+  "heard": "Why does he have penguins?",
+  "phon": "v aɪ d ʌ z iː h æ v p ɛ ŋ ɡ w ɪ n z",
+  "s": 2.6,
+  "cpu": 10
+ },
+ "tspell_5_2": {
+  "want": "why does he have penguins?!",
+  "heard": "Why, does he have penguins?",
+  "phon": "v aɪ d ə z iː h æ f p ɛ ŋ ɡ w ɪ n z",
+  "s": 1.8,
+  "cpu": 8
+ },
+ "tspell_6_0": {
+  "want": "that was the wind!",
+  "heard": "That that's the end.",
+  "phon": "d a d a s t ə v eː n t",
+  "s": 1.48,
+  "cpu": 7
+ },
+ "tspell_6_1": {
+  "want": "that was the wind!",
+  "heard": "That, that is the end!",
+  "phon": "t a d a a z d ə v eː n d",
+  "s": 1.72,
+  "cpu": 8
+ },
+ "tspell_6_2": {
+  "want": "that was the wind!",
+  "heard": "DaFast event!",
+  "phon": "d æ v ɑː s t ɪ v ɛ n t",
+  "s": 1.2,
+  "cpu": 10
+ },
+ "tspell_7_0": {
+  "want": "um. we invaded you last night.",
+  "heard": "Um, B invaded you last night.",
+  "phon": "ʌ m b iː ɛ n v eɪ ɾ ᵻ dʒ uː l æ s n aɪ t",
+  "s": 2.76,
+  "cpu": 10
+ },
+ "tspell_7_1": {
+  "want": "um. we invaded you last night.",
+  "heard": "Um, thee invaded you last night.",
+  "phon": "ɐ m v iː ɡ ɪ n b eɪ ɾ ᵻ d uː l æ s m aɪ",
+  "s": 2.56,
+  "cpu": 10
+ },
+ "tspell_7_2": {
+  "want": "um. we invaded you last night.",
+  "heard": "Eh, we beat invaded you last night.",
+  "phon": "b iː v eɪ ɾ ᵻ d uː l æ s n aɪ t",
+  "s": 2.72,
+  "cpu": 10
+ },
+ "tspell_8_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bought my ski resort!",
+  "phon": "j uː b ɔ h ʌ m aɪ s k iː ɐ ɹ ᵻ z ɔːɹ t",
+  "s": 1.76,
+  "cpu": 8
+ },
+ "tspell_8_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bond my ski resort.",
+  "phon": "h iː b ʌ n d m aɪ s k iː ɹ ᵻ z oːɹ t",
+  "s": 2.16,
+  "cpu": 8
+ },
+ "tspell_8_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bond my ski resort.",
+  "phon": "j uː b l ɑː n d m aɪ s k iː ɹ ᵻ z oːɹ t",
+  "s": 2.08,
+  "cpu": 8
+ },
+ "tspell_9_0": {
+  "want": "i was asleep!",
+  "heard": "I've asked to sleep.",
+  "phon": "aɪ v æ s ɐ s l iː p",
+  "s": 1.56,
+  "cpu": 7
+ },
+ "tspell_9_1": {
+  "want": "i was asleep!",
+  "heard": "I've asked to sleep.",
+  "phon": "aɪ v ɛ s ɐ s l iː p",
+  "s": 1.4,
+  "cpu": 7
+ },
+ "tspell_9_2": {
+  "want": "i was asleep!",
+  "heard": "I'm about to sleep.",
+  "phon": "ʌ n v æ z ə s l iː p",
+  "s": 1.36,
+  "cpu": 7
+ },
+ "tspell_10_0": {
+  "want": "should i tell them about our island?",
+  "heard": "Should I tell them about our island?",
+  "phon": "ʃ uː d aɪ t ɛ l d æ m ɐ b aʊ ɾ ɑːɹ ɹ aɪ l ə n d",
+  "s": 2.16,
+  "cpu": 8
+ },
+ "tspell_10_1": {
+  "want": "should i tell them about our island?",
+  "heard": "Should we tell them about our island?",
+  "phon": "ʃ ə d iː t ɛ l d æ m ɐ b aʊ ɾ h ɚ ɹ aɪ l ə n d",
+  "s": 2.24,
+  "cpu": 9
+ },
+ "tspell_10_2": {
+  "want": "should i tell them about our island?",
+  "heard": "Should I tell them about our island?",
+  "phon": "ʃ uː d aɪ t ɛ l ð ɛ m ɐ b aʊ ɾ aʊ ɹ aɪ l ə n d",
+  "s": 2.24,
+  "cpu": 9
+ },
+ "mnat_0_0": {
+  "want": "you live in south america!",
+  "heard": "You live in South America. More.",
+  "phon": "j uː l iː v ɪ n s aʊ t ɐ m ɛ ɹ i k ɐ m oʊ",
+  "s": 3.64,
+  "cpu": 32
+ },
+ "mnat_0_1": {
+  "want": "you live in south america!",
+  "heard": "You'll live in South America!",
+  "phon": "j uː l aɪ b ɪ n s aʊ θ ɐ m ɛ ɹ i k ɐ",
+  "s": 4.0,
+  "cpu": 33
+ },
+ "mnat_0_2": {
+  "want": "you live in south america!",
+  "heard": "You live in South America, me pass Frank.",
+  "phon": "j uː l ɪ v ɪ n s aʊ θ ə m ɛ ɹ i k ɐ m iː b æ s f ɹ æ ŋ k s",
+  "s": 5.28,
+  "cpu": 40
+ },
+ "mnat_1_0": {
+  "want": "two hundred years?!",
+  "heard": "200 years?",
+  "phon": "t uː h ʌ n d ɹ ᵻ d j iː z",
+  "s": 1.96,
+  "cpu": 23
+ },
+ "mnat_1_1": {
+  "want": "two hundred years?!",
+  "heard": "Two hundred years?!",
+  "phon": "t uː h ʌ n d ɹ ᵻ d j iː z",
+  "s": 2.72,
+  "cpu": 27
+ },
+ "mnat_1_2": {
+  "want": "two hundred years?!",
+  "heard": "Two hundred years?",
+  "phon": "t uː ʌ n d ɹ ə d j iː z",
+  "s": 2.48,
+  "cpu": 26
+ },
+ "mnat_2_0": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle together!",
+  "phon": "w iː h æ v ɐ dʒ ʌ ŋ ɡ əl t ə ɡ ɛ ð ɚ",
+  "s": 2.16,
+  "cpu": 25
+ },
+ "mnat_2_1": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle together!",
+  "phon": "w iː h æ v ɐ dʒ ʌ ŋ ɡ əl t ə ɡ ɛ ð ɚ ɹ",
+  "s": 2.4,
+  "cpu": 26
+ },
+ "mnat_2_2": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle together!",
+  "phon": "w iː h æ v ɐ dʒ ʌ ŋ ɡ əl t ə ɡ ɛ ð ɚ",
+  "s": 2.04,
+  "cpu": 25
+ },
+ "mnat_3_0": {
+  "want": "it took six years to open!",
+  "heard": "It took six years to open.",
+  "phon": "ɪ t t ʊ k s s s ɪ k s j eɪ z t ə oʊ p ə n",
+  "s": 2.4,
+  "cpu": 24
+ },
+ "mnat_3_1": {
+  "want": "it took six years to open!",
+  "heard": "It took six years to open. Ah.",
+  "phon": "ɪ t t ʊ k s ɪ k s j iː z t ə oʊ p ə n ɑː",
+  "s": 2.36,
+  "cpu": 24
+ },
+ "mnat_3_2": {
+  "want": "it took six years to open!",
+  "heard": "It took six years to open.",
+  "phon": "ɪ t t ʊ k s ɪ k s j ɪɹ z t ə oʊ p ə n",
+  "s": 2.24,
+  "cpu": 23
+ },
+ "mnat_4_0": {
+  "want": "i can explain.",
+  "heard": "I can't explain, I can expl-",
+  "phon": "aɪ k æ n ɛ k s p l eɪ n aɪ k æ n ɛ k s p l oʊ",
+  "s": 2.36,
+  "cpu": 24
+ },
+ "mnat_4_1": {
+  "want": "i can explain.",
+  "heard": "I can't explain.",
+  "phon": "h aɪ k æ n ɛ k s p l eɪ n",
+  "s": 2.0,
+  "cpu": 22
+ },
+ "mnat_4_2": {
+  "want": "i can explain.",
+  "heard": "I can explain. I can expl-",
+  "phon": "d aɪ k æ n ɛ k s p l eɪ n aɪ k ə n ɛ k s p l eɪ",
+  "s": 2.68,
+  "cpu": 26
+ },
+ "mnat_5_0": {
+  "want": "why does he have penguins?!",
+  "heard": "Why does he have penguins?",
+  "phon": "w aɪ d ɐ z h iː h æ v p ɛ ŋ ɡ w ɪ n z",
+  "s": 2.88,
+  "cpu": 28
+ },
+ "mnat_5_1": {
+  "want": "why does he have penguins?!",
+  "heard": "Why does he have penguins?",
+  "phon": "w aɪ d ʌ z h iː h æ v p ɛ ŋ ɡ w ɪ n z",
+  "s": 2.84,
+  "cpu": 28
+ },
+ "mnat_5_2": {
+  "want": "why does he have penguins?!",
+  "heard": "Why does he have penguins?",
+  "phon": "w aɪ d ɐ z h iː h æ v p ɛ ŋ ɡ w ɪ n z ɔːɹ",
+  "s": 2.76,
+  "cpu": 27
+ },
+ "mnat_6_0": {
+  "want": "that was the wind!",
+  "heard": "That was the win!",
+  "phon": "ð æ t w ʌ z ð ə w ɪ n",
+  "s": 1.44,
+  "cpu": 21
+ },
+ "mnat_6_1": {
+  "want": "that was the wind!",
+  "heard": "That was the we-",
+  "phon": "æ t w ʌ z ð ə w iː",
+  "s": 1.08,
+  "cpu": 19
+ },
+ "mnat_6_2": {
+  "want": "that was the wind!",
+  "heard": "That was the wind.",
+  "phon": "t æ t w ʌ z ð ə w eɪ",
+  "s": 1.2,
+  "cpu": 19
+ },
+ "mnat_7_0": {
+  "want": "um. we invaded you last night.",
+  "heard": "Ah, we invaded you last night.",
+  "phon": "w iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 3.08,
+  "cpu": 29
+ },
+ "mnat_7_1": {
+  "want": "um. we invaded you last night.",
+  "heard": "Um, we invaded you last night.",
+  "phon": "ʌ m w iː ɪ n v eɪ ɾ ᵻ d j uː l æ s n aɪ t",
+  "s": 2.84,
+  "cpu": 28
+ },
+ "mnat_7_2": {
+  "want": "um. we invaded you last night.",
+  "heard": "Um, we invaded you last night.",
+  "phon": "ʌ m w iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t",
+  "s": 2.72,
+  "cpu": 27
+ },
+ "mnat_8_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.12,
+  "cpu": 24
+ },
+ "mnat_8_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b aʊ n d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.36,
+  "cpu": 25
+ },
+ "mnat_8_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort!",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.2,
+  "cpu": 25
+ },
+ "mnat_9_0": {
+  "want": "i was asleep!",
+  "heard": "I was asleep, my B-A-S, E-I.",
+  "phon": "aɪ w ʌ z æ s l iː p m aɪ b iː ɐ j æ s j iː aɪ",
+  "s": 4.2,
+  "cpu": 36
+ },
+ "mnat_9_1": {
+  "want": "i was asleep!",
+  "heard": "I was asleep!",
+  "phon": "aɪ w ʌ z æ s l iː p",
+  "s": 1.72,
+  "cpu": 22
+ },
+ "mnat_9_2": {
+  "want": "i was asleep!",
+  "heard": "E was at sleep.",
+  "phon": "h iː w ʌ z æ s l iː p",
+  "s": 2.04,
+  "cpu": 23
+ },
+ "mnat_10_0": {
+  "want": "should i tell them about our island?",
+  "heard": "Should I tell them about our island?",
+  "phon": "ʃ ʊ d d aɪ t ɛ l ð ə m ɐ b aʊ t aʊ ɹ aɪ l ə n d",
+  "s": 2.36,
+  "cpu": 26
+ },
+ "mnat_10_1": {
+  "want": "should i tell them about our island?",
+  "heard": "Should I tell them about our island?",
+  "phon": "ʃ ʊ d aɪ t ɛ l ð ɛ m ɐ b aʊ t aʊ ɹ aɪ l ə n d",
+  "s": 3.52,
+  "cpu": 31
+ },
+ "mnat_10_2": {
+  "want": "should i tell them about our island?",
+  "heard": "Should I tell them about our island?",
+  "phon": "ʃ uː d aɪ t ɛ l ð ɛ m ɐ b aʊ t aʊ ɹ aɪ l ə n d",
+  "s": 2.96,
+  "cpu": 29
+ },
+ "mnatsp_0_0": {
+  "want": "you live in south america!",
+  "heard": "Ho, live and sold America!",
+  "phon": "h oʊ l aɪ v ə n d s oʊ ɾ ɐ m ɛ ɹ ɪ k ɐ",
+  "s": 3.28,
+  "cpu": 29
+ },
+ "mnatsp_0_1": {
+  "want": "you live in south america!",
+  "heard": "Oh, live in South America.",
+  "phon": "oʊ l aɪ v æ n s uː t ɐ m ɛ ɹ i k ɐ",
+  "s": 4.16,
+  "cpu": 34
+ },
+ "mnatsp_0_2": {
+  "want": "you live in south america!",
+  "heard": "Show Live in South America! Bye!",
+  "phon": "ʃ oʊ l aɪ v ə n d s aʊ t ɐ m ɛ ɹ i k ɐ b a",
+  "s": 4.6,
+  "cpu": 36
+ },
+ "mnatsp_1_0": {
+  "want": "two hundred years?!",
+  "heard": "200 gears!",
+  "phon": "t uː h ʌ n d ɹ ᵻ d k iː z",
+  "s": 1.84,
+  "cpu": 22
+ },
+ "mnatsp_1_1": {
+  "want": "two hundred years?!",
+  "heard": "Two hundred jeers?",
+  "phon": "t uː h ʌ n d ɹ ᵻ d dʒ eɪ z",
+  "s": 2.28,
+  "cpu": 25
+ },
+ "mnatsp_1_2": {
+  "want": "two hundred years?!",
+  "heard": "200 gears?",
+  "phon": "p uː ʌ n d ɹ ə ɡ ɪ z",
+  "s": 1.92,
+  "cpu": 23
+ },
+ "mnatsp_2_0": {
+  "want": "we have a jungle together!",
+  "heard": "WE HAVE A JUNGLE TOJEDER!",
+  "phon": "w iː h æ v ɐ dʒ ʌ ŋ ɡ əl t oʊ ʒ ɛ ð ɚ",
+  "s": 1.92,
+  "cpu": 24
+ },
+ "mnatsp_2_1": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle, Tajdir!",
+  "phon": "w iː æ v ɐ dʒ ʌ ŋ ɡ əl t ɑː ʒ d eɪ ɹ k",
+  "s": 2.0,
+  "cpu": 24
+ },
+ "mnatsp_2_2": {
+  "want": "we have a jungle together!",
+  "heard": "We have a jungle to jitter!",
+  "phon": "w i ɐ v ɐ dʒ ʌ ŋ ɡ əl t ʊ ʒ eɪ ð ɚ",
+  "s": 2.0,
+  "cpu": 24
+ },
+ "mnatsp_3_0": {
+  "want": "it took six years to open!",
+  "heard": "It took sex years to open.",
+  "phon": "ɪ t t ʊ k s ɪ k s j ɜː z t ə oʊ p ə n",
+  "s": 2.28,
+  "cpu": 24
+ },
+ "mnatsp_3_1": {
+  "want": "it took six years to open!",
+  "heard": "It took SEX years to open.",
+  "phon": "ɪ t t ʊ k s ɪ k s j ɪɹ z t ə oʊ p ə n",
+  "s": 2.6,
+  "cpu": 26
+ },
+ "mnatsp_3_2": {
+  "want": "it took six years to open!",
+  "heard": "It took six years to open.",
+  "phon": "ɪ t t ʊ k s ɪ k s j ɪɹ z t ə oʊ p ə n",
+  "s": 2.36,
+  "cpu": 24
+ },
+ "mnatsp_4_0": {
+  "want": "i can explain.",
+  "heard": "I can't explain, I can expl-",
+  "phon": "aɪ k æ n ɛ k s p l eɪ n aɪ k æ n ɛ k s p l oʊ",
+  "s": 2.36,
+  "cpu": 24
+ },
+ "mnatsp_4_1": {
+  "want": "i can explain.",
+  "heard": "I can't explain.",
+  "phon": "h aɪ k æ n ɛ k s p l eɪ n",
+  "s": 2.0,
+  "cpu": 22
+ },
+ "mnatsp_4_2": {
+  "want": "i can explain.",
+  "heard": "I can explain. I can expl-",
+  "phon": "d aɪ k æ n ɛ k s p l eɪ n aɪ k ə n ɛ k s p l eɪ",
+  "s": 2.68,
+  "cpu": 26
+ },
+ "mnatsp_5_0": {
+  "want": "why does he have penguins?!",
+  "heard": "Fine, does he have penguins?",
+  "phon": "f aɪ d ʌ z h iː h æ v p ɛ ŋ ɡ w ɪ n z",
+  "s": 2.56,
+  "cpu": 27
+ },
+ "mnatsp_5_1": {
+  "want": "why does he have penguins?!",
+  "heard": "Why does he have penguins?",
+  "phon": "f aɪ d ʌ z h iː h æ v p ɛ ŋ ɡ w ɪ n z n ɪ",
+  "s": 3.44,
+  "cpu": 31
+ },
+ "mnatsp_5_2": {
+  "want": "why does he have penguins?!",
+  "heard": "Fie, does he have penguins?",
+  "phon": "f aɪ d ʌ z h iː h æ v p ɛ ŋ ɡ w ɪ n z",
+  "s": 3.36,
+  "cpu": 31
+ },
+ "mnatsp_6_0": {
+  "want": "that was the wind!",
+  "heard": "That fast event!",
+  "phon": "d æ t f ɜː s t ɪ v ɛ n t",
+  "s": 1.4,
+  "cpu": 21
+ },
+ "mnatsp_6_1": {
+  "want": "that was the wind!",
+  "heard": "That must have been-",
+  "phon": "d a t m a s t ə v ɪ n",
+  "s": 2.12,
+  "cpu": 24
+ },
+ "mnatsp_6_2": {
+  "want": "that was the wind!",
+  "heard": "That fast event!",
+  "phon": "d a t f ɑː s t ə v ɛ n t",
+  "s": 1.32,
+  "cpu": 20
+ },
+ "mnatsp_7_0": {
+  "want": "um. we invaded you last night.",
+  "heard": "Umm... We invaded you last night. Oh-",
+  "phon": "ɑː v iː ɪ n v eɪ d ᵻ d j uː l æ s t n aɪ t aʊ",
+  "s": 3.84,
+  "cpu": 33
+ },
+ "mnatsp_7_1": {
+  "want": "um. we invaded you last night.",
+  "heard": "Um, they invaded you last night.",
+  "phon": "a m ð iː ɪ n v eː r ᵻ d j uː l æ s n aɪ t",
+  "s": 3.32,
+  "cpu": 31
+ },
+ "mnatsp_7_2": {
+  "want": "um. we invaded you last night.",
+  "heard": "Um, V invaded you last night.",
+  "phon": "ʌ m v iː ɪ n v eɪ ɾ ᵻ d j uː l æ s t n aɪ t",
+  "s": 2.88,
+  "cpu": 28
+ },
+ "mnatsp_8_0": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.12,
+  "cpu": 24
+ },
+ "mnatsp_8_1": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort.",
+  "phon": "j uː b aʊ n d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.36,
+  "cpu": 25
+ },
+ "mnatsp_8_2": {
+  "want": "you bombed my ski resort!",
+  "heard": "You bombed my ski resort!",
+  "phon": "j uː b ɑː m d m aɪ s k iː ɹ ᵻ z ɔːɹ t",
+  "s": 2.2,
+  "cpu": 24
+ },
+ "mnatsp_9_0": {
+  "want": "i was asleep!",
+  "heard": "I've also sleep!",
+  "phon": "aɪ v ɑː s ə s l iː p",
+  "s": 1.48,
+  "cpu": 21
+ },
+ "mnatsp_9_1": {
+  "want": "i was asleep!",
+  "heard": "I'm boss asleep!",
+  "phon": "aɪ v æ s ɐ s l iː p",
+  "s": 1.8,
+  "cpu": 22
+ },
+ "mnatsp_9_2": {
+  "want": "i was asleep!",
+  "heard": "E-VAS-AS-SLEEP I-",
+  "phon": "iː v æ s æ s l iː p aɪ",
+  "s": 2.24,
+  "cpu": 24
+ },
+ "mnatsp_10_0": {
+  "want": "should i tell them about our island?",
+  "heard": "Should they tell them about our island?",
+  "phon": "ʃ ʊ d aɪ d ɛ l ð ə m ɐ b aʊ t h ɚ ɹ aɪ l ə n d",
+  "s": 3.0,
+  "cpu": 29
+ },
+ "mnatsp_10_1": {
+  "want": "should i tell them about our island?",
+  "heard": "Should I tell them about our island?",
+  "phon": "ʃ ʊ d aɪ t ɛ l ð ə m ɐ b aʊ t ɑːɹ ɹ aɪ l ə n d z",
+  "s": 3.44,
+  "cpu": 31
+ },
+ "mnatsp_10_2": {
+  "want": "should i tell them about our island?",
+  "heard": "Should we tell them about our island?",
+  "phon": "ʃ uː d h iː t ɛ l ð ɛ m ɐ b aʊ t aʊ ɹ aɪ l ə n d",
+  "s": 3.24,
+  "cpu": 30
+ }
+}
