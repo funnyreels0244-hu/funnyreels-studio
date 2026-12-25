@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T11:29:17Z",
+ "updated": "2026-12-25T11:40:50Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -60,7 +60,12 @@
     "0 pending ig entries"
    ],
    "plain": "Nothing for me to post at 6 PM. The 6 PM reel is in Buffer; I haven't seen it go live yet.",
-   "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram."
+   "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
+   "stats": {
+    "followers": 34,
+    "videos": 98,
+    "as_of": "2026-12-25T11:40:50Z"
+   }
   },
   "tiktok": {
    "at": "2026-12-25T09:24:00Z",
@@ -133,20 +138,30 @@
    "plain": "Instagram checked, nothing waiting. YouTube could not be read tonight (quota), so not verified."
   },
   "analyst": {
-   "at": "2026-12-24T11:42:03Z",
-   "doing": "Report 12-24 done (read-only). Next run tomorrow 6:37 AM ET.",
-   "last": "Dec 23 best: IG japan chicken 1,480 at 18.5h (1.09x 1,353), 17.2s watch. Worst: TT Tue comp 171 (0.28x 619).",
-   "needs_asem": "Carol + norad YT still private, no time. Chicken Short already live (YPzfEN0EmTw): skip CQLg08f-ArU if same video?",
+   "at": "2026-12-25T11:40:50Z",
+   "doing": "Report 12-25 done (read-only). Next run tomorrow 6:37 AM ET.",
+   "plain": "Best yesterday: the Santa-tracker Short on YouTube with about 1,200 views. Worst: what if ep 4 with 1 view on YouTube.",
+   "last": "Dec 24 best: YT norad 1.2K (1.22x 983 median). Worst: YT what if ep 4 = 1 view at ~12.6h; IG ep 4 316 (0.24x 1,337).",
+   "needs_asem": "What if ep 4 retold the chicken story from Dec 23 and got 1 YT view / 316 IG. Check Studio once, and OK no more what-ifs that repeat a case we just posted?",
    "screen": [
-    "KEEP: 2 countries + confession hook (chicken 17.2s watch)",
-    "STOP: TikTok compilations (171 vs 616-662 singles)",
-    "TRY: 3-country case w/ Greece, 5+ real comments",
-    "Xmas comments: best 2 real (chicken), pass failed",
-    "YT 37 subs (+3) | IG 33 | TT 18 followers",
-    "YT API quota out: YT views rounded, TT Wed unverified"
+    "KEEP: real-event hooks w/ 2 countries (norad YT 1.2K)",
+    "STOP: what-if eps that retell yesterday's case (ep4 1 YT / 316 IG)",
+    "TRY: long video 'every country takes back what it invented' (30K/4d proof)",
+    "Comments: 0 viewer comments on Dec 24 IG posts",
+    "YT 36 subs | IG 34 | TT 18 (TT worker, unverified)",
+    "YT Data API out; TikTok Metricool stale since Dec 23"
    ],
-   "reply_to_mayor": "No analyst order found; report 12-24 written, 31 posts measured.",
-   "plain": "Best yesterday: the Japan chicken reel with 1,480 views. Worst: the 3-in-1 TikTok with 171."
+   "good": [
+    "2-country posts still hit the median: IG chicken 1,484, England 1,410",
+    "YT norad 1.2K, carol 953 (0.97x)"
+   ],
+   "bad": [
+    "What if ep 4: YT 1 view, IG 316 at 12.6h",
+    "Dec 24 IG posts: 0 viewer comments",
+    "TikTok has no data after Dec 23 01:00 UTC in Metricool"
+   ],
+   "approve": [],
+   "reply_to_mayor": "Order done: 21 posts measured (IG 16, YT 14 public in window, TT 0 new rows); IG stats filled (34 followers, 98 posts); YT/TT stats already fresh from their own workers today."
   },
   "strategist": {
    "at": "2026-12-25T03:44:59Z",
