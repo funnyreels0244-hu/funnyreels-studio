@@ -1,0 +1,143 @@
+{
+ "voices": [
+  {
+   "country": "USA",
+   "score": 6,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 6,
+   "funny_and_alive": 6,
+   "accent": "American",
+   "problem": "Slightly robotic inflection",
+   "fix": "Vary pitch and timing for natural rhythm"
+  },
+  {
+   "country": "Italy",
+   "score": 6,
+   "easy_to_understand": 6,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 6,
+   "accent": "Italian",
+   "problem": "Synthetic pitch modulation on stressed words",
+   "fix": "Smooth out AI voice transitions"
+  }
+ ],
+ "lines": [
+  {
+   "time": "0:00",
+   "country": "USA",
+   "heard": "A sofa just fell on my lawn!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:02",
+   "country": "Italy",
+   "heard": "Out with the old! It's tradition!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:04",
+   "country": "USA",
+   "heard": "You just threw a toilet!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:06",
+   "country": "Italy",
+   "heard": "It was an ugly toilet.",
+   "score": 6,
+   "problem": "flat"
+  },
+  {
+   "time": "0:08",
+   "country": "USA",
+   "heard": "Nobody in Italy really does this.",
+   "score": 5,
+   "problem": "robotic"
+  },
+  {
+   "time": "0:10",
+   "country": "Italy",
+   "heard": "Naples did! But we mostly stopped.",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:13",
+   "country": "USA",
+   "heard": "You said mostly!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:15",
+   "country": "Italy",
+   "heard": "Now we just wear lucky red underwear.",
+   "score": 6,
+   "problem": "rushed"
+  },
+  {
+   "time": "0:18",
+   "country": "USA",
+   "heard": "Finally! Something normal.",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:19",
+   "country": "Italy",
+   "heard": "It only works if it's a gift. Catch!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:23",
+   "country": "USA",
+   "heard": "...I want the sofa back.",
+   "score": 5,
+   "problem": "flat"
+  }
+ ],
+ "worst_three_lines": [
+  "0:08 Nobody in Italy really does this - Delivery sounds stiff and synthetic.",
+  "0:23 ...I want the sofa back - Punchline lacks energetic comedic timing.",
+  "0:15 Now we just wear lucky red underwear - Phrasing feels slightly rushed."
+ ],
+ "best_three_lines": [
+  "0:00 A sofa just fell on my lawn! - Good initial expressive energy.",
+  "0:04 You just threw a toilet! - Fits the comedic shock well.",
+  "0:13 You said mostly! - Reaction timing works effectively."
+ ],
+ "sounds": [
+  {
+   "time": "0:00",
+   "sounds_like": "sofa impact thud",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:05",
+   "sounds_like": "porcelain toilet crash",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:13",
+   "sounds_like": "refrigerator crash",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:22",
+   "sounds_like": "soft impact slap",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  }
+ ],
+ "music": "The background track sets a suitable light tone without clashing with speech.",
+ "two_voices_that_sound_too_alike": "none",
+ "biggest_voice_improvement": "Smooth out AI cadence transitions to sound more natural and animated.",
+ "model_used": "gemini-3.5-flash"
+}

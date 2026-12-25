@@ -1,0 +1,166 @@
+{
+ "voices": [
+  {
+   "country": "USA",
+   "score": 6,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 6,
+   "accent": "American",
+   "problem": "Synthetic cadence on high-pitch exclamations",
+   "fix": "Smooth out artificial pitch transitions"
+  },
+  {
+   "country": "Spain",
+   "score": 6,
+   "easy_to_understand": 6,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 6,
+   "accent": "Spanish",
+   "problem": "AI pronunciation artifacts",
+   "fix": "Improve phoneme fluidness"
+  },
+  {
+   "country": "Japan",
+   "score": 5,
+   "easy_to_understand": 6,
+   "sounds_like_a_real_person": 4,
+   "funny_and_alive": 5,
+   "accent": "Japanese",
+   "problem": "Stiff robotic delivery",
+   "fix": "Add natural intonation changes"
+  }
+ ],
+ "lines": [
+  {
+   "time": "0:00",
+   "country": "USA",
+   "heard": "Spain just put a grape in my mouth!",
+   "score": 6,
+   "problem": "slightly rushed"
+  },
+  {
+   "time": "0:02",
+   "country": "Spain",
+   "heard": "Eleven more! One for every bell!",
+   "score": 6,
+   "problem": "robotic cadence"
+  },
+  {
+   "time": "0:04",
+   "country": "USA",
+   "heard": "Easy. I eat fast for a living.",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:07",
+   "country": "Spain",
+   "heard": "Miss one, lose your luck!",
+   "score": 5,
+   "problem": "rushed"
+  },
+  {
+   "time": "0:08",
+   "country": "USA",
+   "heard": "Slow down, you crazy clock!",
+   "score": 5,
+   "problem": "flat"
+  },
+  {
+   "time": "0:10",
+   "country": "Spain",
+   "heard": "It waits for nobody!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:11",
+   "country": "USA",
+   "heard": "Done! All twelve!",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:13",
+   "country": "Spain",
+   "heard": "...that was the rehearsal.",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:15",
+   "country": "USA",
+   "heard": "Nobody rehearses grapes!",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:17",
+   "country": "Spain",
+   "heard": "Madrid does! Every December thirtieth!",
+   "score": 6,
+   "problem": "slightly fast"
+  },
+  {
+   "time": "0:20",
+   "country": "Japan",
+   "heard": "Twelve bells is cute. We ring a hundred and eight.",
+   "score": 5,
+   "problem": "robotic"
+  },
+  {
+   "time": "0:24",
+   "country": "USA",
+   "heard": "...no more grapes.",
+   "score": 6,
+   "problem": "flat"
+  }
+ ],
+ "worst_three_lines": [
+  "0:20 JAPAN - Twelve bells is cute... - Robotic TTS tone.",
+  "0:07 SPAIN - Miss one, lose your luck! - Excessively rushed delivery.",
+  "0:08 USA - Slow down, you crazy clock! - Unnatural AI inflection."
+ ],
+ "best_three_lines": [
+  "0:13 SPAIN - ...that was the rehearsal. - Good comedic timing.",
+  "0:04 USA - Easy. I eat fast for a living. - Clear and funny delivery.",
+  "0:15 USA - Nobody rehearses grapes! - Expressive reaction."
+ ],
+ "sounds": [
+  {
+   "time": "0:00",
+   "sounds_like": "pop effect",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:04",
+   "sounds_like": "munching sound",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:07",
+   "sounds_like": "clock chime",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:16",
+   "sounds_like": "grape impact splat",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:20",
+   "sounds_like": "temple bell toll",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  }
+ ],
+ "music": "Background track supports comedy beats well without drowning out speech.",
+ "two_voices_that_sound_too_alike": "none",
+ "biggest_voice_improvement": "Humanize AI speech rhythm and pitch contours for higher realism.",
+ "model_used": "gemini-3.5-flash"
+}

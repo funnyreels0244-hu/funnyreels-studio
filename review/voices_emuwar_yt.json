@@ -1,0 +1,264 @@
+{
+ "voices": [
+  {
+   "country": "Australia",
+   "score": 6,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 6,
+   "accent": "Australian",
+   "problem": "Slightly robotic TTS inflection.",
+   "fix": "Increase emotional range and pitch variation."
+  },
+  {
+   "country": "Top Hat Australia",
+   "score": 6,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 6,
+   "accent": "British Australian mix",
+   "problem": "Stiff and monotone pacing.",
+   "fix": "Vary timing and cadence between phrases."
+  },
+  {
+   "country": "Soldier Australia",
+   "score": 5,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 5,
+   "accent": "Australian",
+   "problem": "Flat, artificial delivery.",
+   "fix": "Add clearer urgency to battlefield lines."
+  },
+  {
+   "country": "Emu Leader",
+   "score": 7,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 6,
+   "funny_and_alive": 7,
+   "accent": "Deep Australian",
+   "problem": "Slightly synthetic low-end processing.",
+   "fix": "Smooth out the vocal pitch shifts."
+  },
+  {
+   "country": "New Zealand",
+   "score": 6,
+   "easy_to_understand": 7,
+   "sounds_like_a_real_person": 5,
+   "funny_and_alive": 6,
+   "accent": "New Zealand",
+   "problem": "Somewhat static tone.",
+   "fix": "Inject more smug sarcasm into cadence."
+  }
+ ],
+ "lines": [
+  {
+   "time": "0:00",
+   "country": "Australia",
+   "heard": "Send the army. The birds are winning.",
+   "score": 6,
+   "problem": "flat"
+  },
+  {
+   "time": "0:02",
+   "country": "Top Hat Australia",
+   "heard": "Did you say birds?",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:03",
+   "country": "Australia",
+   "heard": "Big ones!",
+   "score": 6,
+   "problem": "rushed"
+  },
+  {
+   "time": "0:04",
+   "country": "Top Hat Australia",
+   "heard": "Fine, take the machine guns.",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:07",
+   "country": "Australia",
+   "heard": "10,000 bullets.",
+   "score": 5,
+   "problem": "robotic"
+  },
+  {
+   "time": "0:09",
+   "country": "Soldier Australia",
+   "heard": "This ends today. Fire!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:12",
+   "country": "Soldier Australia",
+   "heard": "It's stuck.",
+   "score": 5,
+   "problem": "flat"
+  },
+  {
+   "time": "0:14",
+   "country": "Emu Leader",
+   "heard": "Scatter.",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:17",
+   "country": "Australia",
+   "heard": "They have a general?! Put the gun on the truck!",
+   "score": 6,
+   "problem": "rushed"
+  },
+  {
+   "time": "0:21",
+   "country": "Australia",
+   "heard": "Go faster! This is faster!",
+   "score": 6,
+   "problem": "wrong feeling"
+  },
+  {
+   "time": "0:24",
+   "country": "Emu Leader",
+   "heard": "Evening.",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:26",
+   "country": "Australia",
+   "heard": "Did that bird just say evening?",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:28",
+   "country": "New Zealand",
+   "heard": "Mate, are you losing to chickens?",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:30",
+   "country": "Australia",
+   "heard": "They're emus!",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:32",
+   "country": "New Zealand",
+   "heard": "So big chickens.",
+   "score": 6,
+   "problem": "flat"
+  },
+  {
+   "time": "0:33",
+   "country": "Top Hat Australia",
+   "heard": "Report! Who is winning?",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:36",
+   "country": "Soldier Australia",
+   "heard": "The chickens, sir.",
+   "score": 5,
+   "problem": "mumbled"
+  },
+  {
+   "time": "0:37",
+   "country": "Top Hat Australia",
+   "heard": "Come home.",
+   "score": 6,
+   "problem": "flat"
+  },
+  {
+   "time": "0:39",
+   "country": "Australia",
+   "heard": "Do we at least get medals?",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:41",
+   "country": "Top Hat Australia",
+   "heard": "The medals go to the birds.",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:44",
+   "country": "Emu Leader",
+   "heard": "It was a team effort.",
+   "score": 7,
+   "problem": "none"
+  },
+  {
+   "time": "0:46",
+   "country": "New Zealand",
+   "heard": "It gets worse. Look at your coat of arms.",
+   "score": 6,
+   "problem": "none"
+  },
+  {
+   "time": "0:49",
+   "country": "Australia",
+   "heard": "No!",
+   "score": 5,
+   "problem": "flat"
+  },
+  {
+   "time": "0:50",
+   "country": "Emu Leader",
+   "heard": "Evening.",
+   "score": 7,
+   "problem": "none"
+  }
+ ],
+ "worst_three_lines": [
+  "0:07 10,000 bullets - overly synthetic cadence",
+  "0:12 It's stuck - lacks panic or emphasis",
+  "0:49 No! - flat emotional delivery"
+ ],
+ "best_three_lines": [
+  "0:24 Evening. - hilarious comedic timing",
+  "0:14 Scatter. - authoritative, deep voice effect",
+  "0:44 It was a team effort. - funny casual tone"
+ ],
+ "sounds": [
+  {
+   "time": "0:11",
+   "sounds_like": "Gunfire burst",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:13",
+   "sounds_like": "Gun jam mechanical click",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:19",
+   "sounds_like": "Car engine revving",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  },
+  {
+   "time": "0:43",
+   "sounds_like": "Crowd cheering and applause",
+   "fits_the_joke": "yes",
+   "too_loud_or_quiet": "ok"
+  }
+ ],
+ "music": "Upbeat comedic backing track supports jokes well without overpowering dialogue.",
+ "two_voices_that_sound_too_alike": "Australia and Soldier Australia",
+ "biggest_voice_improvement": "Add natural human inflection and emotional intensity to Australia.",
+ "model_used": "gemini-3.5-flash"
+}
