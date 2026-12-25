@@ -1,0 +1,2161 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "_kit",
+  "story": {
+   "cast": {
+    "yo": {
+     "flag": "us",
+     "fit": [
+      [
+       "astro",
+       2064090
+      ]
+     ]
+    },
+    "gr": {
+     "flag": "us",
+     "fit": [
+      [
+       "astro",
+       14702126
+      ],
+      "tache"
+     ]
+    },
+    "wa": {
+     "flag": "us",
+     "fit": [
+      [
+       "hat",
+       "bowler"
+      ]
+     ]
+    },
+    "co": {
+     "flag": "us",
+     "fit": [
+      "tie",
+      "gray",
+      "glasses"
+     ]
+    },
+    "c2": {
+     "flag": "us",
+     "fit": [
+      "tie",
+      "gray"
+     ]
+    },
+    "c3": {
+     "flag": "us",
+     "fit": [
+      [
+       "tie",
+       2505871
+      ]
+     ]
+    },
+    "na": {
+     "flag": "us",
+     "fit": [
+      [
+       "tie",
+       2505871
+      ],
+      "glasses"
+     ]
+    },
+    "cr": {
+     "flag": "us",
+     "fit": [
+      [
+       "astro",
+       16760639
+      ]
+     ]
+    }
+   },
+   "sets": {
+    "ship": [
+     "cockpit",
+     {}
+    ],
+    "panel": [
+     "cockpit",
+     {
+      "seats": []
+     }
+    ],
+    "space": [
+     "space",
+     {}
+    ],
+    "pad": [
+     "pad",
+     {}
+    ],
+    "diner": [
+     "diner",
+     {}
+    ],
+    "congress": [
+     "hearing",
+     {}
+    ],
+    "nasa": [
+     "control",
+     {}
+    ],
+    "moon": [
+     "moon",
+     {
+      "dress": [
+       [
+        "lander",
+        -1.75,
+        0,
+        -4.0,
+        1.2
+       ],
+       [
+        "flagpole",
+        1.7,
+        0,
+        -2.6,
+        1.25
+       ]
+      ]
+     }
+    ],
+    "shuttle": [
+     "cockpit",
+     {
+      "c": 13156048,
+      "c2": 9474192,
+      "win": [
+       [
+        -2.9,
+        4.6
+       ],
+       [
+        0,
+        4.9
+       ],
+       [
+        2.9,
+        4.6
+       ]
+      ],
+      "ex": -1.5
+     }
+    ],
+    "suit": [
+     "room",
+     {
+      "wall": "#cfd8e2",
+      "stripe": "#d8e0e9",
+      "base": "#8793a3",
+      "floor": "#9aa4b1",
+      "tiles": true,
+      "dress": [
+       [
+        [
+         "sign",
+         "SUIT ROOM",
+         3.4,
+         0.95
+        ],
+        0,
+        5.2,
+        -5.2
+       ]
+      ]
+     }
+    ]
+   },
+   "items": {
+    "sandwich": {},
+    "food": {
+     "make": "foodpack"
+    },
+    "food2": {
+     "make": [
+      "foodpack",
+      "BEEF",
+      "JUST ADD WATER",
+      "#e9dfcf"
+     ]
+    },
+    "rocket": {},
+    "capsule": {},
+    "shuttle": {},
+    "key": {},
+    "menu": {
+     "make": [
+      "menu",
+      [
+       "TODAY'S MENU",
+       "*CORNED BEEF",
+       "(ALLOWED)"
+      ],
+      2.7,
+      2.0
+     ]
+    },
+    "promise": {
+     "make": [
+      "paper",
+      [
+       "WE PROMISE:",
+       "NO MORE",
+       "SANDWICHES"
+      ],
+      1.9,
+      1.6
+     ]
+    },
+    "fired": {
+     "w": 1.2,
+     "make": [
+      "paper",
+      [
+       "FIRED?"
+      ],
+      1.6,
+      0.95
+     ]
+    }
+   },
+   "shots": [
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": [
+      "two",
+      {
+       "d": 14.0,
+       "el": 1,
+       "pivot": [
+        0.35,
+        2.5,
+        0.4
+       ]
+      }
+     ],
+     "push": 0.9,
+     "punch": "wSANDWICH",
+     "who": {
+      "yo": {
+       "at": [
+        -1.0,
+        0.8,
+        0.9
+       ],
+       "mood": "smug",
+       "look": "sandwich"
+      },
+      "gr": {
+       "at": [
+        1.75,
+        0.2,
+        1.0
+       ],
+       "mood": "neutral",
+       "look": {
+        "0": "right",
+        "wSANDWICH": "sandwich"
+       },
+       "then": [
+        [
+         "shock",
+         "wSANDWICH"
+        ]
+       ]
+      }
+     },
+     "items": {
+      "sandwich": {
+       "path": [
+        [
+         0,
+         [
+          0.05,
+          1.7,
+          2.4
+         ],
+         {
+          "rot": 0.5,
+          "s": 0.95
+         }
+        ],
+        [
+         0.02,
+         [
+          0.35,
+          4.1,
+          1.4
+         ],
+         {
+          "d": 1.0,
+          "rot": -0.2,
+          "s": 1.15
+         }
+        ]
+       ]
+      }
+     },
+     "i": 0
+    },
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": "close gr",
+     "who": {
+      "gr": {
+       "at": [
+        1.5,
+        0.6,
+        1.0
+       ],
+       "mood": "shock",
+       "look": "left"
+      }
+     },
+     "items": {
+      "sandwich": {
+       "at": [
+        -0.35,
+        3.2,
+        1.6
+       ]
+      }
+     },
+     "i": 1
+    },
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": "close yo",
+     "who": {
+      "yo": {
+       "at": [
+        -1.3,
+        0.6,
+        1.0
+       ],
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "items": {
+      "sandwich": {
+       "at": [
+        0.3,
+        3.3,
+        1.5
+       ]
+      }
+     },
+     "i": 2
+    },
+    {
+     "set": "nasa",
+     "whip": 1,
+     "cam": "two",
+     "who": {
+      "na": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "nod",
+       "mood": "happy",
+       "look": "around"
+      }
+     },
+     "i": 3
+    },
+    {
+     "at": "wAnd",
+     "set": "congress",
+     "whip": 1,
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0,
+        3.0,
+        -1
+       ],
+       "d": 15
+      }
+     ],
+     "punch": "wCONGRESS",
+     "who": {
+      "co": {
+       "at": [
+        0,
+        -2.75,
+        1.95
+       ],
+       "mood": "angry",
+       "look": "cam"
+      },
+      "c2": {
+       "at": [
+        -2.5,
+        -2.75,
+        1.85
+       ],
+       "mood": "angry",
+       "look": "cam"
+      },
+      "c3": {
+       "at": [
+        2.5,
+        -2.75,
+        1.85
+       ],
+       "mood": "angry",
+       "look": "cam"
+      }
+     },
+     "i": 3
+    },
+    {
+     "set": "suit",
+     "cam": "close yo",
+     "chip": "TRUE STORY",
+     "who": {
+      "yo": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "pop",
+       "mood": "happy",
+       "look": "cam"
+      }
+     },
+     "i": 4
+    },
+    {
+     "at": "wHis",
+     "set": "suit",
+     "cam": "two",
+     "punch": "wCOMPLAINING",
+     "who": {
+      "yo": {
+       "at": [
+        -1.5,
+        0.4
+       ],
+       "mood": "neutral",
+       "look": "gr"
+      },
+      "gr": {
+       "at": [
+        1.35,
+        0.9
+       ],
+       "from": [
+        5,
+        0.9
+       ],
+       "d": 0.6,
+       "mood": "sad",
+       "look": "food"
+      }
+     },
+     "items": {
+      "food": {
+       "at": [
+        0.15,
+        1.5,
+        2.1
+       ],
+       "wob": 0.1
+      }
+     },
+     "i": 4
+    },
+    {
+     "set": "suit",
+     "cam": "mid gr",
+     "punch": "wCHICKEN",
+     "who": {
+      "gr": {
+       "at": [
+        0.5,
+        0.8
+       ],
+       "mood": "nervous",
+       "then": [
+        [
+         "angry",
+         "wCHICKEN"
+        ]
+       ],
+       "look": {
+        "0": "food",
+        "wCHICKEN": "cam"
+       }
+      }
+     },
+     "items": {
+      "food": {
+       "at": [
+        -1.1,
+        1.35,
+        1.9
+       ],
+       "shake": "wCHICKEN"
+      }
+     },
+     "i": 5
+    },
+    {
+     "set": "diner",
+     "whip": 1,
+     "cam": "two",
+     "punch": "wCORNED",
+     "who": {
+      "wa": {
+       "at": [
+        -0.6,
+        0.8
+       ],
+       "from": [
+        -5,
+        0.8
+       ],
+       "d": 0.9,
+       "mood": "smug",
+       "look": "sandwich"
+      }
+     },
+     "items": {
+      "sandwich": {
+       "path": [
+        [
+         0,
+         [
+          1.3,
+          1.95,
+          -1.6
+         ],
+         {
+          "s": 0.9
+         }
+        ],
+        [
+         "wbuys",
+         "wa.R",
+         {
+          "d": 0.5,
+          "arc": 0.9,
+          "s": 1.05
+         }
+        ]
+       ]
+      }
+     },
+     "i": 6
+    },
+    {
+     "set": "suit",
+     "cam": "two",
+     "punch": "wSPACESUIT",
+     "who": {
+      "wa": {
+       "at": [
+        -1.6,
+        0.6
+       ],
+       "mood": "smug",
+       "look": "yo"
+      },
+      "yo": {
+       "at": [
+        1.2,
+        0.8
+       ],
+       "mood": "smug",
+       "then": [
+        [
+         "happy",
+         "wSPACESUIT"
+        ]
+       ],
+       "look": {
+        "0": "sandwich",
+        "wSPACESUIT+.2": "around"
+       }
+      }
+     },
+     "items": {
+      "sandwich": {
+       "path": [
+        [
+         0,
+         "wa.R"
+        ],
+        [
+         "whides",
+         "yo",
+         {
+          "d": 0.4,
+          "arc": 0.7
+         }
+        ],
+        [
+         "wSPACESUIT-.1",
+         "yo.pocket",
+         {
+          "d": 0.22
+         }
+        ]
+       ]
+      }
+     },
+     "i": 7
+    },
+    {
+     "set": "pad",
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0,
+        3.6,
+        -3
+       ],
+       "d": 21,
+       "el": 2,
+       "sy": 860
+      }
+     ],
+     "punch": "wLIFTOFF",
+     "items": {
+      "rocket": {
+       "still": 1,
+       "wob": 0,
+       "shake": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0.45,
+          -3.4
+         ],
+         {
+          "s": 1.05
+         }
+        ],
+        [
+         "wLIFTOFF-.05",
+         [
+          0,
+          13,
+          -3.4
+         ],
+         {
+          "s": 1.05,
+          "d": 1.7
+         }
+        ]
+       ]
+      }
+     },
+     "puffs": [
+      [
+       "smoke",
+       "wLIFTOFF-.35",
+       [
+        0,
+        1.1,
+        -2.6
+       ],
+       {
+        "n": 34,
+        "spread": 2.4,
+        "s": 1.1
+       }
+      ],
+      [
+       "fire",
+       "wLIFTOFF-.1",
+       [
+        0,
+        1.2,
+        -3.0
+       ],
+       {
+        "n": 10,
+        "until": 1
+       }
+      ]
+     ],
+     "i": 8
+    },
+    {
+     "at": "wSandwich",
+     "set": "ship",
+     "cam": "close yo",
+     "who": {
+      "yo": {
+       "at": [
+        0,
+        0.8,
+        0.5
+       ],
+       "do": "rumble",
+       "mood": "nervous",
+       "then": [
+        [
+         "smug",
+         "wALL"
+        ]
+       ],
+       "look": {
+        "0": "around",
+        "wALL": "cam"
+       }
+      }
+     },
+     "over2d": [
+      [
+       "zoom",
+       "s"
+      ]
+     ],
+     "i": 8
+    },
+    {
+     "set": "space",
+     "air": 1,
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0,
+        2.6,
+        0
+       ],
+       "d": 17
+      }
+     ],
+     "items": {
+      "capsule": {
+       "path": [
+        [
+         0,
+         [
+          -0.9,
+          3.5,
+          0
+         ],
+         {
+          "rot": -1.2,
+          "s": 0.9
+         }
+        ],
+        [
+         "s+.01",
+         [
+          1.5,
+          4.3,
+          0
+         ],
+         {
+          "d": 5,
+          "lin": 1,
+          "rot": -1.5
+         }
+        ]
+       ]
+      }
+     },
+     "stamp": [
+      [
+       "1965",
+       "wTWO",
+       {
+        "sub": "GEMINI 3",
+        "size": 170
+       }
+      ]
+     ],
+     "i": 9
+    },
+    {
+     "at": "whe's",
+     "set": "ship",
+     "air": 1,
+     "cam": "two",
+     "who": {
+      "yo": {
+       "at": [
+        -1.4,
+        0.7,
+        0.8
+       ],
+       "mood": "sleepy",
+       "look": "food2"
+      },
+      "gr": {
+       "at": [
+        1.6,
+        0.4,
+        0.9
+       ],
+       "mood": "sad",
+       "look": "food"
+      }
+     },
+     "items": {
+      "food": {
+       "at": [
+        0.75,
+        2.6,
+        2.0
+       ]
+      },
+      "food2": {
+       "at": [
+        -0.55,
+        1.2,
+        2.2
+       ]
+      }
+     },
+     "i": 9
+    },
+    {
+     "at": "s-.3",
+     "set": "ship",
+     "air": 1,
+     "cam": "mid yo",
+     "who": {
+      "yo": {
+       "at": [
+        -0.4,
+        0.7,
+        0.8
+       ],
+       "mood": "smug",
+       "look": {
+        "0": "sandwich",
+        "wTASTES": "cam"
+       }
+      }
+     },
+     "items": {
+      "sandwich": {
+       "path": [
+        [
+         0,
+         "yo.pocket"
+        ],
+        [
+         "s-.25",
+         [
+          0.85,
+          2.0,
+          2.0
+         ],
+         {
+          "d": 0.5,
+          "s": 1.1
+         }
+        ]
+       ]
+      },
+      "food2": {
+       "path": [
+        [
+         0,
+         [
+          -1.2,
+          2.5,
+          1.6
+         ]
+        ],
+        [
+         "s-.2",
+         [
+          -6,
+          3.4,
+          1.6
+         ],
+         {
+          "d": 1.4
+         }
+        ]
+       ]
+      }
+     },
+     "i": 10
+    },
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": "mid gr",
+     "punch": "wFALLING",
+     "who": {
+      "gr": {
+       "at": [
+        0.3,
+        0.7,
+        0.8
+       ],
+       "mood": "happy",
+       "then": [
+        [
+         "shock",
+         "wFALLING"
+        ]
+       ],
+       "look": "sandwich"
+      }
+     },
+     "items": {
+      "sandwich": {
+       "v": "wFALLING",
+       "path": [
+        [
+         0,
+         [
+          -1.9,
+          2.0,
+          2.0
+         ]
+        ],
+        [
+         "wtakes",
+         "gr.mouth",
+         {
+          "d": 0.45,
+          "s": 0.95
+         }
+        ],
+        [
+         "wAnd",
+         [
+          -0.75,
+          1.55,
+          2.3
+         ],
+         {
+          "d": 0.4,
+          "s": 1.1
+         }
+        ]
+       ]
+      }
+     },
+     "puffs": [
+      [
+       "crumbs",
+       "wbite",
+       "gr.mouth",
+       {
+        "n": 10,
+        "spread": 0.5
+       }
+      ],
+      [
+       "crumbs",
+       "wFALLING",
+       [
+        -0.75,
+        1.6,
+        2.4
+       ],
+       {
+        "n": 30,
+        "spread": 1.2,
+        "seed": 3
+       }
+      ]
+     ],
+     "i": 11
+    },
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": "close gr",
+     "who": {
+      "gr": {
+       "at": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "mood": "nervous",
+       "look": "sandwich"
+      }
+     },
+     "items": {
+      "sandwich": {
+       "v": 0,
+       "at": [
+        -0.95,
+        1.9,
+        2.0
+       ]
+      }
+     },
+     "puffs": [
+      [
+       "crumbs",
+       "s-.6",
+       [
+        -0.7,
+        1.9,
+        2.2
+       ],
+       {
+        "n": 40,
+        "spread": 1.7,
+        "seed": 3
+       }
+      ]
+     ],
+     "i": 12
+    },
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": "two",
+     "who": {
+      "yo": {
+       "at": [
+        -1.4,
+        0.6,
+        0.9
+       ],
+       "mood": "nervous",
+       "look": "around"
+      },
+      "gr": {
+       "at": [
+        1.5,
+        0.6,
+        0.7
+       ],
+       "mood": "nervous",
+       "look": "around"
+      }
+     },
+     "puffs": [
+      [
+       "crumbs",
+       "s-1.5",
+       [
+        0,
+        2.2,
+        2.0
+       ],
+       {
+        "n": 46,
+        "spread": 2.2,
+        "seed": 5
+       }
+      ]
+     ],
+     "i": 13
+    },
+    {
+     "at": "wInto",
+     "set": "ship",
+     "air": 1,
+     "cam": "close yo",
+     "punch": "wEYES",
+     "who": {
+      "yo": {
+       "at": [
+        0,
+        0.8,
+        0.8
+       ],
+       "mood": "neutral",
+       "then": [
+        [
+         "shock",
+         "wEYES"
+        ]
+       ],
+       "look": "cam",
+       "do": "shake",
+       "t": "wEYES"
+      }
+     },
+     "puffs": [
+      [
+       "crumbs",
+       "s-.8",
+       [
+        0.2,
+        2.1,
+        2.3
+       ],
+       {
+        "n": 34,
+        "spread": 1.2,
+        "seed": 9
+       }
+      ]
+     ],
+     "i": 13
+    },
+    {
+     "at": "wBehind",
+     "set": "panel",
+     "air": 1,
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0.2,
+        1.7,
+        -2
+       ],
+       "d": 9.5,
+       "el": 7
+      }
+     ],
+     "punch": "wCONTROLS",
+     "puffs": [
+      [
+       "crumbs",
+       "s-.4",
+       [
+        0.3,
+        1.5,
+        -1.5
+       ],
+       {
+        "n": 40,
+        "spread": 1.5,
+        "seed": 11
+       }
+      ],
+      [
+       "confetti",
+       "wCONTROLS",
+       [
+        0.6,
+        1.3,
+        -1.4
+       ],
+       {
+        "n": 26,
+        "spread": 0.5
+       }
+      ],
+      [
+       "confetti",
+       "wCONTROLS+.3",
+       [
+        -0.6,
+        1.5,
+        -1.4
+       ],
+       {
+        "n": 14,
+        "spread": 0.4,
+        "seed": 4
+       }
+      ]
+     ],
+     "i": 13
+    },
+    {
+     "set": "ship",
+     "air": 1,
+     "cam": "two",
+     "punch": "wOVER",
+     "who": {
+      "yo": {
+       "at": [
+        -1.5,
+        0.6,
+        0.8
+       ],
+       "mood": "neutral",
+       "then": [
+        [
+         "sad",
+         "wHIS"
+        ]
+       ],
+       "look": "gr"
+      },
+      "gr": {
+       "at": [
+        1.35,
+        0.8,
+        0.8
+       ],
+       "mood": "angry",
+       "look": {
+        "0": "sandwich",
+        "wOVER": "yo"
+       }
+      }
+     },
+     "items": {
+      "sandwich": {
+       "v": 0,
+       "path": [
+        [
+         0,
+         [
+          0.0,
+          2.0,
+          2.0
+         ]
+        ],
+        [
+         "wshoves",
+         "gr",
+         {
+          "d": 0.35
+         }
+        ],
+        [
+         "wHIS-.05",
+         "gr.pocket",
+         {
+          "d": 0.2
+         }
+        ]
+       ]
+      }
+     },
+     "puffs": [
+      [
+       "crumbs",
+       "s-3",
+       [
+        0,
+        2.1,
+        1.8
+       ],
+       {
+        "n": 24,
+        "spread": 2.0,
+        "seed": 5
+       }
+      ]
+     ],
+     "stamp": [
+      [
+       "10 SECONDS",
+       "wSnack",
+       {
+        "sub": "THE WHOLE TASTE TEST",
+        "size": 130
+       }
+      ]
+     ],
+     "i": 14
+    },
+    {
+     "set": "congress",
+     "whip": 1,
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0,
+        3.0,
+        -1
+       ],
+       "d": 14.6
+      }
+     ],
+     "punch": "wPOLITICIANS",
+     "who": {
+      "co": {
+       "at": [
+        0,
+        -2.75,
+        1.95
+       ],
+       "do": "party",
+       "mood": "angry",
+       "look": "cam"
+      },
+      "c2": {
+       "at": [
+        -2.5,
+        -2.75,
+        1.85
+       ],
+       "do": "party",
+       "mood": "angry",
+       "look": "co"
+      },
+      "c3": {
+       "at": [
+        2.5,
+        -2.75,
+        1.85
+       ],
+       "do": "party",
+       "mood": "shock",
+       "look": "co"
+      }
+     },
+     "i": 15
+    },
+    {
+     "set": "congress",
+     "cam": [
+      "close co",
+      {
+       "d": 9.6,
+       "sy": 860
+      }
+     ],
+     "punch": "wDISGUSTING",
+     "zoom": 1.14,
+     "who": {
+      "co": {
+       "at": [
+        0,
+        -2.75,
+        1.95
+       ],
+       "mood": "angry",
+       "look": "cam"
+      },
+      "c2": {
+       "at": [
+        -2.5,
+        -2.75,
+        1.85
+       ],
+       "bg": 1,
+       "mood": "shock",
+       "look": "co"
+      },
+      "c3": {
+       "at": [
+        2.5,
+        -2.75,
+        1.85
+       ],
+       "bg": 1,
+       "mood": "shock",
+       "look": "co"
+      }
+     },
+     "stamp": [
+      [
+       "HE REALLY SAID THIS",
+       "wDISGUSTING",
+       {
+        "size": 92
+       }
+      ]
+     ],
+     "i": 16
+    },
+    {
+     "set": "congress",
+     "cam": [
+      "two",
+      {
+       "pivot": [
+        0.3,
+        1.7,
+        0.8
+       ],
+       "d": 14.5
+      }
+     ],
+     "punch": "wSANDWICHES",
+     "who": {
+      "na": {
+       "at": [
+        -1.1,
+        1.2
+       ],
+       "from": [
+        -5,
+        1.2
+       ],
+       "d": 0.7,
+       "mood": "nervous",
+       "look": "right"
+      },
+      "co": {
+       "at": [
+        1.6,
+        -2.75,
+        1.95
+       ],
+       "bg": 1,
+       "mood": "angry",
+       "look": "na"
+      },
+      "c2": {
+       "at": [
+        -1.6,
+        -2.75,
+        1.85
+       ],
+       "bg": 1,
+       "mood": "angry",
+       "look": "na"
+      }
+     },
+     "items": {
+      "promise": {
+       "path": [
+        [
+         0,
+         "na.pocket"
+        ],
+        [
+         "wPROMISE-.05",
+         [
+          1.15,
+          1.35,
+          2.2
+         ],
+         {
+          "d": 0.3
+         }
+        ]
+       ]
+      }
+     },
+     "i": 17
+    },
+    {
+     "set": "suit",
+     "cam": "mid yo",
+     "push": 0.85,
+     "who": {
+      "yo": {
+       "at": [
+        0,
+        0.7
+       ],
+       "mood": "nervous",
+       "look": {
+        "0": "cam",
+        "wFIRED": "fired"
+       }
+      }
+     },
+     "items": {
+      "fired": {
+       "path": [
+        [
+         0,
+         [
+          0.9,
+          7,
+          2.0
+         ]
+        ],
+        [
+         "wJohn",
+         [
+          1.3,
+          1.0,
+          1.9
+         ],
+         {
+          "d": 0.4,
+          "rot": -0.1
+         }
+        ]
+       ]
+      }
+     },
+     "i": 18
+    },
+    {
+     "set": "moon",
+     "whip": 1,
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0,
+        2.4,
+        -0.6
+       ],
+       "d": 16.5
+      }
+     ],
+     "punch": "wTWICE",
+     "who": {
+      "yo": {
+       "at": [
+        0.2,
+        0.9
+       ],
+       "do": "jump",
+       "d": 1,
+       "mood": "happy",
+       "look": "cam"
+      }
+     },
+     "stamp": [
+      [
+       "TWICE",
+       "wTWICE",
+       {
+        "size": 190
+       }
+      ]
+     ],
+     "i": 19
+    },
+    {
+     "set": "nasa",
+     "cam": "two",
+     "who": {
+      "na": {
+       "at": [
+        -1.5,
+        0.7
+       ],
+       "mood": "nervous",
+       "look": "key"
+      },
+      "yo": {
+       "at": [
+        1.3,
+        0.8
+       ],
+       "mood": "laugh",
+       "look": "key"
+      }
+     },
+     "items": {
+      "key": {
+       "path": [
+        [
+         0,
+         "na.R"
+        ],
+        [
+         "wKEYS-.1",
+         "yo.L",
+         {
+          "d": 0.4,
+          "arc": 1.1,
+          "rot": 0.5
+         }
+        ]
+       ]
+      }
+     },
+     "i": 20
+    },
+    {
+     "at": "wvery",
+     "set": "space",
+     "air": 1,
+     "cam": [
+      "wide",
+      {
+       "pivot": [
+        0,
+        2.6,
+        0
+       ],
+       "d": 17
+      }
+     ],
+     "punch": "wSHUTTLE",
+     "items": {
+      "shuttle": {
+       "path": [
+        [
+         0,
+         [
+          -2.6,
+          0.2,
+          0.5
+         ],
+         {
+          "rot": -0.7,
+          "s": 0.95
+         }
+        ],
+        [
+         "wvery",
+         [
+          0.6,
+          3.2,
+          0.5
+         ],
+         {
+          "d": 1.3,
+          "rot": -0.45,
+          "s": 0.95
+         }
+        ]
+       ]
+      }
+     },
+     "stamp": [
+      [
+       "1981",
+       "wSPACE",
+       {
+        "size": 170
+       }
+      ]
+     ],
+     "i": 20
+    },
+    {
+     "set": "shuttle",
+     "air": 1,
+     "cam": "two",
+     "who": {
+      "yo": {
+       "at": [
+        -1.5,
+        0.6,
+        0.8
+       ],
+       "mood": "smug",
+       "look": "cam"
+      },
+      "cr": {
+       "at": [
+        1.6,
+        0.4,
+        0.7
+       ],
+       "mood": "neutral",
+       "look": "around"
+      }
+     },
+     "i": 21
+    },
+    {
+     "set": "shuttle",
+     "air": 1,
+     "cam": [
+      "two",
+      {
+       "pivot": [
+        0.15,
+        2.5,
+        0.3
+       ],
+       "d": 14.5
+      }
+     ],
+     "punch": "wCORNED",
+     "who": {
+      "yo": {
+       "at": [
+        -0.6,
+        0.6,
+        0.5
+       ],
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "items": {
+      "menu": {
+       "path": [
+        [
+         0,
+         [
+          0.6,
+          -3,
+          1.0
+         ]
+        ],
+        [
+         "s-.15",
+         [
+          0.6,
+          4.35,
+          -0.6
+         ],
+         {
+          "d": 0.35,
+          "s": 1.15
+         }
+        ]
+       ]
+      },
+      "sandwich": {
+       "path": [
+        [
+         0,
+         "yo.pocket"
+        ],
+        [
+         "s",
+         [
+          1.3,
+          1.6,
+          1.6
+         ],
+         {
+          "d": 0.35,
+          "s": 0.9
+         }
+        ]
+       ]
+      }
+     },
+     "i": 22
+    },
+    {
+     "set": "shuttle",
+     "air": 1,
+     "cam": [
+      "two",
+      {
+       "d": 14.0,
+       "el": 1,
+       "pivot": [
+        0.35,
+        2.5,
+        0.4
+       ]
+      }
+     ],
+     "push": 0.96,
+     "who": {
+      "yo": {
+       "at": [
+        -1.0,
+        0.8,
+        0.9
+       ],
+       "mood": "smug",
+       "look": "sandwich"
+      },
+      "cr": {
+       "at": [
+        1.75,
+        0.2,
+        1.0
+       ],
+       "mood": "shock",
+       "look": "sandwich"
+      }
+     },
+     "items": {
+      "sandwich": {
+       "at": [
+        0.35,
+        4.1,
+        1.4
+       ]
+      }
+     },
+     "i": 23
+    }
+   ]
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.22,
+  "gap_before": {
+   "0": 0.08,
+   "1": 0.12,
+   "2": 0.16,
+   "3": 0.39,
+   "4": 0.37,
+   "5": 0.33,
+   "6": 0.43,
+   "7": 0.31,
+   "8": 0.43,
+   "9": 0.45,
+   "10": 0.48,
+   "11": 0.37,
+   "12": 0.33,
+   "13": 0.37,
+   "14": 0.41,
+   "15": 0.43,
+   "16": 0.33,
+   "17": 0.39,
+   "18": 0.48,
+   "19": 0.53,
+   "20": 0.39,
+   "21": 0.48,
+   "22": 0.41,
+   "23": 0.48
+  },
+  "tail": 0.7,
+  "ev": {},
+  "fx": [
+   [
+    "0.12",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(0,3) - .02",
+    "vineboom",
+    0.45
+   ],
+   [
+    "W(0,5) - .03",
+    "sparkle",
+    0.4
+   ],
+   [
+    "W(0,7)",
+    "thud",
+    0.35
+   ],
+   [
+    "S(1) - .05",
+    "r_what",
+    0.3
+   ],
+   [
+    "E(2)",
+    "ding",
+    0.35
+   ],
+   [
+    "S(3) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(3,4) - 0.08",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(3,2)",
+    "ding",
+    0.3
+   ],
+   [
+    "W(3,6) - .05",
+    "thunder",
+    0.45
+   ],
+   [
+    "W(3,6)",
+    "gavel",
+    0.4
+   ],
+   [
+    "W(4,1) - .05",
+    "sting_win",
+    0.35
+   ],
+   [
+    "W(4,4) - .05",
+    "pop",
+    0.5
+   ],
+   [
+    "W(4,6)",
+    "r_aww",
+    0.35
+   ],
+   [
+    "W(5,2)",
+    "pour",
+    0.35
+   ],
+   [
+    "W(5,4) - .03",
+    "thud",
+    0.5
+   ],
+   [
+    "E(5) + .03",
+    "laugh",
+    0.3
+   ],
+   [
+    "S(6) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(6)",
+    "ding",
+    0.35
+   ],
+   [
+    "W(6,6)",
+    "cash",
+    0.45
+   ],
+   [
+    "W(6,8) - .05",
+    "sparkle",
+    0.4
+   ],
+   [
+    "W(7,6) - .12",
+    "pop",
+    0.55
+   ],
+   [
+    "E(7) + .03",
+    "r_ooh",
+    0.3
+   ],
+   [
+    "W(8,1) - .1",
+    "boom",
+    0.6
+   ],
+   [
+    "W(8,1)",
+    "firework",
+    0.4
+   ],
+   [
+    "W(8,2)",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(9) - .05",
+    "sparkle",
+    0.3
+   ],
+   [
+    "W(9,1)",
+    "tick",
+    0.4
+   ],
+   [
+    "W(9,10)",
+    "ding",
+    0.35
+   ],
+   [
+    "S(10) - .25",
+    "pop",
+    0.45
+   ],
+   [
+    "E(10)",
+    "ding",
+    0.3
+   ],
+   [
+    "W(11,3)",
+    "crunch",
+    0.6
+   ],
+   [
+    "W(11,7) - .05",
+    "crunch",
+    0.4
+   ],
+   [
+    "W(11,8) - .03",
+    "vineboom",
+    0.4
+   ],
+   [
+    "E(12)",
+    "r_gasp",
+    0.35
+   ],
+   [
+    "W(13,7)",
+    "sparkle",
+    0.4
+   ],
+   [
+    "W(13,10) - .03",
+    "pop",
+    0.6
+   ],
+   [
+    "W(13,13) - .05",
+    "clank",
+    0.5
+   ],
+   [
+    "W(13,13) + .15",
+    "siren",
+    0.3
+   ],
+   [
+    "W(14,5) - .05",
+    "pop",
+    0.6
+   ],
+   [
+    "W(14,10) - .03",
+    "gavel",
+    0.45
+   ],
+   [
+    "E(14)",
+    "r_aww",
+    0.4
+   ],
+   [
+    "S(15) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(15,4) - .05",
+    "crash",
+    0.4
+   ],
+   [
+    "W(15,5)",
+    "gavel",
+    0.5
+   ],
+   [
+    "W(15,7)",
+    "gavel",
+    0.5
+   ],
+   [
+    "W(16,5) - .05",
+    "thud",
+    0.6
+   ],
+   [
+    "E(16) + .02",
+    "r_gasp",
+    0.35
+   ],
+   [
+    "W(17,3) - .05",
+    "pop",
+    0.45
+   ],
+   [
+    "W(17,8) - .03",
+    "vineboom",
+    0.35
+   ],
+   [
+    "W(18,3) - .03",
+    "scratch",
+    0.4
+   ],
+   [
+    "E(18) + .05",
+    "tick",
+    0.4
+   ],
+   [
+    "S(19) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(19,5) - .05",
+    "sting_win",
+    0.45
+   ],
+   [
+    "W(19,6) - .03",
+    "ding",
+    0.5
+   ],
+   [
+    "W(19,6)",
+    "r_ooh",
+    0.4
+   ],
+   [
+    "W(20,4) - .05",
+    "sparkle",
+    0.5
+   ],
+   [
+    "W(20,9) - .1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(20,10) - .05",
+    "boom",
+    0.45
+   ],
+   [
+    "W(21,1)",
+    "tick",
+    0.35
+   ],
+   [
+    "W(21,5) - .05",
+    "pop",
+    0.5
+   ],
+   [
+    "S(22) - .05",
+    "sting_win",
+    0.45
+   ],
+   [
+    "E(22)",
+    "r_ooh",
+    0.35
+   ],
+   [
+    "S(23) - .05",
+    "scratch",
+    0.3
+   ],
+   [
+    "E(23) + .03",
+    "rimshot",
+    0.4
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.1,
+   "duck": 0.038,
+   "flat_level": 0.085,
+   "mutes": [
+    [
+     "S(5) - 0.3",
+     "E(5) + 0.1"
+    ],
+    [
+     "S(10) - 0.3",
+     "E(10) + 0.1"
+    ],
+    [
+     "S(18) - 0.3",
+     "E(18) + 0.1"
+    ]
+   ]
+  }
+ }
+}

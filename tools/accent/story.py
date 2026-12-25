@@ -6,7 +6,7 @@ import calm as K; Pn, A, V, H, ko = K.Pn, K.A, K.V, K.H, K.ko
 C = json.load(open("calmcast.json")); C.update({"n": [{"am_michael": .55, "am_fenrir": .45}, "en-us", "m"], "vi": [{"bm_daniel": .55, "am_liam": .45}, "en-gb", "m"], "cap": [{"am_onyx": .65, "am_adam": .35}, "en-us", "m"]})
 SP = {"n": {"hype": 1.18, "tell": 1.1, "dry": .98}, "vi": {"normal": 1.0, "whisper": .98, "panic": 1.12}, "cap": {"normal": .92}, "fr": {"normal": 1.0, "panic": 1.15}}
 STIR = {"am_santa": .5, "am_puck": .5}
-slug = sys.argv[1]; ep = json.load(open(f"../../eps/{slug}.json")); mood = json.load(open(f"../../eps/{slug}.act.json"))["mood"]; O = f"/tmp/story/{slug}"; os.makedirs(O, exist_ok=True); only = set(map(int, sys.argv[2].split(","))) if len(sys.argv) > 2 else None
+slug = sys.argv[1]; ep = json.load(open(f"../../eps/{slug}.json")); mood = json.load(open(f"../../eps/{slug}.act.json"))["mood"]; C.update({k: v["kokoro"] for k, v in ep["cast"].items() if v.get("kokoro")}); O = f"/tmp/story/{slug}"; os.makedirs(O, exist_ok=True); only = set(map(int, sys.argv[2].split(","))) if len(sys.argv) > 2 else None
 for i, l in enumerate(ep["lines"]):
     w = l["who"]
     if w == "us" or (only and i not in only): continue

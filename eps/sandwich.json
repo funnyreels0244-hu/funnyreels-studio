@@ -1,0 +1,230 @@
+{
+ "title": "HE SMUGGLED A SANDWICH INTO SPACE",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 41
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "yo": {
+   "ref": "us",
+   "flag": "us",
+   "name": "JOHN",
+   "kokoro": [
+    {
+     "am_liam": 0.55,
+     "am_puck": 0.45
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "gr": {
+   "ref": "us",
+   "flag": "us",
+   "name": "GUS",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_eric": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "wa": {
+   "ref": "us",
+   "flag": "us",
+   "name": "THE PRANKSTER"
+  },
+  "co": {
+   "ref": "us",
+   "flag": "us",
+   "name": "CONGRESS",
+   "kokoro": [
+    {
+     "am_adam": 0.6,
+     "am_santa": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "c2": {
+   "ref": "us",
+   "flag": "us",
+   "name": "CONGRESS"
+  },
+  "c3": {
+   "ref": "us",
+   "flag": "us",
+   "name": "CONGRESS"
+  },
+  "na": {
+   "ref": "us",
+   "flag": "us",
+   "name": "NASA"
+  },
+  "cr": {
+   "ref": "us",
+   "flag": "us",
+   "name": "THE NEW GUY",
+   "kokoro": [
+    {
+     "am_echo": 0.6,
+     "am_eric": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "1965. an astronaut hides a corned beef sandwich in his spacesuit and congress finds out\nai voices\n#countryballs #space #shorts",
+  "instagram": "john young hid a corned beef sandwich in his spacesuit, pulled it out in orbit, and politicians were not amused\nai voices\n#countryballs #space #nasa",
+  "tiktok": "he snuck a sandwich into space and congress got mad about it. ai voices #countryballs #space #nasa #storytime"
+ },
+ "yt_title": "He Smuggled a Sandwich Into Space",
+ "first_comment": "worth it, or should they have fired him?",
+ "facts": [
+  "23 March 1965, Gemini 3: John Young pulled a corned beef sandwich from his spacesuit pocket about two hours into the flight (Space.com; NASA)",
+  "'Where did that come from?' 'I brought it with me. Let's see how it tastes.' 'It's breaking up. I am going to stick it in my pocket.' (flight transcript in Space.com, Smithsonian Magazine)",
+  "Gus Grissom regularly complained about the dehydrated food; rehydratable chicken bites were on board (NASA)",
+  "Wally Schirra, known as a practical joker, got the sandwich (NASA; Smithsonian Air and Space)",
+  "one of Young's jobs was to test the official space food (Smithsonian Air and Space)",
+  "crumbs could float behind panels or into eyes (Space.com)",
+  "Rep. George Shipley called it 'just a little bit disgusting' at a budget hearing (Space.com); NASA's Mueller promised steps to stop it happening again (NASA)",
+  "Young flew to the Moon twice: Apollo 10 (orbit) and Apollo 16 (landing); first person to fly in space six times (Smithsonian Air and Space)",
+  "he commanded the first Space Shuttle flight, April 1981, and corned beef was officially on its menu (Space.com)",
+  "left out: when the sandwich was bought (sources disagree), and Gus Grissom's death in 1967. The powder joke and the last line are our jokes"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This astronaut just SMUGGLED a SANDWICH into SPACE.",
+   "tts": "This astronaut just smuggled a sandwich into space."
+  },
+  {
+   "who": "gr",
+   "text": "Where did THAT come from?",
+   "tts": "Where did that come from?"
+  },
+  {
+   "who": "yo",
+   "text": "I BROUGHT it with me.",
+   "tts": "I brought it with me."
+  },
+  {
+   "who": "n",
+   "text": "NASA has NO idea. And soon, CONGRESS finds out.",
+   "tts": "nasa has no idea. And soon, congress finds out."
+  },
+  {
+   "who": "n",
+   "text": "Meet JOHN. His partner GUS keeps COMPLAINING about the space food.",
+   "tts": "Meet john. His partner gus keeps complaining about the space food."
+  },
+  {
+   "who": "gr",
+   "text": "Just add WATER? To CHICKEN?!",
+   "tts": "Just add water? To chicken?!"
+  },
+  {
+   "who": "n",
+   "text": "So a buddy, a famous PRANKSTER, buys a CORNED BEEF sandwich.",
+   "tts": "So a buddy, a famous prankster, buys a corned beef sandwich."
+  },
+  {
+   "who": "n",
+   "text": "And John hides it in his SPACESUIT.",
+   "tts": "And John hides it in his spacesuit."
+  },
+  {
+   "who": "n",
+   "text": "Then, LIFTOFF. Sandwich and ALL.",
+   "tts": "Then, liftoff. Sandwich and all."
+  },
+  {
+   "who": "n",
+   "text": "Almost TWO HOURS later, he's supposed to be testing the OFFICIAL food.",
+   "tts": "Almost two hours later, he's supposed to be testing the official food."
+  },
+  {
+   "who": "yo",
+   "text": "Let's see how it TASTES.",
+   "tts": "Let's see how it tastes."
+  },
+  {
+   "who": "n",
+   "text": "Gus takes ONE bite. And it starts FALLING APART.",
+   "tts": "Gus takes one bite. And it starts falling apart."
+  },
+  {
+   "who": "gr",
+   "text": "It's BREAKING UP.",
+   "tts": "It's breaking up."
+  },
+  {
+   "who": "n",
+   "text": "And in space, crumbs don't FALL. They FLOAT. Into your EYES. Behind the CONTROLS.",
+   "tts": "And in space, crumbs don't fall. They float. Into your eyes. Behind the controls."
+  },
+  {
+   "who": "n",
+   "text": "So Gus shoves it in HIS pocket. Snack time is OVER.",
+   "tts": "So Gus shoves it in his pocket. Snack time is over."
+  },
+  {
+   "who": "n",
+   "text": "Back on Earth, the POLITICIANS lose their minds.",
+   "tts": "Back on Earth, the politicians lose their minds."
+  },
+  {
+   "who": "co",
+   "text": "It's just a little bit DISGUSTING!",
+   "tts": "It's just a little bit disgusting!"
+  },
+  {
+   "who": "n",
+   "text": "NASA has to PROMISE Congress: no more secret SANDWICHES.",
+   "tts": "nasa has to promise Congress: no more secret sandwiches."
+  },
+  {
+   "who": "n",
+   "text": "So, is John FIRED?",
+   "tts": "So, is John fired?"
+  },
+  {
+   "who": "n",
+   "text": "No. He goes to the MOON. TWICE.",
+   "tts": "No. He goes to the moon. twice."
+  },
+  {
+   "who": "n",
+   "text": "Then he gets the KEYS to the very first SPACE SHUTTLE.",
+   "tts": "Then he gets the keys to the very first space shuttle."
+  },
+  {
+   "who": "n",
+   "text": "And guess what's on the MENU.",
+   "tts": "And guess what's on the menu."
+  },
+  {
+   "who": "yo",
+   "text": "CORNED BEEF.",
+   "tts": "corned beef."
+  },
+  {
+   "who": "cr",
+   "text": "Wait... that's ALLOWED?",
+   "tts": "Wait... that's allowed?"
+  }
+ ]
+}
