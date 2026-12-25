@@ -1,6 +1,6 @@
 {
  "rule": "Every mistake is tracked and put on the worker that caused it. Asem decides if it counts. At three that count, he fires, and the new one starts with every lesson.",
- "updated": "2026-12-24T18:02:23Z",
+ "updated": "2026-12-25T02:50:12Z",
  "workers": {
   "mayor": {
    "job": "Runs the crew and the midnight meeting",
@@ -144,6 +144,15 @@
      "proof": "The Critic wrote both down at 10:56 AM (tools/ops/challenges.json, C-20261224-3). The file was swapped in at 12:18 PM (commit bdf673d). Backup opened the new video: blank card at 26.0 s, the line at 3 to 5 s. The factory job is paused, so this was Claude's main chat, which builds the videos for now.",
      "lesson": "Before a new version goes into a slot, read the Critic's open list for that video and check those exact seconds in the new file.",
      "by": "backup",
+     "status": "waiting"
+    },
+    {
+     "id": "factory-20261224-2",
+     "at": "2026-12-25T02:50:12Z",
+     "what": "Rebuilt Saturday's heist TikTok so it says 'part 2 tomorrow' again, right before part 2 starts. The afternoon notes said that was already taken out.",
+     "proof": "Booked file, 19.9 to 22.7 s (same file as media post/tt_heist.mp4, commit 609289f). claude/main-chat/status-dec24-afternoon.md says the cut goes straight into part 2. The factory job is paused, so this was Claude's main chat. Not posted yet: due Sat 6 PM.",
+     "lesson": "When a joined TikTok is rebuilt, keep the old trims. Watch every join: the last 3 seconds of one part and the first 3 of the next.",
+     "by": "critic",
      "status": "waiting"
     }
    ],

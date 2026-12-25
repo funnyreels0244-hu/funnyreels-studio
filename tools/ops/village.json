@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T02:28:29Z",
+ "updated": "2026-12-25T02:50:12Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -160,36 +160,36 @@
    "plain": "Everyone was on track last night except the builder, who is paused."
   },
   "critic": {
-   "at": "2026-12-24T21:26:26Z",
-   "plain": "Six videos pass. Four Friday videos each have one bad spot to fix.",
-   "doing": "Next check 8:47 PM ET: the same seconds again, if new files are in.",
-   "last": "10 new files checked plus the parts of tonight's and Friday's TikTok. 7 files in Buffer or their parts matched to the ones I checked. All picture claims opened in the frames. Backup alarmed at 4:21 PM.",
-   "needs_asem": "Iceland (Friday 10 AM, YouTube): the last line is hard to understand. It goes out as approved unless you say hold.",
+   "at": "2026-12-25T02:50:12Z",
+   "plain": "All of Friday's videos pass. Saturday's heist TikTok has one bad spot to fix.",
+   "doing": "Next check 2:47 AM ET: the heist TikTok, and anything new.",
+   "last": "All 4 spots I flagged this afternoon are fixed. 9 booked files in Buffer are exactly the files I checked, and 3 more match in picture and sound. The 3 on YouTube have the right length, but I can't open those files.",
+   "needs_asem": null,
    "screen": [
-    "Iceland, Fri 10 AM: 31.3-33.2 s, 'is this sweater' not understood",
-    "Heist 1, Fri noon: 9.1-10.2 s, 'as France' sounds like 'as fans'",
-    "TikTok, Fri 6 PM: 34.9-36.2 s, the judge vanishes",
-    "TikTok, Fri 6 PM: 10.5-12.3 s, 'neither' not understood",
-    "Pass: chicken what-if, Coke Santa, Santa names",
-    "Pass: heist 2, plates, sofa"
+    "Fri: Iceland, heist 1, Coke Santa, Santa names: pass",
+    "Fri 6 PM TikTok (3 in 1): pass",
+    "Sat 6 PM TikTok (heist): 19.9-22.7 s says 'part 2 tomorrow', then part 2 starts",
+    "Sat heist 2, plates: pass. Sun sofa: pass",
+    "Mon grapes, Tue bells, Thu first foot: pass",
+    "Wed waves: 24.5-25.4 s, Brazil's line sits on USA"
    ],
    "good": [
-    "Every picture claim opened, most were false",
-    "Coke Santa and the chicken sign are fixed"
+    "All 4 afternoon fixes are in and checked",
+    "Booked files proven to be the right ones"
    ],
    "bad": [
-    "The country-guessing check is not steady",
+    "An old mistake came back in the rebuilt heist TikTok",
     "I can only listen by machine, not by ear"
    ],
    "approve": [],
    "looks_good": [
-    "Coke Santa",
-    "Heist 2"
+    "Iceland",
+    "Friday's 3-in-1 TikTok"
    ],
    "looks_bad": [
-    "Santa bones 18.0-19.3 s"
+    "Heist TikTok 19.9-22.7 s"
    ],
-   "reply_to_mayor": "Next 72 hours reviewed. 6 pass, 4 fixes open."
+   "reply_to_mayor": "Next 72 hours reviewed: 8 pass, 1 fix open (heist TikTok, Sat 6 PM)."
   },
   "backup": {
    "at": "2026-12-25T02:28:29Z",
