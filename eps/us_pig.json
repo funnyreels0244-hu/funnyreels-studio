@@ -1,0 +1,78 @@
+{
+ "title": "THE PIG WAR (usa lines only, never posted)",
+ "badge": "VOICE ONLY",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  }
+ },
+ "v2": {
+  "loop_to_start": false
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "he ate my potatoes!",
+   "tts": "he ate my potatoes!"
+  },
+  {
+   "who": "us",
+   "text": "ten dollars?",
+   "tts": "ten dollars?"
+  },
+  {
+   "who": "us",
+   "text": "for a pig?!",
+   "tts": "for a pig?!"
+  },
+  {
+   "who": "us",
+   "text": "fine. i'm sending soldiers!",
+   "tts": "fine. i'm sending soldiers!"
+  },
+  {
+   "who": "us",
+   "text": "fourteen cannons!",
+   "tts": "fourteen cannons!"
+  },
+  {
+   "who": "us",
+   "text": "soon!",
+   "tts": "soon!"
+  },
+  {
+   "who": "us",
+   "text": "no, you shoot first!",
+   "tts": "no, you shoot first!"
+  },
+  {
+   "who": "us",
+   "text": "thanks. party at mine. fourth of july.",
+   "tts": "thanks. party at mine. fourth of july."
+  },
+  {
+   "who": "us",
+   "text": "there's cake.",
+   "tts": "there's cake."
+  },
+  {
+   "who": "us",
+   "text": "he owes me potatoes.",
+   "tts": "he owes me potatoes."
+  },
+  {
+   "who": "us",
+   "text": "yes!",
+   "tts": "yes!"
+  }
+ ],
+ "captions": {},
+ "facts": [],
+ "test": "voice lines only, never posted"
+}
