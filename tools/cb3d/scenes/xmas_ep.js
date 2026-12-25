@@ -18,7 +18,7 @@ c.set = (key, name, opts = {}) => { const g = S[name](opts); g.userData.key = ke
 c.ball = (code, o = {}) => { const ch = K.makeBall(code, { ...o, parent: castG }); ch.blob = K.blob(castG); if (EP.mouth) ch.mh.scale.setScalar(EP.mouth); c.balls[o.key || code] = ch; return ch; };
 c.add = (parent, obj, x = 0, y = 0, z = 0, ry = 0, s = 1) => { obj.position.set(x, y, z); obj.rotation.y = ry; obj.scale.multiplyScalar(s); parent.add(obj); return obj; };
 c.F = (o) => ({ fov: 34, az: 0, el: 4, d: 14.5, sx: 540, sy: 1220, ap: 0.0008, ...o, pivot: Array.isArray(o.pivot) ? V(...o.pivot) : o.pivot });
-c.lineAt = t => { let k = -1; for (const l of L) if (t >= l.start - 0.05) k = l.i; return k; };
+c.lineAt = t => { let k = -1; for (const l of L) if (!l.drop && t >= l.start - 0.05) k = l.i; return k; }; const nextKept = i => { let j = i + 1; while (j < L.length && L[j].drop) j++; return j; };
 c.talk = (code, t) => { for (const l of L) { if (l.who !== code || t < l.start || t > l.end) continue; const f = Math.floor((t - l.start) * 30); return clamp((l.env[f] || 0) * 1.1); } return 0; };
 c.blink = (t, list) => { let b = 0; for (const t0 of list) b = Math.max(b, K.bump(t, t0, 0.16)); return b; };
 // mouth shapes from the letters of the word being said (cheap visemes): w = width, h = height multipliers
@@ -38,14 +38,17 @@ c.W = (i, re) => { const l = L[i]; const k = l.words.findIndex(w => re.test(w));
 
 if (EP.look) K.setLook(EP.look);
 const st = EP.build(c);
-const SHOTS = EP.shots(L, E, T, c);
+let SHOTS = EP.shots(L, E, T, c);
+// a shorter cut leaves lines out: their camera shots collapse to slivers of a few frames (a flash). Throw those away and hold the shot before.
+if (L.some(l => l.drop)) { const gaps = []; for (let i = 0; i < L.length; i++) if (L[i].drop && !(i && L[i - 1].drop)) { const j = nextKept(i); gaps.push([L[i].start - 0.36, j < L.length ? L[j].start - 0.36 : T]); }
+  const out = []; for (const h of SHOTS) { const sliver = h.t1 - h.t0 < 0.45 && gaps.some(([a, b]) => h.t0 >= a - 0.01 && h.t0 <= b + 0.35); if (sliver && out.length) { out[out.length - 1].t1 = Math.max(out[out.length - 1].t1, h.t1); continue; } if (out.length) out[out.length - 1].t1 = Math.min(out[out.length - 1].t1, h.t0) || h.t0; out.push(h); } SHOTS = out; }
 function shotAt(t) { for (const s of SHOTS) if (t >= s.t0 && t < s.t1) return s; return SHOTS[SHOTS.length - 1]; }
 function light(Lg) { K.hemi.intensity = Lg.hemi; K.hemi.color.set(Lg.hemiC); K.hemi.groundColor.set(Lg.groundC); K.sun.intensity = Lg.sun; K.sun.color.set(Lg.sunC); K.sun.position.set(5, 11, 8); K.sun.target.position.set(0, 0, -1); if (K.lookV >= 2) { K.hemi.intensity *= 0.86; K.sun.intensity *= 1.16; } }
 
 // one bubble at a time: the current line, words revealed with the voice; held until the next line starts (max end+0.6 s)
 function drawLineBubble(t, sh) {
   const i = c.lineAt(t); if (i < 0) return;
-  const l = L[i]; if (t > l.end + 0.6) return; if (i + 1 < L.length && t >= L[i + 1].start - 0.05) return;
+  const l = L[i]; if (t > l.end + 0.6) return; if (nextKept(i) < L.length && t >= L[nextKept(i)].start - 0.05) return;
   if (sh.noBubble && sh.noBubble.includes(i)) return;
   if (EP.motion === 3 && sh.t0 > l.end - 0.08) return;   // the last line's bubble never hangs over into the next picture
   const ch = c.balls[l.who]; const on = ch && ch.root.visible;
@@ -122,7 +125,7 @@ function frameOf(sh, t) { const k = clamp((t - sh.t0) / (sh.t1 - sh.t0)), e = (s
 // big words in the middle, one to three at a time, in the talker's colour (EP.caps)
 const CAPC = { es: '#FFD02E', br: '#4BE36B', fr: '#6CC0FF', de: '#FF6A5C', us: '#FF5468', nl: '#FF9A2E', uk: '#9FC2FF', it: '#5FE08A', ch: '#FF6A6A', be: '#FFE14A', pe: '#FFFFFF', li: '#8FB8FF', au: '#8FD0FF', gun: '#C6E27A', pm: '#FFFFFF', nz: '#FF8F8F', em: '#FFC24A', adm: '#FFE08A', tour: '#FFFFFF', ca: '#FFFFFF', ch2: '#FFB0A0' };
 const CH = L.map(l => { const o = []; let cur = null; l.words.forEach((w, k) => { const n = cur ? (cur.s + ' ' + w).length : 0; if (!cur || cur.n >= 3 || n > 13 || /[.!?,]$/.test(cur.s)) { cur = { s: w, k, n: 1 }; o.push(cur); } else { cur.s += ' ' + w; cur.n++; } }); return o.map(q => ({ s: q.s.replace(/^\.\.\./, '').toUpperCase(), t: l.start + l.wt[q.k], key: q.s.split(' ').some(w => K.isKey(w)) })); });
-function drawCaps(t) { const i = c.lineAt(t); if (i < 0) return; const l = L[i]; if (t > l.end + 0.32 || (i + 1 < L.length && t >= L[i + 1].start - 0.05)) return; const q = CH[i]; let k = 0; for (let j = 0; j < q.length; j++) if (t >= q[j].t - 0.04) k = j; const w = q[k]; if (t < l.start - 0.04) return;
+function drawCaps(t) { const i = c.lineAt(t); if (i < 0) return; const l = L[i]; if (t > l.end + 0.32 || (nextKept(i) < L.length && t >= L[nextKept(i)].start - 0.05)) return; const q = CH[i]; let k = 0; for (let j = 0; j < q.length; j++) if (t >= q[j].t - 0.04) k = j; const w = q[k]; if (t < l.start - 0.04) return;
   const u = clamp((t - w.t + 0.04) / 0.13), z = 1 + 0.34 * (1 - easeOut(u)) + 0.02 * Math.sin(t * 30) * (w.key ? 1 : 0), bb = EP.caps === 'top' && EP.bubble ? EP.bubble(i, shotAt(t), t) || {} : {}, y = bb.yb ? bb.yb - 105 : (EP.capsY ?? 1330); ctx.save(); ctx.translate(W / 2, y); ctx.rotate((i % 2 ? 1 : -1) * 0.022); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; const sz = K.fitFont(w.s, 960, w.key ? 168 : 132); ctx.scale(z, z); ctx.font = `${sz}px Anton`;
   ctx.lineWidth = sz * 0.2; ctx.strokeStyle = '#150f1c'; ctx.strokeText(w.s, 0, sz * 0.045); ctx.strokeText(w.s, 0, 0); ctx.fillStyle = CAPC[l.who] || CAPC[(PLAN.cast[l.who] || {}).flag] || '#fff'; ctx.fillText(w.s, 0, 0); ctx.restore(); }
 window.renderAt = function (t, fmt = 'jpeg') {
