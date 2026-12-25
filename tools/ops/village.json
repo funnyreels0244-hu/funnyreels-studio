@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T01:36:21Z",
+ "updated": "2026-12-25T02:28:29Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -192,17 +192,17 @@
    "reply_to_mayor": "Next 72 hours reviewed. 6 pass, 4 fixes open."
   },
   "backup": {
-   "at": "2026-12-25T00:00:32Z",
-   "plain": "All of tonight's posts are live on the three apps, and Friday's are loaded.",
-   "doing": "Next check 9:22 PM ET.",
-   "last": "Opened this run: tonight's chicken video on YouTube, the Instagram reel and the 3-in-1 TikTok are all public, none twice. Buffer read live at 6:27 PM: 22 posts scheduled, 0 errors. Friday's noon reel and 6 PM TikTok carry the new files, and the four spots the Critic flagged are fixed there. YouTube would not answer 5 tries, so Friday's Iceland and heist part 1 rest on my 3:25 PM read. 4 fresh checks started, 3 back. 0 mistakes recorded.",
-   "needs_asem": "TikTok has nothing booked for Dec 27, 29 and 30. Do you want new 60-second videos made for those days, or leave them empty?",
+   "at": "2026-12-25T02:28:29Z",
+   "plain": "Today's posts are all live, and tomorrow's are booked. One of tonight's YouTube videos is barely being shown to anyone.",
+   "doing": "Next check 12:22 AM ET.",
+   "last": "Nothing posted twice. Buffer: 20 posts scheduled, 0 errors, all 20 match the plan (my earlier 22 was wrong). YouTube refused 7 reads, so Friday's new Iceland and heist uploads are not verified by me; the main chat saw them ready in YouTube Studio. Not proven: that the two older copies have no publish time any more. I left that check for the YouTube worker at 3:08 AM. 0 mistakes recorded on others.",
+   "needs_asem": "Tonight's what-if Japan Short shows 1 view after 3 hours; the Santa tracker had 265 after 27 minutes. Can you open it in YouTube Studio and see if it shows a restriction? Also: TikTok has nothing booked for Dec 27, 29 and 30.",
    "screen": [
-    "Tonight 6 PM: YouTube, Instagram, TikTok live",
-    "Fri noon and 6 PM: new files in, frames opened",
-    "Fri 10 AM Iceland: healthy at 3:25 PM, better copy rendering",
-    "Fri 6 PM heist on YouTube: older copy booked as fallback",
-    "Sat plates: YouTube upload still to do Friday",
+    "Today: 3 YouTube, 2 Instagram, 1 TikTok out, none twice",
+    "What-if Japan on YouTube: 1 view after 3 hours",
+    "Fri 10 AM Iceland: new file looks right, upload not verified",
+    "Fri 6 PM heist: new file looks right, upload not verified",
+    "Fri Instagram, TikTok, Coke Santa: booked in Buffer",
     "TikTok Dec 27, 29, 30: empty"
    ]
   },
