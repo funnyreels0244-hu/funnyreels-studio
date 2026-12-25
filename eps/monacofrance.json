@@ -1,0 +1,271 @@
+{
+ "title": "FRANCE VS MONACO",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 41
+ },
+ "cast": {
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "mc": {
+   "ref": "us",
+   "flag": "mc",
+   "name": "MONACO",
+   "voice": "designed:mc"
+  },
+  "de": {
+   "ref": "us",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  },
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "BRITAIN",
+   "voice": "designed:uk"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "it": {
+   "ref": "us",
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "designed:it"
+  },
+  "id": {
+   "ref": "us",
+   "flag": "id",
+   "name": "INDONESIA",
+   "voice": "designed:id"
+  },
+  "pl": {
+   "ref": "us",
+   "flag": "pl",
+   "name": "POLAND",
+   "voice": "designed:pl"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "in 1962 france blocked monaco over taxes. it took six customs guys and a lot of traffic\nai voices\n#countryballs #monaco #shorts",
+  "instagram": "1962. french millionaires keep moving to monaco so they don't pay tax. de gaulle sends six customs officers at midnight and the prince gets stuck in the traffic\nai voices\n#countryballs #monaco #france",
+  "tiktok": "france really did this to monaco over taxes. ai voices #countryballs #monaco #france #storytime"
+ },
+ "yt_title": "France Blocked Monaco With SIX Guys",
+ "first_comment": "would you move to monaco?",
+ "facts": [
+  "Night of Oct 12-13, 1962: six French customs officers closed the road into Monaco (monacomatin.mc, tvmonaco.com, monaco-tribune.com, zalp.fr citing INA)",
+  "The fight was about French companies and people using Monaco to avoid tax, and a radio station (TIME, gov.mc, news.mc)",
+  "De Gaulle joked that blockading Monaco takes two no-entry signs (monacomatin.mc)",
+  "Prince Rainier himself got stuck at the control (news.mc, two articles)",
+  "From Oct 18, 1962 mail to Monaco paid the international rate (en.gouv.mc, TIME 'doubling postage rates')",
+  "Since the 1963 treaty French citizens in Monaco pay French income tax (diplomatie.gouv.fr, thelocal.fr, wikipedia)",
+  "US citizens are taxed wherever they live (taxesforexpats.com, terms.law)",
+  "Monaco about 2 square km, Central Park 3.4 (encyclopedia.com, wikipedia)",
+  "Monaco asked Indonesia to change its identical flag in 1952, Indonesia refused (wikipedia, seasia.co)",
+  "Poland's flag is the same colors the other way up (flagdb.com, foxnews.com)"
+ ],
+ "lines": [
+  {
+   "who": "fr",
+   "text": "MONACO! Where are my RICH people?!",
+   "tts": "monaco! where are my rich people?!"
+  },
+  {
+   "who": "mc",
+   "text": "...what rich PEOPLE?",
+   "tts": "...what rich people?"
+  },
+  {
+   "who": "fr",
+   "text": "THOSE rich people!",
+   "tts": "those rich people!"
+  },
+  {
+   "who": "mc",
+   "text": "They like the WEATHER!",
+   "tts": "they like the weather!"
+  },
+  {
+   "who": "fr",
+   "text": "They like NO TAXES!",
+   "tts": "they like no taxes!"
+  },
+  {
+   "who": "de",
+   "text": "Wait. NO taxes?",
+   "tts": "wait. no taxes?"
+  },
+  {
+   "who": "uk",
+   "text": "None at ALL?!",
+   "tts": "none at all?!"
+  },
+  {
+   "who": "us",
+   "text": "I'll get my BAGS!",
+   "tts": "i'll get my bags!"
+  },
+  {
+   "who": "fr",
+   "text": "NOBODY is moving!",
+   "tts": "nobody is moving!"
+  },
+  {
+   "who": "mc",
+   "text": "What will you do? INVADE me?",
+   "tts": "what will you do? invade me?"
+  },
+  {
+   "who": "fr",
+   "text": "YES!",
+   "tts": "yes!"
+  },
+  {
+   "who": "mc",
+   "text": "With WHAT army?!",
+   "tts": "with what army?!"
+  },
+  {
+   "who": "fr",
+   "text": "SIX guys!",
+   "tts": "six guys!"
+  },
+  {
+   "who": "mc",
+   "text": "SIX?!",
+   "tts": "six?!"
+  },
+  {
+   "who": "fr",
+   "text": "And two ROAD signs.",
+   "tts": "and two road signs."
+  },
+  {
+   "who": "us",
+   "text": "That's one guy per STREET!",
+   "tts": "that's one guy per street!"
+  },
+  {
+   "who": "mc",
+   "text": "I'm smaller than a PARK!",
+   "tts": "i'm smaller than a park!"
+  },
+  {
+   "who": "us",
+   "text": "WHICH park?",
+   "tts": "which park?"
+  },
+  {
+   "who": "mc",
+   "text": "YOURS! Central PARK!",
+   "tts": "yours! central park!"
+  },
+  {
+   "who": "de",
+   "text": "Hey! There's a TRAFFIC jam!",
+   "tts": "hey! there's a traffic jam!"
+  },
+  {
+   "who": "mc",
+   "text": "My PRINCE is stuck in that!",
+   "tts": "my prince is stuck in that!"
+  },
+  {
+   "who": "fr",
+   "text": "And now your STAMPS cost more!",
+   "tts": "and now your stamps cost more!"
+  },
+  {
+   "who": "mc",
+   "text": "NOT the postcards!",
+   "tts": "not the postcards!"
+  },
+  {
+   "who": "it",
+   "text": "This is my FAVORITE war!",
+   "tts": "this is my favorite war!"
+  },
+  {
+   "who": "mc",
+   "text": "Okay, OKAY! I'll TAX them!",
+   "tts": "okay, okay! i'll tax them!"
+  },
+  {
+   "who": "fr",
+   "text": "ALL of them?!",
+   "tts": "all of them?!"
+  },
+  {
+   "who": "mc",
+   "text": "...only the FRENCH ones.",
+   "tts": "...only the french ones."
+  },
+  {
+   "who": "uk",
+   "text": "So I pay NOTHING?",
+   "tts": "so i pay nothing?"
+  },
+  {
+   "who": "mc",
+   "text": "Welcome HOME!",
+   "tts": "welcome home!"
+  },
+  {
+   "who": "us",
+   "text": "ME too?!",
+   "tts": "me too?!"
+  },
+  {
+   "who": "uk",
+   "text": "YOU pay taxes EVERYWHERE.",
+   "tts": "you pay taxes everywhere."
+  },
+  {
+   "who": "us",
+   "text": "...every TIME.",
+   "tts": "...every time."
+  },
+  {
+   "who": "id",
+   "text": "Excuse me. Nice FLAG.",
+   "tts": "excuse me. nice flag."
+  },
+  {
+   "who": "mc",
+   "text": "That's MY flag!",
+   "tts": "that's my flag!"
+  },
+  {
+   "who": "id",
+   "text": "No. It's MINE.",
+   "tts": "no. it's mine."
+  },
+  {
+   "who": "mc",
+   "text": "I asked you to CHANGE it!",
+   "tts": "i asked you to change it!"
+  },
+  {
+   "who": "id",
+   "text": "And I said NO.",
+   "tts": "and i said no."
+  },
+  {
+   "who": "pl",
+   "text": "Why are you two UPSIDE DOWN?!",
+   "tts": "why are you two upside down?!"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "title": "us lines swissbombs + monacofrance (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Wow! Cute BARN!",
+   "tts": "wow! cute barn!"
+  },
+  {
+   "who": "us",
+   "text": "Why does it have a CANNON?!",
+   "tts": "why does it have a cannon?!"
+  },
+  {
+   "who": "us",
+   "text": "Is ANYTHING here real?!",
+   "tts": "is anything here real?!"
+  },
+  {
+   "who": "us",
+   "text": "ALL of them?!",
+   "tts": "all of them?!"
+  },
+  {
+   "who": "us",
+   "text": "But you got ALL of them, right?",
+   "tts": "but you got all of them, right?"
+  },
+  {
+   "who": "us",
+   "text": "I'll get my BAGS!",
+   "tts": "i'll get my bags!"
+  },
+  {
+   "who": "us",
+   "text": "That's one guy per STREET!",
+   "tts": "that's one guy per street!"
+  },
+  {
+   "who": "us",
+   "text": "WHICH park?",
+   "tts": "which park?"
+  },
+  {
+   "who": "us",
+   "text": "ME too?!",
+   "tts": "me too?!"
+  },
+  {
+   "who": "us",
+   "text": "...every TIME.",
+   "tts": "...every time."
+  }
+ ]
+}

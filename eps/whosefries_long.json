@@ -1,0 +1,266 @@
+{
+ "title": "WHO OWNS FRENCH FRIES?",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 19
+ },
+ "cast": {
+  "be": {
+   "ref": "us",
+   "flag": "be",
+   "name": "BELGIUM",
+   "voice": "designed:be"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "BRITAIN",
+   "voice": "designed:uk"
+  },
+  "nl": {
+   "ref": "us",
+   "flag": "nl",
+   "name": "NETHERLANDS",
+   "voice": "designed:nl"
+  },
+  "pe": {
+   "ref": "us",
+   "flag": "pe",
+   "name": "PERU",
+   "voice": "designed:pe"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "be",
+   "text": "They're BELGIAN fries!",
+   "tts": "they're belgian fries!"
+  },
+  {
+   "who": "us",
+   "text": "The menu says FRENCH fries!",
+   "tts": "the menu says french fries!"
+  },
+  {
+   "who": "be",
+   "text": "WHO wrote the menu?!",
+   "tts": "who wrote the menu?!"
+  },
+  {
+   "who": "us",
+   "text": "...me.",
+   "tts": "...me."
+  },
+  {
+   "who": "be",
+   "text": "FRANCE! TELL him!",
+   "tts": "france! tell him!"
+  },
+  {
+   "who": "fr",
+   "text": "I was hoping nobody would ASK.",
+   "tts": "i was hoping nobody would ask."
+  },
+  {
+   "who": "be",
+   "text": "You let them think they're YOURS?!",
+   "tts": "you let them think they're yours?!"
+  },
+  {
+   "who": "fr",
+   "text": "They are DELICIOUS!",
+   "tts": "they are delicious!"
+  },
+  {
+   "who": "us",
+   "text": "Fine! They're FREEDOM fries now!",
+   "tts": "fine! they're freedom fries now!"
+  },
+  {
+   "who": "fr",
+   "text": "You can't do THAT!",
+   "tts": "you can't do that!"
+  },
+  {
+   "who": "us",
+   "text": "It's on the MENU!",
+   "tts": "it's on the menu!"
+  },
+  {
+   "who": "fr",
+   "text": "Okay, okay! They're BELGIAN!",
+   "tts": "okay, okay! they're belgian!"
+  },
+  {
+   "who": "be",
+   "text": "...say it AGAIN.",
+   "tts": "...say it again."
+  },
+  {
+   "who": "fr",
+   "text": "They're Belgian.",
+   "tts": "they're belgian."
+  },
+  {
+   "who": "be",
+   "text": "LOUDER!",
+   "tts": "louder!"
+  },
+  {
+   "who": "uk",
+   "text": "Hello! Are those my CHIPS?",
+   "tts": "hello! are those my chips?"
+  },
+  {
+   "who": "us",
+   "text": "No! Chips come in BAGS!",
+   "tts": "no! chips come in bags!"
+  },
+  {
+   "who": "uk",
+   "text": "Those are CRISPS!",
+   "tts": "those are crisps!"
+  },
+  {
+   "who": "us",
+   "text": "That's not even a WORD!",
+   "tts": "that's not even a word!"
+  },
+  {
+   "who": "be",
+   "text": "We fry them TWICE!",
+   "tts": "we fry them twice!"
+  },
+  {
+   "who": "nl",
+   "text": "And then, MAYONNAISE.",
+   "tts": "and then, mayonnaise."
+  },
+  {
+   "who": "us",
+   "text": "And then WHAT?!",
+   "tts": "and then what?!"
+  },
+  {
+   "who": "be",
+   "text": "I even have a fries MUSEUM!",
+   "tts": "i even have a fries museum!"
+  },
+  {
+   "who": "us",
+   "text": "A museum? For FRIES?!",
+   "tts": "a museum? for fries?!"
+  },
+  {
+   "who": "be",
+   "text": "The FIRST one in the world!",
+   "tts": "the first one in the world!"
+  },
+  {
+   "who": "fr",
+   "text": "Funny. A historian says they were born in PARIS.",
+   "tts": "funny. a historian says they were born in paris."
+  },
+  {
+   "who": "be",
+   "text": "WHICH historian?!",
+   "tts": "which historian?!"
+  },
+  {
+   "who": "fr",
+   "text": "...a BELGIAN one.",
+   "tts": "...a belgian one."
+  },
+  {
+   "who": "be",
+   "text": "WHAT?!",
+   "tts": "what?!"
+  },
+  {
+   "who": "nl",
+   "text": "Ooh. That's AWKWARD.",
+   "tts": "ooh. that's awkward."
+  },
+  {
+   "who": "be",
+   "text": "FRANCE! You said they were MINE!",
+   "tts": "france! you said they were mine!"
+  },
+  {
+   "who": "fr",
+   "text": "I was being POLITE!",
+   "tts": "i was being polite!"
+  },
+  {
+   "who": "us",
+   "text": "So WHO owns them?!",
+   "tts": "so who owns them?!"
+  },
+  {
+   "who": "pe",
+   "text": "...nice POTATOES.",
+   "tts": "...nice potatoes."
+  },
+  {
+   "who": "be",
+   "text": "Thank you! They're BELGIAN!",
+   "tts": "thank you! they're belgian!"
+  },
+  {
+   "who": "pe",
+   "text": "They're from my GARDEN.",
+   "tts": "they're from my garden."
+  },
+  {
+   "who": "be",
+   "text": "...what?",
+   "tts": "...what?"
+  },
+  {
+   "who": "pe",
+   "text": "Eight THOUSAND years ago.",
+   "tts": "eight thousand years ago."
+  },
+  {
+   "who": "us",
+   "text": "Wait. PERUVIAN fries?!",
+   "tts": "wait. peruvian fries?!"
+  },
+  {
+   "who": "be",
+   "text": "NOOO!",
+   "tts": "no!"
+  }
+ ],
+ "captions": {
+  "youtube": "belgium has been trying to get its fries back forever. in 2003 even france said they're belgian\nai voices\n#countryballs #belgium #shorts",
+  "instagram": "french fries might not be french. in 2003 the french embassy itself said they come from belgium. then peru walked in\nai voices\n#countryballs #belgium #france",
+  "tiktok": "belgium just wants its fries back. ai voices #countryballs #belgium #france #storytime"
+ },
+ "yt_title": "Belgium Wants Its FRIES Back",
+ "first_comment": "belgian fries, french fries or chips?",
+ "facts": [
+  "In March 2003 the US House cafeterias renamed french fries 'freedom fries' (NPR, mentalfloss.com, wikipedia)",
+  "The French embassy answered that fries come from Belgium (ljworld.com, semissourian.com, themoscowtimes.com, all March 2003)",
+  "Historians still argue about it, Belgium or Paris (todayifoundout.com), so nobody in the video proves it",
+  "Belgians fry them twice and eat them with mayonnaise (koreajoongangdaily.com and Belgian fries guides)",
+  "Potatoes were first farmed about 8,000 years ago around Lake Titicaca in Peru and Bolivia (nationalgeographic.com, wikipedia, potatopro.com)",
+  "The Frietmuseum in Bruges opened in 2008 as the first fries museum in the world (goodmorningamerica.com, ibtimes.com, atlasobscura.com)",
+  "Food historian Pierre Leclercq, a Belgian at the University of Liege, says modern fries were born on the streets of Paris (history.com, foxnews.com, sortiraparis.com, thetakeout.com)"
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "mapauto",
+  "stage": {
+   "sets": {
+    "eu": {
+     "lon": 5.0,
+     "lat": 46.2,
+     "s": 0.43,
+     "labels": [
+      [
+       "FRANCE",
+       1.0,
+       44.2,
+       0.42
+      ],
+      [
+       "ITALY",
+       14.2,
+       40.2,
+       0.36
+      ],
+      [
+       "GERMANY",
+       10.4,
+       49.3,
+       0.36
+      ],
+      [
+       "SPAIN",
+       -3.8,
+       37.2,
+       0.42
+      ],
+      [
+       "UK",
+       -1.6,
+       52,
+       0.3
+      ]
+     ]
+    }
+   },
+   "cast": {
+    "fr": {
+     "at": {
+      "eu": [
+       1.6,
+       46.6
+      ]
+     },
+     "hat": "beret"
+    },
+    "it": {
+     "at": {
+      "eu": [
+       11.6,
+       43.2
+      ]
+     },
+     "R": 0.95
+    },
+    "de": {
+     "at": {
+      "eu": [
+       10.6,
+       51.6
+      ]
+     },
+     "R": 0.95
+    },
+    "es": {
+     "at": {
+      "eu": [
+       -4.2,
+       40.2
+      ]
+     },
+     "R": 0.95
+    },
+    "us": {
+     "at": {
+      "eu": [
+       -7.6,
+       49.4
+      ]
+     },
+     "hat": "cowboy",
+     "R": 1.0
+    },
+    "it2": {
+     "at": {
+      "eu": [
+       17.6,
+       40.6
+      ]
+     },
+     "hat": "bowler",
+     "R": 0.72,
+     "flag": "it"
+    }
+   },
+   "lines": {
+    "0": {
+     "shot": "close",
+     "d": 13.2,
+     "moods": {
+      "it": "nervous"
+     },
+     "mood": "shock",
+     "prop": [
+      [
+       "emptyframe",
+       "fr",
+       0.95,
+       null,
+       1.35,
+       0.5
+      ]
+     ],
+     "px": 0.72,
+     "propTo": 9,
+     "az": 0
+    },
+    "1": {
+     "shot": "slow",
+     "mood": "nervous",
+     "moods": {
+      "fr": "shock"
+     }
+    },
+    "3": {
+     "mood": "neutral",
+     "moods": {
+      "fr": "angry"
+     }
+    },
+    "5": {
+     "stamp": [
+      "MONDAY",
+      "AUGUST 21, 1911",
+      "TRUE STORY"
+     ]
+    },
+    "7": {
+     "shot": "close",
+     "mood": "angry"
+    },
+    "9": {
+     "stamp": [
+      "PICASSO",
+      "POLICE REALLY ASKED HIM",
+      "TRUE"
+     ]
+    },
+    "11": {
+     "enter": {
+      "us": "drop"
+     },
+     "mood": "happy"
+    },
+    "13": {
+     "mood": "happy",
+     "stamp": [
+      "LINE",
+      "THOUSANDS CAME TO SEE IT",
+      "TRUE"
+     ],
+     "d": 12.4
+    },
+    "16": {
+     "shot": "two",
+     "with": "it",
+     "moods": {
+      "it": "nervous"
+     }
+    },
+    "17": {
+     "stamp": [
+      "GLASS",
+      "HE REALLY BUILT HER GLASS CASE",
+      "TRUE"
+     ]
+    },
+    "18": {
+     "shot": "two",
+     "with": "it",
+     "moods": {
+      "it": "nervous"
+     }
+    },
+    "19": {
+     "mood": "nervous",
+     "shot": "slow",
+     "prop": [
+      [
+       "monalisa",
+       "it",
+       0.72,
+       null,
+       1.15,
+       -0.75
+      ]
+     ],
+     "propTo": 20
+    },
+    "20": {
+     "mood": "happy",
+     "stamp": [
+      "Thank",
+      "POLICE ASKED HIM TWICE",
+      "TRUE"
+     ]
+    },
+    "24": {
+     "shot": "two",
+     "with": "it2",
+     "enter": {
+      "it2": "pop"
+     },
+     "mood": "smug",
+     "prop": [
+      [
+       "monalisa",
+       "it",
+       0.72,
+       null,
+       1.25,
+       0.6
+      ]
+     ],
+     "propTo": 36,
+     "stamp": [
+      "Hey",
+      "2 YEARS LATER",
+      " ",
+      190
+     ]
+    },
+    "25": {
+     "mood": "shock"
+    },
+    "26": {
+     "mood": "happy"
+    },
+    "27": {
+     "exit": [
+      "it2"
+     ],
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "28": {
+     "mood": "angry"
+    },
+    "36": {
+     "mood": "nervous"
+    },
+    "37": {
+     "mood": "shock",
+     "shot": "close",
+     "moods": {
+      "it": "nervous"
+     },
+     "stamp": [
+      "JEWELS",
+      "THE LOUVRE, 2025",
+      "TRUE"
+     ]
+    },
+    "38": {
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "39": {
+     "mood": "happy",
+     "stamp": [
+      "ROOM",
+      "IT REOPENED EMPTY IN 2026",
+      "TRUE"
+     ]
+    },
+    "14": {
+     "mood": "shock"
+    },
+    "15": {
+     "mood": "happy",
+     "d": 12.0
+    },
+    "21": {
+     "mood": "nervous",
+     "shot": "slow",
+     "prop": [
+      [
+       "monalisa",
+       "it",
+       0.72,
+       null,
+       1.15,
+       -0.75
+      ]
+     ],
+     "propTo": 21,
+     "stamp": [
+      "TRUNK",
+      "HE HID HER IN A TRUNK FOR 2 YEARS",
+      "TRUE"
+     ]
+    },
+    "22": {
+     "mood": "shock"
+    },
+    "23": {
+     "mood": "sad"
+    },
+    "32": {
+     "mood": "neutral"
+    },
+    "33": {
+     "mood": "happy",
+     "stamp": [
+      "MONTHS",
+      "THAT WAS IT",
+      "TRUE"
+     ]
+    },
+    "34": {
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "35": {
+     "mood": "happy",
+     "stamp": [
+      "CAKE",
+      "FANS REALLY SENT CAKES TO JAIL",
+      "TRUE"
+     ]
+    }
+   }
+  },
+  "mood": {
+   "0": "panic",
+   "1": "shy",
+   "2": "panic",
+   "3": "flat",
+   "4": "confused",
+   "5": "angry",
+   "6": "flat",
+   "7": "angry",
+   "8": "shock",
+   "9": "angry",
+   "10": "panic",
+   "12": "shock",
+   "16": "angry",
+   "17": "panic",
+   "18": "angry",
+   "19": "shy",
+   "20": "warm",
+   "24": "whisper",
+   "25": "shock",
+   "26": "proud",
+   "27": "panic",
+   "28": "angry",
+   "29": "angry",
+   "30": "angry",
+   "31": "panic",
+   "36": "shy",
+   "37": "shock",
+   "38": "panic",
+   "14": "shock",
+   "21": "whisper",
+   "22": "confused",
+   "23": "warm",
+   "32": "flat",
+   "33": "proud",
+   "34": "panic",
+   "35": "warm"
+  }
+ },
+ "mix": "tools/voiceab/mix2.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "1": 0.32,
+   "2": 0.14,
+   "3": 0.24,
+   "4": 0.2,
+   "6": 0.24,
+   "11": 0.36,
+   "12": 0.18,
+   "16": 0.26,
+   "19": 0.42,
+   "20": 0.3,
+   "24": 1.0,
+   "25": 0.2,
+   "27": 0.24,
+   "36": 0.42,
+   "37": 0.4,
+   "39": 0.3,
+   "14": 0.16,
+   "15": 0.16,
+   "21": 0.4,
+   "22": 0.3,
+   "23": 0.2,
+   "32": 0.2,
+   "33": 0.16,
+   "34": 0.14,
+   "35": 0.16
+  },
+  "tail": 0.5,
+  "ev": {},
+  "fx": [
+   [
+    "S(1) - 0.3",
+    "crunch",
+    0.25
+   ],
+   [
+    "S(5) - 0.05",
+    "snap",
+    0.3
+   ],
+   [
+    "E(6)",
+    "r_ooh",
+    0.3
+   ],
+   [
+    "S(9) - 0.05",
+    "gavel",
+    0.4
+   ],
+   [
+    "E(9)",
+    "r_gasp",
+    0.4
+   ],
+   [
+    "S(11) - 0.25",
+    "whoosh",
+    0.6
+   ],
+   [
+    "S(11) + 0.07",
+    "crash",
+    0.6
+   ],
+   [
+    "E(12)",
+    "r_huh",
+    0.3
+   ],
+   [
+    "S(16) - 0.05",
+    "snap",
+    0.3
+   ],
+   [
+    "S(19) - 0.35",
+    "vineboom",
+    0.4
+   ],
+   [
+    "S(20) - 0.05",
+    "ding",
+    0.4
+   ],
+   [
+    "S(24) - 0.8",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(25) - 0.05",
+    "r_gasp",
+    0.5
+   ],
+   [
+    "S(27) - 0.05",
+    "vineboom",
+    0.5
+   ],
+   [
+    "E(30)",
+    "r_ooh",
+    0.4
+   ],
+   [
+    "E(36)",
+    "r_aww",
+    0.4
+   ],
+   [
+    "S(37) - 0.3",
+    "r_gasp",
+    0.5
+   ],
+   [
+    "E(38) - 0.1",
+    "r_what",
+    0.4
+   ],
+   [
+    "E(14)",
+    "r_huh",
+    0.3
+   ],
+   [
+    "E(21)",
+    "r_what",
+    0.35
+   ],
+   [
+    "E(23)",
+    "r_aww",
+    0.4
+   ],
+   [
+    "S(34) - 0.05",
+    "vineboom",
+    0.45
+   ],
+   [
+    "E(34)",
+    "r_gasp",
+    0.4
+   ],
+   [
+    "E(35)",
+    "r_ooh",
+    0.35
+   ]
+  ],
+  "beds": [
+   [
+    "crickets",
+    "S(1) - 0.3",
+    "S(2) - 0.05",
+    0.5
+   ],
+   [
+    "crickets",
+    "S(19) - 0.35",
+    "S(20) - 0.05",
+    0.5
+   ],
+   [
+    "crickets",
+    "S(21) - 0.35",
+    "S(22) - 0.05",
+    0.5
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.12,
+   "duck": 0.045,
+   "flat_level": 0.1,
+   "mutes": [
+    [
+     "S(1) - 0.3",
+     "S(2) - 0.05"
+    ],
+    [
+     "S(19) - 0.38",
+     "S(20) - 0.08"
+    ],
+    [
+     "S(21) - 0.38",
+     "S(22) - 0.05"
+    ]
+   ]
+  },
+  "moves": {
+   "gain": 1.0
+  }
+ }
+}

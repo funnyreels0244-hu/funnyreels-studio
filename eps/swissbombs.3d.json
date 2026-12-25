@@ -1,0 +1,572 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "mapauto",
+  "stage": {
+   "sets": {
+    "eu": {
+     "lon": 8.2,
+     "lat": 46.8,
+     "s": 0.62,
+     "labels": [
+      [
+       "SWITZERLAND",
+       8.2,
+       45.9,
+       0.3
+      ],
+      [
+       "FRANCE",
+       3.6,
+       46.2,
+       0.36
+      ],
+      [
+       "ITALY",
+       11.4,
+       44.3,
+       0.34
+      ],
+      [
+       "GERMANY",
+       9.6,
+       49.6,
+       0.36
+      ]
+     ]
+    }
+   },
+   "cast": {
+    "ch": {
+     "at": {
+      "eu": [
+       8.2,
+       47.0
+      ]
+     },
+     "R": 0.9
+    },
+    "de": {
+     "at": {
+      "eu": [
+       11.6,
+       51.8
+      ]
+     },
+     "R": 1.0
+    },
+    "fr": {
+     "at": {
+      "eu": [
+       3.8,
+       47.6
+      ]
+     },
+     "hat": "beret",
+     "R": 1.0
+    },
+    "it": {
+     "at": {
+      "eu": [
+       11.6,
+       43.6
+      ]
+     },
+     "R": 0.92
+    },
+    "uk": {
+     "at": {
+      "eu": [
+       -0.6,
+       52.0
+      ]
+     },
+     "R": 0.92,
+     "hat": "bowler"
+    },
+    "us": {
+     "at": {
+      "eu": [
+       -3.6,
+       46.6
+      ]
+     },
+     "R": 1.05,
+     "hat": "cowboy"
+    }
+   },
+   "lines": {
+    "0": {
+     "shot": "two",
+     "with": "ch",
+     "d": 13.6,
+     "mood": "shock",
+     "moods": {
+      "ch": "smug"
+     },
+     "prop": [
+      [
+       "bridge",
+       "de",
+       0.95,
+       null,
+       -0.35,
+       1.45
+      ]
+     ],
+     "propTo": 9,
+     "sy": 770,
+     "px": -0.1
+    },
+    "1": {
+     "mood": "smug"
+    },
+    "2": {
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "3": {
+     "mood": "smug",
+     "stamp": [
+      "THOUSAND",
+      "BRIDGES, TUNNELS, ROADS",
+      "TRUE"
+     ]
+    },
+    "4": {
+     "enter": {
+      "fr": "pop"
+     },
+     "mood": "shock"
+    },
+    "5": {
+     "mood": "happy"
+    },
+    "6": {
+     "enter": {
+      "uk": "pop"
+     },
+     "mood": "happy"
+    },
+    "7": {
+     "mood": "shock"
+    },
+    "8": {
+     "mood": "nervous"
+    },
+    "9": {
+     "mood": "smug"
+    },
+    "10": {
+     "mood": "angry"
+    },
+    "11": {
+     "mood": "neutral"
+    },
+    "12": {
+     "enter": {
+      "it": "pop"
+     },
+     "mood": "happy"
+    },
+    "13": {
+     "mood": "smug"
+    },
+    "14": {
+     "enter": {
+      "us": "drop"
+     },
+     "mood": "happy",
+     "d": 12.2,
+     "px": 0.6,
+     "prop": [
+      [
+       "barn",
+       "us",
+       0.95,
+       "BARN",
+       1.75,
+       0.35
+      ]
+     ],
+     "propTo": 15
+    },
+    "15": {
+     "mood": "angry"
+    },
+    "16": {
+     "mood": "shock",
+     "d": 12.2,
+     "px": 0.6,
+     "prop": [
+      [
+       "barn",
+       "us",
+       0.95,
+       null,
+       1.75,
+       0.35
+      ],
+      [
+       "barngun",
+       "us",
+       1.0,
+       "CANNON",
+       1.75,
+       0.4
+      ]
+     ],
+     "stamp": [
+      "CANNON",
+      "FAKE BARNS, REAL GUNS",
+      "TRUE"
+     ]
+    },
+    "17": {
+     "mood": "neutral"
+    },
+    "18": {
+     "mood": "nervous",
+     "d": 11.8,
+     "px": 0.45,
+     "prop": [
+      [
+       "chalet",
+       "fr",
+       0.95,
+       "HOUSE",
+       1.6,
+       0.6
+      ]
+     ],
+     "propTo": 19
+    },
+    "19": {
+     "mood": "smug"
+    },
+    "20": {
+     "mood": "shock",
+     "d": 11.8,
+     "px": 0.45,
+     "prop": [
+      [
+       "rock",
+       "de",
+       0.95,
+       "ROCK",
+       1.55,
+       0.7
+      ]
+     ],
+     "propTo": 23
+    },
+    "21": {
+     "mood": "smug"
+    },
+    "22": {
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "23": {
+     "mood": "happy",
+     "d": 11.0,
+     "px": 0.4,
+     "prop": [
+      [
+       "chocolate",
+       "ch",
+       0.85,
+       "CHOCOLATE",
+       1.25,
+       0.5
+      ]
+     ],
+     "propTo": 25
+    },
+    "24": {
+     "mood": "neutral"
+    },
+    "25": {
+     "mood": "neutral",
+     "d": 11.4,
+     "prop": [
+      [
+       "hatch",
+       "ch",
+       0.95,
+       "BASEMENT",
+       -1.35,
+       0.7
+      ]
+     ],
+     "propTo": 31
+    },
+    "26": {
+     "mood": "shock"
+    },
+    "27": {
+     "mood": "smug",
+     "d": 11.4,
+     "stamp": [
+      "MILLION",
+      "A BUNKER SPOT FOR EVERYONE",
+      "TRUE"
+     ]
+    },
+    "28": {
+     "mood": "nervous"
+    },
+    "29": {
+     "mood": "neutral"
+    },
+    "30": {
+     "mood": "shock"
+    },
+    "31": {
+     "mood": "smug"
+    },
+    "32": {
+     "mood": "neutral"
+    },
+    "33": {
+     "mood": "smug",
+     "stamp": [
+      "FOURTEEN",
+      "FINISHED IN DECEMBER 2014",
+      "TRUE"
+     ]
+    },
+    "34": {
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "35": {
+     "mood": "nervous"
+    },
+    "36": {
+     "mood": "nervous"
+    }
+   }
+  },
+  "mood": {
+   "0": "panic",
+   "1": "flat",
+   "2": "shock",
+   "3": "proud",
+   "4": "panic",
+   "5": "warm",
+   "6": "warm",
+   "7": "panic",
+   "8": "shy",
+   "9": "flat",
+   "10": "angry",
+   "11": "flat",
+   "12": "warm",
+   "13": "flat",
+   "15": "angry",
+   "17": "flat",
+   "18": "confused",
+   "19": "flat",
+   "20": "shock",
+   "21": "flat",
+   "23": "proud",
+   "24": "confused",
+   "25": "flat",
+   "27": "proud",
+   "28": "shy",
+   "29": "flat",
+   "30": "panic",
+   "31": "proud",
+   "32": "confused",
+   "33": "flat",
+   "34": "panic",
+   "36": "whisper"
+  }
+ },
+ "mix": "tools/voiceab/mix2.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "1": 0.36,
+   "2": 0.16,
+   "3": 0.22,
+   "4": 0.2,
+   "6": 0.26,
+   "7": 0.12,
+   "8": 0.4,
+   "9": 0.24,
+   "12": 0.24,
+   "14": 0.26,
+   "16": 0.16,
+   "17": 0.26,
+   "18": 0.2,
+   "23": 0.26,
+   "24": 0.24,
+   "26": 0.14,
+   "29": 0.2,
+   "31": 0.26,
+   "32": 0.22,
+   "33": 0.24,
+   "34": 0.12,
+   "35": 0.2,
+   "36": 0.5
+  },
+  "tail": 0.5,
+  "ev": {},
+  "fx": [
+   [
+    "0.05",
+    "r_gasp",
+    0.35
+   ],
+   [
+    "S(1) - 0.3",
+    "crunch",
+    0.25
+   ],
+   [
+    "S(2) - 0.04",
+    "vineboom",
+    0.4
+   ],
+   [
+    "E(3)",
+    "r_ooh",
+    0.4
+   ],
+   [
+    "S(4) - 0.25",
+    "pop",
+    0.55
+   ],
+   [
+    "S(6) - 0.25",
+    "pop",
+    0.55
+   ],
+   [
+    "S(7) - 0.03",
+    "r_gasp",
+    0.4
+   ],
+   [
+    "E(9)",
+    "ding",
+    0.4
+   ],
+   [
+    "S(12) - 0.25",
+    "pop",
+    0.5
+   ],
+   [
+    "S(14) - 0.25",
+    "whoosh",
+    0.6
+   ],
+   [
+    "S(14) + 0.07",
+    "crash",
+    0.6
+   ],
+   [
+    "W(16, 5) - 0.08",
+    "vineboom",
+    0.5
+   ],
+   [
+    "E(16)",
+    "r_what",
+    0.4
+   ],
+   [
+    "E(17)",
+    "r_huh",
+    0.3
+   ],
+   [
+    "E(19)",
+    "crunch",
+    0.3
+   ],
+   [
+    "E(21)",
+    "r_ooh",
+    0.35
+   ],
+   [
+    "W(23, 1) - 0.05",
+    "sparkle",
+    0.4
+   ],
+   [
+    "W(25, 2) - 0.05",
+    "pop",
+    0.4
+   ],
+   [
+    "E(27)",
+    "r_ooh",
+    0.4
+   ],
+   [
+    "E(29)",
+    "r_aww",
+    0.3
+   ],
+   [
+    "E(31) + 0.02",
+    "ding",
+    0.45
+   ],
+   [
+    "S(34) - 0.04",
+    "vineboom",
+    0.45
+   ],
+   [
+    "E(36) - 0.05",
+    "r_gasp",
+    0.45
+   ]
+  ],
+  "beds": [
+   [
+    "crickets",
+    "S(1) - 0.3",
+    "S(2) - 0.05",
+    0.5
+   ],
+   [
+    "crickets",
+    "S(36) - 0.35",
+    "S(36) - 0.02",
+    0.5
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.12,
+   "duck": 0.045,
+   "flat_level": 0.1,
+   "mutes": [
+    [
+     "S(1) - 0.3",
+     "S(2) - 0.05"
+    ],
+    [
+     "S(8) - 0.25",
+     "S(10) - 0.05"
+    ],
+    [
+     "S(36) - 0.35",
+     "total"
+    ]
+   ]
+  },
+  "moves": {
+   "gain": 1.0
+  }
+ }
+}

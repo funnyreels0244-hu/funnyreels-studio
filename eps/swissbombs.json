@@ -1,0 +1,249 @@
+{
+ "title": "WHY NOBODY INVADES SWITZERLAND",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 43
+ },
+ "cast": {
+  "de": {
+   "ref": "us",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  },
+  "ch": {
+   "ref": "us",
+   "flag": "ch",
+   "name": "SWITZERLAND",
+   "voice": "designed:ch"
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "BRITAIN",
+   "voice": "designed:uk"
+  },
+  "it": {
+   "ref": "us",
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "designed:it"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "switzerland had bombs inside about 2,000 of its own bridges and tunnels. they only finished taking them out in 2014\nai voices\n#countryballs #switzerland #shorts",
+  "instagram": "for decades switzerland kept explosives in its own bridges and tunnels, guns inside fake barns and a bunker spot for every single person. the last bombs came out in 2014\nai voices\n#countryballs #switzerland #germany",
+  "tiktok": "switzerland is not as calm as it looks. ai voices #countryballs #switzerland #germany #storytime"
+ },
+ "yt_title": "Why Nobody Invades SWITZERLAND",
+ "first_comment": "would you drive over that bridge?",
+ "facts": [
+  "At the peak about 2,000 Swiss structures (bridges, tunnels, roads, airstrips) were fitted with explosives (swissinfo.ch; 99percentinvisible.org; some books say 3,000 points)",
+  "The removal was finished at the end of December 2014, Swiss army spokesman to AFP (dawn.com, shine.cn)",
+  "Guns hidden in fake barns, houses and rocks (99percentinvisible.org, gizmodo.com quoting John McPhee)",
+  "Shelter space for the whole population, over 370,000 bunkers (nationalgeographic.com, 99percentinvisible.org, warhistoryonline.com)",
+  "About 9 million people live there"
+ ],
+ "lines": [
+  {
+   "who": "de",
+   "text": "Why is there a BOMB in this bridge?!",
+   "tts": "why is there a bomb in this bridge?!"
+  },
+  {
+   "who": "ch",
+   "text": "...which ONE?",
+   "tts": "...which one?"
+  },
+  {
+   "who": "de",
+   "text": "There's MORE?!",
+   "tts": "there's more?!"
+  },
+  {
+   "who": "ch",
+   "text": "Two THOUSAND.",
+   "tts": "two thousand."
+  },
+  {
+   "who": "fr",
+   "text": "I drove over that this MORNING!",
+   "tts": "i drove over that this morning!"
+  },
+  {
+   "who": "ch",
+   "text": "And how was the VIEW?",
+   "tts": "and how was the view?"
+  },
+  {
+   "who": "uk",
+   "text": "Hello! What a LOVELY bridge!",
+   "tts": "hello! what a lovely bridge!"
+  },
+  {
+   "who": "de",
+   "text": "DON'T move!",
+   "tts": "don't move!"
+  },
+  {
+   "who": "uk",
+   "text": "...why is it TICKING?",
+   "tts": "...why is it ticking?"
+  },
+  {
+   "who": "ch",
+   "text": "That's my WATCH.",
+   "tts": "that's my watch."
+  },
+  {
+   "who": "de",
+   "text": "They're your OWN bridges!",
+   "tts": "they're your own bridges!"
+  },
+  {
+   "who": "ch",
+   "text": "In case of VISITORS.",
+   "tts": "in case of visitors."
+  },
+  {
+   "who": "it",
+   "text": "I brought CHEESE!",
+   "tts": "i brought cheese!"
+  },
+  {
+   "who": "ch",
+   "text": "I HAVE cheese.",
+   "tts": "i have cheese."
+  },
+  {
+   "who": "us",
+   "text": "Wow! Cute BARN!",
+   "tts": "wow! cute barn!"
+  },
+  {
+   "who": "ch",
+   "text": "Do NOT touch the barn.",
+   "tts": "do not touch the barn."
+  },
+  {
+   "who": "us",
+   "text": "Why does it have a CANNON?!",
+   "tts": "why does it have a cannon?!"
+  },
+  {
+   "who": "ch",
+   "text": "For the COWS.",
+   "tts": "for the cows."
+  },
+  {
+   "who": "fr",
+   "text": "And that little HOUSE?",
+   "tts": "and that little house?"
+  },
+  {
+   "who": "ch",
+   "text": "Not a HOUSE.",
+   "tts": "not a house."
+  },
+  {
+   "who": "de",
+   "text": "And that big ROCK?!",
+   "tts": "and that big rock?!"
+  },
+  {
+   "who": "ch",
+   "text": "Not a ROCK.",
+   "tts": "not a rock."
+  },
+  {
+   "who": "us",
+   "text": "Is ANYTHING here real?!",
+   "tts": "is anything here real?!"
+  },
+  {
+   "who": "ch",
+   "text": "The CHOCOLATE.",
+   "tts": "the chocolate."
+  },
+  {
+   "who": "uk",
+   "text": "And where do your PEOPLE hide?",
+   "tts": "and where do your people hide?"
+  },
+  {
+   "who": "ch",
+   "text": "In the BASEMENT.",
+   "tts": "in the basement."
+  },
+  {
+   "who": "us",
+   "text": "ALL of them?!",
+   "tts": "all of them?!"
+  },
+  {
+   "who": "ch",
+   "text": "All nine MILLION.",
+   "tts": "all nine million."
+  },
+  {
+   "who": "it",
+   "text": "Is there room for ME?",
+   "tts": "is there room for me?"
+  },
+  {
+   "who": "ch",
+   "text": "Take off your SHOES.",
+   "tts": "take off your shoes."
+  },
+  {
+   "who": "fr",
+   "text": "But you're NEUTRAL! Nobody HATES you!",
+   "tts": "but you're neutral! nobody hates you!"
+  },
+  {
+   "who": "ch",
+   "text": "See? It WORKS.",
+   "tts": "see? it works."
+  },
+  {
+   "who": "de",
+   "text": "So WHEN did you take them out?",
+   "tts": "so when did you take them out?"
+  },
+  {
+   "who": "ch",
+   "text": "Twenty FOURTEEN.",
+   "tts": "twenty fourteen."
+  },
+  {
+   "who": "de",
+   "text": "I was there on VACATION!",
+   "tts": "i was there on vacation!"
+  },
+  {
+   "who": "us",
+   "text": "But you got ALL of them, right?",
+   "tts": "but you got all of them, right?"
+  },
+  {
+   "who": "ch",
+   "text": "...walk SLOWLY.",
+   "tts": "...walk slowly."
+  }
+ ]
+}
