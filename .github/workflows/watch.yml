@@ -18,7 +18,9 @@ jobs:
           curl -sfL -o list.json "https://raw.githubusercontent.com/${{ github.repository }}/media/watch/list.json?${{ github.run_id }}"
           python tools/research/watch.py ${{ matrix.k }} 12
       - uses: actions/upload-artifact@v4
-        with: {name: w${{ matrix.k }}, path: out}
+        with:
+          name: w${{ matrix.k }}
+          path: out
   join:
     needs: w
     if: always()
