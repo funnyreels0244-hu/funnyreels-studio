@@ -17,11 +17,29 @@
  "fix_list": [
   {
    "skill": "accent",
+   "from": 0.0,
+   "to": 1.9,
+   "line": 0,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
    "from": 2.6,
    "to": 3.3,
    "line": 1,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 3.6,
+   "to": 4.8,
+   "line": 2,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -29,17 +47,17 @@
    "from": 5.0,
    "to": 5.8,
    "line": 3,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "story",
-   "from": 5.0,
-   "to": 5.8,
-   "line": 3,
-   "problem": "people may swipe here (45%): Weather? Boring, it lost the funny tax joke energy.",
-   "fix": "They just want my tax breaks!",
+   "skill": "accent",
+   "from": 6.2,
+   "to": 7.3,
+   "line": 4,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -47,7 +65,7 @@
    "from": 7.8,
    "to": 9.1,
    "line": 5,
-   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: italian and french",
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: american",
    "fix": "new GERMANY voice, then re-record this line",
    "blocks": true
   },
@@ -56,8 +74,35 @@
    "from": 9.7,
    "to": 10.3,
    "line": 6,
-   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: italian and french",
+   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: american",
    "fix": "new BRITAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 11.9,
+   "to": 12.8,
+   "line": 8,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 13.2,
+   "to": 15.0,
+   "line": 9,
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
+   "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 15.3,
+   "to": 15.6,
+   "line": 10,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -65,8 +110,17 @@
    "from": 16.0,
    "to": 16.7,
    "line": 11,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 17.4,
+   "to": 18.0,
+   "line": 12,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -74,8 +128,17 @@
    "from": 18.4,
    "to": 18.8,
    "line": 13,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 19.6,
+   "to": 20.8,
+   "line": 14,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -83,7 +146,7 @@
    "from": 22.7,
    "to": 23.7,
    "line": 16,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
@@ -92,17 +155,35 @@
    "from": 24.9,
    "to": 26.2,
    "line": 18,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 26.8,
+   "from": 26.7,
    "to": 28.5,
    "line": 19,
-   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: italian and french",
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: american",
    "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 28.5,
+   "to": 29.8,
+   "line": 20,
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
+   "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 30.3,
+   "to": 32.0,
+   "line": 21,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -110,8 +191,17 @@
    "from": 32.0,
    "to": 33.0,
    "line": 22,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 33.0,
+   "to": 34.6,
+   "line": 23,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
+   "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
   {
@@ -119,7 +209,25 @@
    "from": 34.6,
    "to": 36.8,
    "line": 24,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
+   "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 36.8,
+   "to": 37.7,
+   "line": 25,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 37.7,
+   "to": 39.2,
+   "line": 26,
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
@@ -128,7 +236,7 @@
    "from": 39.2,
    "to": 40.6,
    "line": 27,
-   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: italian and french",
+   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: american",
    "fix": "new BRITAIN voice, then re-record this line",
    "blocks": true
   },
@@ -137,7 +245,7 @@
    "from": 40.6,
    "to": 41.7,
    "line": 28,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
@@ -146,7 +254,7 @@
    "from": 41.7,
    "to": 43.5,
    "line": 29,
-   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: italian and french",
+   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: american",
    "fix": "new BRITAIN voice, then re-record this line",
    "blocks": true
   },
@@ -164,17 +272,8 @@
    "from": 43.5,
    "to": 43.8,
    "line": 30,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 44.3,
-   "to": 45.7,
-   "line": 31,
-   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: italian and french",
-   "fix": "new BRITAIN voice, then re-record this line",
    "blocks": true
   },
   {
@@ -182,7 +281,7 @@
    "from": 45.7,
    "to": 46.6,
    "line": 32,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
@@ -200,25 +299,34 @@
    "from": 47.4,
    "to": 49.1,
    "line": 34,
-   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: italian and french",
+   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: american",
    "fix": "new BRITAIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 50.7,
+   "from": 50.8,
    "to": 52.8,
    "line": 36,
-   "problem": "INDONESIA doesn't sound like Indonesia here. A blind listener heard: italian and french",
+   "problem": "INDONESIA doesn't sound like Indonesia here. A blind listener heard: american",
    "fix": "new INDONESIA voice, then re-record this line",
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 50.8,
+   "to": 52.8,
+   "line": 36,
+   "problem": "people may swipe here (45%): Random country switch out of nowhere kills the momentum near the end.",
+   "fix": "INDONESIA: Nice flag, bro!",
+   "blocks": true
+  },
+  {
    "skill": "accent",
-   "from": 52.9,
+   "from": 53.0,
    "to": 53.9,
    "line": 37,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and french",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
    "blocks": true
   },
@@ -227,7 +335,7 @@
    "from": 53.9,
    "to": 55.5,
    "line": 38,
-   "problem": "INDONESIA doesn't sound like Indonesia here. A blind listener heard: italian and french",
+   "problem": "INDONESIA doesn't sound like Indonesia here. A blind listener heard: american",
    "fix": "new INDONESIA voice, then re-record this line",
    "blocks": true
   },
@@ -236,8 +344,26 @@
    "from": 55.5,
    "to": 56.8,
    "line": 39,
-   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: italian and american",
+   "problem": "MONACO doesn't sound like Monaco here. A blind listener heard: american",
    "fix": "new MONACO voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 57.0,
+   "to": 57.9,
+   "line": 40,
+   "problem": "INDONESIA doesn't sound like Indonesia here. A blind listener heard: american",
+   "fix": "new INDONESIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 58.1,
+   "to": 59.9,
+   "line": 41,
+   "problem": "POLAND doesn't sound like Poland here. A blind listener heard: british and american",
+   "fix": "new POLAND voice, then re-record this line",
    "blocks": true
   },
   {
@@ -245,7 +371,7 @@
    "from": 58.1,
    "to": 59.9,
    "line": 41,
-   "problem": "doesn't make sense: The Poland upside down flag joke happens at the very end out of nowhere without context.",
+   "problem": "doesn't make sense: Poland showing up at the very end to mention upside down flags makes zero sense to the flow.",
    "fix": "rewrite this line",
    "blocks": false
   },
@@ -260,54 +386,61 @@
   }
  ],
  "characters": {
-  "mc": {
-   "name": "MONACO",
-   "lines": 13,
-   "recognised": 0.0,
-   "accent": 7.4,
-   "human": 9.0
-  },
   "fr": {
    "name": "FRANCE",
-   "lines": 6,
-   "recognised": 1.0,
-   "accent": 7.5,
-   "human": 8.9
+   "lines": 9,
+   "recognised": 0.0,
+   "accent": 9.4,
+   "human": 9.9
+  },
+  "mc": {
+   "name": "MONACO",
+   "lines": 16,
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 10.0
   },
   "de": {
    "name": "GERMANY",
    "lines": 2,
    "recognised": 0.0,
-   "accent": 7.2,
-   "human": 9.0
+   "accent": 9.5,
+   "human": 10.0
   },
   "uk": {
    "name": "BRITAIN",
    "lines": 5,
-   "recognised": 0.0,
-   "accent": 7.3,
-   "human": 9.0
+   "recognised": 0.2,
+   "accent": 9.5,
+   "human": 10.0
   },
   "us": {
    "name": "USA",
-   "lines": 4,
+   "lines": 5,
    "recognised": 1.0,
-   "accent": 8.0,
-   "human": 9.0
+   "accent": 9.5,
+   "human": 10.0
   },
   "it": {
    "name": "ITALY",
    "lines": 1,
-   "recognised": 1.0,
-   "accent": 7.5,
-   "human": 9.0
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 10.0
   },
   "id": {
    "name": "INDONESIA",
-   "lines": 2,
+   "lines": 3,
    "recognised": 0.0,
-   "accent": 7.8,
-   "human": 9.0
+   "accent": 9.5,
+   "human": 10.0
+  },
+  "pl": {
+   "name": "POLAND",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 10.0
   }
  },
  "lines": [
@@ -318,8 +451,16 @@
    "t0": 0.0,
    "t1": 1.92,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 1,
@@ -331,30 +472,30 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 2,
    "who": "fr",
    "text": "THOSE rich people!",
-   "t0": 3.64,
+   "t0": 3.62,
    "t1": 4.8,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -367,12 +508,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -385,12 +526,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -403,12 +544,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -421,12 +562,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -439,12 +580,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -457,12 +598,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -472,8 +613,16 @@
    "t0": 13.18,
    "t1": 15.02,
    "heard": 0.83,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 10,
@@ -485,30 +634,30 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 11,
    "who": "mc",
    "text": "With WHAT army?!",
-   "t0": 16.02,
+   "t0": 16.04,
    "t1": 16.74,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -521,30 +670,30 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 13,
    "who": "mc",
    "text": "SIX?!",
-   "t0": 18.42,
-   "t1": 18.78,
+   "t0": 18.4,
+   "t1": 18.76,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 8.5,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -557,48 +706,48 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 15,
    "who": "us",
    "text": "That's one guy per STREET!",
-   "t0": 21.14,
+   "t0": 21.1,
    "t1": 22.44,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 16,
    "who": "mc",
    "text": "I'm smaller than a PARK!",
-   "t0": 22.74,
+   "t0": 22.72,
    "t1": 23.7,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -606,17 +755,17 @@
    "who": "us",
    "text": "WHICH park?",
    "t0": 24.06,
-   "t1": 24.44,
+   "t1": 24.46,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -624,35 +773,35 @@
    "who": "mc",
    "text": "YOURS! Central PARK!",
    "t0": 24.86,
-   "t1": 26.2,
+   "t1": 26.18,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 19,
    "who": "de",
    "text": "Hey! There's a TRAFFIC jam!",
-   "t0": 26.76,
+   "t0": 26.74,
    "t1": 28.5,
    "heard": 1.0,
    "wer": 0.17,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -662,35 +811,51 @@
    "t0": 28.5,
    "t1": 29.8,
    "heard": 0.83,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 21,
    "who": "fr",
    "text": "And now your STAMPS cost more!",
-   "t0": 30.32,
-   "t1": 32.02,
+   "t0": 30.3,
+   "t1": 32.04,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 22,
    "who": "mc",
    "text": "NOT the postcards!",
-   "t0": 32.02,
+   "t0": 32.04,
    "t1": 33.02,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -703,12 +868,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -716,38 +881,54 @@
    "who": "mc",
    "text": "Okay, OKAY! I'll TAX them!",
    "t0": 34.62,
-   "t1": 36.8,
+   "t1": 36.78,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 25,
    "who": "fr",
    "text": "ALL of them?!",
-   "t0": 36.8,
-   "t1": 37.68,
+   "t0": 36.78,
+   "t1": 37.66,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 26,
    "who": "mc",
    "text": "...only the FRENCH ones.",
-   "t0": 37.68,
+   "t0": 37.66,
    "t1": 39.18,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 27,
@@ -759,12 +940,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -777,12 +958,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -790,35 +971,35 @@
    "who": "uk",
    "text": "What does a MILLION buy me?",
    "t0": 41.72,
-   "t1": 43.52,
+   "t1": 43.54,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 30,
    "who": "mc",
    "text": "The BATHROOM.",
-   "t0": 43.52,
+   "t0": 43.54,
    "t1": 43.84,
    "heard": 0.5,
    "wer": 2.5,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -831,12 +1012,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "british",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -844,35 +1025,35 @@
    "who": "mc",
    "text": "With a VIEW!",
    "t0": 45.66,
-   "t1": 46.58,
+   "t1": 46.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 33,
    "who": "us",
    "text": "ME too?!",
-   "t0": 46.58,
+   "t0": 46.6,
    "t1": 47.38,
    "heard": 0.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
+     "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -885,12 +1066,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -898,63 +1079,71 @@
    "who": "us",
    "text": "...every TIME.",
    "t0": 49.1,
-   "t1": 50.42,
+   "t1": 50.36,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 36,
    "who": "id",
    "text": "Excuse me. Nice FLAG.",
-   "t0": 50.74,
+   "t0": 50.76,
    "t1": 52.8,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 37,
    "who": "mc",
    "text": "That's MY flag!",
-   "t0": 52.92,
+   "t0": 52.96,
    "t1": 53.86,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 38,
    "who": "id",
    "text": "No. It's MINE.",
-   "t0": 53.9,
+   "t0": 53.92,
    "t1": 55.5,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
-     "french"
+     "american",
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -967,12 +1156,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "italian",
+     "american",
      "american"
     ],
-    "accent": 7.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -982,18 +1171,34 @@
    "t0": 57.04,
    "t1": 57.9,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   },
   {
    "i": 41,
    "who": "pl",
    "text": "Why are you two UPSIDE DOWN?!",
    "t0": 58.14,
-   "t1": 59.92,
+   "t1": 59.94,
    "heard": 1.0,
-   "wer": null,
-   "voice": null
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
   }
  ],
  "loudness": -14.1,
