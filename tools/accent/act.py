@@ -79,7 +79,7 @@ def main(slug, ids=None, O=None):
         if l["who"] == "us" or (ids and i not in ids): continue
         l = {**l, "tts": re.sub(r"\[[a-z ]+\]\s*", "", l["tts"])}; t = l["tts"].strip(".") if l["tts"].startswith("...") else l["tts"]; md = C.get("mood", {}).get(str(i), "normal"); sz = C.get("home", {}).get(l["who"]) or (ACAST[l["who"]][2] if l["who"] in ACAST else 1.25 * HOME(l["who"])); sp = C.get("sp", {}).get(str(i), 1.0)
         fx = C.get("fx", {}).get(str(i)); phs = re.split(r"(?<=[.!?])\s+", fx) if fx else [G.light(x, l["who"], 1) for x in re.split(r"(?<=[.!?])\s+", t) if x]
-        TK = []; want = MOOD[md][0]
+        TK = []; want = MOOD[md][0]; soft = []
         for src, a, mix in TRY:
             for bend in ((1.0, .5) if len(t) > 10 else (1.0,)):
                 y, R = take(l["who"], phs, src, a, mix, sp, sz, md, bend); r, m, j = f0(y, R); y16 = librosa.resample(y, orig_sr=R, target_sr=16000); y16 = y16 / max(1e-3, np.abs(y16).max()) * .7
@@ -91,6 +91,13 @@ def main(slug, ids=None, O=None):
             f = f"/tmp/_act_{slug}.wav"; sf.write(f, k["y"] / max(1e-3, np.abs(k["y"]).max()) * .8, k["R"]); h = [H.hear(f, x) for x in H.R]; k["h"] = h; sc = [same(l["tts"], x) for x in h]; k["sc"] = max(sc) * .7 + min(sc) * .3
             if best is None or k["sc"] > best["sc"] + .02: best = k
             if k["sc"] >= .97: break
+        if best["sc"] < .97 and not fx:            # not understood: give the r, w and th back to English for this line only, keep the voice and the vowels
+            ph2 = [re.sub("v(?=[ˈˌ]?[aɑæeɛiɪoɔuʊʌəɜ])", "v", x).replace("ʁ", "ɹ").replace("zeɪ", "ðeɪ").replace("zæt", "ðæt") for x in phs]
+            if ph2 != phs:
+                for src, a, mix in TRY[:4]:
+                    y, R = take(l["who"], ph2, src, a, mix, sp, sz, md, .5); f = f"/tmp/_act_{slug}.wav"; sf.write(f, y / max(1e-3, np.abs(y).max()) * .8, R); h = [H.hear(f, x) for x in H.R]; sc = [same(l["tts"], x) for x in h]; v = max(sc) * .7 + min(sc) * .3; r, m, j = f0(y, R)
+                    if v > best["sc"] + .02: best = dict(y=y, R=R, tag=f"easy {src}{a}/{mix}", r=r, m=m, j=j, mos=0.0, p8=0.0, h=h, sc=v); phs = ph2 if v >= .97 else phs
+                    if v >= .97: break
         t0 = f"/tmp/_act_{slug}.wav"; sf.write(t0, best["y"], best["R"]); f = f"{O}/line{i:02d}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", t0, "-af", effort(md), "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", f], check=True)
         RP[str(i)] = dict(who=l["who"], mood=md, ph=phs, tag=best["tag"], range=round(best["r"], 1), hz=round(best["m"]), mos=round(best["mos"], 2), sc=round(best["sc"], 2), dur=round(len(best["y"]) / best["R"], 2), heard=best["h"]); json.dump(RP, open(rp, "w"), ensure_ascii=False, indent=1)

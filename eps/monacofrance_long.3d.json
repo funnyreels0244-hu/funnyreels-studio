@@ -1,0 +1,644 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "mapauto",
+  "stage": {
+   "sets": {
+    "eu": {
+     "lon": 5.6,
+     "lat": 45.0,
+     "s": 0.5,
+     "labels": [
+      [
+       "FRANCE",
+       1.6,
+       46.0,
+       0.42
+      ],
+      [
+       "ITALY",
+       12.6,
+       42.6,
+       0.36
+      ],
+      [
+       "GERMANY",
+       10.4,
+       49.2,
+       0.36
+      ],
+      [
+       "SPAIN",
+       -3.8,
+       39.4,
+       0.42
+      ]
+     ]
+    }
+   },
+   "cast": {
+    "fr": {
+     "at": {
+      "eu": [
+       2.2,
+       46.9
+      ]
+     },
+     "hat": "beret"
+    },
+    "mc": {
+     "at": {
+      "eu": [
+       7.0,
+       43.7
+      ]
+     },
+     "R": 0.6,
+     "hat": "crown"
+    },
+    "de": {
+     "at": {
+      "eu": [
+       10.4,
+       51.2
+      ]
+     },
+     "R": 0.95
+    },
+    "uk": {
+     "at": {
+      "eu": [
+       -4.0,
+       54.6
+      ]
+     },
+     "R": 0.92,
+     "hat": "bowler"
+    },
+    "us": {
+     "at": {
+      "eu": [
+       -8.0,
+       46.8
+      ]
+     },
+     "R": 1.05,
+     "hat": "cowboy"
+    },
+    "it": {
+     "at": {
+      "eu": [
+       11.8,
+       43.6
+      ]
+     },
+     "R": 0.92
+    },
+    "id": {
+     "at": {
+      "eu": [
+       9.6,
+       40.6
+      ]
+     },
+     "R": 1.0
+    },
+    "pl": {
+     "at": {
+      "eu": [
+       19.0,
+       51.6
+      ]
+     },
+     "R": 0.95
+    }
+   },
+   "lines": {
+    "0": {
+     "shot": "two",
+     "with": "mc",
+     "d": 14.0,
+     "moods": {
+      "mc": "nervous"
+     },
+     "prop": [
+      [
+       "money",
+       "mc",
+       0.7,
+       null,
+       1.0,
+       0.45
+      ]
+     ],
+     "propTo": 25,
+     "sy": 760,
+     "px": 0.35
+    },
+    "1": {
+     "mood": "nervous"
+    },
+    "3": {
+     "mood": "smug"
+    },
+    "4": {
+     "stamp": [
+      "TAXES",
+      "MONACO HAS NO INCOME TAX",
+      "TRUE"
+     ]
+    },
+    "5": {
+     "enter": {
+      "de": "pop"
+     },
+     "mood": "shock"
+    },
+    "6": {
+     "enter": {
+      "uk": "pop"
+     },
+     "mood": "shock"
+    },
+    "7": {
+     "enter": {
+      "us": "drop"
+     },
+     "mood": "happy",
+     "d": 12,
+     "px": 0.5,
+     "prop": [
+      [
+       "suitcase",
+       "us",
+       0.95,
+       "BAGS",
+       1.6,
+       0.6
+      ]
+     ],
+     "propTo": 27
+    },
+    "8": {
+     "mood": "angry",
+     "shot": "mega"
+    },
+    "9": {
+     "mood": "smug"
+    },
+    "10": {
+     "mood": "angry"
+    },
+    "11": {
+     "mood": "smug"
+    },
+    "12": {
+     "mood": "smug",
+     "shot": "two",
+     "with": "mc",
+     "d": 13.2,
+     "prop": [
+      [
+       "sixguys",
+       "fr",
+       1.0,
+       "SIX",
+       1.7,
+       1.5
+      ]
+     ],
+     "propTo": 24,
+     "stamp": [
+      "SIX",
+      "SIX OFFICERS. MIDNIGHT, 1962.",
+      "TRUE"
+     ],
+     "sy": 800
+    },
+    "13": {
+     "mood": "shock"
+    },
+    "14": {
+     "mood": "smug",
+     "d": 12.4,
+     "px": 0.55,
+     "prop": [
+      [
+       "barrier",
+       "fr",
+       0.8,
+       "ROAD",
+       1.75,
+       0.9
+      ]
+     ],
+     "propTo": 24,
+     "stamp": [
+      "signs",
+      "DE GAULLE REALLY SAID TWO SIGNS",
+      "TRUE"
+     ]
+    },
+    "15": {
+     "mood": "happy"
+    },
+    "16": {
+     "mood": "nervous"
+    },
+    "17": {
+     "mood": "neutral"
+    },
+    "18": {
+     "mood": "angry",
+     "stamp": [
+      "YOURS",
+      "2 KM² AGAINST 3.4 KM²",
+      "TRUE"
+     ]
+    },
+    "19": {
+     "mood": "angry",
+     "shot": "close",
+     "d": 12.6,
+     "prop": [
+      [
+       "cars",
+       "de",
+       0.9,
+       "TRAFFIC",
+       0.1,
+       1.35
+      ]
+     ],
+     "propTo": 21
+    },
+    "20": {
+     "mood": "shock",
+     "stamp": [
+      "PRINCE",
+      "HE REALLY GOT STUCK IN IT",
+      "TRUE"
+     ]
+    },
+    "21": {
+     "mood": "smug",
+     "d": 12.2,
+     "prop": [
+      [
+       "mail",
+       "mc",
+       0.9,
+       "STAMPS",
+       -1.0,
+       0.5
+      ]
+     ],
+     "propTo": 22,
+     "stamp": [
+      "STAMPS",
+      "INTERNATIONAL PRICE, 6 DAYS LATER",
+      "TRUE"
+     ]
+    },
+    "22": {
+     "mood": "shock",
+     "shot": "mega"
+    },
+    "23": {
+     "enter": {
+      "it": "pop"
+     },
+     "mood": "happy",
+     "prop": [
+      [
+       "popcorn",
+       "it",
+       0.9,
+       null,
+       0.95,
+       0.7
+      ]
+     ],
+     "propTo": 37
+    },
+    "24": {
+     "mood": "shock"
+    },
+    "25": {
+     "mood": "happy"
+    },
+    "26": {
+     "mood": "smug",
+     "stamp": [
+      "FRENCH",
+      "STILL THE RULE TODAY",
+      "TRUE"
+     ]
+    },
+    "27": {
+     "mood": "happy"
+    },
+    "28": {
+     "mood": "happy"
+    },
+    "33": {
+     "mood": "happy"
+    },
+    "34": {
+     "mood": "smug",
+     "stamp": [
+      "EVERYWHERE",
+      "US CITIZENS REALLY DO",
+      "TRUE"
+     ]
+    },
+    "35": {
+     "mood": "sad"
+    },
+    "36": {
+     "enter": {
+      "id": "pop"
+     },
+     "shot": "two",
+     "with": "mc",
+     "d": 12.4,
+     "mood": "happy",
+     "sy": 800
+    },
+    "37": {
+     "mood": "angry"
+    },
+    "38": {
+     "mood": "smug"
+    },
+    "39": {
+     "mood": "angry",
+     "stamp": [
+      "CHANGE",
+      "MONACO REALLY ASKED, 1952",
+      "TRUE"
+     ]
+    },
+    "40": {
+     "mood": "smug"
+    },
+    "41": {
+     "enter": {
+      "pl": "pop"
+     },
+     "shot": "close",
+     "mood": "shock"
+    },
+    "29": {
+     "mood": "happy"
+    },
+    "30": {
+     "mood": "smug",
+     "stamp": [
+      "BATHROOM",
+      "A MILLION DOLLARS BUYS 16 M²",
+      "TRUE"
+     ]
+    },
+    "31": {
+     "mood": "shock"
+    },
+    "32": {
+     "mood": "happy"
+    }
+   }
+  },
+  "mood": {
+   "0": "angry",
+   "1": "shy",
+   "2": "angry",
+   "3": "proud",
+   "4": "angry",
+   "5": "confused",
+   "6": "shock",
+   "8": "panic",
+   "9": "proud",
+   "10": "angry",
+   "11": "shock",
+   "12": "proud",
+   "13": "shock",
+   "14": "flat",
+   "16": "panic",
+   "18": "angry",
+   "19": "panic",
+   "20": "panic",
+   "21": "proud",
+   "22": "panic",
+   "23": "warm",
+   "24": "panic",
+   "25": "shock",
+   "26": "shy",
+   "27": "warm",
+   "28": "warm",
+   "34": "flat",
+   "36": "warm",
+   "37": "angry",
+   "38": "flat",
+   "39": "panic",
+   "40": "proud",
+   "41": "shock",
+   "29": "warm",
+   "30": "proud",
+   "31": "shock",
+   "32": "warm"
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.12,
+  "gap_before": {
+   "1": 0.42,
+   "5": 0.24,
+   "6": 0.16,
+   "7": 0.2,
+   "9": 0.2,
+   "10": 0.2,
+   "12": 0.32,
+   "13": 0.14,
+   "14": 0.42,
+   "15": 0.2,
+   "18": 0.16,
+   "19": 0.24,
+   "23": 0.26,
+   "24": 0.2,
+   "26": 0.36,
+   "33": 0.14,
+   "34": 0.18,
+   "35": 0.34,
+   "36": 0.5,
+   "38": 0.18,
+   "41": 0.26,
+   "29": 0.2,
+   "30": 0.26,
+   "31": 0.14,
+   "32": 0.2
+  },
+  "tail": 0.9,
+  "ev": {},
+  "fx": [
+   [
+    "S(1) - 0.3",
+    "crunch",
+    0.25
+   ],
+   [
+    "E(4)",
+    "r_ooh",
+    0.35
+   ],
+   [
+    "S(5) - 0.25",
+    "pop",
+    0.55
+   ],
+   [
+    "S(6) - 0.25",
+    "pop",
+    0.55
+   ],
+   [
+    "S(7) - 0.25",
+    "whoosh",
+    0.6
+   ],
+   [
+    "S(7) + 0.07",
+    "crash",
+    0.6
+   ],
+   [
+    "S(10) - 0.05",
+    "vineboom",
+    0.4
+   ],
+   [
+    "S(12) - 0.05",
+    "gavel",
+    0.4
+   ],
+   [
+    "S(13) - 0.02",
+    "r_gasp",
+    0.5
+   ],
+   [
+    "E(14)",
+    "r_huh",
+    0.35
+   ],
+   [
+    "E(18)",
+    "r_ooh",
+    0.35
+   ],
+   [
+    "W(19, 4) - 0.05",
+    "pop",
+    0.4
+   ],
+   [
+    "E(20)",
+    "r_what",
+    0.4
+   ],
+   [
+    "S(21) + 0.5",
+    "ding",
+    0.35
+   ],
+   [
+    "S(23) - 0.25",
+    "pop",
+    0.55
+   ],
+   [
+    "E(26)",
+    "r_aww",
+    0.4
+   ],
+   [
+    "S(28) - 0.05",
+    "sparkle",
+    0.4
+   ],
+   [
+    "S(35) - 0.2",
+    "r_aww",
+    0.4
+   ],
+   [
+    "S(36) - 0.25",
+    "pop",
+    0.6
+   ],
+   [
+    "E(38)",
+    "r_ooh",
+    0.4
+   ],
+   [
+    "S(41) - 0.25",
+    "pop",
+    0.6
+   ],
+   [
+    "E(41) - 0.15",
+    "r_what",
+    0.45
+   ],
+   [
+    "E(29)",
+    "r_huh",
+    0.25
+   ],
+   [
+    "S(30) - 0.05",
+    "ding",
+    0.4
+   ],
+   [
+    "E(31)",
+    "r_gasp",
+    0.4
+   ],
+   [
+    "S(32) - 0.05",
+    "sparkle",
+    0.35
+   ]
+  ],
+  "beds": [
+   [
+    "crickets",
+    "S(1) - 0.3",
+    "S(2) - 0.05",
+    0.5
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.12,
+   "duck": 0.045,
+   "flat_level": 0.1,
+   "mutes": [
+    [
+     "S(1) - 0.3",
+     "S(2) - 0.05"
+    ],
+    [
+     "S(35) - 0.25",
+     "S(36) - 0.25"
+    ]
+   ]
+  },
+  "moves": {
+   "gain": 1.0
+  }
+ }
+}

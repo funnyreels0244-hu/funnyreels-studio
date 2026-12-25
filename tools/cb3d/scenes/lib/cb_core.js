@@ -228,6 +228,8 @@ function eyeMat(lidC, side) {
         float lw = 0.17; float rr = length(q);
         if (lidT > 0.01) { col = mix(col, ink, smoothstep(ly - lw - aa, ly - lw + aa, q.y)); col = mix(col, lidC * sh, smoothstep(ly - aa, ly + aa, q.y)); }
         if (lowT > 0.01) { col = mix(col, ink, 1.0 - smoothstep(by + lw - aa, by + lw + aa, q.y)); col = mix(col, lidC * sh, 1.0 - smoothstep(by - aa, by + aa, q.y)); }
+        float cl = smoothstep(0.7, 0.92, lidT + lowT * 0.5); float ay = -0.02 - 0.3 * (1.0 - ox * ox); // a shut eye is a curved line, not a coloured dot
+        col = mix(col, lidC * sh, cl); col = mix(col, ink, cl * (1.0 - smoothstep(0.1 - aa, 0.1 + aa, abs(q.y - ay))));
         col = mix(col, ink, smoothstep(0.78 - aa, 0.78 + aa, rr));
         gl_FragColor = vec4(col, 1.0);
         #include <colorspace_fragment>
