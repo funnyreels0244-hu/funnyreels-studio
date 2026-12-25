@@ -1,0 +1,31 @@
+{
+ "title": "us lines for the long cuts (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "A museum? For FRIES?!",
+   "tts": "a museum? for fries?!"
+  },
+  {
+   "who": "us",
+   "text": "So WHO owns them?!",
+   "tts": "so who owns them?!"
+  },
+  {
+   "who": "us",
+   "text": "The most FAMOUS nothing in the world!",
+   "tts": "the most famous nothing in the world!"
+  }
+ ]
+}
