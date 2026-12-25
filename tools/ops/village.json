@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T13:14:46Z",
+ "updated": "2026-12-25T13:36:22Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -112,9 +112,9 @@
    "reply_to_mayor": "Order followed: 2 of 2 next posts checked, 0 posts made, 0 changed, nothing touched in Metricool."
   },
   "comments": {
-   "at": "2026-12-25T03:36:33Z",
-   "doing": "next check ~6:34 AM ET (11:34Z): Dec 25 posts need their question; replies to new comments",
-   "last": "Dec 24 10:34 PM ET: 0 questions needed (IG ep4 kfc and norad have ours once), IG 9 reels read, 0 replies needed. YT NOT read: 403 on 15 of 15 tries (quota).",
+   "at": "2026-12-25T13:36:22Z",
+   "doing": "next check ~10:34 AM ET (15:34Z): Dec 25 posts need their question; replies to new comments",
+   "last": "Dec 25 8:35 AM ET: 0 questions needed, IG 9 reels read, 0 replies needed. YT NOT read: 403 on 11 of 11 tries (quota).",
    "needs_asem": null,
    "screen": [
     "halt false",
@@ -124,7 +124,7 @@
     "Longest wait: none open (best seen 1h36m)",
     "shoutout: none new (2 unused saved)"
    ],
-   "reply_to_mayor": "Order done: 0 questions needed, 0 unanswered comments on IG; YT not readable (403 x15), not verified.",
+   "reply_to_mayor": "Order done: 0 questions needed, 0 unanswered comments on IG; YT not readable (403 x11), not verified.",
    "good": [
     "every IG post of the last 24h has our one question",
     "every real IG comment has our reply"
@@ -136,7 +136,7 @@
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Instagram checked, nothing waiting. YouTube could not be read tonight (quota), so not verified."
+   "plain": "Instagram checked, nothing waiting. YouTube could not be read this morning (quota), so not verified."
   },
   "analyst": {
    "at": "2026-12-25T11:40:50Z",
