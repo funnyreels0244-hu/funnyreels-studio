@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T23:24:00Z",
+ "updated": "2026-12-25T23:24:42Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -73,47 +73,48 @@
    }
   },
   "tiktok": {
-   "at": "2026-12-25T09:24:00Z",
-   "plain": "Friday's and Saturday's TikToks are loaded for 6 PM. Sunday is still empty and needs Asem's yes.",
-   "doing": "Next: 6:17 PM, open tonight's TikTok and prove it went out.",
-   "last": "Read the real Buffer list at 4:21 AM. Friday (66 s) and Saturday (68 s) are booked for 6 PM, no errors, right tags, AI label on. I downloaded both booked files, they match the checked ones, and I looked at a frame every 3 s. I did not listen by ear. Thursday's TikTok is live with 108 views after 10 hours. No post in the last 7 has 0 views. 0 posts changed.",
-   "needs_asem": "TikTok is empty on Dec 27, 29 and 30. Three finished single stories, about 61 s each, passed the Critic: pig war, Swiss invasion, France and Brazil (long). Can they go out on those days?",
+   "at": "2026-12-25T23:24:42Z",
+   "plain": "Tonight's TikTok is live. Tomorrow's noon Swiss video is booked, but I can't find Asem's yes for it.",
+   "doing": "Next: 4:17 AM, check Saturday's two TikToks and see if Asem answered about noon.",
+   "last": "Opened tonight's TikTok on TikTok itself: it went out at 6:03 PM, plays, 1:06 long, right caption and tags, AI label showing. Read the real Buffer list at 6:23 PM: Saturday noon (68 s), Saturday 6 PM Eiffel Tower (68 s), Mon and Thu 6 PM, no errors. I could not open the booked files this run, only compare their lengths. 0 posts changed.",
+   "needs_asem": "Two things. 1) Did you say yes to the new Swiss video for Saturday noon? It was booked at 5:22 PM and nobody wrote down a yes. 2) Sunday 6 PM is empty: which video goes there?",
    "stats": {
     "followers": 18,
-    "likes": 1224,
-    "as_of": "2026-12-25T09:24:00Z"
+    "likes": 1227,
+    "as_of": "2026-12-25T23:24:42Z"
    },
    "screen": [
-    "Fri 6 PM: loaded, 66 s",
-    "Sat 6 PM: loaded, 68 s",
+    "Fri 6 PM: LIVE, 66 s",
+    "Sat noon: Swiss video, needs your yes",
+    "Sat 6 PM: Eiffel Tower, loaded, 68 s",
     "Sun Dec 27: empty, waiting for Asem",
     "Mon Dec 28 and Thu Dec 31: loaded",
-    "Dec 29 and 30: empty, waiting for Asem",
-    "Views: Thu 108 (10 h), Wed 268, Tue 173"
+    "Dec 29 and 30: empty, waiting for Asem"
    ],
    "good": [
-    "Today and tomorrow are ready",
+    "Tonight's TikTok is live and over 60 s",
+    "Eiffel Tower is booked for Saturday 6 PM",
     "0 errors in Buffer"
    ],
    "bad": [
-    "Sunday Dec 27 is empty, 29 and 30 too",
-    "3-in-1 cuts since Dec 13: middle 176 views, single stories 458 (but singles were all under 60 s)",
-    "No watch time: Metricool leaves it blank and is missing the last 2 posts"
+    "Swiss video: no yes written down, and the map still hides the captain's mouth in the last 2 seconds of the finished render",
+    "Sunday Dec 27 is empty, 29 and 30 too"
    ],
    "approve": [
     {
-     "what": "Pig war, Swiss invasion, France and Brazil (long) as the Dec 27, 29 and 30 TikToks",
-     "recommend": "yes",
-     "why": "Finished, over 60 s, passed the Critic, and single stories have done better"
+     "what": "New Swiss video on TikTok, Saturday noon",
+     "recommend": "no",
+     "why": "Fix the last 2 seconds first (map over his mouth), and you should see it before it posts"
     }
    ],
    "looks_good": [
-    "Friday's and Saturday's TikToks, frames only"
+    "Tonight's live TikTok: opening, caption and AI label"
    ],
    "looks_bad": [
+    "Swiss video 65.5-67 s: map over the captain's mouth",
     "Monday's TikTok ends on 'TOMORROW: JAPAN', but Japan comes Thursday on TikTok"
    ],
-   "reply_to_mayor": "Order followed: 2 of 2 next posts checked, 0 posts made, 0 changed, nothing touched in Metricool."
+   "reply_to_mayor": "Order followed: tonight's post proven live, 4 booked posts read, 0 made, 0 changed, nothing touched in Metricool."
   },
   "comments": {
    "at": "2026-12-25T21:38:38Z",
