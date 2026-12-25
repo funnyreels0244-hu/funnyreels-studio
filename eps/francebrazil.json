@@ -1,0 +1,263 @@
+{
+ "title": "FRANCE'S SECRET NEIGHBOR",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 17
+ },
+ "cast": {
+  "es": {
+   "ref": "us",
+   "flag": "es",
+   "name": "SPAIN",
+   "voice": "designed:es"
+  },
+  "br": {
+   "ref": "us",
+   "flag": "br",
+   "name": "BRAZIL",
+   "voice": "designed:br"
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "de": {
+   "ref": "us",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "nl": {
+   "ref": "us",
+   "flag": "nl",
+   "name": "NETHERLANDS",
+   "voice": "designed:nl"
+  },
+  "ca": {
+   "ref": "us",
+   "flag": "ca",
+   "name": "CANADA",
+   "voice": "designed:ca"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "es",
+   "text": "WHO let BRAZIL in here?!",
+   "tts": "who let brazil in here?!"
+  },
+  {
+   "who": "br",
+   "text": "I'm his NEIGHBOR!",
+   "tts": "i'm his neighbor!"
+  },
+  {
+   "who": "es",
+   "text": "You live in SOUTH AMERICA!",
+   "tts": "you live in south america!"
+  },
+  {
+   "who": "br",
+   "text": "So does FRANCE!",
+   "tts": "so does france!"
+  },
+  {
+   "who": "es",
+   "text": "...FRANCE?",
+   "tts": "...france?"
+  },
+  {
+   "who": "fr",
+   "text": "...I can explain.",
+   "tts": "...i can explain."
+  },
+  {
+   "who": "de",
+   "text": "Oh, this is GOOD.",
+   "tts": "oh, this is good."
+  },
+  {
+   "who": "es",
+   "text": "How LONG, France?!",
+   "tts": "how long, france?!"
+  },
+  {
+   "who": "fr",
+   "text": "Seven hundred KILOMETERS.",
+   "tts": "seven hundred kilometers."
+  },
+  {
+   "who": "es",
+   "text": "I meant YEARS!",
+   "tts": "i meant years!"
+  },
+  {
+   "who": "fr",
+   "text": "Oh. Two HUNDRED.",
+   "tts": "oh. two hundred."
+  },
+  {
+   "who": "es",
+   "text": "TWO HUNDRED YEARS?!",
+   "tts": "two hundred years?!"
+  },
+  {
+   "who": "br",
+   "text": "We have a JUNGLE together!",
+   "tts": "we have a jungle together!"
+  },
+  {
+   "who": "fr",
+   "text": "And a SPACEPORT.",
+   "tts": "and a spaceport."
+  },
+  {
+   "who": "us",
+   "text": "Hold on. FRANCE has a jungle?!",
+   "tts": "hold on. france has a jungle?!"
+  },
+  {
+   "who": "br",
+   "text": "He built me a BRIDGE!",
+   "tts": "he built me a bridge!"
+  },
+  {
+   "who": "es",
+   "text": "You never built ME a bridge!",
+   "tts": "you never built me a bridge!"
+  },
+  {
+   "who": "fr",
+   "text": "It took six years to OPEN!",
+   "tts": "it took six years to open!"
+  },
+  {
+   "who": "es",
+   "text": "I would have WAITED!",
+   "tts": "i would have waited!"
+  },
+  {
+   "who": "de",
+   "text": "This is better than TV.",
+   "tts": "this is better than tee vee."
+  },
+  {
+   "who": "de",
+   "text": "What TIME is it over there?",
+   "tts": "what time is it over there?"
+  },
+  {
+   "who": "fr",
+   "text": "Over WHERE? I have TWELVE time zones.",
+   "tts": "over where? i have twelve time zones."
+  },
+  {
+   "who": "us",
+   "text": "EXCUSE me?! I only have ELEVEN!",
+   "tts": "excuse me?! i only have eleven!"
+  },
+  {
+   "who": "fr",
+   "text": "...my bad.",
+   "tts": "...my bad."
+  },
+  {
+   "who": "us",
+   "text": "I'm supposed to be NUMBER ONE!",
+   "tts": "i'm supposed to be number one!"
+  },
+  {
+   "who": "fr",
+   "text": "Not on the CLOCK.",
+   "tts": "not on the clock."
+  },
+  {
+   "who": "ca",
+   "text": "Sorry. I'm his neighbor TOO.",
+   "tts": "sorry. i'm his neighbor too."
+  },
+  {
+   "who": "es",
+   "text": "CANADA?!",
+   "tts": "canada?!"
+  },
+  {
+   "who": "ca",
+   "text": "I can see France from my HOUSE!",
+   "tts": "i can see france from my house!"
+  },
+  {
+   "who": "fr",
+   "text": "It's a very SMALL island!",
+   "tts": "it's a very small island!"
+  },
+  {
+   "who": "es",
+   "text": "WHO ELSE, France?!",
+   "tts": "who else, france?!"
+  },
+  {
+   "who": "fr",
+   "text": "...some PENGUINS.",
+   "tts": "...some penguins."
+  },
+  {
+   "who": "de",
+   "text": "Why does he have PENGUINS?!",
+   "tts": "why does he have penguins?!"
+  },
+  {
+   "who": "fr",
+   "text": "It's a LONG story.",
+   "tts": "it's a long story."
+  },
+  {
+   "who": "es",
+   "text": "Any MORE secrets, France?",
+   "tts": "any more secrets, france?"
+  },
+  {
+   "who": "fr",
+   "text": "No. That's EVERYTHING.",
+   "tts": "no. that's everything."
+  },
+  {
+   "who": "nl",
+   "text": "...should I tell them about our ISLAND?",
+   "tts": "...should i tell them about our island?"
+  },
+  {
+   "who": "es",
+   "text": "Your WHAT?!",
+   "tts": "your what?!"
+  }
+ ],
+ "captions": {
+  "youtube": "france's longest border isn't with spain. it's with brazil, 700 kilometers of jungle\nai voices\n#countryballs #france #shorts",
+  "instagram": "france's longest land border is with brazil. there's a jungle, a spaceport and a bridge that sat finished for almost six years before it opened\nai voices\n#countryballs #france #brazil",
+  "tiktok": "spain just found out how many secret neighbors france has. ai voices #countryballs #france #brazil #storytime"
+ },
+ "yt_title": "France Has a SECRET Neighbor",
+ "first_comment": "who should france's best neighbor be, spain or brazil?",
+ "facts": [
+  "France's longest land border is with Brazil, through French Guiana, about 730 km; Spain is 623 km (wikipedia Borders of France, vividmaps.com, xataka.com.br). The CIA factbook measures it shorter (649 km against Spain's 646) but Brazil is still first. We say 'seven hundred' only with a TRUE stamp that says 'about 730 km'",
+  "Brazil has been a country since 1822, so France and Brazil have been neighbors for two hundred years (French Guiana settled at Cayenne 1643: worldstatesmen.org, wikipedia)",
+  "French Guiana is almost all rainforest (98.9%) and has Europe's spaceport at Kourou (wikipedia French Guiana; ESA)",
+  "The bridge over the Oyapock river was finished in August 2011 and opened in March 2017 (structurae.net, cnrs.fr, wikipedia)",
+  "France has 12 time zones, the most of any country; Russia and the USA have 11 (guinnessworldrecords.com, timeanddate.com)",
+  "France and the Netherlands share the island of Saint Martin, split since 1648 (cia.gov, wikipedia)",
+  "Saint Pierre and Miquelon is part of France, 20 to 25 km from Newfoundland; on a clear day you can see it from the beach near Point May (nzherald.co.nz, inquirer.com, cbc.ca)",
+  "France's Crozet and Kerguelen islands have huge king penguin colonies (IUCN World Heritage Outlook, pew.org, CNRS via sciencedaily.com)"
+ ]
+}

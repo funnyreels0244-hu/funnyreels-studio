@@ -1,0 +1,216 @@
+{
+ "title": "THE PIG WAR",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 13
+ },
+ "cast": {
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "BRITAIN",
+   "voice": "designed:uk"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "adm": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "THE ADMIRAL",
+   "voice": "designed:adm"
+  },
+  "tour": {
+   "ref": "us",
+   "flag": "ca",
+   "name": "TOURIST",
+   "voice": "designed:tour"
+  },
+  "de": {
+   "ref": "us",
+   "flag": "de",
+   "name": "GERMANY",
+   "voice": "designed:de"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "uk",
+   "text": "You owe me a PIG!",
+   "tts": "you owe me a pig!"
+  },
+  {
+   "who": "us",
+   "text": "He ate my POTATOES!",
+   "tts": "he ate my potatoes!"
+  },
+  {
+   "who": "uk",
+   "text": "Then keep your potatoes out of my PIG!",
+   "tts": "then keep your potatoes out of my pig!"
+  },
+  {
+   "who": "us",
+   "text": "Ten DOLLARS?",
+   "tts": "ten dollars?"
+  },
+  {
+   "who": "uk",
+   "text": "A HUNDRED!",
+   "tts": "a hundred!"
+  },
+  {
+   "who": "us",
+   "text": "For a PIG?!",
+   "tts": "for a pig?!"
+  },
+  {
+   "who": "uk",
+   "text": "Fine. I'm sending a WARSHIP!",
+   "tts": "fine. i'm sending a warship!"
+  },
+  {
+   "who": "us",
+   "text": "Fine. I'm sending SOLDIERS!",
+   "tts": "fine. i'm sending soldiers!"
+  },
+  {
+   "who": "uk",
+   "text": "FIVE warships!",
+   "tts": "five warships!"
+  },
+  {
+   "who": "us",
+   "text": "FOURTEEN cannons!",
+   "tts": "fourteen cannons!"
+  },
+  {
+   "who": "adm",
+   "text": "Let me get this straight. A PIG?",
+   "tts": "let me get this straight. a pig?"
+  },
+  {
+   "who": "uk",
+   "text": "...an awfully big pig.",
+   "tts": "...an awfully big pig."
+  },
+  {
+   "who": "adm",
+   "text": "I am not starting a war over a PIG.",
+   "tts": "i am not starting a war over a pig."
+  },
+  {
+   "who": "tour",
+   "text": "Excuse me. When does the WAR start?",
+   "tts": "excuse me. when does the war start?"
+  },
+  {
+   "who": "us",
+   "text": "SOON!",
+   "tts": "soon!"
+  },
+  {
+   "who": "uk",
+   "text": "You shoot FIRST!",
+   "tts": "you shoot first!"
+  },
+  {
+   "who": "us",
+   "text": "No, YOU shoot first!",
+   "tts": "no, you shoot first!"
+  },
+  {
+   "who": "uk",
+   "text": "I INSIST!",
+   "tts": "i insist!"
+  },
+  {
+   "who": "uk",
+   "text": "...more tea?",
+   "tts": "...more tea?"
+  },
+  {
+   "who": "us",
+   "text": "Thanks. Party at mine. Fourth of JULY.",
+   "tts": "thanks. party at mine. fourth of july."
+  },
+  {
+   "who": "uk",
+   "text": "Is that the one about beating ME?",
+   "tts": "is that the one about beating me?"
+  },
+  {
+   "who": "us",
+   "text": "There's CAKE.",
+   "tts": "there's cake."
+  },
+  {
+   "who": "uk",
+   "text": "...I'll bring a chair.",
+   "tts": "...i'll bring a chair."
+  },
+  {
+   "who": "de",
+   "text": "You two are STILL here?",
+   "tts": "you two are still here?"
+  },
+  {
+   "who": "us",
+   "text": "He owes me POTATOES.",
+   "tts": "he owes me potatoes."
+  },
+  {
+   "who": "uk",
+   "text": "He owes me a PIG!",
+   "tts": "he owes me a pig!"
+  },
+  {
+   "who": "de",
+   "text": "The island goes to AMERICA!",
+   "tts": "the island goes to america!"
+  },
+  {
+   "who": "us",
+   "text": "YES!",
+   "tts": "yes!"
+  },
+  {
+   "who": "uk",
+   "text": "And my PIG?",
+   "tts": "and my pig?"
+  },
+  {
+   "who": "de",
+   "text": "...what pig?",
+   "tts": "...what pig?"
+  },
+  {
+   "who": "uk",
+   "text": "YOU.",
+   "tts": "you."
+  }
+ ],
+ "captions": {
+  "youtube": "in 1859 britain and america sent warships and cannons to one tiny island because of a pig. tourists came to watch\nai voices\n#countryballs #usa #shorts",
+  "instagram": "1859. an american shoots a british pig for eating his potatoes, and both countries send the military. the soldiers ended up sharing holidays for 12 years\nai voices\n#countryballs #usa #uk",
+  "tiktok": "britain and america almost went to war over one pig. they had tea instead. ai voices #countryballs #usa #uk #storytime"
+ },
+ "yt_title": "Britain and America Almost Went to War Over a Pig",
+ "first_comment": "team pig or team potato?",
+ "facts": [
+  "15 June 1859, San Juan Island: American settler Lyman Cutlar shot a pig of the British Hudson's Bay Company that was eating his potatoes (nps.gov; historylink.org). We only show the empty fence",
+  "he offered 10 dollars; the owner wanted more (Canadian Encyclopedia), 100 dollars (thecollector.com)",
+  "by 31 Aug 1859: 461 Americans with 14 field cannons (nps.gov); five British warships (Canadian Encyclopedia)",
+  "Rear Admiral Baynes refused to 'involve two great nations in a war over a squabble about a pig' (nps.gov; Canadian Encyclopedia)",
+  "tourists came on excursion boats from Victoria to watch (nps.gov)",
+  "for 12 years both camps shared holidays: Fourth of July, Queen Victoria's birthday (nps.gov; crosscut.com)",
+  "21 Oct 1872: Kaiser Wilhelm I of Germany gave the islands to the United States (nps.gov); the pig was the only casualty (nps.gov)",
+  "'keep your potatoes out of my pig' is a popular version of the argument, not a proven quote: no TRUE stamp on it"
+ ]
+}

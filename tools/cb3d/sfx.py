@@ -61,7 +61,20 @@ def _cc0(name, seed):
 _STINGS = {"sting_fail": "jingles_sax_1", "sting_win": "jingles_pizzi_2", "sting_down": "jingles_pizzi_1", "sting_sad": "jingles_sax_5"}
 
 
+_OWN = {}
+
+
+def _own(name):   # our own crowd reactions (ooh, huh, what, aww, aah, gasp), made from our own voices
+    if not _OWN:
+        import base64, io, json
+        for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx_own.json"))).items():
+            a, sr = sf.read(io.BytesIO(base64.b64decode(v)), dtype="float32"); m = int(len(a) * SR / sr); _OWN[k] = np.interp(np.arange(m) * sr / SR, np.arange(len(a)), a).astype(np.float32)
+    return _OWN[name]
+
+
 def make(name, seed=0):
+    if name.startswith("r_"):
+        return _own(name)
     if name in _STINGS:   # Kenney CC0 music jingles, used as-is (music hits on the gag beats)
         a, sr = sf.read(os.path.join(_CC0, _STINGS[name] + ".wav"), dtype="float32")
         return 0.9 * a / (np.max(np.abs(a)) + 1e-9)
@@ -275,6 +288,16 @@ def bed(name, dur, seed=0):
             s = int(rng.uniform(0, max(1, n - 900))); m = 800
             y[s:s + m] += bandnoise(m, rng, 700, 4200) * env(m, 0.0004, 0.006) * rng.uniform(0.1, 0.4)
         return y
+    if name == "sea":             # slow waves on a beach
+        w = 0.35 + 0.65 * np.sin(np.pi * ((t * 0.31) % 1.0)) ** 2
+        return bandnoise(n, rng, 180, 3200) * 0.34 * w
+    if name == "creakbed":        # inside a wooden ship: low rumble and a creak now and then
+        y = bandnoise(n, rng, 40, 260) * 0.22
+        for s0 in np.arange(0.3, max(0.31, dur - 0.8), 1.45):
+            m = int(0.6 * SR); s = int(s0 * SR); tt = np.arange(m) / SR; f = 92 + 34 * np.sin(2 * np.pi * 1.2 * tt)
+            q = (np.mod(np.cumsum(f) / SR, 1.0) < 0.1).astype(float) * np.exp(-((tt - 0.3) / 0.16) ** 2)
+            if s + m < n: y[s:s + m] += np.convolve(q, np.hanning(80) / 40, mode="same") * 0.5
+        return y
     if name == "city":            # far traffic + a chanting crowd murmur
         y = bandnoise(n, rng, 60, 420) * 0.3 + bandnoise(n, rng, 350, 1400) * 0.16 * (0.55 + 0.45 * np.sin(2 * np.pi * 2.55 * t) ** 2)
         for s0, f in ((0.35, 392), (0.95, 330)):
@@ -363,4 +386,37 @@ def music2(dur, mutes=()):
             g[i0 - f:i0] = np.minimum(g[i0 - f:i0], np.linspace(1, 0, f))
         if i1 < len(g):
             e = min(len(g), i1 + int(0.25 * SR)); g[i1:e] = np.minimum(g[i1:e], np.linspace(0, 1, e - i1))
+    return (out * g / (np.max(np.abs(out)) + 1e-9)).astype(np.float32)
+
+
+def music3(dur, mutes=()):
+    """Our own busy comedy bed, 140 bpm, A minor: bouncing low plucks, off-beat chords, a small beat. Keeps the video from ever going quiet."""
+    bpm = 140; beat = 60 / bpm; n = int(dur * SR) + SR; out = np.zeros(n); rng = np.random.default_rng(21); cache = {}
+    def pl(f, d, br, dc):
+        k = (round(f, 1), d, br, dc)
+        if k not in cache: cache[k] = _ks(f, d, np.random.default_rng(int(f * 7)), br, dc)
+        return cache[k]
+    prog = [(110.0, 164.8, [440.0, 523.3, 659.3]), (110.0, 164.8, [440.0, 523.3, 659.3]), (73.4, 110.0, [440.0, 587.3, 698.5]), (82.4, 123.5, [415.3, 493.9, 659.3])]
+    mel = [[0, None, 2, None, 1, None, 2, 0], [2, None, 1, 0, None, 0, 1, None]]
+    def put(a, tt, g):
+        s = int(tt * SR); e = min(n, s + len(a))
+        if e > s: out[s:e] += a[: e - s] * g
+    m = int(0.16 * SR); tk = np.arange(m) / SR; kick = np.sin(2 * np.pi * (55 + 90 * np.exp(-tk * 40)) * tk) * np.exp(-tk * 22)
+    h = int(0.05 * SR); hat = np.diff(np.concatenate([[0], rng.standard_normal(h)])) * np.exp(-np.arange(h) / (0.009 * SR))
+    q = int(0.13 * SR); clap = np.convolve(rng.standard_normal(q), np.ones(3) / 3, mode="same") * np.exp(-np.arange(q) / (0.03 * SR))
+    b = 0
+    while b * beat < dur + beat:
+        r, f5, ch = prog[(b // 4) % 4]; t0 = b * beat
+        put(pl(r if b % 2 == 0 else f5, 0.45, 0.35, 0.994), t0, 0.62); put(kick, t0, 0.5 if b % 2 == 0 else 0.0)
+        for c in ch: put(pl(c, 0.25, 0.6, 0.988), t0 + beat / 2, 0.17)
+        if b % 2: put(clap, t0, 0.10)
+        put(hat, t0, 0.05); put(hat, t0 + beat / 2, 0.08)
+        for j in (0, 1):
+            k = mel[(b // 8) % 2][(b % 4) * 2 + j]
+            if k is not None: put(pl(ch[k] * 2, 0.3, 0.7, 0.985), t0 + j * beat / 2, 0.12)
+        b += 1
+    out = out[: int(dur * SR)]; g = np.ones(len(out))
+    for a0, a1 in mutes:
+        i0, i1 = max(0, int(a0 * SR)), int(a1 * SR); f = int(0.03 * SR); g[i0:i1] = 0
+        if i0 - f > 0: g[i0 - f:i0] = np.minimum(g[i0 - f:i0], np.linspace(1, 0, f))
     return (out * g / (np.max(np.abs(out)) + 1e-9)).astype(np.float32)

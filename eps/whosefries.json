@@ -1,0 +1,209 @@
+{
+ "title": "WHO OWNS FRENCH FRIES?",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 19
+ },
+ "cast": {
+  "be": {
+   "ref": "us",
+   "flag": "be",
+   "name": "BELGIUM",
+   "voice": "designed:be"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "designed:fr"
+  },
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "BRITAIN",
+   "voice": "designed:uk"
+  },
+  "nl": {
+   "ref": "us",
+   "flag": "nl",
+   "name": "NETHERLANDS",
+   "voice": "designed:nl"
+  },
+  "pe": {
+   "ref": "us",
+   "flag": "pe",
+   "name": "PERU",
+   "voice": "designed:pe"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "be",
+   "text": "They're BELGIAN fries!",
+   "tts": "they're belgian fries!"
+  },
+  {
+   "who": "us",
+   "text": "The menu says FRENCH fries!",
+   "tts": "the menu says french fries!"
+  },
+  {
+   "who": "be",
+   "text": "WHO wrote the menu?!",
+   "tts": "who wrote the menu?!"
+  },
+  {
+   "who": "us",
+   "text": "...me.",
+   "tts": "...me."
+  },
+  {
+   "who": "be",
+   "text": "FRANCE! TELL him!",
+   "tts": "france! tell him!"
+  },
+  {
+   "who": "fr",
+   "text": "I was hoping nobody would ASK.",
+   "tts": "i was hoping nobody would ask."
+  },
+  {
+   "who": "be",
+   "text": "You let them think they're YOURS?!",
+   "tts": "you let them think they're yours?!"
+  },
+  {
+   "who": "fr",
+   "text": "They are DELICIOUS!",
+   "tts": "they are delicious!"
+  },
+  {
+   "who": "us",
+   "text": "Fine! They're FREEDOM fries now!",
+   "tts": "fine! they're freedom fries now!"
+  },
+  {
+   "who": "fr",
+   "text": "You can't do THAT!",
+   "tts": "you can't do that!"
+  },
+  {
+   "who": "us",
+   "text": "It's on the MENU!",
+   "tts": "it's on the menu!"
+  },
+  {
+   "who": "fr",
+   "text": "Okay, okay! They're BELGIAN!",
+   "tts": "okay, okay! they're belgian!"
+  },
+  {
+   "who": "be",
+   "text": "...say it AGAIN.",
+   "tts": "...say it again."
+  },
+  {
+   "who": "fr",
+   "text": "They're Belgian.",
+   "tts": "they're belgian."
+  },
+  {
+   "who": "be",
+   "text": "LOUDER!",
+   "tts": "louder!"
+  },
+  {
+   "who": "uk",
+   "text": "Hello! Are those my CHIPS?",
+   "tts": "hello! are those my chips?"
+  },
+  {
+   "who": "us",
+   "text": "Chips come in a BAG!",
+   "tts": "chips come in a bag!"
+  },
+  {
+   "who": "uk",
+   "text": "Those are CRISPS!",
+   "tts": "those are crisps!"
+  },
+  {
+   "who": "us",
+   "text": "That's not even a WORD!",
+   "tts": "that's not even a word!"
+  },
+  {
+   "who": "be",
+   "text": "We fry them TWICE!",
+   "tts": "we fry them twice!"
+  },
+  {
+   "who": "nl",
+   "text": "And then, MAYONNAISE.",
+   "tts": "and then, mayonnaise."
+  },
+  {
+   "who": "us",
+   "text": "And then WHAT?!",
+   "tts": "and then what?!"
+  },
+  {
+   "who": "pe",
+   "text": "...nice POTATOES.",
+   "tts": "...nice potatoes."
+  },
+  {
+   "who": "be",
+   "text": "Thank you! They're BELGIAN!",
+   "tts": "thank you! they're belgian!"
+  },
+  {
+   "who": "pe",
+   "text": "They're from my GARDEN.",
+   "tts": "they're from my garden."
+  },
+  {
+   "who": "be",
+   "text": "...what?",
+   "tts": "...what?"
+  },
+  {
+   "who": "pe",
+   "text": "Eight THOUSAND years ago.",
+   "tts": "eight thousand years ago."
+  },
+  {
+   "who": "us",
+   "text": "PERUVIAN fries?!",
+   "tts": "peruvian fries?!"
+  },
+  {
+   "who": "be",
+   "text": "NOOO!",
+   "tts": "no!"
+  }
+ ],
+ "captions": {
+  "youtube": "belgium has been trying to get its fries back forever. in 2003 even france said they're belgian\nai voices\n#countryballs #belgium #shorts",
+  "instagram": "french fries might not be french. in 2003 the french embassy itself said they come from belgium. then peru walked in\nai voices\n#countryballs #belgium #france",
+  "tiktok": "belgium just wants its fries back. ai voices #countryballs #belgium #france #storytime"
+ },
+ "yt_title": "Belgium Wants Its FRIES Back",
+ "first_comment": "belgian fries, french fries or chips?",
+ "facts": [
+  "In March 2003 the US House cafeterias renamed french fries 'freedom fries' (NPR, mentalfloss.com, wikipedia)",
+  "The French embassy answered that fries come from Belgium (ljworld.com, semissourian.com, themoscowtimes.com, all March 2003)",
+  "Historians still argue about it, Belgium or Paris (todayifoundout.com), so nobody in the video proves it",
+  "Belgians fry them twice and eat them with mayonnaise (koreajoongangdaily.com and Belgian fries guides)",
+  "Potatoes were first farmed about 8,000 years ago around Lake Titicaca in Peru and Bolivia (nationalgeographic.com, wikipedia, potatopro.com)"
+ ]
+}

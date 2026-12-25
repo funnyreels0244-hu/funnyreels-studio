@@ -10,6 +10,9 @@ import moves as MV
 SR = 48000
 W, d3p, aud = sys.argv[1:4]
 P = json.load(open(f"{W}/plan.json")); A = json.load(open(d3p))["audio"]; L = P["lines"]; total = P["total"]; n = int(total * SR)
+DROP = A.get("drop", [])
+for k in ("fx", "beds"):
+    A[k] = [f for f in A.get(k, []) if not any(isinstance(z, str) and __import__("re").search(rf"[SEW]\({j}\b", z) for z in f for j in DROP)]
 S = lambda i: L[i]["start"]
 E = lambda i: L[i]["end"]
 Wd = lambda i, k: L[i]["start"] + L[i]["wt"][min(k, len(L[i]["wt"]) - 1)]
@@ -21,6 +24,7 @@ X = lambda e: e if isinstance(e, (int, float)) else eval(e, {"__builtins__": {}}
 voice = np.zeros(n, np.float32)
 pad = np.zeros(int(0.025 * SR), np.float32)
 for l in L:
+    if l.get("drop"): continue
     a, _ = sf.read(f"{aud}/line{l['i']:02d}.wav", dtype="float32")
     a = np.concatenate([pad, a, pad]); s = int(l["start"] * SR); e = min(n, s + len(a)); voice[s:e] += a[: e - s]
 fx = np.zeros(n, np.float32)
@@ -40,7 +44,7 @@ if A.get("room_tone"):
     for a0, a1 in A["room_tone"]:
         c0, c1 = max(0, int(X(a0) * SR)), min(n, int(X(a1) * SR)); fx[c0:c1] += rt[c0:c1]
 M = A.get("music", {})
-mus = SFX.music2(total, mutes=[(X(a), X(b)) for a, b in M.get("mutes", [])])[:n]
+mus = getattr(SFX, M.get("fn", "music2"))(total, mutes=[(X(a), X(b)) for a, b in M.get("mutes", [])])[:n]
 mus = np.pad(mus, (0, n - len(mus))) * float(M.get("flat_level", 0.06))
 for nm, x in (("voice", voice), ("music", mus), ("sfx", fx)):
     sf.write(f"{W}/{nm}.wav", x.astype(np.float32), SR)

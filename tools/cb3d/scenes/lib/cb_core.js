@@ -152,6 +152,7 @@ function beard(x) {
 function ozFlag(x, star, big) { x.fillStyle = '#012169'; x.fillRect(0, 0, 512, 512); x.save(); x.beginPath(); x.rect(40, 84, 210, 150); x.clip(); x.translate(145, 159); x.strokeStyle = WHITE; x.lineWidth = 30; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(-120, -90 * q); x.lineTo(120, 90 * q); x.stroke(); } x.strokeStyle = '#C8102E'; x.lineWidth = 11; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(-120, -90 * q); x.lineTo(120, 90 * q); x.stroke(); } x.fillStyle = WHITE; x.fillRect(-24, -90, 48, 180); x.fillRect(-120, -24, 240, 48); x.fillStyle = '#C8102E'; x.fillRect(-14, -90, 28, 180); x.fillRect(-120, -14, 240, 28); x.restore();
   const st = (cx, cy, q, n = 7) => { if (star !== WHITE) { x.fillStyle = WHITE; starPath(x, cx, cy, q * 1.42, -Math.PI / 2, 5); } x.fillStyle = star; starPath(x, cx, cy, q, -Math.PI / 2, star === WHITE ? n : 5); }; if (big) st(142, 340, 46); st(378, 118, 27); st(316, 236, 25); st(440, 214, 25); st(378, 392, 29); if (big) st(414, 292, 14, 5); }
 export const FLAG_DRAW = {
+  pe: x => bands(x, ['#D91023', WHITE, '#D91023'], true),
   de: x => bands(x, ['#1B1B20', '#E0262E', '#F4C531']),
   it: x => bands(x, ['#109A4F', WHITE, '#D72A3C'], true),
   fr: x => bands(x, ['#2156B0', WHITE, '#EC3D33'], true),
@@ -201,7 +202,7 @@ export function flagCanvas(code) {
   const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
   (FLAG_DRAW[code] || FLAG_DRAW.snow)(x); return (FLAGC[code] = c);
 }
-export const KEYC = { au: '#012169', nz: '#B01024', emu: '#4a382c', li: '#0B3B9E', ye: '#CE1126', eg: '#CE1126', ch: '#D52B1E', be: '#C8A400', ma: '#14327a', de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', nl: '#21468B', br: '#009739', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
+export const KEYC = { au: '#012169', nz: '#B01024', emu: '#4a382c', li: '#0B3B9E', ye: '#CE1126', eg: '#CE1126', ch: '#D52B1E', be: '#C8A400', pe: '#D91023', ma: '#14327a', de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', nl: '#21468B', br: '#009739', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
 export const NAMES = { au: 'AUSTRALIA', nz: 'NEW ZEALAND', emu: 'EMU', li: 'LIECHTENSTEIN', ye: 'YEMEN', eg: 'EGYPT', ch: 'SWITZERLAND', be: 'BELGIUM', ma: 'MASSACHUSETTS', de: 'GERMANY', jp: 'JAPAN', it: 'ITALY', fr: 'FRANCE', lv: 'LATVIA', ee: 'ESTONIA', tr: 'TURKEY', fi: 'FINLAND', no: 'NORWAY', dk: 'DENMARK', is: 'ICELAND', se: 'SWEDEN', ca: 'CANADA', us: 'USA', en: 'ENGLAND', uk: 'UK', sco: 'SCOTLAND', ua: 'UKRAINE', pl: 'POLAND', at: 'AUSTRIA', nl: 'NETHERLANDS', br: 'BRAZIL', es: 'SPAIN', mx: 'MEXICO', santa: 'SANTA', santag: 'SANTA', krampus: 'KRAMPUS', cat: 'YULE CAT', mouse: 'MOUSE', swallow: 'SWALLOW', jackdaw: 'JACKDAW' };
 
 // ------------------------------------------------------------ balls
@@ -270,7 +271,7 @@ export function makeBall(code, o = {}) {
   const ey = o.eyeY ?? 0.16, es0 = o.eyeS ?? 1;
   for (const s of [-1, 1]) {
     const dir = V(s * 0.35, ey, 0.92).normalize(); const pos = dir.clone().multiplyScalar(0.975);
-    const em = eyeMat(o.lid || sample(pos.x * 0.5 + 0.5, pos.y * 0.5 + 0.5), s);
+    const em = eyeMat(o.lid || { au: '#0b1a48', nz: '#0b1a48' }[code] || sample(pos.x * 0.5 + 0.5, pos.y * 0.5 + 0.5), s);
     const eye = M(EYEGEO, em, { cast: false, recv: false }); const sx = 0.235 * es0, sy = 0.29 * es0, sz = 0.075; eye.scale.set(sx, sy, sz);
     const holder = new THREE.Group(); holder.position.copy(pos); holder.lookAt(pos.clone().multiplyScalar(2)); holder.add(eye);
     face.add(holder); eyes.push({ eye, em, holder, base: [sx, sy, sz] });

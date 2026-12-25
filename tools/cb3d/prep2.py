@@ -14,7 +14,8 @@ for i in range(n):
         "-ar", str(SR), "-ac", "1", tmp], check=True)
     y, _ = sf.read(tmp, dtype="float32"); os.remove(tmp)
     f = int(0.008 * SR); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f)
-    y = pyln.normalize.loudness(y, meter.integrated_loudness(y), -16.0); pk = float(np.max(np.abs(y)) + 1e-9)
+    ym = np.tile(y, int(np.ceil(0.5 * SR / len(y)))) if len(y) < 0.45 * SR else y   # very short words: measure a repeated copy
+    y = pyln.normalize.loudness(y, meter.integrated_loudness(ym), -16.0); pk = float(np.max(np.abs(y)) + 1e-9)
     if pk > 0.89: y *= 0.89 / pk
     sf.write(f"{dst}/line{i:02d}.wav", y.astype(np.float32), SR, subtype="PCM_16")
     print(i, round(len(y) / SR, 2), "s")

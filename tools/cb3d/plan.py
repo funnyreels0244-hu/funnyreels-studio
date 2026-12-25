@@ -93,8 +93,10 @@ def main():
     os.makedirs(work, exist_ok=True)
     ep = json.load(open(ep_path))
     L = ep["lines"]
-    clips = []
+    clips = []; drop = set(A.get("drop", []))   # lines left out of a shorter cut: zero length, silent, their sounds skipped
     for i, l in enumerate(L):
+        if i in drop:
+            clips.append(np.zeros(0, np.float32)); continue
         p = os.path.join(audio_dir, f"line{i:02d}.wav")
         if not os.path.exists(p):
             sys.exit(f"missing audio {p}")
@@ -107,6 +109,8 @@ def main():
     t = 0.0
     lines = []
     for i, (l, a) in enumerate(zip(L, clips)):
+        if i in drop:
+            lines.append({"i": i, "who": l["who"], "text": l["text"], "mood": "neutral", "start": round(t, 3), "end": round(t, 3), "words": l["text"].split(), "wt": [0.0] * len(l["text"].split()), "env": [0.0], "drop": True}); continue
         t += gap_before.get(i, A.get("gap_default", 0.25))
         d = len(a) / SR
         words, wt = word_times(l["text"], a)
@@ -122,6 +126,8 @@ def main():
     env = {"S": S, "E": E, "W": W, "total": total, "round": round, "FPS": FPS, "min": min, "max": max}
     for name, (li, prefix, default) in A.get("words", {}).items():   # first word of line li starting with prefix
         env[name] = next((k for k, w in enumerate(lines[li]["words"]) if w.lower().startswith(prefix.lower())), default)
+    for k in ("fx", "beds"):
+        A[k] = [f for f in A.get(k, []) if not any(isinstance(z, str) and re.search(rf"[SEW]\({j}\b", z) for z in f for j in drop)]
     X = lambda e: e if isinstance(e, (int, float)) else eval(e, {"__builtins__": {}}, env)
     ev = {}
     env["ev"] = ev

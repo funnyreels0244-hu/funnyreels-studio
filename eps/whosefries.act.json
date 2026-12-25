@@ -1,0 +1,25 @@
+{
+ "mood": {
+  "0": "angry",
+  "2": "angry",
+  "4": "panic",
+  "5": "shy",
+  "6": "shock",
+  "7": "proud",
+  "9": "shock",
+  "11": "panic",
+  "12": "warm",
+  "13": "sad",
+  "14": "panic",
+  "15": "warm",
+  "17": "angry",
+  "19": "proud",
+  "20": "proud",
+  "22": "warm",
+  "23": "proud",
+  "24": "flat",
+  "25": "confused",
+  "26": "proud",
+  "28": "panic"
+ }
+}

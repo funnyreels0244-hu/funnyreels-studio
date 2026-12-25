@@ -13,9 +13,9 @@ const EP = (await import(`./xmas_ep/${PLAN.d3.module}.js`)).default;
 
 const castG = new THREE.Group(); K.scene.add(castG);
 const SETS = {};
-const c = { K, S, P, THREE, V, L, T, E, balls: {}, SETS };
+const c = { K, S, P, THREE, V, L, T, E, balls: {}, SETS, D3: PLAN.d3 || {}, PLAN };
 c.set = (key, name, opts = {}) => { const g = S[name](opts); g.userData.key = key; K.scene.add(g); SETS[key] = g; return g; };
-c.ball = (code, o = {}) => { const ch = K.makeBall(code, { ...o, parent: castG }); ch.blob = K.blob(castG); c.balls[o.key || code] = ch; return ch; };
+c.ball = (code, o = {}) => { const ch = K.makeBall(code, { ...o, parent: castG }); ch.blob = K.blob(castG); if (EP.mouth) ch.mh.scale.setScalar(EP.mouth); c.balls[o.key || code] = ch; return ch; };
 c.add = (parent, obj, x = 0, y = 0, z = 0, ry = 0, s = 1) => { obj.position.set(x, y, z); obj.rotation.y = ry; obj.scale.multiplyScalar(s); parent.add(obj); return obj; };
 c.F = (o) => ({ fov: 34, az: 0, el: 4, d: 14.5, sx: 540, sy: 1220, ap: 0.0008, ...o, pivot: Array.isArray(o.pivot) ? V(...o.pivot) : o.pivot });
 c.lineAt = t => { let k = -1; for (const l of L) if (t >= l.start - 0.05) k = l.i; return k; };
@@ -116,6 +116,15 @@ let spotOf = (t, sh) => { const at = i => { const l = L[i], ch = l && c.balls[l.
   const i = c.lineAt(t), dflt = sh.focus ? (() => { const [x, y] = K.scr(V(...sh.focus)); return [x, y, 230]; })() : null; const A = (i >= 0 && !(sh.focusOnly) && at(i)) || dflt; if (!A) return null;
   const B = (i > 0 && L[i].start - 0.05 > sh.t0 && at(i - 1)) || A, k = smooth(0, 0.24, t - (i >= 0 ? L[i].start - 0.05 : 0)); return A.map((v, j) => K.lerp(B[j], v, k)); };
 
+// framing of a shot at time t, zoom punches included
+function frameOf(sh, t) { const k = clamp((t - sh.t0) / (sh.t1 - sh.t0)), e = (sh.ease || K.ease)(k), F = K.lerpFraming(c.F(sh.A), c.F({ ...sh.A, ...(sh.B || {}) }), e);
+  for (const p of (sh.punch || [])) { const z = p.z ?? 1.18, d = p.d ?? 99; if (t < p.t) continue; const kin = clamp((t - p.t) / (2 / 30)), kout = smooth(p.t + d, p.t + d + 0.25, t); F.fov = F.fov / (1 + (z - 1) * kin * (1 - kout)); } return F; }
+// big words in the middle, one to three at a time, in the talker's colour (EP.caps)
+const CAPC = { es: '#FFD02E', br: '#4BE36B', fr: '#6CC0FF', de: '#FF6A5C', us: '#FF5468', nl: '#FF9A2E', uk: '#9FC2FF', it: '#5FE08A', ch: '#FF6A6A', be: '#FFE14A', pe: '#FFFFFF', li: '#8FB8FF', au: '#8FD0FF', gun: '#C6E27A', pm: '#FFFFFF', nz: '#FF8F8F', em: '#FFC24A', adm: '#FFE08A', tour: '#FFFFFF', ca: '#FFFFFF', ch2: '#FFB0A0' };
+const CH = L.map(l => { const o = []; let cur = null; l.words.forEach((w, k) => { const n = cur ? (cur.s + ' ' + w).length : 0; if (!cur || cur.n >= 3 || n > 13 || /[.!?,]$/.test(cur.s)) { cur = { s: w, k, n: 1 }; o.push(cur); } else { cur.s += ' ' + w; cur.n++; } }); return o.map(q => ({ s: q.s.replace(/^\.\.\./, '').toUpperCase(), t: l.start + l.wt[q.k], key: q.s.split(' ').some(w => K.isKey(w)) })); });
+function drawCaps(t) { const i = c.lineAt(t); if (i < 0) return; const l = L[i]; if (t > l.end + 0.32 || (i + 1 < L.length && t >= L[i + 1].start - 0.05)) return; const q = CH[i]; let k = 0; for (let j = 0; j < q.length; j++) if (t >= q[j].t - 0.04) k = j; const w = q[k]; if (t < l.start - 0.04) return;
+  const u = clamp((t - w.t + 0.04) / 0.13), z = 1 + 0.34 * (1 - easeOut(u)) + 0.02 * Math.sin(t * 30) * (w.key ? 1 : 0), bb = EP.caps === 'top' && EP.bubble ? EP.bubble(i, shotAt(t), t) || {} : {}, y = bb.yb ? bb.yb - 105 : (EP.capsY ?? 1330); ctx.save(); ctx.translate(W / 2, y); ctx.rotate((i % 2 ? 1 : -1) * 0.022); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; const sz = K.fitFont(w.s, 960, w.key ? 168 : 132); ctx.scale(z, z); ctx.font = `${sz}px Anton`;
+  ctx.lineWidth = sz * 0.2; ctx.strokeStyle = '#150f1c'; ctx.strokeText(w.s, 0, sz * 0.045); ctx.strokeText(w.s, 0, 0); ctx.fillStyle = CAPC[l.who] || CAPC[(PLAN.cast[l.who] || {}).flag] || '#fff'; ctx.fillText(w.s, 0, 0); ctx.restore(); }
 window.renderAt = function (t, fmt = 'jpeg') {
   const sh = shotAt(t);
   for (const k in SETS) SETS[k].visible = k === sh.set;
@@ -126,6 +135,10 @@ window.renderAt = function (t, fmt = 'jpeg') {
   // punch-ins on punchlines: snap in over 2 frames, hold, ease back (or hold to the cut)
   for (const p of (sh.punch || [])) { const z = p.z ?? 1.18, d = p.d ?? 99; if (t < p.t) continue;
     const kin = clamp((t - p.t) / (2 / 30)), kout = smooth(p.t + d, p.t + d + 0.25, t); F.fov = F.fov / (1 + (z - 1) * kin * (1 - kout)); }
+  const si = SHOTS.indexOf(sh), pv = SHOTS[si - 1], nx = SHOTS[si + 1];
+  if (sh.glide && pv && pv.set === sh.set) { const g = easeOut(clamp((t - sh.t0) / 0.24)); if (g < 1) Object.assign(F, K.lerpFraming(frameOf(pv, pv.t1 - 1e-3), F, g)); }
+  let whip = 0; if (sh.whip) { const u = clamp((t - sh.t0) / 0.2); whip = 1 - easeOut(u); F.sx = (F.sx ?? 540) + 1500 * whip; } if (nx && nx.whip) { const u = clamp((t - (sh.t1 - 0.1)) / 0.1); if (u > 0) { whip = -u * u; F.sx = (F.sx ?? 540) - 1300 * u * u; } }
+  c.now = F;
   let pk = 0; for (const p of (sh.punch || [])) pk = Math.max(pk, (p.kick ?? 0.08) * Math.max(0, 1 - (t - p.t) / 0.25) * (t >= p.t ? 1 : 0));
   K.applyCam(F, (EP.shake ? EP.shake(t, sh) : 0) + pk, t);
   if (M3) { follow(t, sh); if (EP.after) EP.after(t, st, c, sh); const b = dust(t, sh); if (b > 0) K.applyCam({ ...F, sy: (F.sy ?? 960) + 90 * b * Math.cos(t * 70) }, 0, t); }
@@ -143,7 +156,8 @@ window.renderAt = function (t, fmt = 'jpeg') {
   K.vignette(M3 ? 0.2 : 0.26);
   if (sh.snow) K.snow(t, sh.snow);
   if (EP.under) EP.under(t, st, c, sh);
-  drawLineBubble(t, sh);
+  if (Math.abs(whip) > 0.02) { ctx.save(); ctx.globalAlpha = Math.min(0.75, Math.abs(whip) * 1.2); for (let j = 0; j < 26; j++) { const y = (j * 197 + Math.floor(t * 30) * 61) % H, h = 5 + (j * 37) % 26, x = ((j * 331) % 700) - 250; ctx.fillStyle = j % 3 ? 'rgba(255,255,255,0.55)' : 'rgba(134,214,255,0.7)'; ctx.fillRect(x, y, 700 + (j * 83) % 700, h); } ctx.restore(); }
+  if (EP.caps) drawCaps(t); else drawLineBubble(t, sh);
   if (EP.overlay) EP.overlay(t, st, c, sh);
   if (EP.flash) { const a = EP.flash(t); if (a > 0) { ctx.fillStyle = `rgba(255,255,255,${a})`; ctx.fillRect(0, 0, W, H); } }
   K.grain(t);

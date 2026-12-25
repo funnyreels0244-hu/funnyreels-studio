@@ -17,7 +17,7 @@ def build(lines, A, X):
     off = set(C.get("off", [])); out = []
     for l in lines:
         i = l["i"]
-        if i in off or l["text"].startswith("..."):
+        if i in off or l.get("drop") or l["text"].startswith("..."):
             continue
         ks = [k for k, w in enumerate(l["words"]) if is_key(w)] or ([len(l["words"]) - 1] if l["text"].rstrip().endswith("!") else [])
         if str(i) in C.get("word", {}):

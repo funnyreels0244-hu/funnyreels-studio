@@ -27,7 +27,7 @@ const WIN = (x, w, h, t) => { const g = x.createLinearGradient(0, 0, 0, h); g.ad
   x.strokeStyle = 'rgba(200,215,255,0.5)'; x.lineWidth = 3; for (let i = 0; i < 26; i++) { const v = (t * 2.2 + i * 0.7548) % 1, X = ((i * 0.618) % 1) * w; x.beginPath(); x.moveTo(X - v * 16, v * h); x.lineTo(X - v * 16 - 4, v * h + 34); x.stroke(); } };
 const FL = { t: null };
 const i10 = (t, S) => t > S(10) && t < S(11) - 0.05;
-export default { look: 2, motion: 3,
+export default { look: 2, motion: 3, caps: 'top', mouth: 1.45,
   build(c) { const s = { P: c.P };
     // ---- the march: a wet road at night, the whole company walking into the wrong country
     { const st = O.mount(c, O.outdoors({ ground: 0x2f6a45, speck: 0x3d8055, sky: ['#0d1440', '#2a3a78', '#4a5a98'], light: NIGHT }), 'march'); c.add(st, new THREE.Mesh(new THREE.CircleGeometry(1.4, 40), glow(0xfff6d8)), 4.4, 13.2, -21); mounts(c, st, [[-8, 11], [1, 9], [8, 12]]); const rd = M(new THREE.PlaneGeometry(60, 4.6), toon(0x59607a), { cast: false }); rd.rotation.x = -Math.PI / 2; c.add(st, rd, 0, 0.012, 0.2); c.add(st, O.sign(['LIECHTENSTEIN'], 2.9, 0.74, { fg: '#12256e' }), 1.9, 3.35, -2.5); for (const q of [0.75, 3.05]) c.add(st, cyl(0.07, 0.07, 3.1, 0x6e4526, { outline: 0.015 }), q, 1.55, -2.6); for (const [x, z, q] of [[-5.2, -4.6, 1.2], [-3.4, -5.6, 1.0], [5.4, -4.8, 1.25], [4.2, -6, 0.9]]) c.add(st, pine(q, 0x23583c), x, 0, z); }
