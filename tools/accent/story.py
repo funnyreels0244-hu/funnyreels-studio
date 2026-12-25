@@ -10,7 +10,7 @@ slug = sys.argv[1]; ep = json.load(open(f"../../eps/{slug}.json")); mood = json.
 for i, l in enumerate(ep["lines"]):
     w = l["who"]
     if w == "us" or (only and i not in only): continue
-    m = mood[str(i)]; mix, lang, _ = C[w]; S = sum(q * V[v] for v, q in mix.items()); up = {"hype": .3, "panic": .5}.get(m, 0); S = ((1 - up) * S + up * sum(q * V[v] for v, q in STIR.items())).astype(np.float32); sp = SP[w].get(m, 1.05); t = l["tts"] if w == "n" else re.sub(r"(^|[.!?] +)([a-z])", lambda q: q[1] + q[2].upper(), l["tts"]).replace(" i ", " I "); best = None
+    m = mood[str(i)]; mix, lang, _ = C[w]; S = sum(q * V[v] for v, q in mix.items()); up = {"hype": .3, "panic": .5}.get(m, 0); S = ((1 - up) * S + up * sum(q * V[v] for v, q in STIR.items())).astype(np.float32); sp = SP.get(w, {}).get(m, {"panic": 1.12, "dry": .96}.get(m, 1.04)); t = l["tts"] if w == "n" else re.sub(r"(^|[.!?] +)([a-z])", lambda q: q[1] + q[2].upper(), l["tts"]).replace(" i ", " I "); best = None
     for k, d in enumerate((0, .05, -.05, .1, -.09)):
         y, R = ko.create(t, voice=S, speed=sp + d, lang=lang); y = Pn.trim(np.asarray(y, np.float32), R); f = f"/tmp/_st{os.getpid()}.wav"; pad = np.zeros(int(.2 * R), np.float32); sf.write(f, np.r_[pad, y / max(1e-3, np.abs(y).max()) * .8, pad], R); h = [H.hear(f, x) for x in H.R]; ok = max(A.same(l["tts"], x) for x in h); r = A.f0(y, R)[0]; s = 4 * min(ok, .95) + Pn.mos(y, R) + .03 * min(r, 20)
         if best is None or s > best[0]: best = (s, y, R, ok, h, len(y) / R)
