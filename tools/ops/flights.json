@@ -28,21 +28,23 @@
   "xmas_scone1": {
    "name": "The Christmas heist, part 1",
    "files": [
-    "10965831365094492918"
+    "2254074082603470377"
    ],
    "old_files": [
     "11040515032125929657",
     "18184285746393479846",
-    "11988326957207843981"
+    "11988326957207843981",
+    "10965831365094492918"
    ]
   },
   "xmas_scone2": {
    "name": "The Christmas heist, part 2",
    "files": [
-    "9212219847160396688"
+    "5523862483357415598"
    ],
    "old_files": [
-    "341359802133940391"
+    "341359802133940391",
+    "9212219847160396688"
    ]
   },
   "xmas_cokesanta": {
@@ -68,10 +70,11 @@
   "ny_plates": {
    "name": "USA moved to the wrong street",
    "files": [
-    "8088361154757228088"
+    "11034192464123225641"
    ],
    "old_files": [
-    "14093337903677276290"
+    "14093337903677276290",
+    "8088361154757228088"
    ]
   },
   "ny_sofa": {
@@ -104,19 +107,21 @@
   "ny_waves": {
    "name": "Brazil brought the beach",
    "files": [
-    "6136016009266432140"
+    "4047860711018882994"
    ],
    "old_files": [
-    "2881167192610024386"
+    "2881167192610024386",
+    "6136016009266432140"
    ]
   },
   "ny_firstfoot": {
    "name": "Scotland broke into USA's house",
    "files": [
-    "9220130035593263875"
+    "8658530012483423346"
    ],
    "old_files": [
-    "11214371625804828011"
+    "11214371625804828011",
+    "9220130035593263875"
    ]
   },
   "tt_thu": {
@@ -132,39 +137,43 @@
   "tt_mon": {
    "name": "3 cases: the tree, Santa, Rudolph",
    "files": [
-    "2807627573721994333"
+    "5440325416635921767"
    ],
    "old_files": [
-    "18015341628375059022"
+    "18015341628375059022",
+    "2807627573721994333"
    ]
   },
   "tt_heist": {
    "name": "Scotland robbed England on Christmas",
    "files": [
-    "12748813453598109835"
+    "4555217180997303684"
    ],
    "old_files": [
     "7719532155045384186",
     "14702366763800259855",
-    "5720591662054786362"
+    "5720591662054786362",
+    "12748813453598109835"
    ]
   },
   "tt_ny1": {
    "name": "Wrong street: Denmark, Italy, Spain",
    "files": [
-    "11364985819118415317"
+    "2566705314920934873"
    ],
    "old_files": [
-    "6488676323538228322"
+    "6488676323538228322",
+    "11364985819118415317"
    ]
   },
   "tt_ny2": {
    "name": "Wrong street: Japan, Brazil, Scotland",
    "files": [
-    "10634683753208711115"
+    "8927368532314575025"
    ],
    "old_files": [
-    "898697577080055701"
+    "898697577080055701",
+    "10634683753208711115"
    ]
   }
  },
@@ -192,16 +201,22 @@
    "sec": 31
   },
   {
-   "id": "XCHU3SQY7Jk",
+   "id": "oOrVtFrnoRM",
    "slug": "xmas_yulelads",
    "at": "2026-12-25T15:00:00Z",
    "sec": 34
   },
   {
-   "id": "WvEdbLEL864",
+   "id": "QwXpbuvrEW8",
    "slug": "xmas_scone1",
    "at": "2026-12-25T23:00:00Z",
-   "sec": 27
+   "sec": 23
+  },
+  {
+   "id": "QnqiNT1i--8",
+   "slug": "ny_plates",
+   "at": "2026-12-26T23:00:00Z",
+   "sec": 26
   }
  ],
  "goals": {
@@ -242,6 +257,16 @@
    "id": "JFD597bg0mM",
    "slug": "xmas_yulelads",
    "why": "old voices, replaced by XCHU3SQY7Jk"
+  },
+  {
+   "id": "XCHU3SQY7Jk",
+   "slug": "xmas_yulelads",
+   "why": "replaced by oOrVtFrnoRM"
+  },
+  {
+   "id": "WvEdbLEL864",
+   "slug": "xmas_scone1",
+   "why": "replaced by QwXpbuvrEW8"
   }
  ]
 }
