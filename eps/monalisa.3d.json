@@ -314,7 +314,7 @@
    "29": "panic"
   }
  },
- "mix": "tools/voiceab/mix2.sh",
+ "mix": "tools/voiceab/mix3.sh",
  "audio": {
   "preproc": true,
   "gap_default": 0.12,

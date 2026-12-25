@@ -7,8 +7,8 @@ V=$1; M=$2; S=$3; OUT=$4; PRE="${OUT%.wav}.pre.wav"
 FC="[0:a]aresample=48000,highpass=f=90,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=3,\
 deesser=i=0.4:m=0.5:f=0.5:s=o,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:knee=4:makeup=3,\
 alimiter=limit=0.5:attack=2:release=50:level=false,asplit=2[vb][sc];\
-[1:a]aresample=48000,volume=-5dB,highpass=f=120,equalizer=f=2500:t=q:w=1.0:g=-4[mb];\
-[mb][sc]sidechaincompress=threshold=0.04:ratio=3.5:attack=20:release=300:knee=6:makeup=1[md];\
+[1:a]aresample=48000,volume=${MIX_MUS:--5}dB,highpass=f=120,equalizer=f=2500:t=q:w=1.0:g=-4[mb];\
+[mb][sc]sidechaincompress=threshold=0.04:ratio=3.5:attack=20:release=${MIX_REL:-300}:knee=6:makeup=1[md];\
 [2:a]aresample=48000[sx];\
 [vb][md][sx]amix=inputs=3:normalize=0:duration=first[mx]"
 ffmpeg -y -loglevel error -i "$V" -i "$M" -i "$S" -filter_complex "$FC" -map "[mx]" "$PRE"

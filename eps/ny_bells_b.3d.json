@@ -137,5 +137,5 @@
  "d3": {
   "module": "ny_bells"
  },
- "mix": "tools/voiceab/mix2.sh"
+ "mix": "tools/voiceab/mix3.sh"
 }
