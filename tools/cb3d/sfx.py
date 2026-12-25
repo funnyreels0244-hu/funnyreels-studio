@@ -110,6 +110,10 @@ def _make(name, seed=0):
     if name == "thud":
         n = int(0.3 * SR); t = np.arange(n) / SR
         return 0.85 * np.sin(2 * np.pi * np.cumsum(95 * np.exp(-t * 10) + 48) / SR) * env(n, 0.002, 0.07)
+    if name == "shot":            # cartoon gun: short crack + small thump, no sting
+        n = int(0.22 * SR); t = np.arange(n) / SR
+        y = bandnoise(n, rng, 300, 6500) * env(n, 0.0003, 0.018) + 0.8 * np.sin(2 * np.pi * np.cumsum(150 * np.exp(-t * 22) + 55) / SR) * env(n, 0.0008, 0.05)
+        return 0.9 * np.tanh(1.6 * y / (np.max(np.abs(y)) + 1e-9))
     if name == "land":            # ball lands: a drum you feel more than hear, plus a little skin
         n = int(0.42 * SR); t = np.arange(n) / SR
         y = np.sin(2 * np.pi * np.cumsum(78 * np.exp(-t * 16) + 50) / SR) * env(n, 0.0015, 0.1)
@@ -251,6 +255,25 @@ def bed(name, dur, seed=0):
             for q in range(5):    # five men, not perfectly together
                 o = s + int(rng.uniform(0, 0.02) * SR); k = min(m, n - o)
                 if k > 0: y[o:o + k] += ((bandnoise(m, rng, 90, 1500) * env(m, 0.001, 0.022) * 0.5 + np.sin(2 * np.pi * 72 * tt) * env(m, 0.001, 0.045) * 0.6) * rng.uniform(0.6, 1.0))[:k] * 0.35
+        return y
+    if name == "gallop":          # big birds running: soft double beats
+        y = np.zeros(n)
+        for k in range(4):
+            per = int(SR * (0.235 + 0.012 * k)); o0 = int(k * 0.061 * SR)
+            for s in range(o0, max(1, n - 4000), per):
+                m = 3600; tt = np.arange(m) / SR; e = min(m, n - s)
+                y[s:s + e] += ((np.sin(2 * np.pi * (95 + 9 * k) * tt) * env(m, 0.001, 0.028) * 0.6 + bandnoise(m, rng, 120, 1100) * env(m, 0.001, 0.014) * 0.45) * rng.uniform(0.5, 1.0))[:e] * 0.42
+        return y
+    if name == "crickets":
+        y = np.zeros(n)
+        for k, f in enumerate((4300, 4750, 3900)):
+            y += np.sin(2 * np.pi * f * t) * (np.sin(2 * np.pi * (15 + k) * t) > 0.2) * (np.sin(2 * np.pi * (0.8 + 0.17 * k) * t + k) > 0.1) * 0.035
+        return y
+    if name == "clap":            # applause: many small dry claps
+        y = np.zeros(n)
+        for _ in range(int(dur * 95)):
+            s = int(rng.uniform(0, max(1, n - 900))); m = 800
+            y[s:s + m] += bandnoise(m, rng, 700, 4200) * env(m, 0.0004, 0.006) * rng.uniform(0.1, 0.4)
         return y
     if name == "city":            # far traffic + a chanting crowd murmur
         y = bandnoise(n, rng, 60, 420) * 0.3 + bandnoise(n, rng, 350, 1400) * 0.16 * (0.55 + 0.45 * np.sin(2 * np.pi * 2.55 * t) ** 2)

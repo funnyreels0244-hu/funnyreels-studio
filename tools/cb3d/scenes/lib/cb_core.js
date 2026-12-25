@@ -148,6 +148,9 @@ function beard(x) {
   x.lineTo(512, 512); x.lineTo(0, 512); x.closePath(); x.fill();
   x.fillStyle = WHITE; x.fillRect(0, 150, 512, 52);   // fur band under the hat line
 }
+// blue ball, small union jack top left, stars on the right (our own simplified drawing of both flags)
+function ozFlag(x, star, big) { x.fillStyle = '#012169'; x.fillRect(0, 0, 512, 512); x.save(); x.beginPath(); x.rect(40, 84, 210, 150); x.clip(); x.translate(145, 159); x.strokeStyle = WHITE; x.lineWidth = 30; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(-120, -90 * q); x.lineTo(120, 90 * q); x.stroke(); } x.strokeStyle = '#C8102E'; x.lineWidth = 11; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(-120, -90 * q); x.lineTo(120, 90 * q); x.stroke(); } x.fillStyle = WHITE; x.fillRect(-24, -90, 48, 180); x.fillRect(-120, -24, 240, 48); x.fillStyle = '#C8102E'; x.fillRect(-14, -90, 28, 180); x.fillRect(-120, -14, 240, 28); x.restore();
+  const st = (cx, cy, q, n = 7) => { if (star !== WHITE) { x.fillStyle = WHITE; starPath(x, cx, cy, q * 1.42, -Math.PI / 2, 5); } x.fillStyle = star; starPath(x, cx, cy, q, -Math.PI / 2, star === WHITE ? n : 5); }; if (big) st(142, 340, 46); st(378, 118, 27); st(316, 236, 25); st(440, 214, 25); st(378, 392, 29); if (big) st(414, 292, 14, 5); }
 export const FLAG_DRAW = {
   de: x => bands(x, ['#1B1B20', '#E0262E', '#F4C531']),
   it: x => bands(x, ['#109A4F', WHITE, '#D72A3C'], true),
@@ -187,6 +190,9 @@ export const FLAG_DRAW = {
   ch: x => { x.fillStyle = '#D52B1E'; x.fillRect(0, 0, 512, 512); x.fillStyle = WHITE; x.fillRect(206, 106, 100, 300); x.fillRect(106, 206, 300, 100); },
   be: x => bands(x, ['#16161a', '#FAE042', '#ED2939'], true),
   li: x => { x.fillStyle = '#0B3B9E'; x.fillRect(0, 0, 512, 256); x.fillStyle = '#CE1126'; x.fillRect(0, 256, 512, 256); x.fillStyle = '#FFD83D'; x.strokeStyle = '#7a5a00'; x.lineWidth = 5; x.beginPath(); x.moveTo(206, 118); x.lineTo(198, 66); x.lineTo(228, 88); x.lineTo(256, 48); x.lineTo(284, 88); x.lineTo(314, 66); x.lineTo(306, 118); x.closePath(); x.fill(); x.stroke(); },
+  au: x => ozFlag(x, WHITE, true),
+  nz: x => ozFlag(x, '#CC142B', false),
+  emu: x => { x.fillStyle = '#6a5140'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#7f9db4'; x.beginPath(); x.ellipse(256, 262, 178, 138, 0, 0, 7); x.fill(); const r = rng(12); x.lineCap = 'round'; for (let i = 0; i < 420; i++) { const a = r() * 6.283, d = 150 + r() * 130, px = 256 + Math.cos(a) * d, py = 256 + Math.sin(a) * d; x.strokeStyle = r() < 0.5 ? 'rgba(40,28,22,0.75)' : 'rgba(120,94,74,0.7)'; x.lineWidth = 6; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(a) * 26, py + Math.sin(a) * 26 + 8); x.stroke(); } x.fillStyle = '#241a18'; x.beginPath(); x.ellipse(256, 30, 190, 74, 0, 0, 7); x.fill(); },
   snow: x => { x.fillStyle = '#f4f8ff'; x.fillRect(0, 0, 512, 512); },
 };
 const FLAGC = {};
@@ -195,8 +201,8 @@ export function flagCanvas(code) {
   const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
   (FLAG_DRAW[code] || FLAG_DRAW.snow)(x); return (FLAGC[code] = c);
 }
-export const KEYC = { li: '#0B3B9E', ye: '#CE1126', eg: '#CE1126', ch: '#D52B1E', be: '#C8A400', ma: '#14327a', de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', nl: '#21468B', br: '#009739', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
-export const NAMES = { li: 'LIECHTENSTEIN', ye: 'YEMEN', eg: 'EGYPT', ch: 'SWITZERLAND', be: 'BELGIUM', ma: 'MASSACHUSETTS', de: 'GERMANY', jp: 'JAPAN', it: 'ITALY', fr: 'FRANCE', lv: 'LATVIA', ee: 'ESTONIA', tr: 'TURKEY', fi: 'FINLAND', no: 'NORWAY', dk: 'DENMARK', is: 'ICELAND', se: 'SWEDEN', ca: 'CANADA', us: 'USA', en: 'ENGLAND', uk: 'UK', sco: 'SCOTLAND', ua: 'UKRAINE', pl: 'POLAND', at: 'AUSTRIA', nl: 'NETHERLANDS', br: 'BRAZIL', es: 'SPAIN', mx: 'MEXICO', santa: 'SANTA', santag: 'SANTA', krampus: 'KRAMPUS', cat: 'YULE CAT', mouse: 'MOUSE', swallow: 'SWALLOW', jackdaw: 'JACKDAW' };
+export const KEYC = { au: '#012169', nz: '#B01024', emu: '#4a382c', li: '#0B3B9E', ye: '#CE1126', eg: '#CE1126', ch: '#D52B1E', be: '#C8A400', ma: '#14327a', de: '#E0262E', jp: '#C8102E', it: '#109A4F', fr: '#2156B0', lv: '#9E3039', ee: '#0072CE', tr: '#E30A17', fi: '#003580', no: '#BA0C2F', dk: '#C8102E', is: '#02529C', se: '#006AA7', ca: '#D52B1E', us: '#3C3B6E', en: '#CE1124', uk: '#012169', sco: '#0065BD', ua: '#0057B7', pl: '#DC143C', at: '#C8102E', nl: '#21468B', br: '#009739', es: '#C60B1E', mx: '#006847', santa: '#D6262E', santag: '#2E8B3E', krampus: '#80512e', cat: '#4a4858', mouse: '#7a7a86', swallow: '#22336e', jackdaw: '#2a2a30' };
+export const NAMES = { au: 'AUSTRALIA', nz: 'NEW ZEALAND', emu: 'EMU', li: 'LIECHTENSTEIN', ye: 'YEMEN', eg: 'EGYPT', ch: 'SWITZERLAND', be: 'BELGIUM', ma: 'MASSACHUSETTS', de: 'GERMANY', jp: 'JAPAN', it: 'ITALY', fr: 'FRANCE', lv: 'LATVIA', ee: 'ESTONIA', tr: 'TURKEY', fi: 'FINLAND', no: 'NORWAY', dk: 'DENMARK', is: 'ICELAND', se: 'SWEDEN', ca: 'CANADA', us: 'USA', en: 'ENGLAND', uk: 'UK', sco: 'SCOTLAND', ua: 'UKRAINE', pl: 'POLAND', at: 'AUSTRIA', nl: 'NETHERLANDS', br: 'BRAZIL', es: 'SPAIN', mx: 'MEXICO', santa: 'SANTA', santag: 'SANTA', krampus: 'KRAMPUS', cat: 'YULE CAT', mouse: 'MOUSE', swallow: 'SWALLOW', jackdaw: 'JACKDAW' };
 
 // ------------------------------------------------------------ balls
 function ballGeo() { const g = new THREE.SphereGeometry(1, 72, 54); const p = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) * 0.5 + 0.5, p.getY(i) * 0.5 + 0.5); return g; }

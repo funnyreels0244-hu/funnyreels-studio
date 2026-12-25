@@ -1,0 +1,212 @@
+{
+ "title": "THE WAR AGAINST BIRDS",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 11
+ },
+ "cast": {
+  "au": {
+   "ref": "us",
+   "flag": "au",
+   "name": "AUSTRALIA",
+   "voice": "designed:au"
+  },
+  "gun": {
+   "ref": "us",
+   "flag": "au",
+   "name": "SOLDIER",
+   "voice": "designed:gun"
+  },
+  "pm": {
+   "ref": "us",
+   "flag": "au",
+   "name": "THE BOSS",
+   "voice": "designed:pm"
+  },
+  "nz": {
+   "ref": "us",
+   "flag": "nz",
+   "name": "NEW ZEALAND",
+   "voice": "designed:nz"
+  },
+  "em": {
+   "ref": "us",
+   "flag": "emu",
+   "name": "EMU GENERAL",
+   "voice": "designed:em"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "wheat field chase, office, gun line, truck chase, fence with new zealand, night camp, medal parade, coat of arms, back to the chase"
+ },
+ "lines": [
+  {
+   "who": "au",
+   "text": "Send the ARMY! The BIRDS are winning!",
+   "tts": "send the army! the birds are winning!"
+  },
+  {
+   "who": "pm",
+   "text": "...did you say BIRDS?",
+   "tts": "...did you say birds?"
+  },
+  {
+   "who": "au",
+   "text": "BIG ones!",
+   "tts": "big ones!"
+  },
+  {
+   "who": "pm",
+   "text": "Fine. Take the MACHINE GUNS.",
+   "tts": "fine. take the machine guns."
+  },
+  {
+   "who": "au",
+   "text": "Ten THOUSAND bullets. This ends today.",
+   "tts": "ten thousand bullets. this ends today."
+  },
+  {
+   "who": "gun",
+   "text": "FIRE!",
+   "tts": "fire!"
+  },
+  {
+   "who": "gun",
+   "text": "...it's stuck.",
+   "tts": "...it's stuck."
+  },
+  {
+   "who": "em",
+   "text": "Scatter.",
+   "tts": "scatter."
+  },
+  {
+   "who": "au",
+   "text": "They have a GENERAL?!",
+   "tts": "they have a general?!"
+  },
+  {
+   "who": "au",
+   "text": "Put the gun on the TRUCK!",
+   "tts": "put the gun on the truck!"
+  },
+  {
+   "who": "gun",
+   "text": "Go FASTER!",
+   "tts": "go faster!"
+  },
+  {
+   "who": "au",
+   "text": "This IS faster!",
+   "tts": "this is faster!"
+  },
+  {
+   "who": "em",
+   "text": "Evening.",
+   "tts": "evening."
+  },
+  {
+   "who": "gun",
+   "text": "Did that bird just say EVENING?",
+   "tts": "did that bird just say evening?"
+  },
+  {
+   "who": "nz",
+   "text": "Mate. Are you losing to CHICKENS?",
+   "tts": "mate. are you losing to chickens?"
+  },
+  {
+   "who": "au",
+   "text": "They're EMUS!",
+   "tts": "they're emus!"
+  },
+  {
+   "who": "nz",
+   "text": "...so, big chickens.",
+   "tts": "...so, big chickens."
+  },
+  {
+   "who": "gun",
+   "text": "They're faster than us. They're smarter than us.",
+   "tts": "they're faster than us. they're smarter than us."
+  },
+  {
+   "who": "au",
+   "text": "And they're built like TANKS!",
+   "tts": "and they're built like tanks!"
+  },
+  {
+   "who": "pm",
+   "text": "Report! Who is WINNING?",
+   "tts": "report! who is winning?"
+  },
+  {
+   "who": "gun",
+   "text": "...the chickens, sir.",
+   "tts": "...the chickens, sir."
+  },
+  {
+   "who": "pm",
+   "text": "Come HOME.",
+   "tts": "come home."
+  },
+  {
+   "who": "au",
+   "text": "Do we at least get MEDALS?",
+   "tts": "do we at least get medals?"
+  },
+  {
+   "who": "pm",
+   "text": "The medals go to the BIRDS.",
+   "tts": "the medals go to the birds."
+  },
+  {
+   "who": "em",
+   "text": "It was a team effort.",
+   "tts": "it was a team effort."
+  },
+  {
+   "who": "nz",
+   "text": "So the birds WON?",
+   "tts": "so the birds won?"
+  },
+  {
+   "who": "au",
+   "text": "We call it a DRAW.",
+   "tts": "we call it a draw."
+  },
+  {
+   "who": "nz",
+   "text": "It gets worse. Look at your coat of ARMS.",
+   "tts": "it gets worse. look at your coat of arms."
+  },
+  {
+   "who": "au",
+   "text": "...no.",
+   "tts": "...no."
+  },
+  {
+   "who": "em",
+   "text": "Evening.",
+   "tts": "evening."
+  }
+ ],
+ "captions": {
+  "youtube": "in 1932 australia sent soldiers with machine guns to stop the emus eating the wheat. the emus had a plan\nai voices\n#countryballs #australia #shorts",
+  "instagram": "australia really sent the army after emus in 1932. the gun jammed, the truck couldn't catch them, and a politician said the birds should get the medals\nai voices\n#countryballs #australia #emuwar",
+  "tiktok": "australia sent the army after the emus. the emus had a general. ai voices #countryballs #australia #emuwar #storytime"
+ },
+ "yt_title": "Australia Lost a War to Birds",
+ "first_comment": "emus or the army?",
+ "facts": [
+  "2 Nov 1932: the Australian army went after about 20,000 emus eating the wheat near Campion, Western Australia, with two Lewis machine guns and 10,000 rounds (National Geographic; Mental Floss; Scientific American)",
+  "the gun jammed in the ambush (National Geographic; Scientific American; The Collector)",
+  "an army observer said every mob had a leader, a big black-plumed bird about six feet tall that kept watch (Scientific American; Wikipedia citing the 1932 papers)",
+  "a gun was put on a truck; it could not catch the birds and the ride was too rough to shoot (Australian Geographic; Mental Floss; The Collector)",
+  "Major Meredith: emus could face machine guns with the invulnerability of tanks (National Geographic; Scientific American)",
+  "asked about medals, politician A.E. Green said they should go to the emus, who had won every round so far (Australian Geographic; Scientific American)",
+  "the soldiers were pulled out on 8 Nov, came back, and were recalled for good on 10 Dec; the emus stayed (Wikipedia; National Geographic). Birds did die (the major claimed 986, historians doubt it): we show none and never say none were hurt",
+  "the emu has held up Australia's coat of arms since 1908 (Parliament of Australia; pmc.gov.au)"
+ ]
+}
