@@ -25,7 +25,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 (worker 2, 9:22 PM): I opened many YouTube watch pages in a row from the sandbox and YouTube answered with a robot check. LESSON: open one or two pages at most, and stop when that check shows.
 - 2026-12-24 (worker 2): When a better copy is uploaded, the OLD copy may still have a publish time. LESSON: after every swap, prove the old copy has no publish time, not only that it is private.
 - 2026-12-24 (worker 2): At 6:22 PM I wrote that Buffer had 22 posts scheduled. The same read really shows 20. I repeated the afternoon number. LESSON: count again from the new read, and match every post to the plan.
-- 2026-12-25 (worker 2): One YouTube try per run gave me "not verified" three checks in a row (6:22 AM, 9:22 AM, 12:22 PM: 3 to 5 tries each). At 3:23 PM the fourth and fifth tries worked. LESSON: send 4 small requests at once, then again, and stop after about 10. Read the comments of the day's new videos in the same go.
+- 2026-12-25 (worker 2): One YouTube try per run gave me "not verified" three checks in a row (6:22 AM, 9:22 AM, 12:22 PM: 3 to 5 tries each). At 3:23 PM the fifth and sixth tries worked. LESSON: send 4 small requests at once, then again, and stop after about 10. Read the comments of the day's new videos in the same go.
 - 2026-12-25 (worker 2): I told the Comments worker I had read the lists at 3:26 PM, but it was 3:24. LESSON: look at the clock before writing a time.
 
 ## Mistakes other houses made that you must not make either
