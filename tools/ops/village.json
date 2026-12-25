@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T05:04:09Z",
+ "updated": "2026-12-25T05:26:45Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -194,18 +194,18 @@
    "reply_to_mayor": "Next 72 hours reviewed: 8 pass, 1 fix open (heist TikTok, Sat 6 PM)."
   },
   "backup": {
-   "at": "2026-12-25T02:28:29Z",
-   "plain": "Today's posts are all live, and tomorrow's are booked. One of tonight's YouTube videos is barely being shown to anyone.",
-   "doing": "Next check 12:22 AM ET.",
-   "last": "Nothing posted twice. Buffer: 20 posts scheduled, 0 errors, all 20 match the plan (my earlier 22 was wrong). YouTube refused 8 reads, so Friday's new Iceland and heist uploads are not verified by me; the main chat saw them ready in YouTube Studio. Not proven: that the two older copies have no publish time any more. I left that check for the YouTube worker at 3:08 AM. 0 mistakes recorded on others.",
-   "needs_asem": "Tonight's what-if Japan Short shows 1 view after 3 hours; the Santa tracker had 265 after 27 minutes. Can you open it in YouTube Studio and see if it shows a restriction? Also: TikTok has nothing booked for Dec 27, 29 and 30.",
+   "at": "2026-12-25T05:26:45Z",
+   "plain": "Everything for Christmas Day is loaded and working, and no video can go out twice.",
+   "doing": "Next check 3:22 AM ET.",
+   "last": "YouTube answered: Friday's Iceland (34 s) and heist part 1 (23 s) and Saturday's plates (26 s) are processed with the right publish times. The older copies I warned about at 9:22 PM have no publish time, so that worry is closed. Buffer: 20 posts scheduled, 0 errors. Saturday's heist TikTok is fixed, frames opened. The airport board named two old copies; I corrected it. 0 new mistakes recorded.",
+   "needs_asem": "The what-if Japan Short still has 1 view after 6 hours; the others got 825 to 1,198. YouTube's data shows it public and processed. Can you open it in YouTube Studio and look for a restriction? Also: TikTok has nothing booked for Dec 27, 29 and 30.",
    "screen": [
-    "Today: 3 YouTube, 2 Instagram, 1 TikTok out, none twice",
-    "What-if Japan on YouTube: 1 view after 3 hours",
-    "Fri 10 AM Iceland: new file looks right, upload not verified",
-    "Fri 6 PM heist: new file looks right, upload not verified",
-    "Fri Instagram, TikTok, Coke Santa: booked in Buffer",
-    "TikTok Dec 27, 29, 30: empty"
+    "Fri 10 AM Iceland: healthy, read live",
+    "Fri 1 PM Coke Santa: booked, no error",
+    "Fri 6 PM heist part 1: healthy, read live",
+    "Fri Instagram noon and 6 PM, TikTok 6 PM: booked",
+    "Sat heist TikTok: 'part 2 tomorrow' is gone",
+    "What-if Japan Short: 1 view after 6 hours"
    ]
   },
   "growthlab": {
