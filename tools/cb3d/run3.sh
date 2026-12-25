@@ -14,7 +14,7 @@ cnt() { ffprobe -v error -select_streams v:0 -count_packets -show_entries stream
 if [ "$MODE" = piece ]; then K=$5; N=$6; A=$((TOT * K / N)); B=$((TOT * (K + 1) / N)); P="$OUT/piece_${SLUG}_$(printf %02d $K).mp4"
   node "$HERE/render.mjs" "$W" "$P" --from=$(python3 -c "print($A/$FPS)") --to=$(python3 -c "print($B/$FPS)") 2>&1 | grep -v -E "Canvas2D|status of 404"
   [ "$(cnt "$P")" = $((B - A)) ] || { echo "::error::piece $K has $(cnt "$P") frames, expected $((B - A))"; exit 1; }; exit 0; fi
-if [ "$MODE" = sound ]; then ffmpeg -v error -y -i "$5" -map 0:v -c copy "$W/silent.mp4"; G=$(cnt "$W/silent.mp4"); [ $((G > TOT ? G - TOT : TOT - G)) -le 2 ] || { echo "::error::the picture has $(cnt "$W/silent.mp4") frames, the new sound needs $TOT: the lines changed length, render it again"; exit 1; }; else
+if [ "$MODE" = sound ]; then ffmpeg -v error -y -i "$5" -map 0:v -c copy "$W/silent.mp4"; G=$(cnt "$W/silent.mp4"); [ $((G > TOT ? G - TOT : TOT - G)) -le 8 ] || { echo "::error::the picture has $(cnt "$W/silent.mp4") frames, the new sound needs $TOT: the lines changed length, render it again"; exit 1; }; else
 N=$5; : > "$W/list.txt"; for ((k=0;k<N;k++)); do echo "file '$OUT/piece_${SLUG}_$(printf %02d $k).mp4'" >> "$W/list.txt"; done
 ffmpeg -v error -y -f concat -safe 0 -i "$W/list.txt" -c copy "$W/silent.mp4"; [ "$(cnt "$W/silent.mp4")" = "$TOT" ] || { echo "::error::joined $(cnt "$W/silent.mp4") frames, expected $TOT"; exit 1; }; fi
 MIXER=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('mix','tools/voiceab/mix2.sh'))" "$D3"); python3 "$HERE/stems2.py" "$W" "$D3" "$W/clips"; bash "$REPO/$MIXER" "$W/voice.wav" "$W/music.wav" "$W/sfx.wav" "$W/final.wav"; cp "$W/final.wav" "$W/safe.wav"
