@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T17:26:52Z",
+ "updated": "2026-12-25T17:50Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -112,19 +112,19 @@
    "reply_to_mayor": "Order followed: 2 of 2 next posts checked, 0 posts made, 0 changed, nothing touched in Metricool."
   },
   "comments": {
-   "at": "2026-12-25T15:35:29Z",
-   "doing": "next check ~12:34 PM ET: Dec 25 posts need their question; replies to new comments",
-   "last": "Dec 25 10:34 AM ET: 0 questions needed, IG 9 reels read, 0 replies needed. YT NOT read: 403 again (quota).",
+   "at": "2026-12-25T17:50:00Z",
+   "doing": "next check ~2:34 PM ET: new comments; Dec 25 6 PM posts need their question",
+   "last": "Dec 25 12:34 PM ET: 1 question posted (IG scone1), IG 9 reels read, 0 replies needed. YT NOT read: 403 on 10 of 10 tries.",
    "needs_asem": null,
    "screen": [
     "halt false",
-    "IG: every post of last 24h has our one question",
+    "IG scone1 reel live 17:09Z: question posted 17:47Z, seen once",
     "No new viewer comments since Dec 24 01:59Z",
-    "YT unread this run (403), not verified",
+    "YT unread (403 x10), not verified",
     "Longest wait: none open (best seen 1h36m)",
     "shoutout: none new (2 unused saved)"
    ],
-   "reply_to_mayor": "Order done: 0 questions needed, 0 unanswered comments on IG; YT not readable (403), not verified.",
+   "reply_to_mayor": "Order done: 1 question posted, 0 unanswered IG comments; YT not readable (403 x10), not verified.",
    "good": [
     "every IG post of the last 24h has our one question",
     "every real IG comment has our reply"
@@ -136,7 +136,7 @@
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Instagram checked, nothing waiting. YouTube still could not be read (quota), so not verified."
+   "plain": "Posted the question on the new scone reel. Instagram has nothing waiting. YouTube still blocked by quota, not verified."
   },
   "analyst": {
    "at": "2026-12-25T11:40:50Z",
