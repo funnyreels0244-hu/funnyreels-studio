@@ -1,0 +1,40 @@
+{
+ "scores": {
+  "first_2_seconds_hook": 8.5,
+  "art_and_visual_quality": 8.8,
+  "faces_and_emotion": 9.0,
+  "readability_on_phone": 8.5,
+  "motion_and_camera": 8.8,
+  "voices_natural_and_energetic": 8.8,
+  "comedy_and_story": 9.2,
+  "ending_and_loop": 8.7,
+  "overall": 8.8
+ },
+ "would_you_keep_watching_after_2s": "yes - The instant conflict between Belgium and USA over French Fries creates immediate curiosity and sets up the joke right away.",
+ "fix": [
+  {
+   "rank": 1,
+   "time": "0:45",
+   "problem": "The text box 'TRUE: UNIVERSITY OF LIEGE, BELGIUM' is placed very high near the top edge, risking cutoff on devices with camera notches.",
+   "fix": "Nudge top educational fact boxes down 5-10% to ensure safe margin from top screen edges.",
+   "hurts_views": "med"
+  },
+  {
+   "rank": 2,
+   "time": "0:25",
+   "problem": "UK's entry cut feels slightly sudden during camera pan across the North Sea.",
+   "fix": "Add a slight camera glide sound effect or brief slide motion so the shift to the UK feels more seamless.",
+   "hurts_views": "low"
+  }
+ ],
+ "keep": [
+  "Great dynamic camera tracking on 3D map background between different European and American countryballs.",
+  "Hilarious escalation in story from French Fries to Freedom Fries, Fry Museum, Belgian historians, and ultimate Peruvian twist.",
+  "Very distinct regional voice accents and expressive eye animations on countryballs.",
+  "High-contrast, bold yellow captions that are super easy to read on mobile."
+ ],
+ "one_sentence_verdict": "An exceptionally well-crafted, fast-paced Countryballs short with accurate historical trivia, great accents, and punchy visual comedy.",
+ "model_used": "gemini-3.5-flash",
+ "passed": false,
+ "model": "gemini-3.5-flash"
+}
