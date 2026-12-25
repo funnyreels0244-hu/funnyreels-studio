@@ -47,6 +47,7 @@ function drawLineBubble(t, sh) {
   const i = c.lineAt(t); if (i < 0) return;
   const l = L[i]; if (t > l.end + 0.6) return; if (i + 1 < L.length && t >= L[i + 1].start - 0.05) return;
   if (sh.noBubble && sh.noBubble.includes(i)) return;
+  if (EP.motion === 3 && sh.t0 > l.end - 0.08) return;   // the last line's bubble never hangs over into the next picture
   const ch = c.balls[l.who]; const on = ch && ch.root.visible;
   if (!on && t > l.end + 0.05) return;
   const o = { wt: l.wt.map(w => l.start + w), size: 58, ...(EP.bubble ? EP.bubble(i, sh, t) || {} : {}) };
