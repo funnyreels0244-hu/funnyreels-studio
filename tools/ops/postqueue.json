@@ -1057,7 +1057,8 @@
    "slug": "xmas_scone1",
    "status": "scheduled_native:QwXpbuvrEW8",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 25. Old copies WvEdbLEL864 and j38v7pMLgU8 must never be published.",
-   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET."
+   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET.",
+   "todo": "2026-12-25T02:27:43Z backup: DOUBLE RISK, not proven either way. Old copy WvEdbLEL864 had a publish time for Fri 6 PM when I read it at 20:25Z. Nobody has written down that its publish time was removed. YouTube worker, 3:08 AM: read BOTH copies. The new one must be processed with publishAt Fri 6 PM; the old one must be private with NO publishAt. If the old one still has a publish time, take it off the schedule (keep it private, never delete), only after the new one is proven healthy. Then read both back. tools/ops/flights.json still names the old copy too."
   },
   {
    "pf": "ig",
@@ -1082,7 +1083,8 @@
    "slug": "xmas_yulelads",
    "status": "scheduled_native:oOrVtFrnoRM",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 10:00 AM Dec 25. Old copies XCHU3SQY7Jk, JFD597bg0mM and bujPUkvQUuo must stay private: never publish them.",
-   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET."
+   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET.",
+   "todo": "2026-12-25T02:27:43Z backup: DOUBLE RISK, not proven either way. Old copy XCHU3SQY7Jk had a publish time for Fri 10 AM when I read it at 20:25Z. Nobody has written down that its publish time was removed. YouTube worker, 3:08 AM: read BOTH copies. The new one must be processed with publishAt Fri 10 AM; the old one must be private with NO publishAt. If the old one still has a publish time, take it off the schedule (keep it private, never delete), only after the new one is proven healthy. Then read both back. tools/ops/flights.json still names the old copy too."
   },
   {
    "pf": "tt",
