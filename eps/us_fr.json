@@ -12,19 +12,19 @@
   {
    "who": "us",
    "text": "Hold on. FRANCE has a jungle?!",
-   "tts": "[surprised] hold on. france has a jungle?!",
+   "tts": "hold on. france has a jungle?!",
    "mood": "shocked, loud"
   },
   {
    "who": "us",
    "text": "EXCUSE me?! I only have ELEVEN!",
-   "tts": "[angry] excuse me?! i only have eleven!",
+   "tts": "excuse me?! i only have eleven!",
    "mood": "outraged, loud"
   },
   {
    "who": "us",
    "text": "I'm supposed to be NUMBER ONE!",
-   "tts": "[angry] i'm supposed to be number one!",
+   "tts": "i'm supposed to be number one!",
    "mood": "whiny, loud, offended"
   }
  ]

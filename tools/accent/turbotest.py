@@ -25,19 +25,19 @@ def phon(f):
 def words(f): return " ".join(s.text.strip() for s in asr.transcribe(f, language="en", beam_size=5)[0])
 R = {}
 for w in T["refs"]: R[f"ref_{w}"] = {"phon": phon(f"/tmp/refs/acc_{w}.wav"), "heard": words(f"/tmp/refs/acc_{w}.wav")}
-def run(m, tag, texts, kw):
+def run(m, tag, texts, kw, lang=False):
+    if tag not in T["variants"]: return
     sig = inspect.signature(m.generate).parameters
     for i, l in enumerate(T["lines"]):
         for k in range(TK):
             torch.manual_seed(100 * i + 7 * k + 3); t0 = time.time()
-            try: a = m.generate(l[texts], audio_prompt_path=f"/tmp/refs/acc_{l['who']}.wav", **{a: b for a, b in kw(k).items() if a in sig}).squeeze().cpu().numpy().astype(np.float32)
+            try: a = m.generate(l[texts], audio_prompt_path=f"/tmp/refs/acc_{l['who']}.wav", **{a: b for a, b in {**kw(k), **({"language_id": l["lang"]} if lang else {})}.items() if a in sig}).squeeze().cpu().numpy().astype(np.float32)
             except Exception as e: print("fail", tag, i, k, repr(e)[:160]); continue
             f = f"{O}/{tag}_{i}_{k}.wav"; sf.write(f, a, m.sr); R[f"{tag}_{i}_{k}"] = {"want": l["plain"], "heard": words(f), "phon": phon(f), "s": round(len(a) / m.sr, 2), "cpu": round(time.time() - t0)}
             print(f"{tag}_{i}_{k}", R[f"{tag}_{i}_{k}"], flush=True); json.dump(R, open(f"{O}/report.json", "w"), ensure_ascii=False, indent=1)
 from chatterbox.tts_turbo import ChatterboxTurboTTS
-m = ChatterboxTurboTTS.from_pretrained(device="cpu")
-run(m, "tspell", "spell", lambda k: {"temperature": [.85, .95, 1.0][k % 3]}); run(m, "tplain", "tagged", lambda k: {"temperature": [.85, .95, 1.0][k % 3]}); del m
+m = ChatterboxTurboTTS.from_pretrained(device="cpu"); t3 = lambda k: {"temperature": [.85, .95, 1.0][k % 3]}
+run(m, "tspell", "spell", t3); run(m, "tplain", "plain", t3); del m
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-run(m, "mspell", "spell_notag", lambda k: {"language_id": "en", "exaggeration": [.8, 1.0, .65][k % 3], "cfg_weight": [.4, .3, .5][k % 3]})
-run(m, "mde", "spell_notag", lambda k: {"language_id": "de", "exaggeration": [.7, .9, .6][k % 3], "cfg_weight": [.5, .4, .3][k % 3]})
+m = ChatterboxMultilingualTTS.from_pretrained(device="cpu"); ex = lambda k: {"exaggeration": [.8, 1.0, .65][k % 3], "cfg_weight": [.5, .4, .3][k % 3]}
+run(m, "mnat", "plain", ex, True); run(m, "mnatsp", "spell", ex, True)
