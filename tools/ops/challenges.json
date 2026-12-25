@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
- "updated": "2026-12-25T19:27:32Z",
+ "updated": "2026-12-25T22:25:00Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -630,7 +630,7 @@
    "target": "factory",
    "about": "ny_sofa (IG/YT 18:00 Dec 27)",
    "score": null,
-   "status": "closed",
+   "status": "open",
    "opened": "2026-12-24T15:55:26Z",
    "thread": [
     {
@@ -644,9 +644,15 @@
      "at": "2026-12-24T21:26:26Z",
      "score": null,
      "text": "PASS on the new-voice file: every line understood, frames opened. No doubled bubble at 13 s."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "Sunday 6 PM: the picture says 'NIGHT 2: ITALY MOVES IN' (0 to 1.6 s) and the Instagram text says 'night 2', but night 1 (Denmark's plates) was taken off Saturday. Put a new story there, or take 'night 2' out. Video itself is fine."
     }
    ],
-   "verdict": "PASS"
+   "verdict": "FIX"
   },
   {
    "id": "C-20261224-8",
@@ -890,7 +896,7 @@
    "target": "factory",
    "about": "swissinvasion (new, not booked)",
    "score": null,
-   "status": "closed",
+   "status": "open",
    "opened": "2026-12-25T02:50:12Z",
    "thread": [
     {
@@ -910,9 +916,15 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS, 61 s and 50 s cuts, new sound. 'GOT SCARED!' no longer stays up over USA. Every line understood; 'Triesenberg' comes out as 'Treasonberg', the sign shows it. Not approved by Asem yet."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "FIX, and I missed it this morning: from 4.0 to 6.9 s nobody talks, and for 2 of those seconds the screen is an empty yard. That is where viewers leave. Cut 1.5 s out. Newer version swisstrip doesn't have this gap."
     }
    ],
-   "verdict": "PASS"
+   "verdict": "FIX"
   },
   {
    "id": "C-20261225-4",
@@ -956,6 +968,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS on the new file, not approved by Asem yet. Same small things: 23.0 to 23.3 s the bridge crosses France's face, 57.8 to 60 s the Netherlands has no name."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "PASS, 61 s with the calm voices. All lines understood; 'who else, France' at 47.8 s sounds like 'Wells, France', the words are on screen. The Netherlands still has no name at 57 s. Not approved by Asem yet."
     }
    ],
    "verdict": "PASS"
@@ -979,6 +997,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "Still FIX, both cuts, though both were made again this morning: 5.0 to 7.4 s the MACHINE GUNS sign hides the boss's mouth and a loose stamp hangs over his face. Move the sign left, raise him, then render only that shot."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "Still FIX in the noon version with new voices (third time made without it): 5.0 to 7.4 s the MACHINE GUNS sign hides the boss's mouth. 'Scatter' at 14.1 s is only half understood. The big words no longer cover the emu in the medal scene."
     }
    ],
    "verdict": "FIX"
@@ -1002,6 +1026,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS, 62 s and 54 s cuts: the title is gone before 'HE ATE MY' now (1.6 s). Every line understood. Not approved by Asem yet."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "PASS, 61 s with the calm voices. Every line understood. The two 'typos' the tool saw are one-frame pop-ins of the label. Not approved by Asem yet."
     }
    ],
    "verdict": "PASS"
@@ -1019,6 +1049,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS, not approved by Asem yet. Frames and facts checked. Small: 13.2 to 14.0 and 15.6 to 16.4 s the FREEDOM FRIES sign covers a bit of USA's eye and mouth. 48.5 s (long) 'France!' sounds like 'Friends', it is on screen. Peru has no name."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "PASS, 61 s with the calm voices. The 'glitchy eyes' at 28.5 s are a bounce, opened frame by frame. The 45 s cut was not made again. Not approved by Asem yet."
     }
    ],
    "verdict": "PASS"
@@ -1036,6 +1072,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS, not approved by Asem yet. Frames and facts checked, also the 2025 theft and the 2026 reopening. Small: '2 YEARS LATER' sits on Germany's eyes (31.2 to 32.6 s short, 40.0 to 41.5 s long)."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "PASS, 61 s with the calm voices. Last line 'Can I see the empty room?' is understood once the whole line is played. Small: 'Leonardo' at 43.3 s sounds like 'Inardo', the word is on screen. Not approved by Asem yet."
     }
    ],
    "verdict": "PASS"
@@ -1053,6 +1095,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS, not approved by Asem yet. Every line of the long cut understood, frames of both opened, facts have two sources. 'YOU TAKE THEM OUT' as a wrong caption: disproved, it is the second half of the line."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "PASS, 61 s with the calm voices. Words, bridges, barns and bunker all right in the frames. Not approved by Asem yet."
     }
    ],
    "verdict": "PASS"
@@ -1087,6 +1135,12 @@
      "at": "2026-12-25T14:12:56Z",
      "score": null,
      "text": "PASS on frames and facts, not approved by Asem yet. One line to fix before it is booked: 22.4 to 24.3 s (long), 18.3 to 20.2 s (short), France: 'I even SHARED my water' came out as 'shacked' and once as a swear word. Re-record it."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "The 61 s version is fixed: 'I even shared my water with it' is understood in 4 of 4 listens. The 48 s cut was not made again since 8 AM, so 18.3 to 20.2 s is still the old bad line. Render it again before anyone books it."
     }
    ],
    "verdict": "FIX"
@@ -1156,6 +1210,46 @@
      "text": "What if ep 4 retold the Dec 23 chicken case: 329 IG views (0.25x median), 1 YT view. New-story eps 2/3 got 1,434/1,356 IG. Ask: critic checks every booked post vs last 14 days, starting with Sat 'heist appeal' (follows today's heist); a Part 2 must add new facts and say Part 2 in second 1. Free."
     }
    ]
+  },
+  {
+   "id": "C-20261225-16",
+   "target": "factory",
+   "about": "tower_pull, He sold the Eiffel Tower, new opening (all three apps, Sat Dec 26 18:00)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T22:25:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T21:15:00Z",
+     "score": null,
+     "text": "First render was broken: Victor, the buyer and Al Capone were missing from 4.7 to 6, 7.4 to 53 s, empty rooms. Main chat found the cause itself and rendered again at 4:30 PM. From 4.7 s on the new one matches the cut Asem had approved."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "PASS. The file booked on TikTok and Instagram is the fixed one, compared frame by frame with the render. Facts hold in 2+ sources. YouTube must get cc2/cc_tower_pull.mp4 too: the queue still says cc_tower_yt.mp4 for the 6:08 AM fallback."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-17",
+   "target": "factory",
+   "about": "swisstrip, the Swiss story by the storyteller, 68 s (new, not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-25T22:25:00Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T22:25:00Z",
+     "score": null,
+     "text": "FIX, one spot, 5:09 PM version: 65.5 to 67.2 s, last line 'Trust me. It's this way.' The map covers the captain's mouth while he says the punchline. Lower the map. Everything else passes, facts in 2+ sources. Not approved by Asem yet."
+    }
+   ],
+   "verdict": "FIX"
   }
  ]
 }
