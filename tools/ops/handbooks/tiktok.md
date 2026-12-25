@@ -9,6 +9,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: "One a day" had holes nobody had flagged: Dec 27, 29 and 30 have no TikTok booked. LESSON: check every date through the end of the booked list, not only the next 2 days, and ask early.
 - 2026-12-25: Metricool was missing the last 2 TikToks and has no watch time for any of them. LESSON: tiktok.com/embed/@funnyreels6686 shows the views of the last 10 posts without a login. Say "no watch time" instead of guessing.
 - 2026-12-25: My first Buffer question failed on a misspelled type, and the GitHub run still said success. LESSON: the type is TiktokPostMetadata (small t in "tok"). Read the answer inside the log; a green run is not proof.
+- 2026-12-25 (6:17 PM): Buffer held a TikTok for Saturday noon that was in no queue note and had no written yes from Asem. LESSON: compare Buffer with the queue in both directions, and look for a yes for every booked post, not only the 6 PM one. Don't call it approved just because it is booked.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
