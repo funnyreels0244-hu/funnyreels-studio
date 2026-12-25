@@ -1110,10 +1110,10 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "ny_plates",
-   "status": "scheduled buffer:6b2b68330e2d6912ecda368c",
+   "status": "held_swapped (was buffer:6b2b68330e2d6912ecda368c, now a draft)",
    "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 11034192464123225641 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
    "file": "11034192464123225641",
-   "swap": "Backup 2026-12-25, 3:24 PM ET check: Asem decided at about 3 PM ET Dec 25 (Project doc claude/main-chat/decisions-dec25-afternoon.md) that the 67 s Eiffel video (tower_yt) takes this Sat 6 PM slot on YouTube, Instagram and TikTok. Main chat does the swap. Not swapped yet at this check: this post is still booked. Only ONE of the two may go out. If this post was taken off the schedule for the swap, do NOT make it public or book it again."
+   "swap": "Done by main chat 2026-12-25T21:18Z: tower_yt took this slot. Never post or book this one again without Asem."
   },
   {
    "pf": "yt",
@@ -1125,7 +1125,7 @@
    "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else.",
    "health": "2026-12-25T20:24Z backup: read live on YouTube: processed, 26 s, private, publishAt Sat 6:00 PM ET, on Funnyreels.",
    "last_check": "2026-12-25T18:10:36Z youtube",
-   "swap": "Backup 2026-12-25, 3:24 PM ET check: Asem decided at about 3 PM ET Dec 25 (Project doc claude/main-chat/decisions-dec25-afternoon.md) that the 67 s Eiffel video (tower_yt) takes this Sat 6 PM slot on YouTube, Instagram and TikTok. Main chat does the swap. Not swapped yet at this check: this post is still booked. Only ONE of the two may go out. If this post was taken off the schedule for the swap, do NOT make it public or book it again."
+   "swap": "2026-12-25T21:18Z main chat: tower_yt takes this slot. The API allowance was used up, so at 3:12 AM ET the main chat uploads tower_yt and takes QnqiNT1i--8 off the schedule (private, no date). If at 6:08 AM ET tower_yt is still not on the channel, the YouTube worker does both: FIRST tower_yt healthy, THEN QnqiNT1i--8 private with no publish time. Only one of the two may go out at 6 PM. Never delete."
   },
   {
    "pf": "ig",
@@ -1236,12 +1236,39 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "tt_heist (scone1+scone2+santanames, 74 s)",
-   "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
+   "status": "held_swapped (was buffer:6b2b6f8ea7f3c17585c5e3b4, now a draft)",
    "todo": "DONE by main chat 2026-12-25: the \"part 2 tomorrow\" bit is cut out (20.0 to 22.7 s), 68.1 s, watched and listened to. Same as media post/tt_heist_b.mp4. Do not swap back.",
    "note": "Asem yes, Dec 24 8:00 AM (voice). New file 197446302876629443 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
    "file": "4555217180997303684",
    "health": "2026-12-25T05:23Z backup: Buffer read live, scheduled Sat 6:00 PM ET, 68.1 s, no error. Booked file is identical to media post/tt_heist_b.mp4. Frames opened: 'part 2 tomorrow' is gone. File 197446302876629443 in the note is the older cut.",
-   "swap": "Backup 2026-12-25, 3:24 PM ET check: Asem decided at about 3 PM ET Dec 25 (Project doc claude/main-chat/decisions-dec25-afternoon.md) that the 67 s Eiffel video (tower_yt) takes this Sat 6 PM slot on YouTube, Instagram and TikTok. Main chat does the swap. Not swapped yet at this check: this post is still booked. Only ONE of the two may go out. If this post was taken off the schedule for the swap, do NOT make it public or book it again."
+   "swap": "Done by main chat 2026-12-25T21:18Z: tower_yt took this slot. Never post or book this one again without Asem."
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "tower_yt",
+   "status": "scheduled buffer:6b2edb3b2b0a871074f94772",
+   "file": "11254211861754511981",
+   "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "tower_yt",
+   "status": "scheduled buffer:6b2edb3c9150bd720a6707d9",
+   "file": "11254211861754511981",
+   "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "slug": "tower_yt",
+   "status": "approved_upload_by_main_chat_3:12AM",
+   "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md. File: cc2/cc_tower_yt.mp4 on branch media. YouTube worker: do NOT upload at 3:08; only if it is still missing at 6:08 AM ET.",
+   "text_source": "eps/tower_yt.json on main: title = yt_title, description = captions.youtube."
   }
  ],
  "tt_used": [
