@@ -72,7 +72,49 @@ def _own(name):   # our own crowd reactions (ooh, huh, what, aww, aah, gasp), ma
     return _OWN[name]
 
 
+_REAL = {}
+_ALIAS = {"whoosh": ("whoosh0", "whoosh1", "whoosh2", "whoosh3"), "crunch": ("crunch",), "r_ooh": ("r_ooh",), "r_aww": ("r_aww",), "r_aah": ("r_aah",), "r_huh": ("r_huh",), "r_what": ("r_what",), "r_gasp": ("r_gasp",)}
+_NEW = {"laugh": .3, "applause": .5, "glass": .8, "horn": .5, "knock": .8, "slurp": .7, "gulp": .7, "rooster": .5, "churchbell": .6, "can": .7, "pour": .5, "crow": .5, "sheep": .5, "moo": .5, "oink": .6, "creak": .5, "thunder": .7,
+        "flush": .5, "sneeze": .7, "cough2": .7, "snore": .5, "alarm": .4, "firework": .7, "siren": .35, "tick": .4, "hinge": .5, "scratch": .45, "camera": .6, "rimshot": .55, "cash": .5, "wave": .7}
+
+
+def _real(name):   # real CC0 recordings and effects chosen by a sound recognizer (make_real.py, sources in sfx_real_SOURCES.md)
+    if not _REAL:
+        import base64, io, json
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx_real.json")
+        for k, v in (json.load(open(p)) if os.path.exists(p) and not os.environ.get("OLD_SFX") else {"_": ""}).items():
+            if v:
+                a, sr = sf.read(io.BytesIO(base64.b64decode(v)), dtype="float32"); m = int(len(a) * SR / sr); _REAL[k] = np.interp(np.arange(m) * sr / SR, np.arange(len(a)), a).astype(np.float32)
+            else:
+                _REAL[k] = None
+    return _REAL.get(name)
+
+
+def _loud(y):   # loudest 80 ms, low rumble taken out, so a swap never gets louder or quieter than what the mix was built for
+    y = np.asarray(y, np.float64); y = y - lp(y, 0.03) if len(y) < 300000 else y; h = int(0.08 * SR); e = np.convolve(y * y, np.ones(h) / h, "same"); return float(np.sqrt(e.max()) + 1e-9)
+
+
+_MATCH = {}
+
+
 def make(name, seed=0):
+    if ":" in name:   # "moo:0.9" = only the first 0.9 seconds
+        name, d = name.split(":"); y = np.asarray(make(name, seed), np.float64)[:int(float(d) * SR)].copy(); k = min(len(y), int(0.12 * SR)); y[-k:] *= np.linspace(1, 0, k); return y
+    if name in _NEW and _real(name) is not None:
+        y = _real(name); return _NEW[name] * y / (np.max(np.abs(y)) + 1e-9)
+    if name in _ALIAS and _real(_ALIAS[name][0]) is not None:
+        k = _ALIAS[name][seed % len(_ALIAS[name])]; y = _real(k)
+        if name in ("whoosh", "r_ooh", "r_huh"): y = np.tanh(1.7 * y / np.max(np.abs(y)))   # rounder, so it can be as loud as the old one
+        if k not in _MATCH: _MATCH[k] = min(_loud(_make1(name, 1)) / _loud(y), 0.98 / float(np.max(np.abs(y))))
+        return _MATCH[k] * y
+    if name == "snap" and _real("whoosh2") is not None:   # quick zoom: a very short whoosh
+        y = _real("whoosh3"); m = int(len(y) / 2.1); y = np.interp(np.arange(m) * 2.1, np.arange(len(y)), y); return 0.4 * y / np.max(np.abs(y))
+    if name == "swish" and _real("whoosh3") is not None:
+        y = _real("whoosh3"); m = int(len(y) / 1.9); y = np.interp(np.arange(m) * 1.9, np.arange(len(y)), y); return 0.6 * y / np.max(np.abs(y))
+    return _make1(name, seed)
+
+
+def _make1(name, seed=0):
     if name.startswith("r_"):
         return _own(name)
     if name in _STINGS:   # Kenney CC0 music jingles, used as-is (music hits on the gag beats)
@@ -234,7 +276,19 @@ def _make(name, seed=0):
     raise ValueError(name)
 
 
+_BMATCH = {}
+
+
 def bed(name, dur, seed=0):
+    r = _real("bed_" + name)
+    if r is not None:   # a real recording, looped, at the loudness the old one had
+        n = int(dur * SR) + 1; a = int(seed * 137) % len(r); y = np.take(r, np.arange(a, a + n), mode="wrap").astype(np.float64)
+        if name not in _BMATCH: q = _bed(name, 2.0, 1); _BMATCH[name] = float(np.sqrt(np.mean(q ** 2)) / (np.sqrt(np.mean(r ** 2)) + 1e-9))
+        return _BMATCH[name] * y
+    return _bed(name, dur, seed)
+
+
+def _bed(name, dur, seed=0):
     rng = np.random.default_rng(seed)
     n = int(dur * SR) + 1
     t = np.arange(n) / SR
