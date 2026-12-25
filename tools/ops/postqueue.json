@@ -864,7 +864,7 @@
    "status": "scheduled_buffer:6b2b0af7e4cc67a486ccba69",
    "note": "was failed:metricool_account_limit (477806377); Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost. New file 5440325416635921767 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
    "by": "backup 2026-12-21T23:23:26Z",
-   "todo": "2026-12-24T22:15Z backup: the booked file still has the old Santa bones part (the judge vanishes at 34.9 to 36.2 s). The fixed part is ready: media cc2/cc_xmas_santabones.mp4, commit dd467f4, frames opened. Main chat rebuilds the cut with the new tree and Santa bones files before Fri 6 PM. If it isn't rebuilt, the booked file still goes out.",
+   "todo": "DONE, checked by backup 2026-12-25T00:00:32Z: the booked file is the rebuilt cut (same file as media post/tt_mon.mp4). Judge Finland stays on his bench, 'neither' is understood by the checker, 66 s, -14.1 LUFS. Nothing left to fix.",
    "file": "5440325416635921767"
   },
   {
@@ -1085,7 +1085,8 @@
    "status": "scheduled_native:XCHU3SQY7Jk",
    "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy JFD597bg0mM is PRIVATE on purpose: never publish it. Main chat is rendering a better copy tonight (the evidence board had no picture, two lines re-recorded). XCHU3SQY7Jk stays as the fallback until the new one shows Scheduled.",
    "health": "HEALTHY: read from the YouTube API by backup 2026-12-24T20:25Z: processed, 34 s, private, publishAt 10:00 AM ET Dec 25, right title and channel.",
-   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET."
+   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET.",
+   "todo": "2026-12-25T00:00:32Z backup: a better copy is still rendering. If it goes up, only ONE copy may have a publish time: first see the new one Scheduled and processed, then take XCHU3SQY7Jk off the schedule, before 10 AM Fri. YouTube worker: check at 3:08, 6:08 and 8:08 AM that exactly one copy is scheduled."
   },
   {
    "pf": "tt",
@@ -1230,7 +1231,7 @@
    "time": "18:00",
    "slug": "tt_heist (scone1+scone2+santanames, 74 s)",
    "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
-   "todo": "2026-12-24 backup: the France line at 9.1 to 10.2 s ('as France, I respect this') is hard to understand here too. When the new heist part 1 is ready, rebuild this cut with it. If it is not rebuilt, the booked file still goes out.",
+   "todo": "DONE, checked by backup 2026-12-25T00:00:32Z: the booked file is the rebuilt cut (same file as media post/tt_heist.mp4) with the re-recorded France line, 70.5 s. Small: it says 'part 2 tomorrow' and part 2 follows right away.",
    "note": "Asem yes, Dec 24 8:00 AM (voice). New file 197446302876629443 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
    "file": "197446302876629443"
   }
