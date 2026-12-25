@@ -1,0 +1,1121 @@
+{
+ "slug": "whosefries_long",
+ "seconds": 64.3,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 0.0,
+   "to": 1.2,
+   "line": 0,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 3.2,
+   "to": 4.1,
+   "line": 2,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 5.4,
+   "to": 6.3,
+   "line": 4,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 9.0,
+   "to": 10.4,
+   "line": 6,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 13.0,
+   "to": 13.5,
+   "line": null,
+   "problem": "The trivia text at the top of the screen is cut off on both sides, reading 'NGRESS REALLY DID IT, 20' instead of 'CONGRESS REALLY DID IT, 2003'.",
+   "fix": "Scale down the text or adjust margins to ensure the full sentence fits inside the safe area.",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 16.6,
+   "to": 18.1,
+   "line": 11,
+   "problem": "the voice says it unclearly: \"okay, okay! they're belgian!\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 18.7,
+   "to": 19.4,
+   "line": 12,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.5,
+   "to": 21.7,
+   "line": 14,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 22.2,
+   "to": 24.3,
+   "line": 15,
+   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: French",
+   "fix": "new BRITAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 26.7,
+   "to": 27.7,
+   "line": 17,
+   "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: French",
+   "fix": "new BRITAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 29.1,
+   "to": 30.3,
+   "line": 19,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 31.0,
+   "to": 32.2,
+   "line": 20,
+   "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: French",
+   "fix": "new NETHERLANDS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 33.1,
+   "to": 35.0,
+   "line": 22,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 36.5,
+   "to": 37.0,
+   "line": null,
+   "problem": "USA's cowboy hat is detached and floating at the very top edge of the frame instead of sitting on USA's head.",
+   "fix": "Parent and snap the cowboy hat properly to the top of USA's ball model.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 36.7,
+   "to": 38.7,
+   "line": 24,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 42.6,
+   "to": 43.8,
+   "line": 26,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 45.3,
+   "to": 46.1,
+   "line": 28,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 46.9,
+   "to": 47.8,
+   "line": 29,
+   "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: French and American",
+   "fix": "new NETHERLANDS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 48.5,
+   "to": 49.9,
+   "line": 30,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 52.7,
+   "to": 54.2,
+   "line": 33,
+   "problem": "PERU doesn't sound like Peru here. A blind listener heard: French",
+   "fix": "new PERU voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 54.2,
+   "to": 56.3,
+   "line": 34,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 56.3,
+   "to": 58.3,
+   "line": 35,
+   "problem": "the voice says it unclearly: \"they're from my garden.\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 56.3,
+   "to": 58.3,
+   "line": 35,
+   "problem": "PERU doesn't sound like Peru here. A blind listener heard: French",
+   "fix": "new PERU voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 58.3,
+   "to": 59.1,
+   "line": 36,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: American and French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 59.6,
+   "to": 61.4,
+   "line": 37,
+   "problem": "PERU doesn't sound like Peru here. A blind listener heard: French",
+   "fix": "new PERU voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 59.6,
+   "to": 61.4,
+   "line": 37,
+   "problem": "people may swipe here (45%): It hit the history lesson rule before second 10? Wait, this is past second 50, but dropping 'Eight thousand years ago' sounds like a boring history class right at the end.",
+   "fix": "Potatoes are literally 8,000 years old!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 63.5,
+   "to": 63.7,
+   "line": 39,
+   "problem": "BELGIUM doesn't sound like Belgium here. A blind listener heard: American and French",
+   "fix": "new BELGIUM voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 0.5,
+   "to": 1.0,
+   "line": null,
+   "problem": "Belgium's eye textures disappear, leaving hollow black and red sockets revealing the body colors underneath.",
+   "fix": "Restore the sclera and pupil materials on Belgium's eye rig for this frame.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 3.5,
+   "to": 4.0,
+   "line": null,
+   "problem": "Belgium's eye textures glitch into hollow black and red sockets.",
+   "fix": "Fix the eye mesh material/visibility keyframe so Belgium's eyes render correctly.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 14.5,
+   "to": 15.0,
+   "line": null,
+   "problem": "France's eye textures disappear, rendering hollow blue and red sockets.",
+   "fix": "Ensure France's eye model has correct materials assigned during the expression transition.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 17.0,
+   "to": 17.5,
+   "line": null,
+   "problem": "France's eye textures disappear again, showing hollow blue and red sockets.",
+   "fix": "Fix the missing eye texture keyframe on France.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 19.0,
+   "to": 19.5,
+   "line": null,
+   "problem": "Belgium's eye textures glitch into hollow black and red sockets.",
+   "fix": "Fix the eye rig material keyframe on Belgium.",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 22.2,
+   "to": 24.3,
+   "line": 15,
+   "problem": "doesn't make sense: Britain randomly shows up out of nowhere just to talk about chips, breaking the fast pacing of the fries argument.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 50.5,
+   "to": 51.0,
+   "line": null,
+   "problem": "France's eye textures glitch into hollow blue and red sockets.",
+   "fix": "Restore the eye materials on France for this frame.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 55.0,
+   "to": 55.5,
+   "line": null,
+   "problem": "Belgium's eye textures glitch into hollow black and red sockets.",
+   "fix": "Fix the eye material keyframe on Belgium.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 60.0,
+   "to": 60.5,
+   "line": null,
+   "problem": "Peru's eye textures disappear, rendering as hollow red sockets.",
+   "fix": "Fix the eye texture and pupil visibility on Peru.",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 63.5,
+   "to": 64.3,
+   "line": 39,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "be": {
+   "name": "BELGIUM",
+   "lines": 15,
+   "recognised": 0.0,
+   "accent": 7.4,
+   "human": 8.4
+  },
+  "us": {
+   "name": "USA",
+   "lines": 10,
+   "recognised": 1.0,
+   "accent": 9.0,
+   "human": 8.9
+  },
+  "fr": {
+   "name": "FRANCE",
+   "lines": 8,
+   "recognised": 1.0,
+   "accent": 7.4,
+   "human": 8.1
+  },
+  "uk": {
+   "name": "BRITAIN",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 7.5,
+   "human": 8.0
+  },
+  "nl": {
+   "name": "NETHERLANDS",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 7.0,
+   "human": 8.2
+  },
+  "pe": {
+   "name": "PERU",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 6.8,
+   "human": 7.3
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "be",
+   "text": "They're BELGIAN fries!",
+   "t0": 0.0,
+   "t1": 1.16,
+   "heard": 0.75,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "text": "The menu says FRENCH fries!",
+   "t0": 1.52,
+   "t1": 2.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "be",
+   "text": "WHO wrote the menu?!",
+   "t0": 3.18,
+   "t1": 4.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "us",
+   "text": "...me.",
+   "t0": 4.64,
+   "t1": 4.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "be",
+   "text": "FRANCE! TELL him!",
+   "t0": 5.4,
+   "t1": 6.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "fr",
+   "text": "I was hoping nobody would ASK.",
+   "t0": 6.7,
+   "t1": 8.76,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "be",
+   "text": "You let them think they're YOURS?!",
+   "t0": 9.02,
+   "t1": 10.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "fr",
+   "text": "They are DELICIOUS!",
+   "t0": 10.76,
+   "t1": 11.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "text": "Fine! They're FREEDOM fries now!",
+   "t0": 12.18,
+   "t1": 13.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 9,
+   "who": "fr",
+   "text": "You can't do THAT!",
+   "t0": 14.12,
+   "t1": 15.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "us",
+   "text": "It's on the MENU!",
+   "t0": 15.52,
+   "t1": 16.24,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 11,
+   "who": "fr",
+   "text": "Okay, okay! They're BELGIAN!",
+   "t0": 16.56,
+   "t1": 18.06,
+   "heard": 1.0,
+   "wer": 0.6,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "be",
+   "text": "...say it AGAIN.",
+   "t0": 18.68,
+   "t1": 19.38,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 13,
+   "who": "fr",
+   "text": "They're Belgian.",
+   "t0": 19.94,
+   "t1": 20.94,
+   "heard": 0.67,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 14,
+   "who": "be",
+   "text": "LOUDER!",
+   "t0": 21.52,
+   "t1": 21.72,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 15,
+   "who": "uk",
+   "text": "Hello! Are those my CHIPS?",
+   "t0": 22.24,
+   "t1": 24.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 16,
+   "who": "us",
+   "text": "No! Chips come in BAGS!",
+   "t0": 24.74,
+   "t1": 26.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "uk",
+   "text": "Those are CRISPS!",
+   "t0": 26.68,
+   "t1": 27.74,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "us",
+   "text": "That's not even a WORD!",
+   "t0": 27.94,
+   "t1": 29.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 19,
+   "who": "be",
+   "text": "We fry them TWICE!",
+   "t0": 29.06,
+   "t1": 30.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "nl",
+   "text": "And then, MAYONNAISE.",
+   "t0": 31.04,
+   "t1": 32.24,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "us",
+   "text": "And then WHAT?!",
+   "t0": 32.66,
+   "t1": 33.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 22,
+   "who": "be",
+   "text": "I even have a fries MUSEUM!",
+   "t0": 33.06,
+   "t1": 34.96,
+   "heard": 1.0,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "us",
+   "text": "A museum? For FRIES?!",
+   "t0": 34.96,
+   "t1": 36.74,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "be",
+   "text": "The FIRST one in the world!",
+   "t0": 36.74,
+   "t1": 38.74,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 25,
+   "who": "fr",
+   "text": "Funny. A historian says they were born in PARIS.",
+   "t0": 40.04,
+   "t1": 42.6,
+   "heard": 0.78,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 26,
+   "who": "be",
+   "text": "WHICH historian?!",
+   "t0": 42.6,
+   "t1": 43.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 27,
+   "who": "fr",
+   "text": "...a BELGIAN one.",
+   "t0": 43.84,
+   "t1": 45.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 28,
+   "who": "be",
+   "text": "WHAT?!",
+   "t0": 45.34,
+   "t1": 46.14,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 6.5,
+    "human": 8.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 29,
+   "who": "nl",
+   "text": "Ooh. That's AWKWARD.",
+   "t0": 46.88,
+   "t1": 47.82,
+   "heard": 0.75,
+   "wer": 0.25,
+   "voice": {
+    "heard": [
+     "French",
+     "American"
+    ],
+    "accent": 7.0,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 30,
+   "who": "be",
+   "text": "FRANCE! You said they were MINE!",
+   "t0": 48.52,
+   "t1": 49.86,
+   "heard": 0.83,
+   "wer": 0.17,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 31,
+   "who": "fr",
+   "text": "I was being POLITE!",
+   "t0": 49.86,
+   "t1": 51.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 7.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 32,
+   "who": "us",
+   "text": "So WHO owns them?!",
+   "t0": 51.46,
+   "t1": 52.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 33,
+   "who": "pe",
+   "text": "...nice POTATOES.",
+   "t0": 52.66,
+   "t1": 54.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 6.5,
+    "human": 7.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 34,
+   "who": "be",
+   "text": "Thank you! They're BELGIAN!",
+   "t0": 54.16,
+   "t1": 56.28,
+   "heard": 0.8,
+   "wer": 0.2,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 8.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 35,
+   "who": "pe",
+   "text": "They're from my GARDEN.",
+   "t0": 56.3,
+   "t1": 58.3,
+   "heard": 0.8,
+   "wer": 0.4,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 7.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 36,
+   "who": "be",
+   "text": "...what?",
+   "t0": 58.3,
+   "t1": 59.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "French"
+    ],
+    "accent": 8.0,
+    "human": 8.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 37,
+   "who": "pe",
+   "text": "Eight THOUSAND years ago.",
+   "t0": 59.64,
+   "t1": 61.38,
+   "heard": 0.75,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "French",
+     "French"
+    ],
+    "accent": 7.0,
+    "human": 7.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 38,
+   "who": "us",
+   "text": "Wait. PERUVIAN fries?!",
+   "t0": 61.88,
+   "t1": 63.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "American"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 39,
+   "who": "be",
+   "text": "NOOO!",
+   "t0": 63.48,
+   "t1": 63.72,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "American",
+     "French"
+    ],
+    "accent": 8.5,
+    "human": 8.5,
+    "fits": 8.0
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.3,
+ "model": "gemini-3.5-flash-lite"
+}
