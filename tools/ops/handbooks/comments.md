@@ -4,7 +4,7 @@ Job: Questions and replies.
 Read this before every run. It holds every mistake made in this job, by you or by whoever had it before you, and how not to repeat it. Add to it, never delete from it.
 
 ## Mistakes and lessons
-- None yet in this job.
+- 2026-12-25: Wrote that every post has our question while Iceland's Santas and Coca-Cola Santa, both public on YouTube, had none. It had checked old private copies. LESSON: take the ids from the posted: entries in postqueue.json, and open every video that went public today before writing it.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
