@@ -1,323 +1,324 @@
 {
- "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T08:25:17Z",
- "workers": {
-  "factory": {
-   "at": "2026-12-20T07:15:54Z",
-   "doing": "done for tonight",
-   "last": "3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)",
-   "needs_asem": null,
-   "screen": [
-    "3 new cases, QA passed",
-    "voice: Chatterbox Turbo",
-    "queue to Dec 23 12:00"
-   ],
-   "plain": "Paused since Dec 20. Claude is building the videos directly for now."
+  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
+  "updated": "2026-12-25T08:43:30Z",
+  "workers": {
+    "factory": {
+      "at": "2026-12-20T07:15:54Z",
+      "doing": "done for tonight",
+      "last": "3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)",
+      "needs_asem": null,
+      "screen": [
+        "3 new cases, QA passed",
+        "voice: Chatterbox Turbo",
+        "queue to Dec 23 12:00"
+      ],
+      "plain": "Paused since Dec 20. Claude is building the videos directly for now."
+    },
+    "youtube": {
+      "at": "2026-12-25T08:14:02Z",
+      "plain": "All three of today's YouTube videos and both of Saturday's are ready to go out on time.",
+      "doing": "Next: 6:08 AM, read them all again and look at last night's what-if Japan video, which has almost no views.",
+      "last": "Read at 3:13 AM: 3 of 3 videos on YouTube are processed, private and set for the right time (34 s, 23 s, 26 s). 2 of 2 in Buffer are scheduled with no error and their files download whole (28.3 s, 29.5 s). Thursday's 3 are public: Santa tracker 1,273 views, carol 935, what-if Japan only 1 view after 9 hours. 0 uploads needed, 0 fixes.",
+      "needs_asem": null,
+      "screen": [
+        "Fri 10:00 yule lads: healthy",
+        "Fri 13:00 coca-cola santa: healthy, read in Buffer",
+        "Fri 18:00 scone heist: healthy",
+        "Sat 13:15 heist appeal: healthy, read in Buffer",
+        "Sat 18:00 plates: healthy, already uploaded",
+        "Thu 18:00 what if Japan: public and playable, but 1 view in 9 hours"
+      ],
+      "stats": {
+        "subscribers": 36,
+        "views": 64705,
+        "videos": 87,
+        "since": "2026-11-15",
+        "as_of": "2026-12-25T08:10:00Z"
+      },
+      "reply_to_mayor": "Order followed: nothing touched in Metricool, 5 videos checked, 0 uploads, 0 fixes.",
+      "good": [
+        "5 of 5 videos due in the next 48 hours are healthy",
+        "No double copies set to go out"
+      ],
+      "bad": [
+        "What-if Japan has 1 view after 9 hours, the others have 900+. Cause unknown"
+      ],
+      "approve": []
+    },
+    "instagram": {
+      "at": "2026-12-24T23:03:39Z",
+      "doing": "Next: Dec 25 12:00 xmas_scone1 (Buffer). Nothing for me to post.",
+      "last": "Dec 24 18:00 run (17:56 ET): 18:00 xmas_whatif_kfc is 'scheduled_buffer', not pending, so I posted nothing. 18:01 ET read-back: newest IG reel is still norad (12:09 ET), kfc not live yet. Could not check Buffer (403). No open debate for instagram.",
+      "needs_asem": "IG has 0 pending entries; Buffer covers to Dec 31, nothing after. Want IG cases for Jan 1+? Also: kfc 6 PM not confirmed live yet.",
+      "screen": [
+        "10:00 no entry",
+        "12:00 norad: posted (verified)",
+        "15:00 no entry",
+        "18:00 whatif_kfc: in Buffer, NOT yet seen live",
+        "Dec 25-31: 8 reels in Buffer",
+        "0 pending ig entries"
+      ],
+      "plain": "Nothing for me to post at 6 PM. The 6 PM reel is in Buffer; I haven't seen it go live yet.",
+      "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram."
+    },
+    "tiktok": {
+      "at": "2026-12-24T23:27:35Z",
+      "plain": "Tonight's TikTok is live, and Friday's and Saturday's are loaded for 6 PM.",
+      "doing": "Next check 4:17 AM: Friday, Saturday and Sunday, plus the numbers.",
+      "last": "Opened tonight's TikTok on tiktok.com: live, 1:33 long, AI label on, 3 likes (it went out at 6:04 PM). Friday (66 s) and Saturday (71 s) are scheduled for 6 PM with real videos, right tags and AI label on. Friday's booked file is the rebuilt one; I looked at its frames and the judge stays on screen. I did not listen to the sound. 0 posts changed.",
+      "needs_asem": "No TikTok is booked for Dec 27, 29 or 30. What should go out on those three days? They need approved videos of 60 seconds or more.",
+      "stats": {
+        "followers": 18,
+        "likes": 1213,
+        "as_of": "2026-12-24T23:27:35Z"
+      },
+      "screen": [
+        "Thu 6 PM: live, 1:33, AI label on",
+        "Fri 6 PM: loaded, 66 s, judge fixed",
+        "Sat 6 PM: loaded, 71 s",
+        "Sun Dec 27: nothing booked",
+        "Mon Dec 28 and Thu Dec 31: loaded",
+        "Dec 29 and 30: nothing booked"
+      ],
+      "good": [
+        "Tonight's post is live, link opened",
+        "Friday's cut has the fixed judge"
+      ],
+      "bad": [
+        "No TikTok booked for Dec 27, 29, 30",
+        "View counts not read this run"
+      ],
+      "approve": [],
+      "looks_good": [
+        "Friday's TikTok, frames only"
+      ],
+      "looks_bad": [],
+      "reply_to_mayor": "Order followed: 1 of 1 live today, 0 posts made, 0 changed, nothing touched in Metricool."
+    },
+    "comments": {
+      "at": "2026-12-25T03:36:33Z",
+      "doing": "next check ~6:34 AM ET (11:34Z): Dec 25 posts need their question; replies to new comments",
+      "last": "Dec 24 10:34 PM ET: 0 questions needed (IG ep4 kfc and norad have ours once), IG 9 reels read, 0 replies needed. YT NOT read: 403 on 15 of 15 tries (quota).",
+      "needs_asem": null,
+      "screen": [
+        "halt false",
+        "IG: every post of last 24h has our one question",
+        "No new viewer comments since Dec 24 01:59Z",
+        "YT unread this run (403 quota), not verified",
+        "Longest wait: none open (best seen 1h36m)",
+        "shoutout: none new (2 unused saved)"
+      ],
+      "reply_to_mayor": "Order done: 0 questions needed, 0 unanswered comments on IG; YT not readable (403 x15), not verified.",
+      "good": [
+        "every IG post of the last 24h has our one question",
+        "every real IG comment has our reply"
+      ],
+      "bad": [
+        "YT comments unreadable this run (403 quota)",
+        "only ~3 real viewer comments on Christmas posts, 5+ at 24h test not met"
+      ],
+      "approve": [],
+      "looks_good": [],
+      "looks_bad": [],
+      "plain": "Instagram checked, nothing waiting. YouTube could not be read tonight (quota), so not verified."
+    },
+    "analyst": {
+      "at": "2026-12-24T11:42:03Z",
+      "doing": "Report 12-24 done (read-only). Next run tomorrow 6:37 AM ET.",
+      "last": "Dec 23 best: IG japan chicken 1,480 at 18.5h (1.09x 1,353), 17.2s watch. Worst: TT Tue comp 171 (0.28x 619).",
+      "needs_asem": "Carol + norad YT still private, no time. Chicken Short already live (YPzfEN0EmTw): skip CQLg08f-ArU if same video?",
+      "screen": [
+        "KEEP: 2 countries + confession hook (chicken 17.2s watch)",
+        "STOP: TikTok compilations (171 vs 616-662 singles)",
+        "TRY: 3-country case w/ Greece, 5+ real comments",
+        "Xmas comments: best 2 real (chicken), pass failed",
+        "YT 37 subs (+3) | IG 33 | TT 18 followers",
+        "YT API quota out: YT views rounded, TT Wed unverified"
+      ],
+      "reply_to_mayor": "No analyst order found; report 12-24 written, 31 posts measured.",
+      "plain": "Best yesterday: the Japan chicken reel with 1,480 views. Worst: the 3-in-1 TikTok with 171."
+    },
+    "strategist": {
+      "at": "2026-12-25T03:44:59Z",
+      "doing": "Nightly check done",
+      "last": "Dec24: YT 3/3, IG 2/2, TT 1/1 posted; 25/25 runs green",
+      "needs_asem": "TikTok empty Dec 27/29/30: yes to single 60-75s stories? Also check KFC Short WFTLjmzb93U in Studio (1 view at 3h).",
+      "screen": [
+        "BROKEN: KFC YT Short 1 view at 3h",
+        "BROKEN: TT nothing Dec 27/29/30",
+        "BROKEN: factory idle since Dec 20",
+        "FIXED: Dec 24 YT private Shorts replaced, live",
+        "TRY: 3 TT single stories booked",
+        "TRY: YT stats before quota burns"
+      ]
+    },
+    "mayor": {
+      "at": "2026-12-25T05:04:09Z",
+      "plain": "All crew jobs ran fine last night; three questions are waiting for Asem.",
+      "doing": "next meeting tonight 12:00 AM",
+      "last": "Roll call 9/9 running jobs succeeded, factory paused. 0 failed GitHub runs. 2 mistakes waiting for Asem. TikTok has no posts Dec 27, 29, 30.",
+      "needs_asem": "Fill TikTok Dec 27/29/30 with single stories, or skip? And check the chicken Short (1 view) in YouTube Studio.",
+      "screen": [
+        "Crew: all ran OK, factory paused",
+        "Posts Dec 24: YT 3/3, IG 2/2, TT 1/1",
+        "Queue: YT+IG to Dec 31, TT gaps 27/29/30",
+        "Chicken Short: 1 view at 3 h",
+        "2 mistakes waiting (main chat as factory)",
+        "YT allowance runs out every night"
+      ]
+    },
+    "critic": {
+      "at": "2026-12-25T08:43:30Z",
+      "plain": "Everything booked through Sunday passes. Two new videos that aren't booked need one spot fixed each.",
+      "doing": "Next: the two fixed videos when they are rendered again, and the new New Year versions.",
+      "last": "Saturday's heist TikTok is fixed. Heist 1, heist 2, plates and both TikToks are exactly the files I checked. Four new videos checked: Swiss, pig war and the long France and Brazil pass; the bird war and the short France and Brazil don't. My checking tool stopped at line 25 of each video; that is fixed.",
+      "needs_asem": null,
+      "screen": [
+        "Fri: Iceland, heist 1, Coke Santa, Santa names, 6 PM TikTok: pass",
+        "Sat: heist 2, heist TikTok, plates: pass. Sun sofa: pass",
+        "New, not booked: Swiss, pig war, France and Brazil (long): pass",
+        "France and Brazil (short): 37.6-38.0 s, wrong shots flash by",
+        "Bird war: 5.0-7.4 s, sign and stamp cover the boss's face",
+        "Wed waves: 24.5-25.4 s still open"
+      ],
+      "good": [
+        "Saturday's heist TikTok is fixed",
+        "3 of 4 new stories pass"
+      ],
+      "bad": [
+        "My tool never tested lines after 25 until tonight",
+        "I can only listen by machine, not by ear"
+      ],
+      "approve": [],
+      "looks_good": [
+        "Pig war",
+        "Swiss invasion"
+      ],
+      "looks_bad": [
+        "France and Brazil short cut 37.6-38.0 s",
+        "Bird war 5.0-7.4 s"
+      ],
+      "reply_to_mayor": "Next 72 hours: 9 videos pass, 0 open. 5 new files checked, 2 need a fix."
+    },
+    "backup": {
+      "at": "2026-12-25T08:25:17Z",
+      "plain": "Everything for Christmas Day is still loaded and working. The first post is at 10 AM.",
+      "doing": "Next check 6:22 AM ET.",
+      "last": "3:22 AM check. Nothing was due yet today. YouTube read live: Iceland (34 s), heist part 1 (23 s) and Saturday's plates (26 s) are processed with the right publish times, and 5 older copies are private with no publish time. The posting queue, read from Buffer at 3:19 AM, shows Friday's and Saturday's posts booked with no errors. 0 failed GitHub runs in the last 60. The checker claimed 4 picture faults in Friday's videos; I opened the frames and none is real. 0 fixes needed.",
+      "needs_asem": "Still open: the what-if Japan Short has 1 view after 9 hours (the others have 934 and 1,273). Can you open it in YouTube Studio and look for a restriction? Also: TikTok has nothing booked for Dec 27, 29 and 30.",
+      "screen": [
+        "Fri 10 AM Iceland: healthy, read live",
+        "Fri 1 PM Coke Santa: booked, no error",
+        "Fri 6 PM heist part 1: healthy, read live",
+        "Fri Instagram noon and 6 PM, TikTok 6 PM: booked",
+        "4 picture faults claimed by the checker: none is real",
+        "What-if Japan Short: still 1 view, cause unknown"
+      ]
+    },
+    "growthlab": {
+      "at": "2026-12-24T19:23:02Z",
+      "doing": "next study tomorrow 2:17 PM",
+      "last": "#1: TikTok = one 60-75s single story, no compilations (3.6x views)",
+      "needs_asem": null,
+      "screen": [
+        "1* TT single 60-75s, drop comps",
+        "2 series names + next-case tease (follows)",
+        "3 Greece 3-country case",
+        "4 'guess first' before verdict",
+        "5 long video w/ chapters"
+      ],
+      "plain": "IG reach stuck at ~1,070 per reel, followers flat. Top idea: TikTok singles over comps."
+    },
+    "president": {}
   },
-  "youtube": {
-   "at": "2026-12-25T08:14:02Z",
-   "plain": "All three of today's YouTube videos and both of Saturday's are ready to go out on time.",
-   "doing": "Next: 6:08 AM, read them all again and look at last night's what-if Japan video, which has almost no views.",
-   "last": "Read at 3:13 AM: 3 of 3 videos on YouTube are processed, private and set for the right time (34 s, 23 s, 26 s). 2 of 2 in Buffer are scheduled with no error and their files download whole (28.3 s, 29.5 s). Thursday's 3 are public: Santa tracker 1,273 views, carol 935, what-if Japan only 1 view after 9 hours. 0 uploads needed, 0 fixes.",
-   "needs_asem": null,
-   "screen": [
-    "Fri 10:00 yule lads: healthy",
-    "Fri 13:00 coca-cola santa: healthy, read in Buffer",
-    "Fri 18:00 scone heist: healthy",
-    "Sat 13:15 heist appeal: healthy, read in Buffer",
-    "Sat 18:00 plates: healthy, already uploaded",
-    "Thu 18:00 what if Japan: public and playable, but 1 view in 9 hours"
-   ],
-   "stats": {
-    "subscribers": 36,
-    "views": 64705,
-    "videos": 87,
-    "since": "2026-11-15",
-    "as_of": "2026-12-25T08:10:00Z"
-   },
-   "reply_to_mayor": "Order followed: nothing touched in Metricool, 5 videos checked, 0 uploads, 0 fixes.",
-   "good": [
-    "5 of 5 videos due in the next 48 hours are healthy",
-    "No double copies set to go out"
-   ],
-   "bad": [
-    "What-if Japan has 1 view after 9 hours, the others have 900+. Cause unknown"
-   ],
-   "approve": []
-  },
-  "instagram": {
-   "at": "2026-12-24T23:03:39Z",
-   "doing": "Next: Dec 25 12:00 xmas_scone1 (Buffer). Nothing for me to post.",
-   "last": "Dec 24 18:00 run (17:56 ET): 18:00 xmas_whatif_kfc is 'scheduled_buffer', not pending, so I posted nothing. 18:01 ET read-back: newest IG reel is still norad (12:09 ET), kfc not live yet. Could not check Buffer (403). No open debate for instagram.",
-   "needs_asem": "IG has 0 pending entries; Buffer covers to Dec 31, nothing after. Want IG cases for Jan 1+? Also: kfc 6 PM not confirmed live yet.",
-   "screen": [
-    "10:00 no entry",
-    "12:00 norad: posted (verified)",
-    "15:00 no entry",
-    "18:00 whatif_kfc: in Buffer, NOT yet seen live",
-    "Dec 25-31: 8 reels in Buffer",
-    "0 pending ig entries"
-   ],
-   "plain": "Nothing for me to post at 6 PM. The 6 PM reel is in Buffer; I haven't seen it go live yet.",
-   "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram."
-  },
-  "tiktok": {
-   "at": "2026-12-24T23:27:35Z",
-   "plain": "Tonight's TikTok is live, and Friday's and Saturday's are loaded for 6 PM.",
-   "doing": "Next check 4:17 AM: Friday, Saturday and Sunday, plus the numbers.",
-   "last": "Opened tonight's TikTok on tiktok.com: live, 1:33 long, AI label on, 3 likes (it went out at 6:04 PM). Friday (66 s) and Saturday (71 s) are scheduled for 6 PM with real videos, right tags and AI label on. Friday's booked file is the rebuilt one; I looked at its frames and the judge stays on screen. I did not listen to the sound. 0 posts changed.",
-   "needs_asem": "No TikTok is booked for Dec 27, 29 or 30. What should go out on those three days? They need approved videos of 60 seconds or more.",
-   "stats": {
-    "followers": 18,
-    "likes": 1213,
-    "as_of": "2026-12-24T23:27:35Z"
-   },
-   "screen": [
-    "Thu 6 PM: live, 1:33, AI label on",
-    "Fri 6 PM: loaded, 66 s, judge fixed",
-    "Sat 6 PM: loaded, 71 s",
-    "Sun Dec 27: nothing booked",
-    "Mon Dec 28 and Thu Dec 31: loaded",
-    "Dec 29 and 30: nothing booked"
-   ],
-   "good": [
-    "Tonight's post is live, link opened",
-    "Friday's cut has the fixed judge"
-   ],
-   "bad": [
-    "No TikTok booked for Dec 27, 29, 30",
-    "View counts not read this run"
-   ],
-   "approve": [],
-   "looks_good": [
-    "Friday's TikTok, frames only"
-   ],
-   "looks_bad": [],
-   "reply_to_mayor": "Order followed: 1 of 1 live today, 0 posts made, 0 changed, nothing touched in Metricool."
-  },
-  "comments": {
-   "at": "2026-12-25T03:36:33Z",
-   "doing": "next check ~6:34 AM ET (11:34Z): Dec 25 posts need their question; replies to new comments",
-   "last": "Dec 24 10:34 PM ET: 0 questions needed (IG ep4 kfc and norad have ours once), IG 9 reels read, 0 replies needed. YT NOT read: 403 on 15 of 15 tries (quota).",
-   "needs_asem": null,
-   "screen": [
-    "halt false",
-    "IG: every post of last 24h has our one question",
-    "No new viewer comments since Dec 24 01:59Z",
-    "YT unread this run (403 quota), not verified",
-    "Longest wait: none open (best seen 1h36m)",
-    "shoutout: none new (2 unused saved)"
-   ],
-   "reply_to_mayor": "Order done: 0 questions needed, 0 unanswered comments on IG; YT not readable (403 x15), not verified.",
-   "good": [
-    "every IG post of the last 24h has our one question",
-    "every real IG comment has our reply"
-   ],
-   "bad": [
-    "YT comments unreadable this run (403 quota)",
-    "only ~3 real viewer comments on Christmas posts, 5+ at 24h test not met"
-   ],
-   "approve": [],
-   "looks_good": [],
-   "looks_bad": [],
-   "plain": "Instagram checked, nothing waiting. YouTube could not be read tonight (quota), so not verified."
-  },
-  "analyst": {
-   "at": "2026-12-24T11:42:03Z",
-   "doing": "Report 12-24 done (read-only). Next run tomorrow 6:37 AM ET.",
-   "last": "Dec 23 best: IG japan chicken 1,480 at 18.5h (1.09x 1,353), 17.2s watch. Worst: TT Tue comp 171 (0.28x 619).",
-   "needs_asem": "Carol + norad YT still private, no time. Chicken Short already live (YPzfEN0EmTw): skip CQLg08f-ArU if same video?",
-   "screen": [
-    "KEEP: 2 countries + confession hook (chicken 17.2s watch)",
-    "STOP: TikTok compilations (171 vs 616-662 singles)",
-    "TRY: 3-country case w/ Greece, 5+ real comments",
-    "Xmas comments: best 2 real (chicken), pass failed",
-    "YT 37 subs (+3) | IG 33 | TT 18 followers",
-    "YT API quota out: YT views rounded, TT Wed unverified"
-   ],
-   "reply_to_mayor": "No analyst order found; report 12-24 written, 31 posts measured.",
-   "plain": "Best yesterday: the Japan chicken reel with 1,480 views. Worst: the 3-in-1 TikTok with 171."
-  },
-  "strategist": {
-   "at": "2026-12-25T03:44:59Z",
-   "doing": "Nightly check done",
-   "last": "Dec24: YT 3/3, IG 2/2, TT 1/1 posted; 25/25 runs green",
-   "needs_asem": "TikTok empty Dec 27/29/30: yes to single 60-75s stories? Also check KFC Short WFTLjmzb93U in Studio (1 view at 3h).",
-   "screen": [
-    "BROKEN: KFC YT Short 1 view at 3h",
-    "BROKEN: TT nothing Dec 27/29/30",
-    "BROKEN: factory idle since Dec 20",
-    "FIXED: Dec 24 YT private Shorts replaced, live",
-    "TRY: 3 TT single stories booked",
-    "TRY: YT stats before quota burns"
-   ]
-  },
-  "mayor": {
-   "at": "2026-12-25T05:04:09Z",
-   "plain": "All crew jobs ran fine last night; three questions are waiting for Asem.",
-   "doing": "next meeting tonight 12:00 AM",
-   "last": "Roll call 9/9 running jobs succeeded, factory paused. 0 failed GitHub runs. 2 mistakes waiting for Asem. TikTok has no posts Dec 27, 29, 30.",
-   "needs_asem": "Fill TikTok Dec 27/29/30 with single stories, or skip? And check the chicken Short (1 view) in YouTube Studio.",
-   "screen": [
-    "Crew: all ran OK, factory paused",
-    "Posts Dec 24: YT 3/3, IG 2/2, TT 1/1",
-    "Queue: YT+IG to Dec 31, TT gaps 27/29/30",
-    "Chicken Short: 1 view at 3 h",
-    "2 mistakes waiting (main chat as factory)",
-    "YT allowance runs out every night"
-   ]
+  "townhall": {
+    "at": "2026-12-25T05:04:09Z",
+    "attendees": [
+      "youtube",
+      "instagram",
+      "tiktok",
+      "comments",
+      "analyst",
+      "strategist",
+      "critic",
+      "backup",
+      "growthlab"
+    ],
+    "decisions": [
+      {
+        "problem": "TikTok has no posts Dec 27, 29, 30",
+        "options": [
+          "ask Asem for single stories",
+          "skip those days",
+          "repost old cuts",
+          "3-in-1 cuts of approved videos",
+          "wait for factory"
+        ],
+        "pick": "ask Asem for single stories",
+        "why": "Only he can approve new posts and singles get 3.6x the views.",
+        "done": "needs.json tt_gaps_dec27_29_30"
+      },
+      {
+        "problem": "Chicken Short 1 view at 3 h",
+        "options": [
+          "Asem checks Studio",
+          "YouTube worker re-reads at 3:08",
+          "re-upload",
+          "leave it",
+          "ask on comments"
+        ],
+        "pick": "Asem checks Studio",
+        "why": "A restriction label is only visible in Studio; the 3:08 run reads the views anyway.",
+        "done": "needs.json chicken_short_1view"
+      },
+      {
+        "problem": "YouTube allowance used up every night",
+        "options": [
+          "move stat reads to 3:08 run",
+          "cut reads in other jobs",
+          "Studio by hand",
+          "ask Google for more",
+          "accept"
+        ],
+        "pick": "move stat reads to 3:08 run",
+        "why": "Free, and the YouTube worker already writes stats into village.",
+        "done": "strategist reads village stats; no prompt change tonight"
+      },
+      {
+        "problem": "Factory paused, no IG after Dec 31",
+        "options": [
+          "ask Asem to unpause",
+          "main chat keeps building",
+          "strategist refills",
+          "growthlab plans",
+          "ignore"
+        ],
+        "pick": "ask Asem to unpause",
+        "why": "Turning a worker on is his call.",
+        "done": "needs.json factory_paused"
+      }
+    ],
+    "minutes": [
+      "9 of 9 running jobs succeeded; factory paused by Asem",
+      "0 failed GitHub runs in the last 30",
+      "Dec 24: YT 3/3, IG 2/2, TT 1/1",
+      "Santa tracker 1,039 views day 1; chicken Short 1 view at 3 h",
+      "2 mistakes on factory (main chat) wait for Asem",
+      "3 questions added for Asem"
+    ]
   },
   "critic": {
-   "at": "2026-12-25T02:50:12Z",
-   "plain": "All of Friday's videos pass. Saturday's heist TikTok has one bad spot to fix.",
-   "doing": "Next check 2:47 AM ET: the heist TikTok, and anything new.",
-   "last": "All 4 spots I flagged this afternoon are fixed. 9 booked files in Buffer are exactly the files I checked, and 3 more match in picture and sound. The 3 on YouTube have the right length, but I can't open those files.",
-   "needs_asem": null,
-   "screen": [
-    "Fri: Iceland, heist 1, Coke Santa, Santa names: pass",
-    "Fri 6 PM TikTok (3 in 1): pass",
-    "Sat 6 PM TikTok (heist): 19.9-22.7 s says 'part 2 tomorrow', then part 2 starts",
-    "Sat heist 2, plates: pass. Sun sofa: pass",
-    "Mon grapes, Tue bells, Thu first foot: pass",
-    "Wed waves: 24.5-25.4 s, Brazil's line sits on USA"
-   ],
-   "good": [
-    "All 4 afternoon fixes are in and checked",
-    "Booked files proven to be the right ones"
-   ],
-   "bad": [
-    "An old mistake came back in the rebuilt heist TikTok",
-    "I can only listen by machine, not by ear"
-   ],
-   "approve": [],
-   "looks_good": [
-    "Iceland",
-    "Friday's 3-in-1 TikTok"
-   ],
-   "looks_bad": [
-    "Heist TikTok 19.9-22.7 s"
-   ],
-   "reply_to_mayor": "Next 72 hours reviewed: 8 pass, 1 fix open (heist TikTok, Sat 6 PM)."
-  },
-  "backup": {
-   "at": "2026-12-25T08:25:17Z",
-   "plain": "Everything for Christmas Day is still loaded and working. The first post is at 10 AM.",
-   "doing": "Next check 6:22 AM ET.",
-   "last": "3:22 AM check. Nothing was due yet today. YouTube read live: Iceland (34 s), heist part 1 (23 s) and Saturday's plates (26 s) are processed with the right publish times, and 5 older copies are private with no publish time. The posting queue, read from Buffer at 3:19 AM, shows Friday's and Saturday's posts booked with no errors. 0 failed GitHub runs in the last 60. The checker claimed 4 picture faults in Friday's videos; I opened the frames and none is real. 0 fixes needed.",
-   "needs_asem": "Still open: the what-if Japan Short has 1 view after 9 hours (the others have 934 and 1,273). Can you open it in YouTube Studio and look for a restriction? Also: TikTok has nothing booked for Dec 27, 29 and 30.",
-   "screen": [
-    "Fri 10 AM Iceland: healthy, read live",
-    "Fri 1 PM Coke Santa: booked, no error",
-    "Fri 6 PM heist part 1: healthy, read live",
-    "Fri Instagram noon and 6 PM, TikTok 6 PM: booked",
-    "4 picture faults claimed by the checker: none is real",
-    "What-if Japan Short: still 1 view, cause unknown"
-   ]
-  },
-  "growthlab": {
-   "at": "2026-12-24T19:23:02Z",
-   "doing": "next study tomorrow 2:17 PM",
-   "last": "#1: TikTok = one 60-75s single story, no compilations (3.6x views)",
-   "needs_asem": null,
-   "screen": [
-    "1* TT single 60-75s, drop comps",
-    "2 series names + next-case tease (follows)",
-    "3 Greece 3-country case",
-    "4 'guess first' before verdict",
-    "5 long video w/ chapters"
-   ],
-   "plain": "IG reach stuck at ~1,070 per reel, followers flat. Top idea: TikTok singles over comps."
-  },
-  "president": {}
- },
- "townhall": {
-  "at": "2026-12-25T05:04:09Z",
-  "attendees": [
-   "youtube",
-   "instagram",
-   "tiktok",
-   "comments",
-   "analyst",
-   "strategist",
-   "critic",
-   "backup",
-   "growthlab"
-  ],
-  "decisions": [
-   {
-    "problem": "TikTok has no posts Dec 27, 29, 30",
-    "options": [
-     "ask Asem for single stories",
-     "skip those days",
-     "repost old cuts",
-     "3-in-1 cuts of approved videos",
-     "wait for factory"
-    ],
-    "pick": "ask Asem for single stories",
-    "why": "Only he can approve new posts and singles get 3.6x the views.",
-    "done": "needs.json tt_gaps_dec27_29_30"
-   },
-   {
-    "problem": "Chicken Short 1 view at 3 h",
-    "options": [
-     "Asem checks Studio",
-     "YouTube worker re-reads at 3:08",
-     "re-upload",
-     "leave it",
-     "ask on comments"
-    ],
-    "pick": "Asem checks Studio",
-    "why": "A restriction label is only visible in Studio; the 3:08 run reads the views anyway.",
-    "done": "needs.json chicken_short_1view"
-   },
-   {
-    "problem": "YouTube allowance used up every night",
-    "options": [
-     "move stat reads to 3:08 run",
-     "cut reads in other jobs",
-     "Studio by hand",
-     "ask Google for more",
-     "accept"
-    ],
-    "pick": "move stat reads to 3:08 run",
-    "why": "Free, and the YouTube worker already writes stats into village.",
-    "done": "strategist reads village stats; no prompt change tonight"
-   },
-   {
-    "problem": "Factory paused, no IG after Dec 31",
-    "options": [
-     "ask Asem to unpause",
-     "main chat keeps building",
-     "strategist refills",
-     "growthlab plans",
-     "ignore"
-    ],
-    "pick": "ask Asem to unpause",
-    "why": "Turning a worker on is his call.",
-    "done": "needs.json factory_paused"
-   }
-  ],
-  "minutes": [
-   "9 of 9 running jobs succeeded; factory paused by Asem",
-   "0 failed GitHub runs in the last 30",
-   "Dec 24: YT 3/3, IG 2/2, TT 1/1",
-   "Santa tracker 1,039 views day 1; chicken Short 1 view at 3 h",
-   "2 mistakes on factory (main chat) wait for Asem",
-   "3 questions added for Asem"
-  ]
- },
- "critic": {
-  "at": "2026-12-24T07:49:16Z",
-  "doing": "next review ~15:00Z Dec 24",
-  "last": "0 new debates, 0 closed at 9.5+, 6 still open",
-  "needs_asem": null,
-  "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
-  ]
- }
+    "at": "2026-12-24T07:49:16Z",
+    "doing": "next review ~15:00Z Dec 24",
+    "last": "0 new debates, 0 closed at 9.5+, 6 still open",
+    "needs_asem": null,
+    "screen": [
+      "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+      "factory · xmas_norad · 8.5/10: no side to pick",
+      "factory · xmas_carolbells · 9/10: long line 4, no vote",
+      "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+      "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+      "factory · xmas_yulelads · 8.5/10: still open, no reply"
+    ]
+  }
 }

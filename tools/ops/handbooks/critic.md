@@ -20,6 +20,10 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 10 PM: I listed Saturday's heist TikTok this afternoon and only wrote down the France line. The rebuilt cut says "PART 2 TOMORROW" at 19.9 to 22.7 s and part 2 starts right after. LESSON: in every joined TikTok, look at each join: the end card of one part against what comes next, and against what that app really gets next.
 - 2026-12-24 10 PM: comparing files by eye is slow and not proof. LESSON: read Buffer with buffer.yml, then hash the booked file (static.metricool.com) and the one on media from the Composio workbench. Same hash = same file. Copies made before 6 PM Dec 24 are compressed, so compare frames and sound for those. Don't save the videos there: its disk fills up and empty files look "identical".
 - 2026-12-24 10 PM: the Inspector called a clear spoon a fork, and a house sign plus a name tag a doubled label. Open the frame every time.
+- 2026-12-25 3 AM: the Inspector only loaded voice lines 0 to 24, so lines 25 and up in the new 60 s stories were never listened to and still counted as fine. It also tested lines that a shorter cut leaves out. Both fixed (commit f0627e7). LESSON: read "wer": null in the result as "not tested".
+- 2026-12-25 3 AM: the short France and Brazil cut flashed Canada, Germany and leftover words ("STORY.", "TV.") for 0.2 to 0.4 s where lines had been cut. flash_scan.py did not see it. LESSON: for every shorter version (audio.drop in eps/<slug>.3d.json), look at each cut place at 15 frames a second.
+- 2026-12-25 3 AM: check when the voice lines and the picture were last changed. The bird war had new voices but still the old render when I started. LESSON: read the media history first and check only the newest render.
+- YouTube curves: YOUTUBE_QUERY_ANALYTICS with account funnyreels (audienceWatchRatio by elapsedVideoTimeRatio). It runs 2 to 4 days behind.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.

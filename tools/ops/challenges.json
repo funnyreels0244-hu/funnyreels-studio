@@ -850,7 +850,7 @@
    "target": "factory",
    "about": "tt_heist, Saturday 18:00 TikTok",
    "score": null,
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-25T02:50:12Z",
    "thread": [
     {
@@ -858,9 +858,15 @@
      "at": "2026-12-25T02:50:12Z",
      "score": null,
      "text": "FIX: 19.9 to 22.7 s says 'PART 2 TOMORROW' and 'Tomorrow, you PAY', then part 2 starts at 22.7. It was cut out earlier and came back, because postcopy.yml joins whole files. End part 1 right after 'I APPEAL!'. About 67.7 s, still over 60."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T08:43:30Z",
+     "score": null,
+     "text": "PASS: the rebuilt cut is clean. 'I APPEAL!' runs to 20.2 s and part 2 starts right after, no 'part 2 tomorrow'. Watched frame by frame and heard right. The booked file is identical to the one I checked. 68.1 s."
     }
    ],
-   "verdict": "FIX"
+   "verdict": "PASS"
   },
   {
    "id": "C-20261225-2",
@@ -892,6 +898,80 @@
      "at": "2026-12-25T02:50:12Z",
      "score": null,
      "text": "PASS on the machine and frame checks, but Asem hasn't approved it. Facts looked up again and fine. Small: 'BANG!' lands on Liechtenstein's face at 28.4 s, and nobody talks from 3.7 to 5.8. The voices are for Asem's ear."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-25T08:43:30Z",
+     "score": null,
+     "text": "PASS on the new acted-voice file, not approved by Asem yet. All 30 lines understood. Small: 32.0 to 32.3 s, 'GOT SCARED!' stays up over USA's face after the cut. 4.3 to 5.9 s only the gnome is on screen."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-4",
+   "target": "factory",
+   "about": "francebrazil_yt, the 45 s YouTube cut (new, not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-25T08:43:30Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T08:43:30Z",
+     "score": null,
+     "text": "FIX: 37.6 to 38.0 s, Canada, Germany and France flash by with 'CLOCK.' and 'STORY.', left over from cut lines. 26.4 to 26.6 s: a stray 'TV.' the same way. Main chat fixed the code at 3:32 AM; this file is older. Render it again, then I recheck."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-5",
+   "target": "factory",
+   "about": "francebrazil, the 62 s cut (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T08:43:30Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T08:43:30Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Newest file: frames, words and facts checked. Small: 57.5 to 60 s the Netherlands has no name on screen; 23.0 to 23.4 s the bridge crosses France's face; 19 s 'spaceport' is hard to hear, it is on screen."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-6",
+   "target": "factory",
+   "about": "emuwar, the bird war (new, not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-25T08:43:30Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T08:43:30Z",
+     "score": null,
+     "text": "FIX: 5.0 to 7.4 s, 'Take the MACHINE GUNS': the sign and desk hide the boss's mouth and a loose stamp hangs over his face. Move the sign left, raise him. Small: the big words cover the emu's face at 46 to 47.6 and 54.5 to 56.7 s. Words, facts fine."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-7",
+   "target": "factory",
+   "about": "pigwar, the pig war (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-25T08:43:30Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-25T08:43:30Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. All 31 lines understood, frames opened, facts looked up again. Small: 1.65 to 1.85 s 'HE ATE MY' sits on the title 'OVER ONE PIG'. Text behind flags at 13 to 15 s: disproved in the frames."
     }
    ],
    "verdict": "PASS"
