@@ -26,7 +26,7 @@
   },
   {
    "skill": "accent",
-   "from": 1.8,
+   "from": 1.9,
    "to": 2.7,
    "line": 1,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
@@ -65,17 +65,17 @@
    "from": 5.3,
    "to": 6.3,
    "line": 4,
-   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: french and american",
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
    "fix": "new SPAIN voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 5.5,
-   "to": 5.5,
-   "line": null,
-   "problem": "Spain is speaking line 4, but the frame shows the Brazil ball and text from the previous line.",
-   "fix": "Cut to Spain and update the text to match the dialogue.",
+   "skill": "accent",
+   "from": 6.3,
+   "to": 8.0,
+   "line": 5,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -97,20 +97,20 @@
    "blocks": true
   },
   {
-   "skill": "story",
+   "skill": "accent",
    "from": 10.4,
    "to": 12.4,
    "line": 8,
-   "problem": "people may swipe here (45%): Specific measurements like kilometers feel like a math quiz and kill the vibe.",
-   "fix": "Our border is actually HUGE.",
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 12.6,
+   "from": 12.7,
    "to": 13.9,
    "line": 9,
-   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: french and american",
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
    "fix": "new SPAIN voice, then re-record this line",
    "blocks": true
   },
@@ -119,17 +119,26 @@
    "from": 14.0,
    "to": 14.0,
    "line": null,
-   "problem": "The character label says 'SPAIN' for the word 'OH.', but the transcript attributes this line to France.",
-   "fix": "Change the label to 'FRANCE' to match the speaker.",
+   "problem": "Spain is shown and labeled 'SPAIN' while the text displays France's line 'OH.'",
+   "fix": "Show the France countryball and remove the Spain label.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 15.1,
+   "to": 15.4,
+   "line": 10,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 14.6,
+   "from": 15.1,
    "to": 15.4,
    "line": 10,
-   "problem": "people may swipe here (60%): History lesson alert. Mentioning specific years makes me want to skip to a meme.",
-   "fix": "We've been bros for a long time.",
+   "problem": "people may swipe here (35%): Dropping specific historical dates and year numbers slows the clip down like school.",
+   "fix": "Over two hundred years now!",
    "blocks": true
   },
   {
@@ -137,7 +146,7 @@
    "from": 15.4,
    "to": 16.7,
    "line": 11,
-   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: french and american",
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
    "fix": "new SPAIN voice, then re-record this line",
    "blocks": true
   },
@@ -146,8 +155,8 @@
    "from": 15.5,
    "to": 15.5,
    "line": null,
-   "problem": "Spain is speaking line 11, but the frame shows the France ball and text from the previous line.",
-   "fix": "Cut to Spain and update the text to match the dialogue.",
+   "problem": "France is shown on screen and the text 'TWO HUNDRED.' is displayed after France's line has ended and Spain has started speaking.",
+   "fix": "Switch to the Spain countryball and update the text to 'TWO HUNDRED'.",
    "blocks": true
   },
   {
@@ -155,17 +164,26 @@
    "from": 16.7,
    "to": 18.4,
    "line": 12,
-   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: french and american",
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "words",
    "from": 18.8,
-   "to": 19.8,
+   "to": 18.9,
    "line": 13,
    "problem": "the voice says it unclearly: \"and a spaceport.\"",
    "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 18.8,
+   "to": 18.9,
+   "line": 13,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
@@ -173,13 +191,13 @@
    "from": 22.0,
    "to": 22.0,
    "line": null,
-   "problem": "The speaking character (USA) is not visible during the punchline of his dialogue; the frame is a blurry transition.",
-   "fix": "Show the USA ball on screen until the line is finished.",
+   "problem": "The USA countryball is not visible while the character is speaking the line 'JUNGLE?!'",
+   "fix": "Ensure the USA countryball remains visible on screen.",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 22.2,
+   "from": 22.1,
    "to": 23.3,
    "line": 15,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
@@ -196,35 +214,62 @@
    "blocks": true
   },
   {
+   "skill": "accent",
+   "from": 24.7,
+   "to": 26.5,
+   "line": 17,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
    "skill": "story",
    "from": 24.7,
-   "to": 26.3,
+   "to": 26.5,
    "line": 17,
-   "problem": "people may swipe here (30%): Too much detail about construction time. I don't care about the bridge's schedule.",
-   "fix": "It was a total nightmare to build!",
+   "problem": "people may swipe here (45%): Random construction trivia about bridge open times feels like a dull history lecture.",
+   "fix": "And it took forever to build!",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 26.8,
+   "from": 26.5,
    "to": 28.4,
    "line": 20,
-   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: french and american",
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: american",
    "fix": "new GERMANY voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "story",
-   "from": 29.0,
+   "skill": "accent",
+   "from": 28.9,
    "to": 31.2,
    "line": 21,
-   "problem": "people may swipe here (25%): The dialogue gets a bit wordy here and slows down the fast-paced roasting.",
-   "fix": "I have TWELVE time zones, deal with it.",
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 38.0,
+   "from": 33.8,
+   "to": 34.5,
+   "line": 23,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 36.5,
+   "to": 37.6,
+   "line": 25,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 38.1,
    "to": 38.9,
    "line": 34,
    "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: american",
@@ -233,10 +278,19 @@
   },
   {
    "skill": "accent",
+   "from": 39.5,
+   "to": 41.0,
+   "line": 35,
+   "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
+   "fix": "new FRANCE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
    "from": 42.0,
    "to": 43.8,
    "line": 36,
-   "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: french and american",
+   "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: american",
    "fix": "new NETHERLANDS voice, then re-record this line",
    "blocks": true
   },
@@ -245,8 +299,8 @@
    "from": 42.0,
    "to": 43.5,
    "line": null,
-   "problem": "The speaker label says 'FRANCE' while the Netherlands is the one speaking according to the transcript.",
-   "fix": "Change the speaker label to 'NETHERLANDS'.",
+   "problem": "Netherlands is speaking, but France is the main character shown and the label at the bottom says 'FRANCE'.",
+   "fix": "Show the Netherlands countryball as the primary character and update the label to 'NETHERLANDS'.",
    "blocks": true
   },
   {
@@ -269,19 +323,10 @@
   },
   {
    "skill": "story",
-   "from": 9.2,
-   "to": 10.4,
-   "line": 7,
-   "problem": "doesn't make sense: Spain asks 'How long' referring to time, but France answers in distance. It's a pun that might miss if you're scrolling fast.",
-   "fix": "rewrite this line",
-   "blocks": false
-  },
-  {
-   "skill": "story",
-   "from": 26.8,
-   "to": 28.4,
-   "line": 20,
-   "problem": "doesn't make sense: Germany asks 'over there' but it's not clear if he means Brazil or the time zones yet.",
+   "from": 10.4,
+   "to": 12.4,
+   "line": 8,
+   "problem": "doesn't make sense: The wordplay on 'how long' switching from border distance to years comes out a bit clunky.",
    "fix": "rewrite this line",
    "blocks": false
   }
@@ -291,43 +336,43 @@
    "name": "SPAIN",
    "lines": 9,
    "recognised": 0.0,
-   "accent": 9.7,
-   "human": 7.5
+   "accent": 10.0,
+   "human": 10.0
   },
   "br": {
    "name": "BRAZIL",
    "lines": 4,
    "recognised": 0.0,
-   "accent": 9.8,
-   "human": 7.5
+   "accent": 10.0,
+   "human": 10.0
   },
   "fr": {
    "name": "FRANCE",
    "lines": 9,
-   "recognised": 0.89,
-   "accent": 9.1,
-   "human": 7.5
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
   },
   "de": {
    "name": "GERMANY",
    "lines": 2,
    "recognised": 0.0,
-   "accent": 9.5,
-   "human": 7.5
+   "accent": 10.0,
+   "human": 10.0
   },
   "us": {
    "name": "USA",
    "lines": 3,
    "recognised": 1.0,
-   "accent": 9.7,
-   "human": 7.5
+   "accent": 10.0,
+   "human": 10.0
   },
   "nl": {
    "name": "NETHERLANDS",
    "lines": 1,
    "recognised": 0.0,
-   "accent": 9.0,
-   "human": 7.5
+   "accent": 10.0,
+   "human": 10.0
   }
  },
  "lines": [
@@ -345,15 +390,15 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 1,
    "who": "br",
    "text": "I'm his NEIGHBOR!",
-   "t0": 1.82,
+   "t0": 1.86,
    "t1": 2.7,
    "heard": 1.0,
    "wer": 0.0,
@@ -363,16 +408,16 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 2,
    "who": "es",
    "text": "You live in SOUTH AMERICA!",
-   "t0": 3.02,
-   "t1": 4.28,
+   "t0": 3.04,
+   "t1": 4.26,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -381,15 +426,15 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 3,
    "who": "br",
    "text": "So does FRANCE!",
-   "t0": 4.62,
+   "t0": 4.64,
    "t1": 5.28,
    "heard": 1.0,
    "wer": 0.0,
@@ -399,8 +444,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -413,12 +458,12 @@
    "wer": 1.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 8.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -431,12 +476,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -453,8 +498,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -471,8 +516,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -480,53 +525,53 @@
    "who": "fr",
    "text": "Seven hundred KILOMETERS.",
    "t0": 10.36,
-   "t1": 12.42,
+   "t1": 12.44,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 8.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 9,
    "who": "es",
    "text": "I meant YEARS!",
-   "t0": 12.64,
+   "t0": 12.66,
    "t1": 13.88,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 10,
    "who": "fr",
    "text": "Oh. Two HUNDRED.",
-   "t0": 14.64,
+   "t0": 15.1,
    "t1": 15.42,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 8.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
@@ -534,35 +579,35 @@
    "who": "es",
    "text": "TWO HUNDRED YEARS?!",
    "t0": 15.42,
-   "t1": 16.7,
+   "t1": 16.74,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 12,
    "who": "br",
    "text": "We have a JUNGLE together!",
-   "t0": 16.7,
-   "t1": 18.38,
+   "t0": 16.74,
+   "t1": 18.36,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -570,24 +615,24 @@
    "who": "fr",
    "text": "And a SPACEPORT.",
    "t0": 18.8,
-   "t1": 19.78,
-   "heard": 1.0,
+   "t1": 18.92,
+   "heard": 0.5,
    "wer": 1.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 14,
    "who": "us",
    "text": "Hold on. FRANCE has a jungle?!",
-   "t0": 19.78,
+   "t0": 19.82,
    "t1": 22.14,
    "heard": 1.0,
    "wer": 0.0,
@@ -597,16 +642,16 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 15,
    "who": "br",
    "text": "He built me a BRIDGE!",
-   "t0": 22.18,
-   "t1": 23.26,
+   "t0": 22.14,
+   "t1": 23.28,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -615,16 +660,16 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 16,
    "who": "es",
    "text": "You never built ME a bridge!",
-   "t0": 23.26,
-   "t1": 24.68,
+   "t0": 23.28,
+   "t1": 24.66,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -633,62 +678,62 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 17,
    "who": "fr",
    "text": "It took six years to OPEN!",
-   "t0": 24.68,
-   "t1": 26.34,
+   "t0": 24.66,
+   "t1": 26.52,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 20,
    "who": "de",
    "text": "What TIME is it over there?",
-   "t0": 26.82,
+   "t0": 26.52,
    "t1": 28.42,
    "heard": 1.0,
    "wer": 0.17,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 21,
    "who": "fr",
    "text": "Over WHERE? I have TWELVE time zones.",
-   "t0": 28.98,
+   "t0": 28.94,
    "t1": 31.18,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -701,20 +746,20 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 23,
    "who": "fr",
    "text": "...my bad.",
-   "t0": 33.86,
-   "t1": 34.46,
+   "t0": 33.84,
+   "t1": 34.48,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -723,7 +768,7 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
+    "human": 10.0,
     "fits": 9.5
    }
   },
@@ -731,7 +776,7 @@
    "i": 24,
    "who": "us",
    "text": "I'm supposed to be NUMBER ONE!",
-   "t0": 34.88,
+   "t0": 34.86,
    "t1": 36.2,
    "heard": 1.0,
    "wer": 0.0,
@@ -741,33 +786,33 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 25,
    "who": "fr",
    "text": "Not on the CLOCK.",
-   "t0": 36.5,
+   "t0": 36.52,
    "t1": 37.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 34,
    "who": "es",
    "text": "Any MORE secrets, France?",
-   "t0": 38.02,
+   "t0": 38.06,
    "t1": 38.94,
    "heard": 1.0,
    "wer": 0.25,
@@ -777,8 +822,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
@@ -786,42 +831,42 @@
    "who": "fr",
    "text": "No. That's EVERYTHING.",
    "t0": 39.48,
-   "t1": 40.94,
+   "t1": 40.96,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 36,
    "who": "nl",
    "text": "...should I tell them about our ISLAND?",
-   "t0": 42.0,
+   "t0": 41.98,
    "t1": 43.76,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "french",
+     "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 7.5,
-    "fits": 9.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 37,
    "who": "es",
    "text": "Your WHAT?!",
-   "t0": 44.32,
+   "t0": 44.34,
    "t1": 44.6,
    "heard": 0.5,
    "wer": 1.0,
@@ -831,12 +876,12 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 7.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 9.5
    }
   }
  ],
  "loudness": -14.1,
- "peak": -1.4,
- "model": "gemini-3-flash-preview"
+ "peak": -1.3,
+ "model": "gemini-3.5-flash"
 }
