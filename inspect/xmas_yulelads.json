@@ -1,14 +1,14 @@
 {
  "slug": "xmas_yulelads",
- "seconds": 33.8,
+ "seconds": 33.6,
  "passed": false,
  "skills": {
-  "words": "fail",
+  "words": "pass",
   "accent": "fail",
   "voice": "pass",
   "sound": "pass",
   "pace": "pass",
-  "picture": "pass",
+  "picture": "fail",
   "first seconds": "pass",
   "story": "fail",
   "ending": "pass",
@@ -18,106 +18,133 @@
   {
    "skill": "accent",
    "from": 0.0,
-   "to": 3.6,
+   "to": 3.7,
    "line": 0,
    "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: icelandic",
    "fix": "new JUDGE DENMARK voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "story",
-   "from": 0.0,
-   "to": 3.6,
-   "line": 0,
-   "problem": "people may swipe here (45%): takes too long to state the premise, boring hook",
-   "fix": "Iceland, your 13 Santas are arrested!",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 4.1,
+   "from": 3.7,
    "to": 5.4,
    "line": 1,
-   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: russian and american",
+   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: irish and american",
    "fix": "new ICELAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 6.6,
-   "to": 9.3,
+   "from": 5.4,
+   "to": 8.8,
    "line": 2,
-   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: german",
+   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: german and american",
    "fix": "new JUDGE DENMARK voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "story",
-   "from": 6.6,
-   "to": 9.3,
+   "from": 5.4,
+   "to": 8.8,
    "line": 2,
-   "problem": "people may swipe here (30%): listing the charges drags on and kills the pacing",
-   "fix": "None",
+   "problem": "people may swipe here (45%): Listing weird names sounds like a history lesson and slows down the vibe.",
+   "fix": "Crazy names! Spoon-Licker and Sausage-Swiper!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 5.5,
+   "to": 5.5,
+   "line": null,
+   "problem": "A fork is held by the Iceland character, but the dialogue mentions Spoon-Licker.",
+   "fix": "Change the fork model to a spoon.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 6.0,
+   "to": 7.0,
+   "line": null,
+   "problem": "A fork is shown instead of a spoon for the Spoon-Licker character.",
+   "fix": "Replace the fork with a spoon.",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 9.9,
+   "from": 9.3,
    "to": 11.1,
    "line": 3,
-   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: scottish and irish",
+   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: french and american",
    "fix": "new ICELAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
    "from": 11.5,
-   "to": 14.1,
+   "to": 14.2,
    "line": 4,
-   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: irish",
-   "fix": "new JUDGE DENMARK voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "words",
-   "from": 17.1,
-   "to": 19.6,
-   "line": 6,
-   "problem": "the voice says it unclearly: \"scaring kids with them literally got banned!\"",
-   "fix": "re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 17.1,
-   "to": 19.6,
-   "line": 6,
-   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: german and british",
+   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: irish and american",
    "fix": "new JUDGE DENMARK voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 19.9,
-   "to": 23.0,
-   "line": 7,
-   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: russian and irish",
+   "from": 14.2,
+   "to": 16.4,
+   "line": 5,
+   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: british and american",
    "fix": "new ICELAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 23.7,
-   "to": 26.5,
-   "line": 8,
-   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: russian and british",
+   "from": 17.2,
+   "to": 19.6,
+   "line": 6,
+   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: american",
    "fix": "new JUDGE DENMARK voice, then re-record this line",
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 17.2,
+   "to": 19.6,
+   "line": 6,
+   "problem": "people may swipe here (30%): It drops random lore about bans instead of keeping the funny court argument going.",
+   "fix": "Scaring kids got them officially canceled!",
+   "blocks": true
+  },
+  {
    "skill": "accent",
-   "from": 26.9,
-   "to": 30.5,
+   "from": 19.6,
+   "to": 23.0,
+   "line": 7,
+   "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: irish and american",
+   "fix": "new ICELAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 23.0,
+   "to": 26.4,
+   "line": 8,
+   "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: german and american",
+   "fix": "new JUDGE DENMARK voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 26.5,
+   "to": 26.5,
+   "line": null,
+   "problem": "Iceland says 'Deal!' but the dialogue box is cut off at the top.",
+   "fix": "Reposition the speech bubble downwards so it is fully visible.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 26.8,
+   "to": 30.3,
    "line": 9,
    "problem": "ICELAND doesn't sound like Iceland here. A blind listener heard: american",
    "fix": "new ICELAND voice, then re-record this line",
@@ -125,8 +152,8 @@
   },
   {
    "skill": "accent",
-   "from": 31.3,
-   "to": 33.2,
+   "from": 31.1,
+   "to": 33.0,
    "line": 10,
    "problem": "JUDGE DENMARK doesn't sound like Judge Denmark here. A blind listener heard: icelandic",
    "fix": "new JUDGE DENMARK voice, then re-record this line",
@@ -134,10 +161,10 @@
   },
   {
    "skill": "story",
-   "from": 17.1,
-   "to": 19.6,
-   "line": 6,
-   "problem": "doesn't make sense: bringing up a ban out of nowhere feels random and breaks the joke flow",
+   "from": 0.0,
+   "to": 3.7,
+   "line": 0,
+   "problem": "doesn't make sense: The intro throws a lot of info out instantly without explaining who these country balls are.",
    "fix": "rewrite this line",
    "blocks": false
   }
@@ -147,15 +174,15 @@
    "name": "JUDGE DENMARK",
    "lines": 6,
    "recognised": 0.0,
-   "accent": 7.6,
-   "human": 9.2
+   "accent": 7.8,
+   "human": 6.9
   },
   "is": {
    "name": "ICELAND",
    "lines": 5,
-   "recognised": 0.2,
-   "accent": 7.3,
-   "human": 9.2
+   "recognised": 0.0,
+   "accent": 7.4,
+   "human": 6.8
   }
  },
  "lines": [
@@ -164,7 +191,7 @@
    "who": "dk",
    "text": "Iceland! Your Santas are under arrest. All THIRTEEN of them!",
    "t0": 0.0,
-   "t1": 3.62,
+   "t1": 3.7,
    "heard": 1.0,
    "wer": 0.1,
    "voice": {
@@ -172,26 +199,26 @@
      "icelandic",
      "icelandic"
     ],
-    "accent": 8.0,
-    "human": 9.5,
-    "fits": 9.0
+    "accent": 8.5,
+    "human": 7.0,
+    "fits": 8.5
    }
   },
   {
    "i": 1,
    "who": "is",
    "text": "Arrest?! Those are my Yule Lads!",
-   "t0": 4.08,
-   "t1": 5.38,
-   "heard": 1.0,
+   "t0": 3.7,
+   "t1": 5.42,
+   "heard": 0.83,
    "wer": 0.33,
    "voice": {
     "heard": [
-     "russian",
+     "irish",
      "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
+    "accent": 7.5,
+    "human": 7.0,
     "fits": 8.5
    }
   },
@@ -199,89 +226,89 @@
    "i": 2,
    "who": "dk",
    "text": "Charges: Spoon-Licker. Door-Slammer. Sausage-Swiper!",
-   "t0": 6.62,
-   "t1": 9.34,
-   "heard": 0.86,
+   "t0": 5.42,
+   "t1": 8.78,
+   "heard": 0.71,
    "wer": 0.0,
    "voice": {
     "heard": [
      "german",
-     "german"
+     "american"
     ],
-    "accent": 7.5,
-    "human": 9.5,
-    "fits": 8.5
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.0
    }
   },
   {
    "i": 3,
    "who": "is",
    "text": "...they're just hungry, bro.",
-   "t0": 9.94,
-   "t1": 11.06,
+   "t0": 9.34,
+   "t1": 11.1,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "scottish",
-     "irish"
+     "french",
+     "american"
     ],
-    "accent": 6.0,
-    "human": 9.0,
-    "fits": 8.0
+    "accent": 7.0,
+    "human": 6.5,
+    "fits": 7.5
    }
   },
   {
    "i": 4,
    "who": "dk",
    "text": "And naughty kids get a ROTTEN POTATO in their shoe!",
-   "t0": 11.52,
-   "t1": 14.1,
+   "t0": 11.48,
+   "t1": 14.16,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "irish",
-     "irish"
+     "american"
     ],
     "accent": 7.5,
-    "human": 9.0,
-    "fits": 9.0
+    "human": 7.0,
+    "fits": 8.5
    }
   },
   {
    "i": 5,
    "who": "is",
    "text": "...it's a very nice potato, honestly.",
-   "t0": 14.66,
-   "t1": 16.28,
+   "t0": 14.16,
+   "t1": 16.44,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "icelandic",
-     "british"
+     "british",
+     "american"
     ],
-    "accent": 8.0,
-    "human": 9.5,
-    "fits": 8.5
+    "accent": 7.0,
+    "human": 7.0,
+    "fits": 7.5
    }
   },
   {
    "i": 6,
    "who": "dk",
    "text": "Scaring kids with them literally got BANNED!",
-   "t0": 17.06,
-   "t1": 19.62,
+   "t0": 17.22,
+   "t1": 19.58,
    "heard": 0.86,
-   "wer": 0.43,
+   "wer": 0.14,
    "voice": {
     "heard": [
-     "german",
-     "british"
+     "american",
+     "american"
     ],
-    "accent": 6.5,
-    "human": 9.0,
+    "accent": 8.0,
+    "human": 7.0,
     "fits": 8.0
    }
   },
@@ -289,44 +316,44 @@
    "i": 7,
    "who": "is",
    "text": "That wasn't the lads. That was their MOM. She hunts naughty kids!",
-   "t0": 19.92,
-   "t1": 22.96,
+   "t0": 19.58,
+   "t1": 22.98,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "russian",
-     "irish"
+     "irish",
+     "american"
     ],
-    "accent": 7.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 7.5,
+    "human": 7.0,
+    "fits": 8.0
    }
   },
   {
    "i": 8,
    "who": "dk",
    "text": "...Ruling: the lads go free. Nobody tell their mom.",
-   "t0": 23.72,
-   "t1": 26.46,
+   "t0": 22.98,
+   "t1": 26.38,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "russian",
-     "british"
+     "german",
+     "american"
     ],
     "accent": 7.5,
-    "human": 9.0,
-    "fits": 9.0
+    "human": 7.0,
+    "fits": 8.0
    }
   },
   {
    "i": 9,
    "who": "is",
    "text": "Deal! Oh, and their cat goes after anyone without NEW clothes for Christmas.",
-   "t0": 26.86,
-   "t1": 30.48,
+   "t0": 26.78,
+   "t1": 30.32,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -334,27 +361,27 @@
      "american",
      "american"
     ],
-    "accent": 8.5,
-    "human": 9.5,
-    "fits": 8.5
+    "accent": 8.0,
+    "human": 6.5,
+    "fits": 6.5
    }
   },
   {
    "i": 10,
    "who": "dk",
    "text": "...Iceland, is this sweater new enough?",
-   "t0": 31.3,
-   "t1": 33.18,
-   "heard": 0.67,
-   "wer": 0.17,
+   "t0": 31.14,
+   "t1": 32.96,
+   "heard": 1.0,
+   "wer": 0.0,
    "voice": {
     "heard": [
      "icelandic",
      "icelandic"
     ],
     "accent": 8.5,
-    "human": 9.5,
-    "fits": 9.0
+    "human": 7.0,
+    "fits": 8.5
    }
   }
  ],
