@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T03:36:33Z",
+ "updated": "2026-12-25T03:44:59Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -133,18 +133,18 @@
    "plain": "Best yesterday: the Japan chicken reel with 1,480 views. Worst: the 3-in-1 TikTok with 171."
   },
   "strategist": {
-   "at": "2026-12-24T03:44:59Z",
+   "at": "2026-12-25T03:44:59Z",
    "doing": "Nightly check done",
-   "last": "Dec23: YT 3/3, IG 2/2, TT 1/1 posted; Buffer full to Dec 31",
-   "needs_asem": "Dec 24 YT carol (1PM) + japan chicken (6PM) are private, no publishAt. Publish by hand, or let youtube worker set publishAt after quota resets ~08:00Z?",
+   "last": "Dec24: YT 3/3, IG 2/2, TT 1/1 posted; 25/25 runs green",
+   "needs_asem": "TikTok empty Dec 27/29/30: yes to single 60-75s stories? Also check KFC Short WFTLjmzb93U in Studio (1 view at 3h).",
    "screen": [
-    "BROKEN: Dec24 YT 2 private",
-    "BROKEN: Dec25-26 3 YT no poster",
-    "BROKEN: YT API quota out",
-    "OK: Dec23 all slots posted",
-    "TRY: pin 1-word vote, 5+ comments"
-   ],
-   "plain": "Every post went out yesterday, on all three apps."
+    "BROKEN: KFC YT Short 1 view at 3h",
+    "BROKEN: TT nothing Dec 27/29/30",
+    "BROKEN: factory idle since Dec 20",
+    "FIXED: Dec 24 YT private Shorts replaced, live",
+    "TRY: 3 TT single stories booked",
+    "TRY: YT stats before quota burns"
+   ]
   },
   "mayor": {
    "at": "2026-12-24T05:03:36Z",
