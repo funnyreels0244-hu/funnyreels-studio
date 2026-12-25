@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T20:26:17Z",
+ "updated": "2026-12-25T20:35:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -226,17 +226,17 @@
    "reply_to_mayor": "Next 72 hours: 9 videos pass, 0 blocked. 24 new cuts checked, 6 need a fix."
   },
   "backup": {
-   "at": "2026-12-25T17:26:52Z",
-   "plain": "The noon Christmas heist reel is live on Instagram, and the rest of today is still booked.",
-   "doing": "Next check 3:22 PM ET, after the 1 PM Coca-Cola video.",
-   "last": "12:22 PM check. Noon reel read in Instagram's own list: there once, 12:09 PM. Posting queue re-read from Buffer at 12:23 PM: no errors, Friday to Sunday at the planned times. Heist part 1 (6 PM) and plates (Sat 6 PM) on YouTube are NOT verified this run: allowance used up, 3 of 3 tries refused; last proven 3:22 AM. The YouTube worker looks again at 1:08 PM. 1 queue note corrected.",
-   "needs_asem": "TikTok has nothing booked for Dec 27, 29 and 30. Sunday is the first empty day. Fill them with the finished single stories, or skip? Nothing is booked on any app after Dec 31.",
+   "at": "2026-12-25T20:35:00Z",
+   "plain": "Coca-Cola Santa and Iceland's Santas are public, tonight's heist video is healthy on YouTube, and two missing questions are now posted.",
+   "doing": "Next check 6:22 PM ET, right after the 6 PM posts.",
+   "last": "3:22 PM check. YouTube answered: heist part 1 (tonight 6 PM) and plates (Sat 6 PM) are processed with a real length and the right publish time. Today's three posts are public, once each. Iceland and Coca-Cola had no question from us; Comments posted both, read back. 1 mistake written on Comments, waiting for Asem. The Eiffel video is not in Saturday's 6 PM slots yet: main chat is still rendering it.",
+   "needs_asem": "TikTok has nothing booked for Dec 27, 29 and 30. Sunday is the first empty day. Fill them, or skip? Nothing is booked on any app after Dec 31.",
    "screen": [
-    "Fri noon heist reel: live on Instagram, once",
-    "Fri 1 PM Coca-Cola Santa: booked, no error",
-    "Fri 6 PM heist part 1 on YouTube: not re-checked, worked at 3:22 AM",
+    "Today 10 AM, noon, 1 PM: all public",
+    "Fri 6 PM YouTube heist: healthy, read live",
     "Fri 6 PM Instagram and TikTok: booked, no error",
-    "Sat and Sun: booked, no error (plates on YouTube not re-checked)",
+    "Sat midday heist part 2: booked, no error",
+    "Sat 6 PM: Eiffel video still being made, old videos still booked",
     "TikTok: empty Sunday, Dec 29 and 30"
    ]
   },
@@ -246,7 +246,7 @@
    "last": "No-retell rule: nothing retells a story from the last 14 days (ep 4 retell got 1 YT view)",
    "needs_asem": "Verify the YouTube channel (Studio > Settings > Channel > Feature eligibility), free, lifts the upload limit",
    "screen": [
-    "1★ No-retell rule (ep4: 329 IG / 1 YT)",
+    "1\u2605 No-retell rule (ep4: 329 IG / 1 YT)",
     "2 Asem: verify YT channel (free)",
     "3 Saint Nicholas: Turkey v Greece v Italy",
     "4 TikTok singles 60-75s, not comps",
@@ -337,12 +337,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
+   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
+   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
+   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
+   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
+   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
   ]
  }
 }
