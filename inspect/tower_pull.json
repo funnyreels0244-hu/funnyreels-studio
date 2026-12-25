@@ -1,0 +1,648 @@
+{
+ "slug": "tower_pull",
+ "seconds": 67.9,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "picture",
+   "from": 0.0,
+   "to": 1.5,
+   "line": null,
+   "problem": "The main character represents the Czech Republic, but the video's character design uses horizontal stripes (white, red, blue) instead of the correct Czech flag (white and red horizontal with a blue triangle on the hoist side).",
+   "fix": "Correct the countryball's flag pattern to properly show the Czech flag.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 1.9,
+   "to": 2.4,
+   "line": 1,
+   "problem": "THE BUYER doesn't sound like The Buyer here. A blind listener heard: american",
+   "fix": "new THE BUYER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 7.4,
+   "to": 11.1,
+   "line": 4,
+   "problem": "people may swipe here (45%): It slows down and sounds like boring history class stuff.",
+   "fix": "Then he did something even more insane.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 11.1,
+   "to": 12.6,
+   "line": 5,
+   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american",
+   "fix": "new VICTOR voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 16.8,
+   "to": 18.6,
+   "line": 7,
+   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american",
+   "fix": "new VICTOR voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 22.4,
+   "to": 23.3,
+   "line": 9,
+   "problem": "THE BUYER doesn't sound like The Buyer here. A blind listener heard: american",
+   "fix": "new THE BUYER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 26.1,
+   "to": 28.1,
+   "line": 12,
+   "problem": "THE BUYER doesn't sound like The Buyer here. A blind listener heard: american",
+   "fix": "new THE BUYER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 31.5,
+   "to": 32.4,
+   "line": 14,
+   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american",
+   "fix": "new VICTOR voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 33.1,
+   "to": 35.7,
+   "line": 15,
+   "problem": "people may swipe here (30%): Just saying America randomly makes no sense and kills the vibe.",
+   "fix": "So he tried it in America!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 59.3,
+   "to": 59.5,
+   "line": 31,
+   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american",
+   "fix": "new VICTOR voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 65.4,
+   "to": 66.8,
+   "line": 34,
+   "problem": "THE BUYER doesn't sound like The Buyer here. A blind listener heard: american",
+   "fix": "new THE BUYER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 7.4,
+   "to": 11.1,
+   "line": 4,
+   "problem": "doesn't make sense: Introducing Victor randomly without explaining who he is feels abrupt.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 33.1,
+   "to": 35.7,
+   "line": 15,
+   "problem": "doesn't make sense: Ending the line with just 'AMERICA!' is random and doesn't explain the joke.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 55.5,
+   "to": 56.5,
+   "line": null,
+   "problem": "Several countryballs representing onlookers appear lined up, but some of their flags have incorrect color orders or missing elements.",
+   "fix": "Ensure all background countryball flags are accurately rendered according to official designs.",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "n": {
+   "name": "",
+   "lines": 17,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 9.8
+  },
+  "fr": {
+   "name": "THE BUYER",
+   "lines": 4,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 9.9
+  },
+  "vi": {
+   "name": "VICTOR",
+   "lines": 4,
+   "recognised": 0.0,
+   "accent": 9.9,
+   "human": 9.8
+  },
+  "cap": {
+   "name": "AL CAPONE",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 9.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "n",
+   "text": "This guy just SOLD the EIFFEL TOWER.",
+   "t0": 0.0,
+   "t1": 1.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "fr",
+   "text": "It's MINE!",
+   "t0": 1.94,
+   "t1": 2.36,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "n",
+   "text": "He does NOT own the Eiffel Tower.",
+   "t0": 2.96,
+   "t1": 4.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "n",
+   "text": "And somehow, that's not even his CRAZIEST trick.",
+   "t0": 4.94,
+   "t1": 7.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "n",
+   "text": "Meet VICTOR. He reads that the tower is RUSTY, and costs a FORTUNE.",
+   "t0": 7.4,
+   "t1": 11.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "vi",
+   "text": "...interesting.",
+   "t0": 11.06,
+   "t1": 12.56,
+   "heard": 0.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "n",
+   "text": "So he prints some FAKE paperwork, and BOOM. Now he's the GOVERNMENT.",
+   "t0": 12.56,
+   "t1": 16.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "vi",
+   "text": "We're selling it for SCRAP. Tell NOBODY.",
+   "t0": 16.8,
+   "t1": 18.6,
+   "heard": 0.88,
+   "wer": 0.12,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "n",
+   "text": "One guy wants it so BAD, he even pays a BRIBE.",
+   "t0": 19.1,
+   "t1": 21.74,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "fr",
+   "text": "SEVENTY thousand! CASH!",
+   "t0": 22.36,
+   "t1": 23.3,
+   "heard": 0.67,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "n",
+   "text": "One HOUR later, Victor's on a TRAIN.",
+   "t0": 23.78,
+   "t1": 25.54,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 12,
+   "who": "fr",
+   "text": "Hello, POLICE? I bought the... NEVER MIND.",
+   "t0": 26.14,
+   "t1": 28.14,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "n",
+   "text": "Nobody calls the cops. So he tries it AGAIN.",
+   "t0": 28.14,
+   "t1": 31.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 14,
+   "who": "vi",
+   "text": "Who wants a TOWER?",
+   "t0": 31.46,
+   "t1": 32.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 15,
+   "who": "n",
+   "text": "This time, somebody calls the cops. So... AMERICA!",
+   "t0": 33.1,
+   "t1": 35.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "n",
+   "text": "Then he goes after the SCARIEST man in America. AL CAPONE.",
+   "t0": 36.38,
+   "t1": 39.52,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 25,
+   "who": "n",
+   "text": "He takes FIFTY THOUSAND dollars. Two months later, he gives it ALL back.",
+   "t0": 39.92,
+   "t1": 43.8,
+   "heard": 0.85,
+   "wer": 0.08,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 26,
+   "who": "cap",
+   "text": "Finally. An HONEST man.",
+   "t0": 44.54,
+   "t1": 45.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 27,
+   "who": "n",
+   "text": "Capone is so TOUCHED, he tips him FIVE THOUSAND.",
+   "t0": 46.34,
+   "t1": 48.5,
+   "heard": 0.89,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 28,
+   "who": "n",
+   "text": "...THAT was the scam.",
+   "t0": 49.98,
+   "t1": 50.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 29,
+   "who": "n",
+   "text": "They finally LOCK HIM UP. So he climbs out the WINDOW, on his own BEDSHEETS.",
+   "t0": 51.36,
+   "t1": 55.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 30,
+   "who": "n",
+   "text": "People are STARING. So he pretends he's washing the WINDOWS.",
+   "t0": 55.28,
+   "t1": 58.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 31,
+   "who": "vi",
+   "text": "MORNING!",
+   "t0": 59.34,
+   "t1": 59.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 32,
+   "who": "n",
+   "text": "They did CATCH him. TWENTY years in ALCATRAZ.",
+   "t0": 60.06,
+   "t1": 63.0,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 33,
+   "who": "n",
+   "text": "But somewhere in PARIS...",
+   "t0": 63.38,
+   "t1": 64.6,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 34,
+   "who": "fr",
+   "text": "So... when can I PICK IT UP?",
+   "t0": 65.44,
+   "t1": 66.8,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.3,
+ "model": "gemini-3.5-flash-lite"
+}
