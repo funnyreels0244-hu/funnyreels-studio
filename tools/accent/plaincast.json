@@ -1,0 +1,50 @@
+{
+ "de": [
+  {
+   "am_adam": 0.5,
+   "am_eric": 0.5
+  },
+  1.08,
+  "en-us"
+ ],
+ "uk": [
+  {
+   "bm_daniel": 0.7,
+   "bm_fable": 0.3
+  },
+  1.06,
+  "en-gb"
+ ],
+ "be": [
+  {
+   "am_puck": 0.65,
+   "am_liam": 0.35
+  },
+  1.1,
+  "en-us"
+ ],
+ "fr": [
+  {
+   "bm_fable": 0.7,
+   "am_eric": 0.3
+  },
+  1.08,
+  "en-gb"
+ ],
+ "nl": [
+  {
+   "am_echo": 0.6,
+   "am_michael": 0.4
+  },
+  1.05,
+  "en-us"
+ ],
+ "pe": [
+  {
+   "af_heart": 0.75,
+   "af_nova": 0.25
+  },
+  1.0,
+  "en-us"
+ ]
+}

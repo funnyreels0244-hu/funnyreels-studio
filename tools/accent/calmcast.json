@@ -1,0 +1,226 @@
+{
+ "be": [
+  {
+   "am_puck": 0.65,
+   "am_liam": 0.35
+  },
+  "en-us",
+  "m"
+ ],
+ "fr": [
+  {
+   "bm_fable": 0.7,
+   "am_eric": 0.3
+  },
+  "en-gb",
+  "m"
+ ],
+ "uk": [
+  {
+   "bm_daniel": 0.7,
+   "bm_fable": 0.3
+  },
+  "en-gb",
+  "m"
+ ],
+ "nl": [
+  {
+   "am_echo": 0.6,
+   "am_michael": 0.4
+  },
+  "en-us",
+  "m"
+ ],
+ "pe": [
+  {
+   "af_heart": 0.75,
+   "af_nova": 0.25
+  },
+  "en-us",
+  "f"
+ ],
+ "de": [
+  {
+   "am_adam": 0.5,
+   "am_eric": 0.5
+  },
+  "en-us",
+  "m"
+ ],
+ "it": [
+  {
+   "am_liam": 0.55,
+   "am_fenrir": 0.45
+  },
+  "en-us",
+  "m"
+ ],
+ "it2": [
+  {
+   "af_sarah": 0.6,
+   "af_heart": 0.4
+  },
+  "en-us",
+  "f"
+ ],
+ "es": [
+  {
+   "af_bella": 0.6,
+   "af_nova": 0.4
+  },
+  "en-us",
+  "f"
+ ],
+ "br": [
+  {
+   "am_santa": 0.5,
+   "am_liam": 0.5
+  },
+  "en-us",
+  "m"
+ ],
+ "ca": [
+  {
+   "af_sarah": 0.5,
+   "bf_emma": 0.5
+  },
+  "en-us",
+  "f"
+ ],
+ "ch": [
+  {
+   "bm_lewis": 0.6,
+   "am_michael": 0.4
+  },
+  "en-us",
+  "m"
+ ],
+ "ch2": [
+  {
+   "am_liam": 0.7,
+   "am_puck": 0.3
+  },
+  "en-us",
+  "m"
+ ],
+ "li": [
+  {
+   "bf_emma": 0.7,
+   "af_heart": 0.3
+  },
+  "en-gb",
+  "f"
+ ],
+ "mc": [
+  {
+   "am_puck": 0.6,
+   "am_santa": 0.4
+  },
+  "en-us",
+  "m"
+ ],
+ "id": [
+  {
+   "am_echo": 0.7,
+   "am_adam": 0.3
+  },
+  "en-us",
+  "m"
+ ],
+ "pl": [
+  {
+   "am_fenrir": 0.6,
+   "am_onyx": 0.4
+  },
+  "en-us",
+  "m"
+ ],
+ "ye": [
+  {
+   "am_onyx": 0.5,
+   "am_fenrir": 0.5
+  },
+  "en-us",
+  "m"
+ ],
+ "in": [
+  {
+   "am_echo": 0.5,
+   "am_liam": 0.5
+  },
+  "en-us",
+  "m"
+ ],
+ "cn": [
+  {
+   "am_adam": 0.7,
+   "am_puck": 0.3
+  },
+  "en-us",
+  "m"
+ ],
+ "et": [
+  {
+   "af_kore": 0.6,
+   "af_heart": 0.4
+  },
+  "en-us",
+  "f"
+ ],
+ "au": [
+  {
+   "am_fenrir": 0.5,
+   "bm_fable": 0.5
+  },
+  "en-gb",
+  "m"
+ ],
+ "nz": [
+  {
+   "am_echo": 0.6,
+   "bm_fable": 0.4
+  },
+  "en-gb",
+  "m"
+ ],
+ "pm": [
+  {
+   "bm_george": 0.7,
+   "bm_daniel": 0.3
+  },
+  "en-gb",
+  "m"
+ ],
+ "gun": [
+  {
+   "am_puck": 0.6,
+   "am_liam": 0.4
+  },
+  "en-us",
+  "m"
+ ],
+ "em": [
+  {
+   "am_onyx": 0.7,
+   "bm_lewis": 0.3
+  },
+  "en-us",
+  "m"
+ ],
+ "adm": [
+  {
+   "bm_lewis": 0.7,
+   "bm_daniel": 0.3
+  },
+  "en-gb",
+  "m"
+ ],
+ "tour": [
+  {
+   "af_bella": 0.6,
+   "af_sky": 0.4
+  },
+  "en-us",
+  "f"
+ ]
+}
