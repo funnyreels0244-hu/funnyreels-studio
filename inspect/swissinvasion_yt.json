@@ -1,0 +1,641 @@
+{
+ "slug": "swissinvasion_yt",
+ "seconds": 49.7,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "fail",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 2.0,
+   "to": 3.2,
+   "line": 1,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: french and american",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "pace",
+   "from": 4.0,
+   "to": 7.0,
+   "line": 3,
+   "problem": "nobody talks for 3.0 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 7.0,
+   "to": 7.3,
+   "line": 3,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 10.8,
+   "to": 11.2,
+   "line": 5,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 14.5,
+   "to": 15.3,
+   "line": 7,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 18.4,
+   "to": 20.3,
+   "line": 11,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 22.0,
+   "to": 22.5,
+   "line": null,
+   "problem": "The text says 'SKI RESORT!' but the sign in the scene says 'I RESORT'",
+   "fix": "Correct the sign to read 'SKI RESORT'",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 22.7,
+   "to": 24.5,
+   "line": 13,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 27.1,
+   "to": 27.5,
+   "line": 17,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 30.8,
+   "to": 32.0,
+   "line": 21,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 32.5,
+   "to": 33.9,
+   "line": 22,
+   "problem": "people may swipe here (75%): It mentions an unknown town name right before second 40, totally killing the vibe and sounding like a boring history lesson.",
+   "fix": "Go to my village!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 35.4,
+   "to": 35.9,
+   "line": 23,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 37.3,
+   "to": 38.3,
+   "line": 25,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 41.1,
+   "to": 43.4,
+   "line": 27,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: french and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 47.4,
+   "to": 48.8,
+   "line": 29,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: french and american",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 47.4,
+   "to": 48.8,
+   "line": 29,
+   "problem": "people may swipe here (60%): The punchline is weak and drags out the video past the point of being funny.",
+   "fix": "Oh no, not again.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 32.5,
+   "to": 33.9,
+   "line": 22,
+   "problem": "doesn't make sense: Saying 'Triesenberg' out of nowhere sounds like a random history fact and makes me tune out.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 45.3,
+   "to": 47.4,
+   "line": 29,
+   "problem": "nobody talks for 2.1 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "ch": {
+   "name": "SWITZERLAND",
+   "lines": 12,
+   "recognised": 1.0,
+   "accent": 7.9,
+   "human": 9.0
+  },
+  "ch2": {
+   "name": "SOLDIER",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 7.8,
+   "human": 9.0
+  },
+  "li": {
+   "name": "LIECHTENSTEIN",
+   "lines": 10,
+   "recognised": 0.0,
+   "accent": 7.8,
+   "human": 9.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "ch",
+   "text": "Who put a GNOME in Switzerland?",
+   "t0": 0.0,
+   "t1": 1.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "ch2",
+   "text": "...this isn't Switzerland.",
+   "t0": 2.0,
+   "t1": 3.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "ch",
+   "text": "RUN!",
+   "t0": 3.9,
+   "t1": 3.98,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "li",
+   "text": "Hello?",
+   "t0": 6.96,
+   "t1": 7.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "ch",
+   "text": "Hi. Um. We INVADED you last night.",
+   "t0": 8.02,
+   "t1": 10.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "li",
+   "text": "You WHAT?",
+   "t0": 10.8,
+   "t1": 11.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "ch",
+   "text": "A hundred and seventy soldiers. With RIFLES.",
+   "t0": 12.5,
+   "t1": 14.18,
+   "heard": 0.83,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "li",
+   "text": "I was ASLEEP!",
+   "t0": 14.52,
+   "t1": 15.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "ch",
+   "text": "We noticed. We met your GNOME.",
+   "t0": 15.78,
+   "t1": 17.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 11,
+   "who": "li",
+   "text": "Wait. Was that you with the CHAIRS?",
+   "t0": 18.4,
+   "t1": 20.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 12,
+   "who": "ch",
+   "text": "...what chairs?",
+   "t0": 20.96,
+   "t1": 21.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 13,
+   "who": "li",
+   "text": "You bombed my SKI RESORT!",
+   "t0": 22.7,
+   "t1": 24.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 14,
+   "who": "ch",
+   "text": "We were aiming at SWITZERLAND!",
+   "t0": 24.98,
+   "t1": 26.22,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "li",
+   "text": "And the ROCKETS?",
+   "t0": 27.08,
+   "t1": 27.52,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "ch",
+   "text": "That was the WIND!",
+   "t0": 27.52,
+   "t1": 29.94,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 21,
+   "who": "li",
+   "text": "And the soldiers in my VILLAGE?",
+   "t0": 30.82,
+   "t1": 32.04,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "ch",
+   "text": "They had ORDERS! \"Go to Triesenberg.\"",
+   "t0": 32.5,
+   "t1": 33.92,
+   "heard": 0.83,
+   "wer": 0.17,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "li",
+   "text": "Triesenberg is MINE!",
+   "t0": 35.4,
+   "t1": 35.86,
+   "heard": 0.67,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "ch",
+   "text": "...oh.",
+   "t0": 35.86,
+   "t1": 37.3,
+   "heard": 0.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 25,
+   "who": "li",
+   "text": "That's FOUR times!",
+   "t0": 37.3,
+   "t1": 38.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 26,
+   "who": "ch",
+   "text": "I promise. Never AGAIN.",
+   "t0": 38.78,
+   "t1": 40.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 27,
+   "who": "li",
+   "text": "Fine. At least you never brought HELICOPTERS.",
+   "t0": 41.08,
+   "t1": 43.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 28,
+   "who": "ch",
+   "text": "...write that down.",
+   "t0": 44.48,
+   "t1": 45.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 29,
+   "who": "ch2",
+   "text": "Captain? There's a GNOME.",
+   "t0": 47.38,
+   "t1": 48.76,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.5,
+    "human": 9.0,
+    "fits": 8.0
+   }
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.4,
+ "model": "gemini-3.5-flash-lite"
+}
