@@ -52,7 +52,10 @@
    "q": "The what-if Japan chicken Short had 1 view 3 hours after going public (Santa tracker had 265 in 27 min). Can you open it in YouTube Studio and say if it shows a restriction or 'limited' label?",
    "why": "If YouTube is holding it back, the next videos could be hit the same way. The API allowance was used up, so the crew couldn't check.",
    "asked_by": "mayor",
-   "asked_at": "2026-12-25T05:04:09Z"
+   "asked_at": "2026-12-25T05:04:09Z",
+   "answered": "checked by Claude, not by Asem",
+   "answered_at": "2026-12-25T19:00:00Z",
+   "how": "Main chat looked in YouTube Studio on Dec 25: no restriction on it. YouTube just did not show it to people. Do not re-upload."
   },
   {
    "id": "factory_paused",
