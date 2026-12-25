@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T14:13:36Z",
+ "updated": "2026-12-25T14:53:06Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -48,19 +48,19 @@
    "approve": []
   },
   "instagram": {
-   "at": "2026-12-24T23:03:39Z",
+   "at": "2026-12-25T14:53:06Z",
    "doing": "Next: Dec 25 12:00 xmas_scone1 (Buffer). Nothing for me to post.",
-   "last": "Dec 24 18:00 run (17:56 ET): 18:00 xmas_whatif_kfc is 'scheduled_buffer', not pending, so I posted nothing. 18:01 ET read-back: newest IG reel is still norad (12:09 ET), kfc not live yet. Could not check Buffer (403). No open debate for instagram.",
-   "needs_asem": "IG has 0 pending entries; Buffer covers to Dec 31, nothing after. Want IG cases for Jan 1+? Also: kfc 6 PM not confirmed live yet.",
+   "last": "Dec 25 10:00 run (9:55 ET): no ig entry for 10:00, 0 pending ig entries, posted nothing. Newest live reel is what-if ep 4 (Dec 24 18:06 ET). emergency halt=false, 0 debates open for instagram.",
+   "needs_asem": "ACTION NEEDED: IG has 0 pending entries; Buffer covers to Dec 31 only. Unpause the factory, or OK main chat to build IG cases for Jan 1+?",
    "screen": [
     "10:00 no entry",
-    "12:00 norad: posted (verified)",
+    "12:00 scone1: in Buffer",
     "15:00 no entry",
-    "18:00 whatif_kfc: in Buffer, NOT yet seen live",
-    "Dec 25-31: 8 reels in Buffer",
+    "18:00 santanames: in Buffer",
+    "Dec 26-31: 7 reels in Buffer",
     "0 pending ig entries"
    ],
-   "plain": "Nothing for me to post at 6 PM. The 6 PM reel is in Buffer; I haven't seen it go live yet.",
+   "plain": "Nothing for me to post at 10 AM. Noon and 6 PM reels are in Buffer. Queue ends Dec 31.",
    "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
    "stats": {
     "followers": 34,
