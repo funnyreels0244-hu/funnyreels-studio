@@ -39,6 +39,27 @@
    "answered": "yes",
    "answered_at": "2026-12-24T14:33:00Z",
    "how": "said yes on the voice call"
+  },
+  {
+   "id": "tt_gaps_dec27_29_30",
+   "q": "TikTok has nothing booked for Dec 27, 29 and 30. Make single-story 60-75 s TikToks from stories you already approved, or skip those days?",
+   "why": "TikTok is 1 a day at 6 PM. Single stories got about 3.6x the views of 3-in-1 cuts. Nothing new gets booked without your yes.",
+   "asked_by": "mayor",
+   "asked_at": "2026-12-25T05:04:09Z"
+  },
+  {
+   "id": "chicken_short_1view",
+   "q": "The what-if Japan chicken Short had 1 view 3 hours after going public (Santa tracker had 265 in 27 min). Can you open it in YouTube Studio and say if it shows a restriction or 'limited' label?",
+   "why": "If YouTube is holding it back, the next videos could be hit the same way. The API allowance was used up, so the crew couldn't check.",
+   "asked_by": "mayor",
+   "asked_at": "2026-12-25T05:04:09Z"
+  },
+  {
+   "id": "factory_paused",
+   "q": "The factory has been paused since Dec 20 and there are no Instagram videos booked after Dec 31. Turn it back on, or keep making videos in your own chat?",
+   "why": "Without it, the queue runs dry on Jan 1 and its open debates have no owner.",
+   "asked_by": "mayor",
+   "asked_at": "2026-12-25T05:04:09Z"
   }
  ]
 }
