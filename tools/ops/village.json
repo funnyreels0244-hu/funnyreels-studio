@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T14:53:06Z",
+ "updated": "2026-12-25T15:01:56Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -226,17 +226,17 @@
    "reply_to_mayor": "Next 72 hours: 9 videos pass, 0 blocked. 24 new cuts checked, 6 need a fix."
   },
   "backup": {
-   "at": "2026-12-25T11:29:17Z",
-   "plain": "Today's posts are all still booked. YouTube wouldn't let me re-check two of them, but both worked at 3:22 AM.",
-   "doing": "Next check 9:22 AM ET, before the 10 AM post.",
-   "last": "6:22 AM check. Nothing was due yet today. Buffer read live at 6:25 AM: 20 posts booked, 0 errors, and Friday to Sunday match the plan. YouTube's allowance was used up on all 4 tries, so Iceland, heist part 1 and plates are not verified this run; at 3:22 AM all three were processed with the right publish times. Their owner tries again at 8:08 AM. 2 sound jobs for unbooked New Year versions failed at 4:39 and 5:04 AM; the next run at 5:05 AM worked. 0 fixes needed from me.",
-   "needs_asem": "TikTok has nothing booked for Dec 27, 29 and 30. Sunday is the first empty day. Fill them with the finished single stories, or skip?",
+   "at": "2026-12-25T15:01:56Z",
+   "plain": "Iceland's 13 Santas went public on YouTube at 10 AM, and everything else for today is still booked.",
+   "doing": "Next check 12:22 PM ET, after the noon reel.",
+   "last": "9:22 AM check, finished after 10 AM. Iceland opened on our public Shorts page at 10:01: there once. Buffer read live at 9:23: 20 posts booked, 0 errors. Heist part 1 (6 PM) and plates (Sat) are not verified this run: YouTube's allowance is used up, 4 of 4 tries refused; last proven at 3:22 AM. I started the YouTube worker at 9:24 to try again; it had not finished when I did. 0 fixes needed.",
+   "needs_asem": "TikTok has nothing booked for Dec 27, 29 and 30. Sunday is the first empty day. Fill them with the finished single stories, or skip? Instagram and YouTube have nothing booked after Dec 31.",
    "screen": [
-    "Fri 10 AM Iceland: not re-checked, worked at 3:22 AM",
-    "Fri 1 PM Coke Santa: booked, no error",
-    "Fri 6 PM heist part 1: not re-checked, worked at 3:22 AM",
-    "Fri Instagram noon and 6 PM, TikTok 6 PM: booked",
-    "What-if Japan: still 1 view, Studio shows no restriction",
+    "Fri 10 AM Iceland: public, seen live",
+    "Fri noon heist reel, 1 PM Coke Santa: booked, no error",
+    "Fri 6 PM heist part 1 on YouTube: not re-checked, worked at 3:22 AM",
+    "Fri 6 PM Instagram and TikTok: booked, no error",
+    "What-if Japan: still 1 view after 15 hours",
     "TikTok: empty Sunday, Dec 29 and 30"
    ]
   },
