@@ -57,8 +57,8 @@
   },
   {
    "who": "n",
-   "text": "Meet VICTOR. He reads that the tower is RUSTY, and fixing it costs a FORTUNE.",
-   "tts": "Meet Victor. He reads that the tower is rusty, and fixing it costs a fortune."
+   "text": "Meet VICTOR. He reads that the tower is RUSTY, and costs a FORTUNE.",
+   "tts": "Meet Victor. He reads that the tower is rusty, and costs a fortune."
   },
   {
    "who": "vi",
@@ -82,8 +82,8 @@
   },
   {
    "who": "fr",
-   "text": "SEVENTY thousand DOLLARS!",
-   "tts": "seventy thousand dollars!"
+   "text": "SEVENTY thousand! CASH!",
+   "tts": "seventy thousand! cash!"
   },
   {
    "who": "n",
@@ -102,8 +102,8 @@
   },
   {
    "who": "n",
-   "text": "So Victor comes BACK, and tries it AGAIN.",
-   "tts": "So Victor comes back, and tries it again!"
+   "text": "Nobody calls the cops. So he tries it AGAIN.",
+   "tts": "Nobody calls the cops. So he tries it again!"
   },
   {
    "who": "vi",
@@ -112,8 +112,8 @@
   },
   {
    "who": "n",
-   "text": "This time, the cops are onto him. So he runs to AMERICA.",
-   "tts": "This time, the cops are onto him. So he runs to America."
+   "text": "This time, somebody calls the cops. So... AMERICA!",
+   "tts": "This time, somebody calls the cops. So... America!"
   },
   {
    "who": "n",
@@ -197,8 +197,8 @@
   },
   {
    "who": "n",
-   "text": "They did CATCH him. Twenty years, in ALCATRAZ.",
-   "tts": "They did catch him. Twenty years, in Alcatraz."
+   "text": "They did CATCH him. TWENTY years in ALCATRAZ.",
+   "tts": "They did catch him. Twenty years in Alcatraz."
   },
   {
    "who": "n",
@@ -220,12 +220,13 @@
  "first_comment": "would you have bought it?",
  "facts": [
   "1925, Paris: Victor Lustig read that the tower was rusting and expensive to keep, posed as a ministry official with fake stationery and offered it to scrap dealers (Smithsonian 2012; Mental Floss)",
-  "Andre Poisson paid 20,000 plus 50,000 dollars, 70,000 in all; Lustig was on his way to Austria in under an hour; Poisson never reported it (Smithsonian 2012)",
+  "Andre Poisson handed over 70,000 in all; sources say dollars (Smithsonian 2012, Nashua Telegraph) or francs (Wikipedia, Slate.fr), so we name no currency; Lustig was on a train to Vienna within the hour (Nashua Telegraph; Smithsonian for the hour); Poisson never reported it",
   "he came back to try again; sources differ on whether a second sale was completed, all say police got involved and he left for America. Our line only says he tried again (Smithsonian 2012; Amusing Planet; Law Gazette)",
   "money box sold to a Texas sheriff, who tracked him to Chicago, was told he was using it wrong and got counterfeit cash as a refund (Smithsonian 2012 and 2016; Today I Found Out)",
   "Capone: took 50,000 for a deal, returned it after two months, got 5,000 for his honesty (Smithsonian 2012; Mental Floss says 1,000). Mob Museum says 'purportedly', so it carries a THE STORY GOES label",
   "1 Sept 1935: escaped the federal jail in Manhattan on a rope of bedsheets, pretending to be a window cleaner (Smithsonian 2016; Mob Museum for the bedsheets)",
-  "20 years, Alcatraz (Smithsonian 2016)",
-  "born in Hostinne, today Czechia, by his own account"
+  "sentenced to 20 years on Alcatraz (Smithsonian 2016); he died in 1947, so the label says THE SENTENCE",
+  "born in Hostinne, today Czechia, by his own account",
+  "left out: the sheriff later went to prison for passing the fake refund. Only Smithsonian 2012 says it"
  ]
 }
