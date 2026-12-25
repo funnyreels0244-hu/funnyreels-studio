@@ -1057,8 +1057,9 @@
    "slug": "xmas_scone1",
    "status": "scheduled_native:QwXpbuvrEW8",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 25. Old copies WvEdbLEL864 and j38v7pMLgU8 must never be published.",
-   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET.",
-   "todo": "2026-12-25T02:27:43Z backup: DOUBLE RISK, not proven either way. Old copy WvEdbLEL864 had a publish time for Fri 6 PM when I read it at 20:25Z. Nobody has written down that its publish time was removed. YouTube worker, 3:08 AM: read BOTH copies. The new one must be processed with publishAt Fri 6 PM; the old one must be private with NO publishAt. If the old one still has a publish time, take it off the schedule (keep it private, never delete), only after the new one is proven healthy. Then read both back. tools/ops/flights.json still names the old copy too."
+   "last_check": "2026-12-25T05:23Z backup",
+   "todo": "DONE 2026-12-25T05:23Z backup: no double. Old copy WvEdbLEL864 is private with NO publish time. Never publish it. Already uploaded: do not upload again.",
+   "health": "2026-12-25T05:23Z backup, read live from YouTube (account funnyreels): QwXpbuvrEW8 processed, 23 s, private, publishAt Fri 6:00 PM ET, right title."
   },
   {
    "pf": "ig",
@@ -1083,8 +1084,9 @@
    "slug": "xmas_yulelads",
    "status": "scheduled_native:oOrVtFrnoRM",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 10:00 AM Dec 25. Old copies XCHU3SQY7Jk, JFD597bg0mM and bujPUkvQUuo must stay private: never publish them.",
-   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET.",
-   "todo": "2026-12-25T02:27:43Z backup: DOUBLE RISK, not proven either way. Old copy XCHU3SQY7Jk had a publish time for Fri 10 AM when I read it at 20:25Z. Nobody has written down that its publish time was removed. YouTube worker, 3:08 AM: read BOTH copies. The new one must be processed with publishAt Fri 10 AM; the old one must be private with NO publishAt. If the old one still has a publish time, take it off the schedule (keep it private, never delete), only after the new one is proven healthy. Then read both back. tools/ops/flights.json still names the old copy too."
+   "last_check": "2026-12-25T05:23Z backup",
+   "todo": "DONE 2026-12-25T05:23Z backup: no double. Old copies XCHU3SQY7Jk and JFD597bg0mM are private with NO publish time. Never publish them.",
+   "health": "2026-12-25T05:23Z backup, read live from YouTube (account funnyreels): oOrVtFrnoRM processed, 34 s, private, publishAt Fri 10:00 AM ET, title \"Iceland's 13 Santas Go on Trial\" (same as eps file)."
   },
   {
    "pf": "tt",
@@ -1118,7 +1120,9 @@
    "slug": "ny_plates",
    "status": "scheduled_native:QnqiNT1i--8",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 26. Already uploaded: do NOT upload again at 3:06 AM or later.",
-   "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else."
+   "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else.",
+   "health": "2026-12-25T05:23Z backup, read live from YouTube (account funnyreels): QnqiNT1i--8 processed, 26 s, private, publishAt Sat 6:00 PM ET, right title.",
+   "last_check": "2026-12-25T05:23Z backup"
   },
   {
    "pf": "ig",
@@ -1230,7 +1234,8 @@
    "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
    "todo": "DONE by main chat 2026-12-25: the \"part 2 tomorrow\" bit is cut out (20.0 to 22.7 s), 68.1 s, watched and listened to. Same as media post/tt_heist_b.mp4. Do not swap back.",
    "note": "Asem yes, Dec 24 8:00 AM (voice). New file 197446302876629443 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
-   "file": "4555217180997303684"
+   "file": "4555217180997303684",
+   "health": "2026-12-25T05:23Z backup: Buffer read live, scheduled Sat 6:00 PM ET, 68.1 s, no error. Booked file is identical to media post/tt_heist_b.mp4. Frames opened: 'part 2 tomorrow' is gone. File 197446302876629443 in the note is the older cut."
   }
  ],
  "tt_used": [
