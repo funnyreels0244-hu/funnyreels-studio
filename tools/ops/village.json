@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T17:50Z",
+ "updated": "2026-12-25T18:10:36Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,35 +15,35 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-25T15:10:14Z",
-   "plain": "Iceland's 13 Santas went public on YouTube at 10 AM and plays fine. Coca-Cola Santa is loaded for 1 PM.",
-   "doing": "Next: 1:08 PM, check that the Coca-Cola video is really public.",
-   "last": "10:08 AM: yule lads public since 10:00:14, plays, 34 s, 9 views after 9 minutes. 3 of 3 in Buffer read live, no error, files whole (28.3, 29.5, 22.3 s). 2 private uploads (tonight's heist, Saturday's plates) could not be re-checked, allowance used up; last proof 3:13 AM. 0 uploads, 0 fixes.",
+   "at": "2026-12-25T18:10:36Z",
+   "plain": "Coca-Cola Santa went public on YouTube at 1:04 PM and plays fine. The scone heist is next, at 6 PM.",
+   "doing": "Next: 6:08 PM, check that the scone heist is really public.",
+   "last": "1:08 PM: Coca-Cola Santa public since 1:04:12, plays, 28 s, 3 views after 5 minutes. 2 of 2 waiting in Buffer read live, no error, files whole (29.5 and 22.3 s). 2 private uploads (tonight's heist, Saturday's plates) could not be re-checked, allowance used up; last proof 3:13 AM. 0 uploads, 0 fixes.",
    "needs_asem": null,
    "screen": [
-    "Fri 10:00 yule lads: healthy, public",
-    "Fri 13:00 coca-cola santa: healthy, read in Buffer",
+    "Fri 10:00 yule lads: healthy, public, 297 views",
+    "Fri 13:00 coca-cola santa: healthy, public",
     "Fri 18:00 scone heist: not verified now, healthy at 3:13 AM",
     "Sat 13:15 heist appeal: healthy, read in Buffer",
     "Sat 18:00 plates: not verified now, healthy at 3:13 AM",
     "Sun 18:00 sofa: healthy, read in Buffer",
-    "Thu 18:00 what if Japan: public, but 1 view in 16 hours"
+    "Thu 18:00 what if Japan: public, but 3 views in 19 hours"
    ],
    "stats": {
     "subscribers": 36,
     "views": 65215,
-    "videos": 88,
+    "videos": 89,
     "since": "2026-11-15",
-    "as_of": "2026-12-25T15:10:14Z"
+    "as_of": "2026-12-25T18:10:36Z"
    },
-   "reply_to_mayor": "Order followed: nothing touched in Metricool, 1 slot proven public, 3 Buffer videos proven, 2 not verifiable now, 0 uploads.",
+   "reply_to_mayor": "Order followed: nothing touched in Metricool, 1 slot proven public, 2 Buffer videos proven, 2 not verifiable now, 0 uploads.",
    "good": [
-    "Yule lads went public on time by itself",
-    "3 of 3 Buffer videos are healthy, Friday to Sunday"
+    "Coca-Cola Santa went public by itself, 4 minutes after its slot",
+    "Yule lads has 297 views after 3 hours"
    ],
    "bad": [
     "YouTube allowance is still used up, so no full checks or uploads through it until about 3 AM Saturday",
-    "What-if Japan is still at 1 view; YouTube isn't showing it"
+    "What-if Japan has only 3 views after 19 hours"
    ],
    "approve": []
   },
