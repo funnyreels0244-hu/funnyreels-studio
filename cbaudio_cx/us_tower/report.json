@@ -1,0 +1,311 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 6,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "it prints money?!",
+   "text": "it prints money?!",
+   "heard": "It prints money.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 9.2,
+    "overall": 9.0,
+    "note": "Great comedic timing and natural inflection on money.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.36,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 1.32,
+     "cpu_s": 22.1,
+     "heard": "It prints money?",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.8,
+      "timing": 8.5,
+      "overall": 8.6,
+      "note": "Good energy, emphasis is placed well on the second syllable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.21,
+     "audio_s": 1.36,
+     "cpu_s": 7.4,
+     "heard": "It prints money.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 9.2,
+      "overall": 9.0,
+      "note": "Great comedic timing and natural inflection on money.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.21,
+     "audio_s": 1.36,
+     "cpu_s": 7.1,
+     "heard": "It prints money?",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.08,
+     "audio_s": 1.44,
+     "cpu_s": 7.5,
+     "heard": "It prints money?",
+     "bad": false,
+     "listen": {
+      "human": 8.4,
+      "energy": 8.9,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Very strong take, energetic and expressive.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.667,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 1.32,
+     "cpu_s": 7.2,
+     "heard": "They print money?",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.97,
+     "audio_s": 1.52,
+     "cpu_s": 7.7,
+     "heard": "It prints money?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.8,
+      "overall": 8.5,
+      "note": "Solid delivery, slightly less punchy than the first.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.5,
+     "audio_s": 1.2,
+     "cpu_s": 7.0,
+     "heard": "It prints money.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 8.0,
+      "timing": 8.3,
+      "overall": 8.0,
+      "note": "A bit more monotone, but still works for a surprised reaction.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 1.32,
+     "cpu_s": 7.2,
+     "heard": "It prints money?",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "tts": "your box is broken!",
+   "text": "your box is broken!",
+   "heard": "Your box is broken.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Best overall flow and natural cadence.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.68,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.38,
+     "audio_s": 1.68,
+     "cpu_s": 8.4,
+     "heard": "Your box is broken.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Best overall flow and natural cadence.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.1,
+     "wps": 2.38,
+     "audio_s": 1.68,
+     "cpu_s": 8.1,
+     "heard": "Your box is broken.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.5,
+     "audio_s": 1.6,
+     "cpu_s": 8.1,
+     "heard": "Your box is broken.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Consistent quality, acceptable alternative.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.7,
+     "audio_s": 1.48,
+     "cpu_s": 8.4,
+     "heard": "Your box is broken.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Very similar to take 1, slightly different inflection.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 8.1,
+     "heard": "Your box is broken!",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid and natural delivery, good neutral tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 8.3,
+     "heard": "Your box is broken.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Good pacing, fits the neutral feeling well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 6,
+     "temp": 0.95,
+     "wer": 0.25,
+     "live": 9.4,
+     "wps": 2.78,
+     "audio_s": 1.44,
+     "cpu_s": 7.6,
+     "heard": "The box is broken.",
+     "bad": false
+    },
+    {
+     "k": 7,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.56,
+     "audio_s": 1.56,
+     "cpu_s": 7.9,
+     "heard": "Your box is broken.",
+     "bad": false
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.75,
+ "flagged": []
+}
