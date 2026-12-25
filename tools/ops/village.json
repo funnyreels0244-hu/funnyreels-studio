@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T23:24:42Z",
+ "updated": "2026-12-25T23:27:49Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -237,17 +237,17 @@
    "reply_to_mayor": "Next 72 hours: every booked video plays right; 1 series label is wrong (Sunday)."
   },
   "backup": {
-   "at": "2026-12-25T20:35:00Z",
-   "plain": "Coca-Cola Santa and Iceland's Santas are public, tonight's heist video is healthy on YouTube, and two missing questions are now posted.",
-   "doing": "Next check 6:22 PM ET, right after the 6 PM posts.",
-   "last": "3:22 PM check. YouTube answered: heist part 1 (tonight 6 PM) and plates (Sat 6 PM) are processed with a real length and the right publish time. Today's three posts are public, once each. Iceland and Coca-Cola had no question from us; Comments posted both, read back. 1 mistake written on Comments, waiting for Asem. The Eiffel video is not in Saturday's 6 PM slots yet: main chat is still rendering it.",
-   "needs_asem": "TikTok has nothing booked for Dec 27, 29 and 30. Sunday is the first empty day. Fill them, or skip? Nothing is booked on any app after Dec 31.",
+   "at": "2026-12-25T23:27:49Z",
+   "plain": "All six of today's posts are public. Tomorrow's noon Swiss video is booked, but nobody wrote down Asem's yes.",
+   "doing": "Next check 9:22 PM ET. At 3:22 AM: are the Eiffel Tower and Swiss uploads really on YouTube?",
+   "last": "6:22 PM check. Heist part 1 (YouTube), Santa names (Instagram) and the 3-in-1 TikTok all went out around 6 PM, seen live, once each. Saturday's plates read live on YouTube: healthy, still set for 6 PM until the Eiffel Tower replaces it. Fixed: the board job (it failed once, rerun worked), the Eiffel file number in the queue, and the Swiss video had no line in the queue. 1 mistake written on the factory (main chat), waiting for Asem.",
+   "needs_asem": "1) Did you say yes to the Swiss video \"He Invaded a Country by Accident\"? It goes out Sat 10 AM on YouTube and noon on TikTok. If not, tell Claude to stop it. 2) TikTok is empty on Dec 27, 29 and 30. 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off. Swap it or keep it?",
    "screen": [
-    "Today 10 AM, noon, 1 PM: all public",
-    "Fri 6 PM YouTube heist: healthy, read live",
-    "Fri 6 PM Instagram and TikTok: booked, no error",
-    "Sat midday heist part 2: booked, no error",
-    "Sat 6 PM: Eiffel video still being made, old videos still booked",
+    "Fri: 3 YouTube, 2 Instagram, 1 TikTok, all public",
+    "Sat 10 AM and noon, Swiss video: your yes isn't written down",
+    "Sat noon and 1:15 PM, heist part 2: booked, no error",
+    "Sat 6 PM Eiffel Tower: booked on TikTok and Instagram",
+    "Sat 6 PM Eiffel Tower on YouTube: uploads at about 3:14 AM",
     "TikTok: empty Sunday, Dec 29 and 30"
    ]
   },
