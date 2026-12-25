@@ -1055,10 +1055,8 @@
    "date": "2026-12-25",
    "time": "18:00",
    "slug": "xmas_scone1",
-   "status": "scheduled_native:WvEdbLEL864 (old version, fallback; better one goes up Fri 11:20 AM if YouTube allows)",
-   "note": "Scheduled inside YouTube Studio for 6:00 PM Dec 25; goes public by itself. Workers: do not upload, publish or touch.",
-   "readback": "2026-12-24T08:43:15Z youtube worker: id j38v7pMLgU8 is now \"Deleted video\" in the channel uploads list (uploaded 08:07-08:08Z). NOT on channel. Do not trust uploaded_private. Not re-uploaded by me.",
-   "health": "HEALTHY: old fallback copy WvEdbLEL864 read from the YouTube API by backup 2026-12-24T20:25Z: processed, 28 s, private, publishAt 6:00 PM ET Dec 25.",
+   "status": "scheduled_native:QwXpbuvrEW8",
+   "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 25. Old copies WvEdbLEL864 and j38v7pMLgU8 must never be published.",
    "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET."
   },
   {
@@ -1082,11 +1080,9 @@
    "date": "2026-12-25",
    "time": "10:00",
    "slug": "xmas_yulelads",
-   "status": "scheduled_native:XCHU3SQY7Jk",
-   "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy JFD597bg0mM is PRIVATE on purpose: never publish it. Main chat is rendering a better copy tonight (the evidence board had no picture, two lines re-recorded). XCHU3SQY7Jk stays as the fallback until the new one shows Scheduled.",
-   "health": "HEALTHY: read from the YouTube API by backup 2026-12-24T20:25Z: processed, 34 s, private, publishAt 10:00 AM ET Dec 25, right title and channel.",
-   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET.",
-   "todo": "2026-12-25T00:00:32Z backup: a better copy is still rendering. If it goes up, only ONE copy may have a publish time: first see the new one Scheduled and processed, then take XCHU3SQY7Jk off the schedule, before 10 AM Fri. YouTube worker: check at 3:08, 6:08 and 8:08 AM that exactly one copy is scheduled."
+   "status": "scheduled_native:oOrVtFrnoRM",
+   "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 10:00 AM Dec 25. Old copies XCHU3SQY7Jk, JFD597bg0mM and bujPUkvQUuo must stay private: never publish them.",
+   "last_check": "2026-12-24T23:11:56Z youtube: NOT re-verified this run (YouTube API quotaExceeded; page says private, which proves nothing). Last proof is backup's API read at 20:25Z. Read it again at 3:08 AM ET."
   },
   {
    "pf": "tt",
@@ -1118,9 +1114,8 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "ny_plates",
-   "status": "approved_needs_native_upload (YouTube daily limit until about Fri noon; main chat uploads it)",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. Buffer slot that day is used by scone2, so upload natively (private) on Dec 25 or 26 about 3 AM, public 6 PM Dec 26. One copy only.",
-   "todo": "2026-12-24T15:29:13Z youtube: not uploaded yet, due 6 PM Dec 26. DOUBLE-UPLOAD RISK: a one-time job from Claude's main chat uploads this at 3:06 AM ET Dec 25 (it may retry at 3:06 AM Dec 26). YouTube worker at 3:08: list the newest uploads first, wait until about 3:20 and list them again. Upload only if ny_plates is still not there. If it is there, just health-check it. One copy only.",
+   "status": "scheduled_native:QnqiNT1i--8",
+   "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 26. Already uploaded: do NOT upload again at 3:06 AM or later.",
    "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else."
   },
   {
