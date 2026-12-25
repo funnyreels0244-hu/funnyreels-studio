@@ -1,13 +1,13 @@
 {
  "slug": "swissinvasion",
- "seconds": 64.9,
+ "seconds": 60.9,
  "passed": false,
  "skills": {
   "words": "pass",
   "accent": "fail",
   "voice": "pass",
   "sound": "pass",
-  "pace": "check",
+  "pace": "fail",
   "picture": "fail",
   "first seconds": "pass",
   "story": "fail",
@@ -18,261 +18,297 @@
   {
    "skill": "accent",
    "from": 0.0,
-   "to": 1.5,
+   "to": 1.4,
    "line": 0,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 2.1,
-   "to": 2.8,
+   "from": 2.0,
+   "to": 3.2,
    "line": 1,
-   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american",
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: swiss",
    "fix": "new SOLDIER voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 3.5,
-   "to": 3.7,
+   "from": 3.9,
+   "to": 4.0,
    "line": 2,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "accent",
-   "from": 5.8,
-   "to": 6.4,
+   "skill": "pace",
+   "from": 4.0,
+   "to": 6.8,
    "line": 3,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "nobody talks for 2.8 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 6.8,
+   "to": 7.3,
+   "line": 3,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: swiss and american",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 7.0,
-   "to": 10.2,
+   "from": 7.8,
+   "to": 10.4,
    "line": 4,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 7.8,
+   "to": 10.4,
+   "line": 4,
+   "problem": "people may swipe here (45%): It slows down and explains the joke too early without a punchy hook.",
+   "fix": "We accidentally invaded you!",
+   "blocks": true
+  },
+  {
    "skill": "accent",
-   "from": 10.6,
-   "to": 11.0,
+   "from": 10.8,
+   "to": 11.2,
    "line": 5,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 11.5,
-   "to": 14.4,
+   "from": 11.6,
+   "to": 14.2,
    "line": 6,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 14.9,
-   "to": 15.8,
+   "from": 14.5,
+   "to": 15.3,
    "line": 7,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: german and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 16.5,
-   "to": 18.5,
+   "from": 15.8,
+   "to": 17.7,
    "line": 8,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: german and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "picture",
-   "from": 18.5,
-   "to": 18.5,
-   "line": null,
-   "problem": "Liechtenstein's dialogue box says 'I don't even HAVE an army!' but is heavily clipped and overlapping with the top caption banner.",
-   "fix": "Reposition the dialogue box below the banner or shorten it so text isn't cut off.",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 18.8,
-   "to": 19.9,
+   "from": 17.9,
+   "to": 19.1,
    "line": 9,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 20.5,
-   "to": 22.7,
+   "from": 19.4,
+   "to": 21.3,
    "line": 10,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: german and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 23.3,
-   "to": 25.5,
+   "from": 22.1,
+   "to": 23.9,
    "line": 11,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: german and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 26.3,
-   "to": 26.9,
+   "from": 24.6,
+   "to": 25.1,
    "line": 12,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 27.8,
-   "to": 29.7,
+   "from": 26.4,
+   "to": 28.1,
    "line": 13,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 30.0,
-   "to": 31.7,
+   "from": 28.1,
+   "to": 29.9,
    "line": 14,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: german and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 32.3,
-   "to": 33.8,
+   "from": 29.9,
+   "to": 31.9,
    "line": 15,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 37.2,
-   "to": 37.7,
+   "from": 31.9,
+   "to": 34.2,
+   "line": 16,
+   "problem": "USA doesn't sound like Usa here. A blind listener heard: swiss",
+   "fix": "new USA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 34.9,
+   "to": 35.4,
    "line": 17,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and swiss",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 36.4,
+   "to": 37.7,
+   "line": 18,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 37.7,
+   "to": 39.2,
+   "line": 19,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
    "from": 39.2,
-   "to": 40.3,
-   "line": 18,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: german and German",
-   "fix": "new SWITZERLAND voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 40.8,
-   "to": 42.0,
-   "line": 19,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
-   "fix": "new LIECHTENSTEIN voice, then re-record this line",
-   "blocks": true
-  },
-  {
-   "skill": "accent",
-   "from": 42.6,
-   "to": 43.8,
+   "to": 41.1,
    "line": 20,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: german and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 44.7,
-   "to": 45.9,
+   "from": 41.9,
+   "to": 43.2,
    "line": 21,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 46.4,
-   "to": 48.4,
+   "from": 43.2,
+   "to": 45.1,
    "line": 22,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "story",
-   "from": 46.4,
-   "to": 48.4,
-   "line": 22,
-   "problem": "people may swipe here (45%): It drops a random town name (Triesenberg) which feels like a boring history lesson and kills the pacing.",
-   "fix": "Go to my town.",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 50.1,
-   "to": 50.6,
+   "from": 46.5,
+   "to": 47.0,
    "line": 23,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american and German",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: swiss",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 50.6,
-   "to": 52.2,
+   "from": 47.0,
+   "to": 48.2,
    "line": 24,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and German",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american and swiss",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "pace",
-   "from": 3.7,
-   "to": 5.8,
-   "line": 3,
-   "problem": "nobody talks for 2.1 seconds",
-   "fix": "tighten the gap unless something big happens on screen",
+   "skill": "picture",
+   "from": 57.0,
+   "to": 58.0,
+   "line": null,
+   "problem": "Helicopter rotor blades are clipping directly through the soldier's head",
+   "fix": "Raise the helicopter prop or adjust positioning so it doesn't intersect the character",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 2.0,
+   "to": 2.5,
+   "line": null,
+   "problem": "Liechtenstein sign is rendered as LIECHTENSTEIN while the dialogue refers to Switzerland",
+   "fix": "Correct text or context mismatch",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 26.0,
+   "to": 28.0,
+   "line": null,
+   "problem": "Ski resort chairs are floating or clipping incorrectly into the ground/environment",
+   "fix": "Adjust chair positions to rest properly on the ground",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 32.0,
+   "to": 34.0,
+   "line": null,
+   "problem": "USA countryball appears alongside smaller state/territory balls with mismatched proportions",
+   "fix": "Maintain consistent countryball sizing logic",
    "blocks": false
   },
   {
    "skill": "story",
-   "from": 7.0,
-   "to": 10.2,
-   "line": 4,
-   "problem": "doesn't make sense: How do you accidentally invade a country overnight without realizing it?",
+   "from": 43.2,
+   "to": 45.1,
+   "line": 22,
+   "problem": "doesn't make sense: Triesenberg sounds random and kills the fast pacing for anyone who doesn't know geography.",
    "fix": "rewrite this line",
    "blocks": false
   },
   {
    "skill": "pace",
-   "from": 48.4,
-   "to": 50.1,
-   "line": 23,
-   "problem": "nobody talks for 1.7 seconds",
+   "from": 56.5,
+   "to": 58.3,
+   "line": 29,
+   "problem": "nobody talks for 1.8 seconds",
    "fix": "tighten the gap unless something big happens on screen",
    "blocks": false
   }
@@ -282,29 +318,29 @@
    "name": "SWITZERLAND",
    "lines": 12,
    "recognised": 0.0,
-   "accent": 8.1,
-   "human": 8.0
+   "accent": 6.3,
+   "human": 7.7
   },
   "ch2": {
    "name": "SOLDIER",
    "lines": 1,
    "recognised": 0.0,
-   "accent": 9.5,
-   "human": 8.5
+   "accent": 6.0,
+   "human": 7.5
   },
   "li": {
    "name": "LIECHTENSTEIN",
    "lines": 11,
    "recognised": 0.0,
-   "accent": 7.6,
-   "human": 7.5
+   "accent": 8.3,
+   "human": 9.1
   },
   "us": {
    "name": "USA",
    "lines": 1,
-   "recognised": 1.0,
-   "accent": 9.5,
-   "human": 8.0
+   "recognised": 0.0,
+   "accent": 6.0,
+   "human": 7.5
   }
  },
  "lines": [
@@ -313,160 +349,160 @@
    "who": "ch",
    "text": "Who put a GNOME in Switzerland?",
    "t0": 0.0,
-   "t1": 1.54,
+   "t1": 1.44,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 9.0,
-    "human": 8.0,
-    "fits": 8.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 1,
    "who": "ch2",
    "text": "...this isn't Switzerland.",
-   "t0": 2.06,
-   "t1": 2.78,
+   "t0": 2.0,
+   "t1": 3.2,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "swiss",
+     "swiss"
     ],
-    "accent": 9.5,
-    "human": 8.5,
-    "fits": 8.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 2,
    "who": "ch",
    "text": "RUN!",
-   "t0": 3.48,
-   "t1": 3.66,
+   "t0": 3.9,
+   "t1": 4.0,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 7.5,
+    "accent": 6.0,
     "human": 7.5,
-    "fits": 7.5
+    "fits": 8.0
    }
   },
   {
    "i": 3,
    "who": "li",
    "text": "Hello?",
-   "t0": 5.76,
-   "t1": 6.4,
+   "t0": 6.78,
+   "t1": 7.34,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "american"
     ],
-    "accent": 7.5,
+    "accent": 6.5,
     "human": 7.5,
-    "fits": 7.0
+    "fits": 8.0
    }
   },
   {
    "i": 4,
    "who": "ch",
    "text": "Hi. Um. We INVADED you last night.",
-   "t0": 7.02,
-   "t1": 10.18,
+   "t0": 7.84,
+   "t1": 10.4,
    "heard": 1.0,
-   "wer": 0.17,
+   "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 9.0,
-    "human": 8.5,
-    "fits": 9.0
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 5,
    "who": "li",
    "text": "You WHAT?",
-   "t0": 10.58,
-   "t1": 11.02,
+   "t0": 10.82,
+   "t1": 11.18,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "swiss"
     ],
-    "accent": 8.0,
-    "human": 7.5,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 6,
    "who": "ch",
    "text": "A hundred and seventy soldiers. With RIFLES.",
-   "t0": 11.52,
-   "t1": 14.44,
+   "t0": 11.56,
+   "t1": 14.18,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 9.0,
-    "human": 8.0,
-    "fits": 8.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 7,
    "who": "li",
    "text": "I was ASLEEP!",
-   "t0": 14.88,
-   "t1": 15.84,
+   "t0": 14.52,
+   "t1": 15.32,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "german",
-     "German"
+     "american",
+     "swiss"
     ],
-    "accent": 6.5,
-    "human": 7.5,
-    "fits": 7.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 8.5
    }
   },
   {
    "i": 8,
    "who": "ch",
    "text": "We noticed. We met your GNOME.",
-   "t0": 16.52,
-   "t1": 18.54,
+   "t0": 15.78,
+   "t1": 17.66,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "german",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 7.5,
-    "human": 8.0,
+    "accent": 6.0,
+    "human": 7.5,
     "fits": 8.0
    }
   },
@@ -474,62 +510,8 @@
    "i": 9,
    "who": "li",
    "text": "I don't even HAVE an army!",
-   "t0": 18.76,
-   "t1": 19.9,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "German"
-    ],
-    "accent": 8.0,
-    "human": 7.5,
-    "fits": 8.5
-   }
-  },
-  {
-   "i": 10,
-   "who": "ch",
-   "text": "It's okay. We had no BULLETS.",
-   "t0": 20.54,
-   "t1": 22.66,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "german",
-     "German"
-    ],
-    "accent": 7.0,
-    "human": 8.0,
-    "fits": 7.5
-   }
-  },
-  {
-   "i": 11,
-   "who": "li",
-   "text": "Wait. Was that you with the CHAIRS?",
-   "t0": 23.3,
-   "t1": 25.52,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "german",
-     "German"
-    ],
-    "accent": 6.5,
-    "human": 7.5,
-    "fits": 7.5
-   }
-  },
-  {
-   "i": 12,
-   "who": "ch",
-   "text": "...what chairs?",
-   "t0": 26.34,
-   "t1": 26.94,
+   "t0": 17.94,
+   "t1": 19.12,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -537,8 +519,62 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
-    "human": 8.5,
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "ch",
+   "text": "It's okay. We had no BULLETS.",
+   "t0": 19.44,
+   "t1": 21.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "swiss",
+     "american"
+    ],
+    "accent": 6.5,
+    "human": 7.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "li",
+   "text": "Wait. Was that you with the CHAIRS?",
+   "t0": 22.06,
+   "t1": 23.94,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "swiss",
+     "swiss"
+    ],
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "ch",
+   "text": "...what chairs?",
+   "t0": 24.6,
+   "t1": 25.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "swiss",
+     "swiss"
+    ],
+    "accent": 6.0,
+    "human": 7.5,
     "fits": 8.0
    }
   },
@@ -546,53 +582,53 @@
    "i": 13,
    "who": "li",
    "text": "You bombed my SKI RESORT!",
-   "t0": 27.76,
-   "t1": 29.68,
+   "t0": 26.38,
+   "t1": 28.1,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "swiss"
     ],
-    "accent": 8.0,
-    "human": 7.5,
-    "fits": 8.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 14,
    "who": "ch",
    "text": "We were aiming at SWITZERLAND!",
-   "t0": 30.0,
-   "t1": 31.7,
+   "t0": 28.1,
+   "t1": 29.86,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "german",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 7.5,
-    "human": 8.0,
-    "fits": 7.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 15,
    "who": "li",
    "text": "Even AMERICA got scared!",
-   "t0": 32.32,
-   "t1": 33.82,
+   "t0": 29.86,
+   "t1": 31.94,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "swiss"
     ],
-    "accent": 8.0,
-    "human": 7.5,
+    "accent": 9.5,
+    "human": 10.0,
     "fits": 8.5
    }
   },
@@ -600,17 +636,17 @@
    "i": 16,
    "who": "us",
    "text": "Stop Switzerland! We're NEXT!",
-   "t0": 34.9,
-   "t1": 36.42,
+   "t0": 31.94,
+   "t1": 34.16,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "american"
+     "swiss",
+     "swiss"
     ],
-    "accent": 9.5,
-    "human": 8.0,
+    "accent": 6.0,
+    "human": 7.5,
     "fits": 8.0
    }
   },
@@ -618,52 +654,52 @@
    "i": 17,
    "who": "li",
    "text": "And the ROCKETS?",
-   "t0": 37.18,
-   "t1": 37.7,
+   "t0": 34.86,
+   "t1": 35.36,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "swiss"
     ],
-    "accent": 7.5,
-    "human": 7.5,
-    "fits": 8.0
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
    "i": 18,
    "who": "ch",
    "text": "That was the WIND!",
-   "t0": 39.18,
-   "t1": 40.28,
+   "t0": 36.44,
+   "t1": 37.74,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "german",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 7.5,
-    "human": 8.0,
-    "fits": 7.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 19,
    "who": "li",
    "text": "You burned my FOREST!",
-   "t0": 40.78,
-   "t1": 42.04,
+   "t0": 37.74,
+   "t1": 39.18,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 7.5,
+    "accent": 6.0,
     "human": 7.5,
     "fits": 8.0
    }
@@ -672,35 +708,35 @@
    "i": 20,
    "who": "ch",
    "text": "We paid for the trees.",
-   "t0": 42.64,
-   "t1": 43.8,
+   "t0": 39.18,
+   "t1": 41.06,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "german",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 7.5,
-    "human": 8.0,
-    "fits": 7.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 21,
    "who": "li",
    "text": "And the soldiers in my VILLAGE?",
-   "t0": 44.7,
-   "t1": 45.94,
+   "t0": 41.92,
+   "t1": 43.2,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "swiss"
     ],
-    "accent": 8.0,
-    "human": 7.5,
+    "accent": 9.5,
+    "human": 10.0,
     "fits": 8.5
    }
   },
@@ -708,62 +744,62 @@
    "i": 22,
    "who": "ch",
    "text": "They had ORDERS! \"Go to Triesenberg.\"",
-   "t0": 46.42,
-   "t1": 48.42,
+   "t0": 43.2,
+   "t1": 45.08,
    "heard": 0.83,
    "wer": 0.17,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 9.0,
-    "human": 8.0,
-    "fits": 8.5
+    "accent": 6.0,
+    "human": 7.5,
+    "fits": 8.0
    }
   },
   {
    "i": 23,
    "who": "li",
    "text": "Triesenberg is MINE!",
-   "t0": 50.08,
-   "t1": 50.64,
+   "t0": 46.5,
+   "t1": 47.02,
    "heard": 0.67,
    "wer": 0.33,
    "voice": {
     "heard": [
-     "american",
-     "German"
+     "swiss",
+     "swiss"
     ],
-    "accent": 8.5,
+    "accent": 6.0,
     "human": 7.5,
-    "fits": 8.5
+    "fits": 8.0
    }
   },
   {
    "i": 24,
    "who": "ch",
    "text": "...oh.",
-   "t0": 50.64,
-   "t1": 52.22,
+   "t0": 47.02,
+   "t1": 48.18,
    "heard": 0.0,
    "wer": 0.0,
    "voice": {
     "heard": [
      "american",
-     "German"
+     "swiss"
     ],
-    "accent": 7.5,
-    "human": 8.0,
-    "fits": 7.5
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
    }
   },
   {
    "i": 25,
    "who": "li",
    "text": "That's FOUR times!",
-   "t0": 52.22,
-   "t1": 53.38,
+   "t0": 48.18,
+   "t1": 49.48,
    "heard": 1.0,
    "wer": null,
    "voice": null
@@ -772,8 +808,8 @@
    "i": 26,
    "who": "ch",
    "text": "I promise. Never AGAIN.",
-   "t0": 53.96,
-   "t1": 55.96,
+   "t0": 49.48,
+   "t1": 51.7,
    "heard": 1.0,
    "wer": null,
    "voice": null
@@ -782,8 +818,8 @@
    "i": 27,
    "who": "li",
    "text": "Fine. At least you never brought HELICOPTERS.",
-   "t0": 56.5,
-   "t1": 59.14,
+   "t0": 51.7,
+   "t1": 54.7,
    "heard": 1.0,
    "wer": null,
    "voice": null
@@ -792,9 +828,9 @@
    "i": 28,
    "who": "ch",
    "text": "...write that down.",
-   "t0": 60.68,
-   "t1": 61.5,
-   "heard": 0.67,
+   "t0": 54.7,
+   "t1": 56.46,
+   "heard": 1.0,
    "wer": null,
    "voice": null
   },
@@ -802,14 +838,14 @@
    "i": 29,
    "who": "ch2",
    "text": "Captain? There's a GNOME.",
-   "t0": 61.5,
-   "t1": 64.5,
+   "t0": 58.26,
+   "t1": 59.96,
    "heard": 1.0,
    "wer": null,
    "voice": null
   }
  ],
  "loudness": -14.2,
- "peak": -2.5,
+ "peak": -2.4,
  "model": "gemini-3.5-flash-lite"
 }
