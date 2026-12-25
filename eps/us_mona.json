@@ -1,0 +1,31 @@
+{
+ "title": "us lines mona lisa (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Hey! Can I see the empty WALL?",
+   "tts": "hey! can i see the empty wall?"
+  },
+  {
+   "who": "us",
+   "text": "There's a LINE outside!",
+   "tts": "there's a line outside!"
+  },
+  {
+   "who": "us",
+   "text": "Can I see the empty ROOM?",
+   "tts": "can i see the empty room?"
+  }
+ ]
+}
