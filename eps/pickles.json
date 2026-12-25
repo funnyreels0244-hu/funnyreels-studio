@@ -1,0 +1,211 @@
+{
+ "title": "A DOG FOUND THE STOLEN WORLD CUP",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 52
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "da": {
+   "ref": "us",
+   "flag": "en",
+   "name": "DAVID",
+   "kokoro": [
+    {
+     "am_liam": 0.55,
+     "am_echo": 0.45
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "co": {
+   "ref": "us",
+   "flag": "en",
+   "name": "THE POLICE",
+   "kokoro": [
+    {
+     "am_onyx": 0.6,
+     "am_santa": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "c2": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "c3": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "e1": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "e2": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "e3": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "wa": {
+   "ref": "us",
+   "flag": "en",
+   "name": "THE HOTEL",
+   "kokoro": [
+    {
+     "am_eric": 0.55,
+     "am_puck": 0.45
+    },
+    "en-us",
+    "m"
+   ]
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "1966. the world cup gets stolen and a dog named pickles finds it in a bush. then the cops blame his owner\nai voices\n#countryballs #worldcup #shorts",
+  "instagram": "scotland yard couldn't find the stolen world cup. a dog named pickles did, under a hedge, wrapped in newspaper\nai voices\n#countryballs #worldcup #football",
+  "tiktok": "the world cup got stolen and a dog found it before the cops did. ai voices #countryballs #worldcup #football #storytime"
+ },
+ "yt_title": "A Dog Found the Stolen World Cup",
+ "first_comment": "who gets the reward, the dog or david?",
+ "facts": [
+  "20 March 1966: the trophy was stolen from public display at a stamp exhibition in London, four months before the World Cup in England (Wikipedia; Sports Illustrated; FIFA)",
+  "27 March 1966: Pickles found it under a hedge in south London, wrapped in newspaper and string (History UK; Ripley's; Wikipedia)",
+  "owner David Corbett was the prime suspect until he was cleared (Sports Illustrated; Gizmodo; Ripley's)",
+  "an officer reportedly said it 'doesn't look very World Cuppy to me, son' (AOL): labelled THE STORY GOES",
+  "he saw the word Brazil on it, one of the past winners engraved on the base (his own account to FIFA and the Guardian)",
+  "Pickles appeared on TV and in films (Wikipedia)",
+  "at the celebrations the real cup was swapped for a replica (AOL; Wikipedia: the FA had a replica made for public celebrations)",
+  "Pickles was invited to the winners' banquet and relieved himself on the hotel's elevator doors (FIFA)",
+  "left out: the ransom note, the reward sum (sources differ) and the replica's exact date"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This DOG just found the STOLEN WORLD CUP. In a BUSH.",
+   "tts": "This dog just found the stolen world cup. In a bush."
+  },
+  {
+   "who": "da",
+   "text": "PICKLES. What did you DO?",
+   "tts": "pickles. What did you do?"
+  },
+  {
+   "who": "n",
+   "text": "All of ENGLAND is looking for it. And the cops are about to blame the OWNER.",
+   "tts": "All of england is looking for it. And the cops are about to blame the owner."
+  },
+  {
+   "who": "n",
+   "text": "Rewind one WEEK. England is HOSTING the World Cup. The trophy's on show... at a STAMP fair.",
+   "tts": "Rewind one week. England is hosting the World Cup. The trophy's on show... at a stamp fair."
+  },
+  {
+   "who": "n",
+   "text": "And it's GONE.",
+   "tts": "And it's gone."
+  },
+  {
+   "who": "co",
+   "text": "It was RIGHT here!",
+   "tts": "It was right here!"
+  },
+  {
+   "who": "n",
+   "text": "SCOTLAND YARD looks for a WEEK. No cup.",
+   "tts": "scotland yard looks for a week. No cup."
+  },
+  {
+   "who": "n",
+   "text": "Then DAVID takes his dog for a WALK. And Pickles will NOT leave this one HEDGE.",
+   "tts": "Then david takes his dog for a walk. And Pickles will not leave this one hedge."
+  },
+  {
+   "who": "da",
+   "text": "Come ON, boy.",
+   "tts": "Come on, boy."
+  },
+  {
+   "who": "n",
+   "text": "Under it, a PACKAGE. NEWSPAPER and string.",
+   "tts": "Under it, a package. newspaper and string."
+  },
+  {
+   "who": "da",
+   "text": "Why does it say... BRAZIL?",
+   "tts": "Why does it say... brazil?"
+  },
+  {
+   "who": "n",
+   "text": "He RUNS to the POLICE.",
+   "tts": "He runs to the police."
+  },
+  {
+   "who": "co",
+   "text": "Doesn't look very World CUPPY to me, son.",
+   "tts": "Doesn't look very World cuppy to me, son."
+  },
+  {
+   "who": "n",
+   "text": "It's REAL. So guess who's now SUSPECT number ONE.",
+   "tts": "It's real. So guess who's now suspect number one."
+  },
+  {
+   "who": "da",
+   "text": "Arrest the DOG!",
+   "tts": "Arrest the dog!"
+  },
+  {
+   "who": "n",
+   "text": "They let David GO. And Pickles becomes a STAR. TV. MOVIES.",
+   "tts": "They let David go. And Pickles becomes a star. tv. movies."
+  },
+  {
+   "who": "n",
+   "text": "That summer, ENGLAND wins the WORLD CUP. But the one they PARTY with? It's a FAKE.",
+   "tts": "That summer, england wins the world cup. But the one they party with? It's a fake."
+  },
+  {
+   "who": "n",
+   "text": "NOBODY'S losing it TWICE.",
+   "tts": "nobody's losing it twice."
+  },
+  {
+   "who": "n",
+   "text": "PICKLES gets invited too. Five-star HOTEL. Fancy SUITS.",
+   "tts": "pickles gets invited too. Five-star hotel. Fancy suits."
+  },
+  {
+   "who": "n",
+   "text": "And he PEES on the ELEVATOR.",
+   "tts": "And he pees on the elevator."
+  },
+  {
+   "who": "wa",
+   "text": "WHOSE dog is this?!",
+   "tts": "whose dog is this?!"
+  },
+  {
+   "who": "da",
+   "text": "...never SEEN him before.",
+   "tts": "...never seen him before."
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "title": "HE BOUGHT GOOGLE FOR 12 DOLLARS",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 74
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "sa": {
+   "ref": "us",
+   "flag": "in",
+   "name": "SANMAY",
+   "kokoro": [
+    {
+     "am_puck": 0.6,
+     "am_echo": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "pc": {
+   "ref": "us",
+   "flag": "snow",
+   "name": "THE COMPUTER",
+   "kokoro": [
+    {
+     "af_nova": 0.7,
+     "af_bella": 0.3
+    },
+    "en-us",
+    "f"
+   ]
+  },
+  "gu": {
+   "ref": "us",
+   "flag": "us",
+   "name": "GOOGLE",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_adam": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "g2": {
+   "ref": "us",
+   "flag": "us",
+   "name": "GOOGLE"
+  },
+  "k1": {
+   "ref": "us",
+   "flag": "in",
+   "name": ""
+  },
+  "k2": {
+   "ref": "us",
+   "flag": "in",
+   "name": ""
+  },
+  "k3": {
+   "ref": "us",
+   "flag": "in",
+   "name": ""
+  },
+  "k4": {
+   "ref": "us",
+   "flag": "in",
+   "name": ""
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "2015. a student types google.com into a website shop at 1 am, and it lets him buy it for 12 dollars\nai voices\n#countryballs #google #shorts",
+  "instagram": "he bought google.com for 12 dollars at 1 in the morning and owned it for one minute. then google paid him\nai voices\n#countryballs #google #tech",
+  "tiktok": "a student bought google.com for 12 dollars and owned it for a minute. ai voices #countryballs #google #tech #storytime"
+ },
+ "yt_title": "He Bought Google for 12 Dollars",
+ "first_comment": "give it back or keep it?",
+ "facts": [
+  "September 2015: Sanmay Ved, an MBA student and former Google employee, bought google.com on Google Domains for 12 dollars (CNN; Fortune; Babson Magazine)",
+  "about 1:20 in the morning, for about one minute (Babson Magazine; CNN)",
+  "his card was charged and Google Webmaster Tools notifications for google.com reached him (Global News; Business Standard)",
+  "Google cancelled the sale (Business Insider; Business Standard)",
+  "he turned a reward down, Google insisted; 'I don't want any money' (Babson Magazine)",
+  "the reward was 6,006.13 dollars, which spells Google in numbers (AJC; CNN, quoting Google's blog)",
+  "he gave it to a charity running free schools in India and Google doubled it (CNN; 9to5Google)",
+  "'I own the internet', the guard and the YouTube line are our jokes"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just bought GOOGLE. For TWELVE dollars.",
+   "tts": "This guy just bought google. For twelve dollars."
+  },
+  {
+   "who": "sa",
+   "text": "...it went THROUGH.",
+   "tts": "...it went through."
+  },
+  {
+   "who": "n",
+   "text": "It's ONE in the morning. And Google has NO idea.",
+   "tts": "It's one in the morning. And Google has no idea."
+  },
+  {
+   "who": "n",
+   "text": "Meet SANMAY. A STUDENT. He used to WORK at Google.",
+   "tts": "Meet sanmay. A student. He used to work at Google."
+  },
+  {
+   "who": "n",
+   "text": "So he KNOWS that name is not for SALE.",
+   "tts": "So he knows that name is not for sale."
+  },
+  {
+   "who": "n",
+   "text": "He's up LATE, looking at website names. So he types in GOOGLE dot com.",
+   "tts": "He's up late, looking at website names. So he types in google dot com."
+  },
+  {
+   "who": "pc",
+   "text": "AVAILABLE!",
+   "tts": "available!"
+  },
+  {
+   "who": "sa",
+   "text": "That's not RIGHT.",
+   "tts": "That's not right."
+  },
+  {
+   "who": "n",
+   "text": "It should say TAKEN. It says TWELVE bucks. So he clicks BUY.",
+   "tts": "It should say taken. It says twelve bucks. So he clicks buy."
+  },
+  {
+   "who": "pc",
+   "text": "Thank you for your PURCHASE!",
+   "tts": "Thank you for your purchase!"
+  },
+  {
+   "who": "sa",
+   "text": "Wait... WHAT?",
+   "tts": "Wait... what?"
+  },
+  {
+   "who": "n",
+   "text": "His card gets CHARGED. And Google's own ALERTS start coming... to HIM.",
+   "tts": "His card gets charged. And Google's own alerts start coming... to him."
+  },
+  {
+   "who": "sa",
+   "text": "I own the INTERNET.",
+   "tts": "I own the internet."
+  },
+  {
+   "who": "n",
+   "text": "The biggest website on EARTH. HIS. For one whole MINUTE.",
+   "tts": "The biggest website on earth. his. For one whole minute."
+  },
+  {
+   "who": "n",
+   "text": "Then somebody at Google finally WAKES up.",
+   "tts": "Then somebody at Google finally wakes up."
+  },
+  {
+   "who": "gu",
+   "text": "GIVE it BACK!",
+   "tts": "give it back!"
+  },
+  {
+   "who": "n",
+   "text": "Google CANCELS it. But he's not in TROUBLE. They want to PAY him.",
+   "tts": "Google cancels it. But he's not in trouble. They want to pay him."
+  },
+  {
+   "who": "sa",
+   "text": "I don't want any MONEY.",
+   "tts": "I don't want any money."
+  },
+  {
+   "who": "n",
+   "text": "They INSIST. SIX thousand and six dollars... and thirteen CENTS.",
+   "tts": "They insist. six thousand and six dollars... and thirteen cents."
+  },
+  {
+   "who": "sa",
+   "text": "Why thirteen CENTS?",
+   "tts": "Why thirteen cents?"
+  },
+  {
+   "who": "n",
+   "text": "SQUINT at the number. It SPELLS... GOOGLE.",
+   "tts": "squint at the number. It spells... google."
+  },
+  {
+   "who": "n",
+   "text": "He gives it ALL to charity. FREE schools for kids. So Google DOUBLES it.",
+   "tts": "He gives it all to charity. free schools for kids. So Google doubles it."
+  },
+  {
+   "who": "n",
+   "text": "Not BAD for twelve bucks.",
+   "tts": "Not bad for twelve bucks."
+  },
+  {
+   "who": "sa",
+   "text": "...is YOUTUBE available?",
+   "tts": "...is youtube available?"
+  }
+ ]
+}

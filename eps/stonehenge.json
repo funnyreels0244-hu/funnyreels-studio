@@ -1,0 +1,216 @@
+{
+ "title": "HE BOUGHT STONEHENGE",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 63
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "ce": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "CECIL",
+   "kokoro": [
+    {
+     "am_adam": 0.5,
+     "am_echo": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "ma": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "MARY",
+   "kokoro": [
+    {
+     "af_heart": 0.6,
+     "af_sarah": 0.4
+    },
+    "en-us",
+    "f"
+   ]
+  },
+  "au": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "THE AUCTIONEER",
+   "kokoro": [
+    {
+     "am_santa": 0.55,
+     "am_fenrir": 0.45
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "b1": {
+   "ref": "us",
+   "flag": "uk",
+   "name": ""
+  },
+  "b2": {
+   "ref": "us",
+   "flag": "uk",
+   "name": ""
+  },
+  "ki": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "THE KING"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "1915. a lawyer goes to an auction and comes home owning stonehenge. his wife just wanted chairs\nai voices\n#countryballs #stonehenge #shorts",
+  "instagram": "cecil chubb went to an auction in 1915 and bought stonehenge on a whim. the story goes his wife sent him for chairs\nai voices\n#countryballs #stonehenge #england",
+  "tiktok": "he went out for chairs and came home with stonehenge. ai voices #countryballs #stonehenge #england #storytime"
+ },
+ "yt_title": "He Went Out for Chairs and Bought Stonehenge",
+ "first_comment": "keep it or give it away?",
+ "facts": [
+  "21 September 1915, Salisbury: Cecil Chubb, a wealthy lawyer, bought Stonehenge, lot 15, for 6,600 pounds (English Heritage; History.com)",
+  "he said he had no plan to buy it and that 'a Salisbury man ought to buy it' (History.com; Yahoo/History Extra)",
+  "legend says his wife Mary sent him for dining chairs (English Heritage; History.com): labelled THE STORY GOES",
+  "the auctioneer: 'Will no one give me any more than 6,000 pounds for Stonehenge?' (History.com)",
+  "about 1 million dollars in today's money (History.com; Smithsonian)",
+  "privately owned for centuries, by the Antrobus family at the time (English Heritage; Mental Floss)",
+  "visitors had chipped pieces off as souvenirs (Country Life)",
+  "26 October 1918: he gave it to the nation, locals to get in free, others at most one shilling (Mental Floss; BBC via Fox)",
+  "he was made Sir Cecil (English Heritage; History.com)"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy went out to buy CHAIRS. He came home with STONEHENGE.",
+   "tts": "This guy went out to buy chairs. He came home with stonehenge."
+  },
+  {
+   "who": "ma",
+   "text": "Where are my CHAIRS?",
+   "tts": "Where are my chairs?"
+  },
+  {
+   "who": "n",
+   "text": "The STONEHENGE part is totally REAL. And how he gets OUT of it is even BETTER.",
+   "tts": "The stonehenge part is totally real. And how he gets out of it is even better."
+  },
+  {
+   "who": "n",
+   "text": "Meet CECIL. A rich LAWYER. The story goes, his wife sends him to an AUCTION.",
+   "tts": "Meet cecil. A rich lawyer. The story goes, his wife sends him to an auction."
+  },
+  {
+   "who": "ma",
+   "text": "JUST chairs, Cecil.",
+   "tts": "just chairs, Cecil."
+  },
+  {
+   "who": "n",
+   "text": "Then comes lot number FIFTEEN.",
+   "tts": "Then comes lot number fifteen."
+  },
+  {
+   "who": "au",
+   "text": "STONEHENGE!",
+   "tts": "stonehenge!"
+  },
+  {
+   "who": "n",
+   "text": "YES. THE Stonehenge. One family just... OWNED it.",
+   "tts": "yes. the Stonehenge. One family just... owned it."
+  },
+  {
+   "who": "n",
+   "text": "The bids get STUCK at SIX thousand pounds.",
+   "tts": "The bids get stuck at six thousand pounds."
+  },
+  {
+   "who": "au",
+   "text": "ONLY six thousand?! For STONEHENGE?!",
+   "tts": "only six thousand?! For stonehenge?!"
+  },
+  {
+   "who": "n",
+   "text": "And Cecil, who had ZERO plans to buy it...",
+   "tts": "And Cecil, who had zero plans to buy it..."
+  },
+  {
+   "who": "ce",
+   "text": "...SIXTY-SIX hundred.",
+   "tts": "...sixty-six hundred."
+  },
+  {
+   "who": "n",
+   "text": "It's SOLD!",
+   "tts": "It's sold!"
+  },
+  {
+   "who": "n",
+   "text": "He just spent a FORTUNE. On a WHIM.",
+   "tts": "He just spent a fortune. On a whim."
+  },
+  {
+   "who": "n",
+   "text": "His REASON? A LOCAL guy should own it. That's IT.",
+   "tts": "His reason? A local guy should own it. That's it."
+  },
+  {
+   "who": "n",
+   "text": "It's about a MILLION dollars in today's money. For ROCKS.",
+   "tts": "It's about a million dollars in today's money. For rocks."
+  },
+  {
+   "who": "n",
+   "text": "And MARY is not HAPPY.",
+   "tts": "And mary is not happy."
+  },
+  {
+   "who": "ma",
+   "text": "Where do I SIT?",
+   "tts": "Where do I sit?"
+  },
+  {
+   "who": "ce",
+   "text": "On... HISTORY?",
+   "tts": "On... history?"
+  },
+  {
+   "who": "n",
+   "text": "You can't SIT on it. You can't LIVE in it. And tourists had been CHIPPING pieces off for years.",
+   "tts": "You can't sit on it. You can't live in it. And tourists had been chipping pieces off for years."
+  },
+  {
+   "who": "n",
+   "text": "So three years LATER, he gives it AWAY. To the whole COUNTRY.",
+   "tts": "So three years later, he gives it away. To the whole country."
+  },
+  {
+   "who": "n",
+   "text": "And LOCALS get in FREE.",
+   "tts": "And locals get in free."
+  },
+  {
+   "who": "n",
+   "text": "And for THAT, they make him a SIR.",
+   "tts": "And for that, they make him a sir."
+  },
+  {
+   "who": "ce",
+   "text": "SIR Cecil.",
+   "tts": "sir Cecil."
+  },
+  {
+   "who": "ma",
+   "text": "SIR Cecil... where are my CHAIRS?",
+   "tts": "sir Cecil... where are my chairs?"
+  }
+ ]
+}
