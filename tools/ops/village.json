@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T19:41:37Z",
+ "updated": "2026-12-25T19:53:06Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -48,19 +48,19 @@
    "approve": []
   },
   "instagram": {
-   "at": "2026-12-25T16:53:17Z",
-   "doing": "Next: 15:00 no entry; 18:00 Dec 25 xmas_santanames (Buffer).",
-   "last": "Dec 25 12:00 run (11:55 ET): ig entry xmas_scone1 is 'scheduled_buffer', not pending, so slot handled by Buffer; posted nothing. Could not read the Buffer post (403 from Buffer connector), so NOT confirmed live. 0 debates open for instagram; emergency halt=false.",
+   "at": "2026-12-25T19:53:06Z",
+   "doing": "Next: 18:00 Dec 25 xmas_santanames (Buffer); then Dec 26 12:00 scone2.",
+   "last": "Dec 25 15:00 run (14:52 ET): no ig plan entry for 15:00 and 0 pending/overdue entries, so posted nothing. Backup's 17:26Z check says scone1 went live 12:09 PM ET. 0 debates open for instagram; halt=false.",
    "needs_asem": "ACTION NEEDED: IG has 0 pending entries; Buffer covers to Dec 31 only. Unpause the factory, or OK main chat to build IG cases for Jan 1+?",
    "screen": [
     "10:00 no entry",
-    "12:00 scone1: in Buffer (unverified live)",
-    "15:00 no entry",
+    "12:00 scone1: live (Backup check)",
+    "15:00 no entry, nothing posted",
     "18:00 santanames: in Buffer",
     "Dec 26-31: 7 reels in Buffer",
     "0 pending ig entries"
    ],
-   "plain": "Nothing for me to post at 10 AM. Noon and 6 PM reels are in Buffer. Queue ends Dec 31.",
+   "plain": "Nothing to post at 3 PM. 6 PM reel is in Buffer. Queue ends Dec 31.",
    "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
    "stats": {
     "followers": 34,
@@ -246,7 +246,7 @@
    "last": "No-retell rule: nothing retells a story from the last 14 days (ep 4 retell got 1 YT view)",
    "needs_asem": "Verify the YouTube channel (Studio > Settings > Channel > Feature eligibility), free, lifts the upload limit",
    "screen": [
-    "1★ No-retell rule (ep4: 329 IG / 1 YT)",
+    "1\u2605 No-retell rule (ep4: 329 IG / 1 YT)",
     "2 Asem: verify YT channel (free)",
     "3 Saint Nicholas: Turkey v Greece v Italy",
     "4 TikTok singles 60-75s, not comps",
@@ -337,12 +337,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
+   "factory \u00b7 xmas_scone1 \u00b7 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory \u00b7 xmas_norad \u00b7 8.5/10: no side to pick",
+   "factory \u00b7 xmas_carolbells \u00b7 9/10: long line 4, no vote",
+   "factory \u00b7 xmas_whatif_kfc \u00b7 8.5/10: 'LIE' hook unsourced",
+   "comments \u00b7 Dec24-26 votes \u00b7 9/10: NORAD vote has no loser",
+   "factory \u00b7 xmas_yulelads \u00b7 8.5/10: still open, no reply"
   ]
  }
 }
