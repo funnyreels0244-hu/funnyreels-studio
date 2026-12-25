@@ -1,0 +1,734 @@
+{
+ "slug": "monalisa",
+ "seconds": 48.9,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "picture",
+   "from": 0.5,
+   "to": 0.5,
+   "line": null,
+   "problem": "France's eyes glitch and turn completely blue and red on the surface.",
+   "fix": "Ensure eye textures and geometry remain correctly positioned in front of the ball.",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 2.1,
+   "to": 2.2,
+   "line": 1,
+   "problem": "the voice says it unclearly: \"...who?\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 3.0,
+   "to": 3.0,
+   "line": null,
+   "problem": "France's eyes glitch with incorrect red and blue coloring again.",
+   "fix": "Fix eye texture mapping for this frame.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 6.2,
+   "to": 7.5,
+   "line": 4,
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: french and italian",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 10.5,
+   "to": 11.1,
+   "line": 6,
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: french and italian",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 13.0,
+   "to": 14.1,
+   "line": 8,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: french and italian",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 15.7,
+   "to": 16.8,
+   "line": 10,
+   "problem": "SPAIN doesn't sound like Spain here. A blind listener heard: french and italian",
+   "fix": "new SPAIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 17.4,
+   "to": 19.1,
+   "line": 11,
+   "problem": "people may swipe here (45%): USA randomly shows up and ruins the pacing of the theft interrogation",
+   "fix": "Bro, why are you here right now?!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 44.4,
+   "to": 45.6,
+   "line": 28,
+   "problem": "people may swipe here (60%): Randomly bringing up jewels out of nowhere kills the momentum",
+   "fix": "Wait, where are my other diamonds?!",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 6.2,
+   "to": 7.5,
+   "line": 4,
+   "problem": "doesn't make sense: Germany asking if the door was locked feels completely random and breaks the joke flow.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 44.4,
+   "to": 45.6,
+   "line": 28,
+   "problem": "doesn't make sense: Jewels are never mentioned before this, so it feels like a totally random new bit at the very end.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 47.3,
+   "to": 48.9,
+   "line": 30,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "fr": {
+   "name": "FRANCE",
+   "lines": 13,
+   "recognised": 0.92,
+   "accent": 7.0,
+   "human": 9.5
+  },
+  "it": {
+   "name": "ITALY",
+   "lines": 10,
+   "recognised": 0.8,
+   "accent": 7.2,
+   "human": 9.4
+  },
+  "de": {
+   "name": "GERMANY",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 6.8,
+   "human": 9.5
+  },
+  "es": {
+   "name": "SPAIN",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 7.0,
+   "human": 9.5
+  },
+  "us": {
+   "name": "USA",
+   "lines": 3,
+   "recognised": 1.0,
+   "accent": 9.0,
+   "human": 9.5
+  },
+  "it2": {
+   "name": "ART DEALER",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 7.0,
+   "human": 9.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "fr",
+   "text": "WHERE is my MONA LISA?!",
+   "t0": 0.0,
+   "t1": 1.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "it",
+   "text": "...who?",
+   "t0": 2.06,
+   "t1": 2.2,
+   "heard": 1.0,
+   "wer": 1.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "fr",
+   "text": "The PAINTING! The SMILE!",
+   "t0": 2.64,
+   "t1": 4.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "it",
+   "text": "Never SEEN her.",
+   "t0": 4.94,
+   "t1": 5.82,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "de",
+   "text": "Did you lock the DOOR?",
+   "t0": 6.2,
+   "t1": 7.52,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "fr",
+   "text": "It was MONDAY! We were CLOSED!",
+   "t0": 7.9,
+   "t1": 9.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "de",
+   "text": "So, NO.",
+   "t0": 10.48,
+   "t1": 11.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 9.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "fr",
+   "text": "EVERYBODY is a suspect!",
+   "t0": 11.48,
+   "t1": 12.52,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "es",
+   "text": "Why are you looking at ME?!",
+   "t0": 13.04,
+   "t1": 14.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "fr",
+   "text": "Where is PICASSO?!",
+   "t0": 14.26,
+   "t1": 15.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "es",
+   "text": "He makes his OWN paintings!",
+   "t0": 15.68,
+   "t1": 16.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 11,
+   "who": "us",
+   "text": "Hey! Can I see the empty WALL?",
+   "t0": 17.38,
+   "t1": 19.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "fr",
+   "text": "The empty WHAT?!",
+   "t0": 19.42,
+   "t1": 20.3,
+   "heard": 1.0,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 13,
+   "who": "us",
+   "text": "There's a LINE outside!",
+   "t0": 20.54,
+   "t1": 21.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 14,
+   "who": "fr",
+   "text": "ITALY! You worked in my MUSEUM!",
+   "t0": 22.06,
+   "t1": 24.0,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 15,
+   "who": "it",
+   "text": "I only made the GLASS!",
+   "t0": 24.32,
+   "t1": 25.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 16,
+   "who": "fr",
+   "text": "Did you see ANYTHING?",
+   "t0": 25.78,
+   "t1": 26.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "it",
+   "text": "...no.",
+   "t0": 27.64,
+   "t1": 28.0,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.5,
+    "human": 9.0,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 18,
+   "who": "fr",
+   "text": "Okay! Thank you!",
+   "t0": 28.0,
+   "t1": 30.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 19,
+   "who": "it",
+   "text": "Hey. Want to buy a PAINTING?",
+   "t0": 31.56,
+   "t1": 32.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 20,
+   "who": "it2",
+   "text": "Is that the MONA LISA?!",
+   "t0": 33.5,
+   "t1": 34.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "it",
+   "text": "I'm bringing her HOME!",
+   "t0": 34.96,
+   "t1": 35.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 9.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "fr",
+   "text": "ITALYYY!",
+   "t0": 36.44,
+   "t1": 36.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 9.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 23,
+   "who": "it",
+   "text": "LEONARDO was ITALIAN!",
+   "t0": 37.46,
+   "t1": 38.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "fr",
+   "text": "And we BOUGHT her!",
+   "t0": 38.66,
+   "t1": 39.42,
+   "heard": 1.0,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 9.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 25,
+   "who": "it",
+   "text": "With what? CHEESE?!",
+   "t0": 39.76,
+   "t1": 40.2,
+   "heard": 0.67,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 26,
+   "who": "fr",
+   "text": "Give her BACK!",
+   "t0": 41.14,
+   "t1": 41.88,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 27,
+   "who": "it",
+   "text": "...can I keep the FRAME?",
+   "t0": 42.52,
+   "t1": 43.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 7.0,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 28,
+   "who": "fr",
+   "text": "And WHERE are my JEWELS?!",
+   "t0": 44.42,
+   "t1": 45.64,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 29,
+   "who": "it",
+   "text": "THAT wasn't me!",
+   "t0": 46.12,
+   "t1": 46.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "italian"
+    ],
+    "accent": 6.5,
+    "human": 9.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 30,
+   "who": "us",
+   "text": "Can I see the empty ROOM?",
+   "t0": 47.26,
+   "t1": 48.2,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.0,
+    "human": 9.5,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.6,
+ "model": "gemini-3.5-flash-lite"
+}
