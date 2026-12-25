@@ -8,7 +8,7 @@
   "voice": "pass",
   "sound": "pass",
   "pace": "check",
-  "picture": "pass",
+  "picture": "check",
   "first seconds": "pass",
   "story": "fail",
   "ending": "pass",
@@ -38,8 +38,8 @@
    "from": 13.2,
    "to": 17.1,
    "line": 6,
-   "problem": "people may swipe here (45%): It introduces a long name (Liechtenstein) and sounds like a boring history class right past the 10-second mark.",
-   "fix": "Right into a tiny defenseless neighbor.",
+   "problem": "people may swipe here (45%): It drops a weird country name right after a math-heavy sentence, feels like a history test.",
+   "fix": "Right into a country with no army!",
    "blocks": true
   },
   {
@@ -47,7 +47,7 @@
    "from": 21.1,
    "to": 22.1,
    "line": 8,
-   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american",
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: british and american",
    "fix": "new SOLDIER voice, then re-record this line",
    "blocks": true
   },
@@ -151,12 +151,48 @@
    "blocks": true
   },
   {
+   "skill": "picture",
+   "from": 3.5,
+   "to": 3.5,
+   "line": null,
+   "problem": "The word MAP on the paper is printed upside down.",
+   "fix": "Rotate the text on the paper right-side up.",
+   "blocks": false
+  },
+  {
    "skill": "story",
-   "from": 13.2,
-   "to": 17.1,
-   "line": 6,
-   "problem": "doesn't make sense: Liechtenstein might confuse younger viewers who have never heard of it, breaking the fast-paced comedy vibe.",
+   "from": 8.3,
+   "to": 12.9,
+   "line": 5,
+   "problem": "doesn't make sense: Giving exact numbers like 170 soldiers slows down the pacing and feels like a boring school lecture early on.",
    "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 16.5,
+   "to": 17.0,
+   "line": null,
+   "problem": "The subtitle says 'REALLY NO ARMY' but the spoken line is 'A country so small, it doesn't even have an army.'",
+   "fix": "Change the subtitle text to match the audio.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 39.0,
+   "to": 40.0,
+   "line": null,
+   "problem": "The year caption '1968' is shown while the voiceover says 'My chairs!'",
+   "fix": "Adjust the timestamp or remove the caption if misaligned.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 50.5,
+   "to": 51.5,
+   "line": 21,
+   "problem": "no character on screen while LIECHTENSTEIN is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
    "blocks": false
   },
   {
@@ -174,29 +210,29 @@
    "name": "",
    "lines": 14,
    "recognised": 1.0,
-   "accent": 8.0,
-   "human": 8.5
+   "accent": 9.0,
+   "human": 9.0
   },
   "ch2": {
    "name": "SOLDIER",
    "lines": 2,
    "recognised": 0.0,
-   "accent": 7.8,
-   "human": 8.2
+   "accent": 8.8,
+   "human": 9.0
   },
   "ch": {
    "name": "SWITZERLAND",
    "lines": 7,
    "recognised": 0.0,
-   "accent": 8.0,
-   "human": 8.5
+   "accent": 9.0,
+   "human": 9.0
   },
   "li": {
    "name": "LIECHTENSTEIN",
    "lines": 5,
    "recognised": 0.0,
-   "accent": 7.9,
-   "human": 8.4
+   "accent": 9.0,
+   "human": 9.0
   }
  },
  "lines": [
@@ -213,8 +249,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -231,8 +267,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -249,8 +285,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -267,8 +303,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -285,8 +321,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -303,8 +339,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -321,8 +357,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -339,8 +375,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -354,11 +390,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 7.5,
-    "human": 8.0,
+    "accent": 8.5,
+    "human": 9.0,
     "fits": 8.5
    }
   },
@@ -375,8 +411,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -393,8 +429,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -411,8 +447,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -429,8 +465,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -447,8 +483,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -465,8 +501,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -483,8 +519,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -501,8 +537,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -519,8 +555,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -537,9 +573,9 @@
      "american",
      "american"
     ],
-    "accent": 7.5,
-    "human": 8.0,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
@@ -555,8 +591,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -573,8 +609,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -591,9 +627,9 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
@@ -609,8 +645,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -627,8 +663,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -645,8 +681,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   },
@@ -663,9 +699,9 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
@@ -681,9 +717,9 @@
      "american",
      "american"
     ],
-    "accent": 7.5,
-    "human": 8.0,
-    "fits": 8.5
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
    }
   },
   {
@@ -699,8 +735,8 @@
      "american",
      "american"
     ],
-    "accent": 8.0,
-    "human": 8.5,
+    "accent": 9.0,
+    "human": 9.0,
     "fits": 9.0
    }
   }
