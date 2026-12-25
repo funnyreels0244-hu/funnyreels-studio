@@ -11,16 +11,25 @@
   "picture": "fail",
   "first seconds": "pass",
   "story": "fail",
-  "ending": "pass",
+  "ending": "check",
   "facts": "pass"
  },
  "fix_list": [
   {
+   "skill": "picture",
+   "from": 0.0,
+   "to": 0.0,
+   "line": null,
+   "problem": "The dialogue line starts at 0.6s, but at 0.0s the text bubble 'Somebody's throwing PLATES at my house!' is already fully visible on screen.",
+   "fix": "Delay the appearance of the speech bubble to match the audio timing at 0.6s.",
+   "blocks": true
+  },
+  {
    "skill": "accent",
-   "from": 2.4,
+   "from": 2.5,
    "to": 3.4,
    "line": 1,
-   "problem": "DENMARK doesn't sound like Denmark here. A blind listener heard: scottish",
+   "problem": "DENMARK doesn't sound like Denmark here. A blind listener heard: jamaican and scottish",
    "fix": "new DENMARK voice, then re-record this line",
    "blocks": true
   },
@@ -34,12 +43,21 @@
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 19.6,
+   "to": 21.5,
+   "line": 9,
+   "problem": "people may swipe here (75%): It drops a random town and history lesson right before the end, killing the vibe.",
+   "fix": "Naples throws actual furniture!",
+   "blocks": true
+  },
+  {
    "skill": "picture",
-   "from": 12.5,
-   "to": 12.5,
+   "from": 22.0,
+   "to": 22.0,
    "line": null,
-   "problem": "USA speech bubble text is partially transparent and overlapping the doorway",
-   "fix": "Make the speech bubble completely opaque so the text is fully readable",
+   "problem": "A green sofa is floating in mid-air next to USA before crashing down in the next frame.",
+   "fix": "Anchor the sofa to its throwing trajectory or keep it off-screen until it enters.",
    "blocks": true
   },
   {
@@ -47,26 +65,26 @@
    "from": 19.6,
    "to": 21.5,
    "line": 9,
-   "problem": "people may swipe here (45%): Random history lesson about Naples throws off the fast vibe.",
-   "fix": "Naples throws furniture instead!",
-   "blocks": true
+   "problem": "doesn't make sense: Bringing up Naples out of nowhere feels like a sudden history lesson instead of a punchline.",
+   "fix": "rewrite this line",
+   "blocks": false
   },
   {
    "skill": "picture",
    "from": 21.5,
    "to": 21.5,
    "line": null,
-   "problem": "Italy disappears from the window while the couch is thrown",
-   "fix": "Keep Italy visible in the window throwing or watching the couch",
-   "blocks": true
+   "problem": "The dialogue line ends at 21.4s, but Italy's speech bubble 'Amateurs! Naples used to throw FURNITURE!' remains on screen at 21.5s after speech has ended.",
+   "fix": "Remove or close the speech bubble when the line finishes.",
+   "blocks": false
   },
   {
-   "skill": "story",
-   "from": 19.6,
-   "to": 21.5,
-   "line": 9,
-   "problem": "doesn't make sense: Bringing up Naples out of nowhere feels like a textbook fact instead of a joke.",
-   "fix": "rewrite this line",
+   "skill": "ending",
+   "from": 22.5,
+   "to": 25.0,
+   "line": 10,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
    "blocks": false
   }
  ],
@@ -75,22 +93,22 @@
    "name": "USA",
    "lines": 6,
    "recognised": 1.0,
-   "accent": 8.7,
-   "human": 9.0
+   "accent": 9.8,
+   "human": 9.3
   },
   "dk": {
    "name": "DENMARK",
    "lines": 3,
    "recognised": 0.33,
-   "accent": 7.0,
-   "human": 8.3
+   "accent": 7.3,
+   "human": 8.0
   },
   "en": {
    "name": "ENGLAND",
    "lines": 1,
    "recognised": 1.0,
-   "accent": 8.0,
-   "human": 9.0
+   "accent": 7.5,
+   "human": 8.0
   },
   "it": {
    "name": "ITALY",
@@ -107,34 +125,34 @@
    "text": "Somebody's throwing PLATES at my house!",
    "t0": 0.56,
    "t1": 1.98,
-   "heard": 0.86,
+   "heard": 0.71,
    "wer": 0.29,
    "voice": {
     "heard": [
      "american",
      "american"
     ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.5
    }
   },
   {
    "i": 1,
    "who": "dk",
    "text": "Happy New Year, NEIGHBOR!",
-   "t0": 2.42,
+   "t0": 2.46,
    "t1": 3.38,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "scottish",
+     "jamaican",
      "scottish"
     ],
-    "accent": 6.5,
-    "human": 8.0,
-    "fits": 8.0
+    "accent": 6.0,
+    "human": 7.0,
+    "fits": 7.5
    }
   },
   {
@@ -150,9 +168,9 @@
      "american",
      "american"
     ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 9.0
    }
   },
   {
@@ -168,8 +186,8 @@
      "british",
      "british"
     ],
-    "accent": 8.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 8.5,
     "fits": 8.5
    }
   },
@@ -186,8 +204,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 10.0,
+    "human": 9.5,
     "fits": 9.0
    }
   },
@@ -196,17 +214,17 @@
    "who": "dk",
    "text": "Nonsense! In Denmark, more plates means more FRIENDS.",
    "t0": 8.8,
-   "t1": 11.64,
-   "heard": 0.88,
-   "wer": 0.12,
+   "t1": 12.06,
+   "heard": 1.0,
+   "wer": 0.0,
    "voice": {
     "heard": [
      "danish",
      "danish"
     ],
-    "accent": 6.5,
-    "human": 8.0,
-    "fits": 7.5
+    "accent": 7.5,
+    "human": 8.5,
+    "fits": 8.0
    }
   },
   {
@@ -214,7 +232,7 @@
    "who": "us",
    "text": "...so I'm the most POPULAR guy here.",
    "t0": 12.74,
-   "t1": 14.38,
+   "t1": 14.42,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -222,17 +240,17 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
+    "accent": 10.0,
     "human": 9.0,
-    "fits": 9.0
+    "fits": 8.5
    }
   },
   {
    "i": 7,
    "who": "en",
    "text": "...I swept my step for NOTHING.",
-   "t0": 14.88,
-   "t1": 16.68,
+   "t0": 14.94,
+   "t1": 16.7,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -240,17 +258,17 @@
      "british",
      "british"
     ],
-    "accent": 8.0,
-    "human": 9.0,
-    "fits": 8.5
+    "accent": 7.5,
+    "human": 8.0,
+    "fits": 7.5
    }
   },
   {
    "i": 8,
    "who": "us",
    "text": "MORE plates! BIGGER ones!",
-   "t0": 17.6,
-   "t1": 19.16,
+   "t0": 17.62,
+   "t1": 19.22,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -258,22 +276,22 @@
      "american",
      "american"
     ],
-    "accent": 8.5,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 10.0,
+    "human": 9.5,
+    "fits": 10.0
    }
   },
   {
    "i": 9,
    "who": "it",
    "text": "Amateurs! Naples used to throw FURNITURE!",
-   "t0": 19.56,
-   "t1": 21.52,
+   "t0": 19.58,
+   "t1": 21.5,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "french",
      "italian"
     ],
     "accent": 7.0,
@@ -285,22 +303,22 @@
    "i": 10,
    "who": "us",
    "text": "...new rule. Nobody throws ANYTHING!",
-   "t0": 22.48,
-   "t1": 24.34,
+   "t0": 22.46,
+   "t1": 24.36,
    "heard": 1.0,
    "wer": 0.2,
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
-    "accent": 8.5,
+    "accent": 9.0,
     "human": 9.0,
     "fits": 8.5
    }
   }
  ],
- "loudness": -14.1,
- "peak": -2.5,
+ "loudness": -14.0,
+ "peak": -2.4,
  "model": "gemini-3.5-flash-lite"
 }
