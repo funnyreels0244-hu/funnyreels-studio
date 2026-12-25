@@ -890,9 +890,9 @@
    "slug": "xmas_cokesanta",
    "status": "scheduled_buffer:6b2b0af626d3a0dbe54be17a",
    "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
-   "health": "2026-12-25T11:11:52Z youtube worker: Buffer read live: scheduled, due Fri 1:00 PM ET, public, no error; file downloaded whole, 28.3 s. Not on YouTube until then. Its title in Buffer is \"coca-cola didn't make santa red\", the eps file has a different yt_title; not changed.",
+   "health": "2026-12-25T13:14:46Z youtube worker: Buffer read live 2026-12-25T13:13:50Z: scheduled, due Fri 1:00 PM ET, public, no error; file downloaded whole, 28.3 s. Not on YouTube until then. Its title in Buffer is \"coca-cola didn't make santa red\", the eps file has a different yt_title; not changed.",
    "todo": "DONE, checked by backup 2026-12-24T20:30Z: the blank card is gone and Germany now says \"My guy did it BEFORE!\". Nothing left to fix.",
-   "last_check": "2026-12-25T11:11:52Z youtube"
+   "last_check": "2026-12-25T13:14:46Z youtube"
   },
   {
    "pf": "yt",
@@ -1046,8 +1046,8 @@
    "slug": "xmas_scone2",
    "status": "scheduled_buffer:6b2b641d26d3a0dbe56d607a",
    "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost. New file 5523862483357415598 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
-   "health": "2026-12-25T11:11:52Z youtube worker: Buffer read live: scheduled, due Sat 1:15 PM ET, public, no error, right title; newest file downloaded whole, 29.5 s. Not on YouTube until then.",
-   "last_check": "2026-12-25T11:11:52Z youtube",
+   "health": "2026-12-25T13:14:46Z youtube worker: Buffer read live 2026-12-25T13:13:50Z: scheduled, due Sat 1:15 PM ET, public, no error, right title; file downloaded whole, 29.5 s. Not on YouTube until then.",
+   "last_check": "2026-12-25T13:14:46Z youtube",
    "file": "5523862483357415598"
   },
   {
@@ -1057,9 +1057,9 @@
    "slug": "xmas_scone1",
    "status": "scheduled_native:QwXpbuvrEW8",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 25. Old copies WvEdbLEL864 and j38v7pMLgU8 must never be published.",
-   "last_check": "2026-12-25T11:11:52Z youtube",
+   "last_check": "2026-12-25T13:14:46Z youtube",
    "todo": "DONE 2026-12-25T05:23Z backup: no double. Old copy WvEdbLEL864 is private with NO publish time. Never publish it. Already uploaded: do not upload again.",
-   "health": "2026-12-25T11:11:52Z youtube worker: NOT VERIFIED this run. YouTube allowance used up at 6:08 AM ET; its page only shows it still exists and is private, which does not prove it works. Last real proof 2026-12-25T08:13Z: processed, 23 s, private, publishAt Fri 6:00 PM ET, right title, on Funnyreels."
+   "health": "2026-12-25T13:14:46Z youtube worker: NOT VERIFIED this run. YouTube allowance still used up at 8:08 AM ET; its public answer only shows the video exists and is private, which does not prove it works. Last real proof 2026-12-25T08:13Z: processed, 23 s, private, publishAt Fri 6:00 PM ET, right title, on Funnyreels."
   },
   {
    "pf": "ig",
@@ -1084,9 +1084,9 @@
    "slug": "xmas_yulelads",
    "status": "scheduled_native:oOrVtFrnoRM",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 10:00 AM Dec 25. Old copies XCHU3SQY7Jk, JFD597bg0mM and bujPUkvQUuo must stay private: never publish them.",
-   "last_check": "2026-12-25T11:11:52Z youtube",
+   "last_check": "2026-12-25T13:14:46Z youtube",
    "todo": "DONE 2026-12-25T05:23Z backup: no double. Old copies XCHU3SQY7Jk and JFD597bg0mM are private with NO publish time. Never publish them.",
-   "health": "2026-12-25T11:11:52Z youtube worker: NOT VERIFIED this run. YouTube allowance used up at 6:08 AM ET; its page only shows it still exists and is private, which does not prove it works. Last real proof 2026-12-25T08:13Z: processed, 34 s, private, publishAt Fri 10:00 AM ET, right title, on Funnyreels."
+   "health": "2026-12-25T13:14:46Z youtube worker: NOT VERIFIED this run. YouTube allowance still used up at 8:08 AM ET; its public answer only shows the video exists and is private, which does not prove it works. Last real proof 2026-12-25T08:13Z: processed, 34 s, private, publishAt Fri 10:00 AM ET, right title, on Funnyreels."
   },
   {
    "pf": "tt",
@@ -1121,8 +1121,8 @@
    "status": "scheduled_native:QnqiNT1i--8",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 26. Already uploaded: do NOT upload again at 3:06 AM or later.",
    "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else.",
-   "health": "2026-12-25T11:11:52Z youtube worker: NOT VERIFIED this run. YouTube allowance used up at 6:08 AM ET; its page only shows it still exists and is private, which does not prove it works. Last real proof 2026-12-25T08:13Z: processed, 26 s, private, publishAt Sat 6:00 PM ET, right title, on Funnyreels.",
-   "last_check": "2026-12-25T11:11:52Z youtube"
+   "health": "2026-12-25T13:14:46Z youtube worker: NOT VERIFIED this run. YouTube allowance still used up at 8:08 AM ET; its public answer only shows the video exists and is private, which does not prove it works. Last real proof 2026-12-25T08:13Z: processed, 26 s, private, publishAt Sat 6:00 PM ET, right title, on Funnyreels.",
+   "last_check": "2026-12-25T13:14:46Z youtube"
   },
   {
    "pf": "ig",
@@ -1138,7 +1138,9 @@
    "time": "18:00",
    "slug": "ny_sofa",
    "status": "scheduled buffer:6b2b6c00a30292cd83549d7b",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies.",
+   "health": "2026-12-25T13:14:46Z youtube worker: Buffer read live 2026-12-25T13:13:50Z: scheduled, due Sun 6:00 PM ET, public, no error; file downloaded whole, 22.3 s. Not on YouTube until then.",
+   "last_check": "2026-12-25T13:14:46Z youtube"
   },
   {
    "pf": "ig",
