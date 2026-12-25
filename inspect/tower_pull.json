@@ -16,15 +16,6 @@
  },
  "fix_list": [
   {
-   "skill": "picture",
-   "from": 0.0,
-   "to": 1.5,
-   "line": null,
-   "problem": "The main character represents the Czech Republic, but the video's character design uses horizontal stripes (white, red, blue) instead of the correct Czech flag (white and red horizontal with a blue triangle on the hoist side).",
-   "fix": "Correct the countryball's flag pattern to properly show the Czech flag.",
-   "blocks": true
-  },
-  {
    "skill": "accent",
    "from": 1.9,
    "to": 2.4,
@@ -34,12 +25,30 @@
    "blocks": true
   },
   {
+   "skill": "picture",
+   "from": 4.5,
+   "to": 6.0,
+   "line": null,
+   "problem": "no character on screen",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": true
+  },
+  {
    "skill": "story",
    "from": 7.4,
    "to": 11.1,
    "line": 4,
-   "problem": "people may swipe here (45%): It slows down and sounds like boring history class stuff.",
-   "fix": "Then he did something even more insane.",
+   "problem": "people may swipe here (45%): It drops a random name Victor and sounds like a history lesson instead of a funny story.",
+   "fix": "Bro reads that the tower needs huge repairs.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 7.5,
+   "to": 36.0,
+   "line": 5,
+   "problem": "no character on screen while VICTOR is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
    "blocks": true
   },
   {
@@ -47,7 +56,7 @@
    "from": 11.1,
    "to": 12.6,
    "line": 5,
-   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american",
+   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american and british",
    "fix": "new VICTOR voice, then re-record this line",
    "blocks": true
   },
@@ -79,11 +88,20 @@
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 28.1,
+   "to": 31.2,
+   "line": 13,
+   "problem": "people may swipe here (30%): It starts dragging and repeating the same joke before getting to the Capone part.",
+   "fix": "So he immediately scams them again.",
+   "blocks": true
+  },
+  {
    "skill": "accent",
    "from": 31.5,
    "to": 32.4,
    "line": 14,
-   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american",
+   "problem": "VICTOR doesn't sound like Victor here. A blind listener heard: american and british",
    "fix": "new VICTOR voice, then re-record this line",
    "blocks": true
   },
@@ -92,8 +110,26 @@
    "from": 33.1,
    "to": 35.7,
    "line": 15,
-   "problem": "people may swipe here (30%): Just saying America randomly makes no sense and kills the vibe.",
-   "fix": "So he tried it in America!",
+   "problem": "people may swipe here (35%): Saying America makes no sense in this context and breaks the brain.",
+   "fix": "Then he moves straight to America.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 42.0,
+   "to": 53.0,
+   "line": 26,
+   "problem": "no character on screen while AL CAPONE is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 55.5,
+   "to": 56.5,
+   "line": null,
+   "problem": "The staring countryball representing the USA has its stars and stripes layout completely distorted due to AI generation errors.",
+   "fix": "Correct the US flag design on the countryball.",
    "blocks": true
   },
   {
@@ -119,7 +155,7 @@
    "from": 7.4,
    "to": 11.1,
    "line": 4,
-   "problem": "doesn't make sense: Introducing Victor randomly without explaining who he is feels abrupt.",
+   "problem": "doesn't make sense: Introducing Victor out of nowhere slows down the vibe.",
    "fix": "rewrite this line",
    "blocks": false
   },
@@ -128,17 +164,8 @@
    "from": 33.1,
    "to": 35.7,
    "line": 15,
-   "problem": "doesn't make sense: Ending the line with just 'AMERICA!' is random and doesn't explain the joke.",
+   "problem": "doesn't make sense: Just shouting America is random and confusing.",
    "fix": "rewrite this line",
-   "blocks": false
-  },
-  {
-   "skill": "picture",
-   "from": 55.5,
-   "to": 56.5,
-   "line": null,
-   "problem": "Several countryballs representing onlookers appear lined up, but some of their flags have incorrect color orders or missing elements.",
-   "fix": "Ensure all background countryball flags are accurately rendered according to official designs.",
    "blocks": false
   }
  ],
@@ -148,28 +175,28 @@
    "lines": 17,
    "recognised": 1.0,
    "accent": 10.0,
-   "human": 9.8
+   "human": 10.0
   },
   "fr": {
    "name": "THE BUYER",
    "lines": 4,
    "recognised": 0.0,
    "accent": 10.0,
-   "human": 9.9
+   "human": 10.0
   },
   "vi": {
    "name": "VICTOR",
    "lines": 4,
    "recognised": 0.0,
-   "accent": 9.9,
-   "human": 9.8
+   "accent": 10.0,
+   "human": 10.0
   },
   "cap": {
    "name": "AL CAPONE",
    "lines": 1,
    "recognised": 1.0,
    "accent": 10.0,
-   "human": 9.5
+   "human": 10.0
   }
  },
  "lines": [
@@ -187,7 +214,7 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
+    "human": 10.0,
     "fits": 9.5
    }
   },
@@ -206,7 +233,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -242,7 +269,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -259,8 +286,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -274,11 +301,11 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 9.0
    }
   },
   {
@@ -296,7 +323,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -312,9 +339,9 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
-    "human": 9.5,
-    "fits": 9.5
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -332,7 +359,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -368,7 +395,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 9.0
    }
   },
   {
@@ -386,7 +413,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -403,8 +430,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -418,11 +445,11 @@
    "voice": {
     "heard": [
      "american",
-     "american"
+     "british"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -440,7 +467,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -458,7 +485,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -476,7 +503,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -493,7 +520,7 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
+    "human": 10.0,
     "fits": 9.5
    }
   },
@@ -511,7 +538,7 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
+    "human": 10.0,
     "fits": 9.5
    }
   },
@@ -529,8 +556,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -548,7 +575,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -565,8 +592,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 10.0
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -584,7 +611,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.5
    }
   },
   {
@@ -601,8 +628,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -620,7 +647,7 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 10.0
+    "fits": 9.0
    }
   },
   {
@@ -637,8 +664,8 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.0
+    "human": 10.0,
+    "fits": 9.5
    }
   }
  ],
