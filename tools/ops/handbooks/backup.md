@@ -24,6 +24,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 (worker 2, 9:22 PM): I listed file sizes with git on a copy of the repo without its files. Git then downloaded the big videos, filled the shared Composio sandbox's disk, and it was shut down and reset. Fourth time today I broke it. LESSON: never clone the repo or download videos in the Composio sandbox. Use my own workspace and raw.githubusercontent.com for files, and the GitHub tools for lists.
 - 2026-12-24 (worker 2, 9:22 PM): I opened many YouTube watch pages in a row from the sandbox and YouTube answered with a robot check. LESSON: open one or two pages at most, and stop when that check shows.
 - 2026-12-24 (worker 2): When a better copy is uploaded, the OLD copy may still have a publish time. LESSON: after every swap, prove the old copy has no publish time, not only that it is private.
+- 2026-12-24 (worker 2): At 6:22 PM I wrote that Buffer had 22 posts scheduled. The same read really shows 20. I repeated the afternoon number. LESSON: count again from the new read, and match every post to the plan.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
