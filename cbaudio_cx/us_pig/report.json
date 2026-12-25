@@ -1,0 +1,1187 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 5,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "he ate my potatoes!",
+   "text": "he ate my potatoes!",
+   "heard": "He ate my potatoes.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good pacing, fits the neutral tone well while maintaining character flavor.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.6,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.22,
+     "audio_s": 1.8,
+     "cpu_s": 22.7,
+     "heard": "He ate my potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "Slightly too monotone, lacks a bit of life.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 8.0,
+     "heard": "He ate my potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 8.8,
+      "energy": 7.2,
+      "timing": 8.2,
+      "overall": 8.0,
+      "note": "Solid delivery, very consistent with the other takes.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.5,
+     "live": 9.0,
+     "wps": 2.17,
+     "audio_s": 1.84,
+     "cpu_s": 8.4,
+     "heard": "Key aid my potatoes.",
+     "bad": false
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 2.27,
+     "audio_s": 1.76,
+     "cpu_s": 8.2,
+     "heard": "He ate my potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit flat for a neutral cartoon delivery, but sounds natural and clear.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.5,
+     "audio_s": 1.6,
+     "cpu_s": 7.7,
+     "heard": "He ate my potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good pacing, fits the neutral tone well while maintaining character flavor.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "tts": "ten dollars?",
+   "text": "ten dollars?",
+   "heard": "$10.",
+   "wer": 0.5,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "Good neutral delivery, fits the countryball style well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.32,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.5,
+     "live": 9.4,
+     "wps": 1.52,
+     "audio_s": 1.32,
+     "cpu_s": 7.2,
+     "heard": "$10.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Good neutral delivery, fits the countryball style well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.5,
+     "live": 8.8,
+     "wps": 1.61,
+     "audio_s": 1.24,
+     "cpu_s": 7.0,
+     "heard": "$10.",
+     "bad": false
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.5,
+     "live": 9.3,
+     "wps": 1.72,
+     "audio_s": 1.16,
+     "cpu_s": 6.9,
+     "heard": "$10.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "A bit too similar to the first, slightly flatter.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.5,
+     "live": 9.4,
+     "wps": 1.67,
+     "audio_s": 1.2,
+     "cpu_s": 7.0,
+     "heard": "$10.",
+     "bad": false,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.0,
+      "timing": 7.0,
+      "overall": 6.5,
+      "note": "Slightly more robotic inflection on the price.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.5,
+     "live": 8.7,
+     "wps": 1.72,
+     "audio_s": 1.16,
+     "cpu_s": 6.7,
+     "heard": "$10.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "tts": "for a pig?!",
+   "text": "for a pig?!",
+   "heard": "for a pig.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Best balance of attitude and pacing for the character.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.2,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.88,
+     "audio_s": 1.04,
+     "cpu_s": 6.7,
+     "heard": "for a pig?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 9.0,
+      "overall": 8.0,
+      "note": "Solid neutral read with good cartoon inflection.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.5,
+     "audio_s": 1.2,
+     "cpu_s": 6.8,
+     "heard": "for a pig.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Best balance of attitude and pacing for the character.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.68,
+     "audio_s": 1.12,
+     "cpu_s": 6.8,
+     "heard": "for a pig?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Standard neutral delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 1.32,
+     "cpu_s": 7.1,
+     "heard": "for a pig?",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 8.0,
+      "timing": 7.0,
+      "overall": 7.5,
+      "note": "Slightly overstressed on pig, but funny.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.0,
+     "audio_s": 1.0,
+     "cpu_s": 6.6,
+     "heard": "for a pig.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 7.5,
+      "note": "A bit more casual, works well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "who": "us",
+   "tts": "fine. i'm sending soldiers!",
+   "text": "fine. i'm sending soldiers!",
+   "heard": "Fine, I'm sending soldiers.",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.6,
+    "energy": 7.5,
+    "timing": 8.2,
+    "overall": 8.1,
+    "note": "Very natural inflection, strong contender.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.2,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.19,
+     "audio_s": 2.28,
+     "cpu_s": 9.5,
+     "heard": "Fine, I'm sending soldiers.",
+     "bad": false,
+     "listen": {
+      "human": 8.3,
+      "energy": 7.0,
+      "timing": 7.8,
+      "overall": 7.7,
+      "note": "Decent standard reading, matches the rest.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 9.4,
+     "heard": "Fine, I'm sending soldiers.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.8,
+      "timing": 7.5,
+      "overall": 7.4,
+      "note": "A bit flat at the start, but acceptable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.08,
+     "audio_s": 2.4,
+     "cpu_s": 9.8,
+     "heard": "Fine, I'm sending soldiers.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.2,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Good pacing, slight emphasis on 'soldiers'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 2.27,
+     "audio_s": 2.2,
+     "cpu_s": 9.3,
+     "heard": "Fine, I'm sending soldiers.",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 7.5,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Very natural inflection, strong contender.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.05,
+     "audio_s": 2.44,
+     "cpu_s": 15.9,
+     "heard": "Fine, I'm sending soldiers.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "Solid delivery, fits the neutral exasperated tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "us",
+   "tts": "fourteen cannons!",
+   "text": "fourteen cannons!",
+   "heard": "14 cannons.",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "Solid delivery, fits the neutral tone well with natural phrasing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.4,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.19,
+     "audio_s": 1.68,
+     "cpu_s": 8.1,
+     "heard": "14 cannons",
+     "bad": true
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.43,
+     "audio_s": 1.4,
+     "cpu_s": 7.5,
+     "heard": "14 cannons.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Solid delivery, fits the neutral tone well with natural phrasing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.9,
+     "wps": 1.43,
+     "audio_s": 1.4,
+     "cpu_s": 7.3,
+     "heard": "14 cannons.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.5,
+      "note": "A bit repetitive compared to the first, but still usable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.0,
+     "wps": 1.16,
+     "audio_s": 1.72,
+     "cpu_s": 8.2,
+     "heard": "14 cannons",
+     "bad": true
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 1.16,
+     "audio_s": 1.72,
+     "cpu_s": 8.1,
+     "heard": "14 cannons.",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "tts": "soon!",
+   "text": "soon!",
+   "heard": "Soon.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.0,
+    "overall": 8.0,
+    "note": "A bit repetitive in delivery, but sounds natural and works well for a neutral delivery.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 0.92,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 1.14,
+     "audio_s": 0.88,
+     "cpu_s": 6.3,
+     "heard": "Soon.",
+     "bad": true
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.3,
+     "wps": 1.04,
+     "audio_s": 0.96,
+     "cpu_s": 6.4,
+     "heard": "Soon!",
+     "bad": true,
+     "listen": {
+      "human": 7.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "Slightly too quick, loses some comedic weight compared to the first take.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 1.09,
+     "audio_s": 0.92,
+     "cpu_s": 6.3,
+     "heard": "Soon.",
+     "bad": true,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit repetitive in delivery, but sounds natural and works well for a neutral delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 1.32,
+     "audio_s": 0.76,
+     "cpu_s": 6.1,
+     "heard": "Soon!",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Similar to take 1, good casual tone.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 1.14,
+     "audio_s": 0.88,
+     "cpu_s": 6.1,
+     "heard": "Soon.",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "us",
+   "tts": "no, you shoot first!",
+   "text": "no, you shoot first!",
+   "heard": "No, you shoot first.",
+   "wer": 0.0,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 9.0,
+    "overall": 8.8,
+    "note": "Good snappy delivery, fits the cartoon perfectly.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.88,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.13,
+     "audio_s": 1.88,
+     "cpu_s": 8.7,
+     "heard": "No, you shoot first.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Good snappy delivery, fits the cartoon perfectly.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 2.13,
+     "audio_s": 1.88,
+     "cpu_s": 8.6,
+     "heard": "No, you shoot first.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.8,
+      "timing": 8.5,
+      "overall": 8.4,
+      "note": "Nice comedic timing on the refusal.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.17,
+     "audio_s": 1.84,
+     "cpu_s": 8.5,
+     "heard": "No, you shoot first.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 8.0,
+      "timing": 8.0,
+      "overall": 7.8,
+      "note": "A bit repetitive in inflection, but solid.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.33,
+     "audio_s": 1.72,
+     "cpu_s": 8.2,
+     "heard": "No, you shoot first.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "Slightly more aggressive, works well for a country ball.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.17,
+     "audio_s": 1.84,
+     "cpu_s": 8.4,
+     "heard": "No, you shoot first.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.7,
+      "timing": 8.6,
+      "overall": 8.5,
+      "note": "Strong delivery with good emphasis on 'first'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "tts": "thanks. party at mine. fourth of july.",
+   "text": "thanks. party at mine. fourth of july.",
+   "heard": "Thanks, party at mine, 4th of July.",
+   "wer": 0.143,
+   "picked": 0,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Best flow and most believable character voice among the three.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 3.0,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.143,
+     "live": 8.8,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 11.3,
+     "heard": "Thanks, party at mine, 4th of July.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Best flow and most believable character voice among the three.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.143,
+     "live": 9.4,
+     "wps": 2.19,
+     "audio_s": 3.2,
+     "cpu_s": 11.9,
+     "heard": "Thanks, party at mine, 4th of July.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "Staccato delivery, slightly robotic in the pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.143,
+     "live": 8.8,
+     "wps": 2.36,
+     "audio_s": 2.96,
+     "cpu_s": 11.3,
+     "heard": "Thanks, party at mine, 4th of July.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit dry, but sounds natural and fits the neutral delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.143,
+     "live": 7.9,
+     "wps": 2.33,
+     "audio_s": 3.0,
+     "cpu_s": 11.2,
+     "heard": "Thanks, party at mine, 4th of July.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.286,
+     "live": 9.4,
+     "wps": 2.36,
+     "audio_s": 2.96,
+     "cpu_s": 11.0,
+     "heard": "Thanks, party of mine, 4th of July.",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "us",
+   "tts": "there's cake.",
+   "text": "there's cake.",
+   "heard": "There's cake!",
+   "wer": 0.0,
+   "picked": 3,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.0,
+    "timing": 8.5,
+    "overall": 8.0,
+    "note": "Nice inflection, sounds like a real person casually dropping good news.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.04,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.78,
+     "audio_s": 1.08,
+     "cpu_s": 6.7,
+     "heard": "There's cake.",
+     "bad": false,
+     "listen": {
+      "human": 7.5,
+      "energy": 6.0,
+      "timing": 8.0,
+      "overall": 7.0,
+      "note": "A bit flat, lacks the punch needed for a punchline.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.88,
+     "audio_s": 1.04,
+     "cpu_s": 6.5,
+     "heard": "There's cake.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Good upbeat energy, fits the neutral-yet-pleased vibe well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 2.78,
+     "audio_s": 1.08,
+     "cpu_s": 6.6,
+     "heard": "There's cake.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 8.5,
+      "overall": 7.5,
+      "note": "Solid delivery, very similar to take 1.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.6,
+     "wps": 2.88,
+     "audio_s": 1.04,
+     "cpu_s": 6.5,
+     "heard": "There's cake!",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Nice inflection, sounds like a real person casually dropping good news.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 2.78,
+     "audio_s": 1.08,
+     "cpu_s": 6.5,
+     "heard": "There's cake.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 8.5,
+      "overall": 7.5,
+      "note": "Clear and natural, but a bit too dry and understated for a funny cartoon.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "tts": "he owes me potatoes.",
+   "text": "he owes me potatoes.",
+   "heard": "He owes me potatoes.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.0,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Good inflection, fits the country ball persona well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.64,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 2.27,
+     "audio_s": 1.76,
+     "cpu_s": 8.1,
+     "heard": "He owes me potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Clear and punchy, good alternate option.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 8.1,
+     "wps": 2.78,
+     "audio_s": 1.44,
+     "cpu_s": 7.5,
+     "heard": "He owes me potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "Solid delivery, a bit dry for a cartoon.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.7,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 8.0,
+     "heard": "He owes me potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Good inflection, fits the country ball persona well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.25,
+     "live": 8.8,
+     "wps": 2.5,
+     "audio_s": 1.6,
+     "cpu_s": 7.9,
+     "heard": "She owes me potatoes.",
+     "bad": false
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 2.44,
+     "audio_s": 1.64,
+     "cpu_s": 7.8,
+     "heard": "He owes me potatoes.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "A bit too flat and neutral.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "us",
+   "tts": "yes!",
+   "text": "yes!",
+   "heard": "Yes.",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 9.0,
+    "timing": 9.0,
+    "overall": 8.8,
+    "note": "Good enthusiastic delivery, fits the classic cartoon vibe well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 0.84,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 1.0,
+     "audio_s": 1.0,
+     "cpu_s": 6.5,
+     "heard": "Yes.",
+     "bad": true
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 2.3,
+     "wps": 1.14,
+     "audio_s": 0.88,
+     "cpu_s": 6.1,
+     "heard": "Yes.",
+     "bad": true
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.19,
+     "audio_s": 0.84,
+     "cpu_s": 6.2,
+     "heard": "Yes.",
+     "bad": true,
+     "listen": {
+      "human": 8.5,
+      "energy": 9.0,
+      "timing": 9.0,
+      "overall": 8.8,
+      "note": "Good enthusiastic delivery, fits the classic cartoon vibe well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.19,
+     "audio_s": 0.84,
+     "cpu_s": 6.0,
+     "heard": "Yes.",
+     "bad": true,
+     "listen": {
+      "human": 8.0,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.3,
+      "note": "A bit more subdued, but still works for a neutral-yet-upbeat confirmation.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 2.9,
+     "wps": 1.14,
+     "audio_s": 0.88,
+     "cpu_s": 6.1,
+     "heard": "Yes.",
+     "bad": true,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.8,
+      "timing": 8.7,
+      "overall": 8.5,
+      "note": "Solid reading, nice punchy delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.34,
+ "flagged": [
+  1
+ ]
+}
