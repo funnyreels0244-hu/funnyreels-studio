@@ -1,0 +1,724 @@
+{
+ "slug": "pigwar",
+ "seconds": 61.7,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "check",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "check",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "picture",
+   "from": 1.5,
+   "to": 1.5,
+   "line": null,
+   "problem": "The text 'HE ATE MY' is layered behind the pig's head, making it mostly unreadable.",
+   "fix": "Move the text to the foreground layer so it appears in front of the pig.",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 5.4,
+   "to": 6.5,
+   "line": 3,
+   "problem": "the voice says it unclearly: \"ten dollars?\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 5.4,
+   "to": 6.5,
+   "line": 3,
+   "problem": "people may swipe here (46%): Boring price talk",
+   "fix": "Pay for the pig!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 13.0,
+   "to": 15.5,
+   "line": null,
+   "problem": "The text ('FIVE', 'WARSHIPS!', 'FOURTEEN', 'CANNONS!') is layered behind the flags on the ships in the background.",
+   "fix": "Bring the text to the front layer so it is not obscured by background objects.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 16.7,
+   "to": 19.1,
+   "line": 10,
+   "problem": "people may swipe here (54%): Admiral slows momentum",
+   "fix": "Wait, over a pig?",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 25.9,
+   "to": 28.2,
+   "line": 13,
+   "problem": "TOURIST doesn't sound like Tourist here. A blind listener heard: british",
+   "fix": "new TOURIST voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 36.8,
+   "to": 39.4,
+   "line": 19,
+   "problem": "people may swipe here (52%): History lesson vibe",
+   "fix": "Party later. Bring cake.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 45.9,
+   "to": 47.7,
+   "line": 23,
+   "problem": "GERMANY doesn't sound like Germany here. A blind listener heard: british",
+   "fix": "new GERMANY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 45.9,
+   "to": 47.7,
+   "line": 23,
+   "problem": "people may swipe here (53%): Random character entry",
+   "fix": "Who invited Germany?",
+   "blocks": true
+  },
+  {
+   "skill": "pace",
+   "from": 33.5,
+   "to": 35.6,
+   "line": 18,
+   "problem": "nobody talks for 2.2 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 35.5,
+   "to": 36.0,
+   "line": null,
+   "problem": "The teapot spout covers the letter 'T' in the text 'MORE TEA?'.",
+   "fix": "Adjust the text position or layering so it is in front of the teapot.",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 43.5,
+   "to": 45.0,
+   "line": null,
+   "problem": "A light bulb from the decorative string covers the letter 'A' in the text 'A CHAIR.'.",
+   "fix": "Move the text slightly or change its layer to be in front of the lights.",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 43.9,
+   "to": 45.9,
+   "line": 23,
+   "problem": "nobody talks for 2.0 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 45.9,
+   "to": 47.7,
+   "line": 23,
+   "problem": "doesn't make sense: Germany appears without context",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 53.0,
+   "to": 53.5,
+   "line": null,
+   "problem": "The American flag covers the bottom part of the text 'AMERICA!'.",
+   "fix": "Move the text higher or bring it to the foreground layer.",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 57.9,
+   "to": 60.2,
+   "line": 30,
+   "problem": "nobody talks for 2.2 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  },
+  {
+   "skill": "ending",
+   "from": 60.2,
+   "to": 61.7,
+   "line": 30,
+   "problem": "it just stops",
+   "fix": "end on a reaction that leads back to the first shot",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "uk": {
+   "name": "BRITAIN",
+   "lines": 11,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "us": {
+   "name": "USA",
+   "lines": 10,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "adm": {
+   "name": "THE ADMIRAL",
+   "lines": 2,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "tour": {
+   "name": "TOURIST",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "de": {
+   "name": "GERMANY",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "uk",
+   "text": "You owe me a PIG!",
+   "t0": 0.0,
+   "t1": 1.2,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "text": "He ate my POTATOES!",
+   "t0": 1.2,
+   "t1": 2.6,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "uk",
+   "text": "Then keep your potatoes out of my PIG!",
+   "t0": 2.6,
+   "t1": 5.36,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "us",
+   "text": "Ten DOLLARS?",
+   "t0": 5.36,
+   "t1": 6.5,
+   "heard": 1.0,
+   "wer": 0.5,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "uk",
+   "text": "A HUNDRED!",
+   "t0": 6.5,
+   "t1": 7.38,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "us",
+   "text": "For a PIG?!",
+   "t0": 7.38,
+   "t1": 8.36,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "uk",
+   "text": "Fine. I'm sending a WARSHIP!",
+   "t0": 8.36,
+   "t1": 10.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "us",
+   "text": "Fine. I'm sending SOLDIERS!",
+   "t0": 10.58,
+   "t1": 12.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "uk",
+   "text": "FIVE warships!",
+   "t0": 12.56,
+   "t1": 14.04,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "us",
+   "text": "FOURTEEN cannons!",
+   "t0": 14.04,
+   "t1": 15.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "adm",
+   "text": "Let me get this straight. A PIG?",
+   "t0": 16.7,
+   "t1": 19.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "uk",
+   "text": "...an awfully big pig.",
+   "t0": 19.12,
+   "t1": 21.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "adm",
+   "text": "I am not starting a war over a PIG.",
+   "t0": 21.48,
+   "t1": 24.54,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "tour",
+   "text": "Excuse me. When does the WAR start?",
+   "t0": 25.92,
+   "t1": 28.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 14,
+   "who": "us",
+   "text": "SOON!",
+   "t0": 28.78,
+   "t1": 28.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 15,
+   "who": "uk",
+   "text": "You shoot FIRST!",
+   "t0": 29.64,
+   "t1": 30.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 16,
+   "who": "us",
+   "text": "No, YOU shoot first!",
+   "t0": 31.06,
+   "t1": 32.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "uk",
+   "text": "I INSIST!",
+   "t0": 32.76,
+   "t1": 33.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 18,
+   "who": "uk",
+   "text": "...more tea?",
+   "t0": 35.64,
+   "t1": 36.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 19,
+   "who": "us",
+   "text": "Thanks. Party at mine. Fourth of JULY.",
+   "t0": 36.82,
+   "t1": 39.36,
+   "heard": 0.86,
+   "wer": 0.14,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "uk",
+   "text": "Is that the one about beating ME?",
+   "t0": 39.78,
+   "t1": 41.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 21,
+   "who": "us",
+   "text": "There's CAKE.",
+   "t0": 41.98,
+   "t1": 42.54,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "uk",
+   "text": "...I'll bring a chair.",
+   "t0": 43.06,
+   "t1": 43.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "de",
+   "text": "You two are STILL here?",
+   "t0": 45.92,
+   "t1": 47.72,
+   "heard": 1.0,
+   "wer": 0.2,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "us",
+   "text": "He owes me POTATOES.",
+   "t0": 48.16,
+   "t1": 49.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 25,
+   "who": "uk",
+   "text": "He owes me a PIG!",
+   "t0": 49.58,
+   "t1": 50.66,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 26,
+   "who": "de",
+   "text": "The island goes to AMERICA!",
+   "t0": 51.5,
+   "t1": 53.2,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 27,
+   "who": "us",
+   "text": "YES!",
+   "t0": 53.2,
+   "t1": 54.12,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 28,
+   "who": "uk",
+   "text": "And my PIG?",
+   "t0": 55.36,
+   "t1": 56.08,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 29,
+   "who": "de",
+   "text": "...what pig?",
+   "t0": 57.42,
+   "t1": 57.94,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  },
+  {
+   "i": 30,
+   "who": "uk",
+   "text": "YOU.",
+   "t0": 60.18,
+   "t1": 60.6,
+   "heard": 1.0,
+   "wer": null,
+   "voice": null
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.4,
+ "model": "gemini-3-flash-preview"
+}
