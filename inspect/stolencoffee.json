@@ -1,14 +1,14 @@
 {
  "slug": "stolencoffee",
- "seconds": 60.7,
+ "seconds": 60.9,
  "passed": false,
  "skills": {
-  "words": "fail",
+  "words": "pass",
   "accent": "fail",
   "voice": "pass",
   "sound": "pass",
   "pace": "pass",
-  "picture": "pass",
+  "picture": "check",
   "first seconds": "pass",
   "story": "fail",
   "ending": "pass",
@@ -26,8 +26,8 @@
   },
   {
    "skill": "accent",
-   "from": 1.7,
-   "to": 2.4,
+   "from": 1.9,
+   "to": 2.5,
    "line": 1,
    "problem": "INDIA doesn't sound like India here. A blind listener heard: american",
    "fix": "new INDIA voice, then re-record this line",
@@ -35,8 +35,8 @@
   },
   {
    "skill": "accent",
-   "from": 2.8,
-   "to": 3.4,
+   "from": 3.1,
+   "to": 3.5,
    "line": 2,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -44,8 +44,8 @@
   },
   {
    "skill": "accent",
-   "from": 4.4,
-   "to": 4.9,
+   "from": 4.5,
+   "to": 5.1,
    "line": 3,
    "problem": "INDIA doesn't sound like India here. A blind listener heard: american",
    "fix": "new INDIA voice, then re-record this line",
@@ -53,8 +53,8 @@
   },
   {
    "skill": "accent",
-   "from": 5.3,
-   "to": 7.5,
+   "from": 5.9,
+   "to": 7.9,
    "line": 4,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -62,8 +62,8 @@
   },
   {
    "skill": "accent",
-   "from": 7.6,
-   "to": 8.6,
+   "from": 8.3,
+   "to": 9.1,
    "line": 5,
    "problem": "INDIA doesn't sound like India here. A blind listener heard: american",
    "fix": "new INDIA voice, then re-record this line",
@@ -71,8 +71,8 @@
   },
   {
    "skill": "accent",
-   "from": 9.0,
-   "to": 9.4,
+   "from": 9.7,
+   "to": 10.1,
    "line": 6,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -80,26 +80,17 @@
   },
   {
    "skill": "accent",
-   "from": 9.9,
-   "to": 11.3,
+   "from": 10.8,
+   "to": 11.9,
    "line": 7,
    "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: american",
    "fix": "new NETHERLANDS voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "story",
-   "from": 9.9,
-   "to": 11.3,
-   "line": 7,
-   "problem": "people may swipe here (45%): Netherlands stealing a whole tree feels random and breaks the fast pace of the joke.",
-   "fix": "Netherlands stole the whole tree!",
-   "blocks": true
-  },
-  {
    "skill": "accent",
-   "from": 11.6,
-   "to": 12.4,
+   "from": 12.4,
+   "to": 13.2,
    "line": 8,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -107,8 +98,8 @@
   },
   {
    "skill": "accent",
-   "from": 12.7,
-   "to": 14.0,
+   "from": 13.5,
+   "to": 14.9,
    "line": 9,
    "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: american",
    "fix": "new NETHERLANDS voice, then re-record this line",
@@ -116,8 +107,8 @@
   },
   {
    "skill": "accent",
-   "from": 14.3,
-   "to": 15.9,
+   "from": 15.2,
+   "to": 16.9,
    "line": 10,
    "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: american",
    "fix": "new NETHERLANDS voice, then re-record this line",
@@ -125,8 +116,8 @@
   },
   {
    "skill": "accent",
-   "from": 16.3,
-   "to": 17.8,
+   "from": 17.4,
+   "to": 18.4,
    "line": 11,
    "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
    "fix": "new FRANCE voice, then re-record this line",
@@ -134,8 +125,8 @@
   },
   {
    "skill": "accent",
-   "from": 18.2,
-   "to": 19.4,
+   "from": 19.0,
+   "to": 20.1,
    "line": 12,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -143,26 +134,26 @@
   },
   {
    "skill": "accent",
-   "from": 19.7,
-   "to": 22.0,
+   "from": 20.5,
+   "to": 22.1,
    "line": 13,
    "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
    "fix": "new FRANCE voice, then re-record this line",
    "blocks": true
   },
   {
-   "skill": "words",
-   "from": 22.4,
-   "to": 24.3,
-   "line": 14,
-   "problem": "the voice says it unclearly: \"i even shared my water with it.\"",
-   "fix": "re-record this line",
+   "skill": "story",
+   "from": 20.5,
+   "to": 22.1,
+   "line": 13,
+   "problem": "people may swipe here (45%): It slows down into a boring history explanation about crossing the ocean.",
+   "fix": "I shipped it across the ocean!",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 22.4,
-   "to": 24.3,
+   "from": 22.6,
+   "to": 24.2,
    "line": 14,
    "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
    "fix": "new FRANCE voice, then re-record this line",
@@ -170,8 +161,8 @@
   },
   {
    "skill": "accent",
-   "from": 26.3,
-   "to": 27.0,
+   "from": 26.6,
+   "to": 27.2,
    "line": 16,
    "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
    "fix": "new FRANCE voice, then re-record this line",
@@ -179,8 +170,8 @@
   },
   {
    "skill": "accent",
-   "from": 27.6,
-   "to": 28.7,
+   "from": 28.1,
+   "to": 29.1,
    "line": 17,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
@@ -188,8 +179,8 @@
   },
   {
    "skill": "accent",
-   "from": 28.9,
-   "to": 29.7,
+   "from": 29.1,
+   "to": 30.3,
    "line": 18,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -197,17 +188,26 @@
   },
   {
    "skill": "accent",
-   "from": 29.7,
-   "to": 31.8,
+   "from": 30.3,
+   "to": 32.6,
    "line": 19,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
    "blocks": true
   },
   {
+   "skill": "story",
+   "from": 30.3,
+   "to": 32.6,
+   "line": 19,
+   "problem": "people may swipe here (50%): Too many countries passing it around, feels like school.",
+   "fix": "A governor's wife gave me flowers!",
+   "blocks": true
+  },
+  {
    "skill": "accent",
-   "from": 32.2,
-   "to": 32.9,
+   "from": 32.6,
+   "to": 33.7,
    "line": 20,
    "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
    "fix": "new FRANCE voice, then re-record this line",
@@ -215,8 +215,8 @@
   },
   {
    "skill": "accent",
-   "from": 33.2,
-   "to": 34.8,
+   "from": 33.7,
+   "to": 35.8,
    "line": 21,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
@@ -224,8 +224,8 @@
   },
   {
    "skill": "accent",
-   "from": 35.7,
-   "to": 37.0,
+   "from": 36.3,
+   "to": 37.7,
    "line": 22,
    "problem": "FRANCE doesn't sound like France here. A blind listener heard: american",
    "fix": "new FRANCE voice, then re-record this line",
@@ -233,8 +233,8 @@
   },
   {
    "skill": "accent",
-   "from": 37.6,
-   "to": 39.8,
+   "from": 37.7,
+   "to": 40.4,
    "line": 23,
    "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american",
    "fix": "new BRAZIL voice, then re-record this line",
@@ -242,17 +242,17 @@
   },
   {
    "skill": "accent",
-   "from": 40.4,
-   "to": 41.3,
+   "from": 40.9,
+   "to": 41.7,
    "line": 24,
-   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: british and american",
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
    "fix": "new ITALY voice, then re-record this line",
    "blocks": true
   },
   {
    "skill": "accent",
-   "from": 43.7,
-   "to": 45.3,
+   "from": 44.1,
+   "to": 45.8,
    "line": 26,
    "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
    "fix": "new ITALY voice, then re-record this line",
@@ -260,8 +260,8 @@
   },
   {
    "skill": "accent",
-   "from": 46.9,
-   "to": 48.2,
+   "from": 47.5,
+   "to": 48.8,
    "line": 28,
    "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american",
    "fix": "new ITALY voice, then re-record this line",
@@ -269,8 +269,8 @@
   },
   {
    "skill": "accent",
-   "from": 48.6,
-   "to": 50.0,
+   "from": 48.8,
+   "to": 50.5,
    "line": 29,
    "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: american",
    "fix": "new BRITAIN voice, then re-record this line",
@@ -278,8 +278,8 @@
   },
   {
    "skill": "accent",
-   "from": 50.4,
-   "to": 51.4,
+   "from": 51.1,
+   "to": 52.1,
    "line": 30,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -287,8 +287,8 @@
   },
   {
    "skill": "accent",
-   "from": 52.1,
-   "to": 53.0,
+   "from": 52.6,
+   "to": 53.6,
    "line": 31,
    "problem": "BRITAIN doesn't sound like Britain here. A blind listener heard: american",
    "fix": "new BRITAIN voice, then re-record this line",
@@ -296,8 +296,8 @@
   },
   {
    "skill": "accent",
-   "from": 53.5,
-   "to": 53.7,
+   "from": 53.8,
+   "to": 54.5,
    "line": 32,
    "problem": "CHINA doesn't sound like China here. A blind listener heard: american",
    "fix": "new CHINA voice, then re-record this line",
@@ -305,8 +305,8 @@
   },
   {
    "skill": "accent",
-   "from": 54.0,
-   "to": 56.3,
+   "from": 54.5,
+   "to": 56.8,
    "line": 33,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -314,8 +314,8 @@
   },
   {
    "skill": "accent",
-   "from": 57.1,
-   "to": 57.4,
+   "from": 56.8,
+   "to": 57.9,
    "line": 34,
    "problem": "ETHIOPIA doesn't sound like Ethiopia here. A blind listener heard: american",
    "fix": "new ETHIOPIA voice, then re-record this line",
@@ -323,8 +323,8 @@
   },
   {
    "skill": "accent",
-   "from": 58.2,
-   "to": 58.5,
+   "from": 58.6,
+   "to": 58.9,
    "line": 35,
    "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american",
    "fix": "new YEMEN voice, then re-record this line",
@@ -333,7 +333,7 @@
   {
    "skill": "accent",
    "from": 58.9,
-   "to": 60.0,
+   "to": 60.3,
    "line": 36,
    "problem": "ETHIOPIA doesn't sound like Ethiopia here. A blind listener heard: american",
    "fix": "new ETHIOPIA voice, then re-record this line",
@@ -341,11 +341,20 @@
   },
   {
    "skill": "story",
-   "from": 29.7,
-   "to": 31.8,
-   "line": 19,
-   "problem": "doesn't make sense: The governor's wife giving flowers with coffee beans inside comes out of nowhere and makes the historical timeline confusing.",
+   "from": 10.8,
+   "to": 11.9,
+   "line": 7,
+   "problem": "doesn't make sense: Netherlands taking a whole tree out of nowhere is random even for a brainrot short.",
    "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 54.0,
+   "to": 54.5,
+   "line": null,
+   "problem": "China's label appears incorrectly below the dialogue text saying 'CHINA', and the voice says 'HEY!' while the text shows 'CHINA'.",
+   "fix": "Correct the subtitle text to match the spoken dialogue 'HEY!' and adjust the country label.",
    "blocks": false
   }
  ],
@@ -355,21 +364,21 @@
    "lines": 10,
    "recognised": 0.0,
    "accent": 10.0,
-   "human": 9.8
+   "human": 10.0
   },
   "in": {
    "name": "INDIA",
    "lines": 3,
    "recognised": 0.0,
-   "accent": 9.8,
-   "human": 9.8
+   "accent": 10.0,
+   "human": 10.0
   },
   "nl": {
    "name": "NETHERLANDS",
    "lines": 3,
    "recognised": 0.0,
    "accent": 10.0,
-   "human": 9.8
+   "human": 10.0
   },
   "fr": {
    "name": "FRANCE",
@@ -383,20 +392,20 @@
    "lines": 3,
    "recognised": 1.0,
    "accent": 10.0,
-   "human": 9.8
+   "human": 10.0
   },
   "br": {
    "name": "BRAZIL",
    "lines": 4,
    "recognised": 0.0,
    "accent": 10.0,
-   "human": 9.9
+   "human": 10.0
   },
   "it": {
    "name": "ITALY",
    "lines": 3,
    "recognised": 0.0,
-   "accent": 9.8,
+   "accent": 10.0,
    "human": 10.0
   },
   "uk": {
@@ -411,7 +420,7 @@
    "lines": 1,
    "recognised": 0.0,
    "accent": 10.0,
-   "human": 9.5
+   "human": 10.0
   },
   "et": {
    "name": "ETHIOPIA",
@@ -427,7 +436,7 @@
    "who": "ye",
    "text": "WHO took my COFFEE?!",
    "t0": 0.0,
-   "t1": 1.2,
+   "t1": 1.24,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -436,7 +445,7 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
+    "human": 10.0,
     "fits": 10.0
    }
   },
@@ -444,8 +453,8 @@
    "i": 1,
    "who": "in",
    "text": "...not ME.",
-   "t0": 1.74,
-   "t1": 2.4,
+   "t0": 1.9,
+   "t1": 2.48,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -462,9 +471,9 @@
    "i": 2,
    "who": "ye",
    "text": "What's in your BEARD?",
-   "t0": 2.82,
-   "t1": 3.36,
-   "heard": 1.0,
+   "t0": 3.12,
+   "t1": 3.5,
+   "heard": 0.8,
    "wer": 0.0,
    "voice": {
     "heard": [
@@ -480,8 +489,8 @@
    "i": 3,
    "who": "in",
    "text": "...seven BEANS.",
-   "t0": 4.4,
-   "t1": 4.86,
+   "t0": 4.54,
+   "t1": 5.12,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -498,8 +507,8 @@
    "i": 4,
    "who": "ye",
    "text": "I BOILED them so nobody could grow them!",
-   "t0": 5.28,
-   "t1": 7.5,
+   "t0": 5.86,
+   "t1": 7.94,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -516,8 +525,8 @@
    "i": 5,
    "who": "in",
    "text": "Not these SEVEN.",
-   "t0": 7.64,
-   "t1": 8.64,
+   "t0": 8.3,
+   "t1": 9.1,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -525,8 +534,8 @@
      "american",
      "american"
     ],
-    "accent": 9.5,
-    "human": 9.5,
+    "accent": 10.0,
+    "human": 10.0,
     "fits": 10.0
    }
   },
@@ -534,8 +543,8 @@
    "i": 6,
    "who": "ye",
    "text": "Who ELSE?!",
-   "t0": 8.96,
-   "t1": 9.44,
+   "t0": 9.68,
+   "t1": 10.06,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -552,8 +561,8 @@
    "i": 7,
    "who": "nl",
    "text": "I took the whole TREE.",
-   "t0": 9.9,
-   "t1": 11.32,
+   "t0": 10.78,
+   "t1": 11.88,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -570,26 +579,8 @@
    "i": 8,
    "who": "ye",
    "text": "My whole TREE?!",
-   "t0": 11.64,
-   "t1": 12.44,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "american"
-    ],
-    "accent": 10.0,
-    "human": 9.5,
-    "fits": 10.0
-   }
-  },
-  {
-   "i": 9,
-   "who": "nl",
-   "text": "It was just STANDING there.",
-   "t0": 12.72,
-   "t1": 14.02,
+   "t0": 12.38,
+   "t1": 13.16,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -599,15 +590,15 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 10.0
    }
   },
   {
-   "i": 10,
+   "i": 9,
    "who": "nl",
-   "text": "So I gave one to FRANCE.",
-   "t0": 14.32,
-   "t1": 15.86,
+   "text": "It was just STANDING there.",
+   "t0": 13.54,
+   "t1": 14.86,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -616,7 +607,25 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "nl",
+   "text": "So I gave one to FRANCE.",
+   "t0": 15.2,
+   "t1": 16.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
     "fits": 10.0
    }
   },
@@ -624,8 +633,8 @@
    "i": 11,
    "who": "fr",
    "text": "A GIFT! For the KING!",
-   "t0": 16.26,
-   "t1": 17.82,
+   "t0": 17.4,
+   "t1": 18.36,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -642,26 +651,8 @@
    "i": 12,
    "who": "ye",
    "text": "You gave away MY tree?!",
-   "t0": 18.2,
-   "t1": 19.36,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "american"
-    ],
-    "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
-   }
-  },
-  {
-   "i": 13,
-   "who": "fr",
-   "text": "Then I took it across the OCEAN.",
-   "t0": 19.68,
-   "t1": 22.04,
+   "t0": 19.0,
+   "t1": 20.06,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -671,17 +662,35 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "fr",
+   "text": "Then I took it across the OCEAN.",
+   "t0": 20.54,
+   "t1": 22.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 14,
    "who": "fr",
    "text": "I even shared my WATER with it.",
-   "t0": 22.38,
-   "t1": 24.34,
-   "heard": 0.86,
-   "wer": 0.43,
+   "t0": 22.6,
+   "t1": 24.24,
+   "heard": 1.0,
+   "wer": 0.0,
    "voice": {
     "heard": [
      "american",
@@ -696,8 +705,8 @@
    "i": 15,
    "who": "us",
    "text": "You gave your water to a PLANT?!",
-   "t0": 24.5,
-   "t1": 26.02,
+   "t0": 24.56,
+   "t1": 26.1,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -714,8 +723,8 @@
    "i": 16,
    "who": "fr",
    "text": "It was THIRSTY!",
-   "t0": 26.34,
-   "t1": 27.04,
+   "t0": 26.58,
+   "t1": 27.24,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -732,8 +741,8 @@
    "i": 17,
    "who": "br",
    "text": "And THEN I got it!",
-   "t0": 27.62,
-   "t1": 28.68,
+   "t0": 28.12,
+   "t1": 29.12,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -742,16 +751,16 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 18,
    "who": "ye",
    "text": "How did YOU get it?!",
-   "t0": 28.86,
-   "t1": 29.72,
+   "t0": 29.12,
+   "t1": 30.26,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -768,8 +777,8 @@
    "i": 19,
    "who": "br",
    "text": "The governor's WIFE gave me flowers.",
-   "t0": 29.72,
-   "t1": 31.76,
+   "t0": 30.26,
+   "t1": 32.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -786,8 +795,8 @@
    "i": 20,
    "who": "fr",
    "text": "WHAT flowers?!",
-   "t0": 32.24,
-   "t1": 32.86,
+   "t0": 32.6,
+   "t1": 33.72,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -804,10 +813,10 @@
    "i": 21,
    "who": "br",
    "text": "The ones with BEANS inside!",
-   "t0": 33.24,
-   "t1": 34.84,
+   "t0": 33.72,
+   "t1": 35.78,
    "heard": 1.0,
-   "wer": 0.2,
+   "wer": 0.0,
    "voice": {
     "heard": [
      "american",
@@ -822,8 +831,8 @@
    "i": 22,
    "who": "fr",
    "text": "...I never get FLOWERS.",
-   "t0": 35.68,
-   "t1": 37.02,
+   "t0": 36.34,
+   "t1": 37.7,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -840,8 +849,8 @@
    "i": 23,
    "who": "br",
    "text": "Now I grow the MOST coffee in the world!",
-   "t0": 37.58,
-   "t1": 39.82,
+   "t0": 37.7,
+   "t1": 40.42,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -858,16 +867,16 @@
    "i": 24,
    "who": "it",
    "text": "And I made it TINY!",
-   "t0": 40.36,
-   "t1": 41.26,
+   "t0": 40.94,
+   "t1": 41.74,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
     "heard": [
-     "british",
+     "american",
      "american"
     ],
-    "accent": 9.5,
+    "accent": 10.0,
     "human": 10.0,
     "fits": 10.0
    }
@@ -876,8 +885,8 @@
    "i": 25,
    "who": "us",
    "text": "I made it HUGE! With ICE!",
-   "t0": 41.76,
-   "t1": 43.34,
+   "t0": 41.74,
+   "t1": 44.1,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -894,8 +903,8 @@
    "i": 26,
    "who": "it",
    "text": "With ICE?! In my COFFEE?!",
-   "t0": 43.72,
-   "t1": 45.28,
+   "t0": 44.1,
+   "t1": 45.8,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -912,26 +921,8 @@
    "i": 27,
    "who": "us",
    "text": "And PUMPKIN!",
-   "t0": 45.92,
-   "t1": 46.26,
-   "heard": 1.0,
-   "wer": 0.0,
-   "voice": {
-    "heard": [
-     "american",
-     "american"
-    ],
-    "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
-   }
-  },
-  {
-   "i": 28,
-   "who": "it",
-   "text": "...somebody call a DOCTOR.",
-   "t0": 46.94,
-   "t1": 48.16,
+   "t0": 46.36,
+   "t1": 46.9,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -941,15 +932,33 @@
     ],
     "accent": 10.0,
     "human": 10.0,
-    "fits": 9.5
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 28,
+   "who": "it",
+   "text": "...somebody call a DOCTOR.",
+   "t0": 47.52,
+   "t1": 48.8,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 29,
    "who": "uk",
    "text": "I only drink TEA.",
-   "t0": 48.62,
-   "t1": 49.98,
+   "t0": 48.82,
+   "t1": 50.46,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -966,8 +975,8 @@
    "i": 30,
    "who": "ye",
    "text": "And where did you get the TEA?",
-   "t0": 50.44,
-   "t1": 51.44,
+   "t0": 51.12,
+   "t1": 52.14,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -984,8 +993,8 @@
    "i": 31,
    "who": "uk",
    "text": "...next QUESTION.",
-   "t0": 52.12,
-   "t1": 53.0,
+   "t0": 52.62,
+   "t1": 53.6,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -1002,8 +1011,8 @@
    "i": 32,
    "who": "cn",
    "text": "HEY!",
-   "t0": 53.48,
-   "t1": 53.72,
+   "t0": 53.78,
+   "t1": 54.46,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -1012,16 +1021,16 @@
      "american"
     ],
     "accent": 10.0,
-    "human": 9.5,
-    "fits": 9.5
+    "human": 10.0,
+    "fits": 10.0
    }
   },
   {
    "i": 33,
    "who": "ye",
    "text": "It's all MINE! Coffee started with ME!",
-   "t0": 54.04,
-   "t1": 56.32,
+   "t0": 54.46,
+   "t1": 56.82,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -1038,8 +1047,8 @@
    "i": 34,
    "who": "et",
    "text": "...did it?",
-   "t0": 57.08,
-   "t1": 57.42,
+   "t0": 56.82,
+   "t1": 57.9,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -1056,8 +1065,8 @@
    "i": 35,
    "who": "ye",
    "text": "...oh NO.",
-   "t0": 58.22,
-   "t1": 58.52,
+   "t0": 58.64,
+   "t1": 58.9,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -1074,8 +1083,8 @@
    "i": 36,
    "who": "et",
    "text": "WHO took my PLANT?!",
-   "t0": 58.88,
-   "t1": 60.02,
+   "t0": 58.9,
+   "t1": 60.26,
    "heard": 1.0,
    "wer": 0.0,
    "voice": {
@@ -1090,6 +1099,6 @@
   }
  ],
  "loudness": -14.2,
- "peak": -2.3,
+ "peak": -2.5,
  "model": "gemini-3.5-flash-lite"
 }
