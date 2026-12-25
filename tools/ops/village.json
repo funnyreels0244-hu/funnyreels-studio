@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T18:10:36Z",
+ "updated": "2026-12-25T19:27:32Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -241,18 +241,17 @@
    ]
   },
   "growthlab": {
-   "at": "2026-12-24T19:23:02Z",
+   "at": "2026-12-25T19:27:32Z",
    "doing": "next study tomorrow 2:17 PM",
-   "last": "#1: TikTok = one 60-75s single story, no compilations (3.6x views)",
-   "needs_asem": null,
+   "last": "No-retell rule: nothing retells a story from the last 14 days (ep 4 retell got 1 YT view)",
+   "needs_asem": "Verify the YouTube channel (Studio > Settings > Channel > Feature eligibility), free, lifts the upload limit",
    "screen": [
-    "1* TT single 60-75s, drop comps",
-    "2 series names + next-case tease (follows)",
-    "3 Greece 3-country case",
-    "4 'guess first' before verdict",
-    "5 long video w/ chapters"
-   ],
-   "plain": "IG reach stuck at ~1,070 per reel, followers flat. Top idea: TikTok singles over comps."
+    "1★ No-retell rule (ep4: 329 IG / 1 YT)",
+    "2 Asem: verify YT channel (free)",
+    "3 Saint Nicholas: Turkey v Greece v Italy",
+    "4 TikTok singles 60-75s, not comps",
+    "5 6-8 min 'takes back inventions' video"
+   ]
   },
   "president": {}
  },
