@@ -1,0 +1,394 @@
+{
+ "engine": "turbo",
+ "pick": "whisper gate + gemini listening score",
+ "takes": 6,
+ "takes_retake": 8,
+ "voices": {
+  "us": "us"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "us",
+   "tts": "hey! can i see the empty wall?",
+   "text": "hey! can i see the empty wall?",
+   "heard": "Hey, can I see the empty wall?",
+   "wer": 0.0,
+   "picked": 2,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 8.0,
+    "timing": 8.5,
+    "overall": 8.5,
+    "note": "Solid and natural delivery, fits the neutral cartoon tone well.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 2.32,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.07,
+     "audio_s": 2.28,
+     "cpu_s": 24.8,
+     "heard": "Hey, can I see the empty wall?",
+     "bad": false,
+     "listen": {
+      "human": 8.6,
+      "energy": 8.5,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Great energy and flow, very character-appropriate.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.18,
+     "audio_s": 2.2,
+     "cpu_s": 9.5,
+     "heard": "Hey, can I see the empty wall?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit more subdued, but decent pacing.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 3.02,
+     "audio_s": 2.32,
+     "cpu_s": 9.7,
+     "heard": "Hey, can I see the empty wall?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 8.0,
+      "timing": 8.5,
+      "overall": 8.5,
+      "note": "Solid and natural delivery, fits the neutral cartoon tone well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.18,
+     "audio_s": 2.2,
+     "cpu_s": 9.5,
+     "heard": "Hey, can I see the empty wall?",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 7.5,
+      "timing": 7.8,
+      "overall": 7.7,
+      "note": "Slightly robotic on the opening, but acceptable.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.43,
+     "audio_s": 2.04,
+     "cpu_s": 9.1,
+     "heard": "Hey, can I see the empty wall?",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.37,
+     "audio_s": 2.08,
+     "cpu_s": 9.2,
+     "heard": "Hey, can I see the empty wall?",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 8.0,
+      "timing": 8.2,
+      "overall": 8.1,
+      "note": "Good inflection on 'WALL', sounds natural.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "us",
+   "tts": "there's a line outside!",
+   "text": "there's a line outside!",
+   "heard": "There's a line outside.",
+   "wer": 0.0,
+   "picked": 4,
+   "pick_by": "listen",
+   "listen": {
+    "human": 8.5,
+    "energy": 7.5,
+    "timing": 8.5,
+    "overall": 8.2,
+    "note": "Good pacing and believable voice acting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.56,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.29,
+     "audio_s": 1.52,
+     "cpu_s": 7.4,
+     "heard": "There's a line outside.",
+     "bad": false,
+     "listen": {
+      "human": 7.8,
+      "energy": 6.0,
+      "timing": 7.5,
+      "overall": 7.0,
+      "note": "Slightly robotic cadence on the delivery.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.21,
+     "audio_s": 1.56,
+     "cpu_s": 7.6,
+     "heard": "There's a line outside.",
+     "bad": false,
+     "listen": {
+      "human": 8.2,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Decent performance, very consistent with take 1.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.21,
+     "audio_s": 1.56,
+     "cpu_s": 7.6,
+     "heard": "There's a line outside.",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 6.5,
+      "timing": 8.0,
+      "overall": 7.5,
+      "note": "A bit subdued, but fits the neutral requirement well.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.47,
+     "audio_s": 1.44,
+     "cpu_s": 7.5,
+     "heard": "There's a line outside.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "Solid, neutral delivery with good natural flow.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.21,
+     "audio_s": 1.56,
+     "cpu_s": 7.6,
+     "heard": "There's a line outside.",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.5,
+      "timing": 8.5,
+      "overall": 8.2,
+      "note": "Good pacing and believable voice acting.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.4,
+     "live": 8.8,
+     "wps": 3.05,
+     "audio_s": 1.64,
+     "cpu_s": 8.2,
+     "heard": "Does a line outside?",
+     "bad": false
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "who": "us",
+   "tts": "can i see the empty room?",
+   "text": "can i see the empty room?",
+   "heard": "Can I see the empty room?",
+   "wer": 0.0,
+   "picked": 1,
+   "pick_by": "listen",
+   "listen": {
+    "human": 9.2,
+    "energy": 8.5,
+    "timing": 9.0,
+    "overall": 9.0,
+    "note": "Best overall balance of neutrality and cartoon vocal quality.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   "audio_s": 1.56,
+   "takes": [
+    {
+     "k": 0,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.2,
+     "wps": 3.95,
+     "audio_s": 1.52,
+     "cpu_s": 7.4,
+     "heard": "Can I see the empty room?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "A bit monotone on the second half.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 1,
+     "temp": 0.95,
+     "wer": 0.0,
+     "live": 9.3,
+     "wps": 3.85,
+     "audio_s": 1.56,
+     "cpu_s": 7.5,
+     "heard": "Can I see the empty room?",
+     "bad": false,
+     "listen": {
+      "human": 9.2,
+      "energy": 8.5,
+      "timing": 9.0,
+      "overall": 9.0,
+      "note": "Best overall balance of neutrality and cartoon vocal quality.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 2,
+     "temp": 0.8,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.95,
+     "audio_s": 1.52,
+     "cpu_s": 7.5,
+     "heard": "Can I see the empty room?",
+     "bad": false,
+     "listen": {
+      "human": 8.0,
+      "energy": 7.5,
+      "timing": 8.0,
+      "overall": 8.0,
+      "note": "Decent inflection, slightly rushed.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 3,
+     "temp": 1.0,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 4.05,
+     "audio_s": 1.48,
+     "cpu_s": 7.6,
+     "heard": "Can I see the empty room?",
+     "bad": false,
+     "listen": {
+      "human": 8.5,
+      "energy": 7.0,
+      "timing": 8.5,
+      "overall": 8.0,
+      "note": "A bit flat for a cartoon, but sounds natural.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    },
+    {
+     "k": 4,
+     "temp": 0.9,
+     "wer": 0.0,
+     "live": 8.8,
+     "wps": 3.75,
+     "audio_s": 1.6,
+     "cpu_s": 7.9,
+     "heard": "Can I see the empty room?",
+     "bad": false
+    },
+    {
+     "k": 5,
+     "temp": 0.85,
+     "wer": 0.0,
+     "live": 9.4,
+     "wps": 3.85,
+     "audio_s": 1.56,
+     "cpu_s": 7.9,
+     "heard": "Can I see the empty room?",
+     "bad": false,
+     "listen": {
+      "human": 9.0,
+      "energy": 8.0,
+      "timing": 9.0,
+      "overall": 8.5,
+      "note": "Good character read, nice emphasis on 'empty'.",
+      "model": "gemini-3.5-flash-lite"
+     }
+    }
+   ]
+  }
+ ],
+ "listen_mean_picked": 8.57,
+ "flagged": []
+}
