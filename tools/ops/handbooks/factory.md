@@ -15,4 +15,10 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - Follow the newest order from Asem, not an old routine.
 
 ## Fast render for long episodes (Dec 24, 2026)
-Use cb3drender3.yml (inputs: slug, audio) for anything over 35 s. It draws the picture in 8 pieces at once and joins them: 65 s took about 22 minutes instead of nearly 2 hours. Output is the same place: media:cc2/cc_<slug>.mp4. swissinvasion (The Worst Invasion Ever) is finished and WAITING FOR ASEM: never book or post it until he says yes to the finished video.
+Use cb3drender3.yml (inputs: slug, audio) for anything over 35 s. It draws the picture in 8 pieces at once and joins them: 65 s took about 22 minutes instead of nearly 2 hours. Output is the same place: media:cc2/cc_<slug>.mp4.
+
+## Movement, light and sound (motion v3, Dec 25)
+Asem said no to the first Swiss video. What fixed it: tools/cb3d/scenes/xmas_ep/swissinvasion.js and emuwar.js show how. In the scene file: `motion: 3`, `c.soft(ball, hat, {...})` for anything loose, `dust` colour and `dark` per shot, `after()` for things that follow a body. In the .3d.json: `audio.moves` (jumps, one list for picture and drum) and `audio.beds` (rain, march, city, gust, gallop, putt, crickets, clap, fire). A new place every 2 to 3 lines, never two balls on a phone for half the video. Emus: _animals.js.
+Before a render: a sheet with every line, one jump frame by frame, and the listening test on the finished mix.
+cutout.yml cuts a stretch out of a finished posting copy without a new render.
+swissinvasion (The Worst Invasion Ever, new version) and emuwar (The War Against Birds) WAIT FOR ASEM: never book or post them until he says yes to the finished videos.
