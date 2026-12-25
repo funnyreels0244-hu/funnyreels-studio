@@ -7,6 +7,8 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24: Still had the old 4-a-day plan after Asem changed it to one a day, and waited for someone else to fix it. LESSON: the newest order from Asem always wins. Say so and follow it the same run.
 - 2026-12-24 (new worker, first run): TikTok's oEmbed link answers "fine" even for a made-up video number, so it proves nothing. LESSON: open the real video page and read the caption, length, AI label and age.
 - 2026-12-24: "One a day" had holes nobody had flagged: Dec 27, 29 and 30 have no TikTok booked. LESSON: check every date through the end of the booked list, not only the next 2 days, and ask early.
+- 2026-12-25: Metricool was missing the last 2 TikToks and has no watch time for any of them. LESSON: tiktok.com/embed/@funnyreels6686 shows the views of the last 10 posts without a login. Say "no watch time" instead of guessing.
+- 2026-12-25: My first Buffer question failed on a misspelled type, and the GitHub run still said success. LESSON: the type is TiktokPostMetadata (small t in "tok"). Read the answer inside the log; a green run is not proof.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
