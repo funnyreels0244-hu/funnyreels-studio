@@ -1,0 +1,109 @@
+{
+ "title": "USA MOVED TO THE WRONG STREET",
+ "badge": "NEW YEAR",
+ "theme": {
+  "seed": 91
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "jp": {
+   "ref": "jp",
+   "flag": "jp",
+   "name": "JAPAN",
+   "voice": "designed:jp"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "same snowy street, night 4: Japan's temple bell. Respectful: the joke is on USA, the bell works"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Japan's ringing a giant BELL in my yard!",
+   "tts": "[gasp] japan's ringing a giant bell in my yard!"
+  },
+  {
+   "who": "jp",
+   "text": "That was ONE. A hundred and SEVEN to go.",
+   "tts": "that was one. a hundred and seven to go."
+  },
+  {
+   "who": "us",
+   "text": "Nobody needs that many BELLS!",
+   "tts": "[angry] nobody needs that many bells!"
+  },
+  {
+   "who": "jp",
+   "text": "One for every bad DESIRE.",
+   "tts": "one for every bad desire."
+  },
+  {
+   "who": "us",
+   "text": "...whoa. I don't want FRIES anymore.",
+   "tts": "...whoa. i don't want fries anymore.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "Keep going! Take them ALL!",
+   "tts": "[happy] keep going! take them all!"
+  },
+  {
+   "who": "jp",
+   "text": "A hundred and seven. You're CLEAN.",
+   "tts": "a hundred and seven. you're clean."
+  },
+  {
+   "who": "us",
+   "text": "So CALM. I love this bell.",
+   "tts": "so calm. i love this bell."
+  },
+  {
+   "who": "jp",
+   "text": "Last one. Happy new YEAR!",
+   "tts": "[happy] last one. happy new year!"
+  },
+  {
+   "who": "us",
+   "text": "...I want FRIES again.",
+   "tts": "...i want fries again.",
+   "punch": true
+  },
+  {
+   "who": "jp",
+   "text": "New year, new desires. From the TOP!",
+   "tts": "[chuckle] new year, new desires. from the top!"
+  }
+ ],
+ "captions": {
+  "youtube": "on new year's eve temples in japan ring the bell 108 times, once for every worldly desire. usa needed all of them. brazil moves in tomorrow\nai voices\n#countryballs #newyear #japan #shorts",
+  "instagram": "night 4 on the worst street in the world. 108 bells for 108 desires, usually 107 before midnight and the last one in the new year. usa made it about nine seconds\nai voices\n#countryballs #newyear #japan",
+  "tiktok": "night 4 and japan is ringing the fries out of usa. ai voices #countryballs #newyear #japan #storytime"
+ },
+ "facts": [
+  "Japanese temples ring the bell 108 times on New Year's Eve (Kiyomizu-dera; Japan Times; Four Seasons Kyoto)",
+  "108 stands for worldly desires (Kiyomizu-dera; bells.org; Four Seasons Kyoto)",
+  "commonly 107 before midnight and the last after (bells.org; Exoticca; Trip.com)"
+ ],
+ "yt_title": "japan rings a bell 108 times to fix you 🔔 #countryballs",
+ "first_comment": "one bad habit the bell should take from you?",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ]
+}
