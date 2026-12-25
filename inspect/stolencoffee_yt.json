@@ -1,0 +1,847 @@
+{
+ "slug": "stolencoffee_yt",
+ "seconds": 48.1,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "fail",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 0.0,
+   "to": 1.2,
+   "line": 0,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american and french",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 1.7,
+   "to": 2.4,
+   "line": 1,
+   "problem": "INDIA doesn't sound like India here. A blind listener heard: american",
+   "fix": "new INDIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 2.8,
+   "to": 3.4,
+   "line": 2,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: french and american",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 4.4,
+   "to": 4.9,
+   "line": 3,
+   "problem": "INDIA doesn't sound like India here. A blind listener heard: american and french",
+   "fix": "new INDIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 5.3,
+   "to": 7.5,
+   "line": 4,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american and french",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "voice",
+   "from": 7.7,
+   "to": 8.6,
+   "line": 5,
+   "problem": "sounds like a robot (5.0/10). No speech audio present",
+   "fix": "re-record this line with more takes",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 7.7,
+   "to": 8.6,
+   "line": 5,
+   "problem": "INDIA doesn't sound like India here. A blind listener heard: none and french",
+   "fix": "new INDIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 9.0,
+   "to": 9.4,
+   "line": 6,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: french",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 9.9,
+   "to": 11.3,
+   "line": 7,
+   "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: spanish and french",
+   "fix": "new NETHERLANDS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 11.3,
+   "to": 13.2,
+   "line": 10,
+   "problem": "NETHERLANDS doesn't sound like Netherlands here. A blind listener heard: french",
+   "fix": "new NETHERLANDS voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 11.3,
+   "to": 13.2,
+   "line": 10,
+   "problem": "people may swipe here (75%): It's getting too long and feeling like a boring school history lesson.",
+   "fix": "Gave it to France!",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 12.0,
+   "to": 12.0,
+   "line": null,
+   "problem": "The countryball for France has a red eye globe which looks creepy and is clipping incorrectly.",
+   "fix": "Correct the eye texture and model clipping on the left side.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 15.5,
+   "to": 17.9,
+   "line": 13,
+   "problem": "people may swipe here (85%): Slowing down with ocean travel talk, total boredom.",
+   "fix": "Sailed across the ocean!",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 18.3,
+   "to": 20.2,
+   "line": 14,
+   "problem": "the voice says it unclearly: \"i even shared my water with it.\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 20.6,
+   "to": 21.7,
+   "line": 17,
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: french and american",
+   "fix": "new BRAZIL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.9,
+   "to": 22.7,
+   "line": 18,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: american and french",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 23.0,
+   "to": 24.6,
+   "line": 19,
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: french",
+   "fix": "new BRAZIL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 26.2,
+   "to": 27.8,
+   "line": 21,
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: french and indian",
+   "fix": "new BRAZIL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 30.0,
+   "to": 32.8,
+   "line": 23,
+   "problem": "BRAZIL doesn't sound like Brazil here. A blind listener heard: american and french",
+   "fix": "new BRAZIL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 33.0,
+   "to": 34.0,
+   "line": null,
+   "problem": "The subtitle label in the top left incorrectly displays 'GERMAN' instead of Italy.",
+   "fix": "Change the label text to ITALY.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 33.3,
+   "to": 34.3,
+   "line": 24,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: indian and french",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 36.3,
+   "to": 38.3,
+   "line": 26,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american and french",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 37.0,
+   "to": 41.0,
+   "line": null,
+   "problem": "The subtitle label in the top left incorrectly displays 'GERMANY' while Italy is speaking.",
+   "fix": "Remove or correct the GERMANY label.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 39.4,
+   "to": 41.1,
+   "line": 28,
+   "problem": "ITALY doesn't sound like Italy here. A blind listener heard: american and french",
+   "fix": "new ITALY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 41.1,
+   "to": 43.9,
+   "line": 33,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: french",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 43.9,
+   "to": 45.0,
+   "line": 34,
+   "problem": "ETHIOPIA doesn't sound like Ethiopia here. A blind listener heard: american and french",
+   "fix": "new ETHIOPIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 45.7,
+   "to": 46.1,
+   "line": 35,
+   "problem": "YEMEN doesn't sound like Yemen here. A blind listener heard: french and american",
+   "fix": "new YEMEN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 46.1,
+   "to": 47.6,
+   "line": 36,
+   "problem": "ETHIOPIA doesn't sound like Ethiopia here. A blind listener heard: french and american",
+   "fix": "new ETHIOPIA voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 23.0,
+   "to": 24.6,
+   "line": 19,
+   "problem": "doesn't make sense: Governor's wife giving flowers with beans inside comes out of nowhere and makes zero sense.",
+   "fix": "rewrite this line",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "ye": {
+   "name": "YEMEN",
+   "lines": 7,
+   "recognised": 0.0,
+   "accent": 6.9,
+   "human": 6.4
+  },
+  "in": {
+   "name": "INDIA",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 6.7,
+   "human": 5.8
+  },
+  "nl": {
+   "name": "NETHERLANDS",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 6.5,
+   "human": 6.2
+  },
+  "fr": {
+   "name": "FRANCE",
+   "lines": 5,
+   "recognised": 1.0,
+   "accent": 6.6,
+   "human": 6.3
+  },
+  "br": {
+   "name": "BRAZIL",
+   "lines": 4,
+   "recognised": 0.0,
+   "accent": 6.9,
+   "human": 6.2
+  },
+  "it": {
+   "name": "ITALY",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 7.3,
+   "human": 6.5
+  },
+  "us": {
+   "name": "USA",
+   "lines": 2,
+   "recognised": 1.0,
+   "accent": 7.5,
+   "human": 6.8
+  },
+  "et": {
+   "name": "ETHIOPIA",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 7.0,
+   "human": 6.2
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "ye",
+   "text": "WHO took my COFFEE?!",
+   "t0": 0.0,
+   "t1": 1.2,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 7.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "in",
+   "text": "...not ME.",
+   "t0": 1.72,
+   "t1": 2.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 8.0,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "ye",
+   "text": "What's in your BEARD?",
+   "t0": 2.8,
+   "t1": 3.36,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 6.5,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "in",
+   "text": "...seven BEANS.",
+   "t0": 4.42,
+   "t1": 4.88,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 7.5,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "ye",
+   "text": "I BOILED them so nobody could grow them!",
+   "t0": 5.3,
+   "t1": 7.5,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 6.0,
+    "human": 5.5,
+    "fits": 6.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "in",
+   "text": "Not these SEVEN.",
+   "t0": 7.66,
+   "t1": 8.64,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "none",
+     "french"
+    ],
+    "accent": 4.5,
+    "human": 5.0,
+    "fits": 5.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "ye",
+   "text": "Who ELSE?!",
+   "t0": 8.96,
+   "t1": 9.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "nl",
+   "text": "I took the whole TREE.",
+   "t0": 9.92,
+   "t1": 11.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "spanish",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "nl",
+   "text": "So I gave one to FRANCE.",
+   "t0": 11.32,
+   "t1": 13.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 11,
+   "who": "fr",
+   "text": "A GIFT! For the KING!",
+   "t0": 13.5,
+   "t1": 15.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 13,
+   "who": "fr",
+   "text": "Then I took it across the OCEAN.",
+   "t0": 15.54,
+   "t1": 17.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 7.0,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 14,
+   "who": "fr",
+   "text": "I even shared my WATER with it.",
+   "t0": 18.28,
+   "t1": 20.2,
+   "heard": 0.86,
+   "wer": 0.43,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 17,
+   "who": "br",
+   "text": "And THEN I got it!",
+   "t0": 20.58,
+   "t1": 21.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.0,
+    "human": 6.0,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 18,
+   "who": "ye",
+   "text": "How did YOU get it?!",
+   "t0": 21.86,
+   "t1": 22.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 8.0,
+    "human": 7.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 19,
+   "who": "br",
+   "text": "The governor's WIFE gave me flowers.",
+   "t0": 22.98,
+   "t1": 24.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 7.0,
+    "human": 6.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "fr",
+   "text": "WHAT flowers?!",
+   "t0": 25.1,
+   "t1": 25.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "br",
+   "text": "The ones with BEANS inside!",
+   "t0": 26.18,
+   "t1": 27.82,
+   "heard": 1.0,
+   "wer": 0.2,
+   "voice": {
+    "heard": [
+     "french",
+     "indian"
+    ],
+    "accent": 6.0,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "fr",
+   "text": "...I never get FLOWERS.",
+   "t0": 27.82,
+   "t1": 29.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "italian",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "br",
+   "text": "Now I grow the MOST coffee in the world!",
+   "t0": 29.96,
+   "t1": 32.8,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 7.5,
+    "human": 6.5,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "it",
+   "text": "And I made it TINY!",
+   "t0": 33.32,
+   "t1": 34.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "indian",
+     "french"
+    ],
+    "accent": 7.0,
+    "human": 6.5,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 25,
+   "who": "us",
+   "text": "I made it HUGE! With ICE!",
+   "t0": 34.3,
+   "t1": 36.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 8.0,
+    "human": 7.0,
+    "fits": 8.0
+   }
+  },
+  {
+   "i": 26,
+   "who": "it",
+   "text": "With ICE?! In my COFFEE?!",
+   "t0": 36.34,
+   "t1": 38.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 7.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 27,
+   "who": "us",
+   "text": "And PUMPKIN!",
+   "t0": 38.86,
+   "t1": 39.38,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "indian"
+    ],
+    "accent": 7.0,
+    "human": 6.5,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 28,
+   "who": "it",
+   "text": "...somebody call a DOCTOR.",
+   "t0": 39.38,
+   "t1": 41.14,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 7.5,
+    "human": 6.5,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 33,
+   "who": "ye",
+   "text": "It's all MINE! Coffee started with ME!",
+   "t0": 41.14,
+   "t1": 43.88,
+   "heard": 0.88,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "french"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 34,
+   "who": "et",
+   "text": "...did it?",
+   "t0": 43.88,
+   "t1": 44.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "french"
+    ],
+    "accent": 7.5,
+    "human": 6.0,
+    "fits": 7.0
+   }
+  },
+  {
+   "i": 35,
+   "who": "ye",
+   "text": "...oh NO.",
+   "t0": 45.7,
+   "t1": 46.06,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 7.0,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  },
+  {
+   "i": 36,
+   "who": "et",
+   "text": "WHO took my PLANT?!",
+   "t0": 46.06,
+   "t1": 47.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "french",
+     "american"
+    ],
+    "accent": 6.5,
+    "human": 6.5,
+    "fits": 7.5
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.3,
+ "model": "gemini-3.5-flash-lite"
+}
