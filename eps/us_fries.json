@@ -1,0 +1,56 @@
+{
+ "title": "us lines fries (never posted)",
+ "badge": "x",
+ "theme": {
+  "seed": 7
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA"
+  }
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "The menu says FRENCH fries!",
+   "tts": "the menu says french fries!"
+  },
+  {
+   "who": "us",
+   "text": "...me.",
+   "tts": "me"
+  },
+  {
+   "who": "us",
+   "text": "Fine! They're FREEDOM fries now!",
+   "tts": "fine! they're freedom fries now!"
+  },
+  {
+   "who": "us",
+   "text": "It's on the MENU!",
+   "tts": "it's on the menu!"
+  },
+  {
+   "who": "us",
+   "text": "Chips come in a BAG!",
+   "tts": "chips come in a bag!"
+  },
+  {
+   "who": "us",
+   "text": "That's not even a WORD!",
+   "tts": "that's not even a word!"
+  },
+  {
+   "who": "us",
+   "text": "And then WHAT?!",
+   "tts": "and then what?!"
+  },
+  {
+   "who": "us",
+   "text": "PERUVIAN fries?!",
+   "tts": "peruvian fries?!"
+  }
+ ]
+}
