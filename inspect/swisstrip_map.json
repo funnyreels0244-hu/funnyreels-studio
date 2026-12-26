@@ -1,0 +1,729 @@
+{
+ "slug": "swisstrip_map",
+ "seconds": 67.7,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "check",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "picture",
+   "from": 0.0,
+   "to": 1.0,
+   "line": null,
+   "problem": "The subtitles say 'THIS GUY JUST' but the audio says 'This guy just INVADED a country. By ACCIDENT.'",
+   "fix": "Update subtitles to match the full voiceover line.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 3.1,
+   "to": 3.8,
+   "line": 1,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: american",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 4.3,
+   "to": 4.6,
+   "line": 2,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 13.2,
+   "to": 17.1,
+   "line": 6,
+   "problem": "people may swipe here (45%): It drops a weird country name and history facts right after the hook, totally killing the fast vibe.",
+   "fix": "Right into a totally random tiny country!",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 21.1,
+   "to": 22.1,
+   "line": 8,
+   "problem": "SOLDIER doesn't sound like Soldier here. A blind listener heard: british and american",
+   "fix": "new SOLDIER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 23.0,
+   "to": 24.1,
+   "line": 9,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 28.3,
+   "to": 30.9,
+   "line": 12,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 30.9,
+   "to": 31.7,
+   "line": 13,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 31.7,
+   "to": 34.2,
+   "line": 14,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 38.7,
+   "to": 39.7,
+   "line": 16,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 44.9,
+   "to": 46.4,
+   "line": 18,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 46.4,
+   "to": 47.9,
+   "line": 19,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 50.4,
+   "to": 52.0,
+   "line": 21,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 59.7,
+   "to": 61.6,
+   "line": 24,
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
+   "fix": "new LIECHTENSTEIN voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 62.5,
+   "to": 63.4,
+   "line": 25,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 65.6,
+   "to": 66.9,
+   "line": 27,
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 13.2,
+   "to": 17.1,
+   "line": 6,
+   "problem": "doesn't make sense: Liechtenstein is random and breaks the quick storytelling flow before we even care.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 50.5,
+   "to": 51.5,
+   "line": 21,
+   "problem": "no character on screen while LIECHTENSTEIN is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": false
+  },
+  {
+   "skill": "pace",
+   "from": 57.9,
+   "to": 59.7,
+   "line": 24,
+   "problem": "nobody talks for 1.8 seconds",
+   "fix": "tighten the gap unless something big happens on screen",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "n": {
+   "name": "",
+   "lines": 14,
+   "recognised": 1.0,
+   "accent": 9.5,
+   "human": 9.5
+  },
+  "ch2": {
+   "name": "SOLDIER",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 9.5
+  },
+  "ch": {
+   "name": "SWITZERLAND",
+   "lines": 7,
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 9.5
+  },
+  "li": {
+   "name": "LIECHTENSTEIN",
+   "lines": 5,
+   "recognised": 0.0,
+   "accent": 9.5,
+   "human": 9.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "n",
+   "text": "This guy just INVADED a country. By ACCIDENT.",
+   "t0": 0.0,
+   "t1": 2.72,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "ch2",
+   "text": "Sir? Are we LOST?",
+   "t0": 3.14,
+   "t1": 3.76,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 2,
+   "who": "ch",
+   "text": "No.",
+   "t0": 4.34,
+   "t1": 4.64,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "n",
+   "text": "They are VERY lost.",
+   "t0": 5.22,
+   "t1": 6.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "n",
+   "text": "And this isn't even the FIRST time.",
+   "t0": 6.56,
+   "t1": 8.0,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 5,
+   "who": "n",
+   "text": "It's raining. It's DARK. And he's leading a hundred and SEVENTY soldiers the WRONG way.",
+   "t0": 8.34,
+   "t1": 12.88,
+   "heard": 0.94,
+   "wer": 0.06,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "n",
+   "text": "Right into LIECHTENSTEIN. A country so SMALL, it doesn't even have an ARMY.",
+   "t0": 13.2,
+   "t1": 17.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "n",
+   "text": "They march for over a MILE, until one guy finally says it.",
+   "t0": 17.44,
+   "t1": 20.92,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "ch2",
+   "text": "Sir. This isn't SWITZERLAND.",
+   "t0": 21.1,
+   "t1": 22.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 9,
+   "who": "ch",
+   "text": "...nobody SAW us.",
+   "t0": 23.02,
+   "t1": 24.1,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "n",
+   "text": "And nobody DID.",
+   "t0": 24.72,
+   "t1": 25.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 11,
+   "who": "n",
+   "text": "So now, Switzerland has to CALL them, and CONFESS.",
+   "t0": 25.72,
+   "t1": 28.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 12,
+   "who": "ch",
+   "text": "Hi. We INVADED you last night.",
+   "t0": 28.3,
+   "t1": 30.92,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 13,
+   "who": "li",
+   "text": "You did WHAT?!",
+   "t0": 30.92,
+   "t1": 31.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 14,
+   "who": "ch",
+   "text": "It's okay. We had no BULLETS.",
+   "t0": 31.68,
+   "t1": 34.24,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 15,
+   "who": "n",
+   "text": "And this keeps HAPPENING. One time, they hit a SKI RESORT. With ARTILLERY.",
+   "t0": 34.82,
+   "t1": 38.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 16,
+   "who": "li",
+   "text": "My CHAIRS!",
+   "t0": 38.68,
+   "t1": 39.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "n",
+   "text": "Another time, SEVENTY-FIVE soldiers show up at MIDNIGHT. With HORSES.",
+   "t0": 39.66,
+   "t1": 44.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 18,
+   "who": "li",
+   "text": "...anybody THIRSTY?",
+   "t0": 44.9,
+   "t1": 46.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 19,
+   "who": "ch",
+   "text": "...no thanks.",
+   "t0": 46.42,
+   "t1": 47.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 20,
+   "who": "n",
+   "text": "Then they fire some ROCKETS. In a STORM.",
+   "t0": 47.86,
+   "t1": 50.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "li",
+   "text": "My FOREST!",
+   "t0": 50.44,
+   "t1": 52.02,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 22,
+   "who": "n",
+   "text": "They set his FOREST on FIRE. That one cost MILLIONS.",
+   "t0": 52.02,
+   "t1": 55.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 23,
+   "who": "n",
+   "text": "So what does Liechtenstein say about the hundred and SEVENTY soldiers?",
+   "t0": 55.26,
+   "t1": 57.88,
+   "heard": 0.7,
+   "wer": 0.1,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 24,
+   "who": "li",
+   "text": "It's not like they brought HELICOPTERS.",
+   "t0": 59.68,
+   "t1": 61.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 25,
+   "who": "ch",
+   "text": "...write that DOWN.",
+   "t0": 62.5,
+   "t1": 63.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 26,
+   "who": "n",
+   "text": "And somewhere in the RAIN...",
+   "t0": 64.22,
+   "t1": 65.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 27,
+   "who": "ch",
+   "text": "Trust me. It's THIS way.",
+   "t0": 65.58,
+   "t1": 66.92,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 9.5,
+    "fits": 9.5
+   }
+  }
+ ],
+ "loudness": -14.2,
+ "peak": -2.2,
+ "model": "gemini-3.5-flash-lite"
+}
