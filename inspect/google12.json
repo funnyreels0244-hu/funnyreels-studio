@@ -1,0 +1,612 @@
+{
+ "slug": "google12",
+ "seconds": 61.4,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 2.7,
+   "to": 3.5,
+   "line": 1,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 7.2,
+   "to": 9.8,
+   "line": 3,
+   "problem": "people may swipe here (55%): bored instantly by backstory before seeing what happens",
+   "fix": "He used to work at Google.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 10.2,
+   "to": 12.3,
+   "line": 4,
+   "problem": "people may swipe here (40%): extra explanation slowing down the vibe",
+   "fix": "So he knew it wasn't for sale.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 16.9,
+   "to": 18.2,
+   "line": 6,
+   "problem": "THE COMPUTER doesn't sound like The Computer here. A blind listener heard: american",
+   "fix": "new THE COMPUTER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 18.2,
+   "to": 19.0,
+   "line": 7,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 23.3,
+   "to": 24.5,
+   "line": 9,
+   "problem": "THE COMPUTER doesn't sound like The Computer here. A blind listener heard: american",
+   "fix": "new THE COMPUTER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 23.5,
+   "to": 25.0,
+   "line": 9,
+   "problem": "no character on screen while THE COMPUTER is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 25.1,
+   "to": 25.6,
+   "line": 10,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 31.0,
+   "to": 31.8,
+   "line": 12,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 40.0,
+   "to": 40.0,
+   "line": null,
+   "problem": "The background sign above the USA character reads 'W CANCELED HAT' instead of 'WHO DID THAT'.",
+   "fix": "Correct the sign text to 'WHO DID THAT'.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 43.3,
+   "to": 44.0,
+   "line": 17,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 48.8,
+   "to": 49.8,
+   "line": 19,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 59.4,
+   "to": 60.3,
+   "line": 23,
+   "problem": "SANMAY doesn't sound like Sanmay here. A blind listener heard: american",
+   "fix": "new SANMAY voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 17.0,
+   "to": 18.0,
+   "line": 6,
+   "problem": "no character on screen while THE COMPUTER is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "n": {
+   "name": "",
+   "lines": 14,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "sa": {
+   "name": "SANMAY",
+   "lines": 7,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "pc": {
+   "name": "THE COMPUTER",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  },
+  "gu": {
+   "name": "GOOGLE",
+   "lines": 1,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 10.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "n",
+   "text": "This guy just bought GOOGLE. For TWELVE dollars.",
+   "t0": 0.0,
+   "t1": 2.06,
+   "heard": 0.88,
+   "wer": 0.12,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "sa",
+   "text": "...it went THROUGH.",
+   "t0": 2.7,
+   "t1": 3.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "n",
+   "text": "It's ONE in the morning. And Google has NO idea.",
+   "t0": 4.06,
+   "t1": 6.62,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "n",
+   "text": "Meet SANMAY. A STUDENT. He used to WORK at Google.",
+   "t0": 7.18,
+   "t1": 9.76,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "n",
+   "text": "So he KNOWS that name is not for SALE.",
+   "t0": 10.16,
+   "t1": 12.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "n",
+   "text": "He's up LATE, looking at website names. So he types in GOOGLE dot com.",
+   "t0": 12.82,
+   "t1": 16.9,
+   "heard": 0.93,
+   "wer": 0.07,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "pc",
+   "text": "AVAILABLE!",
+   "t0": 16.9,
+   "t1": 18.24,
+   "heard": 0.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "sa",
+   "text": "That's not RIGHT.",
+   "t0": 18.24,
+   "t1": 18.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "n",
+   "text": "It should say TAKEN. It says TWELVE bucks. So he clicks BUY.",
+   "t0": 19.52,
+   "t1": 22.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "pc",
+   "text": "Thank you for your PURCHASE!",
+   "t0": 23.26,
+   "t1": 24.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "sa",
+   "text": "Wait... WHAT?",
+   "t0": 25.14,
+   "t1": 25.64,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "n",
+   "text": "His card gets CHARGED. And Google's own ALERTS start coming... to HIM.",
+   "t0": 26.2,
+   "t1": 30.42,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "sa",
+   "text": "I own the INTERNET.",
+   "t0": 31.0,
+   "t1": 31.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "n",
+   "text": "The biggest website on EARTH. HIS. For one whole MINUTE.",
+   "t0": 32.5,
+   "t1": 35.56,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 14,
+   "who": "n",
+   "text": "Then somebody at Google finally WAKES up.",
+   "t0": 36.0,
+   "t1": 38.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 15,
+   "who": "gu",
+   "text": "GIVE it BACK!",
+   "t0": 38.62,
+   "t1": 39.22,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 16,
+   "who": "n",
+   "text": "Google CANCELS it. But he's not in TROUBLE. They want to PAY him.",
+   "t0": 39.84,
+   "t1": 42.82,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 17,
+   "who": "sa",
+   "text": "I don't want any MONEY.",
+   "t0": 43.3,
+   "t1": 43.98,
+   "heard": 0.83,
+   "wer": 0.17,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "n",
+   "text": "They INSIST. SIX thousand and six dollars... and thirteen CENTS.",
+   "t0": 44.86,
+   "t1": 48.12,
+   "heard": 0.62,
+   "wer": 0.25,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 19,
+   "who": "sa",
+   "text": "Why thirteen CENTS?",
+   "t0": 48.8,
+   "t1": 49.82,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "n",
+   "text": "SQUINT at the number. It SPELLS... GOOGLE.",
+   "t0": 50.6,
+   "t1": 52.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 21,
+   "who": "n",
+   "text": "He gives it ALL to charity. FREE schools for kids. So Google DOUBLES it.",
+   "t0": 52.84,
+   "t1": 56.86,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "n",
+   "text": "Not BAD for twelve bucks.",
+   "t0": 56.86,
+   "t1": 58.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "sa",
+   "text": "...is YOUTUBE available?",
+   "t0": 59.42,
+   "t1": 60.28,
+   "heard": 0.67,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 10.0
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -1.9,
+ "model": "gemini-3.5-flash-lite"
+}
