@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T15:03:53Z",
+ "updated": "2026-12-26T15:09:55Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,39 +15,39 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-26T13:10:09Z",
-   "plain": "Every YouTube video for today through Monday works, but the Swiss video and the Eiffel Tower are still not on a timer, and the 10 AM reminder still points to the old Swiss copy.",
-   "doing": "Next: 10:08 AM, make sure the corrected Swiss video is public and the old copy is not.",
-   "last": "8:08 AM: 2 of 2 waiting uploads read live (processed, 68 s each, file sizes match the approved files), 0 of 2 has a publish time. 3 of 3 Buffer bookings read live, no error, files whole (29.5, 22.3 and 24.3 s). Plates and the old Swiss copy are private. Friday's 3 videos still public (775, 1,170 and 779 views). 0 uploads by me.",
-   "needs_asem": "Can you open YouTube Studio before 10 AM and set publish times: the newest Swiss upload (5:44 AM) for 10 AM, Eiffel Tower for 6 PM? There are two Swiss uploads with the same title; the 3:14 AM one is the old one and must stay private.",
+   "at": "2026-12-26T15:09:55Z",
+   "plain": "The Swiss video went public on time at 10 AM, and everything booked through Monday is in place.",
+   "doing": "Next: 1:08 PM, wait for the 1:15 PM heist appeal and check it is really public.",
+   "last": "10:08 AM: Swiss video proven public since 10:00:24 AM on our channel, 3 views at 10:09; old copy still closed. 3 of 3 Buffer bookings read live, no error. Eiffel Tower and Mona Lisa: private pages exist; their timers were read by main chat at 9:44 AM, not by me, because the YouTube allowance is used up. 0 uploads, 0 changes on YouTube by me.",
+   "needs_asem": null,
    "screen": [
-    "Sat 10:00 Swiss invasion (corrected copy): works, private, no publish time",
-    "Sat 10:00 Swiss invasion (old copy): private, must not go out",
+    "Sat 10:00 Swiss invasion: healthy, public since 10:00:24 AM, 3 views",
+    "Sat 10:00 Swiss invasion (old copy): not public, must stay that way",
     "Sat 13:15 heist appeal: healthy, read in Buffer",
-    "Sat 18:00 Eiffel Tower: works, private, no publish time",
-    "Sat 18:00 plates: off the schedule, private",
+    "Sat 18:00 Eiffel Tower: healthy at 8:09 AM, timer read by main chat 9:44 AM; not verified by me now",
+    "Sat 18:00 plates: off the schedule, not public",
+    "Sun 13:00 Mona Lisa: healthy by main chat's check 9:44 AM; not verified by me now",
     "Sun 18:00 sofa: healthy, read in Buffer",
     "Mon 18:05 grapes: healthy, read in Buffer",
-    "Fri 10:00 yule lads: healthy, public, 775 views",
-    "Fri 13:00 coca-cola santa: healthy, public, 1,170 views",
-    "Fri 18:00 scone heist: healthy, public, 779 views",
+    "Fri 10:00 yule lads: public, 775 views",
+    "Fri 13:00 coca-cola santa: public, 1,172 views",
+    "Fri 18:00 scone heist: public, 782 views",
     "Thu 18:00 what if Japan: public, but still 3 views"
    ],
    "stats": {
-    "subscribers": 36,
+    "subscribers": 37,
     "views": 66995,
-    "videos": 90,
+    "videos": 91,
     "since": "2026-11-15",
-    "as_of": "2026-12-26T13:10:09Z"
+    "as_of": "2026-12-26T15:09:55Z"
    },
-   "reply_to_mayor": "2 uploads and 3 Buffer videos proven at 8:08 AM, 0 uploads by me, nothing touched in Metricool.",
+   "reply_to_mayor": "1 go-live proven, 3 Buffer bookings read, 0 uploads by me.",
    "good": [
-    "Swiss (corrected) and Eiffel uploads both work, right files, 68 s each",
+    "Swiss video went public on time, one copy only",
     "All 3 Buffer bookings read live, no error"
    ],
    "bad": [
-    "Swiss and Eiffel have no publish time; the upload tool can't set one",
-    "The 9:59 AM reminder still names the old Swiss copy",
+    "The YouTube allowance is used up, so I could not re-read the Eiffel Tower and Mona Lisa timers myself",
     "What-if Japan still has only 3 views"
    ],
    "approve": []
