@@ -1255,10 +1255,14 @@
    "time": "18:00",
    "slug": "tower_yt",
    "status": "scheduled buffer:6b2edb3b2b0a871074f94772",
-   "file": "9240273914083637755",
+   "file": "17877752382923864109",
    "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md.",
-   "old_file": "11254211861754511981",
-   "health": "2026-12-25T23:27Z backup: Buffer read live: scheduled Sat 6:00 PM ET, 67.9 s, no error, file 9240273914083637755 (new opening, cc_tower_pull). The Critic compared it with the render frame by frame at 5:07 PM."
+   "health": "2026-12-25T23:27Z backup: Buffer read live: scheduled Sat 6:00 PM ET, 67.9 s, no error, file 9240273914083637755 (new opening, cc_tower_pull). The Critic compared it with the render frame by frame at 5:07 PM.",
+   "old_files": [
+    "11254211861754511981",
+    "9240273914083637755"
+   ],
+   "swap": "Voice chat, Dec 26 9:12 AM ET: same video, only the small name at the bottom is new (@badideatruestory). Render cc2/cc_tower_name.mp4 at media 9563bd65. Compared with the approved copy on all 2,036 frames: same picture, sound identical. Read back from Buffer: right file, 67.9 s, 6:00 PM, same words."
   },
   {
    "pf": "ig",
@@ -1266,22 +1270,27 @@
    "time": "18:00",
    "slug": "tower_yt",
    "status": "scheduled buffer:6b2edb3c9150bd720a6707d9",
-   "file": "9240273914083637755",
+   "file": "17877752382923864109",
    "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md.",
-   "old_file": "11254211861754511981",
-   "health": "2026-12-25T23:27Z backup: Buffer read live: scheduled Sat 6:00 PM ET, 67.9 s, no error, file 9240273914083637755 (new opening, cc_tower_pull). The Critic compared it with the render frame by frame at 5:07 PM."
+   "health": "2026-12-25T23:27Z backup: Buffer read live: scheduled Sat 6:00 PM ET, 67.9 s, no error, file 9240273914083637755 (new opening, cc_tower_pull). The Critic compared it with the render frame by frame at 5:07 PM.",
+   "old_files": [
+    "11254211861754511981",
+    "9240273914083637755"
+   ],
+   "swap": "Voice chat, Dec 26 9:12 AM ET: same video, only the small name at the bottom is new (@badideatruestory). Render cc2/cc_tower_name.mp4 at media 9563bd65. Compared with the approved copy on all 2,036 frames: same picture, sound identical. Read back from Buffer: right file, 67.9 s, 6:00 PM, same words."
   },
   {
    "pf": "yt",
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "tower_yt",
-   "status": "uploaded_private:eXXhCqCamGA",
+   "status": "youtube_timer:eXXhCqCamGA",
    "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md. File: cc2/cc_tower_yt.mp4 on branch media. YouTube worker: do NOT upload at 3:08; only if it is still missing at 6:08 AM ET. Main chat Dec 26 3:16 AM: uploaded with account funnyreels, processed, 68 s, private, NO publish time set (the API tool can't). Main chat makes it public at the slot. YouTube worker and Backup: if it is still private 10 minutes after the slot, set it public once; never upload it again.",
    "text_source": "eps/tower_yt.json on main: title = yt_title, description = captions.youtube.",
    "last_check": "2026-12-26T13:10:09Z youtube",
    "health": "2026-12-26T13:10:09Z youtube worker: Read live on YouTube 8:09 AM ET: processed, 68 s, right title and text, not for kids, private, 63,654,495 bytes (approved new opening). Still NO publish time: main chat at 5:59 PM or my 6:08 PM run must make it public.",
-   "file_correction": "Use cc2/cc_tower_pull.mp4 at media commit 94fe69990e8a9c24f5f3eda1d8564a68f686b6a6 (new opening), NOT cc_tower_yt.mp4. Asem, Dec 25 4:36 PM (voice), claude/main-chat/decisions-dec25-evening.md. Title and description are the same in eps/tower_pull.json. This wins over the file name in the note."
+   "file_correction": "Use cc2/cc_tower_pull.mp4 at media commit 94fe69990e8a9c24f5f3eda1d8564a68f686b6a6 (new opening), NOT cc_tower_yt.mp4. Asem, Dec 25 4:36 PM (voice), claude/main-chat/decisions-dec25-evening.md. Title and description are the same in eps/tower_pull.json. This wins over the file name in the note.",
+   "timer": "Voice chat, Dec 26: set in YouTube Studio, read back from YouTube: goes public by itself 2026-12-26T23:00:00Z (6:00 PM ET), not made for kids. Nobody has to publish it. Only post the first comment."
   },
   {
    "pf": "tt",
@@ -1312,12 +1321,13 @@
    "date": "2026-12-26",
    "time": "10:00",
    "slug": "swisstrip",
-   "status": "uploaded_private:k5K6g4j2vPw",
+   "status": "youtube_timer:k5K6g4j2vPw",
    "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory). Processed, 68 s, private, no publish time. Main chat makes k5K6g4j2vPw public at 10 AM. YouTube worker and Backup: if still private 10 minutes after the slot, set THIS one public once. IdLg6pgLa74 is the old copy: never publish it.",
    "source": "cc2/cc_swisstrip_map.mp4 at media a696d715b74a3732577464c48005879079c82aed",
    "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
    "health": "2026-12-26T13:10:09Z youtube worker: Read live on YouTube 8:09 AM ET: k5K6g4j2vPw processed, 68 s, right title and text, not for kids, private, 77,878,466 bytes (the corrected file). Still NO publish time: main chat at 9:59 AM or my 10:08 run must make it public. WARNING: the 9:59 AM reminder, read again at 8:09 AM, still names the OLD copy IdLg6pgLa74 (private, never publish).",
-   "last_check": "2026-12-26T13:10:09Z youtube"
+   "last_check": "2026-12-26T13:10:09Z youtube",
+   "timer": "Voice chat, Dec 26: set in YouTube Studio, read back from YouTube: goes public by itself 2026-12-26T15:00:00Z (10:00 AM ET), not made for kids. Never publish IdLg6pgLa74 (retitled OLD COPY, DO NOT PUBLISH)."
   },
   {
    "pf": "ig",
@@ -1348,6 +1358,39 @@
    "file": "4555217180997303684",
    "note": "Asem yes Dec 24 8:00 AM (voice); moved off Dec 26 for the Eiffel Tower. Booked again by main chat Dec 26 after 'schedule anything you need to schedule' (5:43 AM). 6 PM stays free for the Mona Lisa if he says yes to it.",
    "health": "2026-12-26T11:26:56Z backup: Buffer read live 6:25 AM ET: scheduled Sun 12:00 PM ET, 68.1 s, no error, AI label on. Booked file is identical to media post/tt_heist_b.mp4 (same size and checksum); frames opened."
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "status": "scheduled buffer:6b2fcb382b0a871074495763",
+   "slug": "lisaheist",
+   "file": "12886971444173484940",
+   "approval": "Asem, Dec 26 8:19 AM (voice chat), after main chat asked him at 6:35 AM to post the full Mona Lisa: 'I want you to look at our channel. I want you to make sure and check everything, work on everything. I won't say nothing. I want you to fix everything, post everything. I agree with everything.'",
+   "source": "cc2/cc_lisaheist.mp4 at media 306161206bc52f5a9f2ef77dc0fc1041e5918e5e. One change since the copy he watched (media bbe47bf9): 21.4 to 25.3 s now shows a real river and bridge. All other frames and the sound are the same.",
+   "health": "Voice chat read Buffer live 9:13 AM ET: scheduled, right file, 63.6 s, AI label on, no error."
+  },
+  {
+   "pf": "yt",
+   "date": "2026-12-27",
+   "time": "13:00",
+   "status": "youtube_timer:PXJUmPoquEU",
+   "slug": "lisaheist",
+   "file": "12886971444173484940",
+   "approval": "Asem, Dec 26 8:19 AM (voice chat), after main chat asked him at 6:35 AM to post the full Mona Lisa: 'I want you to look at our channel. I want you to make sure and check everything, work on everything. I won't say nothing. I want you to fix everything, post everything. I agree with everything.'",
+   "source": "cc2/cc_lisaheist.mp4 at media 306161206bc52f5a9f2ef77dc0fc1041e5918e5e. One change since the copy he watched (media bbe47bf9): 21.4 to 25.3 s now shows a real river and bridge. All other frames and the sound are the same.",
+   "health": "Processed, 64 s, private, goes public by itself 2026-12-27T18:00:00Z (1:00 PM ET), not made for kids. Never upload it again. First comment: did the cops do a good job, yes or no?"
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "status": "to_book_by_voice_chat",
+   "slug": "lisaheist",
+   "file": "12886971444173484940",
+   "approval": "Asem, Dec 26 8:19 AM (voice chat), after main chat asked him at 6:35 AM to post the full Mona Lisa: 'I want you to look at our channel. I want you to make sure and check everything, work on everything. I won't say nothing. I want you to fix everything, post everything. I agree with everything.'",
+   "source": "cc2/cc_lisaheist.mp4 at media 306161206bc52f5a9f2ef77dc0fc1041e5918e5e. One change since the copy he watched (media bbe47bf9): 21.4 to 25.3 s now shows a real river and bridge. All other frames and the sound are the same.",
+   "note": "Instagram had 10 of 10 slots booked at 9:13 AM. The voice chat books this after the noon reel goes out today. Nobody else needs to."
   }
  ],
  "tt_used": [

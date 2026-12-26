@@ -179,10 +179,11 @@
   "tower_yt": {
    "name": "He sold the Eiffel Tower",
    "files": [
-    "9240273914083637755"
+    "17877752382923864109"
    ],
    "old_files": [
-    "11254211861754511981"
+    "11254211861754511981",
+    "9240273914083637755"
    ]
   },
   "swisstrip": {
@@ -204,6 +205,12 @@
    "name": "Story: he invaded a country by accident",
    "files": [
     "3927855414262261564"
+   ]
+  },
+  "lisaheist": {
+   "name": "He stole the Mona Lisa",
+   "files": [
+    "12886971444173484940"
    ]
   }
  },
@@ -253,6 +260,12 @@
    "slug": "tower_yt",
    "at": "2026-12-26T23:00:00Z",
    "sec": 68
+  },
+  {
+   "id": "PXJUmPoquEU",
+   "slug": "lisaheist",
+   "at": "2026-12-27T18:00:00Z",
+   "sec": 64
   }
  ],
  "goals": {
