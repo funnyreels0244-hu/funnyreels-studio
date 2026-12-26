@@ -74,14 +74,14 @@
 ]
 },
 "g1": {
-"flag": "en",
+"flag": "uk",
 "R": 0.88,
 "fit": [
 "helmet"
 ]
 },
 "g2": {
-"flag": "en",
+"flag": "uk",
 "R": 0.88,
 "fit": [
 "helmet"
@@ -95,7 +95,7 @@
 ]
 },
 "wi": {
-"flag": "en",
+"flag": "ie",
 "fit": [
 "bow"
 ],
@@ -174,7 +174,7 @@
 ]
 },
 "so": {
-"flag": "en",
+"flag": "uk",
 "fit": [
 "helmet"
 ],
@@ -188,7 +188,7 @@
 ]
 },
 "c1": {
-"flag": "en",
+"flag": "uk",
 "fit": [
 [
 "hat",
@@ -205,30 +205,20 @@
 ]
 },
 "c2": {
-"flag": "en",
+"flag": "uk",
 "fit": [
 "glasses"
 ]
 }
 },
 "sets": {
-"tow": [
-"tower",
-{}
-],
-"towr": [
-"tower",
-{
-"table": 0
-}
-],
 "pal": [
 "museum",
 {
 "hole": false,
-"wall": "#7a2a5a",
-"stripe": "#843162",
-"base": "#3f1430"
+"wall": "#2c7fa8",
+"stripe": "#368bb5",
+"base": "#1b4a63"
 }
 ],
 "up": [
@@ -268,6 +258,56 @@
 "grv": [
 "grave",
 {}
+],
+"jew": [
+"jewels",
+{}
+],
+"jewr": [
+"jewels",
+{
+"table": 0
+}
+],
+"dawn": [
+"jewels",
+{
+"wall": "#d9773a",
+"stripe": "#e0834a",
+"base": "#6a2f1c",
+"drape": 8007562
+}
+],
+"dawnr": [
+"jewels",
+{
+"wall": "#d9773a",
+"stripe": "#e0834a",
+"base": "#6a2f1c",
+"drape": 8007562,
+"table": 0
+}
+],
+"cas": [
+"castle",
+{
+"stone": 16773330,
+"stone2": 14929830
+}
+],
+"casd": [
+"castle",
+{
+"sky": [
+"#ff9a5a",
+"#ffc98a",
+"#ffe9b8"
+],
+"ground": 11122778,
+"speck": 9807178,
+"stone": 16773330,
+"stone2": 14929830
+}
 ]
 },
 "items": {
@@ -413,7 +453,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "cas",
 "cam": [
 "two",
 {
@@ -495,7 +535,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "cas",
 "cam": [
 "close ki",
 {
@@ -548,7 +588,7 @@
 ],
 "shots": [
 {
-"set": "tow",
+"set": "jew",
 "whip": 1,
 "cam": [
 "two",
@@ -703,7 +743,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "cas",
 "cam": [
 "two",
 {
@@ -863,7 +903,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "jewr",
 "cam": [
 "close ie",
 {
@@ -895,7 +935,7 @@
 }
 },
 {
-"set": "tow",
+"set": "jew",
 "at": "wAnd",
 "cam": [
 "two",
@@ -967,7 +1007,7 @@
 ],
 "shots": [
 {
-"set": "tow",
+"set": "jew",
 "cam": [
 "two",
 {
@@ -1077,7 +1117,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "jewr",
 "cam": [
 "close wi",
 {
@@ -1393,7 +1433,7 @@
 ],
 "shots": [
 {
-"set": "tow",
+"set": "dawn",
 "cam": [
 "two",
 {
@@ -1522,7 +1562,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "dawnr",
 "cam": [
 "two",
 {
@@ -1626,7 +1666,7 @@
 }
 },
 {
-"set": "towr",
+"set": "dawnr",
 "at": "w4",
 "cam": [
 "two",
@@ -1761,7 +1801,7 @@
 }
 },
 {
-"set": "towr",
+"set": "dawnr",
 "at": "wAnd",
 "cam": [
 "two",
@@ -1857,7 +1897,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "dawnr",
 "cam": [
 "close pa",
 {
@@ -1927,7 +1967,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "dawnr",
 "cam": [
 "two",
 {
@@ -1956,7 +1996,7 @@
 }
 },
 {
-"set": "towr",
+"set": "cas",
 "at": "wAnd",
 "cam": [
 "two",
@@ -2025,7 +2065,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "dawnr",
 "cam": [
 "two",
 {
@@ -2120,7 +2160,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "casd",
 "cam": [
 "two",
 {
@@ -2186,7 +2226,7 @@
 }
 },
 {
-"set": "towr",
+"set": "casd",
 "at": "w2",
 "cam": [
 "two",
@@ -2258,7 +2298,7 @@
 ],
 "shots": [
 {
-"set": "towr",
+"set": "casd",
 "cam": [
 "close ie",
 {

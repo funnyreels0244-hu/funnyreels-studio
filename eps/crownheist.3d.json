@@ -24,14 +24,14 @@
      ]
     },
     "g1": {
-     "flag": "en",
+     "flag": "uk",
      "fit": [
       "helmet"
      ],
      "R": 0.88
     },
     "g2": {
-     "flag": "en",
+     "flag": "uk",
      "fit": [
       "helmet"
      ],
@@ -45,7 +45,7 @@
      ]
     },
     "wi": {
-     "flag": "en",
+     "flag": "ie",
      "fit": [
       "bow"
      ]
@@ -100,13 +100,13 @@
      "R": 0.98
     },
     "so": {
-     "flag": "en",
+     "flag": "uk",
      "fit": [
       "helmet"
      ]
     },
     "c1": {
-     "flag": "en",
+     "flag": "uk",
      "fit": [
       [
        "hat",
@@ -115,30 +115,20 @@
      ]
     },
     "c2": {
-     "flag": "en",
+     "flag": "uk",
      "fit": [
       "glasses"
      ]
     }
    },
    "sets": {
-    "tow": [
-     "tower",
-     {}
-    ],
-    "towr": [
-     "tower",
-     {
-      "table": 0
-     }
-    ],
     "pal": [
      "museum",
      {
       "hole": false,
-      "wall": "#7a2a5a",
-      "stripe": "#843162",
-      "base": "#3f1430"
+      "wall": "#2c7fa8",
+      "stripe": "#368bb5",
+      "base": "#1b4a63"
      }
     ],
     "up": [
@@ -178,6 +168,56 @@
     "grv": [
      "grave",
      {}
+    ],
+    "jew": [
+     "jewels",
+     {}
+    ],
+    "jewr": [
+     "jewels",
+     {
+      "table": 0
+     }
+    ],
+    "dawn": [
+     "jewels",
+     {
+      "wall": "#d9773a",
+      "stripe": "#e0834a",
+      "base": "#6a2f1c",
+      "drape": 8007562
+     }
+    ],
+    "dawnr": [
+     "jewels",
+     {
+      "wall": "#d9773a",
+      "stripe": "#e0834a",
+      "base": "#6a2f1c",
+      "drape": 8007562,
+      "table": 0
+     }
+    ],
+    "cas": [
+     "castle",
+     {
+      "stone": 16773330,
+      "stone2": 14929830
+     }
+    ],
+    "casd": [
+     "castle",
+     {
+      "sky": [
+       "#ff9a5a",
+       "#ffc98a",
+       "#ffe9b8"
+      ],
+      "ground": 11122778,
+      "speck": 9807178,
+      "stone": 16773330,
+      "stone2": 14929830
+     }
     ]
    },
    "items": {
@@ -300,7 +340,7 @@
    },
    "shots": [
     {
-     "set": "towr",
+     "set": "cas",
      "cam": [
       "two",
       {
@@ -368,7 +408,7 @@
      "i": 0
     },
     {
-     "set": "towr",
+     "set": "cas",
      "cam": [
       "close ki",
       {
@@ -397,7 +437,7 @@
      "i": 1
     },
     {
-     "set": "tow",
+     "set": "jew",
      "whip": 1,
      "cam": [
       "two",
@@ -538,7 +578,7 @@
      "i": 2
     },
     {
-     "set": "towr",
+     "set": "cas",
      "cam": [
       "two",
       {
@@ -665,7 +705,7 @@
      "i": 4
     },
     {
-     "set": "towr",
+     "set": "jewr",
      "cam": [
       "close ie",
       {
@@ -698,7 +738,7 @@
      "i": 5
     },
     {
-     "set": "tow",
+     "set": "jew",
      "at": "wAnd",
      "cam": [
       "two",
@@ -746,7 +786,7 @@
      "i": 5
     },
     {
-     "set": "tow",
+     "set": "jew",
      "cam": [
       "two",
       {
@@ -837,7 +877,7 @@
      "i": 6
     },
     {
-     "set": "towr",
+     "set": "jewr",
      "cam": [
       "close wi",
       {
@@ -1073,7 +1113,7 @@
      "i": 10
     },
     {
-     "set": "tow",
+     "set": "dawn",
      "cam": [
       "two",
       {
@@ -1168,7 +1208,7 @@
      "i": 11
     },
     {
-     "set": "towr",
+     "set": "dawnr",
      "cam": [
       "two",
       {
@@ -1273,7 +1313,7 @@
      "i": 12
     },
     {
-     "set": "towr",
+     "set": "dawnr",
      "at": "w4",
      "cam": [
       "two",
@@ -1409,7 +1449,7 @@
      "i": 12
     },
     {
-     "set": "towr",
+     "set": "dawnr",
      "at": "wAnd",
      "cam": [
       "two",
@@ -1491,7 +1531,7 @@
      "i": 12
     },
     {
-     "set": "towr",
+     "set": "dawnr",
      "cam": [
       "close pa",
       {
@@ -1532,7 +1572,7 @@
      "i": 13
     },
     {
-     "set": "towr",
+     "set": "dawnr",
      "cam": [
       "two",
       {
@@ -1562,7 +1602,7 @@
      "i": 14
     },
     {
-     "set": "towr",
+     "set": "cas",
      "at": "wAnd",
      "cam": [
       "two",
@@ -1617,7 +1657,7 @@
      "i": 14
     },
     {
-     "set": "towr",
+     "set": "dawnr",
      "cam": [
       "two",
       {
@@ -1693,7 +1733,7 @@
      "i": 15
     },
     {
-     "set": "towr",
+     "set": "casd",
      "cam": [
       "two",
       {
@@ -1760,7 +1800,7 @@
      "i": 16
     },
     {
-     "set": "towr",
+     "set": "casd",
      "at": "w2",
      "cam": [
       "two",
@@ -1818,7 +1858,7 @@
      "i": 16
     },
     {
-     "set": "towr",
+     "set": "casd",
      "cam": [
       "close ie",
       {

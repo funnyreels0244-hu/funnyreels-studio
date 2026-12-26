@@ -51,12 +51,12 @@
   },
   "g1": {
    "ref": "us",
-   "flag": "en",
+   "flag": "uk",
    "name": ""
   },
   "g2": {
    "ref": "us",
-   "flag": "en",
+   "flag": "uk",
    "name": ""
   },
   "bp": {
@@ -66,7 +66,7 @@
   },
   "wi": {
    "ref": "us",
-   "flag": "en",
+   "flag": "ie",
    "name": "",
    "kokoro": [
     {
@@ -125,7 +125,7 @@
   },
   "so": {
    "ref": "us",
-   "flag": "en",
+   "flag": "uk",
    "name": "",
    "kokoro": [
     {
@@ -138,7 +138,7 @@
   },
   "c1": {
    "ref": "us",
-   "flag": "en",
+   "flag": "uk",
    "name": "",
    "kokoro": [
     {
@@ -151,7 +151,7 @@
   },
   "c2": {
    "ref": "us",
-   "flag": "en",
+   "flag": "uk",
    "name": ""
   }
  },
