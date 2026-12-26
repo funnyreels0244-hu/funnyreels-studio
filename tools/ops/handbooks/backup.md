@@ -30,6 +30,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-25 (worker 2, 9 PM): I stamped two queue notes 02:15Z when it was 02:07Z. Fixed the same run. Second time I wrote a time without looking. LESSON: let the script fill in the clock.
 - 2026-12-25 (worker 2, 9 PM): This run started 19 minutes early, so somebody started it, but no ALARM text reached me. LESSON: check the Critic's entry, new posts in Buffer and running jobs first, and say in the log that no text came.
 - 2026-12-25 (worker 2, 9 PM): HOW TO see a booked Buffer file without downloading it: read the static.metricool.com link with OpenCV in the Composio shell, print one small picture as text, save the result to a file and open it here. In the workbench print() shows nothing: put the answer in `output`.
+- 2026-12-25 (worker 2, 9:22 PM): Two Backup runs overlapped: the early 9:03 PM one still saved a queue note at 9:24 PM while this one was checking. LESSON: look at the newest commits right before writing, and don't write the same note twice.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
