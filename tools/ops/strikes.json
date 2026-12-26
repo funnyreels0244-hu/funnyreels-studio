@@ -1,6 +1,6 @@
 {
  "rule": "Every mistake is tracked and put on the worker that caused it. Asem decides if it counts. At three that count, he fires, and the new one starts with every lesson.",
- "updated": "2026-12-26T08:24:15Z",
+ "updated": "2026-12-26T16:32:09Z",
  "workers": {
   "mayor": {
    "job": "Runs the crew and the midnight meeting",
@@ -61,9 +61,9 @@
    ]
   },
   "critic": {
-   "job": "Checks every video, exact seconds",
-   "worker_no": 2,
-   "since": "2026-12-24T14:19:15Z",
+   "job": "The hard one: stops every weak video, exact seconds",
+   "worker_no": 3,
+   "since": "2026-12-26T16:30:42Z",
    "strikes": [],
    "past": [
     {
@@ -76,6 +76,35 @@
        "what": "Passed videos with bad accents because it never listened to the sound.",
        "proof": "Asem's own ears: Turkey, Iceland, Japan, Germany, the judge and the narrator were bad",
        "lesson": "Test each skill on its own, listen, and name the exact second.",
+       "by": "claude"
+      }
+     ]
+    },
+    {
+     "worker_no": 2,
+     "fired": "2026-12-26T15:57:42Z",
+     "by": "Asem",
+     "quote": "Okay, fire, because the critic passed him, fire him and get a new one in.",
+     "mistakes": [
+      {
+       "at": "2026-12-26T15:01:48Z",
+       "what": "Its score sheet gave the crown video 9.1. Asem watched it: 'it just doesn't look good'.",
+       "proof": "media f48c6bf review/crownheist.json. Measured: 47% of the video in one grey room (Eiffel 24%), dullest colour of 7 videos (0.38, Eiffel 0.57), almost everybody the same England ball. The sheet still described the old courtroom show.",
+       "lesson": "Compare every video with the Eiffel Tower one, blind. The grade is the weakest part. Check the sheet describes the show we make today.",
+       "by": "claude"
+      },
+      {
+       "at": "2026-12-26T15:59:08Z",
+       "what": "Its score sheet gave the bridge 8.1, then 5.5 for the livelier version of the same video 50 minutes later.",
+       "proof": "media f7bffc5 and ab612f5, review/brooklyn.json, same model",
+       "lesson": "One friendly number is a guess. Measure what can be measured and ask twice with the order swapped.",
+       "by": "claude"
+      },
+      {
+       "at": "2026-12-26T13:15:05Z",
+       "what": "Saw three real problems and still wrote PASS: no river when he says river (Mona Lisa), 'TOMORROW: JAPAN' on Monday's TikTok, and the old channel name on the Eiffel Tower.",
+       "proof": "claude/daily-reports/critic-2026-12-26.md, table of 7:49 AM",
+       "lesson": "Untrue, not in the picture, or the wrong name is never 'small'. It fails until fixed.",
        "by": "claude"
       }
      ]
@@ -183,6 +212,51 @@
      "by": "backup",
      "status": "waiting",
      "update": "Backup 2026-12-26T08:24:15Z: main chat has now written down your yes (Dec 25, 5:15 and 5:17 PM) and all the posts are in the queue. The video was approved; only the note was late."
+    },
+    {
+     "id": "factory-20261226-1",
+     "at": "2026-12-26T11:01:00Z",
+     "what": "Built the Mona Lisa with a line about the river and no river in the picture.",
+     "proof": "commit 1fbe999, 21.4 to 25.3 s. Fixed 8:36 AM (c51b799), before it was booked. The factory is off, so this was Claude's main chat, which builds the videos.",
+     "lesson": "Read every line next to its picture: the thing named has to be there.",
+     "by": "claude",
+     "status": "waiting"
+    },
+    {
+     "id": "factory-20261226-2",
+     "at": "2026-12-24T02:09:00Z",
+     "what": "Monday's TikTok ended on 'TOMORROW: JAPAN', but Japan is not on TikTok the next day.",
+     "proof": "70.5 to 71.6 s. The critic noted it on Dec 25 and nobody fixed it for a day. Fixed today (d45c7a9), not posted yet. The factory is off, so this was Claude's main chat, which builds the videos.",
+     "lesson": "Check each promise against what THAT app gets next.",
+     "by": "claude",
+     "status": "waiting"
+    },
+    {
+     "id": "factory-20261226-3",
+     "at": "2026-12-26T08:16:00Z",
+     "what": "Uploaded the Eiffel Tower to YouTube with our old name at the bottom, hours after the channel was renamed.",
+     "proof": "commit 9d14c5d, 3:16 AM; renamed Dec 25 about 8 PM. TikTok and Instagram copies fixed, the YouTube one still shows it. The factory is off, so this was Claude's main chat, which builds the videos.",
+     "lesson": "Check the printed name against today's channel name before any upload.",
+     "by": "claude",
+     "status": "waiting"
+    },
+    {
+     "id": "factory-20261226-4",
+     "at": "2026-12-26T14:53:00Z",
+     "what": "Made the crown video dull: almost half in one grey room, almost everybody the same England ball. Then told Asem the critic gave it 9.1 without checking what the critic was grading.",
+     "proof": "tools/cb/look_facts.py: 47% in one place, colour 0.38. Asem had already said on Dec 25 that same-flag casts are boring. Made in Claude's voice chat.",
+     "lesson": "Before rendering: 6 or more places, nothing over 40% of the time, and different flags. Put the sheet next to the Eiffel Tower one.",
+     "by": "claude",
+     "status": "waiting"
+    },
+    {
+     "id": "factory-20261226-5",
+     "at": "2026-12-26T15:03:00Z",
+     "what": "Put a second question under the Swiss video while the other chat was already doing it, so there are two.",
+     "proof": "both comments about 10:03 AM; the 9:45 AM note in decisions-dec26-morning.md said the other chat would add it. Made in Claude's voice chat.",
+     "lesson": "One chat owns a first comment. Read the newest note right before posting.",
+     "by": "claude",
+     "status": "waiting"
     }
    ],
    "past": []

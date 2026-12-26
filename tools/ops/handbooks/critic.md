@@ -45,6 +45,10 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-26 8 AM: the Inspector called Spain's flag German, and marked every American voice as a failed accent in a video that has no accents on purpose (Asem dropped them). LESSON: accent fails count for nothing when the cast has no country voice.
 - 2026-12-26 8 AM: "she goes in the river" over a picture with no clear river: the tool said nothing. LESSON: read each line next to its frame and ask whether the thing named can be seen.
 - 2026-12-26 8 AM: print() in the shared workbench can come back empty. End the cell with the value instead.
+- 2026-12-26 11 AM: WORKER 2 FIRED BY ASEM. The score sheet gave the crown 9.1 and he said "it just doesn't look good". Why it happened: the sheet described the old courtroom show, watched one picture a second (Google's default), asked for one friendly total, and compared with nothing. LESSON: tools/cb/critic3.py now measures places, colour and flags, compares blind with the Eiffel Tower video in both orders, and the weakest part is the grade.
+- 2026-12-26 11 AM: the same sheet and model gave the bridge 8.1 and then 5.5. LESSON: a single number moves by itself. Trust what is measured or what holds in both orders.
+- 2026-12-26 11 AM: worker 2 saw the missing river, the wrong "TOMORROW" and the old name and still wrote PASS, small. LESSON: untrue, not in the picture, or the wrong name always fails.
+- 2026-12-26 11 AM: measured on the videos Asem judged. Yes: Eiffel (24% in one place, colour 0.57), Mona Lisa (26%, 0.51), Swiss (45%, 0.47). No: crown (47%, 0.38), sandwich (45%, 0.41), dog (27%, 0.47, turned down for a boring story and one flag). Seven videos only, so move the lines when he judges more.
 - YouTube curves: YOUTUBE_QUERY_ANALYTICS with account funnyreels (audienceWatchRatio by elapsedVideoTimeRatio). It runs 2 to 4 days behind.
 
 ## Mistakes other houses made that you must not make either
