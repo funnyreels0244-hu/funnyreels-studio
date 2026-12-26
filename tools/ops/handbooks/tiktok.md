@@ -12,6 +12,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-25 (6:17 PM): Buffer held a TikTok for Saturday noon that was in no queue note and had no written yes from Asem. LESSON: compare Buffer with the queue in both directions, and look for a yes for every booked post, not only the 6 PM one. Don't call it approved just because it is booked.
 - 2026-12-26: My job text still says one TikTok a day, but on Dec 25 at 4:36 PM Asem said three a day on YouTube and TikTok (claude/main-chat/decisions-dec25-evening.md). LESSON: read the newest decisions doc first. Three a day only with videos he approved; never fill a slot without his yes.
 - 2026-12-26: The Buffer connector in this session answers "not allowed" for our account. LESSON: go straight to buffer.yml (fx_buf in tools/kit/fxh.py does it and reads the answer). Download the booked files from the links in the answer to prove they are real videos.
+- 2026-12-26: TikTok looked empty since Dec 23 because Metricool stopped sending it. FIXED: branch live, tiktok.json (last 10 videos: views, likes, shares, saves, comments, and followers) and tiktok_history.jsonl. It refreshes itself four times a day from our own public page. LESSON: never write "TikTok not available" again; read that file and say its time ("at"). If it is older than 12 hours, run workflow tiktok_public once.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.

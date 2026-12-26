@@ -1,0 +1,28 @@
+name: tiktok_public
+# Reads our own public TikTok page four times a day (views, likes, shares, saves, followers). No login, no key, never posts.
+on:
+  workflow_dispatch:
+  schedule: [{ cron: "23 1,10,16,22 * * *" }]
+permissions: { contents: write }
+concurrency: { group: tiktok_public, cancel-in-progress: false }
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: read our page
+        run: |
+          git fetch -q origin live && git worktree add -q live origin/live
+          python3 tools/ops/tiktok_public.py live
+      - name: save
+        run: |
+          git config --global user.name "funnyreels-bot"; git config --global user.email "funnyreels0244@gmail.com"
+          cp live/tiktok.json /tmp/t.json; tail -1 live/tiktok_history.jsonl > /tmp/h.jsonl; cd live
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin live && git checkout -q -B live origin/live && git reset -q --hard origin/live
+            cp /tmp/t.json tiktok.json; cat /tmp/h.jsonl >> tiktok_history.jsonl
+            git add tiktok.json tiktok_history.jsonl && git commit -qm "tiktok numbers" && git push -q origin live && echo PUSHED && exit 0
+            sleep $((4 + RANDOM % 8))
+          done
+          echo "::error::push failed"; exit 1
