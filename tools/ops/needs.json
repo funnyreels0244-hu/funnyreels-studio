@@ -63,6 +63,20 @@
    "why": "Without it, the queue runs dry on Jan 1 and its open debates have no owner.",
    "asked_by": "mayor",
    "asked_at": "2026-12-25T05:04:09Z"
+  },
+  {
+   "id": "swiss_copy",
+   "q": "The Swiss video goes out Sat 10 AM (YouTube), noon (TikTok), Sun noon (Instagram). Keep the booked copy (map covers his mouth for 1.5 s at the end), or stop it? Don't use the 'fixed' copy as it is: it prints @badideatruestory instead of @funnyreels.",
+   "why": "Main chat's note says you said yes at 5:15 PM, but nothing the crew can check has your words. The fixed copy has the wrong channel name on screen.",
+   "asked_by": "mayor",
+   "asked_at": "2026-12-26T05:03:56Z"
+  },
+  {
+   "id": "sofa_night2",
+   "q": "Sunday's sofa video opens with 'NIGHT 2' but night 1 was taken off. Keep it, or swap in something else for Sunday?",
+   "why": "Viewers will look for a night 1 that isn't there. The Critic flagged it; it posts Sunday.",
+   "asked_by": "mayor",
+   "asked_at": "2026-12-26T05:03:56Z"
   }
  ]
 }
