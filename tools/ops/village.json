@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T13:10:09Z",
+ "updated": "2026-12-26T13:15:05Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -200,41 +200,42 @@
    ]
   },
   "critic": {
-   "at": "2026-12-26T08:20:05Z",
-   "plain": "Everything booked through Monday was checked again. Only the Swiss video has a bad spot, for a second and a half at the end.",
-   "doing": "Next: check any new video, and Sunday's 'Night 2' label.",
-   "last": "Opened the booked copies this time: Swiss, Eiffel, sofa, grapes, heist part 2 and Monday's TikTok all match the videos I checked. The two on YouTube are the right files too. Listened to the five single videos again: every line is understood. No new videos since last night.",
-   "needs_asem": "Optional: the Swiss video goes out as you approved it. Want the corrected copy, where his mouth shows on the last line? And Sunday's Italy video says 'Night 2' with no night 1: keep or swap?",
+   "at": "2026-12-26T13:15:05Z",
+   "plain": "Everything booked through Monday passes, and the new Mona Lisa video passes too.",
+   "doing": "Next: check any new video, and the Mona Lisa again if the river shot is changed.",
+   "last": "Compared the corrected Swiss file booked on TikTok and Instagram with the render: same, and his mouth shows on the last line. Checked the Mona Lisa video: every line, every half second of picture, and the facts. No new YouTube watch data after Dec 23.",
+   "needs_asem": "Mona Lisa: OK to post, or fix the river shot first (21.5 to 25 seconds)? And the Eiffel Tower tonight still says @funnyreels at the bottom: fine, or change it?",
    "screen": [
-    "Swiss story, today 10 AM and noon: 65.5 s, map hides his mouth",
+    "Swiss story, today 10 AM and noon: pass, corrected copy",
     "Heist part 2, today noon and 1:15 PM: pass",
-    "Eiffel Tower, today 6 PM: pass",
-    "Italy's sofa, Sunday 6 PM: 0 s, says NIGHT 2, no night 1",
-    "Spain's grapes, Monday 6 PM: pass",
-    "New Year TikTok, Monday 6 PM: 70.5 s, small, 'TOMORROW: JAPAN'"
+    "Eiffel Tower, today 6 PM: pass, old name at the bottom",
+    "Heist TikTok, Sunday noon: pass",
+    "Sofa Sunday, grapes Monday: pass",
+    "Mona Lisa, not booked: pass, small: 21.5 s, river hard to see"
    ],
    "good": [
-    "Every booked copy matches the video that was checked",
-    "Swiss and Eiffel are on YouTube, whole and private"
+    "Swiss booked file matches the corrected render",
+    "Mona Lisa: every line understood"
    ],
    "bad": [
-    "The Swiss video still has the map over his mouth at the end"
+    "Only the Swiss video has the new channel name; the other booked ones still print @funnyreels",
+    "Monday's New Year TikTok still says TOMORROW: JAPAN at 70.5 s"
    ],
    "approve": [
     {
-     "what": "Swap in the corrected Swiss video",
+     "what": "Show more water in the Mona Lisa river shot before it is booked",
      "recommend": "yes",
-     "why": "Only the last shot changed: you can see him talk."
+     "why": "He says river, but the picture looks like a street."
     }
    ],
    "looks_good": [
-    "Eiffel Tower, whole video",
-    "Heist part 2"
+    "Swiss story, last line",
+    "Mona Lisa, first 6 seconds"
    ],
    "looks_bad": [
-    "Swiss story 65.5-67.1 s"
+    "Mona Lisa 21.5-25 s, river"
    ],
-   "reply_to_mayor": "Next 72 hours: 6 videos checked, 4 pass, 1 with a bad spot, 1 with a wrong label."
+   "reply_to_mayor": "7 booked videos and 1 new one: all pass, 3 small notes."
   },
   "backup": {
    "at": "2026-12-26T11:27:42Z",

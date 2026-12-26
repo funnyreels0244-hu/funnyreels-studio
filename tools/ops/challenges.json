@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
- "updated": "2026-12-26T08:20:05Z",
+ "updated": "2026-12-26T13:15:05Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -630,7 +630,7 @@
    "target": "factory",
    "about": "ny_sofa (IG/YT 18:00 Dec 27)",
    "score": null,
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-24T15:55:26Z",
    "thread": [
     {
@@ -656,9 +656,15 @@
      "at": "2026-12-26T08:20:05Z",
      "score": null,
      "text": "Checked again: the booked file still opens on 'NIGHT 2' (0 to 1.6 s) and the Instagram text says 'night 2', with no night 1 out. Every line is understood, picture and facts are fine. Asem's choice before Sunday 6 PM."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T13:15:05Z",
+     "score": null,
+     "text": "Closed as PASS. Asem on 'NIGHT 2', Dec 26, 5:43 AM: 'it's okay tomorrow'. Words, picture and facts were already fine."
     }
    ],
-   "verdict": "FIX"
+   "verdict": "PASS"
   },
   {
    "id": "C-20261224-8",
@@ -860,7 +866,7 @@
   {
    "id": "C-20261225-1",
    "target": "factory",
-   "about": "tt_heist, Saturday 18:00 TikTok",
+   "about": "tt_heist, TikTok, Sunday Dec 27 12:00",
    "score": null,
    "status": "closed",
    "opened": "2026-12-25T02:50:12Z",
@@ -876,6 +882,12 @@
      "at": "2026-12-25T08:43:30Z",
      "score": null,
      "text": "PASS: the rebuilt cut is clean. 'I APPEAL!' runs to 20.2 s and part 2 starts right after, no 'part 2 tomorrow'. Watched frame by frame and heard right. The booked file is identical to the one I checked. 68.1 s."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T13:15:05Z",
+     "score": null,
+     "text": "PASS, now booked Sunday Dec 27, noon. Same Buffer file number as the one Backup matched byte for byte. One frame a second looked at again: joins at 20 and 50 s are clean, no 'tomorrow' left."
     }
    ],
    "verdict": "PASS"
@@ -1236,6 +1248,12 @@
      "at": "2026-12-25T22:25:00Z",
      "score": null,
      "text": "PASS. The file booked on TikTok and Instagram is the fixed one, compared frame by frame with the render. Facts hold in 2+ sources. YouTube must get cc2/cc_tower_pull.mp4 too: the queue still says cc_tower_yt.mp4 for the 6:08 AM fallback."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T13:15:05Z",
+     "score": null,
+     "text": "Still PASS. Small, missed by me before: the label at the bottom, the whole video, says @funnyreels, not our new @badideatruestory. Same on every booked video except the Swiss one. Asem approved this file, so no hold."
     }
    ],
    "verdict": "PASS"
@@ -1245,7 +1263,7 @@
    "target": "factory",
    "about": "swisstrip, the Swiss story, 68 s (Sat Dec 26: YouTube 10:00, TikTok 12:00; Instagram Sun 12:00)",
    "score": null,
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-25T22:25:00Z",
    "thread": [
     {
@@ -1265,9 +1283,15 @@
      "at": "2026-12-26T08:20:05Z",
      "score": null,
      "text": "Booked file still covers his mouth 65.5 to 67.1 s, on all apps; YouTube now holds the same file (size matches the render). Main chat wrote down Asem's yes to this exact file, so it goes out. Corrected copy passes; use it only if he asks."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T13:15:05Z",
+     "score": null,
+     "text": "PASS: the corrected copy is in everywhere. TikTok and Instagram file compared with the render at 5 frames a second plus sound: same, his mouth shows at 65.5 to 67. YouTube k5K6g4j2vPw has the render's exact size. Old copy IdLg6pgLa74 must stay private."
     }
    ],
-   "verdict": "FIX"
+   "verdict": "PASS"
   },
   {
    "id": "C-20261225-18",
@@ -1336,6 +1360,23 @@
     }
    ],
    "verdict": "FIX"
+  },
+  {
+   "id": "C-20261226-1",
+   "target": "factory",
+   "about": "lisaheist, he stole the Mona Lisa, 64 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-26T13:15:05Z",
+   "verdict": "PASS",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-26T13:15:05Z",
+     "score": null,
+     "text": "PASS, not approved by Asem yet. Every line understood, facts in 2+ sources. Small: 21.5 to 25 s he goes to the RIVER but it looks like a street, only a thin blue strip shows. Show water. 'German flag' disproved: it is Spain's. American voices are Asem's choice."
+    }
+   ]
   }
  ]
 }

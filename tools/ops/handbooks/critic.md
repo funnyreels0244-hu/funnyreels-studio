@@ -41,6 +41,10 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-26 3 AM: a window that stops too early makes a good line look broken ("the hundred and seventy soldiers" cut to "the Hun", "December thirtieth" cut to "December"). The end time in the Inspector's result can be up to 1.7 s early. LESSON: before reporting an unclear line, listen again with 1 to 2 seconds added at the end.
 - 2026-12-26 3 AM: the Buffer connector in this session belongs to another channel of Asem's. LESSON: read Funnyreels' queue only with buffer.yml, never touch the other one.
 - 2026-12-26 3 AM: the Composio workbench can open the booked copies: pip install imageio-ffmpeg there, then compare 5 frames a second and the sound with the render, one video at a time, and delete the files after. For YouTube, fileDetails.fileSize from YOUTUBE_GET_VIDEO_DETAILS_BATCH equals the render's size when it is the same file.
+- 2026-12-26 8 AM: I passed the Eiffel, New Year and heist videos without saying that the small label at the bottom prints @funnyreels, while the YouTube channel became @badideatruestory on Dec 25. LESSON: crop the bottom label of every booked video and compare it with today's channel name.
+- 2026-12-26 8 AM: the Inspector called Spain's flag German, and marked every American voice as a failed accent in a video that has no accents on purpose (Asem dropped them). LESSON: accent fails count for nothing when the cast has no country voice.
+- 2026-12-26 8 AM: "she goes in the river" over a picture with no clear river: the tool said nothing. LESSON: read each line next to its frame and ask whether the thing named can be seen.
+- 2026-12-26 8 AM: print() in the shared workbench can come back empty. End the cell with the value instead.
 - YouTube curves: YOUTUBE_QUERY_ANALYTICS with account funnyreels (audienceWatchRatio by elapsedVideoTimeRatio). It runs 2 to 4 days behind.
 
 ## Mistakes other houses made that you must not make either
