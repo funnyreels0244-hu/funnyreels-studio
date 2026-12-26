@@ -56,6 +56,6 @@ export default {
     if (i === 4) for (let k = 0; k < 3; k++) K.drawSweat(300 + k * 240, 1010 + (k % 2) * 60 + 70 * clamp((t - S(4)) / 1.2), 1.1);
     if (i === 9 && t > c.W(9, /THIRTIETH/) - 0.5) { const q = easeOut(clamp((t - c.W(9, /THIRTIETH/) + 0.5) / 0.15)); K.chip('THE GRAPE REHEARSAL', 540, 270, { bg: '#c60b1e', fg: '#fff', size: 84, rot: -0.05, s: q }); K.chip('REAL · MADRID, DEC 30', 540, 400, { bg: '#1a1420', fg: '#ffd23f', size: 52, rot: -0.05, s: q }); }
     if (i === 10 && t > c.W(10, /HUNDRED/)) K.stamp('108 BELLS', t, c.W(10, /HUNDRED/), { y: 300, size: 150, rot: -5, sub: 'REAL NEW YEAR TRADITION IN JAPAN' });
-    if (sh.end && t > S(11) - 0.1) K.stamp('TOMORROW: JAPAN', t, S(11) - 0.1, { y: 310, size: 112, rot: -5, sub: 'NEW NEIGHBOR EVERY NIGHT' });
+    if (sh.end && t > S(11) - 0.1) K.stamp((c.D3 && c.D3.next) || 'TOMORROW: JAPAN', t, S(11) - 0.1, { y: 310, size: 112, rot: -5, sub: (c.D3 && c.D3.nextSub) || 'NEW NEIGHBOR EVERY NIGHT' });
   },
 };

@@ -1,0 +1,123 @@
+{
+ "title": "USA MOVED TO THE WRONG STREET",
+ "badge": "NEW YEAR",
+ "theme": {
+  "seed": 88
+ },
+ "cast": {
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "USA",
+   "voice": "designed:us"
+  },
+  "dk": {
+   "ref": "dk",
+   "flag": "dk",
+   "name": "DENMARK",
+   "voice": "designed:dk"
+  },
+  "en": {
+   "ref": "uk_live",
+   "flag": "en",
+   "name": "ENGLAND",
+   "voice": "designed:uk_live"
+  },
+  "it": {
+   "ref": "it",
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "designed:it"
+  }
+ },
+ "v2": {
+  "loop_to_start": true,
+  "scene_note": "snowy street at night with USA's house; series: a new neighbor every night until New Year. NOT the courtroom"
+ },
+ "lines": [
+  {
+   "who": "us",
+   "text": "Somebody's throwing PLATES at my house!",
+   "tts": "[gasp] somebody's throwing plates at my house!"
+  },
+  {
+   "who": "dk",
+   "text": "Happy New Year, NEIGHBOR!",
+   "tts": "[happy] happy new year, neighbor!"
+  },
+  {
+   "who": "us",
+   "text": "I'm calling the POLICE!",
+   "tts": "[angry] i'm calling the police!"
+  },
+  {
+   "who": "dk",
+   "text": "The police brought TWO.",
+   "tts": "the police brought two.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "Everybody here HATES me.",
+   "tts": "[dramatic] everybody here hates me."
+  },
+  {
+   "who": "dk",
+   "text": "Nonsense! In Denmark, more plates means more FRIENDS.",
+   "tts": "[happy] nonsense! in denmark, more plates means more friends."
+  },
+  {
+   "who": "us",
+   "text": "...so I'm the most POPULAR guy here.",
+   "tts": "...so i'm the most popular guy here."
+  },
+  {
+   "who": "en",
+   "text": "...I swept my step for NOTHING.",
+   "tts": "...i swept my step for nothing.",
+   "punch": true
+  },
+  {
+   "who": "us",
+   "text": "MORE plates! BIGGER ones!",
+   "tts": "[happy] more plates! bigger ones!"
+  },
+  {
+   "who": "it",
+   "text": "Amateurs! Naples used to throw FURNITURE!",
+   "tts": "[dramatic] amateurs! naples used to throw furniture!"
+  },
+  {
+   "who": "us",
+   "text": "...new rule. Nobody throws ANYTHING!",
+   "tts": "...new rule. nobody throws anything!"
+  }
+ ],
+ "captions": {
+  "youtube": "in denmark people save old plates all year and smash them on their friends' doors on new year's eve. the bigger the pile, the more friends you have. italy moves in tomorrow\nai voices\n#countryballs #newyear #denmark #shorts",
+  "instagram": "usa thinks the whole street hates him. in denmark a pile of broken plates at your door means you have a lot of friends. england got none\nai voices\n#countryballs #newyear #denmark",
+  "tiktok": "usa moved to the wrong street. in denmark they smash plates on your door because they like you. ai voices #countryballs #newyear #denmark #storytime"
+ },
+ "facts": [
+  "Danes throw old plates at friends' and neighbors' front doors on New Year's Eve (SBS News; The Week; The National; Ripley's)",
+  "a bigger pile means more friends and luck (The National; YourStory; The Week)",
+  "southern Italy, above all Naples, used to throw old furniture out of the window at New Year (Walks of Italy; Earthly Mission; Earth911)"
+ ],
+ "yt_title": "denmark throws plates at your house for new year 🍽️ #countryballs",
+ "first_comment": "which country should move in next to usa?",
+ "retake": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "voices_of": "ny_plates",
+ "note": "TikTok part, Dec 28: same as ny_plates, new name at the bottom"
+}
