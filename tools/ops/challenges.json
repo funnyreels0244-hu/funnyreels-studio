@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
- "updated": "2026-12-25T22:25:00Z",
+ "updated": "2026-12-26T02:50:58Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -1237,7 +1237,7 @@
   {
    "id": "C-20261225-17",
    "target": "factory",
-   "about": "swisstrip, the Swiss story by the storyteller, 68 s (new, not booked)",
+   "about": "swisstrip, the Swiss story, 68 s (Sat Dec 26: YouTube 10:00, TikTok 12:00; Instagram Sun 12:00)",
    "score": null,
    "status": "open",
    "opened": "2026-12-25T22:25:00Z",
@@ -1247,6 +1247,80 @@
      "at": "2026-12-25T22:25:00Z",
      "score": null,
      "text": "FIX, one spot, 5:09 PM version: 65.5 to 67.2 s, last line 'Trust me. It's this way.' The map covers the captain's mouth while he says the punchline. Lower the map. Everything else passes, facts in 2+ sources. Not approved by Asem yet."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T02:50:58Z",
+     "score": null,
+     "text": "FIX, booked file: 65.5 to 67.1 s, the map still covers the captain's mouth on the last line. The corrected copy (cc_swisstrip_map) PASSES: only that shot and the small name label changed, sound identical. Needs Asem's OK to swap."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-18",
+   "target": "factory",
+   "about": "google12, he bought Google for 12 dollars, 61 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-26T02:50:58Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-26T02:50:58Z",
+     "score": null,
+     "text": "PASS. Every line understood, facts in 2+ sources, the GOOG.LE joke is readable. Small: 7.2 to 12.4 s is two background lines in a row (rule 49); at 51.8 to 52.5 the GOOG.LE sign sits on his forehead. Not approved by Asem yet."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-19",
+   "target": "factory",
+   "about": "pickles, the dog that found the World Cup, 61 s (new, not booked)",
+   "score": null,
+   "status": "closed",
+   "opened": "2026-12-26T02:50:58Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-26T02:50:58Z",
+     "score": null,
+     "text": "PASS. Small: 9.1 to 14.8 s packs three history facts into one line; 33.1 to 35.6 s 'THE STORY GOES' lies on the POLICE sign. Asem called this one boring, so a pass here only means nothing is broken. Not approved."
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "id": "C-20261225-20",
+   "target": "factory",
+   "about": "stonehenge, he bought Stonehenge, 63 s (new, not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-26T02:50:58Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-26T02:50:58Z",
+     "score": null,
+     "text": "FIX, one word: 11.0 to 11.7 s, line 4, 'a rich LAWYER' is heard as 'a rich LIAR' in 7 of 8 machine listens. He was a real person. Re-record that line. Small: 33.2 to 38.3 s is one man standing still."
+    }
+   ],
+   "verdict": "FIX"
+  },
+  {
+   "id": "C-20261225-21",
+   "target": "factory",
+   "about": "sandwich, smuggled into space, 62 s (new, not booked)",
+   "score": null,
+   "status": "open",
+   "opened": "2026-12-26T02:50:58Z",
+   "thread": [
+    {
+     "from": "critic",
+     "at": "2026-12-26T02:50:58Z",
+     "score": null,
+     "text": "FIX, one spot: 27.9 to 28.6 s, line 11, 'Let's see how it TASTES': the sandwich covers John's mouth and half his face while he talks. Hold it lower or to the side. Asem called this one boring. Not approved."
     }
    ],
    "verdict": "FIX"
