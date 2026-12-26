@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T11:27:42Z",
+ "updated": "2026-12-26T11:42:11Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -38,7 +38,7 @@
     "views": 66995,
     "videos": 90,
     "since": "2026-11-15",
-    "as_of": "2026-12-26T11:10:21Z"
+    "as_of": "2026-12-26T11:42:11Z"
    },
    "reply_to_mayor": "2 uploads and 3 Buffer videos proven at 6:08 AM, 0 uploads by me, nothing touched in Metricool.",
    "good": [
@@ -70,8 +70,8 @@
    "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
    "stats": {
     "followers": 34,
-    "videos": 98,
-    "as_of": "2026-12-25T11:40:50Z"
+    "videos": 100,
+    "as_of": "2026-12-26T11:42:11Z"
    }
   },
   "tiktok": {
@@ -145,30 +145,30 @@
    "plain": "Nothing new to answer on Instagram. YouTube is still blocked by the quota, so I could not read or reply there."
   },
   "analyst": {
-   "at": "2026-12-25T11:40:50Z",
-   "doing": "Report 12-25 done (read-only). Next run tomorrow 6:37 AM ET.",
-   "plain": "Best yesterday: the Santa-tracker Short on YouTube with about 1,200 views. Worst: what if ep 4 with 1 view on YouTube.",
-   "last": "Dec 24 best: YT norad 1.2K (1.22x 983 median). Worst: YT what if ep 4 = 1 view at ~12.6h; IG ep 4 316 (0.24x 1,337).",
-   "needs_asem": "What if ep 4 retold the chicken story from Dec 23 and got 1 YT view / 316 IG. Check Studio once, and OK no more what-ifs that repeat a case we just posted?",
+   "at": "2026-12-26T11:42:11Z",
+   "doing": "Report 12-26 done (read-only). Next run tomorrow 6:37 AM ET.",
+   "plain": "Best yesterday: the Santa-names reel on Instagram with 1,638 views. Worst: the Scotland rock heist reel with 613.",
+   "last": "Dec 25 best: IG santa names 1,638 @12.6h (1.19x 1,372.5). Worst: IG scone heist 613 @18.6h (0.45x); YT ep4 still 3 views.",
+   "needs_asem": "Swiss (10 AM) and Eiffel (6 PM) are private with no publish time on YouTube. Set them in Studio? And OK a pinned 'has your country ever...' question on both?",
    "screen": [
-    "KEEP: real-event hooks w/ 2 countries (norad YT 1.2K)",
-    "STOP: what-if eps that retell yesterday's case (ep4 1 YT / 316 IG)",
-    "TRY: long video 'every country takes back what it invented' (30K/4d proof)",
-    "Comments: 0 viewer comments on Dec 24 IG posts",
+    "KEEP: topics every viewer has an answer to (santa names IG 1,638)",
+    "STOP: stories with no side for the viewer (scone 613, ep4 330)",
+    "TRY: pinned 'your country?' question on Swiss/Eiffel, 5+ comments",
     "YT 36 subs | IG 34 | TT 18 (TT worker, unverified)",
-    "YT Data API out; TikTok Metricool stale since Dec 23"
+    "YT median 992.5 | IG median 1,372.5 (7 days)",
+    "TikTok Metricool stale since Dec 23"
    ],
    "good": [
-    "2-country posts still hit the median: IG chicken 1,484, England 1,410",
-    "YT norad 1.2K, carol 953 (0.97x)"
+    "IG santa names 1,638 at 12.6h, best start this week",
+    "YT coca-cola santa 1,170 (1.18x)"
    ],
    "bad": [
-    "What if ep 4: YT 1 view, IG 316 at 12.6h",
-    "Dec 24 IG posts: 0 viewer comments",
-    "TikTok has no data after Dec 23 01:00 UTC in Metricool"
+    "IG scone heist 613 (0.45x), 0 viewer comments",
+    "YT Dec 25: 0 viewer comments",
+    "TikTok: no data after Dec 23 in Metricool"
    ],
    "approve": [],
-   "reply_to_mayor": "Order done: 21 posts measured (IG 16, YT 14 public in window, TT 0 new rows); IG stats filled (34 followers, 98 posts); YT/TT stats already fresh from their own workers today."
+   "reply_to_mayor": "Order done: 33 posts measured (YT 16 public, IG 14, TT 4 stale rows; Dec 25 = YT 3, IG 2). YT and IG stats refreshed; TT stats left as is (no verified source)."
   },
   "strategist": {
    "at": "2026-12-26T03:46:06Z",
