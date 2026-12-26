@@ -1289,7 +1289,7 @@
    "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
    "file": "14273212751580216095",
    "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
-   "fix_ready": "2026-12-26T02:24Z backup: a copy with the map lowered in the last shot is rendering as swisstrip_map (cc2/cc_swisstrip_map.mp4 on branch media). NOT approved. The booked file still goes out as it is. Main chat: show Asem the last 3 seconds and swap only if he says yes. Never post both."
+   "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both."
   },
   {
    "pf": "ig",
@@ -1301,7 +1301,7 @@
    "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
    "file": "14273212751580216095",
    "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
-   "fix_ready": "2026-12-26T02:24Z backup: a copy with the map lowered in the last shot is rendering as swisstrip_map (cc2/cc_swisstrip_map.mp4 on branch media). NOT approved. The booked file still goes out as it is. Main chat: show Asem the last 3 seconds and swap only if he says yes. Never post both."
+   "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both."
   },
   {
    "pf": "yt",
@@ -1312,7 +1312,7 @@
    "note": "Booked by main chat Dec 25, 5:22 PM ET. Main chat's own reminder says Asem approved it Dec 25, 5:15 PM, but his words are not in approval.json or a decisions doc. Main chat: add the quote and time. Workers: do not post, upload or move it yourself.",
    "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
    "source": "cc2/cc_swisstrip.mp4 at media commit 11a2ce46d3eb692636329b6c811fe5d302674844; title and text in eps/swisstrip.json",
-   "fix_ready": "2026-12-26T02:24Z backup: a copy with the map lowered in the last shot is rendering as swisstrip_map (cc2/cc_swisstrip_map.mp4 on branch media). NOT approved. The booked file still goes out as it is. Main chat: show Asem the last 3 seconds and swap only if he says yes. Never post both."
+   "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both."
   },
   {
    "pf": "ig",
