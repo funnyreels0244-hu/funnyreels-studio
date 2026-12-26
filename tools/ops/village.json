@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T08:20:56Z",
+ "updated": "2026-12-26T08:24:18Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -234,17 +234,17 @@
    "reply_to_mayor": "Next 72 hours: 6 videos checked, 4 pass, 1 with a bad spot, 1 with a wrong label."
   },
   "backup": {
-   "at": "2026-12-26T05:24:58Z",
-   "plain": "Everything is running. Saturday's Swiss video still needs Asem's yes: use the corrected copy, keep the booked one, or stop it.",
-   "doing": "Next check 3:22 AM ET: did the Swiss and Eiffel Tower uploads really work on YouTube?",
-   "last": "12:22 AM check. Nothing was due yet today. All of Friday's YouTube and Instagram posts seen live, once each. Posting queue read from Buffer at 12:21 AM: no errors. Every job's last run succeeded. Corrected one wrong note: the corrected Swiss copy shows our new YouTube name, so the name is no reason to skip it. Not verified: Saturday's old plates video on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM.",
-   "needs_asem": "1) Swiss video, Sat 10 AM YouTube and noon TikTok: corrected copy, booked copy, or stop? Best answered before 3:14 AM, when it uploads to YouTube. 2) TikTok is empty Dec 27, 29 and 30: new single stories or skip? 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off: keep or swap?",
+   "at": "2026-12-26T08:24:18Z",
+   "plain": "Both of today's new YouTube videos uploaded fine, but they have no timer, so a worker has to make them public at 10 AM and 6 PM.",
+   "doing": "Next check 6:22 AM ET. YouTube worker checks at 10:08 AM that the Swiss video is public.",
+   "last": "3:22 AM check. Read on YouTube this run: Swiss and Eiffel processed, 68 s each, private, no publish time; plates private, no publish time. Both reminders name the right videos. Friday's 3 Shorts seen public, once each. Posting queue 3:22 AM: no errors. Newest 50 GitHub runs: 1 failed and 1 cancelled, both old and known. Last run of every enabled Funnyreels job succeeded. Asem's yes to the Swiss video is now written down.",
+   "needs_asem": "1) Before 10 AM, in YouTube Studio: set Swiss to 10 AM and Eiffel Tower to 6 PM, so they don't depend on the daily allowance. 2) TikTok is empty Dec 27, 29 and 30: new single stories or skip? 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off: keep or swap?",
    "screen": [
-    "Friday: YouTube 3 and Instagram 2 seen live, once each",
-    "Sat 10 AM and noon, Swiss video: waiting for Asem's answer",
+    "Sat 10 AM YouTube, Swiss: works, no timer",
     "Sat noon and 1:15 PM, heist part 2: booked, no error",
-    "Sat 6 PM, Eiffel Tower: booked on TikTok and Instagram, YouTube upload about 3:14 AM",
-    "Sat 6 PM, old plates video: not verified, comes off after the Eiffel upload",
+    "Sat noon TikTok, Swiss: booked, approved",
+    "Sat 6 PM, Eiffel: booked on TikTok and Instagram; YouTube works, no timer",
+    "Old plates video: private, can't go out",
     "TikTok: empty Sunday, Dec 29 and 30"
    ]
   },
