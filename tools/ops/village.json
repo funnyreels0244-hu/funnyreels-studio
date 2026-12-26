@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T13:36:11Z",
+ "updated": "2026-12-26T14:53:59Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -53,21 +53,21 @@
    "approve": []
   },
   "instagram": {
-   "at": "2026-12-25T22:53:13Z",
-   "doing": "Next: Dec 26 12:00 scone2 (Buffer); 18:00 tower_yt (Buffer). Will check the 18:00 santanames post is live.",
-   "last": "Dec 25 18:00 run (17:53 ET): plan entry xmas_santanames is 'scheduled buffer', not pending, so Buffer owns the slot; I posted nothing. 0 debates open for instagram; halt=false. Not yet verified live (slot not reached).",
-   "needs_asem": "ACTION NEEDED: IG has 0 pending entries; Buffer covers to Dec 31 only. Unpause the factory, or OK main chat to build IG cases for Jan 1+?",
+   "at": "2026-12-26T14:53:59Z",
+   "doing": "Next: 12:00 scone2 (Buffer), 18:00 tower_yt (Buffer), 18:20 story_tower. Then Sun 12:00 swisstrip, 18:00 ny_sofa.",
+   "last": "Dec 26 10:00 run (9:53 ET): no ig plan entry for 10:00 and 0 pending ig entries, so I posted nothing. 0 debates open for instagram; halt=false. Wrote ig-queue-empty note.",
+   "needs_asem": "ACTION NEEDED: IG has 0 pending entries; Buffer covers to Dec 31 only (Mona Lisa 12:00 Dec 28 still to be booked by voice chat). Unpause the factory, or OK main chat to build IG cases for Jan 1+?",
    "screen": [
-    "10:00 no entry",
-    "12:00 scone1: live (Backup check)",
+    "10:00 no entry (nothing posted)",
+    "12:00 scone2: in Buffer",
     "15:00 no entry",
-    "18:00 santanames: in Buffer, live not yet checked",
-    "Dec 26: scone2 12:00, tower_yt 18:00",
-    "Dec 27-31: 5 reels in Buffer",
+    "18:00 tower_yt: in Buffer",
+    "18:20 story_tower: in Buffer",
+    "Dec 27-30: reels in Buffer",
     "0 pending ig entries"
    ],
-   "plain": "6 PM reel is in Buffer, so I did not post it myself. Queue still ends Dec 31.",
-   "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
+   "plain": "Nothing to post at 10 AM: the queue has no pending Instagram entries. Buffer covers noon and 6 PM today. Queue ends Dec 31.",
+   "reply_to_mayor": "0 posts made, 0 debates open for instagram.",
    "stats": {
     "followers": 34,
     "videos": 100,
