@@ -1,0 +1,82 @@
+{
+ "title": "ENGLAND STOLE CHINA'S TEA",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 37
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "uk": {
+   "ref": "us",
+   "flag": "uk",
+   "name": "",
+   "kokoro": [
+    {
+     "bm_george": 0.6,
+     "bm_lewis": 0.4
+    },
+    "en-gb",
+    "m"
+   ]
+  },
+  "uk2": {
+   "ref": "us",
+   "flag": "uk",
+   "name": ""
+  },
+  "cn": {
+   "ref": "us",
+   "flag": "cn",
+   "name": "",
+   "kokoro": [
+    {
+     "am_liam": 0.5,
+     "am_echo": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "test",
+  "instagram": "test",
+  "tiktok": "test"
+ },
+ "yt_title": "He Stole China's Tea",
+ "first_comment": "x",
+ "facts": [
+  "the East India Company sent Robert Fortune into China in disguise to take tea plants (Smithsonian, NPR, SCMP)",
+  "the inland was closed to foreigners (Smithsonian, RSAA)",
+  "about 20,000 plants and seedlings (Royal Parks, English Heritage: 2,000 plants and 17,000 sprouting seeds)"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy's STEALING all of CHINA'S TEA.",
+   "tts": "This guy's stealing all of china's tea."
+  },
+  {
+   "who": "cn",
+   "text": "Wait. Who are YOU?",
+   "tts": "Wait. Who are you?"
+  },
+  {
+   "who": "uk",
+   "text": "I'm... LOCAL.",
+   "tts": "i'm... local."
+  },
+  {
+   "who": "n",
+   "text": "He took TWENTY THOUSAND plants.",
+   "tts": "He took twenty thousand plants."
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "_kit",
+  "story": {
+   "cast": {
+    "it": {
+     "flag": "it",
+     "fit": [
+      "tache"
+     ]
+    },
+    "fr": {
+     "flag": "fr",
+     "fit": [
+      "officer"
+     ]
+    },
+    "es": {
+     "flag": "es",
+     "fit": [
+      [
+       "hat",
+       "beret",
+       0.88
+      ]
+     ]
+    },
+    "c1": {
+     "flag": "fr",
+     "fit": [
+      "officer"
+     ]
+    },
+    "c2": {
+     "flag": "fr",
+     "fit": [
+      "officer"
+     ]
+    }
+   },
+   "sets": {
+    "mus": [
+     "museum",
+     {}
+    ],
+    "pol": [
+     "police",
+     {}
+    ],
+    "bed": [
+     "bedroom",
+     {}
+    ]
+   },
+   "items": {
+    "mona": {},
+    "trunk": {}
+   },
+   "shots": [
+    {
+     "set": "mus",
+     "cam": [
+      "two",
+      {
+       "d": 18.5,
+       "pivot": [
+        0,
+        2.5,
+        0.3
+       ]
+      }
+     ],
+     "push": 0.88,
+     "punch": "wMONA",
+     "who": {
+      "it": {
+       "at": [
+        0.75,
+        1.6
+       ],
+       "from": [
+        -1.15,
+        1.6
+       ],
+       "d": 1.7,
+       "do": "run",
+       "mood": "smug",
+       "look": "cam"
+      },
+      "fr": {
+       "at": [
+        1.35,
+        -1.3
+       ],
+       "mood": "sleepy",
+       "do": "sag"
+      }
+     },
+     "items": {
+      "mona": {
+       "wob": 0.12,
+       "path": [
+        [
+         0,
+         "it.top",
+         {
+          "dy": 1.35,
+          "s": 1.05
+         }
+        ]
+       ]
+      }
+     },
+     "i": 0
+    },
+    {
+     "set": "mus",
+     "whip": 1,
+     "cam": [
+      "mid fr",
+      {
+       "d": 13,
+       "pivot": [
+        0,
+        2.9,
+        0.3
+       ]
+      }
+     ],
+     "punch": "s",
+     "zoom": 1.05,
+     "who": {
+      "fr": {
+       "at": [
+        0,
+        1.2
+       ],
+       "do": "rage",
+       "mood": "shock",
+       "look": "cam"
+      }
+     },
+     "over2d": [
+      [
+       "zoom",
+       "s"
+      ]
+     ],
+     "i": 1
+    },
+    {
+     "set": "pol",
+     "whip": 1,
+     "cam": [
+      "wide",
+      {
+       "d": 17.5,
+       "pivot": [
+        0,
+        2.2,
+        0.3
+       ],
+       "roll": 3
+      }
+     ],
+     "push": 0.88,
+     "punch": "wPICASSO",
+     "who": {
+      "es": {
+       "at": [
+        0,
+        1.4
+       ],
+       "from": [
+        0,
+        -0.6
+       ],
+       "d": 0.8,
+       "do": "shake",
+       "mood": "shock",
+       "look": "cam"
+      },
+      "c1": {
+       "at": [
+        -1.75,
+        0.9
+       ],
+       "from": [
+        -1.75,
+        -1.1
+       ],
+       "d": 0.8,
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      },
+      "c2": {
+       "at": [
+        1.75,
+        0.9
+       ],
+       "from": [
+        1.75,
+        -1.1
+       ],
+       "d": 0.8,
+       "do": "chase",
+       "dir": -1,
+       "mood": "fury",
+       "look": "left"
+      }
+     },
+     "i": 2
+    },
+    {
+     "set": "bed",
+     "whip": 1,
+     "cam": [
+      "two",
+      {
+       "d": 17.5,
+       "pivot": [
+        0,
+        2.3,
+        0.3
+       ]
+      }
+     ],
+     "push": 0.86,
+     "punch": "wBEDROOM",
+     "who": {
+      "it": {
+       "at": [
+        1.15,
+        1.0
+       ],
+       "do": "nod",
+       "mood": "smug",
+       "then": [
+        [
+         "happy",
+         "wBEDROOM"
+        ]
+       ],
+       "look": {
+        "0": "left",
+        "wBEDROOM": "cam"
+       }
+      }
+     },
+     "items": {
+      "trunk": {
+       "path": [
+        [
+         0,
+         [
+          -1.35,
+          0,
+          0.9
+         ],
+         {
+          "s": 0.85
+         }
+        ]
+       ]
+      },
+      "mona": {
+       "path": [
+        [
+         0,
+         [
+          -1.35,
+          1.0,
+          0.75
+         ],
+         {
+          "s": 0.95
+         }
+        ],
+        [
+         "wshe's",
+         [
+          -1.35,
+          2.35,
+          0.75
+         ],
+         {
+          "d": 0.4,
+          "s": 0.95
+         }
+        ]
+       ]
+      }
+     },
+     "i": 3
+    }
+   ]
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.22,
+  "gap_before": {
+   "0": 0.06,
+   "1": 0.1,
+   "2": 0.12,
+   "3": 0.14
+  },
+  "tail": 0.45,
+  "ev": {},
+  "fx": [
+   [
+    "0.02",
+    "snap",
+    0.6
+   ],
+   [
+    "W(0,3) - .03",
+    "vineboom",
+    0.5
+   ],
+   [
+    "W(0,6) - .03",
+    "sparkle",
+    0.4
+   ],
+   [
+    "S(1) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(1) - .08",
+    "r_gasp",
+    0.45
+   ],
+   [
+    "E(1) - .05",
+    "siren",
+    0.35
+   ],
+   [
+    "S(2) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(2) - .05",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(2,4) - .03",
+    "r_what",
+    0.5
+   ],
+   [
+    "S(3) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(3,5) - .05",
+    "boing",
+    0.45
+   ],
+   [
+    "E(3)",
+    "laugh",
+    0.35
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.1,
+   "duck": 0.038,
+   "flat_level": 0.085,
+   "mutes": []
+  }
+ }
+}

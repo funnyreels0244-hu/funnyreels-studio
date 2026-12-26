@@ -1,0 +1,306 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "_kit",
+  "story": {
+   "cast": {
+    "uk": {
+     "flag": "uk",
+     "fit": [
+      "shades",
+      "tache"
+     ]
+    },
+    "uk2": {
+     "flag": "uk",
+     "fit": [
+      "tophat"
+     ]
+    },
+    "cn": {
+     "flag": "cn"
+    }
+   },
+   "sets": {
+    "tea": [
+     "teahill",
+     {}
+    ],
+    "teago": [
+     "teahill",
+     {
+      "run": 9
+     }
+    ]
+   },
+   "items": {
+    "teaplant": {},
+    "tp2": {
+     "make": "teaplant"
+    },
+    "teapile": {
+     "w": 2.4
+    }
+   },
+   "shots": [
+    {
+     "set": "tea",
+     "cam": [
+      "two",
+      {
+       "d": 18.5,
+       "pivot": [
+        0,
+        2.5,
+        0.3
+       ]
+      }
+     ],
+     "push": 0.88,
+     "punch": "wTEA",
+     "who": {
+      "uk": {
+       "at": [
+        1.0,
+        1.4
+       ],
+       "from": [
+        -0.3,
+        1.4
+       ],
+       "d": 1.8,
+       "do": "run",
+       "mood": "smug",
+       "look": "cam"
+      },
+      "cn": {
+       "at": [
+        -1.5,
+        0.2
+       ],
+       "mood": "idle",
+       "then": [
+        [
+         "shock",
+         "wCHINA'S"
+        ]
+       ],
+       "look": "right"
+      }
+     },
+     "items": {
+      "teaplant": {
+       "path": [
+        [
+         0,
+         "uk.top",
+         {
+          "dy": -0.22
+         }
+        ]
+       ]
+      },
+      "tp2": {
+       "path": [
+        [
+         0,
+         "uk.top",
+         {
+          "dy": 0.95,
+          "s": 0.85
+         }
+        ]
+       ]
+      }
+     },
+     "i": 0
+    },
+    {
+     "set": "tea",
+     "cam": [
+      "close cn",
+      {
+       "d": 9.6
+      }
+     ],
+     "punch": "s",
+     "zoom": 1.05,
+     "who": {
+      "cn": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "rage",
+       "mood": "fury",
+       "look": "right"
+      }
+     },
+     "i": 1
+    },
+    {
+     "set": "tea",
+     "cam": [
+      "close uk",
+      {
+       "d": 10.2
+      }
+     ],
+     "punch": "wLOCAL",
+     "who": {
+      "uk": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "shake",
+       "mood": "nervous",
+       "look": "cam"
+      }
+     },
+     "items": {
+      "teaplant": {
+       "path": [
+        [
+         0,
+         "uk.top",
+         {
+          "dy": -0.15,
+          "s": 0.9
+         }
+        ]
+       ]
+      }
+     },
+     "i": 2
+    },
+    {
+     "set": "teago",
+     "whip": 1,
+     "cam": [
+      "wide",
+      {
+       "d": 20,
+       "pivot": [
+        0,
+        2.2,
+        0.3
+       ]
+      }
+     ],
+     "push": 0.9,
+     "punch": "wTHOUSAND",
+     "who": {
+      "uk2": {
+       "at": [
+        1.55,
+        1.4
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "laugh",
+       "look": "cam"
+      },
+      "cn": {
+       "at": [
+        -1.95,
+        0.9
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      }
+     },
+     "items": {
+      "teapile": {
+       "path": [
+        [
+         0,
+         [
+          -0.25,
+          0,
+          0.5
+         ],
+         {
+          "s": 0.8
+         }
+        ]
+       ]
+      }
+     },
+     "i": 3
+    }
+   ]
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.22,
+  "gap_before": {
+   "0": 0.06,
+   "1": 0.06,
+   "2": 0.16,
+   "3": 0.12
+  },
+  "tail": 0.4,
+  "ev": {},
+  "fx": [
+   [
+    "0.02",
+    "snap",
+    0.6
+   ],
+   [
+    "W(0,2) - .03",
+    "vineboom",
+    0.5
+   ],
+   [
+    "S(1) - .05",
+    "scratch",
+    0.5
+   ],
+   [
+    "W(2,1) - .03",
+    "ding",
+    0.4
+   ],
+   [
+    "S(3) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(3) - .05",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(3,2) - .03",
+    "boom",
+    0.45
+   ],
+   [
+    "E(3) - .1",
+    "r_gasp",
+    0.4
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.1,
+   "duck": 0.038,
+   "flat_level": 0.085,
+   "mutes": []
+  }
+ }
+}

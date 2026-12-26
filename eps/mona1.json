@@ -1,0 +1,85 @@
+{
+ "title": "HE STOLE THE MONA LISA",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 31
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "it": {
+   "ref": "us",
+   "flag": "it",
+   "name": ""
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "",
+   "kokoro": [
+    {
+     "am_fenrir": 0.5,
+     "am_puck": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "es": {
+   "ref": "us",
+   "flag": "es",
+   "name": ""
+  },
+  "c1": {
+   "ref": "us",
+   "flag": "fr",
+   "name": ""
+  },
+  "c2": {
+   "ref": "us",
+   "flag": "fr",
+   "name": ""
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "test",
+  "instagram": "test",
+  "tiktok": "test"
+ },
+ "yt_title": "He Stole the Mona Lisa",
+ "first_comment": "x",
+ "facts": [
+  "Peruggia walked out of the Louvre with it (Smithsonian, NPR, History.com)",
+  "nobody noticed for over a day: 26 to 28 hours (Smithsonian, NPR)",
+  "Picasso was brought in and questioned, then cleared (History.com, NPR)",
+  "it sat in his room in Paris, in a trunk, for over two years (NPR, History.com)"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just STOLE the MONA LISA.",
+   "tts": "This guy just stole the mona lisa."
+  },
+  {
+   "who": "fr",
+   "text": "WHERE IS SHE?!",
+   "tts": "where is she?!"
+  },
+  {
+   "who": "n",
+   "text": "So the cops grab PICASSO.",
+   "tts": "So the cops grab picasso."
+  },
+  {
+   "who": "n",
+   "text": "But she's in this guy's BEDROOM.",
+   "tts": "But she's in this guy's bedroom."
+  }
+ ]
+}
