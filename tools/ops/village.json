@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T05:03:56Z",
+ "updated": "2026-12-26T05:24:58Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -233,17 +233,17 @@
    "reply_to_mayor": "Next 72 hours: 1 booked video has a bad spot (fix ready), 1 has a wrong series label (Sunday)."
   },
   "backup": {
-   "at": "2026-12-26T02:50:38Z",
-   "plain": "A fixed copy of Saturday's Swiss video is ready: his mouth now shows on the last line. Asem has to pick which one goes out.",
-   "doing": "Next check 12:22 AM ET. At 3:22 AM: are the Eiffel Tower and Swiss uploads really on YouTube?",
-   "last": "Critic's alarm handled: the map hid the captain's mouth at the end of the Swiss video. Fixed copy made and compared with the booked one: same until 65.4 s, then the map sits lower. Nothing swapped. 9:22 PM check. Opened tonight: our YouTube page (3 Shorts, once each), Instagram's own list (2 reels, once each) and the TikTok (plays, 66 s, AI label on). Posting queue refreshed from Buffer 9:26 PM: 20 scheduled, no errors on them, nothing changed since 9:04 PM. Not verified: Saturday's plates on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM. No new mistakes recorded.",
-   "needs_asem": "1) Did you say yes to the Swiss video \"He Invaded a Country by Accident\"? It goes out Sat 10 AM on YouTube and noon on TikTok. If not, tell Claude to stop it. A copy with the ending fixed is ready: use that one instead? 2) TikTok is empty on Dec 27, 29 and 30. 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off. Swap it or keep it?",
+   "at": "2026-12-26T05:24:58Z",
+   "plain": "Everything is running. Saturday's Swiss video still needs Asem's yes: use the corrected copy, keep the booked one, or stop it.",
+   "doing": "Next check 3:22 AM ET: did the Swiss and Eiffel Tower uploads really work on YouTube?",
+   "last": "12:22 AM check. Nothing was due yet today. All of Friday's YouTube and Instagram posts seen live, once each. Posting queue read from Buffer at 12:21 AM: no errors. Every job's last run succeeded. Corrected one wrong note: the corrected Swiss copy shows our new YouTube name, so the name is no reason to skip it. Not verified: Saturday's old plates video on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM.",
+   "needs_asem": "1) Swiss video, Sat 10 AM YouTube and noon TikTok: corrected copy, booked copy, or stop? Best answered before 3:14 AM, when it uploads to YouTube. 2) TikTok is empty Dec 27, 29 and 30: new single stories or skip? 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off: keep or swap?",
    "screen": [
-    "Fri: 3 YouTube, 2 Instagram, 1 TikTok, all out",
-    "Sat 10 AM and noon, Swiss video: your yes isn't written down",
-    "Swiss video: fixed copy is ready, needs your OK to swap",
+    "Friday: YouTube 3 and Instagram 2 seen live, once each",
+    "Sat 10 AM and noon, Swiss video: waiting for Asem's answer",
     "Sat noon and 1:15 PM, heist part 2: booked, no error",
-    "Sat 6 PM Eiffel Tower: booked on TikTok and Instagram, YouTube upload about 3:14 AM",
+    "Sat 6 PM, Eiffel Tower: booked on TikTok and Instagram, YouTube upload about 3:14 AM",
+    "Sat 6 PM, old plates video: not verified, comes off after the Eiffel upload",
     "TikTok: empty Sunday, Dec 29 and 30"
    ]
   },
