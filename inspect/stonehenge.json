@@ -1,0 +1,603 @@
+{
+ "slug": "stonehenge",
+ "seconds": 63.1,
+ "passed": false,
+ "skills": {
+  "words": "fail",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "story",
+   "from": 10.2,
+   "to": 14.5,
+   "line": 3,
+   "problem": "people may swipe here (65%): Bro starts with Meet Cecil and a law lesson before second 10, total snooze",
+   "fix": "Meet Cecil. A rich guy buying chairs.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 11.5,
+   "to": 11.5,
+   "line": null,
+   "problem": "The sign on the house says 'HOME SWEET HOME', but the 'E' in 'HOME' is cut off at the edge of the sign.",
+   "fix": "Adjust the text to fit completely within the sign.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 12.0,
+   "to": 12.0,
+   "line": null,
+   "problem": "The house sign 'HOME SWEET HOME' is partially cut off at the right edge.",
+   "fix": "Reposition or scale down the text so it is fully visible.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 12.5,
+   "to": 14.5,
+   "line": null,
+   "problem": "The 'HOME SWEET HOME' sign is repeatedly cut off on the right edge across multiple frames.",
+   "fix": "Fix the sign graphic to keep the text within bounds.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 18.7,
+   "to": 19.2,
+   "line": 6,
+   "problem": "THE AUCTIONEER doesn't sound like The Auctioneer here. A blind listener heard: american",
+   "fix": "new THE AUCTIONEER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 25.2,
+   "to": 27.3,
+   "line": 9,
+   "problem": "THE AUCTIONEER doesn't sound like The Auctioneer here. A blind listener heard: american",
+   "fix": "new THE AUCTIONEER voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 30.9,
+   "to": 31.5,
+   "line": 11,
+   "problem": "the voice says it unclearly: \"...sixty-six hundred.\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 49.0,
+   "to": 49.0,
+   "line": null,
+   "problem": "An extra countryball abruptly pops up in the middle without entering from the side.",
+   "fix": "Add proper entry animation or remove the extra character.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 52.1,
+   "to": 55.3,
+   "line": 20,
+   "problem": "people may swipe here (40%): Too much boring backstory about chipping pieces and giving it away",
+   "fix": "Three years later, he gave it away!",
+   "blocks": true
+  },
+  {
+   "skill": "words",
+   "from": 58.7,
+   "to": 59.7,
+   "line": 23,
+   "problem": "the voice says it unclearly: \"sir Cecil.\"",
+   "fix": "re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 10.2,
+   "to": 14.5,
+   "line": 3,
+   "problem": "doesn't make sense: Introduces a random name Cecil when we just want to see the rocks",
+   "fix": "rewrite this line",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "n": {
+   "name": "",
+   "lines": 16,
+   "recognised": 1.0,
+   "accent": 9.8,
+   "human": 9.0
+  },
+  "ma": {
+   "name": "MARY",
+   "lines": 4,
+   "recognised": 0.75,
+   "accent": 9.6,
+   "human": 9.0
+  },
+  "au": {
+   "name": "THE AUCTIONEER",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 9.0
+  },
+  "ce": {
+   "name": "CECIL",
+   "lines": 3,
+   "recognised": 0.67,
+   "accent": 9.7,
+   "human": 9.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "n",
+   "text": "This guy went out to buy CHAIRS. He came home with STONEHENGE.",
+   "t0": 0.0,
+   "t1": 3.52,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 1,
+   "who": "ma",
+   "text": "Where are my CHAIRS?",
+   "t0": 3.68,
+   "t1": 4.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "n",
+   "text": "The STONEHENGE part is totally REAL. And how he gets OUT of it is even BETTER.",
+   "t0": 5.06,
+   "t1": 9.6,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "n",
+   "text": "Meet CECIL. A rich LAWYER. The story goes, his wife sends him to an AUCTION.",
+   "t0": 10.16,
+   "t1": 14.5,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "ma",
+   "text": "JUST chairs, Cecil.",
+   "t0": 15.04,
+   "t1": 15.88,
+   "heard": 1.0,
+   "wer": 0.33,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "n",
+   "text": "Then comes lot number FIFTEEN.",
+   "t0": 16.56,
+   "t1": 17.98,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "au",
+   "text": "STONEHENGE!",
+   "t0": 18.68,
+   "t1": 19.2,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 7,
+   "who": "n",
+   "text": "YES. THE Stonehenge. One family just... OWNED it.",
+   "t0": 19.64,
+   "t1": 22.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "n",
+   "text": "The bids get STUCK at SIX thousand pounds.",
+   "t0": 22.68,
+   "t1": 24.7,
+   "heard": 0.88,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 9,
+   "who": "au",
+   "text": "ONLY six thousand?! For STONEHENGE?!",
+   "t0": 25.2,
+   "t1": 27.32,
+   "heard": 0.8,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "n",
+   "text": "And Cecil, who had ZERO plans to buy it...",
+   "t0": 27.9,
+   "t1": 30.22,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "ce",
+   "text": "...SIXTY-SIX hundred.",
+   "t0": 30.86,
+   "t1": 31.48,
+   "heard": 0.67,
+   "wer": 1.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "n",
+   "text": "It's SOLD!",
+   "t0": 32.08,
+   "t1": 32.54,
+   "heard": 0.67,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 13,
+   "who": "n",
+   "text": "He just spent a FORTUNE. On a WHIM.",
+   "t0": 33.16,
+   "t1": 34.96,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 14,
+   "who": "n",
+   "text": "His REASON? A LOCAL guy should own it. That's IT.",
+   "t0": 35.58,
+   "t1": 38.14,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 15,
+   "who": "n",
+   "text": "It's about a MILLION dollars in today's money. For ROCKS.",
+   "t0": 38.58,
+   "t1": 41.52,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 16,
+   "who": "n",
+   "text": "And MARY is not HAPPY.",
+   "t0": 42.28,
+   "t1": 43.32,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 17,
+   "who": "ma",
+   "text": "Where do I SIT?",
+   "t0": 43.78,
+   "t1": 44.4,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "ce",
+   "text": "On... HISTORY?",
+   "t0": 45.04,
+   "t1": 45.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 19,
+   "who": "n",
+   "text": "You can't SIT on it. You can't LIVE in it. And tourists had been CHIPPING pieces off for years.",
+   "t0": 46.48,
+   "t1": 51.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "n",
+   "text": "So three years LATER, he gives it AWAY. To the whole COUNTRY.",
+   "t0": 52.08,
+   "t1": 55.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "n",
+   "text": "And LOCALS get in FREE.",
+   "t0": 55.8,
+   "t1": 56.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 9.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 22,
+   "who": "n",
+   "text": "And for THAT, they make him a SIR.",
+   "t0": 57.42,
+   "t1": 58.68,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.0,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "ce",
+   "text": "SIR Cecil.",
+   "t0": 58.68,
+   "t1": 59.74,
+   "heard": 1.0,
+   "wer": 1.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 24,
+   "who": "ma",
+   "text": "SIR Cecil... where are my CHAIRS?",
+   "t0": 59.74,
+   "t1": 62.16,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 9.0,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.0,
+ "model": "gemini-3.5-flash-lite"
+}
