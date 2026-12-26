@@ -12,3 +12,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - Never call another worker's warning false without proof.
 - For YouTube always use the account named funnyreels. The default account is a different channel.
 - Follow the newest order from Asem, not an old routine.
+
+
+## Lesson (added by Mayor 2026-12-26, comments-20261225-2)
+Twice on Dec 25 you checked an old private copy instead of the video that went public. Always take today's video id from postqueue.json or the youtube worker's village screen.
