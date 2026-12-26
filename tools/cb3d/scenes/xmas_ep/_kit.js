@@ -34,7 +34,7 @@ export default {
   after() {}, bubble() { return {}; },
   overlay(t, s, c, sh) {
     const h = sh.k; for (const f of h.over2d || []) if (OVER[f[0]]) OVER[f[0]](t, h, ...f.slice(1));
-    for (const [txt, at, o = {}] of h.stamp || []) { const a = tm(at, h.i), b = Math.min(o.until ? tm(o.until, h.i) : INF, h.t1 - 0.04); if (t > a && t < b) K.stamp(txt, t, a, { y: 330, size: 128, rot: -4, sub: o.sub, col: o.col || '#FFD23F', ...(o.size ? { size: o.size } : {}) }); }
+    for (const [txt, at, o = {}] of h.stamp || []) { const a = tm(at, h.i), b = Math.min(o.until ? tm(o.until, h.i) : INF, h.t1 - 0.04); if (t > a && t < b) K.stamp(txt, t, a, { y: o.y ?? 330, size: 128, rot: o.rot ?? -4, sub: o.sub, col: o.col || '#FFD23F', ...(o.size ? { size: o.size } : {}), ...(o.x ? { x: o.x } : {}) }); }
     for (const [txt, at, x, y, o = {}] of h.pow || []) { const a = tm(at, h.i); K.burst(x, y, (t - a) / 0.55, txt, { s: o.s || 1.2 }); }
     if (h.chip) { const a = clamp((t - h.t0) / 0.15) * (1 - smooth(h.t1 - 0.12, h.t1, t)); K.chip(h.chip, 540, 300, { size: 58, a }); } },
 };

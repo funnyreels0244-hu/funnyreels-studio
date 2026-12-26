@@ -1,0 +1,343 @@
+{
+ "title": "HE SOLD THE BROOKLYN BRIDGE",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 43
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_michael": 0.6,
+     "am_puck": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "bu": {
+   "ref": "us",
+   "flag": "de",
+   "name": "",
+   "kokoro": [
+    {
+     "am_liam": 0.5,
+     "am_echo": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "co": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_adam": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "pk": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_michael": 0.6,
+     "am_puck": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "b2": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "",
+   "kokoro": [
+    {
+     "am_fenrir": 0.5,
+     "am_eric": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "b3": {
+   "ref": "us",
+   "flag": "it",
+   "name": ""
+  },
+  "b4": {
+   "ref": "us",
+   "flag": "pl",
+   "name": ""
+  },
+  "li": {
+   "ref": "us",
+   "flag": "lib",
+   "name": "",
+   "kokoro": [
+    {
+     "af_sarah": 0.6,
+     "af_bella": 0.4
+    },
+    "en-us",
+    "f"
+   ]
+  },
+  "pj": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_michael": 0.6,
+     "am_puck": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "p2": {
+   "ref": "us",
+   "flag": "us",
+   "name": ""
+  },
+  "p3": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_michael": 0.6,
+     "am_puck": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "sh": {
+   "ref": "us",
+   "flag": "us",
+   "name": ""
+  },
+  "s2": {
+   "ref": "us",
+   "flag": "us",
+   "name": ""
+  },
+  "gu": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_adam": 0.55,
+     "am_liam": 0.45
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "g2": {
+   "ref": "us",
+   "flag": "us",
+   "name": ""
+  },
+  "i1": {
+   "ref": "us",
+   "flag": "de",
+   "name": ""
+  },
+  "i2": {
+   "ref": "us",
+   "flag": "it",
+   "name": ""
+  },
+  "ju": {
+   "ref": "us",
+   "flag": "us",
+   "name": "",
+   "kokoro": [
+    {
+     "am_onyx": 0.6,
+     "am_santa": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "george parker sold the brooklyn bridge again and again, walked out of jail on new year's day in the sheriff's coat, and got life over a 150 dollar check\nai voices\n#countryballs #brooklynbridge #shorts",
+  "instagram": "new year's day, about 1908. george parker puts on the sheriff's hat and coat and walks right out of a brooklyn jail. he's the guy who kept selling the brooklyn bridge\nai voices\n#countryballs #brooklynbridge #newyork",
+  "tiktok": "he said he sold the brooklyn bridge twice a week. then he walked out of jail in the sheriff's coat. ai voices #countryballs #brooklynbridge #newyork #storytime"
+ },
+ "yt_title": "He Sold the Brooklyn Bridge. Twice a Week.",
+ "first_comment": "would you buy a bridge, yes or no?",
+ "facts": [
+  "George C. Parker claimed he sold the bridge twice a week for years (Grunge citing Brooklyn Daily Eagle; racingnelliebly; Irish Central). We say 'he says'",
+  "police had to stop or remove buyers putting up toll booths, several times (racingnelliebly quoting Carl Sifakis; Wikipedia; Grunge citing NY Times; Irish Central)",
+  "real offices, forged papers (Wikipedia, Irish Central, theirishmob)",
+  "price: anywhere from 50 to 50,000 dollars (Untapped New York, History Collection; Upworthy says 75 to 50,000). The hat is our joke",
+  "also 'sold' the Statue of Liberty and the Metropolitan Museum of Art (Wikipedia, Irish Central, Untapped New York)",
+  "Grant's Tomb, posing as Grant's grandson (Wikipedia, Irish Central, Grunge, racingnelliebly)",
+  "New Year's Day about 1908: walked out of Raymond Street Jail in the sheriff's overcoat and hat, a guard saluted, Happy New Year (Brooklyn Daily Eagle 1928 clipping via racingnelliebly; Grunge); the sheriff had just come in from the cold and left them there (Wikipedia, Irish Central)",
+  "life in Sing Sing, Dec 17 1928, for cashing a worthless 150 dollar check (racingnelliebly from the Eagle; CrimeReads); fourth conviction = life under the Baumes law (Wikipedia)",
+  "guards and prisoners loved his stories (Irish Central, racingnelliebly, theirishmob)",
+  "'I have a bridge to sell you' is credited to him (Wikipedia, Irish Central); we only say people still say it"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy's SELLING the Brooklyn BRIDGE.",
+   "tts": "This guy's selling the Brooklyn bridge."
+  },
+  {
+   "who": "bu",
+   "text": "I'll TAKE it!",
+   "tts": "i'll take it!"
+  },
+  {
+   "who": "n",
+   "text": "It's not HIS.",
+   "tts": "It's not his."
+  },
+  {
+   "who": "n",
+   "text": "So now this guy's building a TOLL booth.",
+   "tts": "So now this guy's building a toll booth."
+  },
+  {
+   "who": "co",
+   "text": "What are you DOING?",
+   "tts": "What are you doing?"
+  },
+  {
+   "who": "bu",
+   "text": "I OWN it.",
+   "tts": "I own it."
+  },
+  {
+   "who": "n",
+   "text": "The cops drag him OFF. And here comes ANOTHER owner.",
+   "tts": "The cops drag him off. And here comes another owner."
+  },
+  {
+   "who": "b2",
+   "text": "Oh nice. FREE toll booth!",
+   "tts": "Oh nice. free toll booth!"
+  },
+  {
+   "who": "n",
+   "text": "The seller is PARKER. He says he sells that bridge TWICE a WEEK. For YEARS.",
+   "tts": "The seller is parker. He says he sells that bridge twice a week. For years."
+  },
+  {
+   "who": "n",
+   "text": "The PRICE? Fifty bucks. Nice HAT? Fifty THOUSAND.",
+   "tts": "The price? Fifty bucks. Nice hat? Fifty thousand."
+  },
+  {
+   "who": "b2",
+   "text": "Worth it.",
+   "tts": "Worth it."
+  },
+  {
+   "who": "n",
+   "text": "He's got an OFFICE. He's got PAPERS. The OFFICE is real.",
+   "tts": "He's got an office. He's got papers. The office is real."
+  },
+  {
+   "who": "n",
+   "text": "And he doesn't stop THERE. He sells a MUSEUM. He sells the Statue of LIBERTY.",
+   "tts": "And he doesn't stop there. He sells a museum. He sells the Statue of liberty."
+  },
+  {
+   "who": "li",
+   "text": "EXCUSE me?",
+   "tts": "excuse me?"
+  },
+  {
+   "who": "n",
+   "text": "He sells a president's TOMB. He says it's his GRANDPA'S.",
+   "tts": "He sells a president's tomb. He says it's his grandpa's."
+  },
+  {
+   "who": "pk",
+   "text": "I miss him.",
+   "tts": "I miss him."
+  },
+  {
+   "who": "n",
+   "text": "He lands in JAIL. And on New Year's DAY, he finds the sheriff's COAT.",
+   "tts": "He lands in jail. And on New Year's day, he finds the sheriff's coat."
+  },
+  {
+   "who": "n",
+   "text": "So he puts it ON. And the HAT. And walks right OUT.",
+   "tts": "So he puts it on. And the hat. And walks right out."
+  },
+  {
+   "who": "gu",
+   "text": "Happy New YEAR, sir!",
+   "tts": "Happy New year, sir!"
+  },
+  {
+   "who": "p3",
+   "text": "Happy New YEAR!",
+   "tts": "Happy New year!"
+  },
+  {
+   "who": "n",
+   "text": "He goes right BACK to selling. So what finally GETS him? The BRIDGE? Nope.",
+   "tts": "He goes right back to selling. So what finally gets him? The bridge? Nope."
+  },
+  {
+   "who": "n",
+   "text": "A bad CHECK. For a hundred and fifty BUCKS.",
+   "tts": "A bad check. For a hundred and fifty bucks."
+  },
+  {
+   "who": "ju",
+   "text": "Strike FOUR! LIFE!",
+   "tts": "Strike four! life!"
+  },
+  {
+   "who": "n",
+   "text": "And in prison? Everybody LOVES him. Even the GUARDS.",
+   "tts": "And in prison? Everybody loves him. Even the guards."
+  },
+  {
+   "who": "gu",
+   "text": "Tell the BRIDGE one again!",
+   "tts": "Tell the bridge one again!"
+  },
+  {
+   "who": "n",
+   "text": "And people STILL say it.",
+   "tts": "And people still say it."
+  },
+  {
+   "who": "pk",
+   "text": "I've got a BRIDGE to sell you.",
+   "tts": "i've got a bridge to sell you."
+  }
+ ]
+}

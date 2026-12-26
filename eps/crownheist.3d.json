@@ -1,0 +1,2913 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "_kit",
+  "story": {
+   "cast": {
+    "ie": {
+     "flag": "ie",
+     "fit": [
+      "tache"
+     ]
+    },
+    "ki": {
+     "flag": "en",
+     "fit": [
+      "cape"
+     ]
+    },
+    "kc": {
+     "flag": "en",
+     "fit": [
+      "cape",
+      "crown"
+     ]
+    },
+    "g1": {
+     "flag": "en",
+     "fit": [
+      "helmet"
+     ],
+     "R": 0.88
+    },
+    "g2": {
+     "flag": "en",
+     "fit": [
+      "helmet"
+     ],
+     "R": 0.88
+    },
+    "bp": {
+     "flag": "ie",
+     "fit": [
+      "tache",
+      "parson"
+     ]
+    },
+    "wi": {
+     "flag": "en",
+     "fit": [
+      "bow"
+     ]
+    },
+    "og": {
+     "flag": "en",
+     "fit": [
+      "gray",
+      "glasses"
+     ]
+    },
+    "ot": {
+     "flag": "en",
+     "fit": [
+      "gray",
+      "glasses",
+      "rope"
+     ]
+    },
+    "ne": {
+     "flag": "ie",
+     "fit": [
+      [
+       "tie",
+       3108818
+      ]
+     ],
+     "R": 0.88
+    },
+    "da": {
+     "flag": "en",
+     "fit": [
+      [
+       "bow",
+       16039722
+      ]
+     ],
+     "R": 0.88
+    },
+    "sa": {
+     "flag": "ie",
+     "fit": [
+      "bandana"
+     ],
+     "R": 0.92
+    },
+    "pa": {
+     "flag": "ie",
+     "fit": [
+      "pants"
+     ],
+     "R": 0.98
+    },
+    "so": {
+     "flag": "en",
+     "fit": [
+      "helmet"
+     ]
+    },
+    "c1": {
+     "flag": "en",
+     "fit": [
+      [
+       "hat",
+       "bowler"
+      ]
+     ]
+    },
+    "c2": {
+     "flag": "en",
+     "fit": [
+      "glasses"
+     ]
+    }
+   },
+   "sets": {
+    "tow": [
+     "tower",
+     {}
+    ],
+    "towr": [
+     "tower",
+     {
+      "table": 0
+     }
+    ],
+    "pal": [
+     "museum",
+     {
+      "hole": false,
+      "wall": "#7a2a5a",
+      "stripe": "#843162",
+      "base": "#3f1430"
+     }
+    ],
+    "up": [
+     "parlor",
+     {}
+    ],
+    "jail": [
+     "jail",
+     {}
+    ],
+    "land": [
+     "outdoors",
+     {
+      "sky": [
+       "#4fa6e6",
+       "#bfe4f7",
+       "#f3efe0"
+      ],
+      "ground": 7320410,
+      "speck": 6266956,
+      "dress": [
+       [
+        "hedge",
+        -3.2,
+        0,
+        -3.4
+       ],
+       [
+        "hedge",
+        3.4,
+        0,
+        -5.2
+       ]
+      ]
+     }
+    ],
+    "grv": [
+     "grave",
+     {}
+    ]
+   },
+   "items": {
+    "crown": {
+     "make": "crownI"
+    },
+    "flat": {
+     "make": [
+      "crownI",
+      {
+       "flat": 1
+      }
+     ]
+    },
+    "mal": {
+     "make": "mallet"
+    },
+    "bag": {
+     "make": "sack"
+    },
+    "deed": {
+     "make": [
+      "sign",
+      [
+       "FREE LAND"
+      ],
+      2.1,
+      1.2,
+      {
+       "fg": "#2f7a3f",
+       "bg": "#fffdf2"
+      }
+     ]
+    },
+    "gift": {
+     "make": "gift"
+    },
+    "scW": {
+     "make": [
+      "scepter",
+      {}
+     ],
+     "w": 1.2
+    },
+    "sc1": {
+     "make": [
+      "scepter",
+      {
+       "half": 1
+      }
+     ]
+    },
+    "sc2": {
+     "make": [
+      "scepter",
+      {
+       "half": 2
+      }
+     ]
+    },
+    "saw": {},
+    "orb": {},
+    "lump": {},
+    "case": {
+     "make": "suitcase"
+    },
+    "p100": {
+     "make": [
+      "sign",
+      [
+       "\u00a3100,000"
+      ],
+      2.4,
+      1.0,
+      {
+       "fg": "#1f8f4a",
+       "bg": "#fffdf2"
+      }
+     ],
+     "w": 1.6
+    },
+    "p6": {
+     "make": [
+      "sign",
+      [
+       "\u00a36,000"
+      ],
+      2.0,
+      1.0,
+      {
+       "fg": "#c8202c",
+       "bg": "#fffdf2"
+      }
+     ],
+     "w": 1.4
+    },
+    "cash": {
+     "make": "money"
+    },
+    "stone": {
+     "make": [
+      "gravestone",
+      "BLOOD",
+      "1680"
+     ]
+    },
+    "dirt": {},
+    "shov": {
+     "make": "shovel"
+    },
+    "box": {
+     "make": [
+      "coffin",
+      {
+       "open": 1
+      }
+     ],
+     "w": 2.2
+    }
+   },
+   "shots": [
+    {
+     "set": "towr",
+     "cam": [
+      "two",
+      {
+       "d": 18.5,
+       "pivot": [
+        0,
+        2.4,
+        0.3
+       ]
+      }
+     ],
+     "push": 0.88,
+     "punch": "wCROWN",
+     "who": {
+      "ie": {
+       "at": [
+        1.3,
+        1.4
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "smug",
+       "look": "cam"
+      },
+      "ki": {
+       "at": [
+        -1.35,
+        0.5
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      },
+      "g1": {
+       "at": [
+        -2.9,
+        -1.0
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "shock",
+       "look": "right"
+      }
+     },
+     "items": {
+      "crown": {
+       "run": 1,
+       "wob": 0.14,
+       "path": [
+        [
+         0,
+         [
+          1.3,
+          2.5,
+          1.4
+         ],
+         {
+          "s": 1.1
+         }
+        ]
+       ]
+      }
+     },
+     "i": 0
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "close ki",
+      {
+       "d": 9.6
+      }
+     ],
+     "punch": "s",
+     "zoom": 1.06,
+     "who": {
+      "ki": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "rage",
+       "mood": "fury",
+       "look": "cam"
+      }
+     },
+     "over2d": [
+      [
+       "zoom",
+       "s"
+      ]
+     ],
+     "i": 1
+    },
+    {
+     "set": "tow",
+     "whip": 1,
+     "cam": [
+      "two",
+      {
+       "d": 17.5,
+       "pivot": [
+        -0.15,
+        2.1,
+        0.6
+       ]
+      }
+     ],
+     "push": 0.88,
+     "punch": "wSMASHES",
+     "who": {
+      "ie": {
+       "at": [
+        -1.7,
+        0.7
+       ],
+       "mood": "nervous",
+       "look": "right",
+       "then": [
+        [
+         "fury",
+         "wSo"
+        ]
+       ]
+      }
+     },
+     "items": {
+      "bag": {
+       "path": [
+        [
+         0,
+         [
+          0.1,
+          0,
+          -0.6
+         ],
+         {
+          "s": 0.9
+         }
+        ]
+       ]
+      },
+      "crown": {
+       "until": "wSMASHES",
+       "path": [
+        [
+         0,
+         [
+          1.05,
+          0,
+          1.4
+         ],
+         {
+          "s": 1.15
+         }
+        ]
+       ]
+      },
+      "flat": {
+       "from": "wSMASHES",
+       "path": [
+        [
+         0,
+         [
+          1.05,
+          0,
+          1.4
+         ],
+         {
+          "s": 1.15
+         }
+        ]
+       ]
+      },
+      "mal": {
+       "path": [
+        [
+         0,
+         [
+          -0.1,
+          0.9,
+          1.6
+         ],
+         {
+          "s": 1.1,
+          "rot": 0.5
+         }
+        ],
+        [
+         "wSo",
+         [
+          -0.2,
+          2.1,
+          1.6
+         ],
+         {
+          "d": 0.25,
+          "rot": 0.9,
+          "s": 1.1
+         }
+        ],
+        [
+         "wSMASHES-.08",
+         [
+          0.05,
+          0.35,
+          1.6
+         ],
+         {
+          "d": 0.1,
+          "rot": -1.1,
+          "s": 1.1
+         }
+        ]
+       ]
+      }
+     },
+     "puffs": [
+      [
+       "smoke",
+       "wSMASHES",
+       [
+        1.05,
+        0.4,
+        1.6
+       ],
+       {
+        "n": 12,
+        "s": 0.3,
+        "spread": 1.0
+       }
+      ]
+     ],
+     "i": 2
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "two",
+      {
+       "d": 14.5,
+       "pivot": [
+        0,
+        2.1,
+        0.3
+       ]
+      }
+     ],
+     "punch": "wCAUGHT",
+     "who": {
+      "ie": {
+       "at": [
+        0,
+        1.3
+       ],
+       "do": "shake",
+       "mood": "shock",
+       "look": "cam"
+      },
+      "g1": {
+       "at": [
+        -1.6,
+        0.8
+       ],
+       "from": [
+        -4.5,
+        0.8
+       ],
+       "d": 0.4,
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      },
+      "g2": {
+       "at": [
+        1.6,
+        0.8
+       ],
+       "from": [
+        4.5,
+        0.8
+       ],
+       "d": 0.4,
+       "do": "chase",
+       "dir": -1,
+       "mood": "fury",
+       "look": "left"
+      }
+     },
+     "i": 3
+    },
+    {
+     "set": "pal",
+     "whip": 1,
+     "cam": [
+      "two",
+      {
+       "d": 16,
+       "pivot": [
+        0,
+        2.4,
+        0.4
+       ]
+      }
+     ],
+     "push": 0.86,
+     "punch": "wLAND",
+     "who": {
+      "kc": {
+       "at": [
+        -1.4,
+        0.8
+       ],
+       "mood": "happy",
+       "look": "right",
+       "do": "nod"
+      },
+      "ie": {
+       "at": [
+        1.4,
+        0.9
+       ],
+       "mood": "neutral",
+       "look": "left",
+       "then": [
+        [
+         "shock",
+         "wLAND"
+        ]
+       ]
+      }
+     },
+     "items": {
+      "deed": {
+       "from": "wgives",
+       "still": 1,
+       "path": [
+        [
+         0,
+         [
+          0,
+          -1.5,
+          1.9
+         ]
+        ],
+        [
+         "wLAND-.15",
+         [
+          0,
+          3.7,
+          0.9
+         ],
+         {
+          "d": 0.3
+         }
+        ]
+       ]
+      }
+     },
+     "i": 4
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "close ie",
+      {
+       "d": 10.4
+      }
+     ],
+     "whip": 1,
+     "punch": "wBLOOD",
+     "stamp": [
+      [
+       "BLOOD",
+       "wBLOOD",
+       {
+        "size": 190,
+        "sub": "HIS REAL NAME"
+       }
+      ]
+     ],
+     "who": {
+      "ie": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "nod",
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "i": 5
+    },
+    {
+     "set": "tow",
+     "at": "wAnd",
+     "cam": [
+      "two",
+      {
+       "d": 17,
+       "pivot": [
+        0.45,
+        2.4,
+        0
+       ]
+      }
+     ],
+     "push": 0.88,
+     "punch": "wONE",
+     "who": {
+      "og": {
+       "at": [
+        1.75,
+        0.6
+       ],
+       "do": "nod",
+       "mood": "happy",
+       "look": "cam"
+      }
+     },
+     "items": {
+      "crown": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          1.63,
+          -3.4
+         ],
+         {
+          "s": 1.25
+         }
+        ]
+       ]
+      }
+     },
+     "i": 5
+    },
+    {
+     "set": "tow",
+     "cam": [
+      "two",
+      {
+       "d": 17.5,
+       "pivot": [
+        0,
+        2.4,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.9,
+     "punch": [
+      "w6",
+      "w10"
+     ],
+     "stamp": [
+      [
+       "FAKE",
+       "w6",
+       {
+        "size": 180,
+        "col": "#ff5a4a",
+        "until": "w7"
+       }
+      ],
+      [
+       "FAKE",
+       "w10",
+       {
+        "size": 180,
+        "col": "#ff5a4a"
+       }
+      ]
+     ],
+     "who": {
+      "bp": {
+       "at": [
+        -1.4,
+        1.0
+       ],
+       "do": "walk",
+       "mood": "smug",
+       "look": "cam",
+       "from": [
+        -5,
+        1.0
+       ],
+       "d": 0.9
+      },
+      "wi": {
+       "at": [
+        1.35,
+        1.0
+       ],
+       "do": "walk",
+       "mood": "smug",
+       "look": "cam",
+       "from": [
+        5.2,
+        1.0
+       ],
+       "t": "wWith",
+       "d": 0.5,
+       "wait": 1
+      }
+     },
+     "items": {
+      "crown": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          1.63,
+          -3.4
+         ],
+         {
+          "s": 1.25
+         }
+        ]
+       ]
+      }
+     },
+     "i": 6
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "close wi",
+      {
+       "d": 9.6
+      }
+     ],
+     "punch": "wSTOMACH",
+     "stamp": [
+      [
+       "FAKE",
+       "e",
+       {
+        "size": 180,
+        "col": "#ff5a4a"
+       }
+      ]
+     ],
+     "who": {
+      "wi": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "shake",
+       "mood": "sad",
+       "look": "cam",
+       "then": [
+        [
+         "smug",
+         "e-.05"
+        ]
+       ]
+      }
+     },
+     "i": 7
+    },
+    {
+     "set": "up",
+     "cam": [
+      "two",
+      {
+       "d": 19.5,
+       "pivot": [
+        0,
+        2.4,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.88,
+     "punch": "wFRIENDS",
+     "who": {
+      "og": {
+       "at": [
+        2.2,
+        0.7
+       ],
+       "do": "nod",
+       "mood": "happy",
+       "look": "left"
+      },
+      "bp": {
+       "at": [
+        0,
+        1.2
+       ],
+       "do": "idle",
+       "mood": "happy",
+       "look": "right",
+       "then": [
+        [
+         "laugh",
+         "wFRIENDS"
+        ]
+       ]
+      },
+      "wi": {
+       "at": [
+        -2.2,
+        0.7
+       ],
+       "do": "idle",
+       "mood": "happy",
+       "look": "right"
+      }
+     },
+     "i": 8
+    },
+    {
+     "set": "up",
+     "cam": [
+      "two",
+      {
+       "d": 15,
+       "pivot": [
+        0,
+        2.1,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wGIFTS",
+     "who": {
+      "bp": {
+       "at": [
+        -1.4,
+        1.0
+       ],
+       "do": "nod",
+       "mood": "smug",
+       "look": "right"
+      },
+      "og": {
+       "at": [
+        1.5,
+        0.9
+       ],
+       "do": "idle",
+       "mood": "happy",
+       "look": "left"
+      }
+     },
+     "items": {
+      "gift": {
+       "path": [
+        [
+         0,
+         "bp.R",
+         {
+          "s": 0.95,
+          "dy": -0.6
+         }
+        ],
+        [
+         "wGIFTS",
+         [
+          0.1,
+          0,
+          1.7
+         ],
+         {
+          "d": 0.25,
+          "s": 1.05,
+          "arc": 0.5
+         }
+        ]
+       ]
+      }
+     },
+     "i": 9
+    },
+    {
+     "set": "up",
+     "at": "wEven",
+     "cam": [
+      "two",
+      {
+       "d": 14.5,
+       "pivot": [
+        0,
+        2.0,
+        0.5
+       ]
+      }
+     ],
+     "punch": "wNEPHEW",
+     "who": {
+      "da": {
+       "at": [
+        1.15,
+        1.1
+       ],
+       "do": "idle",
+       "mood": "happy",
+       "look": "left",
+       "then": [
+        [
+         "shock",
+         "wNEPHEW"
+        ]
+       ]
+      },
+      "ne": {
+       "at": [
+        -1.15,
+        1.1
+       ],
+       "do": "nod",
+       "mood": "smug",
+       "look": "right",
+       "from": [
+        -4.6,
+        1.1
+       ],
+       "t": "wHis",
+       "d": 0.35,
+       "wait": 1
+      }
+     },
+     "i": 9
+    },
+    {
+     "set": "up",
+     "cam": [
+      "close ne",
+      {
+       "d": 9.4
+      }
+     ],
+     "punch": "wFAKE",
+     "stamp": [
+      [
+       "FAKE",
+       "wFAKE",
+       {
+        "size": 180,
+        "col": "#ff5a4a"
+       }
+      ]
+     ],
+     "who": {
+      "ne": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "idle",
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "i": 10
+    },
+    {
+     "set": "tow",
+     "cam": [
+      "two",
+      {
+       "d": 17,
+       "pivot": [
+        0,
+        2.3,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.86,
+     "punch": [
+      "wHAMMER",
+      "wTHAT'S"
+     ],
+     "stamp": [
+      [
+       "REAL",
+       "wTHAT'S",
+       {
+        "size": 180,
+        "col": "#8dff9a"
+       }
+      ]
+     ],
+     "who": {
+      "bp": {
+       "at": [
+        -0.8,
+        1.0
+       ],
+       "do": "walk",
+       "mood": "smug",
+       "look": "cam",
+       "from": [
+        -5,
+        1.0
+       ],
+       "d": 0.9
+      }
+     },
+     "items": {
+      "crown": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          1.63,
+          -3.4
+         ],
+         {
+          "s": 1.25
+         }
+        ]
+       ]
+      },
+      "mal": {
+       "path": [
+        [
+         0,
+         [
+          1.05,
+          -2.6,
+          1.2
+         ],
+         {
+          "s": 1.1,
+          "rot": -0.3
+         }
+        ],
+        [
+         "wHAMMER-.1",
+         [
+          1.05,
+          0.95,
+          1.2
+         ],
+         {
+          "d": 0.18,
+          "s": 1.2,
+          "rot": -0.3
+         }
+        ]
+       ]
+      }
+     },
+     "i": 11
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "two",
+      {
+       "d": 15.5,
+       "pivot": [
+        0.05,
+        1.9,
+        0.8
+       ]
+      }
+     ],
+     "punch": "wflat",
+     "puffs": [
+      [
+       "smoke",
+       "wflat",
+       [
+        0.95,
+        0.4,
+        1.6
+       ],
+       {
+        "n": 10,
+        "s": 0.3
+       }
+      ]
+     ],
+     "who": {
+      "bp": {
+       "at": [
+        -1.45,
+        0.6
+       ],
+       "do": "idle",
+       "mood": "fury",
+       "look": "right"
+      }
+     },
+     "items": {
+      "crown": {
+       "until": "wflat",
+       "path": [
+        [
+         0,
+         [
+          0.95,
+          0,
+          1.4
+         ],
+         {
+          "s": 1.2
+         }
+        ]
+       ]
+      },
+      "flat": {
+       "from": "wflat",
+       "path": [
+        [
+         0,
+         [
+          0.95,
+          0,
+          1.4
+         ],
+         {
+          "s": 1.2
+         }
+        ]
+       ]
+      },
+      "mal": {
+       "path": [
+        [
+         0,
+         [
+          -0.1,
+          2.0,
+          1.6
+         ],
+         {
+          "rot": 0.9,
+          "s": 1.15
+         }
+        ],
+        [
+         "wflat-.1",
+         [
+          0.0,
+          0.35,
+          1.6
+         ],
+         {
+          "d": 0.1,
+          "rot": -1.1,
+          "s": 1.15
+         }
+        ]
+       ]
+      }
+     },
+     "i": 12
+    },
+    {
+     "set": "towr",
+     "at": "w4",
+     "cam": [
+      "two",
+      {
+       "d": 14.5,
+       "pivot": [
+        0,
+        1.9,
+        0.6
+       ]
+      }
+     ],
+     "punch": "wSAWED+.12",
+     "who": {
+      "sa": {
+       "at": [
+        0,
+        0.1
+       ],
+       "do": "idle",
+       "mood": "fury",
+       "look": "down"
+      }
+     },
+     "items": {
+      "scW": {
+       "until": "wSAWED+.15",
+       "path": [
+        [
+         0,
+         [
+          1.45,
+          0.5,
+          1.6
+         ],
+         {
+          "rot": 1.571,
+          "s": 1.0
+         }
+        ]
+       ]
+      },
+      "sc1": {
+       "from": "wSAWED+.15",
+       "path": [
+        [
+         0,
+         [
+          1.3,
+          0.4,
+          1.6
+         ],
+         {
+          "rot": 1.75,
+          "s": 1.0
+         }
+        ],
+        [
+         "wSAWED+.17",
+         [
+          1.6,
+          0.1,
+          1.6
+         ],
+         {
+          "d": 0.25,
+          "rot": 1.6,
+          "s": 1.0
+         }
+        ]
+       ]
+      },
+      "sc2": {
+       "from": "wSAWED+.15",
+       "path": [
+        [
+         0,
+         [
+          0.05,
+          0.4,
+          1.6
+         ],
+         {
+          "rot": 1.4,
+          "s": 1.0
+         }
+        ],
+        [
+         "wSAWED+.17",
+         [
+          -0.25,
+          0.1,
+          1.6
+         ],
+         {
+          "d": 0.25,
+          "rot": 1.55,
+          "s": 1.0
+         }
+        ]
+       ]
+      },
+      "saw": {
+       "until": "wSAWED+.2",
+       "tug": 1,
+       "path": [
+        [
+         0,
+         [
+          0.45,
+          0.86,
+          1.85
+         ],
+         {
+          "s": 0.9
+         }
+        ],
+        [
+         "wSAWED",
+         [
+          0.45,
+          0.6,
+          1.85
+         ],
+         {
+          "d": 0.15,
+          "s": 0.9
+         }
+        ]
+       ]
+      }
+     },
+     "i": 12
+    },
+    {
+     "set": "towr",
+     "at": "wAnd",
+     "cam": [
+      "two",
+      {
+       "d": 13.5,
+       "pivot": [
+        0,
+        2.0,
+        0.6
+       ]
+      }
+     ],
+     "punch": "wPANTS",
+     "who": {
+      "pa": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "idle",
+       "mood": "smug",
+       "look": "up",
+       "then": [
+        [
+         "shock",
+         "wPANTS"
+        ]
+       ]
+      }
+     },
+     "items": {
+      "orb": {
+       "until": "wPANTS-.06",
+       "path": [
+        [
+         0,
+         [
+          0.35,
+          5.2,
+          1.35
+         ],
+         {
+          "s": 0.8
+         }
+        ],
+        [
+         "wdown",
+         [
+          0.35,
+          0.1,
+          1.05
+         ],
+         {
+          "d": 0.3,
+          "s": 0.8
+         }
+        ]
+       ]
+      },
+      "lump": {
+       "from": "wPANTS-.06",
+       "still": 1,
+       "wob": 0.05,
+       "path": [
+        [
+         0,
+         [
+          0.45,
+          0.42,
+          1.58
+         ],
+         {
+          "s": 0.85
+         }
+        ]
+       ]
+      }
+     },
+     "i": 12
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "close pa",
+      {
+       "d": 9.8
+      }
+     ],
+     "punch": "wCOLD",
+     "who": {
+      "pa": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "shake",
+       "mood": "nervous",
+       "look": "cam"
+      }
+     },
+     "items": {
+      "lump": {
+       "still": 1,
+       "wob": 0.05,
+       "path": [
+        [
+         0,
+         [
+          0.45,
+          0.42,
+          1.58
+         ],
+         {
+          "s": 0.85
+         }
+        ]
+       ]
+      }
+     },
+     "i": 13
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "two",
+      {
+       "d": 14.5,
+       "pivot": [
+        0,
+        2.1,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.92,
+     "punch": "wUP",
+     "chip": "HE GOT HURT. HE LIVED.",
+     "who": {
+      "ot": {
+       "at": [
+        0,
+        0.9
+       ],
+       "do": "shake",
+       "mood": "angry",
+       "look": "cam"
+      }
+     },
+     "i": 14
+    },
+    {
+     "set": "towr",
+     "at": "wAnd",
+     "cam": [
+      "two",
+      {
+       "d": 15.5,
+       "pivot": [
+        0,
+        2.2,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.88,
+     "punch": "whome",
+     "who": {
+      "so": {
+       "at": [
+        0,
+        1.0
+       ],
+       "do": "walk",
+       "mood": "happy",
+       "look": "left",
+       "from": [
+        5.2,
+        1.0
+       ],
+       "d": 1.2,
+       "then": [
+        [
+         "shock",
+         "whome"
+        ]
+       ]
+      }
+     },
+     "items": {
+      "case": {
+       "path": [
+        [
+         0,
+         "so.R",
+         {
+          "s": 0.7,
+          "dy": -0.7
+         }
+        ]
+       ]
+      }
+     },
+     "i": 14
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "two",
+      {
+       "d": 19,
+       "pivot": [
+        0,
+        2.2,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wYOU",
+     "who": {
+      "so": {
+       "at": [
+        -2.25,
+        1.0
+       ],
+       "do": "lean",
+       "mood": "fury",
+       "look": "right"
+      },
+      "bp": {
+       "at": [
+        0.15,
+        0.9
+       ],
+       "do": "idle",
+       "mood": "nervous",
+       "look": "left"
+      },
+      "pa": {
+       "at": [
+        2.3,
+        0.7
+       ],
+       "do": "idle",
+       "mood": "nervous",
+       "look": "left"
+      }
+     },
+     "items": {
+      "flat": {
+       "path": [
+        [
+         0,
+         "bp.top",
+         {
+          "s": 0.75,
+          "dy": 0.75
+         }
+        ]
+       ]
+      },
+      "lump": {
+       "still": 1,
+       "wob": 0.05,
+       "path": [
+        [
+         0,
+         [
+          2.55,
+          0.62,
+          1.5
+         ],
+         {
+          "s": 0.95
+         }
+        ]
+       ]
+      }
+     },
+     "i": 15
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "two",
+      {
+       "d": 20,
+       "pivot": [
+        0,
+        2.3,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "who": {
+      "ie": {
+       "at": [
+        2.1,
+        1.2
+       ],
+       "do": "chase",
+       "mood": "nervous",
+       "look": "right",
+       "dir": 1
+      },
+      "pa": {
+       "at": [
+        -0.1,
+        0.7
+       ],
+       "do": "chase",
+       "mood": "shock",
+       "look": "right",
+       "dir": 1
+      },
+      "so": {
+       "at": [
+        -2.35,
+        1.0
+       ],
+       "do": "chase",
+       "mood": "fury",
+       "look": "right",
+       "dir": 1
+      }
+     },
+     "items": {
+      "flat": {
+       "run": 1,
+       "wob": 0.14,
+       "path": [
+        [
+         0,
+         [
+          2.1,
+          2.35,
+          1.2
+         ],
+         {
+          "s": 0.9
+         }
+        ]
+       ]
+      }
+     },
+     "i": 16
+    },
+    {
+     "set": "towr",
+     "at": "w2",
+     "cam": [
+      "two",
+      {
+       "d": 15,
+       "pivot": [
+        0,
+        2.1,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wCAUGHT",
+     "who": {
+      "ie": {
+       "at": [
+        0,
+        1.3
+       ],
+       "do": "shake",
+       "mood": "shock",
+       "look": "cam"
+      },
+      "g1": {
+       "at": [
+        -1.7,
+        0.8
+       ],
+       "do": "chase",
+       "mood": "fury",
+       "look": "right",
+       "from": [
+        -4.8,
+        0.8
+       ],
+       "d": 0.3,
+       "dir": 1
+      },
+      "g2": {
+       "at": [
+        1.7,
+        0.8
+       ],
+       "do": "chase",
+       "mood": "fury",
+       "look": "left",
+       "from": [
+        4.8,
+        0.8
+       ],
+       "d": 0.3,
+       "dir": -1
+      }
+     },
+     "i": 16
+    },
+    {
+     "set": "towr",
+     "cam": [
+      "close ie",
+      {
+       "d": 9.6
+      }
+     ],
+     "punch": "wTRY",
+     "who": {
+      "ie": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "nod",
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "i": 17
+    },
+    {
+     "set": "jail",
+     "cam": [
+      "two",
+      {
+       "d": 15,
+       "pivot": [
+        0,
+        2.1,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "who": {
+      "ie": {
+       "at": [
+        1.3,
+        1.0
+       ],
+       "do": "idle",
+       "mood": "smug",
+       "look": "right"
+      },
+      "g1": {
+       "at": [
+        -1.35,
+        1.0
+       ],
+       "do": "lean",
+       "mood": "fury",
+       "look": "right",
+       "dir": 1
+      }
+     },
+     "i": 18
+    },
+    {
+     "set": "pal",
+     "at": "wOnly",
+     "cam": [
+      "two",
+      {
+       "d": 13.5,
+       "pivot": [
+        0,
+        2.3,
+        0.4
+       ]
+      }
+     ],
+     "push": 0.86,
+     "punch": "wKING",
+     "who": {
+      "kc": {
+       "at": [
+        0,
+        0.9
+       ],
+       "do": "nod",
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "i": 18
+    },
+    {
+     "set": "pal",
+     "cam": [
+      "two",
+      {
+       "d": 17,
+       "pivot": [
+        0,
+        2.7,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wHUNDRED",
+     "who": {
+      "kc": {
+       "at": [
+        -1.3,
+        1.0
+       ],
+       "do": "rage",
+       "mood": "fury",
+       "look": "right"
+      },
+      "ie": {
+       "at": [
+        1.45,
+        1.0
+       ],
+       "do": "idle",
+       "mood": "smug",
+       "look": "left"
+      }
+     },
+     "items": {
+      "p100": {
+       "from": "wHUNDRED-.05",
+       "still": 1,
+       "path": [
+        [
+         0,
+         [
+          0,
+          2.2,
+          0.9
+         ],
+         {
+          "s": 0.4
+         }
+        ],
+        [
+         "wHUNDRED-.04",
+         [
+          0,
+          3.9,
+          0.9
+         ],
+         {
+          "d": 0.2,
+          "s": 1.0
+         }
+        ]
+       ]
+      }
+     },
+     "i": 19
+    },
+    {
+     "set": "pal",
+     "cam": [
+      "close ie",
+      {
+       "d": 11.6
+      }
+     ],
+     "punch": [
+      "wSIX",
+      "wTOPS"
+     ],
+     "who": {
+      "ie": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "idle",
+       "mood": "smug",
+       "look": "cam"
+      }
+     },
+     "items": {
+      "p6": {
+       "from": "wSIX-.05",
+       "still": 1,
+       "path": [
+        [
+         0,
+         [
+          0,
+          2.0,
+          1.2
+         ],
+         {
+          "s": 0.4
+         }
+        ],
+        [
+         "wSIX-.04",
+         [
+          0,
+          2.75,
+          0.6
+         ],
+         {
+          "d": 0.18,
+          "s": 0.8
+         }
+        ]
+       ]
+      }
+     },
+     "i": 20
+    },
+    {
+     "set": "pal",
+     "cam": [
+      "two",
+      {
+       "d": 17,
+       "pivot": [
+        0,
+        2.5,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "punch": "wLAUGHS",
+     "who": {
+      "kc": {
+       "at": [
+        -1.3,
+        1.0
+       ],
+       "do": "party",
+       "mood": "laugh",
+       "look": "right"
+      },
+      "ie": {
+       "at": [
+        1.35,
+        1.0
+       ],
+       "do": "idle",
+       "mood": "happy",
+       "look": "left"
+      }
+     },
+     "i": 21
+    },
+    {
+     "set": "land",
+     "at": "wAnd",
+     "cam": [
+      "two",
+      {
+       "d": 19,
+       "pivot": [
+        0,
+        2.6,
+        0.4
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.9,
+     "punch": [
+      "wPAYS",
+      "wYEAR"
+     ],
+     "stamp": [
+      [
+       "FREE MONEY",
+       "wPAYS",
+       {
+        "size": 130
+       }
+      ]
+     ],
+     "who": {
+      "ie": {
+       "at": [
+        -0.95,
+        1.0
+       ],
+       "do": "party",
+       "mood": "happy",
+       "look": "cam",
+       "t": "wPAYS"
+      }
+     },
+     "items": {
+      "cash": {
+       "path": [
+        [
+         0,
+         [
+          1.15,
+          -1.5,
+          1.2
+         ],
+         {
+          "s": 1.1
+         }
+        ],
+        [
+         "wPAYS",
+         [
+          1.15,
+          0,
+          1.2
+         ],
+         {
+          "d": 0.25,
+          "s": 1.15
+         }
+        ]
+       ]
+      }
+     },
+     "i": 21
+    },
+    {
+     "set": "grv",
+     "cam": [
+      "two",
+      {
+       "d": 19.5,
+       "pivot": [
+        0,
+        2.3,
+        0.2
+       ]
+      }
+     ],
+     "whip": 1,
+     "push": 0.88,
+     "punch": [
+      "wDIES",
+      "wTHAT"
+     ],
+     "stamp": [
+      [
+       "FAKE?",
+       "wTHAT",
+       {
+        "size": 180,
+        "col": "#ff5a4a"
+       }
+      ]
+     ],
+     "who": {
+      "c1": {
+       "at": [
+        -2.05,
+        0.6
+       ],
+       "do": "idle",
+       "mood": "sad",
+       "look": "right",
+       "then": [
+        [
+         "neutral",
+         "wTHAT"
+        ]
+       ]
+      },
+      "c2": {
+       "at": [
+        2.05,
+        0.6
+       ],
+       "do": "idle",
+       "mood": "sad",
+       "look": "left",
+       "then": [
+        [
+         "neutral",
+         "wTHAT"
+        ]
+       ]
+      }
+     },
+     "items": {
+      "stone": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0,
+          -0.7
+         ],
+         {
+          "s": 1.15
+         }
+        ]
+       ]
+      },
+      "dirt": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          -0.1,
+          0.9
+         ],
+         {
+          "s": 0.9
+         }
+        ]
+       ]
+      }
+     },
+     "i": 22
+    },
+    {
+     "set": "grv",
+     "at": "wSo",
+     "cam": [
+      "two",
+      {
+       "d": 16.5,
+       "pivot": [
+        0,
+        2.1,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wUP",
+     "puffs": [
+      [
+       "crumbs",
+       "wdig",
+       [
+        0.6,
+        0.9,
+        1.7
+       ],
+       {
+        "n": 20,
+        "spread": 1.2
+       }
+      ]
+     ],
+     "who": {
+      "c1": {
+       "at": [
+        -1.15,
+        0.7
+       ],
+       "do": "tug",
+       "mood": "fury",
+       "look": "down"
+      }
+     },
+     "items": {
+      "stone": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          1.5,
+          0,
+          -1.4
+         ],
+         {
+          "s": 1.1
+         }
+        ]
+       ]
+      },
+      "shov": {
+       "tug": 1,
+       "path": [
+        [
+         0,
+         [
+          0.15,
+          0.7,
+          1.7
+         ],
+         {
+          "s": 1.1,
+          "rot": 0.5
+         }
+        ]
+       ]
+      },
+      "dirt": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          1.7,
+          -0.1,
+          1.0
+         ],
+         {
+          "s": 0.5
+         }
+        ],
+        [
+         "wUP",
+         [
+          1.7,
+          -0.05,
+          1.0
+         ],
+         {
+          "d": 0.3,
+          "s": 0.95
+         }
+        ]
+       ]
+      }
+     },
+     "i": 22
+    },
+    {
+     "set": "grv",
+     "at": "wTo",
+     "cam": [
+      "two",
+      {
+       "d": 17.5,
+       "pivot": [
+        0,
+        2.1,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wCHECK",
+     "who": {
+      "c1": {
+       "at": [
+        -1.75,
+        -0.3
+       ],
+       "do": "lean",
+       "mood": "nervous",
+       "look": "down",
+       "dir": 1
+      },
+      "c2": {
+       "at": [
+        1.75,
+        -0.3
+       ],
+       "do": "lean",
+       "mood": "nervous",
+       "look": "down",
+       "dir": -1
+      }
+     },
+     "items": {
+      "box": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0,
+          1.2
+         ],
+         {
+          "s": 1.0
+         }
+        ]
+       ]
+      },
+      "stone": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0,
+          -2.0
+         ],
+         {
+          "s": 1.1
+         }
+        ]
+       ]
+      }
+     },
+     "i": 22
+    },
+    {
+     "set": "grv",
+     "cam": [
+      "two",
+      {
+       "d": 17,
+       "pivot": [
+        0,
+        2.2,
+        0.4
+       ]
+      }
+     ],
+     "punch": "wDEAD",
+     "who": {
+      "c1": {
+       "at": [
+        -1.5,
+        -0.2
+       ],
+       "do": "idle",
+       "mood": "sad",
+       "look": "right"
+      },
+      "kc": {
+       "at": [
+        1.5,
+        -0.2
+       ],
+       "do": "idle",
+       "mood": "neutral",
+       "look": "left"
+      }
+     },
+     "items": {
+      "box": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0,
+          1.2
+         ],
+         {
+          "s": 1.0
+         }
+        ]
+       ]
+      },
+      "stone": {
+       "still": 1,
+       "wob": 0,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0,
+          -2.0
+         ],
+         {
+          "s": 1.1
+         }
+        ]
+       ]
+      }
+     },
+     "i": 23
+    },
+    {
+     "set": "grv",
+     "cam": [
+      "close kc",
+      {
+       "d": 10
+      }
+     ],
+     "punch": "wPANTS",
+     "who": {
+      "kc": {
+       "at": [
+        0,
+        0.6
+       ],
+       "do": "lean",
+       "mood": "neutral",
+       "look": {
+        "0": "down",
+        "wPANTS": "cam"
+       },
+       "then": [
+        [
+         "smug",
+         "wPANTS"
+        ]
+       ]
+      }
+     },
+     "i": 24
+    }
+   ]
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.22,
+  "gap_before": {
+   "0": 0.06,
+   "1": 0.08,
+   "2": 0.14,
+   "3": 0.12,
+   "4": 0.14,
+   "5": 0.42,
+   "6": 0.36,
+   "7": 0.16,
+   "8": 0.36,
+   "9": 0.3,
+   "10": 0.16,
+   "11": 0.42,
+   "12": 0.34,
+   "13": 0.18,
+   "14": 0.4,
+   "15": 0.14,
+   "16": 0.2,
+   "17": 0.14,
+   "18": 0.4,
+   "19": 0.16,
+   "20": 0.2,
+   "21": 0.36,
+   "22": 0.42,
+   "23": 0.22,
+   "24": 0.3
+  },
+  "tail": 0.5,
+  "ev": {},
+  "fx": [
+   [
+    "0.02",
+    "snap",
+    0.6
+   ],
+   [
+    "W(0,3) - .03",
+    "vineboom",
+    0.5
+   ],
+   [
+    "W(0,6) - .03",
+    "sparkle",
+    0.4
+   ],
+   [
+    "S(1) - .05",
+    "r_gasp",
+    0.35
+   ],
+   [
+    "S(2) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(2,2)",
+    "r_huh",
+    0.35
+   ],
+   [
+    "W(2,8) - .05",
+    "crash",
+    0.6
+   ],
+   [
+    "W(2,8)",
+    "thud",
+    0.6
+   ],
+   [
+    "W(3,2) - .05",
+    "clank",
+    0.6
+   ],
+   [
+    "S(4) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(4,6) - .03",
+    "sting_win",
+    0.45
+   ],
+   [
+    "S(5) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(5,5) - .03",
+    "vineboom",
+    0.45
+   ],
+   [
+    "W(5,13) - .03",
+    "pop",
+    0.45
+   ],
+   [
+    "S(6) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(6,5) - .03",
+    "churchbell",
+    0.3
+   ],
+   [
+    "W(6,6) - .03",
+    "scratch",
+    0.45
+   ],
+   [
+    "W(6,10) - .03",
+    "scratch",
+    0.45
+   ],
+   [
+    "S(7)",
+    "gulp",
+    0.35
+   ],
+   [
+    "E(7) + .02",
+    "scratch",
+    0.4
+   ],
+   [
+    "S(8) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(8,3)",
+    "whoosh",
+    0.35
+   ],
+   [
+    "W(8,7) - .03",
+    "ding",
+    0.4
+   ],
+   [
+    "W(9,2) - .03",
+    "pop",
+    0.5
+   ],
+   [
+    "W(9,5) - .03",
+    "churchbell",
+    0.35
+   ],
+   [
+    "W(9,11) - .03",
+    "sparkle",
+    0.4
+   ],
+   [
+    "W(10,1) - .03",
+    "scratch",
+    0.45
+   ],
+   [
+    "S(11) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(11,1)",
+    "rooster:0.8",
+    0.3
+   ],
+   [
+    "W(11,7) - .05",
+    "thud",
+    0.6
+   ],
+   [
+    "W(11,9) - .03",
+    "vineboom",
+    0.45
+   ],
+   [
+    "W(12,3) - .05",
+    "crash",
+    0.5
+   ],
+   [
+    "W(12,6) - .05",
+    "scratch",
+    0.45
+   ],
+   [
+    "W(12,7) + .12",
+    "clank",
+    0.5
+   ],
+   [
+    "W(12,13)",
+    "deflate",
+    0.35
+   ],
+   [
+    "W(12,16) - .03",
+    "boing",
+    0.5
+   ],
+   [
+    "E(13) + .02",
+    "rimshot",
+    0.4
+   ],
+   [
+    "S(14) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(14,4) - 0.08",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(14,2)",
+    "swish",
+    0.4
+   ],
+   [
+    "W(14,3) - .03",
+    "thud",
+    0.4
+   ],
+   [
+    "W(14,8) - .05",
+    "knock",
+    0.55
+   ],
+   [
+    "W(14,10) - .03",
+    "vineboom",
+    0.45
+   ],
+   [
+    "S(15) - .03",
+    "r_huh",
+    0.3
+   ],
+   [
+    "S(16) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(16,1) - .05",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(16,4) - .05",
+    "clank",
+    0.6
+   ],
+   [
+    "E(17) + .02",
+    "rimshot",
+    0.4
+   ],
+   [
+    "S(18) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(18,7) - .03",
+    "sting_win",
+    0.4
+   ],
+   [
+    "W(19,5) - .03",
+    "cash",
+    0.45
+   ],
+   [
+    "W(20,0) - .03",
+    "r_what",
+    0.4
+   ],
+   [
+    "W(20,2) - .03",
+    "pop",
+    0.4
+   ],
+   [
+    "S(21) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(21,6) - 0.08",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(21,2)",
+    "laugh",
+    0.4
+   ],
+   [
+    "W(21,9) - .03",
+    "cash",
+    0.55
+   ],
+   [
+    "W(21,12) - .03",
+    "ding",
+    0.4
+   ],
+   [
+    "S(22) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "W(22,4) - .03",
+    "churchbell",
+    0.4
+   ],
+   [
+    "W(22,7) - .03",
+    "r_huh",
+    0.35
+   ],
+   [
+    "W(22,11) - .05",
+    "scratch",
+    0.45
+   ],
+   [
+    "W(22,13) - .03",
+    "thud",
+    0.5
+   ],
+   [
+    "W(22,15) - .03",
+    "creak",
+    0.4
+   ],
+   [
+    "W(23,1) - .03",
+    "churchbell",
+    0.3
+   ],
+   [
+    "W(24,2) - .03",
+    "boing",
+    0.45
+   ],
+   [
+    "E(24) + .03",
+    "rimshot",
+    0.45
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.1,
+   "duck": 0.038,
+   "flat_level": 0.085,
+   "mutes": []
+  }
+ }
+}

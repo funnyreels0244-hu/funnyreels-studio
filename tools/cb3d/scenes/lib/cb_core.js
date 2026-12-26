@@ -203,6 +203,7 @@ export const FLAG_DRAW = {
   nz: x => ozFlag(x, '#CC142B', false),
   emu: x => { x.fillStyle = '#6a5140'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#7f9db4'; x.beginPath(); x.ellipse(256, 262, 178, 138, 0, 0, 7); x.fill(); const r = rng(12); x.lineCap = 'round'; for (let i = 0; i < 420; i++) { const a = r() * 6.283, d = 150 + r() * 130, px = 256 + Math.cos(a) * d, py = 256 + Math.sin(a) * d; x.strokeStyle = r() < 0.5 ? 'rgba(40,28,22,0.75)' : 'rgba(120,94,74,0.7)'; x.lineWidth = 6; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(a) * 26, py + Math.sin(a) * 26 + 8); x.stroke(); } x.fillStyle = '#241a18'; x.beginPath(); x.ellipse(256, 30, 190, 74, 0, 0, 7); x.fill(); },
   snow: x => { x.fillStyle = '#f4f8ff'; x.fillRect(0, 0, 512, 512); },
+  lib: x => { x.fillStyle = '#7cc3a6'; x.fillRect(0, 0, 512, 512); const r = rng(9); for (let i = 0; i < 26; i++) { x.fillStyle = `rgba(${i % 2 ? '58,130,108' : '176,226,206'},0.28)`; x.beginPath(); x.ellipse(r() * 512, r() * 512, 10 + r() * 26, 40 + r() * 90, 0, 0, 7); x.fill(); } },
 };
 const FLAGC = {};
 export function flagCanvas(code) {

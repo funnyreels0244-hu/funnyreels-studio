@@ -1,0 +1,312 @@
+{
+ "title": "HE STOLE THE KING'S CROWN",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 41
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "ie": {
+   "ref": "us",
+   "flag": "ie",
+   "name": "",
+   "kokoro": [
+    {
+     "am_echo": 0.5,
+     "am_puck": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "ki": {
+   "ref": "us",
+   "flag": "en",
+   "name": "",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_santa": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "kc": {
+   "ref": "us",
+   "flag": "en",
+   "name": "",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_santa": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "g1": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "g2": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "bp": {
+   "ref": "us",
+   "flag": "ie",
+   "name": ""
+  },
+  "wi": {
+   "ref": "us",
+   "flag": "en",
+   "name": "",
+   "kokoro": [
+    {
+     "af_nova": 0.55,
+     "af_bella": 0.45
+    },
+    "en-us",
+    "f"
+   ]
+  },
+  "og": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "ot": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "ne": {
+   "ref": "us",
+   "flag": "ie",
+   "name": "",
+   "kokoro": [
+    {
+     "am_puck": 0.6,
+     "am_liam": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "da": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  },
+  "sa": {
+   "ref": "us",
+   "flag": "ie",
+   "name": ""
+  },
+  "pa": {
+   "ref": "us",
+   "flag": "ie",
+   "name": "",
+   "kokoro": [
+    {
+     "am_eric": 0.6,
+     "am_puck": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "so": {
+   "ref": "us",
+   "flag": "en",
+   "name": "",
+   "kokoro": [
+    {
+     "am_adam": 0.5,
+     "am_liam": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "c1": {
+   "ref": "us",
+   "flag": "en",
+   "name": "",
+   "kokoro": [
+    {
+     "am_michael": 0.6,
+     "am_adam": 0.4
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "c2": {
+   "ref": "us",
+   "flag": "en",
+   "name": ""
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "thomas blood dressed as a priest, stole the crown of england, got caught, and the king paid him. the old keeper got hurt that day but he made it\nai voices\n#countryballs #crownjewels #shorts",
+  "instagram": "1671. thomas blood dresses up as a priest, makes friends with the crown keeper and walks out with the king's crown. he gets caught and the king gives him land. the keeper got hurt but he made it\nai voices\n#countryballs #crownjewels #history",
+  "tiktok": "he stole the king's crown and the king gave him free land. his name was actually blood. ai voices #countryballs #crownjewels #london #storytime"
+ },
+ "yt_title": "He Stole the King's Crown. The King Gave Him Land.",
+ "first_comment": "should the king let him go, yes or no?",
+ "facts": [
+  "9 May 1671, Tower of London, Thomas Blood (Wikipedia, History.com, World History Encyclopedia)",
+  "keeper Talbot Edwards, 77, showed the jewels for a fee (Wikipedia). He was hit and stabbed and lived: said in the caption, never a joke",
+  "dressed as a parson, a woman posing as his wife, faked a stomach complaint, invited upstairs to the apartment (Wikipedia, History.com, World History Encyclopedia, History Hit)",
+  "gave gloves as thanks, offered a fake nephew for the daughter (Wikipedia, History.com, World History Encyclopedia)",
+  "came back about 7 am with a wooden mallet (History.com)",
+  "the keeper was bound and gagged (Wikipedia, World History Encyclopedia, History Hit)",
+  "flattened the crown with the mallet, into a bag (Historic UK) or under his cloak (Wikipedia, History.com, History Hit)",
+  "sceptre sawed or filed in half (History.com, World History Encyclopedia, History Hit)",
+  "Perrot put the orb down his breeches (Wikipedia, History.com, World History Encyclopedia)",
+  "the keeper's son came home that morning (History.com, World History Encyclopedia); from military service: popular reports (Wikipedia)",
+  "'It was a gallant attempt, however unsuccessful! It was for a crown!' (Wikipedia, Irish Times)",
+  "would answer only to the king (Wikipedia, History.com, World History Encyclopedia)",
+  "said the jewels were worth 6,000, not 100,000; the king was amused (Historic UK, Wikipedia, History Hit)",
+  "pardoned, Irish land worth 500 pounds a year (all of them)",
+  "died 1680; body dug up to make sure he had not faked it (History.com, Irish Times; Wikipedia says 'it is believed'). The last joke (check his pants) is ours"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just STOLE the king's CROWN.",
+   "tts": "This guy just stole the king's crown."
+  },
+  {
+   "who": "ki",
+   "text": "MY CROWN!",
+   "tts": "my crown!"
+  },
+  {
+   "who": "n",
+   "text": "It won't FIT in his bag. So he SMASHES it.",
+   "tts": "It won't fit in his bag. So he smashes it."
+  },
+  {
+   "who": "n",
+   "text": "He gets CAUGHT.",
+   "tts": "He gets caught."
+  },
+  {
+   "who": "n",
+   "text": "And the king gives him... free LAND.",
+   "tts": "And the king gives him... free land."
+  },
+  {
+   "who": "n",
+   "text": "Okay. So his name is BLOOD. And the king's crown is guarded by ONE old guy.",
+   "tts": "Okay. So his name is blood. And the king's crown is guarded by one old guy."
+  },
+  {
+   "who": "n",
+   "text": "Blood shows up as a PASTOR. FAKE. With his WIFE. FAKE.",
+   "tts": "Blood shows up as a pastor. fake. With his wife. fake."
+  },
+  {
+   "who": "wi",
+   "text": "Ooh... my STOMACH.",
+   "tts": "Ooh... my stomach."
+  },
+  {
+   "who": "n",
+   "text": "They get invited UPSTAIRS. Now they're all FRIENDS.",
+   "tts": "They get invited upstairs. Now they're all friends."
+  },
+  {
+   "who": "n",
+   "text": "He brings GIFTS. Even a HUSBAND for the guard's daughter. His NEPHEW.",
+   "tts": "He brings gifts. Even a husband for the guard's daughter. His nephew."
+  },
+  {
+   "who": "ne",
+   "text": "I'm FAKE too.",
+   "tts": "i'm fake too."
+  },
+  {
+   "who": "n",
+   "text": "One MORNING, Blood comes back with a HAMMER. And THAT'S real.",
+   "tts": "One morning, Blood comes back with a hammer. And that's real."
+  },
+  {
+   "who": "n",
+   "text": "The CROWN goes flat. The SCEPTER gets SAWED. And the golden BALL goes down his buddy's PANTS.",
+   "tts": "The crown goes flat. The scepter gets sawed. And the golden ball goes down his buddy's pants."
+  },
+  {
+   "who": "pa",
+   "text": "It's COLD.",
+   "tts": "It's cold."
+  },
+  {
+   "who": "n",
+   "text": "The guard's tied UP. And right THEN, his SON comes home.",
+   "tts": "The guard's tied up. And right then, his son comes home."
+  },
+  {
+   "who": "so",
+   "text": "Who are YOU?",
+   "tts": "Who are you?"
+  },
+  {
+   "who": "n",
+   "text": "They RUN. They get CAUGHT. And Blood says...",
+   "tts": "They run. They get caught. And Blood says..."
+  },
+  {
+   "who": "ie",
+   "text": "Good TRY though, right?",
+   "tts": "Good try though, right?"
+  },
+  {
+   "who": "n",
+   "text": "He won't talk to ANYONE. Only the KING.",
+   "tts": "He won't talk to anyone. Only the king."
+  },
+  {
+   "who": "kc",
+   "text": "Those jewels are worth a HUNDRED thousand pounds!",
+   "tts": "Those jewels are worth a hundred thousand pounds!"
+  },
+  {
+   "who": "ie",
+   "text": "SIX thousand. TOPS.",
+   "tts": "six thousand. tops."
+  },
+  {
+   "who": "n",
+   "text": "The king LAUGHS. Lets him GO. And the land PAYS him. Every YEAR.",
+   "tts": "The king laughs. Lets him go. And the land pays him. Every year."
+  },
+  {
+   "who": "n",
+   "text": "Nine years later, Blood DIES. But is THAT fake? So they dig him UP. To CHECK.",
+   "tts": "Nine years later, Blood dies. But is that fake? So they dig him up. To check."
+  },
+  {
+   "who": "c1",
+   "text": "He's DEAD, sir.",
+   "tts": "He's dead, sir."
+  },
+  {
+   "who": "kc",
+   "text": "Check his PANTS.",
+   "tts": "Check his pants."
+  }
+ ]
+}

@@ -1,0 +1,3174 @@
+{
+"title": "HE SOLD THE BROOKLYN BRIDGE",
+"seed": 43,
+"yt_title": "He Sold the Brooklyn Bridge. Twice a Week.",
+"first_comment": "would you buy a bridge, yes or no?",
+"tail": 0.45,
+"captions": {
+"youtube": "george parker sold the brooklyn bridge again and again, walked out of jail on new year's day in the sheriff's coat, and got life over a 150 dollar check\nai voices\n#countryballs #brooklynbridge #shorts",
+"instagram": "new year's day, about 1908. george parker puts on the sheriff's hat and coat and walks right out of a brooklyn jail. he's the guy who kept selling the brooklyn bridge\nai voices\n#countryballs #brooklynbridge #newyork",
+"tiktok": "he said he sold the brooklyn bridge twice a week. then he walked out of jail in the sheriff's coat. ai voices #countryballs #brooklynbridge #newyork #storytime"
+},
+"facts": [
+"George C. Parker claimed he sold the bridge twice a week for years (Grunge citing Brooklyn Daily Eagle; racingnelliebly; Irish Central). We say 'he says'",
+"police had to stop or remove buyers putting up toll booths, several times (racingnelliebly quoting Carl Sifakis; Wikipedia; Grunge citing NY Times; Irish Central)",
+"real offices, forged papers (Wikipedia, Irish Central, theirishmob)",
+"price: anywhere from 50 to 50,000 dollars (Untapped New York, History Collection; Upworthy says 75 to 50,000). The hat is our joke",
+"also 'sold' the Statue of Liberty and the Metropolitan Museum of Art (Wikipedia, Irish Central, Untapped New York)",
+"Grant's Tomb, posing as Grant's grandson (Wikipedia, Irish Central, Grunge, racingnelliebly)",
+"New Year's Day about 1908: walked out of Raymond Street Jail in the sheriff's overcoat and hat, a guard saluted, Happy New Year (Brooklyn Daily Eagle 1928 clipping via racingnelliebly; Grunge); the sheriff had just come in from the cold and left them there (Wikipedia, Irish Central)",
+"life in Sing Sing, Dec 17 1928, for cashing a worthless 150 dollar check (racingnelliebly from the Eagle; CrimeReads); fourth conviction = life under the Baumes law (Wikipedia)",
+"guards and prisoners loved his stories (Irish Central, racingnelliebly, theirishmob)",
+"'I have a bridge to sell you' is credited to him (Wikipedia, Irish Central); we only say people still say it"
+],
+"cast": {
+"n": {
+"flag": "snow"
+},
+"us": {
+"flag": "us",
+"fit": [
+"tophat",
+"tache"
+],
+"voice": [
+{
+"am_michael": 0.6,
+"am_puck": 0.4
+},
+"en-us",
+"m"
+]
+},
+"bu": {
+"flag": "de",
+"fit": [
+[
+"hat",
+"bowler"
+]
+],
+"voice": [
+{
+"am_liam": 0.5,
+"am_echo": 0.5
+},
+"en-us",
+"m"
+]
+},
+"co": {
+"flag": "us",
+"fit": [
+"officer"
+],
+"voice": [
+{
+"am_onyx": 0.5,
+"am_adam": 0.5
+},
+"en-us",
+"m"
+]
+},
+"pk": {
+"flag": "us",
+"fit": [
+"tophat",
+"tache"
+],
+"voice": [
+{
+"am_michael": 0.6,
+"am_puck": 0.4
+},
+"en-us",
+"m"
+]
+},
+"b2": {
+"flag": "fr",
+"fit": [
+"tophat"
+],
+"voice": [
+{
+"am_fenrir": 0.5,
+"am_eric": 0.5
+},
+"en-us",
+"m"
+]
+},
+"b3": {
+"flag": "it",
+"fit": [
+[
+"hat",
+"bowler"
+]
+]
+},
+"b4": {
+"flag": "pl"
+},
+"li": {
+"flag": "lib",
+"fit": [
+"spikes"
+],
+"voice": [
+{
+"af_sarah": 0.6,
+"af_bella": 0.4
+},
+"en-us",
+"f"
+]
+},
+"pj": {
+"flag": "us",
+"fit": [
+"tache"
+],
+"voice": [
+{
+"am_michael": 0.6,
+"am_puck": 0.4
+},
+"en-us",
+"m"
+]
+},
+"p2": {
+"flag": "us",
+"fit": [
+"tache",
+"coat"
+]
+},
+"p3": {
+"flag": "us",
+"fit": [
+"tache",
+"coat",
+[
+"hat",
+"bowler"
+]
+],
+"voice": [
+{
+"am_michael": 0.6,
+"am_puck": 0.4
+},
+"en-us",
+"m"
+]
+},
+"sh": {
+"flag": "us",
+"fit": [
+"coat",
+[
+"hat",
+"bowler"
+]
+]
+},
+"s2": {
+"flag": "us",
+"fit": [
+"gray"
+]
+},
+"gu": {
+"flag": "us",
+"fit": [
+"officer"
+],
+"voice": [
+{
+"am_adam": 0.55,
+"am_liam": 0.45
+},
+"en-us",
+"m"
+]
+},
+"g2": {
+"flag": "us",
+"R": 0.92,
+"fit": [
+"officer",
+"glasses"
+]
+},
+"i1": {
+"flag": "de",
+"R": 0.88,
+"fit": [
+"bandana"
+]
+},
+"i2": {
+"flag": "it",
+"R": 0.88,
+"fit": [
+"shades"
+]
+},
+"ju": {
+"flag": "us",
+"fit": [
+"gray",
+"glasses"
+],
+"voice": [
+{
+"am_onyx": 0.6,
+"am_santa": 0.4
+},
+"en-us",
+"m"
+]
+}
+},
+"sets": {
+"br": [
+"bridge",
+{}
+],
+"off": [
+"room",
+{
+"wall": "#6a4a7a",
+"stripe": "#745384",
+"base": "#3a2646",
+"floor": "#8c5a34",
+"dress": [
+[
+[
+"sign",
+[
+"BRIDGES",
+"AND MORE"
+],
+3.6,
+1.5,
+{
+"fg": "#fff6d8",
+"bg": "#7a2030",
+"bd": "#FFD23F"
+}
+],
+0,
+5.4,
+-5.2
+],
+[
+"desk",
+0,
+0,
+-1.9
+]
+]
+}
+],
+"har": [
+"harbor",
+{}
+],
+"tomb": [
+"outdoors",
+{
+"sky": [
+"#5aa9e6",
+"#c3e4f7",
+"#fbeccb"
+],
+"ground": 8829794,
+"speck": 7513681,
+"dress": [
+[
+"mausoleum",
+0,
+0,
+-4.2,
+1.12
+]
+]
+}
+],
+"jail": [
+"jail",
+{}
+],
+"jaild": [
+"jail",
+{
+"door": 1,
+"bunk": 0
+}
+],
+"mus": [
+"museum",
+{
+"hole": false,
+"wall": "#2f6d6a",
+"stripe": "#357774",
+"base": "#1d4644"
+}
+],
+"out": [
+"outdoors",
+{
+"sky": [
+"#7fa9d0",
+"#d6e6f2",
+"#f6f1e6"
+],
+"ground": 15660025,
+"speck": 14279662,
+"dress": [
+[
+[
+"box",
+3.6,
+5.4,
+2.0,
+9067082
+],
+-2.7,
+2.7,
+-6.5
+],
+[
+[
+"box",
+4.4,
+6.4,
+2.0,
+11564378
+],
+1.0,
+3.2,
+-6.45
+],
+[
+[
+"box",
+4.2,
+5.0,
+2.0,
+8015426
+],
+5.4,
+2.5,
+-6.4
+],
+[
+[
+"sign",
+[
+"JAIL"
+],
+1.9,
+0.8,
+{
+"fg": "#ffffff",
+"bg": "#24408f",
+"bd": "#ffffff"
+}
+],
+-2.1,
+4.4,
+-5.4
+],
+[
+[
+"box",
+1.2,
+2.2,
+0.2,
+3811876
+],
+-2.1,
+1.1,
+-5.45
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+-0.35,
+2.3,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+-0.35,
+3.7,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+-0.35,
+5.1,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+1.0,
+2.3,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+1.0,
+3.7,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+1.0,
+5.1,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+2.35,
+2.3,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+2.35,
+3.7,
+-5.38
+],
+[
+[
+"box",
+0.62,
+0.85,
+0.1,
+16769162
+],
+2.35,
+5.1,
+-5.38
+]
+]
+}
+],
+"court": [
+"hearing",
+{
+"name": "COURT",
+"flags": 0
+}
+]
+},
+"items": {
+"sold": {
+"make": [
+"sign",
+[
+"FOR SALE"
+],
+2.2,
+1.0,
+{
+"fg": "#e0262e",
+"bg": "#fffdf2"
+}
+]
+},
+"toll": {
+"make": "tollbooth",
+"w": 1.6
+},
+"toll2": {
+"make": "tollbooth",
+"w": 1.6
+},
+"s1": {
+"make": [
+"sign",
+[
+"SOLD"
+],
+1.5,
+0.75,
+{
+"fg": "#ffffff",
+"bg": "#c8202c",
+"bd": "#ffffff"
+}
+]
+},
+"s2s": {
+"make": [
+"sign",
+[
+"SOLD"
+],
+1.5,
+0.75,
+{
+"fg": "#ffffff",
+"bg": "#c8202c",
+"bd": "#ffffff"
+}
+]
+},
+"s3": {
+"make": [
+"sign",
+[
+"SOLD"
+],
+1.5,
+0.75,
+{
+"fg": "#ffffff",
+"bg": "#c8202c",
+"bd": "#ffffff"
+}
+]
+},
+"deed": {
+"make": [
+"sign",
+[
+"OWNER: ME",
+"OFFICIAL"
+],
+2.2,
+1.5,
+{
+"fg": "#24408f",
+"bg": "#fffdf2"
+}
+],
+"w": 1.4
+},
+"tor": {
+"make": "torchL"
+},
+"cash": {
+"make": "money"
+},
+"p50": {
+"make": [
+"sign",
+[
+"$50"
+],
+1.7,
+0.95,
+{
+"fg": "#1f8f4a",
+"bg": "#fffdf2"
+}
+],
+"w": 1.2
+},
+"p50k": {
+"make": [
+"sign",
+[
+"$50,000"
+],
+2.6,
+1.05,
+{
+"fg": "#1f8f4a",
+"bg": "#fffdf2"
+}
+],
+"w": 1.7
+},
+"bars": {
+"make": [
+"bars",
+7.4,
+8.4,
+6
+],
+"w": 0.1
+},
+"rk2": {
+"make": [
+"coatrack",
+{
+"coat": 1,
+"hat": 1
+}
+],
+"w": 1.1
+},
+"rk1": {
+"make": [
+"coatrack",
+{
+"hat": 1
+}
+],
+"w": 1.1
+},
+"rk0": {
+"make": [
+"coatrack",
+{}
+],
+"w": 1.1
+},
+"chk": {
+"make": [
+"sign",
+[
+"PAY TO: ME",
+"$150"
+],
+2.7,
+1.5,
+{
+"fg": "#1f8f4a",
+"bg": "#fffdf2"
+}
+],
+"w": 1.7
+},
+"tr0": {
+"make": "drop"
+},
+"tr1": {
+"make": "drop"
+}
+},
+"lines": [
+{
+"who": "n",
+"mood": "hype",
+"gap": 0.06,
+"text": "This guy's SELLING the Brooklyn BRIDGE.",
+"fx": [
+[
+0.02,
+"snap",
+0.6
+],
+[
+"wSELLING-.03",
+"cash",
+0.5
+],
+[
+"wBRIDGE-.03",
+"vineboom",
+0.45
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"wide",
+{
+"d": 20,
+"pivot": [
+0,
+3.4,
+0
+]
+}
+],
+"push": 0.86,
+"punch": "wBRIDGE",
+"who": {
+"us": {
+"at": [
+1.35,
+1.2
+],
+"mood": "smug",
+"look": "cam",
+"do": "nod"
+},
+"bu": {
+"at": [
+-1.4,
+1.0
+],
+"mood": "happy",
+"look": "up"
+}
+},
+"items": {
+"sold": {
+"still": 1,
+"wob": 0.03,
+"path": [
+[
+0,
+[
+0,
+4.6,
+-3.6
+],
+{
+"s": 1.5
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "bu",
+"mood": "happy",
+"gap": 0.08,
+"text": "I'll TAKE it!",
+"fx": [
+[
+"wTAKE-.03",
+"cash",
+0.6
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"close bu",
+{
+"d": 9.8
+}
+],
+"punch": "wTAKE",
+"who": {
+"bu": {
+"at": [
+0,
+0.8
+],
+"mood": "happy",
+"look": "cam",
+"do": "party"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.1,
+"text": "It's not HIS.",
+"fx": [
+[
+"wHIS-.03",
+"scratch",
+0.5
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"close us",
+{
+"d": 9.8
+}
+],
+"punch": "wHIS",
+"who": {
+"us": {
+"at": [
+0,
+0.8
+],
+"mood": "smug",
+"look": "cam",
+"do": "idle"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "hype",
+"gap": 0.12,
+"text": "So now this guy's building a TOLL booth.",
+"fx": [
+[
+"wTOLL-.05",
+"thud",
+0.6
+]
+],
+"shots": [
+{
+"set": "br",
+"whip": 1,
+"cam": [
+"two",
+{
+"d": 16,
+"pivot": [
+0,
+2.3,
+0.4
+]
+}
+],
+"push": 0.88,
+"punch": "wTOLL",
+"who": {
+"bu": {
+"at": [
+-1.35,
+1.0
+],
+"mood": "happy",
+"look": "right",
+"do": "nod"
+}
+},
+"items": {
+"toll": {
+"path": [
+[
+0,
+[
+1.3,
+9,
+0.3
+],
+{
+"s": 1.05
+}
+],
+[
+"wTOLL-.05",
+[
+1.3,
+0,
+0.3
+],
+{
+"d": 0.25,
+"s": 1.05
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "co",
+"mood": "angry",
+"gap": 0.1,
+"text": "What are you DOING?",
+"fx": [
+[
+"s-.05",
+"siren",
+0.35
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 14.5,
+"pivot": [
+0,
+2.1,
+0.6
+]
+}
+],
+"who": {
+"co": {
+"at": [
+1.4,
+1.2
+],
+"from": [
+5,
+1.2
+],
+"d": 0.4,
+"do": "lean",
+"mood": "fury",
+"look": "left"
+},
+"bu": {
+"at": [
+-1.4,
+1.0
+],
+"mood": "happy",
+"look": "right"
+}
+}
+}
+]
+},
+{
+"who": "bu",
+"mood": "dry",
+"gap": 0.1,
+"text": "I OWN it.",
+"fx": [
+[
+"e+.03",
+"rimshot",
+0.45
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"close bu",
+{
+"d": 9.6
+}
+],
+"punch": "wOWN",
+"who": {
+"bu": {
+"at": [
+0,
+0.8
+],
+"mood": "smug",
+"look": "cam"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.36,
+"text": "The cops drag him OFF. And here comes ANOTHER owner.",
+"fx": [
+[
+"wdrag",
+"scratch",
+0.35
+],
+[
+"wOFF-.03",
+"whoosh",
+0.45
+],
+[
+"wANOTHER-.03",
+"vineboom",
+0.45
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 18.5,
+"pivot": [
+0,
+2.4,
+0.4
+]
+}
+],
+"whip": 1,
+"who": {
+"bu": {
+"at": [
+-0.1,
+1.0
+],
+"do": "shake",
+"mood": "shock",
+"look": "left",
+"to": [
+6.0,
+1.0,
+0,
+"wdrag",
+1.0
+]
+},
+"co": {
+"at": [
+1.75,
+1.2
+],
+"do": "lean",
+"mood": "fury",
+"look": "right",
+"dir": 1,
+"to": [
+7.9,
+1.2,
+0,
+"wdrag",
+1.0
+]
+}
+},
+"items": {
+"toll": {
+"path": [
+[
+0,
+[
+-1.75,
+0,
+-0.2
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+},
+{
+"set": "br",
+"at": "wAnd",
+"cam": [
+"two",
+{
+"d": 18,
+"pivot": [
+0,
+2.5,
+0.4
+]
+}
+],
+"push": 0.88,
+"punch": "wANOTHER",
+"who": {
+"b2": {
+"at": [
+1.2,
+1.1
+],
+"do": "walk",
+"mood": "smug",
+"look": "cam",
+"from": [
+5.6,
+1.1
+],
+"d": 0.7
+}
+},
+"items": {
+"toll": {
+"path": [
+[
+0,
+[
+-1.5,
+0,
+-0.2
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "b2",
+"mood": "happy",
+"gap": 0.16,
+"text": "Oh nice. FREE toll booth!",
+"fx": [
+[
+"wFREE-.03",
+"cash",
+0.5
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 16.5,
+"pivot": [
+0,
+2.5,
+0.4
+]
+}
+],
+"punch": "wFREE",
+"who": {
+"b2": {
+"at": [
+1.2,
+1.1
+],
+"do": "party",
+"mood": "happy",
+"look": "left"
+}
+},
+"items": {
+"toll": {
+"path": [
+[
+0,
+[
+-1.3,
+0,
+0.2
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.38,
+"text": "The seller is PARKER. He says he sells that bridge TWICE a WEEK. For YEARS.",
+"fx": [
+[
+"wPARKER-.03",
+"sparkle",
+0.4
+],
+[
+"wTWICE-.03",
+"pop",
+0.5
+],
+[
+"wWEEK-.03",
+"pop",
+0.5
+],
+[
+"wYEARS-.03",
+"pop",
+0.55
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 14,
+"pivot": [
+0,
+2.55,
+0.4
+]
+}
+],
+"whip": 1,
+"punch": "wPARKER",
+"stamp": [
+[
+"PARKER",
+"wPARKER",
+{
+"size": 165
+}
+]
+],
+"who": {
+"pk": {
+"at": [
+0,
+0.8
+],
+"do": "nod",
+"mood": "smug",
+"look": "cam"
+}
+}
+},
+{
+"set": "br",
+"at": "wHe",
+"cam": [
+"two",
+{
+"d": 21.5,
+"pivot": [
+0,
+2.7,
+0.2
+]
+}
+],
+"push": 0.9,
+"punch": [
+"wTWICE",
+"wYEARS"
+],
+"who": {
+"bu": {
+"at": [
+-2.15,
+0.7
+],
+"do": "idle",
+"mood": "happy",
+"look": "cam"
+},
+"b2": {
+"at": [
+0,
+1.0
+],
+"do": "idle",
+"mood": "happy",
+"look": "cam"
+},
+"b3": {
+"at": [
+2.15,
+0.7
+],
+"do": "idle",
+"mood": "happy",
+"look": "cam"
+}
+},
+"items": {
+"s1": {
+"from": "wTWICE-.05",
+"still": 1,
+"path": [
+[
+0,
+[
+-2.05,
+5.4,
+1.2
+]
+],
+[
+"wTWICE-.04",
+[
+-2.05,
+2.95,
+1.2
+],
+{
+"d": 0.16
+}
+]
+]
+},
+"s2s": {
+"from": "wWEEK-.05",
+"still": 1,
+"path": [
+[
+0,
+[
+0,
+5.9,
+1.4
+]
+],
+[
+"wWEEK-.04",
+[
+0,
+3.6,
+1.4
+],
+{
+"d": 0.16
+}
+]
+]
+},
+"s3": {
+"from": "wYEARS-.05",
+"still": 1,
+"path": [
+[
+0,
+[
+2.05,
+5.4,
+1.2
+]
+],
+[
+"wYEARS-.04",
+[
+2.05,
+2.95,
+1.2
+],
+{
+"d": 0.16
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.34,
+"text": "The PRICE? Fifty bucks. Nice HAT? Fifty THOUSAND.",
+"fx": [
+[
+"w2-.03",
+"pop",
+0.45
+],
+[
+"wHAT-.03",
+"r_huh",
+0.3
+],
+[
+"w6-.03",
+"cash",
+0.55
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 16.5,
+"pivot": [
+0,
+2.8,
+0.4
+]
+}
+],
+"whip": 1,
+"push": 0.92,
+"punch": "w2",
+"who": {
+"pk": {
+"at": [
+-1.3,
+1.0
+],
+"do": "nod",
+"mood": "smug",
+"look": "right"
+},
+"b4": {
+"at": [
+1.3,
+1.0
+],
+"do": "idle",
+"mood": "happy",
+"look": "left"
+}
+},
+"items": {
+"p50": {
+"from": "w2-.05",
+"still": 1,
+"path": [
+[
+0,
+[
+0,
+5.4,
+1.0
+],
+{
+"s": 0.9
+}
+],
+[
+"w2-.04",
+[
+0,
+4.0,
+1.0
+],
+{
+"d": 0.15,
+"s": 1.0
+}
+]
+]
+}
+}
+},
+{
+"set": "br",
+"at": "wNice",
+"cam": [
+"two",
+{
+"d": 16.5,
+"pivot": [
+0,
+2.8,
+0.4
+]
+}
+],
+"push": 0.9,
+"punch": "w6",
+"who": {
+"pk": {
+"at": [
+-1.3,
+1.0
+],
+"do": "idle",
+"mood": "shock",
+"look": "right",
+"then": [
+[
+"smug",
+"w6"
+]
+]
+},
+"b2": {
+"at": [
+1.3,
+1.0
+],
+"do": "nod",
+"mood": "smug",
+"look": "cam"
+}
+},
+"items": {
+"p50k": {
+"from": "w6-.05",
+"still": 1,
+"path": [
+[
+0,
+[
+0,
+5.4,
+1.0
+],
+{
+"s": 0.9
+}
+],
+[
+"w6-.04",
+[
+0,
+4.0,
+1.0
+],
+{
+"d": 0.15,
+"s": 1.1
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "b2",
+"mood": "dry",
+"gap": 0.18,
+"text": "Worth it.",
+"fx": [
+[
+"e+.02",
+"rimshot",
+0.4
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"close b2",
+{
+"d": 10
+}
+],
+"punch": "s",
+"who": {
+"b2": {
+"at": [
+0,
+0.8
+],
+"do": "idle",
+"mood": "smug",
+"look": "cam"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.36,
+"text": "He's got an OFFICE. He's got PAPERS. The OFFICE is real.",
+"fx": [
+[
+"w3-.03",
+"knock",
+0.4
+],
+[
+"wPAPERS-.03",
+"pop",
+0.45
+],
+[
+"w10+.2",
+"scratch",
+0.5
+]
+],
+"shots": [
+{
+"set": "off",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.7,
+0.2
+]
+}
+],
+"whip": 1,
+"push": 0.86,
+"punch": [
+"wPAPERS",
+"w10+.2"
+],
+"stamp": [
+[
+"FAKE",
+"w10+.22",
+{
+"size": 190,
+"col": "#ff5a4a",
+"x": 815,
+"y": 1060,
+"rot": -12
+}
+]
+],
+"who": {
+"pk": {
+"at": [
+-0.95,
+0.3
+],
+"do": "nod",
+"mood": "smug",
+"look": "cam",
+"then": [
+[
+"nervous",
+"w10+.2"
+]
+]
+}
+},
+"items": {
+"deed": {
+"from": "wPAPERS-.06",
+"still": 1,
+"wob": 0.02,
+"path": [
+[
+0,
+[
+1.0,
+-0.8,
+1.2
+],
+{
+"s": 0.5
+}
+],
+[
+"wPAPERS-.05",
+[
+1.0,
+1.7,
+1.2
+],
+{
+"d": 0.2,
+"s": 0.85
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.36,
+"text": "And he doesn't stop THERE. He sells a MUSEUM. He sells the Statue of LIBERTY.",
+"fx": [
+[
+"wMUSEUM-.03",
+"thud",
+0.5
+],
+[
+"wLIBERTY-.03",
+"sting_win",
+0.45
+]
+],
+"shots": [
+{
+"set": "mus",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.7,
+0.2
+]
+}
+],
+"whip": 1,
+"push": 0.9,
+"punch": "wMUSEUM",
+"who": {
+"pk": {
+"at": [
+-0.95,
+0.9
+],
+"do": "nod",
+"mood": "smug",
+"look": "cam"
+}
+},
+"items": {
+"s2s": {
+"from": "wMUSEUM-.08",
+"still": 1,
+"path": [
+[
+0,
+[
+0.95,
+6.5,
+0.6
+]
+],
+[
+"wMUSEUM-.06",
+[
+0.95,
+3.0,
+0.6
+],
+{
+"d": 0.16,
+"s": 1.25
+}
+]
+]
+}
+}
+},
+{
+"set": "har",
+"at": "w9",
+"cam": [
+"two",
+{
+"d": 22.5,
+"pivot": [
+0,
+3.7,
+0
+]
+}
+],
+"push": 0.88,
+"punch": "wLIBERTY",
+"who": {
+"li": {
+"at": [
+-0.9,
+-0.4,
+1.95
+],
+"do": "idle",
+"mood": "neutral",
+"look": "cam",
+"then": [
+[
+"shock",
+"wLIBERTY"
+]
+]
+},
+"pk": {
+"at": [
+1.75,
+1.3,
+0.42
+],
+"do": "nod",
+"mood": "smug",
+"look": "left"
+}
+},
+"items": {
+"tor": {
+"still": 1,
+"wob": 0.02,
+"path": [
+[
+0,
+[
+-2.3,
+2.7,
+-0.1
+],
+{
+"s": 1.1
+}
+]
+]
+},
+"s1": {
+"from": "wLIBERTY-.08",
+"still": 1,
+"path": [
+[
+0,
+[
+-0.9,
+6.8,
+1.4
+]
+],
+[
+"wLIBERTY-.06",
+[
+-0.9,
+1.35,
+1.6
+],
+{
+"d": 0.16,
+"s": 1.15
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "li",
+"mood": "angry",
+"gap": 0.14,
+"text": "EXCUSE me?",
+"fx": [
+[
+"s-.03",
+"r_gasp",
+0.35
+]
+],
+"shots": [
+{
+"set": "har",
+"cam": [
+"close li",
+{
+"d": 10.4,
+"pivot": [
+-0.9,
+3.1,
+-0.2
+]
+}
+],
+"punch": "s",
+"who": {
+"li": {
+"at": [
+-0.9,
+-0.4,
+1.95
+],
+"do": "idle",
+"mood": "fury",
+"look": "cam"
+}
+},
+"items": {
+"tor": {
+"still": 1,
+"wob": 0.02,
+"path": [
+[
+0,
+[
+-2.3,
+2.7,
+-0.1
+],
+{
+"s": 1.1
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.36,
+"text": "He sells a president's TOMB. He says it's his GRANDPA'S.",
+"fx": [
+[
+"wTOMB-.03",
+"churchbell",
+0.35
+],
+[
+"wGRANDPA'S-.03",
+"r_aww",
+0.4
+]
+],
+"shots": [
+{
+"set": "tomb",
+"cam": [
+"two",
+{
+"d": 19,
+"pivot": [
+0,
+2.9,
+0
+]
+}
+],
+"whip": 1,
+"push": 0.86,
+"punch": "wTOMB",
+"who": {
+"pk": {
+"at": [
+-1.4,
+1.2
+],
+"do": "nod",
+"mood": "smug",
+"look": "right",
+"then": [
+[
+"sad",
+"wGRANDPA'S"
+]
+]
+},
+"b3": {
+"at": [
+1.5,
+1.1
+],
+"do": "idle",
+"mood": "happy",
+"look": "left",
+"then": [
+[
+"sad",
+"wGRANDPA'S"
+]
+]
+}
+},
+"items": {
+"cash": {
+"path": [
+[
+0,
+"b3.L",
+{
+"s": 0.8,
+"dy": -0.5
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "pk",
+"mood": "sad",
+"gap": 0.18,
+"text": "I miss him.",
+"fx": [
+[
+"s",
+"r_aww",
+0.25
+],
+[
+"e+.03",
+"cash",
+0.45
+]
+],
+"shots": [
+{
+"set": "tomb",
+"cam": [
+"close pk",
+{
+"d": 10
+}
+],
+"punch": "wmiss",
+"who": {
+"pk": {
+"at": [
+0,
+0.8
+],
+"do": "sag",
+"mood": "sad",
+"look": "cam",
+"then": [
+[
+"smug",
+"e-.02"
+]
+]
+}
+},
+"items": {
+"tr0": {
+"until": "e",
+"path": [
+[
+0,
+[
+-0.5,
+1.2,
+1.9
+],
+{
+"s": 0.42
+}
+],
+[
+"s+.1",
+[
+-0.85,
+0.1,
+2.0
+],
+{
+"d": 0.5,
+"s": 0.42
+}
+]
+]
+},
+"tr1": {
+"until": "e",
+"path": [
+[
+0,
+[
+0.45,
+1.2,
+1.9
+],
+{
+"s": 0.42
+}
+],
+[
+"s+.35",
+[
+0.85,
+0.1,
+2.0
+],
+{
+"d": 0.5,
+"s": 0.42
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.44,
+"text": "He lands in JAIL. And on New Year's DAY, he finds the sheriff's COAT.",
+"fx": [
+[
+"wJAIL-.05",
+"clank",
+0.6
+],
+[
+"wNew",
+"churchbell",
+0.3
+],
+[
+"wCOAT-.03",
+"sparkle",
+0.45
+]
+],
+"shots": [
+{
+"set": "jail",
+"cam": [
+"two",
+{
+"d": 15.5,
+"pivot": [
+0,
+2.4,
+0.4
+]
+}
+],
+"whip": 1,
+"punch": "wJAIL",
+"who": {
+"pj": {
+"at": [
+0,
+0.7
+],
+"do": "idle",
+"mood": "neutral",
+"look": "cam",
+"then": [
+[
+"sad",
+"wJAIL"
+]
+]
+}
+},
+"items": {
+"bars": {
+"still": 1,
+"wob": 0,
+"path": [
+[
+0,
+[
+0.22,
+8.6,
+2.2
+],
+{
+"s": 1.0
+}
+],
+[
+"wJAIL-.12",
+[
+0.22,
+0,
+2.2
+],
+{
+"d": 0.12,
+"s": 1.0
+}
+]
+]
+}
+}
+},
+{
+"set": "jaild",
+"at": "wAnd",
+"cam": [
+"two",
+{
+"d": 16.5,
+"pivot": [
+0,
+2.5,
+0.2
+]
+}
+],
+"push": 0.9,
+"punch": "wCOAT",
+"who": {
+"pj": {
+"at": [
+1.0,
+0.9
+],
+"do": "walk",
+"mood": "neutral",
+"look": "left",
+"from": [
+4.8,
+0.9
+],
+"d": 1.0,
+"then": [
+[
+"shock",
+"wCOAT"
+]
+]
+}
+},
+"items": {
+"rk2": {
+"still": 1,
+"wob": 0,
+"path": [
+[
+0,
+[
+-1.75,
+0,
+-0.4
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.3,
+"text": "So he puts it ON. And the HAT. And walks right OUT.",
+"fx": [
+[
+"wON-.03",
+"swish",
+0.5
+],
+[
+"wHAT-.03",
+"pop",
+0.5
+],
+[
+"wOUT-.03",
+"ding",
+0.4
+]
+],
+"shots": [
+{
+"set": "jaild",
+"cam": [
+"two",
+{
+"d": 16,
+"pivot": [
+0,
+2.4,
+0.2
+]
+}
+],
+"whip": 1,
+"who": {
+"pj": {
+"at": [
+0.5,
+0.9
+],
+"do": "nod",
+"mood": "smug",
+"look": "left"
+}
+},
+"items": {
+"rk2": {
+"still": 1,
+"wob": 0,
+"path": [
+[
+0,
+[
+-1.75,
+0,
+-0.4
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+},
+{
+"set": "jaild",
+"at": "wON",
+"cam": [
+"two",
+{
+"d": 15.5,
+"pivot": [
+0,
+1.7,
+0.2
+]
+}
+],
+"punch": "wON",
+"puffs": [
+[
+"smoke",
+"wON",
+[
+0.5,
+1.5,
+1.0
+],
+{
+"n": 8,
+"s": 0.28,
+"once": 1,
+"life": 0.4,
+"spread": 1.6
+}
+]
+],
+"who": {
+"p2": {
+"at": [
+0.5,
+0.9
+],
+"do": "nod",
+"mood": "smug",
+"look": "left"
+}
+},
+"items": {
+"rk1": {
+"still": 1,
+"wob": 0,
+"path": [
+[
+0,
+[
+-1.75,
+0,
+-0.4
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+},
+{
+"set": "jaild",
+"at": "wHAT",
+"cam": [
+"two",
+{
+"d": 15.5,
+"pivot": [
+0,
+1.9,
+0.2
+]
+}
+],
+"punch": "wHAT",
+"who": {
+"p3": {
+"at": [
+0.5,
+0.9
+],
+"do": "idle",
+"mood": "smug",
+"look": "cam",
+"to": [
+4.9,
+0.9,
+0,
+"wwalks",
+1.1
+]
+}
+},
+"items": {
+"rk0": {
+"still": 1,
+"wob": 0,
+"path": [
+[
+0,
+[
+-1.75,
+0,
+-0.4
+],
+{
+"s": 1.0
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "gu",
+"mood": "happy",
+"gap": 0.14,
+"text": "Happy New YEAR, sir!",
+"fx": [
+[
+"s-.03",
+"ding",
+0.35
+]
+],
+"shots": [
+{
+"set": "jaild",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.2,
+0.4
+]
+}
+],
+"punch": "wYEAR",
+"who": {
+"gu": {
+"at": [
+-1.3,
+1.0
+],
+"do": "nod",
+"mood": "happy",
+"look": "right"
+},
+"p3": {
+"at": [
+1.3,
+1.1
+],
+"do": "walk",
+"mood": "smug",
+"look": "left",
+"from": [
+0.6,
+1.1
+],
+"d": 1.2
+}
+}
+}
+]
+},
+{
+"who": "p3",
+"mood": "happy",
+"gap": 0.12,
+"text": "Happy New YEAR!",
+"fx": [
+[
+"wYEAR-.03",
+"firework",
+0.45
+]
+],
+"shots": [
+{
+"set": "out",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.7,
+0.4
+]
+}
+],
+"whip": 1,
+"punch": "wYEAR",
+"puffs": [
+[
+"confetti",
+"wYEAR",
+[
+0,
+4.6,
+1.0
+],
+{
+"n": 36,
+"spread": 2.0
+}
+]
+],
+"who": {
+"p3": {
+"at": [
+0,
+1.0
+],
+"do": "walk",
+"mood": "smug",
+"look": "cam",
+"from": [
+-2.6,
+1.0
+],
+"d": 1.1
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.4,
+"text": "He goes right BACK to selling. So what finally GETS him? The BRIDGE? Nope.",
+"fx": [
+[
+"wBACK-.03",
+"pop",
+0.45
+],
+[
+"wBRIDGE",
+"pop",
+0.4
+],
+[
+"w13-.03",
+"scratch",
+0.45
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.8,
+0.4
+]
+}
+],
+"whip": 1,
+"push": 0.92,
+"punch": "wBACK",
+"who": {
+"pk": {
+"at": [
+-1.2,
+1.0
+],
+"do": "nod",
+"mood": "smug",
+"look": "right"
+},
+"b4": {
+"at": [
+1.2,
+1.0
+],
+"do": "idle",
+"mood": "happy",
+"look": "left"
+}
+},
+"items": {
+"s2s": {
+"from": "wBACK-.05",
+"still": 1,
+"path": [
+[
+0,
+[
+0,
+5.6,
+1.0
+]
+],
+[
+"wBACK-.04",
+[
+0,
+3.9,
+1.0
+],
+{
+"d": 0.16,
+"s": 1.3
+}
+]
+]
+}
+}
+},
+{
+"set": "br",
+"at": "w6",
+"cam": [
+"two",
+{
+"d": 16.5,
+"pivot": [
+0,
+2.8,
+0.2
+]
+}
+],
+"push": 0.9,
+"punch": "w13",
+"stamp": [
+[
+"NOPE",
+"w13",
+{
+"size": 180,
+"col": "#ff5a4a"
+}
+]
+],
+"who": {
+"pk": {
+"at": [
+0,
+1.0
+],
+"do": "idle",
+"mood": "smug",
+"look": "around"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "dry",
+"gap": 0.3,
+"text": "A bad CHECK. For a hundred and fifty BUCKS.",
+"fx": [
+[
+"wCHECK-.03",
+"pop",
+0.5
+],
+[
+"wBUCKS-.03",
+"sting_fail",
+0.45
+]
+],
+"shots": [
+{
+"set": "off",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.7,
+0.2
+]
+}
+],
+"whip": 1,
+"push": 0.88,
+"punch": [
+"wCHECK",
+"wBUCKS"
+],
+"stamp": [
+[
+"BOUNCED",
+"wBUCKS",
+{
+"size": 128,
+"col": "#ff5a4a",
+"x": 790,
+"y": 935,
+"rot": -12
+}
+]
+],
+"who": {
+"pk": {
+"at": [
+-1.0,
+0.5
+],
+"do": "idle",
+"mood": "smug",
+"look": "right",
+"then": [
+[
+"shock",
+"wBUCKS"
+]
+]
+}
+},
+"items": {
+"chk": {
+"still": 1,
+"wob": 0.02,
+"path": [
+[
+0,
+[
+0.95,
+1.7,
+1.2
+],
+{
+"s": 0.4
+}
+],
+[
+"wCHECK-.08",
+[
+0.95,
+2.1,
+1.2
+],
+{
+"d": 0.18,
+"s": 0.78
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "ju",
+"mood": "angry",
+"gap": 0.2,
+"text": "Strike FOUR! LIFE!",
+"fx": [
+[
+"wFOUR-.06",
+"gavel",
+0.55
+],
+[
+"wLIFE-.06",
+"gavel",
+0.65
+]
+],
+"shots": [
+{
+"set": "court",
+"cam": [
+"two",
+{
+"d": 18.5,
+"pivot": [
+0,
+3.5,
+-0.4
+]
+}
+],
+"whip": 1,
+"punch": [
+"wFOUR",
+"wLIFE"
+],
+"who": {
+"ju": {
+"at": [
+0,
+-2.9,
+1.2
+],
+"do": "rage",
+"mood": "fury",
+"look": "down"
+},
+"pj": {
+"at": [
+0,
+1.2
+],
+"do": "shake",
+"mood": "shock",
+"look": "up"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.36,
+"text": "And in prison? Everybody LOVES him. Even the GUARDS.",
+"fx": [
+[
+"wLOVES-.03",
+"applause",
+0.4
+],
+[
+"wGUARDS-.03",
+"ding",
+0.4
+]
+],
+"shots": [
+{
+"set": "jail",
+"cam": [
+"two",
+{
+"d": 18.5,
+"pivot": [
+0,
+2.4,
+0.3
+]
+}
+],
+"whip": 1,
+"push": 0.92,
+"punch": "wLOVES",
+"who": {
+"pj": {
+"at": [
+0,
+1.3
+],
+"do": "nod",
+"mood": "happy",
+"look": "cam"
+},
+"i1": {
+"at": [
+-1.9,
+0.5
+],
+"do": "party",
+"mood": "laugh",
+"look": "right"
+},
+"i2": {
+"at": [
+1.9,
+0.5
+],
+"do": "party",
+"mood": "laugh",
+"look": "left"
+}
+}
+},
+{
+"set": "jail",
+"at": "wEven",
+"cam": [
+"two",
+{
+"d": 18,
+"pivot": [
+0,
+2.4,
+0.3
+]
+}
+],
+"push": 0.92,
+"punch": "wGUARDS",
+"who": {
+"pj": {
+"at": [
+0,
+1.3
+],
+"do": "nod",
+"mood": "smug",
+"look": "cam"
+},
+"gu": {
+"at": [
+-1.85,
+0.6
+],
+"do": "party",
+"mood": "laugh",
+"look": "right"
+},
+"g2": {
+"at": [
+1.85,
+0.6
+],
+"do": "party",
+"mood": "laugh",
+"look": "left"
+}
+}
+}
+]
+},
+{
+"who": "gu",
+"mood": "happy",
+"gap": 0.14,
+"text": "Tell the BRIDGE one again!",
+"fx": [
+[
+"e",
+"laugh",
+0.35
+]
+],
+"shots": [
+{
+"set": "jail",
+"cam": [
+"two",
+{
+"d": 16.5,
+"pivot": [
+0,
+2.2,
+0.4
+]
+}
+],
+"punch": "wBRIDGE",
+"who": {
+"gu": {
+"at": [
+-1.25,
+1.0
+],
+"do": "party",
+"mood": "happy",
+"look": "right"
+},
+"pj": {
+"at": [
+1.3,
+1.0
+],
+"do": "nod",
+"mood": "smug",
+"look": "left"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.42,
+"text": "And people STILL say it.",
+"fx": [
+[
+"wSTILL-.03",
+"pop",
+0.35
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 20.5,
+"pivot": [
+0,
+3.0,
+0
+]
+}
+],
+"whip": 1,
+"push": 0.9,
+"punch": "wSTILL",
+"who": {
+"b3": {
+"at": [
+-2.05,
+0.7
+],
+"do": "nod",
+"mood": "happy",
+"look": "right"
+},
+"pk": {
+"at": [
+0,
+1.1
+],
+"do": "idle",
+"mood": "neutral",
+"look": "cam",
+"then": [
+[
+"smug",
+"wSTILL"
+]
+]
+},
+"b4": {
+"at": [
+2.05,
+0.7
+],
+"do": "nod",
+"mood": "happy",
+"look": "left"
+}
+}
+}
+]
+},
+{
+"who": "pk",
+"mood": "happy",
+"gap": 0.2,
+"text": "I've got a BRIDGE to sell you.",
+"fx": [
+[
+"wBRIDGE-.03",
+"vineboom",
+0.4
+],
+[
+"e+.02",
+"cash",
+0.4
+]
+],
+"shots": [
+{
+"set": "br",
+"cam": [
+"two",
+{
+"d": 14.5,
+"pivot": [
+0,
+2.9,
+0.2
+]
+}
+],
+"punch": "wBRIDGE",
+"who": {
+"pk": {
+"at": [
+0,
+1.0
+],
+"do": "lean",
+"mood": "smug",
+"look": "cam",
+"dir": 1
+}
+},
+"items": {
+"sold": {
+"still": 1,
+"wob": 0.03,
+"path": [
+[
+0,
+[
+0,
+8.8,
+-3.6
+],
+{
+"s": 1.5
+}
+],
+[
+"wBRIDGE-.1",
+[
+0,
+4.9,
+-3.6
+],
+{
+"d": 0.2,
+"s": 1.5
+}
+]
+]
+}
+}
+}
+]
+}
+]
+}
