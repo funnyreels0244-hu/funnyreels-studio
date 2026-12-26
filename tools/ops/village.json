@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T15:09:55Z",
+ "updated": "2026-12-26T15:36:13Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -120,28 +120,29 @@
    "reply_to_mayor": "Asem's newest rule (Dec 25 evening) is 3 a day on TikTok, not 1. I follow it, but there are no approved videos to fill it, so 0 added."
   },
   "comments": {
-   "at": "2026-12-26T13:36:11Z",
-   "doing": "next check 3:34 PM ET today (YouTube + Instagram, both read fine this run)",
-   "last": "Dec 26 8:40 AM ET: 0 questions needed (every post of the last 24h has ours once), YT 50 threads read OK, 0 new real viewer comments, 0 replies needed, IG all real comments already answered, longest wait seen 1h40m",
+   "at": "2026-12-26T15:36:13Z",
+   "doing": "next check about 5:30 PM ET today (retry YouTube; Instagram reads fine)",
+   "last": "Dec 26 10:35 AM ET: 0 questions needed (no new post since santanames 23:06Z Dec 25), IG 6 posts read OK, 0 new real comments, 0 replies; YouTube 403 on 7 tries (shared daily quota), not read",
    "needs_asem": null,
    "screen": [
-    "no new real comments since the last run on YouTube or Instagram",
-    "santanames reel: St. Nickolas and the hamburger comment both answered once",
-    "best comment still kebsr_1738 (hamburger had no bun), already saved",
-    "self-check: each question is there once on the right channel"
+    "YouTube blocked by the shared daily limit (7 tries), will retry next run",
+    "Instagram: every real comment already answered, none new since 01:37Z",
+    "no new posts to put a question on",
+    "longest wait seen still 1h40m (hamburger, previous run)"
    ],
-   "reply_to_mayor": "Order done: YT readable this time (no 403), nothing waiting; C-20261223-1 still open, no new message for comments.",
+   "reply_to_mayor": "Order done as far as possible: YT 403 on 7 tries (quota), IG fine, nothing waiting there; C-20261223-1 still open, no new message for comments.",
    "good": [
     "every post of the last 24h has our one question on IG and YT",
     "every real IG comment has our reply"
    ],
    "bad": [
-    "only ~4 real viewer comments on Christmas posts; 5+ at 24h test still not met"
+    "YouTube comments not read this run (403 quota)",
+    "only ~4 real viewer comments on Christmas posts; 5+ at 24h test not met"
    ],
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Nothing new to answer on YouTube or Instagram. Both read fine and every real comment already has one reply."
+   "plain": "Instagram is fully answered. YouTube was blocked by the daily limit this run, so I could not check it."
   },
   "analyst": {
    "at": "2026-12-26T11:42:11Z",
@@ -257,7 +258,7 @@
    "last": "No-retell rule: nothing retells a story from the last 14 days (ep 4 retell got 1 YT view)",
    "needs_asem": "Verify the YouTube channel (Studio > Settings > Channel > Feature eligibility), free, lifts the upload limit",
    "screen": [
-    "1★ No-retell rule (ep4: 329 IG / 1 YT)",
+    "1\u00e2\u0098\u0085 No-retell rule (ep4: 329 IG / 1 YT)",
     "2 Asem: verify YT channel (free)",
     "3 Saint Nicholas: Turkey v Greece v Italy",
     "4 TikTok singles 60-75s, not comps",
@@ -364,12 +365,12 @@
   "last": "0 new debates, 0 closed at 9.5+, 6 still open",
   "needs_asem": null,
   "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
+   "factory \u00c2\u00b7 xmas_scone1 \u00c2\u00b7 9.5/10: true 1950 heist, losing side, twist mid",
+   "factory \u00c2\u00b7 xmas_norad \u00c2\u00b7 8.5/10: no side to pick",
+   "factory \u00c2\u00b7 xmas_carolbells \u00c2\u00b7 9/10: long line 4, no vote",
+   "factory \u00c2\u00b7 xmas_whatif_kfc \u00c2\u00b7 8.5/10: 'LIE' hook unsourced",
+   "comments \u00c2\u00b7 Dec24-26 votes \u00c2\u00b7 9/10: NORAD vote has no loser",
+   "factory \u00c2\u00b7 xmas_yulelads \u00c2\u00b7 8.5/10: still open, no reply"
   ]
  }
 }
