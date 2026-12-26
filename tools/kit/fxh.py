@@ -83,3 +83,21 @@ def pat(slug,args,secs=60,gap=3):   # YouTube: always account funnyreels, retrie
 def fx_feed():
     x=subprocess.run(['curl','-sL','-m','20',f'https://www.youtube.com/feeds/videos.xml?channel_id={CH}'],capture_output=True,text=True).stdout
     return list(zip(fxre.findall(r'<yt:videoId>(.*?)<',x),fxre.findall(r'<title>(.*?)</title>',x)[1:],fxre.findall(r'<published>(.*?)<',x)[1:]))
+def fx_bundle(fid,sha,msg):   # {'main':{path:text},'media':{path:base64}} from Drive into both branches
+    from concurrent.futures import ThreadPoolExecutor
+    b=fx_drive_bundle(fid,sha); out=[]
+    for br,enc in (('main','utf-8'),('media','base64')):
+        fs=b.get(br) or {}
+        if not fs: continue
+        def bl(kv):
+            r,e=fx_api('POST','/git/blobs',body={'content':kv[1],'encoding':enc}); assert not e,e; return kv[0],r['sha']
+        with ThreadPoolExecutor(4) as ex: S=list(ex.map(bl,fs.items()))
+        for _ in range(3):
+            h=fx_api('GET',f'/git/ref/heads/{br}')[0]['object']['sha']; tr=fx_api('GET',f'/git/commits/{h}')[0]['tree']['sha']
+            t,e=fx_api('POST','/git/trees',body={'base_tree':tr,'tree':[{'path':p,'mode':'100644','type':'blob','sha':x} for p,x in S]}); assert not e,e
+            c,e=fx_api('POST','/git/commits',body={'message':msg,'tree':t['sha'],'parents':[h]}); assert not e,e
+            r,e=fx_api('PATCH',f'/git/refs/heads/{br}',body={'sha':c['sha'],'force':False})
+            if not e: out.append(c['sha'][:8]); break
+            time.sleep(2)
+        else: out.append('ERR '+str(e))
+    return out
