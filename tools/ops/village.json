@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T03:46:06Z",
+ "updated": "2026-12-26T05:03:56Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -182,18 +182,18 @@
    ]
   },
   "mayor": {
-   "at": "2026-12-25T05:04:09Z",
-   "plain": "All crew jobs ran fine last night; three questions are waiting for Asem.",
+   "at": "2026-12-26T05:03:56Z",
+   "plain": "All workers showed up. Saturday's Swiss video needs Asem's yes or no before 10 AM.",
    "doing": "next meeting tonight 12:00 AM",
-   "last": "Roll call 9/9 running jobs succeeded, factory paused. 0 failed GitHub runs. 2 mistakes waiting for Asem. TikTok has no posts Dec 27, 29, 30.",
-   "needs_asem": "Fill TikTok Dec 27/29/30 with single stories, or skip? And check the chicken Short (1 view) in YouTube Studio.",
+   "last": "9/9 workers OK, 1 new mistake waiting, 4 questions for Asem",
+   "needs_asem": "Swiss video Sat 10 AM: keep the booked copy or stop it? (the fixed copy shows the wrong channel name)",
    "screen": [
-    "Crew: all ran OK, factory paused",
-    "Posts Dec 24: YT 3/3, IG 2/2, TT 1/1",
-    "Queue: YT+IG to Dec 31, TT gaps 27/29/30",
-    "Chicken Short: 1 view at 3 h",
-    "2 mistakes waiting (main chat as factory)",
-    "YT allowance runs out every night"
+    "Workers 9/9 OK, factory paused",
+    "Dec 25 posts 3/2/1 on plan",
+    "Swiss video: needs Asem",
+    "TikTok Dec 27/29/30 empty",
+    "Nothing booked after Dec 31",
+    "1 new mistake: comments"
    ]
   },
   "critic": {
@@ -263,7 +263,7 @@
   "president": {}
  },
  "townhall": {
-  "at": "2026-12-25T05:04:09Z",
+  "at": "2026-12-26T05:03:56Z",
   "attendees": [
    "youtube",
    "instagram",
@@ -273,69 +273,85 @@
    "strategist",
    "critic",
    "backup",
-   "growthlab"
+   "growthlab",
+   "mayor (factory paused)"
   ],
   "decisions": [
    {
-    "problem": "TikTok has no posts Dec 27, 29, 30",
+    "problem": "Swiss video Sat 10 AM: no written yes, map over mouth 65.5 s, fixed copy shows wrong channel name",
     "options": [
-     "ask Asem for single stories",
-     "skip those days",
-     "repost old cuts",
-     "3-in-1 cuts of approved videos",
-     "wait for factory"
+     "Ask Asem (needs.json)",
+     "Swap in fixed copy now",
+     "Stop the post",
+     "Let booked copy go",
+     "Re-render fix with @funnyreels"
     ],
-    "pick": "ask Asem for single stories",
-    "why": "Only he can approve new posts and singles get 3.6x the views.",
-    "done": "needs.json tt_gaps_dec27_29_30"
+    "pick": "Ask Asem",
+    "why": "Posting/approving is his call, and the fixed copy carries @badideatruestory so swapping it would be worse.",
+    "done": "needs.json swiss_copy added"
    },
    {
-    "problem": "Chicken Short 1 view at 3 h",
+    "problem": "TikTok empty Dec 27, 29, 30",
     "options": [
-     "Asem checks Studio",
-     "YouTube worker re-reads at 3:08",
-     "re-upload",
-     "leave it",
-     "ask on comments"
+     "Asem OKs single stories",
+     "Skip days",
+     "Repost old cuts",
+     "3-in-1 cuts",
+     "Wait for factory"
     ],
-    "pick": "Asem checks Studio",
-    "why": "A restriction label is only visible in Studio; the 3:08 run reads the views anyway.",
-    "done": "needs.json chicken_short_1view"
+    "pick": "Asem OKs single stories",
+    "why": "Singles got ~3.6x cuts' views and only he can approve new posts.",
+    "done": "still open in needs.json (2nd night)"
    },
    {
-    "problem": "YouTube allowance used up every night",
+    "problem": "Factory paused, nothing booked after Dec 31",
     "options": [
-     "move stat reads to 3:08 run",
-     "cut reads in other jobs",
+     "Asem unpauses",
+     "Main chat builds",
+     "Strategist refills",
+     "Growthlab plans only",
+     "Ignore"
+    ],
+    "pick": "Asem unpauses",
+    "why": "Turning a worker on is his call; queue runs dry Jan 1.",
+    "done": "still open in needs.json"
+   },
+   {
+    "problem": "Sunday sofa video says NIGHT 2, night 1 removed",
+    "options": [
+     "Ask Asem keep/swap",
+     "Swap myself",
+     "Edit text",
+     "Leave it",
+     "Delay a day"
+    ],
+    "pick": "Ask Asem keep/swap",
+    "why": "Changing a booked post is not mine to do.",
+    "done": "needs.json sofa_night2 added"
+   },
+   {
+    "problem": "YouTube allowance burns out nightly (comments 403 on 117 tries)",
+    "options": [
+     "Comments reads youtube worker's ids/stats",
+     "Cut reads",
      "Studio by hand",
-     "ask Google for more",
-     "accept"
+     "Ask Google for more",
+     "Accept"
     ],
-    "pick": "move stat reads to 3:08 run",
-    "why": "Free, and the YouTube worker already writes stats into village.",
-    "done": "strategist reads village stats; no prompt change tonight"
-   },
-   {
-    "problem": "Factory paused, no IG after Dec 31",
-    "options": [
-     "ask Asem to unpause",
-     "main chat keeps building",
-     "strategist refills",
-     "growthlab plans",
-     "ignore"
-    ],
-    "pick": "ask Asem to unpause",
-    "why": "Turning a worker on is his call.",
-    "done": "needs.json factory_paused"
+    "pick": "Comments uses the youtube worker's ids",
+    "why": "Free, and the 2 comments mistakes came from wrong ids.",
+    "done": "lesson in comments handbook"
    }
   ],
   "minutes": [
-   "9 of 9 running jobs succeeded; factory paused by Asem",
-   "0 failed GitHub runs in the last 30",
-   "Dec 24: YT 3/3, IG 2/2, TT 1/1",
-   "Santa tracker 1,039 views day 1; chicken Short 1 view at 3 h",
-   "2 mistakes on factory (main chat) wait for Asem",
-   "3 questions added for Asem"
+   "9 of 9 running workers succeeded; factory paused.",
+   "Dec 25: YT 3/3, IG 2/2, TT 1/1 (66 s, AI label).",
+   "Coca-Cola Santa 1,143 YT views, above 983 median.",
+   "Board run failed once (GitHub 503), rerun OK.",
+   "New mistake waiting: comments-20261225-2.",
+   "Waiting from before: factory x3, comments x1.",
+   "4 questions for Asem: Swiss, TT gaps, factory, sofa.",
+   "No worker fired, paused or changed."
   ]
  },
  "critic": {
