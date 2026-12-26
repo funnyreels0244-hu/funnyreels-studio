@@ -1,0 +1,680 @@
+{
+ "slug": "lisaheist",
+ "seconds": 63.6,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 1.8,
+   "to": 2.3,
+   "line": 1,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 2.5,
+   "to": 4.0,
+   "line": null,
+   "problem": "The character representing Picasso has the German flag instead of the Spanish flag.",
+   "fix": "Change the flag to the Spanish flag (red, yellow, red horizontal stripes).",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 6.2,
+   "to": 10.0,
+   "line": 4,
+   "problem": "people may swipe here (60%): Slow backstory kills early momentum.",
+   "fix": "An insider just walked out with her.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 12.4,
+   "to": 14.3,
+   "line": 6,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 15.0,
+   "to": 29.5,
+   "line": null,
+   "problem": "The character representing Picasso has the German flag instead of the Spanish flag.",
+   "fix": "Change the flag to the Spanish flag.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 19.5,
+   "to": 20.8,
+   "line": 8,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 28.3,
+   "to": 29.6,
+   "line": 11,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 33.9,
+   "to": 34.8,
+   "line": 13,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 35.3,
+   "to": 35.5,
+   "line": 14,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 35.8,
+   "to": 36.7,
+   "line": 15,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 38.0,
+   "to": 39.0,
+   "line": null,
+   "problem": "The character representing Picasso has the German flag instead of the Spanish flag.",
+   "fix": "Change the flag to the Spanish flag.",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 39.9,
+   "to": 43.4,
+   "line": 17,
+   "problem": "people may swipe here (70%): Time jumps and dates feel like school.",
+   "fix": "He got caught trying to sell her later.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 44.0,
+   "to": 47.1,
+   "line": 18,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 51.2,
+   "to": 52.3,
+   "line": 20,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 52.9,
+   "to": 56.1,
+   "line": 21,
+   "problem": "people may swipe here (45%): Irrelevant legal details kill the vibe.",
+   "fix": "Italy loved him, but he went to jail.",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 59.5,
+   "to": 62.0,
+   "line": null,
+   "problem": "The character representing Picasso has the German flag instead of the Spanish flag.",
+   "fix": "Change the flag to the Spanish flag.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 62.4,
+   "to": 62.8,
+   "line": 23,
+   "problem": " doesn't sound like  here. A blind listener heard: american",
+   "fix": "new  voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 1.5,
+   "to": 2.0,
+   "line": 1,
+   "problem": "no character on screen while  is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 28.3,
+   "to": 29.6,
+   "line": 11,
+   "problem": "doesn't make sense: The friend reference is too vague.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "story",
+   "from": 44.0,
+   "to": 47.1,
+   "line": 18,
+   "problem": "doesn't make sense: The Leonardo name-drop is confusingly explained.",
+   "fix": "rewrite this line",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "n": {
+   "name": "",
+   "lines": 14,
+   "recognised": 1.0,
+   "accent": 10.0,
+   "human": 7.5
+  },
+  "fr": {
+   "name": "",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 7.5
+  },
+  "es": {
+   "name": "",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 7.5
+  },
+  "c1": {
+   "name": "",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 7.5
+  },
+  "it": {
+   "name": "",
+   "lines": 3,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 7.5
+  },
+  "dl": {
+   "name": "",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 7.5
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "n",
+   "text": "This guy just STOLE the MONA LISA.",
+   "t0": 0.0,
+   "t1": 1.54,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "fr",
+   "text": "WHERE IS SHE?!",
+   "t0": 1.82,
+   "t1": 2.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "n",
+   "text": "So the cops grab PICASSO.",
+   "t0": 2.6,
+   "t1": 3.98,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 3,
+   "who": "n",
+   "text": "But she's in this guy's BEDROOM.",
+   "t0": 4.26,
+   "t1": 5.72,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 4,
+   "who": "n",
+   "text": "He used to WORK at that museum. So he took her off the WALL... and walked OUT.",
+   "t0": 6.2,
+   "t1": 10.04,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "n",
+   "text": "And nobody noticed for a whole DAY.",
+   "t0": 10.56,
+   "t1": 12.08,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 6,
+   "who": "fr",
+   "text": "She's probably getting her PICTURE taken.",
+   "t0": 12.44,
+   "t1": 14.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "n",
+   "text": "Now PICASSO'S sweating. Because he DOES have stolen stuff from that museum.",
+   "t0": 14.98,
+   "t1": 19.26,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 8,
+   "who": "es",
+   "text": "Not HER! Just... two little HEADS.",
+   "t0": 19.52,
+   "t1": 20.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "n",
+   "text": "So at midnight he goes to dump them in the RIVER... and chickens OUT.",
+   "t0": 21.44,
+   "t1": 24.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 10,
+   "who": "n",
+   "text": "In court he's CRYING. And they ask about his best FRIEND.",
+   "t0": 25.38,
+   "t1": 28.34,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "es",
+   "text": "Never SEEN him.",
+   "t0": 28.34,
+   "t1": 29.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 12,
+   "who": "n",
+   "text": "They let him GO. Then the cops knock on the REAL thief's door.",
+   "t0": 30.04,
+   "t1": 33.46,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "c1",
+   "text": "Seen the MONA LISA?",
+   "t0": 33.9,
+   "t1": 34.8,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 14,
+   "who": "it",
+   "text": "NOPE.",
+   "t0": 35.26,
+   "t1": 35.48,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 15,
+   "who": "c1",
+   "text": "Okay. BYE.",
+   "t0": 35.78,
+   "t1": 36.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 8.5
+   }
+  },
+  {
+   "i": 16,
+   "who": "n",
+   "text": "She was RIGHT THERE. They questioned him TWICE.",
+   "t0": 37.16,
+   "t1": 39.18,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 17,
+   "who": "n",
+   "text": "TWO YEARS later, he tries to SELL her. And he signs the letter... LEONARDO.",
+   "t0": 39.86,
+   "t1": 43.44,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "dl",
+   "text": "LEONARDO? He's been DEAD for almost four hundred YEARS!",
+   "t0": 44.04,
+   "t1": 47.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 19,
+   "who": "n",
+   "text": "So he looks at her... it's really HER... and he calls the COPS.",
+   "t0": 47.74,
+   "t1": 50.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "it",
+   "text": "I was just bringing her HOME!",
+   "t0": 51.22,
+   "t1": 52.3,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 21,
+   "who": "n",
+   "text": "Some people in Italy called him a HERO. He did SEVEN MONTHS.",
+   "t0": 52.88,
+   "t1": 56.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 22,
+   "who": "n",
+   "text": "And before all this? She wasn't even that FAMOUS. Now she's the most famous painting on EARTH.",
+   "t0": 56.86,
+   "t1": 61.92,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 23,
+   "who": "it",
+   "text": "You're WELCOME.",
+   "t0": 62.36,
+   "t1": 62.8,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 7.5,
+    "fits": 8.5
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.3,
+ "model": "gemini-3-flash-preview"
+}
