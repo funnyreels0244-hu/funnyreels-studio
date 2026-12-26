@@ -1,0 +1,232 @@
+{
+ "title": "HE SOLD THE EIFFEL TOWER",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 77
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "vi": {
+   "ref": "us",
+   "flag": "cz",
+   "name": "VICTOR"
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "THE BUYER"
+  },
+  "us": {
+   "ref": "us",
+   "flag": "us",
+   "name": "SHERIFF"
+  },
+  "cap": {
+   "ref": "us",
+   "flag": "us",
+   "name": "AL CAPONE"
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just SOLD the EIFFEL TOWER.",
+   "tts": "This guy just sold the Eiffel Tower."
+  },
+  {
+   "who": "fr",
+   "text": "It's MINE!",
+   "tts": "it's mine!"
+  },
+  {
+   "who": "n",
+   "text": "He does NOT own the Eiffel Tower.",
+   "tts": "He does not own the Eiffel Tower."
+  },
+  {
+   "who": "n",
+   "text": "And somehow, that's not even his CRAZIEST trick.",
+   "tts": "And somehow, that's not even his craziest trick."
+  },
+  {
+   "who": "n",
+   "text": "Meet VICTOR. He reads that the tower is RUSTY, and costs a FORTUNE.",
+   "tts": "Meet Victor. He reads that the tower is rusty, and costs a fortune."
+  },
+  {
+   "who": "vi",
+   "text": "...interesting.",
+   "tts": "interesting."
+  },
+  {
+   "who": "n",
+   "text": "So he prints some FAKE paperwork, and BOOM. Now he's the GOVERNMENT.",
+   "tts": "So he prints some fake paperwork, and boom! Now he's the government."
+  },
+  {
+   "who": "vi",
+   "text": "We're selling it for SCRAP. Tell NOBODY.",
+   "tts": "we're selling it for scrap. tell nobody."
+  },
+  {
+   "who": "n",
+   "text": "One guy wants it so BAD, he even pays a BRIBE.",
+   "tts": "One guy wants it so bad, he even pays a bribe."
+  },
+  {
+   "who": "fr",
+   "text": "SEVENTY thousand! CASH!",
+   "tts": "seventy thousand! cash!"
+  },
+  {
+   "who": "n",
+   "text": "One HOUR later, Victor's on a TRAIN.",
+   "tts": "One hour later, Victor's on a train."
+  },
+  {
+   "who": "n",
+   "text": "And the buyer? Too EMBARRASSED to call the police.",
+   "tts": "And the buyer? He's too embarrassed to call the police."
+  },
+  {
+   "who": "fr",
+   "text": "Hello, POLICE? I bought the... NEVER MIND.",
+   "tts": "hello, police? i bought the... never mind."
+  },
+  {
+   "who": "n",
+   "text": "Nobody calls the cops. So he tries it AGAIN.",
+   "tts": "Nobody calls the cops. So he tries it again!"
+  },
+  {
+   "who": "vi",
+   "text": "Who wants a TOWER?",
+   "tts": "who wants a tower?"
+  },
+  {
+   "who": "n",
+   "text": "This time, somebody calls the cops. So... AMERICA!",
+   "tts": "This time, somebody calls the cops. So... America!"
+  },
+  {
+   "who": "n",
+   "text": "There, he sells a SHERIFF a box that PRINTS MONEY.",
+   "tts": "There, he sells a sheriff a box that prints money."
+  },
+  {
+   "who": "us",
+   "text": "It prints MONEY?!",
+   "tts": "it prints money?!"
+  },
+  {
+   "who": "n",
+   "text": "It does NOT print money.",
+   "tts": "It does not print money."
+  },
+  {
+   "who": "n",
+   "text": "The sheriff hunts him down, all the way to CHICAGO.",
+   "tts": "The sheriff hunts him down, all the way to Chicago."
+  },
+  {
+   "who": "us",
+   "text": "Your box is BROKEN!",
+   "tts": "your box is broken!"
+  },
+  {
+   "who": "vi",
+   "text": "You're using it WRONG.",
+   "tts": "you're using it wrong."
+  },
+  {
+   "who": "n",
+   "text": "And the sheriff BELIEVES him!",
+   "tts": "And the sheriff believes him!"
+  },
+  {
+   "who": "n",
+   "text": "Victor even gives him a REFUND. In FAKE money.",
+   "tts": "Victor even gives him a refund... in fake money."
+  },
+  {
+   "who": "n",
+   "text": "Then he goes after the SCARIEST man in America. AL CAPONE.",
+   "tts": "Then he goes after the scariest man in America. Al Capone."
+  },
+  {
+   "who": "n",
+   "text": "He takes FIFTY THOUSAND dollars. Two months later, he gives it ALL back.",
+   "tts": "He takes fifty thousand dollars. Two months later, he gives it all back."
+  },
+  {
+   "who": "cap",
+   "text": "Finally. An HONEST man.",
+   "tts": "finally. an honest man."
+  },
+  {
+   "who": "n",
+   "text": "Capone is so TOUCHED, he tips him FIVE THOUSAND.",
+   "tts": "Capone is so touched, he tips him five thousand!"
+  },
+  {
+   "who": "n",
+   "text": "...THAT was the scam.",
+   "tts": "That, was the scam."
+  },
+  {
+   "who": "n",
+   "text": "They finally LOCK HIM UP. So he climbs out the WINDOW, on his own BEDSHEETS.",
+   "tts": "They finally lock him up. So he climbs out the window, on his own bedsheets."
+  },
+  {
+   "who": "n",
+   "text": "People are STARING. So he pretends he's washing the WINDOWS.",
+   "tts": "People are staring. So he pretends he's washing the windows."
+  },
+  {
+   "who": "vi",
+   "text": "MORNING!",
+   "tts": "morning!"
+  },
+  {
+   "who": "n",
+   "text": "They did CATCH him. TWENTY years in ALCATRAZ.",
+   "tts": "They did catch him. Twenty years in Alcatraz."
+  },
+  {
+   "who": "n",
+   "text": "But somewhere in PARIS...",
+   "tts": "But somewhere in Paris..."
+  },
+  {
+   "who": "fr",
+   "text": "So... when can I PICK IT UP?",
+   "tts": "so... when can i pick it up?"
+  }
+ ],
+ "captions": {
+  "youtube": "1925. a guy with fake paperwork sells the eiffel tower for scrap, then goes after al capone\nai voices\n#countryballs #eiffeltower #shorts",
+  "instagram": "1925. victor lustig puts on a suit, prints fake government paper and sells the eiffel tower for scrap. the buyer was too embarrassed to tell the police\nai voices\n#countryballs #eiffeltower #alcapone",
+  "tiktok": "he sold the eiffel tower and the buyer was too embarrassed to say anything. ai voices #countryballs #eiffeltower #alcapone #storytime"
+ },
+ "yt_title": "He Sold the Eiffel Tower. Then It Got Worse.",
+ "first_comment": "would you have bought it?",
+ "facts": [
+  "1925, Paris: Victor Lustig read that the tower was rusting and expensive to keep, posed as a ministry official with fake stationery and offered it to scrap dealers (Smithsonian 2012; Mental Floss)",
+  "Andre Poisson handed over 70,000 in all; sources say dollars (Smithsonian 2012, Nashua Telegraph) or francs (Wikipedia, Slate.fr), so we name no currency; Lustig was on a train to Vienna within the hour (Nashua Telegraph; Smithsonian for the hour); Poisson never reported it",
+  "he came back to try again; sources differ on whether a second sale was completed, all say police got involved and he left for America. Our line only says he tried again (Smithsonian 2012; Amusing Planet; Law Gazette)",
+  "Capone: took 50,000 for a deal, returned it after two months, got 5,000 for his honesty (Smithsonian 2012; Mental Floss says 1,000). Mob Museum says 'purportedly', so it carries a THE STORY GOES label",
+  "1 Sept 1935: escaped the federal jail in Manhattan on a rope of bedsheets, pretending to be a window cleaner (Smithsonian 2016; Mob Museum for the bedsheets)",
+  "sentenced to 20 years on Alcatraz (Smithsonian 2016); he died in 1947, so the label says THE SENTENCE",
+  "born in Hostinne, today Czechia, by his own account"
+ ],
+ "voices_of": "tower_pull",
+ "note": "same video as tower_pull (approved Dec 25), only the name at the bottom is our new one. Dec 26."
+}
