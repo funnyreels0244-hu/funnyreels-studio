@@ -1,0 +1,549 @@
+{
+ "slug": "pickles",
+ "seconds": 61.4,
+ "passed": false,
+ "skills": {
+  "words": "pass",
+  "accent": "fail",
+  "voice": "pass",
+  "sound": "pass",
+  "pace": "pass",
+  "picture": "fail",
+  "first seconds": "pass",
+  "story": "fail",
+  "ending": "pass",
+  "facts": "pass"
+ },
+ "fix_list": [
+  {
+   "skill": "accent",
+   "from": 3.2,
+   "to": 4.2,
+   "line": 1,
+   "problem": "DAVID doesn't sound like David here. A blind listener heard: american",
+   "fix": "new DAVID voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 9.3,
+   "to": 14.6,
+   "line": 3,
+   "problem": "people may swipe here (75%): It literally starts doing a boring history lesson with a time jump and a stamp fair.",
+   "fix": "Rewind. It vanished from a secure stamp fair.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 16.3,
+   "to": 17.1,
+   "line": 5,
+   "problem": "THE POLICE doesn't sound like The Police here. A blind listener heard: american",
+   "fix": "new THE POLICE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 28.0,
+   "to": 29.0,
+   "line": null,
+   "problem": "The newspaper text is misspelled as 'THE DAI Y NEWS' missing the 'L' in DAILY.",
+   "fix": "Correct the newspaper texture to read 'THE DAILY NEWS'.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 29.0,
+   "to": 30.9,
+   "line": 10,
+   "problem": "DAVID doesn't sound like David here. A blind listener heard: american",
+   "fix": "new DAVID voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 33.2,
+   "to": 35.4,
+   "line": 12,
+   "problem": "THE POLICE doesn't sound like The Police here. A blind listener heard: american",
+   "fix": "new THE POLICE voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 33.5,
+   "to": 35.0,
+   "line": null,
+   "problem": "The police sign background text glitches and reads 'POLICE THE STORY-GOES' instead of just 'POLICE'.",
+   "fix": "Remove the erroneous subtitle text from the background sign.",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 39.1,
+   "to": 39.8,
+   "line": 14,
+   "problem": "DAVID doesn't sound like David here. A blind listener heard: american",
+   "fix": "new DAVID voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "accent",
+   "from": 57.3,
+   "to": 58.3,
+   "line": 20,
+   "problem": "THE HOTEL doesn't sound like The Hotel here. A blind listener heard: american",
+   "fix": "new THE HOTEL voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "story",
+   "from": 9.3,
+   "to": 14.6,
+   "line": 3,
+   "problem": "doesn't make sense: Why is the World Cup at a stamp fair? Makes no sense and slows down the vibe.",
+   "fix": "rewrite this line",
+   "blocks": false
+  },
+  {
+   "skill": "picture",
+   "from": 16.0,
+   "to": 16.5,
+   "line": 5,
+   "problem": "no character on screen while THE POLICE is talking",
+   "fix": "open the frame; if it is really empty, put the character back",
+   "blocks": false
+  }
+ ],
+ "characters": {
+  "n": {
+   "name": "",
+   "lines": 14,
+   "recognised": 0.86,
+   "accent": 9.6,
+   "human": 10.0
+  },
+  "da": {
+   "name": "DAVID",
+   "lines": 5,
+   "recognised": 0.4,
+   "accent": 9.5,
+   "human": 10.0
+  },
+  "co": {
+   "name": "THE POLICE",
+   "lines": 2,
+   "recognised": 0.0,
+   "accent": 9.8,
+   "human": 10.0
+  },
+  "wa": {
+   "name": "THE HOTEL",
+   "lines": 1,
+   "recognised": 0.0,
+   "accent": 10.0,
+   "human": 10.0
+  }
+ },
+ "lines": [
+  {
+   "i": 0,
+   "who": "n",
+   "text": "This DOG just found the STOLEN WORLD CUP. In a BUSH.",
+   "t0": 0.0,
+   "t1": 2.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 1,
+   "who": "da",
+   "text": "PICKLES. What did you DO?",
+   "t0": 3.22,
+   "t1": 4.22,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 2,
+   "who": "n",
+   "text": "All of ENGLAND is looking for it. And the cops are about to blame the OWNER.",
+   "t0": 4.66,
+   "t1": 8.58,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 3,
+   "who": "n",
+   "text": "Rewind one WEEK. England is HOSTING the World Cup. The trophy's on show... at a STAMP fair.",
+   "t0": 9.26,
+   "t1": 14.62,
+   "heard": 0.89,
+   "wer": 0.11,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 4,
+   "who": "n",
+   "text": "And it's GONE.",
+   "t0": 15.32,
+   "t1": 15.78,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 5,
+   "who": "co",
+   "text": "It was RIGHT here!",
+   "t0": 16.26,
+   "t1": 17.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 6,
+   "who": "n",
+   "text": "SCOTLAND YARD looks for a WEEK. No cup.",
+   "t0": 17.72,
+   "t1": 19.84,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 7,
+   "who": "n",
+   "text": "Then DAVID takes his dog for a WALK. And Pickles will NOT leave this one HEDGE.",
+   "t0": 20.36,
+   "t1": 24.74,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 8,
+   "who": "da",
+   "text": "Come ON, boy.",
+   "t0": 25.4,
+   "t1": 26.12,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 9,
+   "who": "n",
+   "text": "Under it, a PACKAGE. NEWSPAPER and string.",
+   "t0": 26.78,
+   "t1": 29.02,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 10,
+   "who": "da",
+   "text": "Why does it say... BRAZIL?",
+   "t0": 29.02,
+   "t1": 30.9,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 11,
+   "who": "n",
+   "text": "He RUNS to the POLICE.",
+   "t0": 31.56,
+   "t1": 32.5,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 12,
+   "who": "co",
+   "text": "Doesn't look very World CUPPY to me, son.",
+   "t0": 33.24,
+   "t1": 35.42,
+   "heard": 0.89,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 13,
+   "who": "n",
+   "text": "It's REAL. So guess who's now SUSPECT number ONE.",
+   "t0": 36.06,
+   "t1": 38.66,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 14,
+   "who": "da",
+   "text": "Arrest the DOG!",
+   "t0": 39.1,
+   "t1": 39.8,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 15,
+   "who": "n",
+   "text": "They let David GO. And Pickles becomes a STAR. TV. MOVIES.",
+   "t0": 40.44,
+   "t1": 44.02,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 16,
+   "who": "n",
+   "text": "That summer, ENGLAND wins the WORLD CUP. But the one they PARTY with? It's a FAKE.",
+   "t0": 44.78,
+   "t1": 48.7,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "british",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 17,
+   "who": "n",
+   "text": "NOBODY'S losing it TWICE.",
+   "t0": 49.22,
+   "t1": 50.5,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 18,
+   "who": "n",
+   "text": "PICKLES gets invited too. Five-star HOTEL. Fancy SUITS.",
+   "t0": 51.22,
+   "t1": 54.74,
+   "heard": 1.0,
+   "wer": 0.11,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 9.5,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 19,
+   "who": "n",
+   "text": "And he PEES on the ELEVATOR.",
+   "t0": 55.54,
+   "t1": 56.82,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  },
+  {
+   "i": 20,
+   "who": "wa",
+   "text": "WHOSE dog is this?!",
+   "t0": 57.34,
+   "t1": 58.28,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "american"
+    ],
+    "accent": 10.0,
+    "human": 10.0,
+    "fits": 9.5
+   }
+  },
+  {
+   "i": 21,
+   "who": "da",
+   "text": "...never SEEN him before.",
+   "t0": 59.04,
+   "t1": 60.22,
+   "heard": 1.0,
+   "wer": 0.0,
+   "voice": {
+    "heard": [
+     "american",
+     "british"
+    ],
+    "accent": 9.0,
+    "human": 10.0,
+    "fits": 9.0
+   }
+  }
+ ],
+ "loudness": -14.1,
+ "peak": -2.0,
+ "model": "gemini-3.5-flash-lite"
+}
