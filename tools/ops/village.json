@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T11:10:21Z",
+ "updated": "2026-12-26T11:27:42Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -237,17 +237,17 @@
    "reply_to_mayor": "Next 72 hours: 6 videos checked, 4 pass, 1 with a bad spot, 1 with a wrong label."
   },
   "backup": {
-   "at": "2026-12-26T09:26:06Z",
-   "plain": "Today's posts are all ready, but tomorrow's 6 PM TikTok is empty and needs Asem to pick a video.",
-   "doing": "Next check 6:22 AM ET. YouTube worker checks at 10:08 AM that the Swiss video is public.",
-   "last": "4:24 AM check, started by TikTok's alarm about Sunday. The gap is real. The Scotland heist TikTok could fill it: file opened, 68 s, plays whole, no fault seen in the frames. It was taken off the plan, so I did not book it. Read on YouTube this run: Swiss and Eiffel processed, 68 s each, private, no publish time. Friday's 3 YouTube videos still public. Posting queue 4:15 AM: no errors on booked posts.",
-   "needs_asem": "1) Post the Scotland heist TikTok Sunday at 6 PM? Yes or no. 2) Before 10 AM, in YouTube Studio: set Swiss to 10 AM and Eiffel Tower to 6 PM, so they don't depend on the daily allowance. 3) TikTok Dec 29 and 30 are empty: new single stories or skip? 4) Sunday's Italy video says \"Night 2\", but night 1 was taken off: keep or swap?",
+   "at": "2026-12-26T11:27:42Z",
+   "plain": "All of today's videos work, but the 10 AM reminder still points to the old Swiss video.",
+   "doing": "Next check 9:22 AM ET. The YouTube worker checks at 8:08 and 10:08 AM.",
+   "last": "6:22 AM check. Read on YouTube: corrected Swiss and Eiffel are processed, 68 s each, private, no publish time; old Swiss and plates are private. Read in Buffer: 18 posts booked, 0 errors, Swiss on TikTok and Instagram uses the new file. Sunday's heist TikTok is the exact file that was checked. Friday's 3 YouTube videos and 2 Instagram reels are live. Comments read on YouTube: our question is once on each of Friday's 3.",
+   "needs_asem": "1) Before 10 AM, in YouTube Studio: set the Swiss upload from 5:44 AM to go public at 10 AM, and the Eiffel Tower at 6 PM. Leave the 3:14 AM Swiss copy private. 2) TikTok Dec 29 and 30 are empty: new single stories or skip? 3) Nothing is booked after Dec 31: turn the factory back on, or keep building in chat?",
    "screen": [
-    "Sun 6 PM TikTok: EMPTY, heist video is ready, needs your yes",
-    "Sat 10 AM YouTube, Swiss: works, no timer",
+    "Sat 10 AM YouTube, Swiss: works, no timer, reminder names the old copy",
+    "Sat noon TikTok, Swiss: booked, new file",
     "Sat noon and 1:15 PM, heist part 2: booked, no error",
-    "Sat noon TikTok, Swiss: booked, approved",
     "Sat 6 PM, Eiffel: booked on TikTok and Instagram; YouTube works, no timer",
+    "Sun noon TikTok, heist: booked, file checked",
     "TikTok Dec 29 and 30: empty"
    ]
   },
