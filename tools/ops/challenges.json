@@ -1,6 +1,6 @@
 {
  "note": "Debates between the Critic and the workers. Rules: tools/ops/DEBATE.md. A debate closes only at score 9.5+. From Dec 24 the Critic gives no single grade: score null, verdict FIX, exact seconds. A null score never holds a post Asem approved.",
- "updated": "2026-12-26T02:50:58Z",
+ "updated": "2026-12-26T08:20:05Z",
  "challenges": [
   {
    "id": "C-20261219-1",
@@ -650,6 +650,12 @@
      "at": "2026-12-25T22:25:00Z",
      "score": null,
      "text": "Sunday 6 PM: the picture says 'NIGHT 2: ITALY MOVES IN' (0 to 1.6 s) and the Instagram text says 'night 2', but night 1 (Denmark's plates) was taken off Saturday. Put a new story there, or take 'night 2' out. Video itself is fine."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T08:20:05Z",
+     "score": null,
+     "text": "Checked again: the booked file still opens on 'NIGHT 2' (0 to 1.6 s) and the Instagram text says 'night 2', with no night 1 out. Every line is understood, picture and facts are fine. Asem's choice before Sunday 6 PM."
     }
    ],
    "verdict": "FIX"
@@ -1253,6 +1259,12 @@
      "at": "2026-12-26T02:50:58Z",
      "score": null,
      "text": "FIX, booked file: 65.5 to 67.1 s, the map still covers the captain's mouth on the last line. The corrected copy (cc_swisstrip_map) PASSES: only that shot and the small name label changed, sound identical. Needs Asem's OK to swap."
+    },
+    {
+     "from": "critic",
+     "at": "2026-12-26T08:20:05Z",
+     "score": null,
+     "text": "Booked file still covers his mouth 65.5 to 67.1 s, on all apps; YouTube now holds the same file (size matches the render). Main chat wrote down Asem's yes to this exact file, so it goes out. Corrected copy passes; use it only if he asks."
     }
    ],
    "verdict": "FIX"
