@@ -8,7 +8,7 @@
   "voice": "pass",
   "sound": "pass",
   "pace": "check",
-  "picture": "check",
+  "picture": "fail",
   "first seconds": "pass",
   "story": "fail",
   "ending": "pass",
@@ -29,7 +29,7 @@
    "from": 4.3,
    "to": 4.6,
    "line": 2,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
@@ -38,8 +38,8 @@
    "from": 13.2,
    "to": 17.1,
    "line": 6,
-   "problem": "people may swipe here (45%): It drops a weird country name right after a math-heavy sentence, feels like a history test.",
-   "fix": "Right into a country with no army!",
+   "problem": "people may swipe here (72%): It mentions Liechtenstein, which sounds like boring history class geography.",
+   "fix": "Right into a tiny country with zero army.",
    "blocks": true
   },
   {
@@ -56,7 +56,7 @@
    "from": 23.0,
    "to": 24.1,
    "line": 9,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
@@ -65,7 +65,7 @@
    "from": 28.3,
    "to": 30.9,
    "line": 12,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
@@ -83,8 +83,17 @@
    "from": 31.7,
    "to": 34.2,
    "line": 14,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
+   "blocks": true
+  },
+  {
+   "skill": "picture",
+   "from": 36.5,
+   "to": 36.5,
+   "line": null,
+   "problem": "The sign reads 'SWITZERLAND' when they are arriving at the ski resort in Liechtenstein",
+   "fix": "Change the sign to say Liechtenstein or Ski Resort",
    "blocks": true
   },
   {
@@ -92,7 +101,7 @@
    "from": 38.7,
    "to": 39.7,
    "line": 16,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
@@ -119,7 +128,7 @@
    "from": 50.4,
    "to": 52.0,
    "line": 21,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
@@ -128,7 +137,7 @@
    "from": 59.7,
    "to": 61.6,
    "line": 24,
-   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: american",
+   "problem": "LIECHTENSTEIN doesn't sound like Liechtenstein here. A blind listener heard: british and american",
    "fix": "new LIECHTENSTEIN voice, then re-record this line",
    "blocks": true
   },
@@ -137,7 +146,7 @@
    "from": 62.5,
    "to": 63.4,
    "line": 25,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
@@ -146,7 +155,7 @@
    "from": 65.6,
    "to": 66.9,
    "line": 27,
-   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: american",
+   "problem": "SWITZERLAND doesn't sound like Switzerland here. A blind listener heard: british and american",
    "fix": "new SWITZERLAND voice, then re-record this line",
    "blocks": true
   },
@@ -155,35 +164,17 @@
    "from": 3.5,
    "to": 3.5,
    "line": null,
-   "problem": "The word MAP on the paper is printed upside down.",
-   "fix": "Rotate the text on the paper right-side up.",
+   "problem": "The word 'MAP' on the paper held by the soldier is mirrored/upside down ('JHIW')",
+   "fix": "Correct the map text orientation",
    "blocks": false
   },
   {
    "skill": "story",
-   "from": 8.3,
-   "to": 12.9,
-   "line": 5,
-   "problem": "doesn't make sense: Giving exact numbers like 170 soldiers slows down the pacing and feels like a boring school lecture early on.",
+   "from": 13.2,
+   "to": 17.1,
+   "line": 6,
+   "problem": "doesn't make sense: Introducing a random tiny country out of nowhere breaks the fast pacing.",
    "fix": "rewrite this line",
-   "blocks": false
-  },
-  {
-   "skill": "picture",
-   "from": 16.5,
-   "to": 17.0,
-   "line": null,
-   "problem": "The subtitle says 'REALLY NO ARMY' but the spoken line is 'A country so small, it doesn't even have an army.'",
-   "fix": "Change the subtitle text to match the audio.",
-   "blocks": false
-  },
-  {
-   "skill": "picture",
-   "from": 39.0,
-   "to": 40.0,
-   "line": null,
-   "problem": "The year caption '1968' is shown while the voiceover says 'My chairs!'",
-   "fix": "Adjust the timestamp or remove the caption if misaligned.",
    "blocks": false
   },
   {
@@ -210,29 +201,29 @@
    "name": "",
    "lines": 14,
    "recognised": 1.0,
-   "accent": 9.0,
-   "human": 9.0
+   "accent": 8.4,
+   "human": 10.0
   },
   "ch2": {
    "name": "SOLDIER",
    "lines": 2,
    "recognised": 0.0,
-   "accent": 8.8,
-   "human": 9.0
+   "accent": 8.5,
+   "human": 10.0
   },
   "ch": {
    "name": "SWITZERLAND",
    "lines": 7,
    "recognised": 0.0,
-   "accent": 9.0,
-   "human": 9.0
+   "accent": 8.5,
+   "human": 10.0
   },
   "li": {
    "name": "LIECHTENSTEIN",
    "lines": 5,
    "recognised": 0.0,
-   "accent": 9.0,
-   "human": 9.0
+   "accent": 8.4,
+   "human": 10.0
   }
  },
  "lines": [
@@ -246,11 +237,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -267,8 +258,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -282,11 +273,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -303,8 +294,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -318,11 +309,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -339,8 +330,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -357,8 +348,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -372,11 +363,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -394,8 +385,8 @@
      "american"
     ],
     "accent": 8.5,
-    "human": 9.0,
-    "fits": 8.5
+    "human": 10.0,
+    "fits": 9.0
    }
   },
   {
@@ -408,11 +399,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -429,9 +420,9 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 8.5,
+    "human": 10.0,
+    "fits": 8.5
    }
   },
   {
@@ -444,11 +435,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -462,11 +453,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -483,8 +474,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -498,11 +489,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -519,8 +510,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -534,11 +525,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -552,11 +543,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -573,8 +564,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.0,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -591,8 +582,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -606,11 +597,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -624,12 +615,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 8.5,
+    "human": 10.0,
+    "fits": 8.0
    }
   },
   {
@@ -642,12 +633,12 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
-    "fits": 9.0
+    "accent": 8.0,
+    "human": 10.0,
+    "fits": 8.5
    }
   },
   {
@@ -660,11 +651,11 @@
    "wer": 0.1,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.0,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -678,11 +669,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -696,11 +687,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -717,8 +708,8 @@
      "american",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   },
@@ -732,11 +723,11 @@
    "wer": 0.0,
    "voice": {
     "heard": [
-     "american",
+     "british",
      "american"
     ],
-    "accent": 9.0,
-    "human": 9.0,
+    "accent": 8.5,
+    "human": 10.0,
     "fits": 9.0
    }
   }
