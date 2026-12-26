@@ -1122,7 +1122,7 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "ny_plates",
-   "status": "scheduled_native:QnqiNT1i--8",
+   "status": "held_swapped (QnqiNT1i--8 private, no publish time, read back Dec 26 3:17 AM)",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 26. Already uploaded: do NOT upload again at 3:06 AM or later.",
    "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else.",
    "health": "2026-12-25T23:27Z backup: read live on YouTube: processed, 26 s, private, publishAt still Sat 6:00 PM ET. It must come off the schedule once the Eiffel Tower upload is healthy.",
@@ -1272,8 +1272,8 @@
    "date": "2026-12-26",
    "time": "18:00",
    "slug": "tower_yt",
-   "status": "approved_upload_by_main_chat_3:12AM",
-   "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md. File: cc2/cc_tower_yt.mp4 on branch media. YouTube worker: do NOT upload at 3:08; only if it is still missing at 6:08 AM ET.",
+   "status": "uploaded_private:eXXhCqCamGA",
+   "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md. File: cc2/cc_tower_yt.mp4 on branch media. YouTube worker: do NOT upload at 3:08; only if it is still missing at 6:08 AM ET. Main chat Dec 26 3:16 AM: uploaded with account funnyreels, processed, 68 s, private, NO publish time set (the API tool can't). Main chat makes it public at the slot. YouTube worker and Backup: if it is still private 10 minutes after the slot, set it public once; never upload it again.",
    "text_source": "eps/tower_yt.json on main: title = yt_title, description = captions.youtube.",
    "last_check": "2026-12-25T23:24:00Z youtube",
    "health": "2026-12-25T23:24:00Z youtube worker: NOT on YouTube yet, upload planned 3:14 AM ET Sat. Source file is ready: 67.9 s, 63.7 MB, downloaded whole.",
@@ -1290,7 +1290,8 @@
    "file": "14273212751580216095",
    "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
    "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both.",
-   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two."
+   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two.",
+   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file."
   },
   {
    "pf": "ig",
@@ -1303,19 +1304,21 @@
    "file": "14273212751580216095",
    "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
    "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both.",
-   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two."
+   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two.",
+   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file."
   },
   {
    "pf": "yt",
    "date": "2026-12-26",
    "time": "10:00",
    "slug": "swisstrip",
-   "status": "waiting_main_chat_upload_3:14AM",
-   "note": "Booked by main chat Dec 25, 5:22 PM ET. Main chat's own reminder says Asem approved it Dec 25, 5:15 PM, but his words are not in approval.json or a decisions doc. Main chat: add the quote and time. Workers: do not post, upload or move it yourself.",
+   "status": "uploaded_private:IdLg6pgLa74",
+   "note": "Booked by main chat Dec 25, 5:22 PM ET. Main chat's own reminder says Asem approved it Dec 25, 5:15 PM, but his words are not in approval.json or a decisions doc. Main chat: add the quote and time. Workers: do not post, upload or move it yourself. Main chat Dec 26 3:16 AM: uploaded with account funnyreels, processed, 68 s, private, NO publish time set (the API tool can't). Main chat makes it public at the slot. YouTube worker and Backup: if it is still private 10 minutes after the slot, set it public once; never upload it again.",
    "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
    "source": "cc2/cc_swisstrip.mp4 at media commit 11a2ce46d3eb692636329b6c811fe5d302674844; title and text in eps/swisstrip.json",
    "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both.",
-   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two."
+   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two.",
+   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file."
   },
   {
    "pf": "ig",
