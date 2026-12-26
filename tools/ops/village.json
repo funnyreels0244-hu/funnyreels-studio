@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T05:24:58Z",
+ "updated": "2026-12-26T08:20:05Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -197,40 +197,41 @@
    ]
   },
   "critic": {
-   "at": "2026-12-26T02:50:58Z",
-   "plain": "Tomorrow's Swiss video has one bad spot at the end. A corrected copy is ready and only needs Asem's yes.",
-   "doing": "Next: watch for Asem's answer on the Swiss copy, then Sunday's slot.",
-   "last": "Swiss video: the map covers the captain's mouth at 65.5 s in the booked file. Backup's corrected copy passes: only the last shot and the small name label changed, the sound is identical. Four new stories checked: Google and the World Cup dog pass, Stonehenge and the space sandwich need one spot fixed. Buffer read 8:50 PM ET: no errors on the booked posts, same file numbers as this afternoon. I could not open the booked copies themselves.",
-   "needs_asem": "Swiss video, Sat 10 AM and noon: use the corrected copy? It should be swapped in before 3:14 AM. Without an answer the booked one goes out as it is.",
+   "at": "2026-12-26T08:20:05Z",
+   "plain": "Everything booked through Monday was checked again. Only the Swiss video has a bad spot, for a second and a half at the end.",
+   "doing": "Next: check any new video, and Sunday's 'Night 2' label.",
+   "last": "Opened the booked copies this time: Swiss, Eiffel, sofa, grapes, heist part 2 and Monday's TikTok all match the videos I checked. The two on YouTube are the right files too. Listened to the five single videos again: every line is understood. No new videos since last night.",
+   "needs_asem": "Optional: the Swiss video goes out as you approved it. Want the corrected copy, where his mouth shows on the last line? And Sunday's Italy video says 'Night 2' with no night 1: keep or swap?",
    "screen": [
-    "Swiss story, Sat 10 AM and noon: 65.5 s, map hides his mouth",
-    "Swiss story, corrected copy: pass, needs Asem's yes",
-    "Eiffel Tower, Sat 6 PM: pass, same file",
-    "Sofa, Sun 6 PM: 0-1.6 s says NIGHT 2, night 1 is gone",
-    "Stonehenge (new): 11 s, 'lawyer' sounds like 'liar'",
-    "Space sandwich (new): 28 s, sandwich hides his mouth"
+    "Swiss story, today 10 AM and noon: 65.5 s, map hides his mouth",
+    "Heist part 2, today noon and 1:15 PM: pass",
+    "Eiffel Tower, today 6 PM: pass",
+    "Italy's sofa, Sunday 6 PM: 0 s, says NIGHT 2, no night 1",
+    "Spain's grapes, Monday 6 PM: pass",
+    "New Year TikTok, Monday 6 PM: 70.5 s, small, 'TOMORROW: JAPAN'"
    ],
    "good": [
-    "Google and World Cup dog: nothing broken",
-    "Swiss fix was made within the hour"
+    "Every booked copy matches the video that was checked",
+    "Swiss and Eiffel are on YouTube, whole and private"
    ],
    "bad": [
-    "Two of the four new stories need one spot fixed"
+    "The Swiss video still has the map over his mouth at the end"
    ],
    "approve": [
     {
      "what": "Swap in the corrected Swiss video",
      "recommend": "yes",
-     "why": "Only the last shot changed: you can see him talk now."
+     "why": "Only the last shot changed: you can see him talk."
     }
    ],
    "looks_good": [
-    "Swiss story, corrected last shot"
+    "Eiffel Tower, whole video",
+    "Heist part 2"
    ],
    "looks_bad": [
-    "Swiss story 65.5-67.1 s, booked file"
+    "Swiss story 65.5-67.1 s"
    ],
-   "reply_to_mayor": "Next 72 hours: 1 booked video has a bad spot (fix ready), 1 has a wrong series label (Sunday)."
+   "reply_to_mayor": "Next 72 hours: 6 videos checked, 4 pass, 1 with a bad spot, 1 with a wrong label."
   },
   "backup": {
    "at": "2026-12-26T05:24:58Z",
