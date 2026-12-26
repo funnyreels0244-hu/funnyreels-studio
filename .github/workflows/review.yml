@@ -1,22 +1,18 @@
 name: review
-# Outside critic: Gemini (free AI Studio key, no billing) watches each finished video with sound and scores it.
+# Critic number 3 (Dec 26). Number 2 was fired for giving the crown 9.1; its old sheet is kept in tools/fired/.
 # Needs repo secret GEMINI_API_KEY. Writes media:review/<slug>.json. Never posts anything.
 on:
   workflow_dispatch:
     inputs:
       slugs: { description: "episodes (space list)", required: true, default: "christmastreegz bestcars" }
       mode: { description: "video (default) or voices (every line and sound judged)", required: false, default: "video" }
-      dir: { description: "media folder with cc_<slug>.mp4 (cc or cc2)", required: false, default: "cc" }
-      model: { description: "first Gemini model to try (falls back to other free flash/lite models)", required: false, default: "gemini-3.5-flash" }
-  workflow_run:
-    workflows: [cbrender]
-    types: [completed]
+      dir: { description: "media folder with cc_<slug>.mp4 (cc or cc2)", required: false, default: "cc2" }
+      model: { description: "first Gemini model to try (falls back to other free flash/lite models)", required: false, default: "gemini-3-flash-preview" }
 permissions: { contents: write }
 jobs:
   review:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: get videos
@@ -26,10 +22,12 @@ jobs:
           if [ -z "$S" ]; then S=$(cd media && git log -1 --name-only --format= -- cc/ | grep -o 'cc_[a-z0-9]*\.mp4' | sed 's/cc_//;s/\.mp4//' | sort -u | tr '\n' ' '); fi
           echo "SLUGS=$S" >> $GITHUB_ENV; echo "reviewing: $S"
       - name: review
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", MODE: "${{ inputs.mode || 'video' }}", DIR: "${{ inputs.dir || 'cc' }}", MODEL: "${{ inputs.model || 'gemini-3.5-flash' }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", MODE: "${{ inputs.mode || 'video' }}", DIR: "${{ inputs.dir || 'cc2' }}", MODEL: "${{ inputs.model || 'gemini-3-flash-preview' }}" }
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then echo "::error::ACTION NEEDED: add the free GEMINI_API_KEY repo secret"; exit 1; fi
-          python3 tools/cb/review.py | tee review_log.txt
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 -c "import numpy" 2>/dev/null || pip install -q numpy
+          if [ "$MODE" = voices ]; then python3 tools/fired/review_critic2.py | tee review_log.txt; else python3 -u tools/cb/critic3.py | tee review_log.txt; fi
       - name: save
         run: |
           git config user.name "funnyreels-bot"; git config user.email "funnyreels0244@gmail.com"
