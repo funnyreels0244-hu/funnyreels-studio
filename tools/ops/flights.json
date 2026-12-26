@@ -240,10 +240,16 @@
    "sec": 23
   },
   {
-   "id": "QnqiNT1i--8",
-   "slug": "ny_plates",
+   "id": "IdLg6pgLa74",
+   "slug": "swisstrip",
+   "at": "2026-12-26T15:00:00Z",
+   "sec": 68
+  },
+  {
+   "id": "eXXhCqCamGA",
+   "slug": "tower_yt",
    "at": "2026-12-26T23:00:00Z",
-   "sec": 26
+   "sec": 68
   }
  ],
  "goals": {
