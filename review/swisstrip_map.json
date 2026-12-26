@@ -1,0 +1,194 @@
+{
+ "critic": 3,
+ "slug": "swisstrip_map",
+ "grade": 5.0,
+ "average_for_ranking_only": 5.5,
+ "passed": false,
+ "why_not": [
+  "first_3_seconds 6.0",
+  "look 5.0",
+  "places_and_variety 6.0",
+  "who_is_who 6.0",
+  "movement 5.0",
+  "voices 5.0",
+  "story 6.0",
+  "ending 5.0"
+ ],
+ "scores": {
+  "first_3_seconds": 6.0,
+  "look": 5.0,
+  "places_and_variety": 6.0,
+  "who_is_who": 6.0,
+  "movement": 5.0,
+  "voices": 5.0,
+  "story": 6.0,
+  "ending": 5.0
+ },
+ "measured": {
+  "seconds": 67.8,
+  "places": 10,
+  "main_place_share": 0.45,
+  "longest_in_one_place_s": 8.2,
+  "colour": 0.47,
+  "movement": 7.62,
+  "flags": 2,
+  "most_same_flag": 2,
+  "cast": 3,
+  "faults": []
+ },
+ "against": "tower_yt",
+ "lost_look_both_ways": false,
+ "worst_picture_seconds": [
+  44.4,
+  52.9
+ ],
+ "compare_1": {
+  "winner_look": "B",
+  "winner_variety": "B",
+  "winner_who_is_who": "tie",
+  "winner_overall": "B",
+  "gap": 2,
+  "A_look": 6.5,
+  "B_look": 6.8,
+  "why": "B offers more complex props and environmental variety, though both use the same polished 3D style.",
+  "A_worst_pictures": [
+   {
+    "picture": 11,
+    "why": "The horse model is overly simplistic and lacks the polish of the main characters."
+   },
+   {
+    "picture": 13,
+    "why": "The fire assets appear flat and do not match the 3D depth of the scene."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 15,
+    "why": "The soap bubbles are generic white spheres that look unfinished."
+   },
+   {
+    "picture": 1,
+    "why": "The background trees are noticeably low-poly compared to the foreground."
+   }
+  ],
+  "model": "gemini-3-flash-preview"
+ },
+ "compare_2": {
+  "winner_look": "tie",
+  "winner_variety": "B",
+  "winner_who_is_who": "A",
+  "winner_overall": "tie",
+  "gap": 2,
+  "A_look": 6.2,
+  "B_look": 6.0,
+  "why": "Both use identical 3D rendering. A has better character-specific props. B shows more environmental effects like rain and fire.",
+  "A_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Floating document assets create messy visual clutter."
+   },
+   {
+    "picture": 14,
+    "why": "The character's interaction with the wall looks stiff."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 12,
+    "why": "The horse model is crude and lacks detail."
+   },
+   {
+    "picture": 2,
+    "why": "Speed lines and overlays make the frame look busy."
+   }
+  ],
+  "model": "gemini-3-flash-preview"
+ },
+ "watch": {
+  "what_happens": "The video recounts several historical incidents where the Swiss military accidentally invaded Liechtenstein due to poor navigation and weather. It details specific blunders involving lost infantry, artillery fire on a ski resort, and forest fires caused by rockets.",
+  "scores": {
+   "first_3_seconds": 6,
+   "look": 5,
+   "places_and_variety": 6,
+   "who_is_who": 6,
+   "movement": 5,
+   "voices": 5,
+   "story": 6,
+   "ending": 5
+  },
+  "proof": {
+   "first_3_seconds": "0:01 shows a high-density scene with multiple characters and clear text, establishing the premise immediately.",
+   "look": "0:40 features clean 3D models and lighting, though textures on the ground and walls are quite plain.",
+   "places_and_variety": "0:37 transitions from a rainy road to a snowy ski resort, providing good visual shifts.",
+   "who_is_who": "0:25 uses distinct accessories like the crown for Liechtenstein and helmets for the Swiss to prevent confusion.",
+   "movement": "0:38 shows chairs flying and explosions, adding dynamic physics to the scene.",
+   "voices": "0:15 features standard AI narration that is clear but lacks emotional range.",
+   "story": "0:54 provides specific historical dates and details, making the trivia engaging.",
+   "ending": "1:05 loops back to the initial bedroom scene, creating a cohesive but predictable finish."
+  },
+  "problems": [
+   {
+    "from": "0:00",
+    "to": "0:05",
+    "what_is_on_screen": "Bedroom scene with empty floor.",
+    "problem": "The bottom third of the frame is an empty, textureless brown floor.",
+    "fix": "Add rug textures or military equipment on the floor to fill the space.",
+    "hurts": "med"
+   },
+   {
+    "from": "0:40",
+    "to": "0:45",
+    "what_is_on_screen": "Soldiers on horses.",
+    "problem": "The horse models are extremely stiff and do not move naturally.",
+    "fix": "Animate the horse's head or tail to create a sense of life.",
+    "hurts": "med"
+   },
+   {
+    "from": "0:10",
+    "to": "0:20",
+    "what_is_on_screen": "Marching soldiers in the rain.",
+    "problem": "The background mountains and trees are very repetitive and bare.",
+    "fix": "Add more environmental variety like rocks or different tree types.",
+    "hurts": "low"
+   },
+   {
+    "from": "0:51",
+    "to": "0:53",
+    "what_is_on_screen": "Forest fire scene.",
+    "problem": "The fire effect looks like a flat 2D overlay that doesn't interact with the 3D trees.",
+    "fix": "Use 3D particle effects for fire that wrap around the branches.",
+    "hurts": "med"
+   },
+   {
+    "from": "0:25",
+    "to": "0:28",
+    "what_is_on_screen": "Split screen phone call.",
+    "problem": "Both characters are standing in a row talking with very little body movement.",
+    "fix": "Have the characters pace or gesture more wildly during the call.",
+    "hurts": "low"
+   },
+   {
+    "from": "1:02",
+    "to": "1:04",
+    "what_is_on_screen": "Ideas board.",
+    "problem": "The text on the 'Ideas' board is small and difficult to read on mobile screens.",
+    "fix": "Enlarge the board or use a close-up shot for that specific prop.",
+    "hurts": "low"
+   }
+  ],
+  "swipe_second": 45,
+  "boring_stretch": {
+   "from": "15",
+   "to": "22",
+   "why": "The marching sequence in the rain lasts too long without a visual change or new information."
+  },
+  "best_moment": "0:38 because the physical comedy of the chairs being blasted by artillery is well-timed.",
+  "verdict": "A solid educational short that uses the Countryballs aesthetic effectively to deliver humorous historical facts.",
+  "model": "gemini-3-flash-preview"
+ },
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3-flash-preview",
+  "gemini-3-flash-preview"
+ ]
+}

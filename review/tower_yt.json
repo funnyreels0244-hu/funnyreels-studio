@@ -1,0 +1,194 @@
+{
+ "critic": 3,
+ "slug": "tower_yt",
+ "grade": 4.8,
+ "average_for_ranking_only": 5.83,
+ "passed": false,
+ "why_not": [
+  "first_3_seconds 6.2",
+  "look 5.4",
+  "places_and_variety 6.5",
+  "who_is_who 5.8",
+  "movement 5.2",
+  "voices 4.8",
+  "story 6.7",
+  "ending 6.0"
+ ],
+ "scores": {
+  "first_3_seconds": 6.2,
+  "look": 5.4,
+  "places_and_variety": 6.5,
+  "who_is_who": 5.8,
+  "movement": 5.2,
+  "voices": 4.8,
+  "story": 6.7,
+  "ending": 6.0
+ },
+ "measured": {
+  "seconds": 67.8,
+  "places": 10,
+  "main_place_share": 0.24,
+  "longest_in_one_place_s": 15.2,
+  "colour": 0.57,
+  "movement": 7.06,
+  "flags": 3,
+  "most_same_flag": 2,
+  "cast": 4,
+  "faults": []
+ },
+ "against": "lisaheist",
+ "lost_look_both_ways": false,
+ "worst_picture_seconds": [
+  14.8,
+  57.3
+ ],
+ "compare_1": {
+  "winner_look": "tie",
+  "winner_variety": "B",
+  "winner_who_is_who": "tie",
+  "winner_overall": "tie",
+  "gap": 2,
+  "A_look": 6.8,
+  "B_look": 6.7,
+  "why": "Both use identical 3D assets and shading. B has more distinct locations, while A features slightly better prop integration.",
+  "A_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Floating paper assets create messy visual clutter."
+   },
+   {
+    "picture": 14,
+    "why": "Composition is sparse and lacks environmental detail."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 7,
+    "why": "Background bridge geometry is overly simplistic."
+   },
+   {
+    "picture": 15,
+    "why": "Character placement against a flat wall is boring."
+   }
+  ],
+  "model": "gemini-3-flash-preview"
+ },
+ "compare_2": {
+  "winner_look": "B",
+  "winner_variety": "B",
+  "winner_who_is_who": "tie",
+  "winner_overall": "B",
+  "gap": 2,
+  "A_look": 5.8,
+  "B_look": 6.3,
+  "why": "Video B features slightly more diverse environment models, richer lighting setups, and varied props compared to Video A.",
+  "A_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Repetitive framing with minimal background detail."
+   },
+   {
+    "picture": 12,
+    "why": "Plain setup featuring only a single static character."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 13,
+    "why": "Flat brick background with repetitive scene composition."
+   },
+   {
+    "picture": 14,
+    "why": "Redundant shot offering little visual change from the previous image."
+   }
+  ],
+  "model": "gemini-3.5-flash"
+ },
+ "watch": {
+  "what_happens": "Victor Lustig scams a buyer by selling the Eiffel Tower for scrap and later tricks Al Capone into giving him a tip. He eventually ends up in Alcatraz after a failed escape attempt involving bedsheets.",
+  "scores": {
+   "first_3_seconds": 6.2,
+   "look": 5.4,
+   "places_and_variety": 6.5,
+   "who_is_who": 5.8,
+   "movement": 5.2,
+   "voices": 4.8,
+   "story": 6.7,
+   "ending": 6.0
+  },
+  "proof": {
+   "first_3_seconds": "00:01 - Large SOLD sign over the Eiffel Tower immediately hooks the viewer with a crazy premise.",
+   "look": "00:08 - Clean 3D assets but the background walls are often plain, solid colors.",
+   "places_and_variety": "00:24, 00:36, 01:00 - Moves from Paris to a train, a Chicago office, and Alcatraz prison.",
+   "who_is_who": "00:07 - Top hat and mustache clearly define Victor Lustig against other flag balls.",
+   "movement": "00:53 - Climbing animation using bedsheets adds necessary action to the prison segment.",
+   "voices": "00:11 - Standard AI narration is clear but lacks emotional range or character acting.",
+   "story": "00:41 - The Al Capone subplot provides a strong secondary conflict and resolution.",
+   "ending": "01:05 - Punchline showing the original buyer still waiting with a receipt is effective."
+  },
+  "problems": [
+   {
+    "from": "00:05.000",
+    "to": "00:08.000",
+    "what_is_on_screen": "Empty floor and plain walls.",
+    "problem": "The frame is dominated by empty brown space and a bare purple wall.",
+    "fix": "Add office furniture or textures to the wall to increase visual interest.",
+    "hurts": "med"
+   },
+   {
+    "from": "00:13.000",
+    "to": "00:15.000",
+    "what_is_on_screen": "Generic white papers.",
+    "problem": "Fake paperwork looks like low-effort white rectangles.",
+    "fix": "Add more detailed textures or realistic document layouts to the papers.",
+    "hurts": "med"
+   },
+   {
+    "from": "00:24.000",
+    "to": "00:26.000",
+    "what_is_on_screen": "Static train window.",
+    "problem": "The character is just standing still in a window while the background moves.",
+    "fix": "Add some vibration or character movement to simulate a moving train.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:36.000",
+    "to": "00:39.000",
+    "what_is_on_screen": "Al Capone's office.",
+    "problem": "The office layout is nearly identical to the previous scam scene.",
+    "fix": "Change the color palette or wall decorations to distinguish Chicago from Paris.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:45.000",
+    "to": "00:47.000",
+    "what_is_on_screen": "Sad USA ball.",
+    "problem": "The visual doesn't match the 'touched' emotion described in the audio.",
+    "fix": "Animate the eyes to look moved or happy rather than just sad.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:56.000",
+    "to": "00:58.000",
+    "what_is_on_screen": "Static crowd of balls.",
+    "problem": "The crowd at the bottom is completely motionless, feeling like a flat image.",
+    "fix": "Add slight bouncing or eye movement to the background characters.",
+    "hurts": "low"
+   }
+  ],
+  "swipe_second": 0.24,
+  "boring_stretch": {
+   "from": "00:12.000",
+   "to": "00:18.000",
+   "why": "Static dialogue scene with minimal visual progression."
+  },
+  "best_moment": "00:48 - The irony of Al Capone tipping the man who just tried to scam him.",
+  "verdict": "A solid historical narrative with good pacing, though environmental details are occasionally sparse.",
+  "model": "gemini-3-flash-preview"
+ },
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3.5-flash",
+  "gemini-3-flash-preview"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "critic": 3,
+ "slug": "pickles",
+ "grade": 5.0,
+ "average_for_ranking_only": 5.5,
+ "passed": false,
+ "why_not": [
+  "everybody has the same flag",
+  "first_3_seconds 6.0",
+  "look 5.0",
+  "places_and_variety 6.0",
+  "who_is_who 5.0",
+  "movement 5.0",
+  "voices 6.0",
+  "story 6.0",
+  "ending 5.0"
+ ],
+ "scores": {
+  "first_3_seconds": 6.0,
+  "look": 5.0,
+  "places_and_variety": 6.0,
+  "who_is_who": 5.0,
+  "movement": 5.0,
+  "voices": 6.0,
+  "story": 6.0,
+  "ending": 5.0
+ },
+ "measured": {
+  "seconds": 61.2,
+  "places": 7,
+  "main_place_share": 0.27,
+  "longest_in_one_place_s": 7.8,
+  "colour": 0.47,
+  "movement": 6.88,
+  "flags": 1,
+  "most_same_flag": 8,
+  "cast": 8,
+  "faults": [
+   "everybody has the same flag"
+  ]
+ },
+ "against": "tower_yt",
+ "lost_look_both_ways": false,
+ "worst_picture_seconds": [
+  55.6,
+  1.9
+ ],
+ "compare_1": {
+  "winner_look": "A",
+  "winner_variety": "B",
+  "winner_who_is_who": "B",
+  "winner_overall": "tie",
+  "gap": 2,
+  "A_look": 6.5,
+  "B_look": 6.3,
+  "why": "Both use identical 3D assets. Video A has cleaner lighting and more consistent framing. Video B offers more character variety but suffers from cluttered compositions and weaker effects.",
+  "A_worst_pictures": [
+   {
+    "picture": 15,
+    "why": "The dog's leg animation and pose look stiff and unnatural."
+   },
+   {
+    "picture": 1,
+    "why": "Flat lighting on the trophy makes it look like a 2D overlay."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 5,
+    "why": "The smoke effect is low-quality and clashes with the character models."
+   },
+   {
+    "picture": 15,
+    "why": "Extremely basic jail bar assets lack depth and texture."
+   }
+  ],
+  "model": "gemini-3-flash-preview"
+ },
+ "compare_2": {
+  "winner_look": "A",
+  "winner_variety": "A",
+  "winner_who_is_who": "A",
+  "winner_overall": "A",
+  "gap": 2,
+  "A_look": 5.8,
+  "B_look": 5.3,
+  "why": "Video A features broader set environments, distinct national flags for easy character recognition, and more active visual storytelling than Video B.",
+  "A_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Cluttered framing with awkward cloud overlays obscuring the focal point."
+   },
+   {
+    "picture": 14,
+    "why": "Plain backdrop with repetitive wall textures."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Nearly identical framing to the preceding frame with minimal visual change."
+   },
+   {
+    "picture": 15,
+    "why": "Basic scene geometry with minimal lighting depth."
+   }
+  ],
+  "model": "gemini-3.5-flash"
+ },
+ "watch": {
+  "what_happens": "A dog named Pickles finds the stolen 1966 World Cup trophy hidden in a hedge during a walk. The discovery makes the dog famous, while his owner faces brief police suspicion.",
+  "scores": {
+   "first_3_seconds": 6,
+   "look": 5,
+   "places_and_variety": 6,
+   "who_is_who": 5,
+   "movement": 5,
+   "voices": 6,
+   "story": 6,
+   "ending": 5
+  },
+  "proof": {
+   "first_3_seconds": "00:01 Hook starts immediately with the dog and trophy, though background is basic.",
+   "look": "00:08 Bright cartoon style, but uses repetitive empty backdrop elements.",
+   "places_and_variety": "00:12 Shifts between street, stamp fair, police station, and hotel lobby.",
+   "who_is_who": "00:05 Multiple identical England flag balls make characters hard to distinguish.",
+   "movement": "00:18 Simple rolling animations with minimal character expression dynamic.",
+   "voices": "00:28 Narrator voice is clear and well-paced.",
+   "story": "00:30 Historic trivia told in an accessible narrative structure.",
+   "ending": "00:56 Concludes with a brief humor beat in an elevator."
+  },
+  "problems": [
+   {
+    "from": "00:05",
+    "to": "00:07",
+    "what_is_on_screen": "Multiple identical England flag balls rolling fast across the sidewalk.",
+    "problem": "Identical character design creates visual confusion.",
+    "fix": "Differentiate characters with distinct props or uniforms.",
+    "hurts": "med"
+   },
+   {
+    "from": "00:15",
+    "to": "00:16",
+    "what_is_on_screen": "Trophy vanishes instantly off the pedestal.",
+    "problem": "Theft action is told rather than shown.",
+    "fix": "Animate a shadowy hand or sneaky motion taking the trophy.",
+    "hurts": "med"
+   },
+   {
+    "from": "00:23",
+    "to": "00:25",
+    "what_is_on_screen": "Dog repeatedly pawing near hedge.",
+    "problem": "Repetitive sniffing animation slows pacing.",
+    "fix": "Trim sniffing seconds to speed up discovery.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:33",
+    "to": "00:36",
+    "what_is_on_screen": "Two balls standing still at police desk.",
+    "problem": "Static character placement during dialogue.",
+    "fix": "Add body movement or camera re-framing.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:48",
+    "to": "00:50",
+    "what_is_on_screen": "Sign reading FAKE pops onto trophy.",
+    "problem": "Abrupt graphic overlay without in-world interaction.",
+    "fix": "Show police inspecting and tagging the replica.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:55",
+    "to": "00:57",
+    "what_is_on_screen": "Dog lifting leg by elevator door with yellow patch.",
+    "problem": "Action is slightly unclear and visually static.",
+    "fix": "Enhance animation of dog interaction with elevator.",
+    "hurts": "low"
+   }
+  ],
+  "swipe_second": 15,
+  "boring_stretch": {
+   "from": "00:22",
+   "to": "00:26",
+   "why": "Dog sniffing at the hedge repeats without advancing narrative quickly."
+  },
+  "best_moment": "00:29 - Unwrapping the newspaper package to reveal the trophy.",
+  "verdict": "An entertaining historical story delivered through simple ball animations.",
+  "model": "gemini-3.5-flash"
+ },
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3.5-flash",
+  "gemini-3.5-flash"
+ ]
+}

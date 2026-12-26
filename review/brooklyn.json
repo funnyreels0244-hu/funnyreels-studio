@@ -1,44 +1,202 @@
 {
- "scores": {
-  "first_2_seconds_hook": 6.2,
-  "art_and_visual_quality": 4.8,
-  "faces_and_emotion": 5.2,
-  "readability_on_phone": 6.5,
-  "motion_and_camera": 4.5,
-  "voices_natural_and_energetic": 5.0,
-  "comedy_and_story": 6.0,
-  "ending_and_loop": 5.8,
-  "overall": 5.5
- },
- "would_you_keep_watching_after_2s": "Yes, the premise of a historical scam is inherently interesting.",
- "fix": [
-  {
-   "rank": 1,
-   "time": "0:01",
-   "problem": "Text overlay 'SELLING THE' partially obscures the character's face.",
-   "fix": "Reposition text to the bottom 20% or top 10% to avoid covering the main subject.",
-   "hurts_views": "med"
-  },
-  {
-   "rank": 2,
-   "time": "0:25",
-   "problem": "Static camera angles and minimal background detail make the middle section feel slow.",
-   "fix": "Add dynamic zooms or more detailed environmental assets to maintain visual interest.",
-   "hurts_views": "low"
-  },
-  {
-   "rank": 3,
-   "time": "0:49",
-   "problem": "The transition to the 'bad check' plot point is abrupt and lacks visual impact.",
-   "fix": "Use a more dramatic sound effect or a close-up on the check to emphasize the turning point.",
-   "hurts_views": "med"
-  }
- ],
- "keep": [
-  "The historical narrative is well-paced and the countryball character designs are consistent with the genre."
- ],
- "one_sentence_verdict": "A competent but visually uninspired historical trivia short that relies heavily on its interesting subject matter rather than production value.",
- "model_used": "gemini-3-flash-preview",
+ "critic": 3,
+ "slug": "brooklyn",
+ "grade": 4.0,
+ "average_for_ranking_only": 5.12,
  "passed": false,
- "model": "gemini-3-flash-preview"
+ "why_not": [
+  "47% of the video is in one place (Eiffel 24%)",
+  "dull colour: 0.42 (Eiffel 0.57)",
+  "11 of 18 characters have the same flag",
+  "first_3_seconds 5.0",
+  "look 5.0",
+  "places_and_variety 6.0",
+  "who_is_who 4.0",
+  "movement 5.0",
+  "voices 5.0",
+  "story 6.0",
+  "ending 5.0",
+  "00:06s: Using the US flag for both the criminal and the law enforcement is confusing."
+ ],
+ "scores": {
+  "first_3_seconds": 5.0,
+  "look": 5.0,
+  "places_and_variety": 6.0,
+  "who_is_who": 4.0,
+  "movement": 5.0,
+  "voices": 5.0,
+  "story": 6.0,
+  "ending": 5.0
+ },
+ "measured": {
+  "seconds": 61.5,
+  "places": 9,
+  "main_place_share": 0.47,
+  "longest_in_one_place_s": 21.5,
+  "colour": 0.42,
+  "movement": 10.31,
+  "flags": 6,
+  "most_same_flag": 11,
+  "cast": 18,
+  "faults": [
+   "47% of the video is in one place (Eiffel 24%)",
+   "dull colour: 0.42 (Eiffel 0.57)",
+   "11 of 18 characters have the same flag"
+  ]
+ },
+ "against": "tower_yt",
+ "lost_look_both_ways": false,
+ "worst_picture_seconds": [
+  40.4,
+  44.3
+ ],
+ "compare_1": {
+  "winner_look": "A",
+  "winner_variety": "A",
+  "winner_who_is_who": "tie",
+  "winner_overall": "A",
+  "gap": 2,
+  "A_look": 6.6,
+  "B_look": 6.2,
+  "why": "A has better environmental diversity. B's static locations cause visual stagnation.",
+  "A_worst_pictures": [
+   {
+    "picture": 11,
+    "why": "Hat clipping breaks the 3D model."
+   },
+   {
+    "picture": 12,
+    "why": "Background is too flat."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 2,
+    "why": "Angle causes character distortion."
+   },
+   {
+    "picture": 14,
+    "why": "Lazy, repetitive wall texture."
+   }
+  ],
+  "model": "gemini-3-flash-preview"
+ },
+ "compare_2": {
+  "winner_look": "A",
+  "winner_variety": "B",
+  "winner_who_is_who": "tie",
+  "winner_overall": "B",
+  "gap": 2,
+  "A_look": 6.5,
+  "B_look": 6.2,
+  "why": "A has superior lighting and depth. B wins on asset variety and environmental changes despite flatter visuals.",
+  "A_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Cluttered foreground elements."
+   },
+   {
+    "picture": 15,
+    "why": "Sparse background detail."
+   }
+  ],
+  "B_worst_pictures": [
+   {
+    "picture": 4,
+    "why": "Unbalanced empty space."
+   },
+   {
+    "picture": 11,
+    "why": "Static and flat composition."
+   }
+  ],
+  "model": "gemini-3-flash-preview"
+ },
+ "watch": {
+  "what_happens": "George C. Parker made a career out of selling the Brooklyn Bridge and other New York landmarks to immigrants. He was eventually caught and sentenced to life in prison, where he remained a popular figure among inmates and guards.",
+  "scores": {
+   "first_3_seconds": 5,
+   "look": 5,
+   "places_and_variety": 6,
+   "who_is_who": 4,
+   "movement": 5,
+   "voices": 5,
+   "story": 6,
+   "ending": 5
+  },
+  "proof": {
+   "first_3_seconds": "00:01 Shows the seller and buyer on the bridge with clear text.",
+   "look": "00:28 The Statue of Liberty character is a unique and recognizable asset.",
+   "places_and_variety": "00:31 Shifts between the bridge, museum, harbor, and tomb frequently.",
+   "who_is_who": "00:06 Multiple US flag balls represent different roles, causing brief confusion.",
+   "movement": "00:09 Basic hopping and sliding transitions used throughout the sequence.",
+   "voices": "00:43 Standard AI narration with distinct but artificial character accents.",
+   "story": "00:15 Engaging historical account of a famous American con artist.",
+   "ending": "00:58 The final joke aligns with the historical irony of the subject."
+  },
+  "problems": [
+   {
+    "from": "00:06",
+    "to": "00:08",
+    "what_is_on_screen": "A US ball in a military hat.",
+    "problem": "Using the US flag for both the criminal and the law enforcement is confusing.",
+    "fix": "Use a generic police texture or different color for authority figures.",
+    "hurts": "high"
+   },
+   {
+    "from": "00:14",
+    "to": "00:17",
+    "what_is_on_screen": "Three balls standing in a horizontal line.",
+    "problem": "Characters are standing in a row talking, which is visually dull.",
+    "fix": "Vary the depth and positioning of the characters in the frame.",
+    "hurts": "med"
+   },
+   {
+    "from": "00:23",
+    "to": "00:25",
+    "what_is_on_screen": "Floating signs around the main character.",
+    "problem": "The screen becomes cluttered with static text boxes that overlap.",
+    "fix": "Animate the papers appearing one by one or reduce the count.",
+    "hurts": "med"
+   },
+   {
+    "from": "00:34",
+    "to": "00:35",
+    "what_is_on_screen": "Static blue teardrops on the US ball.",
+    "problem": "The crying effect is low-effort and does not move with the character.",
+    "fix": "Use animated particle effects for tears.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:52",
+    "to": "00:54",
+    "what_is_on_screen": "A US ball with a judge's wig.",
+    "problem": "Another instance of the same flag used for a different character role.",
+    "fix": "Use a different visual identifier for the judge beyond just the wig.",
+    "hurts": "low"
+   },
+   {
+    "from": "00:05",
+    "to": "00:06",
+    "what_is_on_screen": "A toll booth appearing.",
+    "problem": "The object pops into existence without any transition or animation.",
+    "fix": "Add a slide-in or scale-up animation for new props.",
+    "hurts": "low"
+   }
+  ],
+  "swipe_second": null,
+  "boring_stretch": {
+   "from": "00:14",
+   "to": "00:17",
+   "why": "The visual composition is static while the narrator lists facts."
+  },
+  "best_moment": "00:28 The creative interpretation of the Statue of Liberty as a flag ball.",
+  "verdict": "A solid historical summary that suffers from repetitive character models and occasionally static visual staging.",
+  "model": "gemini-3-flash-preview"
+ },
+ "models": [
+  "gemini-3-flash-preview",
+  "gemini-3-flash-preview",
+  "gemini-3-flash-preview"
+ ]
 }
