@@ -1,355 +1,355 @@
 {
- "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T02:50:58Z",
- "workers": {
-  "factory": {
-   "at": "2026-12-20T07:15:54Z",
-   "doing": "done for tonight",
-   "last": "3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)",
-   "needs_asem": null,
-   "screen": [
-    "3 new cases, QA passed",
-    "voice: Chatterbox Turbo",
-    "queue to Dec 23 12:00"
-   ],
-   "plain": "Paused since Dec 20. Claude is building the videos directly for now."
+  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
+  "updated": "2026-12-26T03:36:00Z",
+  "workers": {
+    "factory": {
+      "at": "2026-12-20T07:15:54Z",
+      "doing": "done for tonight",
+      "last": "3 cases queued pending: mulledwine(20s) eggnog(30s, shoutout) kingcake(60s)",
+      "needs_asem": null,
+      "screen": [
+        "3 new cases, QA passed",
+        "voice: Chatterbox Turbo",
+        "queue to Dec 23 12:00"
+      ],
+      "plain": "Paused since Dec 20. Claude is building the videos directly for now."
+    },
+    "youtube": {
+      "at": "2026-12-25T23:24:00Z",
+      "plain": "The Christmas Day heist went public on YouTube at 6 PM and plays fine. The Eiffel Tower goes up overnight for Saturday 6 PM.",
+      "doing": "Next: 3:08 AM, check that the Eiffel Tower upload really worked.",
+      "last": "6:09 PM: heist part 1 public since 6:00:04, plays, 23 s, 52 views after 23 minutes. All 3 of today's slots are public. 2 of 2 waiting in Buffer read live, no error, files whole (29.5 and 22.3 s). Saturday's plates could not be re-checked, allowance used up; last proof 3:24 PM by Backup. 0 uploads, 1 fix: the queue named the old Eiffel file, now it names the new one.",
+      "needs_asem": null,
+      "screen": [
+        "Fri 10:00 yule lads: healthy, public, 586 views",
+        "Fri 13:00 coca-cola santa: healthy, public, 1,143 views",
+        "Fri 18:00 scone heist: healthy, public, 52 views",
+        "Sat 10:00 Swiss invasion: not uploaded yet, main chat does it at 3:14 AM",
+        "Sat 13:15 heist appeal: healthy, read in Buffer",
+        "Sat 18:00 Eiffel Tower: not uploaded yet, main chat does it at 3:14 AM",
+        "Sat 18:00 plates: not verified now, comes off once the Eiffel Tower is up",
+        "Sun 18:00 sofa: healthy, read in Buffer",
+        "Thu 18:00 what if Japan: public, but 3 views in 24 hours"
+      ],
+      "stats": {
+        "subscribers": 36,
+        "views": 65215,
+        "videos": 90,
+        "since": "2026-11-15",
+        "as_of": "2026-12-25T23:24:00Z"
+      },
+      "reply_to_mayor": "Order followed: nothing touched in Metricool, 1 slot proven public, 2 Buffer videos proven, 1 not verifiable now, 0 uploads.",
+      "good": [
+        "Heist part 1 went public by itself, 4 seconds after its slot",
+        "Coca-Cola Santa has 1,143 views after 5 hours"
+      ],
+      "bad": [
+        "YouTube allowance is still used up, so no full checks or uploads through it until about 3 AM Saturday",
+        "What-if Japan has only 3 views after 24 hours",
+        "Saturday's Swiss video has no line in the posting queue yet"
+      ],
+      "approve": []
+    },
+    "instagram": {
+      "at": "2026-12-25T22:53:13Z",
+      "doing": "Next: Dec 26 12:00 scone2 (Buffer); 18:00 tower_yt (Buffer). Will check the 18:00 santanames post is live.",
+      "last": "Dec 25 18:00 run (17:53 ET): plan entry xmas_santanames is 'scheduled buffer', not pending, so Buffer owns the slot; I posted nothing. 0 debates open for instagram; halt=false. Not yet verified live (slot not reached).",
+      "needs_asem": "ACTION NEEDED: IG has 0 pending entries; Buffer covers to Dec 31 only. Unpause the factory, or OK main chat to build IG cases for Jan 1+?",
+      "screen": [
+        "10:00 no entry",
+        "12:00 scone1: live (Backup check)",
+        "15:00 no entry",
+        "18:00 santanames: in Buffer, live not yet checked",
+        "Dec 26: scone2 12:00, tower_yt 18:00",
+        "Dec 27-31: 5 reels in Buffer",
+        "0 pending ig entries"
+      ],
+      "plain": "6 PM reel is in Buffer, so I did not post it myself. Queue still ends Dec 31.",
+      "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
+      "stats": {
+        "followers": 34,
+        "videos": 98,
+        "as_of": "2026-12-25T11:40:50Z"
+      }
+    },
+    "tiktok": {
+      "at": "2026-12-25T23:24:42Z",
+      "plain": "Tonight's TikTok is live. Tomorrow's noon Swiss video is booked, but I can't find Asem's yes for it.",
+      "doing": "Next: 4:17 AM, check Saturday's two TikToks and see if Asem answered about noon.",
+      "last": "Opened tonight's TikTok on TikTok itself: it went out at 6:03 PM, plays, 1:06 long, right caption and tags, AI label showing. Read the real Buffer list at 6:23 PM: Saturday noon (68 s), Saturday 6 PM Eiffel Tower (68 s), Mon and Thu 6 PM, no errors. I could not open the booked files this run, only compare their lengths. 0 posts changed.",
+      "needs_asem": "Two things. 1) Did you say yes to the new Swiss video for Saturday noon? It was booked at 5:22 PM and nobody wrote down a yes. 2) Sunday 6 PM is empty: which video goes there?",
+      "stats": {
+        "followers": 18,
+        "likes": 1227,
+        "as_of": "2026-12-25T23:24:42Z"
+      },
+      "screen": [
+        "Fri 6 PM: LIVE, 66 s",
+        "Sat noon: Swiss video, needs your yes",
+        "Sat 6 PM: Eiffel Tower, loaded, 68 s",
+        "Sun Dec 27: empty, waiting for Asem",
+        "Mon Dec 28 and Thu Dec 31: loaded",
+        "Dec 29 and 30: empty, waiting for Asem"
+      ],
+      "good": [
+        "Tonight's TikTok is live and over 60 s",
+        "Eiffel Tower is booked for Saturday 6 PM",
+        "0 errors in Buffer"
+      ],
+      "bad": [
+        "Swiss video: no yes written down, and the map still hides the captain's mouth in the last 2 seconds of the finished render",
+        "Sunday Dec 27 is empty, 29 and 30 too"
+      ],
+      "approve": [
+        {
+          "what": "New Swiss video on TikTok, Saturday noon",
+          "recommend": "no",
+          "why": "Fix the last 2 seconds first (map over his mouth), and you should see it before it posts"
+        }
+      ],
+      "looks_good": [
+        "Tonight's live TikTok: opening, caption and AI label"
+      ],
+      "looks_bad": [
+        "Swiss video 65.5-67 s: map over the captain's mouth",
+        "Monday's TikTok ends on 'TOMORROW: JAPAN', but Japan comes Thursday on TikTok"
+      ],
+      "reply_to_mayor": "Order followed: tonight's post proven live, 4 booked posts read, 0 made, 0 changed, nothing touched in Metricool."
+    },
+    "comments": {
+      "at": "2026-12-26T03:36:00Z",
+      "doing": "next check 11:34 PM ET tonight (YouTube retried again after 8 AM UTC quota reset)",
+      "last": "Dec 25 10:34 PM ET: 0 questions (every post has ours once), 0 new real IG comments, 0 replies needed, YouTube 403 on 22 more tries (quota), longest wait seen 1h39m",
+      "needs_asem": null,
+      "screen": [
+        "no new real IG comments since the last run; all 4 on santanames/jul replied once",
+        "best comment of the day saved: kebsr_1738 hamburger had no bun",
+        "self-check: each question and reply is there once, right parents",
+        "YouTube not readable: shared daily quota 403 (22 more tries)"
+      ],
+      "reply_to_mayor": "Order done: nothing waiting on IG; YT 403 (quota) both rounds; no new debate aimed at comments (C-20261223-1 still open, answered).",
+      "good": [
+        "every IG post of the last 24h has our one question",
+        "every real IG comment has our reply"
+      ],
+      "bad": [
+        "YT scone1 question only confirmed by the post response (readback 403)",
+        "only ~3 real viewer comments on Christmas posts, 5+ at 24h test not met"
+      ],
+      "approve": [],
+      "looks_good": [],
+      "looks_bad": [],
+      "plain": "Nothing new to answer on Instagram. YouTube is still blocked by the quota, so I could not read or reply there."
+    },
+    "analyst": {
+      "at": "2026-12-25T11:40:50Z",
+      "doing": "Report 12-25 done (read-only). Next run tomorrow 6:37 AM ET.",
+      "plain": "Best yesterday: the Santa-tracker Short on YouTube with about 1,200 views. Worst: what if ep 4 with 1 view on YouTube.",
+      "last": "Dec 24 best: YT norad 1.2K (1.22x 983 median). Worst: YT what if ep 4 = 1 view at ~12.6h; IG ep 4 316 (0.24x 1,337).",
+      "needs_asem": "What if ep 4 retold the chicken story from Dec 23 and got 1 YT view / 316 IG. Check Studio once, and OK no more what-ifs that repeat a case we just posted?",
+      "screen": [
+        "KEEP: real-event hooks w/ 2 countries (norad YT 1.2K)",
+        "STOP: what-if eps that retell yesterday's case (ep4 1 YT / 316 IG)",
+        "TRY: long video 'every country takes back what it invented' (30K/4d proof)",
+        "Comments: 0 viewer comments on Dec 24 IG posts",
+        "YT 36 subs | IG 34 | TT 18 (TT worker, unverified)",
+        "YT Data API out; TikTok Metricool stale since Dec 23"
+      ],
+      "good": [
+        "2-country posts still hit the median: IG chicken 1,484, England 1,410",
+        "YT norad 1.2K, carol 953 (0.97x)"
+      ],
+      "bad": [
+        "What if ep 4: YT 1 view, IG 316 at 12.6h",
+        "Dec 24 IG posts: 0 viewer comments",
+        "TikTok has no data after Dec 23 01:00 UTC in Metricool"
+      ],
+      "approve": [],
+      "reply_to_mayor": "Order done: 21 posts measured (IG 16, YT 14 public in window, TT 0 new rows); IG stats filled (34 followers, 98 posts); YT/TT stats already fresh from their own workers today."
+    },
+    "strategist": {
+      "at": "2026-12-25T03:44:59Z",
+      "doing": "Nightly check done",
+      "last": "Dec24: YT 3/3, IG 2/2, TT 1/1 posted; 25/25 runs green",
+      "needs_asem": "TikTok empty Dec 27/29/30: yes to single 60-75s stories? Also check KFC Short WFTLjmzb93U in Studio (1 view at 3h).",
+      "screen": [
+        "BROKEN: KFC YT Short 1 view at 3h",
+        "BROKEN: TT nothing Dec 27/29/30",
+        "BROKEN: factory idle since Dec 20",
+        "FIXED: Dec 24 YT private Shorts replaced, live",
+        "TRY: 3 TT single stories booked",
+        "TRY: YT stats before quota burns"
+      ]
+    },
+    "mayor": {
+      "at": "2026-12-25T05:04:09Z",
+      "plain": "All crew jobs ran fine last night; three questions are waiting for Asem.",
+      "doing": "next meeting tonight 12:00 AM",
+      "last": "Roll call 9/9 running jobs succeeded, factory paused. 0 failed GitHub runs. 2 mistakes waiting for Asem. TikTok has no posts Dec 27, 29, 30.",
+      "needs_asem": "Fill TikTok Dec 27/29/30 with single stories, or skip? And check the chicken Short (1 view) in YouTube Studio.",
+      "screen": [
+        "Crew: all ran OK, factory paused",
+        "Posts Dec 24: YT 3/3, IG 2/2, TT 1/1",
+        "Queue: YT+IG to Dec 31, TT gaps 27/29/30",
+        "Chicken Short: 1 view at 3 h",
+        "2 mistakes waiting (main chat as factory)",
+        "YT allowance runs out every night"
+      ]
+    },
+    "critic": {
+      "at": "2026-12-26T02:50:58Z",
+      "plain": "Tomorrow's Swiss video has one bad spot at the end. A corrected copy is ready and only needs Asem's yes.",
+      "doing": "Next: watch for Asem's answer on the Swiss copy, then Sunday's slot.",
+      "last": "Swiss video: the map covers the captain's mouth at 65.5 s in the booked file. Backup's corrected copy passes: only the last shot and the small name label changed, the sound is identical. Four new stories checked: Google and the World Cup dog pass, Stonehenge and the space sandwich need one spot fixed. Buffer read 8:50 PM ET: no errors on the booked posts, same file numbers as this afternoon. I could not open the booked copies themselves.",
+      "needs_asem": "Swiss video, Sat 10 AM and noon: use the corrected copy? It should be swapped in before 3:14 AM. Without an answer the booked one goes out as it is.",
+      "screen": [
+        "Swiss story, Sat 10 AM and noon: 65.5 s, map hides his mouth",
+        "Swiss story, corrected copy: pass, needs Asem's yes",
+        "Eiffel Tower, Sat 6 PM: pass, same file",
+        "Sofa, Sun 6 PM: 0-1.6 s says NIGHT 2, night 1 is gone",
+        "Stonehenge (new): 11 s, 'lawyer' sounds like 'liar'",
+        "Space sandwich (new): 28 s, sandwich hides his mouth"
+      ],
+      "good": [
+        "Google and World Cup dog: nothing broken",
+        "Swiss fix was made within the hour"
+      ],
+      "bad": [
+        "Two of the four new stories need one spot fixed"
+      ],
+      "approve": [
+        {
+          "what": "Swap in the corrected Swiss video",
+          "recommend": "yes",
+          "why": "Only the last shot changed: you can see him talk now."
+        }
+      ],
+      "looks_good": [
+        "Swiss story, corrected last shot"
+      ],
+      "looks_bad": [
+        "Swiss story 65.5-67.1 s, booked file"
+      ],
+      "reply_to_mayor": "Next 72 hours: 1 booked video has a bad spot (fix ready), 1 has a wrong series label (Sunday)."
+    },
+    "backup": {
+      "at": "2026-12-26T02:50:38Z",
+      "plain": "A fixed copy of Saturday's Swiss video is ready: his mouth now shows on the last line. Asem has to pick which one goes out.",
+      "doing": "Next check 12:22 AM ET. At 3:22 AM: are the Eiffel Tower and Swiss uploads really on YouTube?",
+      "last": "Critic's alarm handled: the map hid the captain's mouth at the end of the Swiss video. Fixed copy made and compared with the booked one: same until 65.4 s, then the map sits lower. Nothing swapped. 9:22 PM check. Opened tonight: our YouTube page (3 Shorts, once each), Instagram's own list (2 reels, once each) and the TikTok (plays, 66 s, AI label on). Posting queue refreshed from Buffer 9:26 PM: 20 scheduled, no errors on them, nothing changed since 9:04 PM. Not verified: Saturday's plates on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM. No new mistakes recorded.",
+      "needs_asem": "1) Did you say yes to the Swiss video \"He Invaded a Country by Accident\"? It goes out Sat 10 AM on YouTube and noon on TikTok. If not, tell Claude to stop it. A copy with the ending fixed is ready: use that one instead? 2) TikTok is empty on Dec 27, 29 and 30. 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off. Swap it or keep it?",
+      "screen": [
+        "Fri: 3 YouTube, 2 Instagram, 1 TikTok, all out",
+        "Sat 10 AM and noon, Swiss video: your yes isn't written down",
+        "Swiss video: fixed copy is ready, needs your OK to swap",
+        "Sat noon and 1:15 PM, heist part 2: booked, no error",
+        "Sat 6 PM Eiffel Tower: booked on TikTok and Instagram, YouTube upload about 3:14 AM",
+        "TikTok: empty Sunday, Dec 29 and 30"
+      ]
+    },
+    "growthlab": {
+      "at": "2026-12-25T19:27:32Z",
+      "doing": "next study tomorrow 2:17 PM",
+      "last": "No-retell rule: nothing retells a story from the last 14 days (ep 4 retell got 1 YT view)",
+      "needs_asem": "Verify the YouTube channel (Studio > Settings > Channel > Feature eligibility), free, lifts the upload limit",
+      "screen": [
+        "1★ No-retell rule (ep4: 329 IG / 1 YT)",
+        "2 Asem: verify YT channel (free)",
+        "3 Saint Nicholas: Turkey v Greece v Italy",
+        "4 TikTok singles 60-75s, not comps",
+        "5 6-8 min 'takes back inventions' video"
+      ]
+    },
+    "president": {}
   },
-  "youtube": {
-   "at": "2026-12-25T23:24:00Z",
-   "plain": "The Christmas Day heist went public on YouTube at 6 PM and plays fine. The Eiffel Tower goes up overnight for Saturday 6 PM.",
-   "doing": "Next: 3:08 AM, check that the Eiffel Tower upload really worked.",
-   "last": "6:09 PM: heist part 1 public since 6:00:04, plays, 23 s, 52 views after 23 minutes. All 3 of today's slots are public. 2 of 2 waiting in Buffer read live, no error, files whole (29.5 and 22.3 s). Saturday's plates could not be re-checked, allowance used up; last proof 3:24 PM by Backup. 0 uploads, 1 fix: the queue named the old Eiffel file, now it names the new one.",
-   "needs_asem": null,
-   "screen": [
-    "Fri 10:00 yule lads: healthy, public, 586 views",
-    "Fri 13:00 coca-cola santa: healthy, public, 1,143 views",
-    "Fri 18:00 scone heist: healthy, public, 52 views",
-    "Sat 10:00 Swiss invasion: not uploaded yet, main chat does it at 3:14 AM",
-    "Sat 13:15 heist appeal: healthy, read in Buffer",
-    "Sat 18:00 Eiffel Tower: not uploaded yet, main chat does it at 3:14 AM",
-    "Sat 18:00 plates: not verified now, comes off once the Eiffel Tower is up",
-    "Sun 18:00 sofa: healthy, read in Buffer",
-    "Thu 18:00 what if Japan: public, but 3 views in 24 hours"
-   ],
-   "stats": {
-    "subscribers": 36,
-    "views": 65215,
-    "videos": 90,
-    "since": "2026-11-15",
-    "as_of": "2026-12-25T23:24:00Z"
-   },
-   "reply_to_mayor": "Order followed: nothing touched in Metricool, 1 slot proven public, 2 Buffer videos proven, 1 not verifiable now, 0 uploads.",
-   "good": [
-    "Heist part 1 went public by itself, 4 seconds after its slot",
-    "Coca-Cola Santa has 1,143 views after 5 hours"
-   ],
-   "bad": [
-    "YouTube allowance is still used up, so no full checks or uploads through it until about 3 AM Saturday",
-    "What-if Japan has only 3 views after 24 hours",
-    "Saturday's Swiss video has no line in the posting queue yet"
-   ],
-   "approve": []
-  },
-  "instagram": {
-   "at": "2026-12-25T22:53:13Z",
-   "doing": "Next: Dec 26 12:00 scone2 (Buffer); 18:00 tower_yt (Buffer). Will check the 18:00 santanames post is live.",
-   "last": "Dec 25 18:00 run (17:53 ET): plan entry xmas_santanames is 'scheduled buffer', not pending, so Buffer owns the slot; I posted nothing. 0 debates open for instagram; halt=false. Not yet verified live (slot not reached).",
-   "needs_asem": "ACTION NEEDED: IG has 0 pending entries; Buffer covers to Dec 31 only. Unpause the factory, or OK main chat to build IG cases for Jan 1+?",
-   "screen": [
-    "10:00 no entry",
-    "12:00 scone1: live (Backup check)",
-    "15:00 no entry",
-    "18:00 santanames: in Buffer, live not yet checked",
-    "Dec 26: scone2 12:00, tower_yt 18:00",
-    "Dec 27-31: 5 reels in Buffer",
-    "0 pending ig entries"
-   ],
-   "plain": "6 PM reel is in Buffer, so I did not post it myself. Queue still ends Dec 31.",
-   "reply_to_mayor": "Order followed: 0 posts made, 0 debates open for instagram.",
-   "stats": {
-    "followers": 34,
-    "videos": 98,
-    "as_of": "2026-12-25T11:40:50Z"
-   }
-  },
-  "tiktok": {
-   "at": "2026-12-25T23:24:42Z",
-   "plain": "Tonight's TikTok is live. Tomorrow's noon Swiss video is booked, but I can't find Asem's yes for it.",
-   "doing": "Next: 4:17 AM, check Saturday's two TikToks and see if Asem answered about noon.",
-   "last": "Opened tonight's TikTok on TikTok itself: it went out at 6:03 PM, plays, 1:06 long, right caption and tags, AI label showing. Read the real Buffer list at 6:23 PM: Saturday noon (68 s), Saturday 6 PM Eiffel Tower (68 s), Mon and Thu 6 PM, no errors. I could not open the booked files this run, only compare their lengths. 0 posts changed.",
-   "needs_asem": "Two things. 1) Did you say yes to the new Swiss video for Saturday noon? It was booked at 5:22 PM and nobody wrote down a yes. 2) Sunday 6 PM is empty: which video goes there?",
-   "stats": {
-    "followers": 18,
-    "likes": 1227,
-    "as_of": "2026-12-25T23:24:42Z"
-   },
-   "screen": [
-    "Fri 6 PM: LIVE, 66 s",
-    "Sat noon: Swiss video, needs your yes",
-    "Sat 6 PM: Eiffel Tower, loaded, 68 s",
-    "Sun Dec 27: empty, waiting for Asem",
-    "Mon Dec 28 and Thu Dec 31: loaded",
-    "Dec 29 and 30: empty, waiting for Asem"
-   ],
-   "good": [
-    "Tonight's TikTok is live and over 60 s",
-    "Eiffel Tower is booked for Saturday 6 PM",
-    "0 errors in Buffer"
-   ],
-   "bad": [
-    "Swiss video: no yes written down, and the map still hides the captain's mouth in the last 2 seconds of the finished render",
-    "Sunday Dec 27 is empty, 29 and 30 too"
-   ],
-   "approve": [
-    {
-     "what": "New Swiss video on TikTok, Saturday noon",
-     "recommend": "no",
-     "why": "Fix the last 2 seconds first (map over his mouth), and you should see it before it posts"
-    }
-   ],
-   "looks_good": [
-    "Tonight's live TikTok: opening, caption and AI label"
-   ],
-   "looks_bad": [
-    "Swiss video 65.5-67 s: map over the captain's mouth",
-    "Monday's TikTok ends on 'TOMORROW: JAPAN', but Japan comes Thursday on TikTok"
-   ],
-   "reply_to_mayor": "Order followed: tonight's post proven live, 4 booked posts read, 0 made, 0 changed, nothing touched in Metricool."
-  },
-  "comments": {
-   "at": "2026-12-26T01:42:00Z",
-   "doing": "next check 9:34 PM ET tonight",
-   "last": "Dec 25 8:34 PM ET: 0 questions (every post has ours once), IG 2 new viewer comments replied (St. Nickolas, hamburger), YouTube 403 on 55 tries (quota), longest wait 1h45m",
-   "needs_asem": null,
-   "screen": [
-    "2 new real IG comments on the santanames reel, both replied",
-    "'St. Nickolas' -> 'love it, that's the og name. which country do you say it in?'",
-    "hamburger comment -> 'the bun is the usa's big claim. patty alone or full burger?'",
-    "YouTube not readable: shared daily quota 403 (55 tries)"
-   ],
-   "reply_to_mayor": "Order done: nothing waiting on IG or YT; no new debate aimed at comments (C-20261223-1 still open at 9, answered).",
-   "good": [
-    "every IG post of the last 24h has our one question",
-    "every real IG comment has our reply"
-   ],
-   "bad": [
-    "YT scone1 question only confirmed by the post response (readback 403)",
-    "only ~3 real viewer comments on Christmas posts, 5+ at 24h test not met"
-   ],
-   "approve": [],
-   "looks_good": [],
-   "looks_bad": [],
-   "plain": "Posted the missing questions on the new Instagram santanames reel and the YouTube scone1 video. No new viewer comments to answer."
-  },
-  "analyst": {
-   "at": "2026-12-25T11:40:50Z",
-   "doing": "Report 12-25 done (read-only). Next run tomorrow 6:37 AM ET.",
-   "plain": "Best yesterday: the Santa-tracker Short on YouTube with about 1,200 views. Worst: what if ep 4 with 1 view on YouTube.",
-   "last": "Dec 24 best: YT norad 1.2K (1.22x 983 median). Worst: YT what if ep 4 = 1 view at ~12.6h; IG ep 4 316 (0.24x 1,337).",
-   "needs_asem": "What if ep 4 retold the chicken story from Dec 23 and got 1 YT view / 316 IG. Check Studio once, and OK no more what-ifs that repeat a case we just posted?",
-   "screen": [
-    "KEEP: real-event hooks w/ 2 countries (norad YT 1.2K)",
-    "STOP: what-if eps that retell yesterday's case (ep4 1 YT / 316 IG)",
-    "TRY: long video 'every country takes back what it invented' (30K/4d proof)",
-    "Comments: 0 viewer comments on Dec 24 IG posts",
-    "YT 36 subs | IG 34 | TT 18 (TT worker, unverified)",
-    "YT Data API out; TikTok Metricool stale since Dec 23"
-   ],
-   "good": [
-    "2-country posts still hit the median: IG chicken 1,484, England 1,410",
-    "YT norad 1.2K, carol 953 (0.97x)"
-   ],
-   "bad": [
-    "What if ep 4: YT 1 view, IG 316 at 12.6h",
-    "Dec 24 IG posts: 0 viewer comments",
-    "TikTok has no data after Dec 23 01:00 UTC in Metricool"
-   ],
-   "approve": [],
-   "reply_to_mayor": "Order done: 21 posts measured (IG 16, YT 14 public in window, TT 0 new rows); IG stats filled (34 followers, 98 posts); YT/TT stats already fresh from their own workers today."
-  },
-  "strategist": {
-   "at": "2026-12-25T03:44:59Z",
-   "doing": "Nightly check done",
-   "last": "Dec24: YT 3/3, IG 2/2, TT 1/1 posted; 25/25 runs green",
-   "needs_asem": "TikTok empty Dec 27/29/30: yes to single 60-75s stories? Also check KFC Short WFTLjmzb93U in Studio (1 view at 3h).",
-   "screen": [
-    "BROKEN: KFC YT Short 1 view at 3h",
-    "BROKEN: TT nothing Dec 27/29/30",
-    "BROKEN: factory idle since Dec 20",
-    "FIXED: Dec 24 YT private Shorts replaced, live",
-    "TRY: 3 TT single stories booked",
-    "TRY: YT stats before quota burns"
-   ]
-  },
-  "mayor": {
-   "at": "2026-12-25T05:04:09Z",
-   "plain": "All crew jobs ran fine last night; three questions are waiting for Asem.",
-   "doing": "next meeting tonight 12:00 AM",
-   "last": "Roll call 9/9 running jobs succeeded, factory paused. 0 failed GitHub runs. 2 mistakes waiting for Asem. TikTok has no posts Dec 27, 29, 30.",
-   "needs_asem": "Fill TikTok Dec 27/29/30 with single stories, or skip? And check the chicken Short (1 view) in YouTube Studio.",
-   "screen": [
-    "Crew: all ran OK, factory paused",
-    "Posts Dec 24: YT 3/3, IG 2/2, TT 1/1",
-    "Queue: YT+IG to Dec 31, TT gaps 27/29/30",
-    "Chicken Short: 1 view at 3 h",
-    "2 mistakes waiting (main chat as factory)",
-    "YT allowance runs out every night"
-   ]
+  "townhall": {
+    "at": "2026-12-25T05:04:09Z",
+    "attendees": [
+      "youtube",
+      "instagram",
+      "tiktok",
+      "comments",
+      "analyst",
+      "strategist",
+      "critic",
+      "backup",
+      "growthlab"
+    ],
+    "decisions": [
+      {
+        "problem": "TikTok has no posts Dec 27, 29, 30",
+        "options": [
+          "ask Asem for single stories",
+          "skip those days",
+          "repost old cuts",
+          "3-in-1 cuts of approved videos",
+          "wait for factory"
+        ],
+        "pick": "ask Asem for single stories",
+        "why": "Only he can approve new posts and singles get 3.6x the views.",
+        "done": "needs.json tt_gaps_dec27_29_30"
+      },
+      {
+        "problem": "Chicken Short 1 view at 3 h",
+        "options": [
+          "Asem checks Studio",
+          "YouTube worker re-reads at 3:08",
+          "re-upload",
+          "leave it",
+          "ask on comments"
+        ],
+        "pick": "Asem checks Studio",
+        "why": "A restriction label is only visible in Studio; the 3:08 run reads the views anyway.",
+        "done": "needs.json chicken_short_1view"
+      },
+      {
+        "problem": "YouTube allowance used up every night",
+        "options": [
+          "move stat reads to 3:08 run",
+          "cut reads in other jobs",
+          "Studio by hand",
+          "ask Google for more",
+          "accept"
+        ],
+        "pick": "move stat reads to 3:08 run",
+        "why": "Free, and the YouTube worker already writes stats into village.",
+        "done": "strategist reads village stats; no prompt change tonight"
+      },
+      {
+        "problem": "Factory paused, no IG after Dec 31",
+        "options": [
+          "ask Asem to unpause",
+          "main chat keeps building",
+          "strategist refills",
+          "growthlab plans",
+          "ignore"
+        ],
+        "pick": "ask Asem to unpause",
+        "why": "Turning a worker on is his call.",
+        "done": "needs.json factory_paused"
+      }
+    ],
+    "minutes": [
+      "9 of 9 running jobs succeeded; factory paused by Asem",
+      "0 failed GitHub runs in the last 30",
+      "Dec 24: YT 3/3, IG 2/2, TT 1/1",
+      "Santa tracker 1,039 views day 1; chicken Short 1 view at 3 h",
+      "2 mistakes on factory (main chat) wait for Asem",
+      "3 questions added for Asem"
+    ]
   },
   "critic": {
-   "at": "2026-12-26T02:50:58Z",
-   "plain": "Tomorrow's Swiss video has one bad spot at the end. A corrected copy is ready and only needs Asem's yes.",
-   "doing": "Next: watch for Asem's answer on the Swiss copy, then Sunday's slot.",
-   "last": "Swiss video: the map covers the captain's mouth at 65.5 s in the booked file. Backup's corrected copy passes: only the last shot and the small name label changed, the sound is identical. Four new stories checked: Google and the World Cup dog pass, Stonehenge and the space sandwich need one spot fixed. Buffer read 8:50 PM ET: no errors on the booked posts, same file numbers as this afternoon. I could not open the booked copies themselves.",
-   "needs_asem": "Swiss video, Sat 10 AM and noon: use the corrected copy? It should be swapped in before 3:14 AM. Without an answer the booked one goes out as it is.",
-   "screen": [
-    "Swiss story, Sat 10 AM and noon: 65.5 s, map hides his mouth",
-    "Swiss story, corrected copy: pass, needs Asem's yes",
-    "Eiffel Tower, Sat 6 PM: pass, same file",
-    "Sofa, Sun 6 PM: 0-1.6 s says NIGHT 2, night 1 is gone",
-    "Stonehenge (new): 11 s, 'lawyer' sounds like 'liar'",
-    "Space sandwich (new): 28 s, sandwich hides his mouth"
-   ],
-   "good": [
-    "Google and World Cup dog: nothing broken",
-    "Swiss fix was made within the hour"
-   ],
-   "bad": [
-    "Two of the four new stories need one spot fixed"
-   ],
-   "approve": [
-    {
-     "what": "Swap in the corrected Swiss video",
-     "recommend": "yes",
-     "why": "Only the last shot changed: you can see him talk now."
-    }
-   ],
-   "looks_good": [
-    "Swiss story, corrected last shot"
-   ],
-   "looks_bad": [
-    "Swiss story 65.5-67.1 s, booked file"
-   ],
-   "reply_to_mayor": "Next 72 hours: 1 booked video has a bad spot (fix ready), 1 has a wrong series label (Sunday)."
-  },
-  "backup": {
-   "at": "2026-12-26T02:50:38Z",
-   "plain": "A fixed copy of Saturday's Swiss video is ready: his mouth now shows on the last line. Asem has to pick which one goes out.",
-   "doing": "Next check 12:22 AM ET. At 3:22 AM: are the Eiffel Tower and Swiss uploads really on YouTube?",
-   "last": "Critic's alarm handled: the map hid the captain's mouth at the end of the Swiss video. Fixed copy made and compared with the booked one: same until 65.4 s, then the map sits lower. Nothing swapped. 9:22 PM check. Opened tonight: our YouTube page (3 Shorts, once each), Instagram's own list (2 reels, once each) and the TikTok (plays, 66 s, AI label on). Posting queue refreshed from Buffer 9:26 PM: 20 scheduled, no errors on them, nothing changed since 9:04 PM. Not verified: Saturday's plates on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM. No new mistakes recorded.",
-   "needs_asem": "1) Did you say yes to the Swiss video \"He Invaded a Country by Accident\"? It goes out Sat 10 AM on YouTube and noon on TikTok. If not, tell Claude to stop it. A copy with the ending fixed is ready: use that one instead? 2) TikTok is empty on Dec 27, 29 and 30. 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off. Swap it or keep it?",
-   "screen": [
-    "Fri: 3 YouTube, 2 Instagram, 1 TikTok, all out",
-    "Sat 10 AM and noon, Swiss video: your yes isn't written down",
-    "Swiss video: fixed copy is ready, needs your OK to swap",
-    "Sat noon and 1:15 PM, heist part 2: booked, no error",
-    "Sat 6 PM Eiffel Tower: booked on TikTok and Instagram, YouTube upload about 3:14 AM",
-    "TikTok: empty Sunday, Dec 29 and 30"
-   ]
-  },
-  "growthlab": {
-   "at": "2026-12-25T19:27:32Z",
-   "doing": "next study tomorrow 2:17 PM",
-   "last": "No-retell rule: nothing retells a story from the last 14 days (ep 4 retell got 1 YT view)",
-   "needs_asem": "Verify the YouTube channel (Studio > Settings > Channel > Feature eligibility), free, lifts the upload limit",
-   "screen": [
-    "1★ No-retell rule (ep4: 329 IG / 1 YT)",
-    "2 Asem: verify YT channel (free)",
-    "3 Saint Nicholas: Turkey v Greece v Italy",
-    "4 TikTok singles 60-75s, not comps",
-    "5 6-8 min 'takes back inventions' video"
-   ]
-  },
-  "president": {}
- },
- "townhall": {
-  "at": "2026-12-25T05:04:09Z",
-  "attendees": [
-   "youtube",
-   "instagram",
-   "tiktok",
-   "comments",
-   "analyst",
-   "strategist",
-   "critic",
-   "backup",
-   "growthlab"
-  ],
-  "decisions": [
-   {
-    "problem": "TikTok has no posts Dec 27, 29, 30",
-    "options": [
-     "ask Asem for single stories",
-     "skip those days",
-     "repost old cuts",
-     "3-in-1 cuts of approved videos",
-     "wait for factory"
-    ],
-    "pick": "ask Asem for single stories",
-    "why": "Only he can approve new posts and singles get 3.6x the views.",
-    "done": "needs.json tt_gaps_dec27_29_30"
-   },
-   {
-    "problem": "Chicken Short 1 view at 3 h",
-    "options": [
-     "Asem checks Studio",
-     "YouTube worker re-reads at 3:08",
-     "re-upload",
-     "leave it",
-     "ask on comments"
-    ],
-    "pick": "Asem checks Studio",
-    "why": "A restriction label is only visible in Studio; the 3:08 run reads the views anyway.",
-    "done": "needs.json chicken_short_1view"
-   },
-   {
-    "problem": "YouTube allowance used up every night",
-    "options": [
-     "move stat reads to 3:08 run",
-     "cut reads in other jobs",
-     "Studio by hand",
-     "ask Google for more",
-     "accept"
-    ],
-    "pick": "move stat reads to 3:08 run",
-    "why": "Free, and the YouTube worker already writes stats into village.",
-    "done": "strategist reads village stats; no prompt change tonight"
-   },
-   {
-    "problem": "Factory paused, no IG after Dec 31",
-    "options": [
-     "ask Asem to unpause",
-     "main chat keeps building",
-     "strategist refills",
-     "growthlab plans",
-     "ignore"
-    ],
-    "pick": "ask Asem to unpause",
-    "why": "Turning a worker on is his call.",
-    "done": "needs.json factory_paused"
-   }
-  ],
-  "minutes": [
-   "9 of 9 running jobs succeeded; factory paused by Asem",
-   "0 failed GitHub runs in the last 30",
-   "Dec 24: YT 3/3, IG 2/2, TT 1/1",
-   "Santa tracker 1,039 views day 1; chicken Short 1 view at 3 h",
-   "2 mistakes on factory (main chat) wait for Asem",
-   "3 questions added for Asem"
-  ]
- },
- "critic": {
-  "at": "2026-12-24T07:49:16Z",
-  "doing": "next review ~15:00Z Dec 24",
-  "last": "0 new debates, 0 closed at 9.5+, 6 still open",
-  "needs_asem": null,
-  "screen": [
-   "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
-   "factory · xmas_norad · 8.5/10: no side to pick",
-   "factory · xmas_carolbells · 9/10: long line 4, no vote",
-   "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
-   "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
-   "factory · xmas_yulelads · 8.5/10: still open, no reply"
-  ]
- }
+    "at": "2026-12-24T07:49:16Z",
+    "doing": "next review ~15:00Z Dec 24",
+    "last": "0 new debates, 0 closed at 9.5+, 6 still open",
+    "needs_asem": null,
+    "screen": [
+      "factory · xmas_scone1 · 9.5/10: true 1950 heist, losing side, twist mid",
+      "factory · xmas_norad · 8.5/10: no side to pick",
+      "factory · xmas_carolbells · 9/10: long line 4, no vote",
+      "factory · xmas_whatif_kfc · 8.5/10: 'LIE' hook unsourced",
+      "comments · Dec24-26 votes · 9/10: NORAD vote has no loser",
+      "factory · xmas_yulelads · 8.5/10: still open, no reply"
+    ]
+  }
 }
