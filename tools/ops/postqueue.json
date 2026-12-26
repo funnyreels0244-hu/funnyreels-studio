@@ -891,9 +891,9 @@
    "slug": "xmas_cokesanta",
    "status": "posted:GehzC3DisSE",
    "note": "was metricool:478083362; Metricool free cap of 20 posts/month reached, moved off Metricool by Claude 2026-12-22T23:53Z. Workers: do not repost.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Still public, processed, 1,170 views at 6:09 AM ET.",
+   "health": "2026-12-26T13:10:09Z youtube worker: Still public, processed, 1,170 views at 8:09 AM ET.",
    "todo": "DONE, checked by backup 2026-12-24T20:30Z: the blank card is gone and Germany now says \"My guy did it BEFORE!\". Nothing left to fix.",
-   "last_check": "2026-12-26T11:10:21Z youtube"
+   "last_check": "2026-12-26T13:10:09Z youtube"
   },
   {
    "pf": "yt",
@@ -1018,8 +1018,8 @@
    "slug": "xmas_whatif_kfc",
    "status": "posted:WFTLjmzb93U",
    "note": "New version with the light accents Asem approved Dec 24. Goes public by itself. The old copy CQLg08f-ArU is PRIVATE on purpose: never publish it.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Still public, processed, still only 3 views at 6:09 AM ET. Do not re-upload.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
+   "health": "2026-12-26T13:10:09Z youtube worker: Still public, processed, still only 3 views at 8:09 AM ET. Do not re-upload.",
+   "last_check": "2026-12-26T13:10:09Z youtube",
    "todo": "DONE: the 6 PM reminder that named the old copy fired at 6:00:22 PM ET; the old copy is still private, so nothing went out twice. Never publish CQLg08f-ArU."
   },
   {
@@ -1048,8 +1048,8 @@
    "slug": "xmas_scone2",
    "status": "scheduled_buffer:6b2b641d26d3a0dbe56d607a",
    "note": "Scheduled in Buffer by Claude 2026-12-23T06:03Z. Workers: do not repost. New file 5523862483357415598 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Buffer read live 6:09 AM ET: scheduled, due Sat 1:15 PM ET, public, no error; booked file downloaded whole, 29.5 s. Not on YouTube until then.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
+   "health": "2026-12-26T13:10:09Z youtube worker: Buffer read live 8:10 AM ET: scheduled, due Sat 1:15 PM ET, public, no error; booked file downloaded whole, 29.5 s. Not on YouTube until then.",
+   "last_check": "2026-12-26T13:10:09Z youtube",
    "file": "5523862483357415598"
   },
   {
@@ -1059,9 +1059,9 @@
    "slug": "xmas_scone1",
    "status": "posted:QwXpbuvrEW8",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 25. Old copies WvEdbLEL864 and j38v7pMLgU8 must never be published.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
+   "last_check": "2026-12-26T13:10:09Z youtube",
    "todo": "DONE 2026-12-25T05:23Z backup: no double. Old copy WvEdbLEL864 is private with NO publish time. Never publish it. Already uploaded: do not upload again.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Still public, processed, 780 views at 6:09 AM ET."
+   "health": "2026-12-26T13:10:09Z youtube worker: Still public, processed, 779 views at 8:09 AM ET."
   },
   {
    "pf": "ig",
@@ -1087,9 +1087,9 @@
    "slug": "xmas_yulelads",
    "status": "posted:oOrVtFrnoRM",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 10:00 AM Dec 25. Old copies XCHU3SQY7Jk, JFD597bg0mM and bujPUkvQUuo must stay private: never publish them.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
+   "last_check": "2026-12-26T13:10:09Z youtube",
    "todo": "DONE 2026-12-25T05:23Z backup: no double. Old copies XCHU3SQY7Jk and JFD597bg0mM are private with NO publish time. Never publish them.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Still public, processed, 775 views at 6:09 AM ET."
+   "health": "2026-12-26T13:10:09Z youtube worker: Still public, processed, 775 views at 8:09 AM ET."
   },
   {
    "pf": "tt",
@@ -1125,8 +1125,8 @@
    "status": "held_swapped (QnqiNT1i--8 private, no publish time, read back Dec 26 3:17 AM)",
    "note": "Final version uploaded by main chat 2026-12-25T00:22Z, checks complete, shows Scheduled. Goes public by itself at 6:00 PM Dec 26. Already uploaded: do NOT upload again at 3:06 AM or later.",
    "text_source": "eps/ny_plates.json on main: title = yt_title, description = captions.youtube. Use these, nothing else.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Read live 6:09 AM ET: private, no publish time. Off the schedule, must stay private today.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
+   "health": "2026-12-26T13:10:09Z youtube worker: Read live 8:09 AM ET: private, no publish time. Off the schedule, must stay private today.",
+   "last_check": "2026-12-26T13:10:09Z youtube",
    "swap": "2026-12-25T21:18Z main chat: tower_yt takes this slot. The API allowance was used up, so at 3:12 AM ET the main chat uploads tower_yt and takes QnqiNT1i--8 off the schedule (private, no date). If at 6:08 AM ET tower_yt is still not on the channel, the YouTube worker does both: FIRST tower_yt healthy, THEN QnqiNT1i--8 private with no publish time. Only one of the two may go out at 6 PM. Never delete."
   },
   {
@@ -1145,8 +1145,8 @@
    "slug": "ny_sofa",
    "status": "scheduled buffer:6b2b6c00a30292cd83549d7b",
    "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Buffer read live 6:09 AM ET: scheduled, due Sun 6:00 PM ET, public, no error; booked file downloaded whole, 22.3 s. Not on YouTube until then.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
+   "health": "2026-12-26T13:10:09Z youtube worker: Buffer read live 8:10 AM ET: scheduled, due Sun 6:00 PM ET, public, no error; booked file downloaded whole, 22.3 s. Not on YouTube until then.",
+   "last_check": "2026-12-26T13:10:09Z youtube",
    "asem": "Asked about 'NIGHT 2' on screen. Asem, Dec 26 5:43 AM (voice): 'it's okay tomorrow'. Goes out as it is."
   },
   {
@@ -1164,8 +1164,8 @@
    "slug": "ny_grapes",
    "status": "scheduled buffer:6b2b6c010e2d6912ecdbcfc0",
    "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Buffer read live 6:09 AM ET: scheduled, due Mon 6:05 PM ET, public, no error; booked file downloaded whole, 24.3 s. Not on YouTube until then.",
-   "last_check": "2026-12-26T11:10:21Z youtube"
+   "health": "2026-12-26T13:10:09Z youtube worker: Buffer read live 8:10 AM ET: scheduled, due Mon 6:05 PM ET, public, no error; booked file downloaded whole, 24.3 s. Not on YouTube until then.",
+   "last_check": "2026-12-26T13:10:09Z youtube"
   },
   {
    "pf": "ig",
@@ -1279,8 +1279,8 @@
    "status": "uploaded_private:eXXhCqCamGA",
    "note": "Asem, Dec 25 3:08 PM (voice): approved this cut. Decisions doc: claude/main-chat/decisions-dec25-afternoon.md. File: cc2/cc_tower_yt.mp4 on branch media. YouTube worker: do NOT upload at 3:08; only if it is still missing at 6:08 AM ET. Main chat Dec 26 3:16 AM: uploaded with account funnyreels, processed, 68 s, private, NO publish time set (the API tool can't). Main chat makes it public at the slot. YouTube worker and Backup: if it is still private 10 minutes after the slot, set it public once; never upload it again.",
    "text_source": "eps/tower_yt.json on main: title = yt_title, description = captions.youtube.",
-   "last_check": "2026-12-26T11:10:21Z youtube",
-   "health": "2026-12-26T11:10:21Z youtube worker: Read live on YouTube 6:09 AM ET: processed, 68 s, right title and text, not for kids, private, 63,654,495 bytes (approved new opening). NO publish time: main chat at 5:59 PM or my 6:08 PM run must make it public.",
+   "last_check": "2026-12-26T13:10:09Z youtube",
+   "health": "2026-12-26T13:10:09Z youtube worker: Read live on YouTube 8:09 AM ET: processed, 68 s, right title and text, not for kids, private, 63,654,495 bytes (approved new opening). Still NO publish time: main chat at 5:59 PM or my 6:08 PM run must make it public.",
    "file_correction": "Use cc2/cc_tower_pull.mp4 at media commit 94fe69990e8a9c24f5f3eda1d8564a68f686b6a6 (new opening), NOT cc_tower_yt.mp4. Asem, Dec 25 4:36 PM (voice), claude/main-chat/decisions-dec25-evening.md. Title and description are the same in eps/tower_pull.json. This wins over the file name in the note."
   },
   {
@@ -1316,8 +1316,8 @@
    "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory). Processed, 68 s, private, no publish time. Main chat makes k5K6g4j2vPw public at 10 AM. YouTube worker and Backup: if still private 10 minutes after the slot, set THIS one public once. IdLg6pgLa74 is the old copy: never publish it.",
    "source": "cc2/cc_swisstrip_map.mp4 at media a696d715b74a3732577464c48005879079c82aed",
    "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
-   "health": "2026-12-26T11:10:21Z youtube worker: Read live on YouTube 6:09 AM ET: k5K6g4j2vPw processed, 68 s, right title and text, not for kids, private. Exact corrected file (same size as cc_swisstrip_map.mp4, 77,878,466 bytes). NO publish time: main chat at 9:59 AM or my 10:08 run must make it public. WARNING: the 9:59 AM reminder still names the OLD copy IdLg6pgLa74.",
-   "last_check": "2026-12-26T11:10:21Z youtube"
+   "health": "2026-12-26T13:10:09Z youtube worker: Read live on YouTube 8:09 AM ET: k5K6g4j2vPw processed, 68 s, right title and text, not for kids, private, 77,878,466 bytes (the corrected file). Still NO publish time: main chat at 9:59 AM or my 10:08 run must make it public. WARNING: the 9:59 AM reminder, read again at 8:09 AM, still names the OLD copy IdLg6pgLa74 (private, never publish).",
+   "last_check": "2026-12-26T13:10:09Z youtube"
   },
   {
    "pf": "ig",
