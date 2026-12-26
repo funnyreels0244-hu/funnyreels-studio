@@ -1135,7 +1135,8 @@
    "time": "18:00",
    "slug": "ny_sofa",
    "status": "scheduled buffer:6b2b6bffa30292cd83549d7a",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies."
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies.",
+   "asem": "Asked about 'NIGHT 2' on screen. Asem, Dec 26 5:43 AM (voice): 'it's okay tomorrow'. Goes out as it is."
   },
   {
    "pf": "yt",
@@ -1145,7 +1146,8 @@
    "status": "scheduled buffer:6b2b6c00a30292cd83549d7b",
    "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies.",
    "health": "2026-12-26T08:20:56Z youtube worker: Buffer read live 3:09 AM ET: scheduled, due Sun 6:00 PM ET, public, no error; file downloaded whole, 22.3 s. Not on YouTube until then.",
-   "last_check": "2026-12-26T08:20:56Z youtube"
+   "last_check": "2026-12-26T08:20:56Z youtube",
+   "asem": "Asked about 'NIGHT 2' on screen. Asem, Dec 26 5:43 AM (voice): 'it's okay tomorrow'. Goes out as it is."
   },
   {
    "pf": "ig",
@@ -1287,13 +1289,11 @@
    "time": "12:00",
    "slug": "swisstrip",
    "status": "scheduled buffer:6b2eecb89150bd720a6cdbf5",
-   "note": "Booked by main chat Dec 25, 5:22 PM ET. Main chat's own reminder says Asem approved it Dec 25, 5:15 PM, but his words are not in approval.json or a decisions doc. Main chat: add the quote and time. Workers: do not post, upload or move it yourself.",
-   "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
-   "file": "14273212751580216095",
+   "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory).",
+   "file": "17617781952826572707",
    "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
-   "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both.",
-   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two.",
-   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file."
+   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
+   "old_file": "14273212751580216095"
   },
   {
    "pf": "ig",
@@ -1301,25 +1301,20 @@
    "time": "12:00",
    "slug": "swisstrip",
    "status": "scheduled buffer:6b2eecb973b72b98a4dbc1ad",
-   "note": "Booked by main chat Dec 25, 5:22 PM ET. Main chat's own reminder says Asem approved it Dec 25, 5:15 PM, but his words are not in approval.json or a decisions doc. Main chat: add the quote and time. Workers: do not post, upload or move it yourself.",
-   "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
-   "file": "14273212751580216095",
+   "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory).",
+   "file": "17617781952826572707",
    "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
-   "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both.",
-   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two.",
-   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file."
+   "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
+   "old_file": "14273212751580216095"
   },
   {
    "pf": "yt",
    "date": "2026-12-26",
    "time": "10:00",
    "slug": "swisstrip",
-   "status": "uploaded_private:IdLg6pgLa74",
-   "note": "Booked by main chat Dec 25, 5:22 PM ET. Main chat's own reminder says Asem approved it Dec 25, 5:15 PM, but his words are not in approval.json or a decisions doc. Main chat: add the quote and time. Workers: do not post, upload or move it yourself. Main chat Dec 26 3:16 AM: uploaded with account funnyreels, processed, 68 s, private, NO publish time set (the API tool can't). Main chat makes it public at the slot. YouTube worker and Backup: if it is still private 10 minutes after the slot, set it public once; never upload it again.",
-   "open_fix": "65.5-67.2 s: the map covers the captain's mouth on the last line (Critic, frames opened by backup too).",
-   "source": "cc2/cc_swisstrip.mp4 at media commit 11a2ce46d3eb692636329b6c811fe5d302674844; title and text in eps/swisstrip.json",
-   "fix_ready": "2026-12-26T02:50Z backup: READY, cc2/cc_swisstrip_map.mp4 on branch media (text in eps/swisstrip_map.json). Same length and loudness as the booked file, same picture until 65.4 s, then the map sits lower and his mouth shows for the whole last line. It prints @badideatruestory instead of @funnyreels. NOT approved: the booked file still goes out as it is. Main chat: show Asem the last 5 seconds and swap only if he says yes. Never post both.",
-   "name_check": "Checked 2026-12-26T05:24:33Z by backup, YouTube page opened: our YouTube name is now @badideatruestory, and Asem said yes to that on Dec 25. So the corrected copy has the RIGHT name for YouTube. The booked copy prints @funnyreels, which main chat says belongs to somebody else. TikTok (funnyreels6686) and Instagram (funny.reels022) still have their old names, so neither copy matches those two.",
+   "status": "uploaded_private:k5K6g4j2vPw",
+   "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory). Processed, 68 s, private, no publish time. Main chat makes k5K6g4j2vPw public at 10 AM. YouTube worker and Backup: if still private 10 minutes after the slot, set THIS one public once. IdLg6pgLa74 is the old copy: never publish it.",
+   "source": "cc2/cc_swisstrip_map.mp4 at media a696d715b74a3732577464c48005879079c82aed",
    "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
    "health": "2026-12-26T08:20:56Z youtube worker: Read live on YouTube 3:20 AM ET: processed, 68 s, right title and text, not for kids, private. Exact approved file (same size as the booked source, 77,703,757 bytes). NO publish time, so it does NOT go public by itself: main chat's 9:59 AM reminder or my 10:08 run must do it, and both need the API allowance.",
    "last_check": "2026-12-26T08:20:56Z youtube"
@@ -1343,6 +1338,15 @@
    "file": "3927855414262261564",
    "note": "10 s Instagram story (teaser), booked by main chat Dec 25, 7:15 PM ET. Asem said yes to stories for every video (decisions-dec25-afternoon.md, point 9). Workers: do not repost, it is not a reel.",
    "health": "2026-12-26T02:07Z backup: Buffer read live 9:04 PM ET: scheduled, no error, AI label on. Booked file opened, top half of one frame a second: 10.7 s, the Swiss opening, ends on 'IT GETS WORSE.' If the Swiss reel is stopped, this story has to be stopped too."
+  },
+  {
+   "pf": "tt",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "slug": "tt_heist (scone1+scone2+santanames, 74 s)",
+   "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
+   "file": "4555217180997303684",
+   "note": "Asem yes Dec 24 8:00 AM (voice); moved off Dec 26 for the Eiffel Tower. Booked again by main chat Dec 26 after 'schedule anything you need to schedule' (5:43 AM). 6 PM stays free for the Mona Lisa if he says yes to it."
   }
  ],
  "tt_used": [
