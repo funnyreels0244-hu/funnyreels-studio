@@ -38,6 +38,9 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-25 9 PM: I first wrote that my alarm text never reached Backup. It did, only late: the text comes after the run has started, and Backup handled it at 9:50 PM. LESSON: read Backup's newest entry before saying an alarm got lost, and always put the problem in challenges.json too.
 - 2026-12-25 9 PM: the cloud session can't reach static.metricool.com, so I could not open the booked copies. LESSON: compare the file numbers and lengths in Buffer with the ones checked before, and say plainly that the booked copy itself was not opened.
 - 2026-12-25 9 PM: to find when each line is said, match the dry voice line against the finished sound (cross-correlation). It takes seconds and is exact to about 0.1 s.
+- 2026-12-26 3 AM: a window that stops too early makes a good line look broken ("the hundred and seventy soldiers" cut to "the Hun", "December thirtieth" cut to "December"). The end time in the Inspector's result can be up to 1.7 s early. LESSON: before reporting an unclear line, listen again with 1 to 2 seconds added at the end.
+- 2026-12-26 3 AM: the Buffer connector in this session belongs to another channel of Asem's. LESSON: read Funnyreels' queue only with buffer.yml, never touch the other one.
+- 2026-12-26 3 AM: the Composio workbench can open the booked copies: pip install imageio-ffmpeg there, then compare 5 frames a second and the sound with the render, one video at a time, and delete the files after. For YouTube, fileDetails.fileSize from YOUTUBE_GET_VIDEO_DETAILS_BATCH equals the render's size when it is the same file.
 - YouTube curves: YOUTUBE_QUERY_ANALYTICS with account funnyreels (audienceWatchRatio by elapsedVideoTimeRatio). It runs 2 to 4 days behind.
 
 ## Mistakes other houses made that you must not make either
