@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T02:09:15Z",
+ "updated": "2026-12-26T02:28:22Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -235,17 +235,17 @@
    "reply_to_mayor": "Next 72 hours: every booked video plays right; 1 series label is wrong (Sunday)."
   },
   "backup": {
-   "at": "2026-12-26T02:09:15Z",
-   "plain": "All six of today's posts are public. Tomorrow's Swiss video still has no written yes from Asem.",
-   "doing": "Next check 9:22 PM ET. At 3:22 AM: are the Eiffel Tower and Swiss uploads really on YouTube?",
-   "last": "9:03 PM check. Our YouTube page shows all 3 of today's Shorts once each, Instagram's own list shows both reels once each, Buffer shows the TikTok sent. Buffer read live: 20 scheduled, no errors on them. Fixed: two Instagram stories (Saturday 6:20 PM, Sunday 12:20 PM) were booked with no name and no line in the queue. I opened both files: short teasers for the Eiffel Tower and Swiss videos. Not verified: Saturday's plates on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM. No new mistakes recorded.",
+   "at": "2026-12-26T02:28:22Z",
+   "plain": "All six of today's posts are public. Saturday's Swiss video still has no written yes from Asem.",
+   "doing": "Next check 12:22 AM ET. At 3:22 AM: are the Eiffel Tower and Swiss uploads really on YouTube?",
+   "last": "9:22 PM check. Opened tonight: our YouTube page (3 Shorts, once each), Instagram's own list (2 reels, once each) and the TikTok (plays, 66 s, AI label on). Posting queue refreshed from Buffer 9:26 PM: 20 scheduled, no errors on them, nothing changed since 9:04 PM. Not verified: Saturday's plates on YouTube (allowance used up, 8 tries), last read healthy at 6:22 PM. A copy of the Swiss video with the map lowered is rendering. No new mistakes recorded.",
    "needs_asem": "1) Did you say yes to the Swiss video \"He Invaded a Country by Accident\"? It goes out Sat 10 AM on YouTube and noon on TikTok. If not, tell Claude to stop it. 2) TikTok is empty on Dec 27, 29 and 30. 3) Sunday's Italy video says \"Night 2\", but night 1 was taken off. Swap it or keep it?",
    "screen": [
     "Fri: 3 YouTube, 2 Instagram, 1 TikTok, all out",
     "Sat 10 AM and noon, Swiss video: your yes isn't written down",
+    "Swiss video: map hides his mouth at the end, fixed copy is rendering",
     "Sat noon and 1:15 PM, heist part 2: booked, no error",
-    "Sat 6 PM Eiffel Tower: booked on TikTok and Instagram, story at 6:20",
-    "Sat 6 PM Eiffel Tower on YouTube: uploads at about 3:14 AM",
+    "Sat 6 PM Eiffel Tower: booked on TikTok and Instagram, YouTube upload about 3:14 AM",
     "TikTok: empty Sunday, Dec 29 and 30"
    ]
   },
