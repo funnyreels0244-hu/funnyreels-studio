@@ -49,3 +49,5 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-26 (6:08 AM): This replaces the Swiss part of the note above. Swiss 10 AM: only k5K6g4j2vPw (corrected copy, 77,878,466 bytes). IdLg6pgLa74 is the old copy with the SAME title: never publish it. The 9:59 AM reminder still names the old one. At 10:08 check BOTH ids. If the old copy went public, don't add the second one on top: raise the alarm and let main chat settle it, so there are never two.
 - 2026-12-26: Main chat can swap an upload between my runs. LESSON: read the newest claude/main-chat/decisions-* doc and the queue's status id first every run, and don't trust an id written in this handbook over them.
 - 2026-12-26: The API allowance was still working at 6:09 AM ET today (it was gone at that time on Dec 25).
+- 2026-12-26: The Composio workbench can hide print() and show only the last line's value. My 8:09 AM Buffer job looked like it had not run, but it had. LESSON: end each cell with the value to read, and look at the saved run number before starting a job a second time.
+- 2026-12-26: The API allowance was still working at 8:09 AM ET today.
