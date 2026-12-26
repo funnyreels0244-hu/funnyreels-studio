@@ -1225,8 +1225,11 @@
    "time": "18:00",
    "slug": "tt_ny1 (plates+sofa+grapes, 74.6 s)",
    "status": "scheduled buffer:6b2b719069204c2f7203aa3a",
-   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 2566705314920934873 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. Do not swap back.",
-   "file": "2566705314920934873"
+   "note": "Asem, Dec 23 9:09 PM (voice): yes to the six New Year street videos, Dec 26-31. Files are the v2 copies. New file 2566705314920934873 put in by main chat 2026-12-24T23:25:44Z: words that were hard to understand re-recorded, checked frame by frame. | Voice chat, Dec 26 9:32 AM: file 13902092871312814427 is the one to keep (media post/tt_ny1b.mp4). Same three stories, same voices. Two changes: our new name at the bottom, and the last card says NEXT UP: JAPAN, because on TikTok Japan comes Dec 31, not the next day. Compared with the old file and read back from Buffer: 71.6 s, Mon 6:00 PM, same words, no error. Do not swap back.",
+   "file": "13902092871312814427",
+   "old_files": [
+    "2566705314920934873"
+   ]
   },
   {
    "pf": "tt",
@@ -1391,6 +1394,15 @@
    "approval": "Asem, Dec 26 8:19 AM (voice chat), after main chat asked him at 6:35 AM to post the full Mona Lisa: 'I want you to look at our channel. I want you to make sure and check everything, work on everything. I won't say nothing. I want you to fix everything, post everything. I agree with everything.'",
    "source": "cc2/cc_lisaheist.mp4 at media 306161206bc52f5a9f2ef77dc0fc1041e5918e5e. One change since the copy he watched (media bbe47bf9): 21.4 to 25.3 s now shows a real river and bridge. All other frames and the sound are the same.",
    "note": "Instagram had 10 of 10 slots booked at 9:13 AM. The voice chat books this after the noon reel goes out today. Nobody else needs to."
+  },
+  {
+   "pf": "ig",
+   "date": "2026-12-28",
+   "time": "12:20",
+   "slug": "story_lisaheist",
+   "status": "to_book_by_voice_chat",
+   "file": "2628881930528059559",
+   "note": "9 s Instagram story (teaser): the Mona Lisa opening, then IT GETS WORSE, full video on our page. He said yes to a story for every video (decisions-dec25-afternoon.md, point 9). The voice chat books it once a slot is free (after noon or after 6:20 PM today). Not a reel, do not repost."
   }
  ],
  "tt_used": [

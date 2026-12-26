@@ -159,11 +159,12 @@
   "tt_ny1": {
    "name": "Wrong street: Denmark, Italy, Spain",
    "files": [
-    "2566705314920934873"
+    "13902092871312814427"
    ],
    "old_files": [
     "6488676323538228322",
-    "11364985819118415317"
+    "11364985819118415317",
+    "2566705314920934873"
    ]
   },
   "tt_ny2": {
@@ -211,6 +212,12 @@
    "name": "He stole the Mona Lisa",
    "files": [
     "12886971444173484940"
+   ]
+  },
+  "story_lisaheist": {
+   "name": "Story: he stole the Mona Lisa",
+   "files": [
+    "2628881930528059559"
    ]
   }
  },
