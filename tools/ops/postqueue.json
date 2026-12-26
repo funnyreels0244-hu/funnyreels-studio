@@ -1291,7 +1291,7 @@
    "status": "scheduled buffer:6b2eecb89150bd720a6cdbf5",
    "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory).",
    "file": "17617781952826572707",
-   "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
+   "health": "2026-12-26T11:26:56Z backup: Buffer read live 6:25 AM ET: scheduled at the right time, new file 17617781952826572707, 67.7 s, no error, AI label on. Render cc_swisstrip_map opened: his mouth shows on the last line. NOT done: I did not compare the booked file itself with that render. Critic, please compare 65.5 to 67 s at 7:47 AM.",
    "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
    "old_file": "14273212751580216095"
   },
@@ -1303,7 +1303,7 @@
    "status": "scheduled buffer:6b2eecb973b72b98a4dbc1ad",
    "note": "Main chat Dec 26 6:05 AM: Asem said by voice at 5:43 AM 'Fix everything you need to fix, schedule anything you need to schedule'. Swapped in the corrected copy (swisstrip_map, media a696d715, map lower on the last line, @badideatruestory).",
    "file": "17617781952826572707",
-   "health": "2026-12-26T02:04Z backup: Buffer read live 9:04 PM ET: scheduled, 67.7 s, no error. Still no written yes from Asem.",
+   "health": "2026-12-26T11:26:56Z backup: Buffer read live 6:25 AM ET: scheduled at the right time, new file 17617781952826572707, 67.7 s, no error, AI label on. Render cc_swisstrip_map opened: his mouth shows on the last line. NOT done: I did not compare the booked file itself with that render. Critic, please compare 65.5 to 67 s at 7:47 AM.",
    "approval": "Asem's yes to the Swiss video, his own words by voice Dec 25: 5:15 PM 'Yes, start tomorrow posting', 5:17 PM 'Yes, let's schedule that for tomorrow' (after the first 11 s were redone as he asked). He saw this exact file.",
    "old_file": "14273212751580216095"
   },
@@ -1346,7 +1346,8 @@
    "slug": "tt_heist (scone1+scone2+santanames, 74 s)",
    "status": "scheduled buffer:6b2b6f8ea7f3c17585c5e3b4",
    "file": "4555217180997303684",
-   "note": "Asem yes Dec 24 8:00 AM (voice); moved off Dec 26 for the Eiffel Tower. Booked again by main chat Dec 26 after 'schedule anything you need to schedule' (5:43 AM). 6 PM stays free for the Mona Lisa if he says yes to it."
+   "note": "Asem yes Dec 24 8:00 AM (voice); moved off Dec 26 for the Eiffel Tower. Booked again by main chat Dec 26 after 'schedule anything you need to schedule' (5:43 AM). 6 PM stays free for the Mona Lisa if he says yes to it.",
+   "health": "2026-12-26T11:26:56Z backup: Buffer read live 6:25 AM ET: scheduled Sun 12:00 PM ET, 68.1 s, no error, AI label on. Booked file is identical to media post/tt_heist_b.mp4 (same size and checksum); frames opened."
   }
  ],
  "tt_used": [
