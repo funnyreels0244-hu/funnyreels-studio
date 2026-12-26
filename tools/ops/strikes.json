@@ -1,6 +1,6 @@
 {
  "rule": "Every mistake is tracked and put on the worker that caused it. Asem decides if it counts. At three that count, he fires, and the new one starts with every lesson.",
- "updated": "2026-12-25T23:27:27Z",
+ "updated": "2026-12-26T05:03:56Z",
  "workers": {
   "mayor": {
    "job": "Runs the crew and the midnight meeting",
@@ -116,6 +116,15 @@
      "proof": "Its 2:34 PM entry in claude/daily-reports/comments-2026-12-25.md names the old copies WvEdbLEL864 and JFD597bg0mM and says YouTube could be read that time. Backup read the comments of oOrVtFrnoRM and GehzC3DisSE on YouTube at 3:24 PM: 0 on both.",
      "lesson": "Take the video ids from the posted: entries in tools/ops/postqueue.json, never from old notes. Open each video that went public today before writing that every post has its question.",
      "by": "backup",
+     "status": "waiting"
+    },
+    {
+     "id": "comments-20261225-2",
+     "at": "2026-12-25T23:24:00Z",
+     "what": "Same slip a second time on the same day: checked an old private copy of the heist part 1 video for our question, not the one that went public at 6 PM.",
+     "proof": "claude/daily-reports/backup-2026-12-25.md, warnings table: 'Heist 1 question not verified (Comments): It looked at an old copy again. The real one went public at 6 PM.'",
+     "lesson": "Take the video id from postqueue.json / the youtube worker's screen for today's slot, never from an older upload with the same title.",
+     "by": "mayor",
      "status": "waiting"
     }
    ],
