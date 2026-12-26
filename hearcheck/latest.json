@@ -1,0 +1,294 @@
+{
+ "lines": 24,
+ "not_understood": 1,
+ "results": [
+  {
+   "slug": "lisaheist",
+   "line": 0,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "This guy just stole the mona lisa.",
+   "heard": [
+    "This guy just stole the Mona Lisa.",
+    "This guy just stole the Mona Lisa."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 1,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "where is she?!",
+   "heard": [
+    "Where is she?",
+    "Where is she?"
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 2,
+   "who": "n",
+   "verdict": "NOT UNDERSTOOD",
+   "score": 0.8,
+   "want": "So the cops grab picasso.",
+   "heard": [
+    "So the cops grabbed Picasso.",
+    "So the cops grabbed Picasso."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 3,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "But she's in this guy's bedroom.",
+   "heard": [
+    "But she's in this guy's bedroom.",
+    "But she's in this guy's bedroom."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 4,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "He used to work at that museum. So he took her off the wall... and walked out.",
+   "heard": [
+    "He used to work at that museum, so he took her off the wall and walked out.",
+    "He used to work at that museum, so he took her off the wall and walked out."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 5,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "And nobody noticed for a whole day.",
+   "heard": [
+    "and nobody noticed for a whole day.",
+    "and nobody noticed for a whole day."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 6,
+   "who": "fr",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "She's probably getting her picture taken.",
+   "heard": [
+    "She's probably getting her picture taken.",
+    "She's probably getting her picture taken."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 7,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Now picasso's sweating. Because he does have stolen stuff from that museum.",
+   "heard": [
+    "Now Picasso's sweating because he does have stolen stuff from that museum.",
+    "Now Picasso's sweating because he does have stolen stuff from that museum."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 8,
+   "who": "es",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Not her! Just... two little heads.",
+   "heard": [
+    "Not her just two little heads.",
+    "Not her just two little heads."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 9,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "So at midnight he goes to dump them in the river... and chickens out.",
+   "heard": [
+    "So at midnight he goes to dump them in the river and chickens out.",
+    "So at midnight he goes to dump them in the river and chickens out."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 10,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "In court he's crying. And they ask about his best friend.",
+   "heard": [
+    "In court, he's crying, and they ask about his best friend.",
+    "In court he's crying and they ask about his best friend."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 11,
+   "who": "es",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Never seen him.",
+   "heard": [
+    "Never seen him.",
+    "Never seen him."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 12,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "They let him go. Then the cops knock on the real thief's door.",
+   "heard": [
+    "They let him go, then the cops knock on the real thief's door.",
+    "They let him go, then the cops knock on the real thief's door."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 13,
+   "who": "c1",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Seen the mona lisa?",
+   "heard": [
+    "Seeing the Mona Lisa",
+    "seen the Mona Lisa"
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 14,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "nope.",
+   "heard": [
+    "Nope",
+    "nope"
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 15,
+   "who": "c1",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Okay. bye.",
+   "heard": [
+    "Okay Okay Okay Okay Okay Okay Okay Okay Okay Okay Okay",
+    "Okay, bye."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 16,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "She was right there. They questioned him twice.",
+   "heard": [
+    "She was right there, they questioned him twice.",
+    "She was right there, they questioned him twice."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 17,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "two years later, he tries to sell her. And he signs the letter... leonardo.",
+   "heard": [
+    "Two years later he tries to sell her and he signs the letter, Leonardo.",
+    "Two years later he tries to sell her and he signs the letter, Leonardo."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 18,
+   "who": "dl",
+   "verdict": "check by ear: has a number",
+   "score": 0.88,
+   "want": "leonardo? He's been dead for almost four hundred years!",
+   "heard": [
+    "Leonardo, he's been dead for almost 400 years.",
+    "Leonardo, he's been dead for almost 400 years."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 19,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "So he looks at her... it's really her... and he calls the cops.",
+   "heard": [
+    "So he looks at her, it's really her, and he calls the cops.",
+    "So he looks at her, it's really her, and he calls the cops."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 20,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "I was just bringing her home!",
+   "heard": [
+    "I was just bringing her home.",
+    "I was just bringing her home."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 21,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "Some people in Italy called him a hero. He did seven months.",
+   "heard": [
+    "Some people in Italy called him a hero. He did seven months.",
+    "Some people in Italy called him a hero. He did seven months"
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 22,
+   "who": "n",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "And before all this? She wasn't even that famous. Now she's the most famous painting on earth.",
+   "heard": [
+    "And before all this, she wasn't even that famous. Now she's the most famous painting on Earth.",
+    "And before all this, she wasn't even that famous. Now she's the most famous painting on Earth."
+   ]
+  },
+  {
+   "slug": "lisaheist",
+   "line": 23,
+   "who": "it",
+   "verdict": "ok",
+   "score": 1.0,
+   "want": "You're welcome.",
+   "heard": [
+    "You're welcome.",
+    "You're welcome."
+   ]
+  }
+ ]
+}
