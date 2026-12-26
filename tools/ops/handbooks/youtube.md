@@ -51,3 +51,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-26: The API allowance was still working at 6:09 AM ET today (it was gone at that time on Dec 25).
 - 2026-12-26: The Composio workbench can hide print() and show only the last line's value. My 8:09 AM Buffer job looked like it had not run, but it had. LESSON: end each cell with the value to read, and look at the saved run number before starting a job a second time.
 - 2026-12-26: The API allowance was still working at 8:09 AM ET today.
+- 2026-12-26 (10:08 AM): This replaces the Swiss and Eiffel notes above. Swiss k5K6g4j2vPw is public since 10:00:24 AM. Eiffel eXXhCqCamGA (today 6 PM) and Mona Lisa PXJUmPoquEU (Sunday 1 PM) are on YouTube's own timer: just check them after the slot, no upload.
+- 2026-12-26: The API allowance worked at 8:09 AM ET and was gone by 10 AM. LESSON: a timer can only be read through the API, so read publishAt for everything due in the next 48 hours at 3:08, 6:08 and 8:08.
+- 2026-12-26: At 10:09 AM both the watch page and the /shorts/<id> page asked the workbench to "confirm you're not a bot". Leave that check alone. The feed (exact go-live second), oembed (title and our channel) and the channel's /shorts page (views) still prove a video is public. Only the length is missing.
+- 2026-12-26: The channel is now called "Bad Idea, True Story" (@badideatruestory). Same channel id, so a different author name in oembed is right, not the wrong channel.
