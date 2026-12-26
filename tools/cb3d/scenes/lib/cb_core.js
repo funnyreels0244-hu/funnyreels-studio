@@ -152,6 +152,8 @@ function beard(x) {
 function ozFlag(x, star, big) { x.fillStyle = '#012169'; x.fillRect(0, 0, 512, 512); x.save(); x.beginPath(); x.rect(40, 84, 210, 150); x.clip(); x.translate(145, 159); x.strokeStyle = WHITE; x.lineWidth = 30; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(-120, -90 * q); x.lineTo(120, 90 * q); x.stroke(); } x.strokeStyle = '#C8102E'; x.lineWidth = 11; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(-120, -90 * q); x.lineTo(120, 90 * q); x.stroke(); } x.fillStyle = WHITE; x.fillRect(-24, -90, 48, 180); x.fillRect(-120, -24, 240, 48); x.fillStyle = '#C8102E'; x.fillRect(-14, -90, 28, 180); x.fillRect(-120, -14, 240, 28); x.restore();
   const st = (cx, cy, q, n = 7) => { if (star !== WHITE) { x.fillStyle = WHITE; starPath(x, cx, cy, q * 1.42, -Math.PI / 2, 5); } x.fillStyle = star; starPath(x, cx, cy, q, -Math.PI / 2, star === WHITE ? n : 5); }; if (big) st(142, 340, 46); st(378, 118, 27); st(316, 236, 25); st(440, 214, 25); st(378, 392, 29); if (big) st(414, 292, 14, 5); }
 export const FLAG_DRAW = {
+  frk: x => { x.fillStyle = '#fbf8ee'; x.fillRect(0, 0, 512, 512); x.fillStyle = x.strokeStyle = '#dca01c'; x.lineCap = 'round'; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { const a = 64 + i * 128 + (j % 2 ? 64 : 0), b = 62 + j * 128; x.beginPath(); x.moveTo(a, b - 48); x.quadraticCurveTo(a + 22, b - 14, a + 7, b + 14); x.lineTo(a - 7, b + 14); x.quadraticCurveTo(a - 22, b - 14, a, b - 48); x.fill(); x.lineWidth = 11; for (const q of [-1, 1]) { x.beginPath(); x.moveTo(a + q * 6, b + 12); x.bezierCurveTo(a + q * 10, b - 22, a + q * 40, b - 30, a + q * 36, b + 2); x.stroke(); x.beginPath(); x.moveTo(a + q * 4, b + 18); x.quadraticCurveTo(a + q * 8, b + 32, a + q * 20, b + 34); x.stroke(); } x.fillRect(a - 24, b + 11, 48, 9); x.beginPath(); x.moveTo(a - 7, b + 18); x.lineTo(a, b + 48); x.lineTo(a + 7, b + 18); x.fill(); } },
+  pir: x => { x.fillStyle = '#17151b'; x.fillRect(0, 0, 512, 512); x.fillStyle = '#c8202c'; x.fillRect(0, 0, 512, 128); x.fillStyle = '#f3eee0'; for (let i = 0; i < 14; i++) { x.beginPath(); x.arc(24 + (i % 7) * 78, 38 + Math.floor(i / 7) * 54, 11, 0, 7); x.fill(); } },
   pe: x => bands(x, ['#D91023', WHITE, '#D91023'], true),
   de: x => bands(x, ['#1B1B20', '#E0262E', '#F4C531']),
   it: x => bands(x, ['#109A4F', WHITE, '#D72A3C'], true),
@@ -243,6 +245,7 @@ function eyeMat(lidC, side) {
 export const MOODS = {
   neutral: { lidT: 0.1, lidTilt: 0.0, lowT: 0.0, lowArc: 0, pupR: 0.37, es: 1.0, mouth: 'line0' },
   smug: { lidT: 0.36, lidTilt: -0.12, lowT: 0.14, lowArc: 0, pupR: 0.37, es: 1.0, mouth: 'smirk' },
+  fury: { lidT: 0.16, lidTilt: 0.5, lowT: 0.06, lowArc: 0, pupR: 0.3, es: 1.22, mouth: 'frown' },
   angry: { lidT: 0.4, lidTilt: 0.62, lowT: 0.1, lowArc: 0, pupR: 0.34, es: 1.0, mouth: 'frown' },
   shock: { lidT: 0.0, lidTilt: 0.0, lowT: 0.0, lowArc: 0, pupR: 0.2, es: 1.22, mouth: 'o' },
   sad: { lidT: 0.34, lidTilt: -0.55, lowT: 0.0, lowArc: 0, pupR: 0.38, es: 1.0, mouth: 'frown' },
@@ -316,7 +319,7 @@ export function setFace(ch, moodA, moodB = moodA, k = 0, look = { x: 0, y: 0 }, 
   if (ch.mSmile.visible && mshape === 'smirk') { ch.mSmile.rotation.z = 0.25; ch.mSmile.position.x = 0.03; } else { ch.mSmile.rotation.z = 0; ch.mSmile.position.x = 0; }
   if (ch.mOpen.visible) {
     const o2 = mshape === 'o' && open < 0.06 ? 0.55 : open;
-    const wide = mood === 'happy' || mood === 'angry' || mood === 'laugh' ? 1.15 : 1.0;
+    const wide = mood === 'happy' || mood === 'angry' || mood === 'fury' || mood === 'laugh' ? 1.15 : 1.0;
     const vs = ch._vis && talk > 0.06 ? ch._vis : null;
     if (vs) ch.mOpen.scale.set((0.12 + 0.03 * o2) * wide * vs.w, 0.018 + 0.14 * o2 * vs.h, 0.05);
     else ch.mOpen.scale.set((mshape === 'o' && open < 0.06 ? 0.075 : 0.12 + 0.03 * o2) * wide, 0.02 + 0.13 * o2, 0.05);
@@ -627,7 +630,7 @@ export function chip(txt, x, y, { bg = '#FFD23F', fg = '#1A1420', size = 46, a =
 }
 export function symbolsFor(ch, mood, t) {
   if (!ch.root.visible) return; const hi = headInfo(ch); if (hi.r < 45 || !onScreen(hi)) return;
-  if (mood === 'angry') drawAnger(hi.x + hi.r * 0.72, hi.y - hi.r * 0.78, hi.r / 160, t);
+  if (mood === 'angry' || mood === 'fury') drawAnger(hi.x + hi.r * 0.72, hi.y - hi.r * 0.78, hi.r / 160, t);
   if (mood === 'nervous' || mood === 'shock') drawSweat(hi.x - hi.r * 0.92, hi.y - hi.r * 0.55 + ((t * 90) % 40), hi.r / 170);
 }
 export function toURL(fmt) { return fmt === 'none' ? null : out.toDataURL(fmt === 'png' ? 'image/png' : 'image/jpeg', 0.92); }

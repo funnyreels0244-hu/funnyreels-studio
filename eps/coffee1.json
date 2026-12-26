@@ -1,0 +1,109 @@
+{
+ "title": "HE STOLE THE KING'S COFFEE",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 23
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "dc": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "GABRIEL",
+   "kokoro": [
+    {
+     "am_fenrir": 0.5,
+     "am_puck": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "ki": {
+   "ref": "us",
+   "flag": "frk",
+   "name": "THE KING",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_santa": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "g1": {
+   "ref": "us",
+   "flag": "frk",
+   "name": ""
+  },
+  "g2": {
+   "ref": "us",
+   "flag": "frk",
+   "name": ""
+  },
+  "nl": {
+   "ref": "us",
+   "flag": "nl",
+   "name": "THAT GUY"
+  },
+  "p1": {
+   "ref": "us",
+   "flag": "pir",
+   "name": ""
+  },
+  "p2": {
+   "ref": "us",
+   "flag": "pir",
+   "name": ""
+  },
+  "p3": {
+   "ref": "us",
+   "flag": "pir",
+   "name": ""
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "test",
+  "instagram": "test",
+  "tiktok": "test"
+ },
+ "yt_title": "He Stole the King's Coffee",
+ "first_comment": "coffee or tea?",
+ "facts": [
+  "Gabriel de Clieu, French naval officer, took a coffee plant from the royal garden in Paris to Martinique in the 1720s; one version says he took it in a night raid after the king refused (Modern Farmer; Uncommon Caribbean; Wikipedia)",
+  "a man on board tried to take the plant and broke off a branch (his own letter; Modern Farmer; Enterprise and Adventure)",
+  "Tunisian pirates nearly took the ship, then a storm (Modern Farmer; Coffee Review)",
+  "he shared his water ration with the plant (his own letter; Wikipedia; Coffee Review)",
+  "mostly from his own letter, so it carries THE STORY GOES"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just STOLE the KING'S COFFEE.",
+   "tts": "This guy just stole the king's coffee."
+  },
+  {
+   "who": "ki",
+   "text": "MY PLANT!",
+   "tts": "my plant!"
+  },
+  {
+   "who": "n",
+   "text": "Now there's PIRATES on him.",
+   "tts": "Now there's pirates on him."
+  },
+  {
+   "who": "n",
+   "text": "This guy's trying to KILL it.",
+   "tts": "This guy's trying to kill it."
+  }
+ ]
+}

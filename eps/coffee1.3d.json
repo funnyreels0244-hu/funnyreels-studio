@@ -1,0 +1,639 @@
+{
+ "scene": "xmas_ep",
+ "d3": {
+  "module": "_kit",
+  "story": {
+   "cast": {
+    "dc": {
+     "flag": "fr",
+     "fit": [
+      [
+       "hat",
+       "bicorne",
+       0.78,
+       0.82
+      ]
+     ]
+    },
+    "ki": {
+     "flag": "frk",
+     "fit": [
+      "crown",
+      "cape"
+     ]
+    },
+    "g1": {
+     "flag": "frk",
+     "fit": [
+      "officer"
+     ],
+     "R": 0.85
+    },
+    "g2": {
+     "flag": "frk",
+     "fit": [
+      "officer"
+     ],
+     "R": 0.85
+    },
+    "nl": {
+     "flag": "nl",
+     "fit": [
+      [
+       "hat",
+       "bowler"
+      ],
+      "tache"
+     ]
+    },
+    "p1": {
+     "flag": "pir",
+     "fit": [
+      "bandana"
+     ]
+    },
+    "p2": {
+     "flag": "pir",
+     "fit": [
+      "bandana"
+     ],
+     "R": 0.9
+    },
+    "p3": {
+     "flag": "pir",
+     "fit": [
+      "bandana"
+     ],
+     "R": 0.85
+    }
+   },
+   "sets": {
+    "palace": [
+     "palace",
+     {
+      "run": 9
+     }
+    ],
+    "deck": [
+     "deck",
+     {}
+    ],
+    "storm": [
+     "deck",
+     {
+      "storm": 1
+     }
+    ],
+    "hot": [
+     "deck",
+     {
+      "hot": 1
+     }
+    ]
+   },
+   "items": {
+    "plant": {
+     "w": 1.2
+    },
+    "leaf": {},
+    "leaf2": {
+     "make": "leaf"
+    },
+    "ship": {
+     "w": 2
+    },
+    "cb": {
+     "make": "ball8"
+    },
+    "cb2": {
+     "make": "ball8"
+    },
+    "cup": {
+     "make": "waterCup"
+    },
+    "drop": {},
+    "sadplant": {
+     "make": [
+      "plant",
+      {
+       "sad": 1
+      }
+     ]
+    }
+   },
+   "shots": [
+    {
+     "set": "palace",
+     "cam": [
+      "two",
+      {
+       "d": 18.5,
+       "pivot": [
+        -0.1,
+        2.25,
+        0.3
+       ],
+       "sy": 850,
+       "az": 0
+      }
+     ],
+     "push": 0.9,
+     "punch": "wCOFFEE",
+     "who": {
+      "dc": {
+       "at": [
+        1.25,
+        1.3
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "smug",
+       "then": [
+        [
+         "laugh",
+         "wKING'S"
+        ]
+       ],
+       "look": {
+        "0": "right",
+        "wCOFFEE": "cam"
+       }
+      },
+      "ki": {
+       "at": [
+        -1.25,
+        0.4
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      },
+      "g1": {
+       "at": [
+        -2.9,
+        -1.2
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      },
+      "g2": {
+       "at": [
+        -0.2,
+        -1.6
+       ],
+       "do": "chase",
+       "dir": 1,
+       "mood": "fury",
+       "look": "right"
+      }
+     },
+     "items": {
+      "plant": {
+       "run": 1,
+       "wob": 0.16,
+       "path": [
+        [
+         0,
+         [
+          1.25,
+          2.5,
+          1.3
+         ],
+         {
+          "s": 1.15
+         }
+        ]
+       ]
+      }
+     },
+     "puffs": [
+      [
+       "smoke",
+       0,
+       [
+        0.1,
+        0.3,
+        1.5
+       ],
+       {
+        "n": 9,
+        "s": 0.25,
+        "spread": 0.8,
+        "full": 1,
+        "life": 0.45,
+        "down": 0
+       }
+      ]
+     ],
+     "i": 0
+    },
+    {
+     "set": "palace",
+     "cam": [
+      "close ki",
+      {
+       "d": 9.4
+      }
+     ],
+     "punch": "s",
+     "zoom": 1.06,
+     "who": {
+      "ki": {
+       "at": [
+        0,
+        0.8
+       ],
+       "do": "rage",
+       "mood": "fury",
+       "look": "cam"
+      }
+     },
+     "over2d": [
+      [
+       "zoom",
+       "s"
+      ]
+     ],
+     "i": 1
+    },
+    {
+     "set": "deck",
+     "whip": 1,
+     "cam": [
+      "wide",
+      {
+       "d": 18.5,
+       "pivot": [
+        0,
+        2.4,
+        0
+       ],
+       "roll": -4
+      }
+     ],
+     "push": 0.9,
+     "punch": "wPIRATES",
+     "who": {
+      "dc": {
+       "at": [
+        -1.35,
+        1.2
+       ],
+       "mood": "shock",
+       "look": "right",
+       "do": "shake"
+      },
+      "p1": {
+       "at": [
+        1.3,
+        1.3
+       ],
+       "from": [
+        5.5,
+        -1,
+        2.5
+       ],
+       "d": 0.6,
+       "t": "s-.2",
+       "do": "leap",
+       "flip": 1,
+       "mood": "fury",
+       "look": "left"
+      },
+      "p2": {
+       "at": [
+        0.15,
+        -1.1
+       ],
+       "from": [
+        5.5,
+        -1,
+        3
+       ],
+       "d": 0.6,
+       "t": "s+.05",
+       "do": "leap",
+       "flip": 1,
+       "mood": "laugh",
+       "look": "left"
+      },
+      "p3": {
+       "at": [
+        2.4,
+        -0.9
+       ],
+       "from": [
+        6,
+        -1,
+        3
+       ],
+       "d": 0.55,
+       "t": "s+.3",
+       "do": "leap",
+       "mood": "fury",
+       "look": "left"
+      }
+     },
+     "items": {
+      "plant": {
+       "path": [
+        [
+         0,
+         [
+          -1.35,
+          2.35,
+          1.2
+         ],
+         {
+          "s": 0.95
+         }
+        ]
+       ]
+      },
+      "ship": {
+       "wob": 0.05,
+       "path": [
+        [
+         0,
+         [
+          4.5,
+          0.0,
+          -6.5
+         ],
+         {
+          "s": 1.35
+         }
+        ],
+        [
+         "s-.12",
+         [
+          1.4,
+          0.3,
+          -6.5
+         ],
+         {
+          "d": 0.7,
+          "s": 1.35
+         }
+        ]
+       ]
+      },
+      "cb": {
+       "path": [
+        [
+         0,
+         [
+          3.0,
+          1.6,
+          -6
+         ]
+        ],
+        [
+         "s+.1",
+         [
+          -3.4,
+          2.6,
+          2.6
+         ],
+         {
+          "d": 0.5,
+          "arc": 2,
+          "lin": 1
+         }
+        ]
+       ]
+      }
+     },
+     "pow": [
+      [
+       "BOOM!",
+       "wPIRATES",
+       800,
+       430,
+       {
+        "s": 1.5
+       }
+      ]
+     ],
+     "i": 2
+    },
+    {
+     "set": "storm",
+     "whip": 1,
+     "cam": [
+      "two",
+      {
+       "d": 18,
+       "pivot": [
+        0,
+        2.1,
+        0.8
+       ],
+       "roll": 4
+      }
+     ],
+     "push": 0.86,
+     "punch": "wKILL",
+     "who": {
+      "dc": {
+       "at": [
+        -1.6,
+        1.0
+       ],
+       "do": "tug",
+       "dir": -1,
+       "mood": "shock",
+       "look": "right"
+      },
+      "nl": {
+       "at": [
+        1.6,
+        1.0
+       ],
+       "do": "tug",
+       "dir": 1,
+       "mood": "fury",
+       "look": "left"
+      }
+     },
+     "items": {
+      "plant": {
+       "tug": 1,
+       "wob": 0.3,
+       "path": [
+        [
+         0,
+         [
+          0,
+          0.9,
+          1.8
+         ],
+         {
+          "s": 1.0
+         }
+        ]
+       ]
+      },
+      "leaf": {
+       "path": [
+        [
+         0,
+         [
+          0.2,
+          2.4,
+          1.9
+         ],
+         {
+          "s": 0
+         }
+        ],
+        [
+         "wKILL",
+         [
+          2.2,
+          4.6,
+          2.2
+         ],
+         {
+          "d": 0.6,
+          "rot": 3
+         }
+        ]
+       ]
+      },
+      "leaf2": {
+       "path": [
+        [
+         0,
+         [
+          0,
+          2.4,
+          1.9
+         ],
+         {
+          "s": 0
+         }
+        ],
+        [
+         "wKILL+.05",
+         [
+          -1.6,
+          4.9,
+          2.0
+         ],
+         {
+          "d": 0.7,
+          "rot": -3
+         }
+        ]
+       ]
+      }
+     },
+     "over2d": [
+      [
+       "rain"
+      ]
+     ],
+     "i": 3
+    }
+   ]
+  }
+ },
+ "mix": "tools/voiceab/mix3.sh",
+ "audio": {
+  "preproc": true,
+  "gap_default": 0.22,
+  "gap_before": {
+   "0": 0.06,
+   "1": 0.08,
+   "2": 0.14,
+   "3": 0.14
+  },
+  "tail": 0.3,
+  "ev": {},
+  "fx": [
+   [
+    "0.02",
+    "glass",
+    0.5
+   ],
+   [
+    "0.05",
+    "alarm",
+    0.35
+   ],
+   [
+    "W(0,3) - .03",
+    "vineboom",
+    0.5
+   ],
+   [
+    "W(0,6) - .05",
+    "thud",
+    0.5
+   ],
+   [
+    "S(1) - .05",
+    "r_gasp",
+    0.35
+   ],
+   [
+    "S(2) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(2) - .08",
+    "horn",
+    0.4
+   ],
+   [
+    "W(2,2) - .1",
+    "boom",
+    0.6
+   ],
+   [
+    "W(2,2) + .35",
+    "crash",
+    0.45
+   ],
+   [
+    "S(3) - 0.1",
+    "whoosh",
+    0.5
+   ],
+   [
+    "S(3) - .08",
+    "whoosh",
+    0.6
+   ],
+   [
+    "W(3,4) - .05",
+    "crunch",
+    0.7
+   ],
+   [
+    "W(3,4) + .15",
+    "r_gasp",
+    0.4
+   ]
+  ],
+  "beds": [],
+  "room_tone": [
+   [
+    "0",
+    "total"
+   ]
+  ],
+  "music": {
+   "fn": "music3",
+   "level": 0.1,
+   "duck": 0.038,
+   "flat_level": 0.085,
+   "mutes": []
+  }
+ }
+}

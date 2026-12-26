@@ -59,7 +59,7 @@ function drawLineBubble(t, sh) {
   else o.name = o.name || (PLAN.cast[l.who] || {}).name;
   K.bubble(l.text, on ? ch : null, t, l.start, o);
 }
-function drawLabel() { ctx.save(); ctx.font = '800 28px Nunito'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = '#000'; ctx.shadowBlur = 4; ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.fillText('@funnyreels · ai voices', W / 2, 1876); ctx.restore(); }
+function drawLabel() { ctx.save(); ctx.font = '800 28px Nunito'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = '#000'; ctx.shadowBlur = 4; ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.fillText('@badideatruestory · ai voices', W / 2, 1876); ctx.restore(); }
 c.place = (txt, t, t0, t1, y = 360) => { if (t < t0 || t > t1) return; const a = smooth(t0, t0 + 0.12, t) * (1 - smooth(t1 - 0.12, t1, t)); ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2, y); ctx.rotate(-0.03); ctx.font = '62px Anton'; const tw = ctx.measureText(txt).width; ctx.fillStyle = '#f3e6c4'; ctx.strokeStyle = '#3a2a14'; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-tw / 2 - 34, -52, tw + 68, 104, 12); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#3a2a14'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore(); };
 
 // ------------------------------------------------------------ motion v3 (EP.motion = 3), Dec 24
