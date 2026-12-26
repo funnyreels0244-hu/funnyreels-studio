@@ -1,0 +1,241 @@
+{
+ "title": "HE STOLE THE MONA LISA",
+ "badge": "TRUE STORY",
+ "theme": {
+  "seed": 31
+ },
+ "cast": {
+  "n": {
+   "ref": "us",
+   "flag": "snow",
+   "name": ""
+  },
+  "it": {
+   "ref": "us",
+   "flag": "it",
+   "name": "",
+   "kokoro": [
+    {
+     "am_eric": 0.5,
+     "am_puck": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "fr": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "",
+   "kokoro": [
+    {
+     "am_fenrir": 0.5,
+     "am_puck": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "es": {
+   "ref": "us",
+   "flag": "es",
+   "name": "",
+   "kokoro": [
+    {
+     "am_liam": 0.5,
+     "am_puck": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "c1": {
+   "ref": "us",
+   "flag": "fr",
+   "name": "",
+   "kokoro": [
+    {
+     "am_onyx": 0.5,
+     "am_adam": 0.5
+    },
+    "en-us",
+    "m"
+   ]
+  },
+  "c2": {
+   "ref": "us",
+   "flag": "fr",
+   "name": ""
+  },
+  "po": {
+   "ref": "us",
+   "flag": "pl",
+   "name": ""
+  },
+  "ju": {
+   "ref": "us",
+   "flag": "fr",
+   "name": ""
+  },
+  "dl": {
+   "ref": "us",
+   "flag": "it",
+   "name": "",
+   "kokoro": [
+    {
+     "am_santa": 0.4,
+     "am_michael": 0.6
+    },
+    "en-us",
+    "m"
+   ]
+  }
+ },
+ "v2": {
+  "loop_to_start": true
+ },
+ "captions": {
+  "youtube": "he took the mona lisa off the wall and kept her in his bedroom for two years. the cops questioned picasso instead\nai voices\n#countryballs #monalisa #shorts",
+  "instagram": "1911. a guy who used to work at the louvre walks out with the mona lisa and keeps her in a trunk for two years. the police questioned picasso, and he really did have stolen statues at home\nai voices\n#countryballs #monalisa #picasso",
+  "tiktok": "he stole the mona lisa and the cops grabbed picasso. she was in his bedroom the whole time. ai voices #countryballs #monalisa #picasso #storytime"
+ },
+ "yt_title": "He Stole the Mona Lisa. The Cops Grabbed Picasso.",
+ "first_comment": "did the cops do a good job, yes or no?",
+ "facts": [
+  "Peruggia walked out of the Louvre with it (Smithsonian, NPR, History.com)",
+  "nobody noticed for over a day: 26 to 28 hours (Smithsonian, NPR)",
+  "Picasso was brought in and questioned, then cleared (History.com, NPR)",
+  "it sat in his room in Paris, in a trunk, for over two years (NPR, History.com)",
+  "the thief had worked at the Louvre (Smithsonian, History.com, Spokesman-Review)",
+  "Picasso kept two stolen Iberian heads from the Louvre at home (Slate, Mental Floss, Yahoo/Telegraph, Aris journal)",
+  "midnight Sept 5: he and Apollinaire carried them to the Seine and did not throw them in (Slate, Open Culture, History.com)",
+  "cried in court and said he had never seen Apollinaire, his close friend (Open Culture, Air Mail, Daily Beast)",
+  "police interviewed the thief in his apartment with the painting there (Spokesman-Review/Washington Post, Wikipedia)",
+  "wrote to the dealer Geri signed Leonardo, about two years later (Artdaily, The American, Guinness)",
+  "Leonardo died 1519, about 394 years before the letter: 'almost four hundred years'",
+  "sentence cut to seven months, some called him a patriot (Wikipedia, History.com, Guinness)",
+  "she was far from the most visited painting before the theft (Smithsonian)"
+ ],
+ "lines": [
+  {
+   "who": "n",
+   "text": "This guy just STOLE the MONA LISA.",
+   "tts": "This guy just stole the mona lisa."
+  },
+  {
+   "who": "fr",
+   "text": "WHERE IS SHE?!",
+   "tts": "where is she?!"
+  },
+  {
+   "who": "n",
+   "text": "So the cops grab PICASSO.",
+   "tts": "So the cops grab picasso."
+  },
+  {
+   "who": "n",
+   "text": "But she's in this guy's BEDROOM.",
+   "tts": "But she's in this guy's bedroom."
+  },
+  {
+   "who": "n",
+   "text": "He used to WORK at that museum. So he took her off the WALL... and walked OUT.",
+   "tts": "He used to work at that museum. So he took her off the wall... and walked out."
+  },
+  {
+   "who": "n",
+   "text": "And nobody noticed for a whole DAY.",
+   "tts": "And nobody noticed for a whole day."
+  },
+  {
+   "who": "fr",
+   "text": "She's probably getting her PICTURE taken.",
+   "tts": "She's probably getting her picture taken."
+  },
+  {
+   "who": "n",
+   "text": "Now PICASSO'S sweating. Because he DOES have stolen stuff from that museum.",
+   "tts": "Now picasso's sweating. Because he does have stolen stuff from that museum."
+  },
+  {
+   "who": "es",
+   "text": "Not HER! Just... two little HEADS.",
+   "tts": "Not her! Just... two little heads."
+  },
+  {
+   "who": "n",
+   "text": "So at midnight he goes to dump them in the RIVER... and chickens OUT.",
+   "tts": "So at midnight he goes to dump them in the river... and chickens out."
+  },
+  {
+   "who": "n",
+   "text": "In court he's CRYING. And they ask about his best FRIEND.",
+   "tts": "In court he's crying. And they ask about his best friend."
+  },
+  {
+   "who": "es",
+   "text": "Never SEEN him.",
+   "tts": "Never seen him."
+  },
+  {
+   "who": "n",
+   "text": "They let him GO. Then the cops knock on the REAL thief's door.",
+   "tts": "They let him go. Then the cops knock on the real thief's door."
+  },
+  {
+   "who": "c1",
+   "text": "Seen the MONA LISA?",
+   "tts": "Seen the mona lisa?"
+  },
+  {
+   "who": "it",
+   "text": "NOPE.",
+   "tts": "nope."
+  },
+  {
+   "who": "c1",
+   "text": "Okay. BYE.",
+   "tts": "Okay. bye."
+  },
+  {
+   "who": "n",
+   "text": "She was RIGHT THERE. They questioned him TWICE.",
+   "tts": "She was right there. They questioned him twice."
+  },
+  {
+   "who": "n",
+   "text": "TWO YEARS later, he tries to SELL her. And he signs the letter... LEONARDO.",
+   "tts": "two years later, he tries to sell her. And he signs the letter... leonardo."
+  },
+  {
+   "who": "dl",
+   "text": "LEONARDO? He's been DEAD for almost four hundred YEARS!",
+   "tts": "leonardo? He's been dead for almost four hundred years!"
+  },
+  {
+   "who": "n",
+   "text": "So he looks at her... it's really HER... and he calls the COPS.",
+   "tts": "So he looks at her... it's really her... and he calls the cops."
+  },
+  {
+   "who": "it",
+   "text": "I was just bringing her HOME!",
+   "tts": "I was just bringing her home!"
+  },
+  {
+   "who": "n",
+   "text": "Some people in Italy called him a HERO. He did SEVEN MONTHS.",
+   "tts": "Some people in Italy called him a hero. He did seven months."
+  },
+  {
+   "who": "n",
+   "text": "And before all this? She wasn't even that FAMOUS. Now she's the most famous painting on EARTH.",
+   "tts": "And before all this? She wasn't even that famous. Now she's the most famous painting on earth."
+  },
+  {
+   "who": "it",
+   "text": "You're WELCOME.",
+   "tts": "You're welcome."
+  }
+ ]
+}

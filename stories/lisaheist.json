@@ -1,0 +1,2322 @@
+{
+"title": "HE STOLE THE MONA LISA",
+"seed": 31,
+"yt_title": "He Stole the Mona Lisa. The Cops Grabbed Picasso.",
+"first_comment": "did the cops do a good job, yes or no?",
+"tail": 0.5,
+"captions": {
+"youtube": "he took the mona lisa off the wall and kept her in his bedroom for two years. the cops questioned picasso instead\nai voices\n#countryballs #monalisa #shorts",
+"instagram": "1911. a guy who used to work at the louvre walks out with the mona lisa and keeps her in a trunk for two years. the police questioned picasso, and he really did have stolen statues at home\nai voices\n#countryballs #monalisa #picasso",
+"tiktok": "he stole the mona lisa and the cops grabbed picasso. she was in his bedroom the whole time. ai voices #countryballs #monalisa #picasso #storytime"
+},
+"facts": [
+"Peruggia walked out of the Louvre with it (Smithsonian, NPR, History.com)",
+"nobody noticed for over a day: 26 to 28 hours (Smithsonian, NPR)",
+"Picasso was brought in and questioned, then cleared (History.com, NPR)",
+"it sat in his room in Paris, in a trunk, for over two years (NPR, History.com)",
+"the thief had worked at the Louvre (Smithsonian, History.com, Spokesman-Review)",
+"Picasso kept two stolen Iberian heads from the Louvre at home (Slate, Mental Floss, Yahoo/Telegraph, Aris journal)",
+"midnight Sept 5: he and Apollinaire carried them to the Seine and did not throw them in (Slate, Open Culture, History.com)",
+"cried in court and said he had never seen Apollinaire, his close friend (Open Culture, Air Mail, Daily Beast)",
+"police interviewed the thief in his apartment with the painting there (Spokesman-Review/Washington Post, Wikipedia)",
+"wrote to the dealer Geri signed Leonardo, about two years later (Artdaily, The American, Guinness)",
+"Leonardo died 1519, about 394 years before the letter: 'almost four hundred years'",
+"sentence cut to seven months, some called him a patriot (Wikipedia, History.com, Guinness)",
+"she was far from the most visited painting before the theft (Smithsonian)"
+],
+"cast": {
+"n": {
+"flag": "snow"
+},
+"it": {
+"flag": "it",
+"fit": [
+"tache"
+],
+"voice": [
+{
+"am_eric": 0.5,
+"am_puck": 0.5
+},
+"en-us",
+"m"
+]
+},
+"fr": {
+"flag": "fr",
+"fit": [
+"officer"
+],
+"voice": [
+{
+"am_fenrir": 0.5,
+"am_puck": 0.5
+},
+"en-us",
+"m"
+]
+},
+"es": {
+"flag": "es",
+"fit": [
+[
+"hat",
+"beret",
+0.88
+]
+],
+"voice": [
+{
+"am_liam": 0.5,
+"am_puck": 0.5
+},
+"en-us",
+"m"
+]
+},
+"c1": {
+"flag": "fr",
+"fit": [
+"officer"
+],
+"voice": [
+{
+"am_onyx": 0.5,
+"am_adam": 0.5
+},
+"en-us",
+"m"
+]
+},
+"c2": {
+"flag": "fr",
+"fit": [
+"officer"
+]
+},
+"po": {
+"flag": "pl",
+"fit": [
+[
+"hat",
+"bowler"
+]
+],
+"R": 0.95
+},
+"ju": {
+"flag": "fr",
+"fit": [
+"glasses"
+]
+},
+"dl": {
+"flag": "it",
+"fit": [
+"glasses",
+[
+"hat",
+"bowler"
+]
+],
+"voice": [
+{
+"am_santa": 0.4,
+"am_michael": 0.6
+},
+"en-us",
+"m"
+]
+}
+},
+"sets": {
+"mus": [
+"museum",
+{}
+],
+"pol": [
+"police",
+{}
+],
+"bed": [
+"bedroom",
+{}
+],
+"musfull": [
+"museum",
+{
+"hole": false,
+"full": 1
+}
+],
+"river": [
+"river",
+{}
+],
+"court": [
+"hearing",
+{
+"name": "COURT",
+"flags": 0
+}
+],
+"shop": [
+"museum",
+{
+"hole": false,
+"wall": "#2f5d50",
+"stripe": "#346656",
+"base": "#4a2f1c",
+"sign": "ART SHOP"
+}
+],
+"jail": [
+"police",
+{}
+]
+},
+"items": {
+"mona": {},
+"trunk": {},
+"h1": {
+"make": "ihead"
+},
+"h2": {
+"make": [
+"ihead",
+{
+"c": 12099706
+}
+]
+},
+"case": {
+"make": "suitcase",
+"w": 1.6
+},
+"trunkS": {
+"make": "trunkShut",
+"w": 2.4
+},
+"letter": {
+"make": [
+"paper",
+[
+"DEAR SIR,",
+"I HAVE HER.",
+"LEONARDO"
+],
+2.2,
+2.6
+]
+},
+"tr0": {
+"make": "drop"
+},
+"tr1": {
+"make": "drop"
+},
+"tr2": {
+"make": "drop"
+},
+"tr3": {
+"make": "drop"
+}
+},
+"lines": [
+{
+"who": "n",
+"mood": "hype",
+"gap": 0.06,
+"text": "This guy just STOLE the MONA LISA.",
+"fx": [
+[
+0.02,
+"snap",
+0.6
+],
+[
+"wSTOLE-.03",
+"vineboom",
+0.5
+],
+[
+"wLISA-.03",
+"sparkle",
+0.4
+]
+],
+"shots": [
+{
+"set": "mus",
+"cam": [
+"two",
+{
+"d": 18.5,
+"pivot": [
+0,
+2.5,
+0.3
+]
+}
+],
+"push": 0.88,
+"punch": "wMONA",
+"who": {
+"it": {
+"at": [
+0.75,
+1.6
+],
+"from": [
+-1.15,
+1.6
+],
+"d": 1.7,
+"do": "run",
+"mood": "smug",
+"look": "cam"
+},
+"fr": {
+"at": [
+1.35,
+-1.3
+],
+"mood": "sleepy",
+"do": "sag"
+}
+},
+"items": {
+"mona": {
+"wob": 0.12,
+"path": [
+[
+0,
+"it.top",
+{
+"dy": 1.35,
+"s": 1.05
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "fr",
+"mood": "panic",
+"gap": 0.1,
+"text": "WHERE IS SHE?!",
+"fx": [
+[
+"s-.08",
+"r_gasp",
+0.45
+],
+[
+"e-.05",
+"siren",
+0.35
+]
+],
+"shots": [
+{
+"set": "mus",
+"whip": 1,
+"cam": [
+"mid fr",
+{
+"d": 13,
+"pivot": [
+0,
+2.9,
+0.3
+]
+}
+],
+"punch": "s",
+"zoom": 1.05,
+"who": {
+"fr": {
+"at": [
+0,
+1.2
+],
+"do": "rage",
+"mood": "shock",
+"look": "cam"
+}
+},
+"over2d": [
+[
+"zoom",
+"s"
+]
+]
+}
+]
+},
+{
+"who": "n",
+"mood": "hype",
+"gap": 0.12,
+"text": "So the cops grab PICASSO.",
+"fx": [
+[
+"s-.05",
+"whoosh",
+0.5
+],
+[
+"wPICASSO-.03",
+"r_what",
+0.5
+]
+],
+"shots": [
+{
+"set": "pol",
+"whip": 1,
+"cam": [
+"wide",
+{
+"d": 17.5,
+"pivot": [
+0,
+2.2,
+0.3
+],
+"roll": 3
+}
+],
+"push": 0.88,
+"punch": "wPICASSO",
+"who": {
+"es": {
+"at": [
+0,
+1.4
+],
+"from": [
+0,
+-0.6
+],
+"d": 0.8,
+"do": "shake",
+"mood": "shock",
+"look": "cam"
+},
+"c1": {
+"at": [
+-1.75,
+0.9
+],
+"from": [
+-1.75,
+-1.1
+],
+"d": 0.8,
+"do": "chase",
+"dir": 1,
+"mood": "fury",
+"look": "right"
+},
+"c2": {
+"at": [
+1.75,
+0.9
+],
+"from": [
+1.75,
+-1.1
+],
+"d": 0.8,
+"do": "chase",
+"dir": -1,
+"mood": "fury",
+"look": "left"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.14,
+"text": "But she's in this guy's BEDROOM.",
+"fx": [
+[
+"wBEDROOM-.05",
+"boing",
+0.45
+],
+[
+"e",
+"laugh",
+0.35
+]
+],
+"shots": [
+{
+"set": "bed",
+"whip": 1,
+"cam": [
+"two",
+{
+"d": 17.5,
+"pivot": [
+0,
+2.3,
+0.3
+]
+}
+],
+"push": 0.86,
+"punch": "wBEDROOM",
+"who": {
+"it": {
+"at": [
+1.15,
+1.0
+],
+"do": "nod",
+"mood": "smug",
+"then": [
+[
+"happy",
+"wBEDROOM"
+]
+],
+"look": {
+"0": "left",
+"wBEDROOM": "cam"
+}
+}
+},
+"items": {
+"trunk": {
+"path": [
+[
+0,
+[
+-1.35,
+0,
+0.9
+],
+{
+"s": 0.85
+}
+]
+]
+},
+"mona": {
+"path": [
+[
+0,
+[
+-1.35,
+1.0,
+0.75
+],
+{
+"s": 0.95
+}
+],
+[
+"wshe's",
+[
+-1.35,
+2.35,
+0.75
+],
+{
+"d": 0.4,
+"s": 0.95
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.36,
+"text": "He used to WORK at that museum. So he took her off the WALL... and walked OUT.",
+"fx": [
+[
+"wWORK",
+"pop",
+0.4
+],
+[
+"wWALL-.05",
+"snap",
+0.6
+],
+[
+"wwalked",
+"whoosh",
+0.45
+],
+[
+"wOUT",
+"ding",
+0.35
+]
+],
+"shots": [
+{
+"set": "mus",
+"whip": 1,
+"cam": [
+"two",
+{
+"d": 18,
+"pivot": [
+0,
+2.8,
+0.3
+]
+}
+],
+"push": 0.9,
+"punch": "wWALL",
+"who": {
+"it": {
+"at": [
+0,
+1.0
+],
+"mood": "smug",
+"look": "up",
+"do": "nod",
+"then": [
+[
+"happy",
+"wWALL"
+]
+]
+}
+},
+"items": {
+"mona": {
+"path": [
+[
+0,
+[
+0,
+4.7,
+-4.9
+],
+{
+"s": 1.25
+}
+],
+[
+"wWALL-.1",
+[
+0,
+2.75,
+1.0
+],
+{
+"d": 0.45,
+"arc": 0.6,
+"s": 1.05
+}
+]
+]
+}
+}
+},
+{
+"at": "wand",
+"set": "mus",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.4,
+0.3
+]
+}
+],
+"who": {
+"it": {
+"at": [
+3.4,
+1.4
+],
+"from": [
+-1.2,
+1.4
+],
+"d": 1.5,
+"do": "walk",
+"mood": "smug",
+"look": "cam"
+}
+},
+"items": {
+"mona": {
+"wob": 0.08,
+"path": [
+[
+0,
+"it.top",
+{
+"dy": 1.35,
+"s": 1.05
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.3,
+"text": "And nobody noticed for a whole DAY.",
+"fx": [
+[
+"wwhole",
+"tick",
+0.6
+],
+[
+"wwhole+.3",
+"tick",
+0.6
+],
+[
+"wDAY-.03",
+"thud",
+0.45
+]
+],
+"shots": [
+{
+"set": "mus",
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+3.0,
+0.3
+]
+}
+],
+"push": 0.88,
+"punch": "wDAY",
+"who": {
+"fr": {
+"at": [
+0,
+1.0
+],
+"mood": "sleepy",
+"do": "idle",
+"look": "cam"
+}
+}
+}
+]
+},
+{
+"who": "fr",
+"mood": "dry",
+"gap": 0.3,
+"text": "She's probably getting her PICTURE taken.",
+"fx": [
+[
+"e+.02",
+"camera",
+0.5
+]
+],
+"shots": [
+{
+"set": "mus",
+"cam": [
+"mid fr",
+{
+"d": 12.5,
+"pivot": [
+0,
+2.6,
+0.3
+]
+}
+],
+"who": {
+"fr": {
+"at": [
+0,
+1.1
+],
+"mood": "smug",
+"look": "cam",
+"do": "nod"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.42,
+"text": "Now PICASSO'S sweating. Because he DOES have stolen stuff from that museum.",
+"fx": [
+[
+"wPICASSO'S-.03",
+"r_huh",
+0.45
+],
+[
+"wDOES-.03",
+"vineboom",
+0.45
+]
+],
+"shots": [
+{
+"set": "pol",
+"whip": 1,
+"cam": [
+"two",
+{
+"d": 14.5,
+"pivot": [
+0,
+2.2,
+0.3
+]
+}
+],
+"push": 0.8,
+"punch": "wDOES",
+"who": {
+"es": {
+"at": [
+0,
+1.0
+],
+"do": "shake",
+"mood": "nervous",
+"look": "around"
+},
+"c1": {
+"at": [
+-2.1,
+-0.6
+],
+"mood": "fury",
+"look": "right"
+},
+"c2": {
+"at": [
+2.1,
+-0.6
+],
+"mood": "fury",
+"look": "left"
+}
+},
+"items": {}
+}
+]
+},
+{
+"who": "es",
+"mood": "nervous",
+"gap": 0.2,
+"text": "Not HER! Just... two little HEADS.",
+"fx": [
+[
+"wHER",
+"scratch",
+0.3
+],
+[
+"wHEADS-.05",
+"pop",
+0.6
+]
+],
+"shots": [
+{
+"set": "bed",
+"cam": [
+"two",
+{
+"d": 13.5,
+"pivot": [
+0,
+2.2,
+0.3
+]
+}
+],
+"punch": "wHEADS",
+"who": {
+"es": {
+"at": [
+0,
+0.6
+],
+"mood": "nervous",
+"look": "cam",
+"do": "idle"
+}
+},
+"items": {
+"h1": {
+"path": [
+[
+0,
+[
+-1.5,
+-2,
+1.5
+],
+{
+"s": 1.3
+}
+],
+[
+"wtwo",
+[
+-1.45,
+0,
+1.5
+],
+{
+"d": 0.3,
+"s": 1.3
+}
+]
+]
+},
+"h2": {
+"path": [
+[
+0,
+[
+1.5,
+-2,
+1.5
+],
+{
+"s": 1.3
+}
+],
+[
+"wlittle",
+[
+1.45,
+0,
+1.5
+],
+{
+"d": 0.3,
+"s": 1.3
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.42,
+"text": "So at midnight he goes to dump them in the RIVER... and chickens OUT.",
+"fx": [
+[
+"s",
+"whoosh",
+0.3
+],
+[
+"wchickens",
+"r_aww",
+0.4
+]
+],
+"shots": [
+{
+"set": "river",
+"whip": 1,
+"cam": [
+"two",
+{
+"d": 17,
+"pivot": [
+0,
+2.3,
+0
+]
+}
+],
+"push": 0.88,
+"who": {
+"es": {
+"at": [
+-0.2,
+0.6
+],
+"from": [
+-3.4,
+0.8
+],
+"d": 1.5,
+"do": "walk",
+"mood": "nervous",
+"look": "around"
+},
+"po": {
+"at": [
+1.9,
+0.4
+],
+"from": [
+-5.2,
+0.4
+],
+"d": 2.0,
+"do": "walk",
+"mood": "nervous",
+"look": "left"
+}
+},
+"items": {
+"case": {
+"path": [
+[
+0,
+"es.R",
+{
+"s": 0.8,
+"dy": -0.6
+}
+],
+[
+"wRIVER-.1",
+[
+-0.3,
+3.0,
+0.9
+],
+{
+"d": 0.35,
+"s": 0.8
+}
+]
+]
+}
+}
+},
+{
+"at": "wand",
+"set": "river",
+"cam": [
+"mid es",
+{
+"d": 12.5
+}
+],
+"punch": "wOUT",
+"who": {
+"es": {
+"at": [
+0,
+0.6
+],
+"mood": "sad",
+"look": "case"
+}
+},
+"items": {
+"case": {
+"path": [
+[
+0,
+[
+0.1,
+0.35,
+1.75
+],
+{
+"s": 0.85
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.4,
+"text": "In court he's CRYING. And they ask about his best FRIEND.",
+"fx": [
+[
+"s-.05",
+"gavel",
+0.5
+],
+[
+"wCRYING",
+"r_aww",
+0.35
+],
+[
+"wFRIEND",
+"pop",
+0.45
+]
+],
+"shots": [
+{
+"set": "court",
+"whip": 1,
+"cam": [
+"wide",
+{
+"d": 17.5,
+"pivot": [
+0,
+2.7,
+0
+]
+}
+],
+"push": 0.88,
+"punch": "wFRIEND",
+"who": {
+"ju": {
+"at": [
+0,
+-2.9,
+1.2
+],
+"mood": "fury",
+"look": "down"
+},
+"es": {
+"at": [
+-1.35,
+1.3
+],
+"mood": "sad",
+"do": "shake",
+"look": "up"
+},
+"po": {
+"at": [
+1.45,
+1.3
+],
+"mood": "happy",
+"look": "left"
+}
+},
+"items": {
+"tr0": {
+"from": "wCRYING",
+"until": "wask",
+"path": [
+[
+0,
+[
+-1.75,
+1.75,
+2.3
+],
+{
+"s": 0.55
+}
+],
+[
+"wCRYING",
+[
+-2.1,
+0.1,
+2.6
+],
+{
+"d": 0.45,
+"s": 0.55
+}
+]
+]
+},
+"tr1": {
+"from": "wCRYING+.25",
+"until": "wask",
+"path": [
+[
+0,
+[
+-0.95,
+1.75,
+2.3
+],
+{
+"s": 0.55
+}
+],
+[
+"wCRYING+.25",
+[
+-0.6,
+0.1,
+2.6
+],
+{
+"d": 0.45,
+"s": 0.55
+}
+]
+]
+},
+"tr2": {
+"from": "wCRYING+.6",
+"until": "wask",
+"path": [
+[
+0,
+[
+-1.75,
+1.75,
+2.3
+],
+{
+"s": 0.55
+}
+],
+[
+"wCRYING+.6",
+[
+-2.1,
+0.1,
+2.6
+],
+{
+"d": 0.45,
+"s": 0.55
+}
+]
+]
+},
+"tr3": {
+"from": "wCRYING+.85",
+"until": "wask",
+"path": [
+[
+0,
+[
+-0.95,
+1.75,
+2.3
+],
+{
+"s": 0.55
+}
+],
+[
+"wCRYING+.85",
+[
+-0.6,
+0.1,
+2.6
+],
+{
+"d": 0.45,
+"s": 0.55
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "es",
+"mood": "dry",
+"gap": 0.22,
+"text": "Never SEEN him.",
+"fx": [
+[
+"e+.03",
+"rimshot",
+0.45
+]
+],
+"shots": [
+{
+"set": "court",
+"cam": [
+"two",
+{
+"d": 13,
+"pivot": [
+0,
+1.9,
+0.8
+]
+}
+],
+"punch": "wSEEN",
+"who": {
+"es": {
+"at": [
+-1.2,
+1.2
+],
+"mood": "smug",
+"look": "cam"
+},
+"po": {
+"at": [
+1.3,
+1.0
+],
+"mood": "happy",
+"look": "left",
+"then": [
+[
+"shock",
+"wSEEN"
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.45,
+"text": "They let him GO. Then the cops knock on the REAL thief's door.",
+"fx": [
+[
+"wGO",
+"ding",
+0.35
+],
+[
+"wknock-.05",
+"knock",
+0.7
+],
+[
+"wREAL-.03",
+"vineboom",
+0.4
+]
+],
+"shots": [
+{
+"set": "bed",
+"whip": 1,
+"cam": [
+"wide",
+{
+"d": 18,
+"pivot": [
+0,
+2.5,
+0.3
+]
+}
+],
+"push": 0.9,
+"punch": "wREAL",
+"who": {
+"it": {
+"at": [
+0.1,
+0.6
+],
+"mood": "smug",
+"look": "cam",
+"do": "idle",
+"then": [
+[
+"shock",
+"wknock"
+]
+]
+},
+"c1": {
+"at": [
+2.05,
+1.2
+],
+"from": [
+6,
+1.2
+],
+"t": "wcops",
+"d": 0.8,
+"do": "walk",
+"mood": "fury",
+"look": "left"
+}
+},
+"items": {
+"trunk": {
+"until": "wknock",
+"path": [
+[
+0,
+[
+-2.1,
+0,
+0.7
+],
+{
+"s": 0.7
+}
+]
+]
+},
+"trunkS": {
+"from": "wknock",
+"path": [
+[
+0,
+[
+-2.1,
+0,
+0.7
+],
+{
+"s": 0.7
+}
+]
+]
+},
+"mona": {
+"path": [
+[
+0,
+[
+-2.1,
+1.9,
+0.6
+],
+{
+"s": 0.8
+}
+],
+[
+"wcops",
+[
+-2.1,
+0.1,
+0.55
+],
+{
+"d": 0.3,
+"s": 0.7
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "c1",
+"mood": "angry",
+"gap": 0.22,
+"text": "Seen the MONA LISA?",
+"fx": [
+[
+"s-.03",
+"r_huh",
+0.3
+]
+],
+"shots": [
+{
+"set": "bed",
+"cam": [
+"two",
+{
+"d": 14,
+"pivot": [
+0,
+2.0,
+0.6
+]
+}
+],
+"who": {
+"c1": {
+"at": [
+1.35,
+1.0
+],
+"mood": "fury",
+"look": "left",
+"do": "lean"
+},
+"it": {
+"at": [
+-1.35,
+1.0
+],
+"mood": "nervous",
+"look": "right"
+}
+}
+}
+]
+},
+{
+"who": "it",
+"mood": "dry",
+"gap": 0.12,
+"text": "NOPE.",
+"fx": [
+[
+"s-.03",
+"pop",
+0.4
+]
+],
+"shots": [
+{
+"set": "bed",
+"cam": [
+"close it",
+{
+"d": 9.5
+}
+],
+"punch": "s",
+"who": {
+"it": {
+"at": [
+0,
+0.8
+],
+"mood": "smug",
+"look": "cam"
+}
+}
+}
+]
+},
+{
+"who": "c1",
+"mood": "happy",
+"gap": 0.14,
+"text": "Okay. BYE.",
+"fx": [
+[
+"wBYE",
+"ding",
+0.4
+]
+],
+"shots": [
+{
+"set": "bed",
+"cam": [
+"two",
+{
+"d": 14,
+"pivot": [
+0.2,
+2.0,
+0.6
+]
+}
+],
+"who": {
+"c1": {
+"at": [
+4.6,
+1.0
+],
+"from": [
+1.35,
+1.0
+],
+"t": "wBYE",
+"d": 0.7,
+"do": "walk",
+"mood": "happy",
+"look": "left"
+},
+"it": {
+"at": [
+-1.35,
+1.0
+],
+"mood": "smug",
+"look": "right"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.3,
+"text": "She was RIGHT THERE. They questioned him TWICE.",
+"fx": [
+[
+"wTHERE-.03",
+"sparkle",
+0.4
+],
+[
+"e",
+"laugh",
+0.3
+],
+[
+"wTWICE-.03",
+"sting_fail",
+0.35
+]
+],
+"shots": [
+{
+"set": "bed",
+"cam": [
+"two",
+{
+"d": 14.5,
+"pivot": [
+0,
+2.2,
+0.6
+]
+}
+],
+"push": 0.84,
+"punch": "wTHERE",
+"who": {
+"it": {
+"at": [
+1.3,
+1.0
+],
+"mood": "smug",
+"look": "left",
+"then": [
+[
+"happy",
+"wTHERE"
+]
+]
+}
+},
+"items": {
+"trunk": {
+"path": [
+[
+0,
+[
+-1.3,
+0,
+0.9
+],
+{
+"s": 0.85
+}
+]
+]
+},
+"mona": {
+"path": [
+[
+0,
+[
+-1.3,
+0.5,
+0.75
+],
+{
+"s": 0.95
+}
+],
+[
+"wRIGHT",
+[
+-1.3,
+2.3,
+0.75
+],
+{
+"d": 0.3,
+"s": 0.95
+}
+]
+]
+}
+}
+},
+{
+"at": "wThey",
+"set": "bed",
+"cam": [
+"wide",
+{
+"d": 17.5,
+"pivot": [
+0,
+2.3,
+0.4
+]
+}
+],
+"punch": "wTWICE",
+"who": {
+"it": {
+"at": [
+0.3,
+1.0
+],
+"mood": "smug",
+"look": "cam"
+},
+"c1": {
+"at": [
+2.2,
+0.4
+],
+"mood": "happy",
+"look": "left",
+"do": "nod"
+},
+"c2": {
+"at": [
+-1.6,
+-0.9
+],
+"mood": "neutral",
+"look": "up",
+"do": "idle"
+}
+},
+"items": {
+"trunk": {
+"path": [
+[
+0,
+[
+-1.9,
+0,
+1.3
+],
+{
+"s": 0.65
+}
+]
+]
+},
+"mona": {
+"path": [
+[
+0,
+[
+-1.9,
+1.55,
+1.2
+],
+{
+"s": 0.72
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.45,
+"text": "TWO YEARS later, he tries to SELL her. And he signs the letter... LEONARDO.",
+"fx": [
+[
+"wSELL",
+"cash",
+0.45
+],
+[
+"wsigns",
+"marker",
+0.5
+],
+[
+"wLEONARDO-.03",
+"sting_fail",
+0.4
+]
+],
+"shots": [
+{
+"set": "shop",
+"whip": 1,
+"cam": [
+"wide",
+{
+"d": 17.5,
+"pivot": [
+0,
+2.6,
+0.3
+]
+}
+],
+"push": 0.9,
+"punch": "wSELL",
+"who": {
+"it": {
+"at": [
+1.0,
+1.2
+],
+"from": [
+4.5,
+1.2
+],
+"d": 0.9,
+"do": "walk",
+"mood": "smug",
+"look": "left"
+},
+"dl": {
+"at": [
+-1.5,
+0.7
+],
+"mood": "shock",
+"look": "right"
+}
+},
+"items": {
+"mona": {
+"wob": 0.05,
+"path": [
+[
+0,
+"it.top",
+{
+"dy": 1.3,
+"s": 0.95
+}
+]
+]
+}
+}
+},
+{
+"at": "wAnd",
+"set": "shop",
+"cam": [
+"two",
+{
+"d": 12,
+"pivot": [
+0,
+2.6,
+0.3
+]
+}
+],
+"push": 0.85,
+"punch": "wLEONARDO",
+"who": {
+"dl": {
+"at": [
+0,
+-0.2
+],
+"mood": "neutral",
+"look": "down"
+}
+},
+"items": {
+"letter": {
+"still": 1,
+"wob": 0.02,
+"path": [
+[
+0,
+[
+0,
+2.6,
+1.6
+],
+{
+"s": 1.15
+}
+]
+]
+}
+}
+}
+]
+},
+{
+"who": "dl",
+"mood": "panic",
+"gap": 0.22,
+"text": "LEONARDO? He's been DEAD for almost four hundred YEARS!",
+"fx": [
+[
+"s-.05",
+"r_what",
+0.4
+],
+[
+"wDEAD-.03",
+"boom",
+0.4
+]
+],
+"shots": [
+{
+"set": "shop",
+"cam": [
+"close dl",
+{
+"d": 10
+}
+],
+"punch": "wDEAD",
+"who": {
+"dl": {
+"at": [
+0,
+0.8
+],
+"mood": "shock",
+"look": "cam",
+"do": "shake"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.42,
+"text": "So he looks at her... it's really HER... and he calls the COPS.",
+"fx": [
+[
+"wreally",
+"sparkle",
+0.45
+],
+[
+"wCOPS-.05",
+"siren",
+0.4
+]
+],
+"shots": [
+{
+"set": "shop",
+"cam": [
+"two",
+{
+"d": 14.5,
+"pivot": [
+0,
+2.4,
+0.4
+]
+}
+],
+"push": 0.86,
+"punch": "wHER",
+"who": {
+"dl": {
+"at": [
+-1.35,
+0.9
+],
+"mood": "neutral",
+"look": "mona",
+"do": "lean",
+"then": [
+[
+"shock",
+"wreally"
+]
+]
+}
+},
+"items": {
+"mona": {
+"path": [
+[
+0,
+[
+1.2,
+1.6,
+0.6
+],
+{
+"s": 1.15
+}
+]
+]
+}
+}
+},
+{
+"at": "wand",
+"set": "pol",
+"whip": 1,
+"cam": [
+"wide",
+{
+"d": 17.5,
+"pivot": [
+0,
+2.3,
+0.3
+],
+"roll": -3
+}
+],
+"punch": "wCOPS",
+"who": {
+"it": {
+"at": [
+0,
+1.4
+],
+"mood": "shock",
+"do": "shake",
+"look": "cam"
+},
+"c1": {
+"at": [
+-1.8,
+0.9
+],
+"from": [
+-5,
+0.9
+],
+"d": 0.35,
+"do": "chase",
+"dir": 1,
+"mood": "fury",
+"look": "right"
+},
+"c2": {
+"at": [
+1.8,
+0.9
+],
+"from": [
+5,
+0.9
+],
+"d": 0.35,
+"do": "chase",
+"dir": -1,
+"mood": "fury",
+"look": "left"
+}
+}
+}
+]
+},
+{
+"who": "it",
+"mood": "panic",
+"gap": 0.2,
+"text": "I was just bringing her HOME!",
+"fx": [
+[
+"e-.05",
+"r_huh",
+0.35
+]
+],
+"shots": [
+{
+"set": "pol",
+"cam": [
+"close it",
+{
+"d": 9.8
+}
+],
+"punch": "wHOME",
+"who": {
+"it": {
+"at": [
+0,
+0.8
+],
+"mood": "nervous",
+"look": "cam",
+"do": "shake"
+}
+}
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.42,
+"text": "Some people in Italy called him a HERO. He did SEVEN MONTHS.",
+"fx": [
+[
+"wHERO-.03",
+"applause",
+0.4
+],
+[
+"wSEVEN-.03",
+"clank",
+0.6
+]
+],
+"shots": [
+{
+"set": "jail",
+"cam": [
+"two",
+{
+"d": 15,
+"pivot": [
+0,
+2.3,
+0.4
+]
+}
+],
+"push": 0.86,
+"punch": "wHERO",
+"who": {
+"it": {
+"at": [
+0,
+1.0
+],
+"mood": "smug",
+"look": "cam",
+"do": "party",
+"until": "wSEVEN"
+}
+},
+"puffs": [
+[
+"confetti",
+"wHERO",
+[
+0,
+4.4,
+1.2
+],
+{
+"n": 34,
+"spread": 1.8
+}
+]
+],
+"stamp": [
+[
+"7 MONTHS",
+"wSEVEN",
+{
+"size": 150
+}
+]
+]
+}
+]
+},
+{
+"who": "n",
+"mood": "tell",
+"gap": 0.45,
+"text": "And before all this? She wasn't even that FAMOUS. Now she's the most famous painting on EARTH.",
+"fx": [
+[
+"wFAMOUS-.03",
+"pop",
+0.4
+],
+[
+"wEARTH-.05",
+"sting_win",
+0.45
+]
+],
+"shots": [
+{
+"set": "musfull",
+"whip": 1,
+"cam": [
+"wide",
+{
+"d": 18.5,
+"pivot": [
+0,
+3.4,
+0
+]
+}
+],
+"push": 0.95,
+"punch": "wFAMOUS",
+"who": {
+"fr": {
+"at": [
+-1.5,
+0.9
+],
+"mood": "happy",
+"look": "cam",
+"do": "nod"
+},
+"es": {
+"at": [
+1.5,
+0.9
+],
+"mood": "sad",
+"look": "up"
+}
+}
+},
+{
+"at": "wNow",
+"set": "musfull",
+"cam": [
+"two",
+{
+"d": 19,
+"pivot": [
+0,
+4.0,
+0
+]
+}
+],
+"push": 0.72,
+"punch": "wEARTH",
+"who": {
+"fr": {
+"at": [
+-1.6,
+0.9
+],
+"mood": "happy",
+"look": "up",
+"do": "party",
+"t": "wEARTH"
+},
+"es": {
+"at": [
+1.6,
+0.9
+],
+"mood": "happy",
+"look": "up",
+"do": "party",
+"t": "wEARTH"
+}
+},
+"puffs": [
+[
+"confetti",
+"wEARTH",
+[
+0,
+7,
+0.5
+],
+{
+"n": 40,
+"spread": 2.2
+}
+]
+]
+}
+]
+},
+{
+"who": "it",
+"mood": "dry",
+"gap": 0.26,
+"text": "You're WELCOME.",
+"fx": [
+[
+"e+.02",
+"rimshot",
+0.45
+]
+],
+"shots": [
+{
+"set": "musfull",
+"cam": [
+"two",
+{
+"d": 12.5,
+"pivot": [
+0,
+2.7,
+0.6
+]
+}
+],
+"punch": "wWELCOME",
+"who": {
+"it": {
+"at": [
+0,
+1.0
+],
+"mood": "smug",
+"look": "cam",
+"do": "nod"
+}
+}
+}
+]
+}
+]
+}
