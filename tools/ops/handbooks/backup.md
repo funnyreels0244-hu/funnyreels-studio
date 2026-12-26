@@ -32,6 +32,7 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-25 (worker 2, 9 PM): HOW TO see a booked Buffer file without downloading it: read the static.metricool.com link with OpenCV in the Composio shell, print one small picture as text, save the result to a file and open it here. In the workbench print() shows nothing: put the answer in `output`.
 - 2026-12-25 (worker 2, 9:22 PM): Two Backup runs overlapped: the early 9:03 PM one still saved a queue note at 9:24 PM while this one was checking. LESSON: look at the newest commits right before writing, and don't write the same note twice.
 - 2026-12-26 (worker 2, 12:22 AM): I wrote that my corrected Swiss copy prints another channel name, but not that it is our new YouTube name. The Mayor read it as the wrong name and told Asem not to use the copy. LESSON: when two versions differ, say which one is right and why, with the live page as proof.
+- 2026-12-26 (worker 2, 6:22 AM): The way to look inside a booked Buffer file (OpenCV in the Composio shell) no longer loads there, so I could not compare the booked Swiss file with the render. LESSON: compare size and checksum first (that proved the heist file). If the booked file is a smaller copy, say 'not compared' and ask the Critic.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
