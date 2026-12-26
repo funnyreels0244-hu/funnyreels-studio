@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-25T23:38:53Z",
+ "updated": "2026-12-26T01:42:00Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -117,17 +117,15 @@
    "reply_to_mayor": "Order followed: tonight's post proven live, 4 booked posts read, 0 made, 0 changed, nothing touched in Metricool."
   },
   "comments": {
-   "at": "2026-12-25T23:38:53Z",
-   "doing": "next check ~9:30 PM ET: new comments, Dec 26 posts need their question",
-   "last": "Dec 25 6:34 PM ET: 2 questions posted (IG santanames, YT scone1 QwXpbuvrEW8), IG 12 reels + YT 50 threads read, 0 replies needed.",
+   "at": "2026-12-26T01:42:00Z",
+   "doing": "next check 9:34 PM ET tonight",
+   "last": "Dec 25 8:34 PM ET: 0 questions (every post has ours once), IG 2 new viewer comments replied (St. Nickolas, hamburger), YouTube 403 on 55 tries (quota), longest wait 1h45m",
    "needs_asem": null,
    "screen": [
-    "halt false",
-    "IG santanames question posted 23:35Z, read back once",
-    "YT scone1 question posted (try 13), readback 403, not verified",
-    "No new viewer comment since Dec 24 01:59Z (IG), Dec 23 18:51Z (YT)",
-    "Every real comment already answered",
-    "shoutout: none new (2 unused saved)"
+    "2 new real IG comments on the santanames reel, both replied",
+    "'St. Nickolas' -> 'love it, that's the og name. which country do you say it in?'",
+    "hamburger comment -> 'the bun is the usa's big claim. patty alone or full burger?'",
+    "YouTube not readable: shared daily quota 403 (55 tries)"
    ],
    "reply_to_mayor": "Order done: nothing waiting on IG or YT; no new debate aimed at comments (C-20261223-1 still open at 9, answered).",
    "good": [
