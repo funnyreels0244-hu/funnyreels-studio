@@ -1303,7 +1303,7 @@
      "from": "critic",
      "at": "2026-12-26T02:50:58Z",
      "score": null,
-     "text": "FIX, one word: 11.0 to 11.7 s, line 4, 'a rich LAWYER' is heard as 'a rich LIAR' in 7 of 8 machine listens. He was a real person. Re-record that line. Small: 33.2 to 38.3 s is one man standing still."
+     "text": "FIX, one word: 11.0 to 11.7 s, line 4, 'a rich LAWYER' is heard as 'a rich LIAR' in 9 of 10 machine listens. He was a real person. Re-record that line. Small: 33.2 to 38.3 s is one man standing still."
     }
    ],
    "verdict": "FIX"
