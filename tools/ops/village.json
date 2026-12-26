@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T08:24:18Z",
+ "updated": "2026-12-26T09:24:57Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -73,48 +73,49 @@
    }
   },
   "tiktok": {
-   "at": "2026-12-25T23:24:42Z",
-   "plain": "Tonight's TikTok is live. Tomorrow's noon Swiss video is booked, but I can't find Asem's yes for it.",
-   "doing": "Next: 4:17 AM, check Saturday's two TikToks and see if Asem answered about noon.",
-   "last": "Opened tonight's TikTok on TikTok itself: it went out at 6:03 PM, plays, 1:06 long, right caption and tags, AI label showing. Read the real Buffer list at 6:23 PM: Saturday noon (68 s), Saturday 6 PM Eiffel Tower (68 s), Mon and Thu 6 PM, no errors. I could not open the booked files this run, only compare their lengths. 0 posts changed.",
-   "needs_asem": "Two things. 1) Did you say yes to the new Swiss video for Saturday noon? It was booked at 5:22 PM and nobody wrote down a yes. 2) Sunday 6 PM is empty: which video goes there?",
+   "at": "2026-12-26T09:24:57Z",
+   "plain": "Today's two TikToks are ready, but tomorrow at 6 PM is empty and needs Asem to pick a video.",
+   "doing": "Next: 6:17 PM, make sure the Eiffel Tower and the noon Swiss TikTok really went out.",
+   "last": "Read the real Buffer list at about 4:22 AM: 4 booked, 0 errors. Downloaded all 4 booked files and ran them start to end: Swiss 67.7 s, Eiffel 67.9 s, Monday 71.7 s, Thursday 74.3 s. Swiss and Eiffel match the renders Asem approved. Captions, tags and AI label right on all 4. Opened the last 3 posted TikToks on TikTok: live, AI label showing. 0 posts changed. Alarm sent to Backup for Sunday.",
+   "needs_asem": "Sunday 6 PM TikTok is empty. Use the Scotland heist TikTok (68 s, finished, taken off today to make room for the Eiffel Tower), or something else? Dec 29 and 30 are empty too.",
    "stats": {
     "followers": 18,
-    "likes": 1227,
-    "as_of": "2026-12-25T23:24:42Z"
+    "likes": 1232,
+    "as_of": "2026-12-26T09:24:57Z"
    },
    "screen": [
-    "Fri 6 PM: LIVE, 66 s",
-    "Sat noon: Swiss video, needs your yes",
-    "Sat 6 PM: Eiffel Tower, loaded, 68 s",
-    "Sun Dec 27: empty, waiting for Asem",
-    "Mon Dec 28 and Thu Dec 31: loaded",
-    "Dec 29 and 30: empty, waiting for Asem"
+    "Sat noon: Swiss video, ready, 68 s",
+    "Sat 6 PM: Eiffel Tower, ready, 68 s",
+    "Sun Dec 27: EMPTY, needs Asem",
+    "Mon Dec 28 and Thu Dec 31: ready",
+    "Dec 29 and 30: empty",
+    "Views: singles avg 485, 3-in-1 avg 281 (last 9)"
    ],
    "good": [
-    "Tonight's TikTok is live and over 60 s",
-    "Eiffel Tower is booked for Saturday 6 PM",
-    "0 errors in Buffer"
+    "Swiss yes is written down now, so noon goes out",
+    "Friday's TikTok: 188 views in 10 hours",
+    "No post older than a day has 0 views"
    ],
    "bad": [
-    "Swiss video: no yes written down, and the map still hides the captain's mouth in the last 2 seconds of the finished render",
-    "Sunday Dec 27 is empty, 29 and 30 too"
+    "Sunday is empty",
+    "No watch time available for any TikTok",
+    "The singles that did better were all under 40 s, so today's two are the first 60 s+ test"
    ],
    "approve": [
     {
-     "what": "New Swiss video on TikTok, Saturday noon",
-     "recommend": "no",
-     "why": "Fix the last 2 seconds first (map over his mouth), and you should see it before it posts"
+     "what": "Scotland heist TikTok, Sunday 6 PM",
+     "recommend": "yes",
+     "why": "Finished, 68 s, passed the Critic, never posted on TikTok"
     }
    ],
    "looks_good": [
-    "Tonight's live TikTok: opening, caption and AI label"
+    "Friday's live TikTok: caption, length and AI label"
    ],
    "looks_bad": [
-    "Swiss video 65.5-67 s: map over the captain's mouth",
+    "Swiss video 65.5-67 s: map over the captain's mouth (Critic; Asem approved this file)",
     "Monday's TikTok ends on 'TOMORROW: JAPAN', but Japan comes Thursday on TikTok"
    ],
-   "reply_to_mayor": "Order followed: tonight's post proven live, 4 booked posts read, 0 made, 0 changed, nothing touched in Metricool."
+   "reply_to_mayor": "Asem's newest rule (Dec 25 evening) is 3 a day on TikTok, not 1. I follow it, but there are no approved videos to fill it, so 0 added."
   },
   "comments": {
    "at": "2026-12-26T03:36:00Z",
