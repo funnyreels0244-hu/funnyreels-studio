@@ -27,6 +27,9 @@ Read this before every run. It holds every mistake made in this job, by you or b
 - 2026-12-24 (worker 2): At 6:22 PM I wrote that Buffer had 22 posts scheduled. The same read really shows 20. I repeated the afternoon number. LESSON: count again from the new read, and match every post to the plan.
 - 2026-12-25 (worker 2): One YouTube try per run gave me "not verified" three checks in a row (6:22 AM, 9:22 AM, 12:22 PM: 3 to 5 tries each). At 3:23 PM the fifth and sixth tries worked. LESSON: send 4 small requests at once, then again, and stop after about 10. Read the comments of the day's new videos in the same go.
 - 2026-12-25 (worker 2): I told the Comments worker I had read the lists at 3:26 PM, but it was 3:24. LESSON: look at the clock before writing a time.
+- 2026-12-25 (worker 2, 9 PM): I stamped two queue notes 02:15Z when it was 02:07Z. Fixed the same run. Second time I wrote a time without looking. LESSON: let the script fill in the clock.
+- 2026-12-25 (worker 2, 9 PM): This run started 19 minutes early, so somebody started it, but no ALARM text reached me. LESSON: check the Critic's entry, new posts in Buffer and running jobs first, and say in the log that no text came.
+- 2026-12-25 (worker 2, 9 PM): HOW TO see a booked Buffer file without downloading it: read the static.metricool.com link with OpenCV in the Composio shell, print one small picture as text, save the result to a file and open it here. In the workbench print() shows nothing: put the answer in `output`.
 
 ## Mistakes other houses made that you must not make either
 - A note is not a fix. If something is broken, fix it now or raise the alarm.
