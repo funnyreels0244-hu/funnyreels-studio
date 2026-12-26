@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T08:20:05Z",
+ "updated": "2026-12-26T08:20:56Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,38 +15,38 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-25T23:24:00Z",
-   "plain": "The Christmas Day heist went public on YouTube at 6 PM and plays fine. The Eiffel Tower goes up overnight for Saturday 6 PM.",
-   "doing": "Next: 3:08 AM, check that the Eiffel Tower upload really worked.",
-   "last": "6:09 PM: heist part 1 public since 6:00:04, plays, 23 s, 52 views after 23 minutes. All 3 of today's slots are public. 2 of 2 waiting in Buffer read live, no error, files whole (29.5 and 22.3 s). Saturday's plates could not be re-checked, allowance used up; last proof 3:24 PM by Backup. 0 uploads, 1 fix: the queue named the old Eiffel file, now it names the new one.",
-   "needs_asem": null,
+   "at": "2026-12-26T08:20:56Z",
+   "plain": "The Swiss video and the Eiffel Tower are up on YouTube and work, but they are not on a timer, so someone has to make them public at 10 AM and 6 PM.",
+   "doing": "Next: 6:08 AM check, then 10:08 AM, make sure the Swiss video is really public.",
+   "last": "3:08 AM: 2 new uploads by main chat proven (processed, 68 s each, file size matches the approved files), 0 of 2 has a publish time. 3 of 3 waiting in Buffer read live, no error, files whole (29.5, 22.3 and 24.3 s). Plates off the schedule. All 3 of Friday's videos still public (779, 1,170 and 722 views). 0 uploads by me.",
+   "needs_asem": "Can you open YouTube Studio before 10 AM and set publish times: Swiss video 10 AM, Eiffel Tower 6 PM? Without that they depend on the daily allowance, which ran out before 6 AM on Friday.",
    "screen": [
-    "Fri 10:00 yule lads: healthy, public, 586 views",
-    "Fri 13:00 coca-cola santa: healthy, public, 1,143 views",
-    "Fri 18:00 scone heist: healthy, public, 52 views",
-    "Sat 10:00 Swiss invasion: not uploaded yet, main chat does it at 3:14 AM",
+    "Sat 10:00 Swiss invasion: works, private, no publish time",
     "Sat 13:15 heist appeal: healthy, read in Buffer",
-    "Sat 18:00 Eiffel Tower: not uploaded yet, main chat does it at 3:14 AM",
-    "Sat 18:00 plates: not verified now, comes off once the Eiffel Tower is up",
+    "Sat 18:00 Eiffel Tower: works, private, no publish time",
+    "Sat 18:00 plates: off the schedule, private",
     "Sun 18:00 sofa: healthy, read in Buffer",
-    "Thu 18:00 what if Japan: public, but 3 views in 24 hours"
+    "Mon 18:05 grapes: healthy, read in Buffer",
+    "Fri 10:00 yule lads: healthy, public, 722 views",
+    "Fri 13:00 coca-cola santa: healthy, public, 1,170 views",
+    "Fri 18:00 scone heist: healthy, public, 779 views",
+    "Thu 18:00 what if Japan: public, but still 3 views"
    ],
    "stats": {
     "subscribers": 36,
-    "views": 65215,
+    "views": 66995,
     "videos": 90,
     "since": "2026-11-15",
-    "as_of": "2026-12-25T23:24:00Z"
+    "as_of": "2026-12-26T08:20:56Z"
    },
-   "reply_to_mayor": "Order followed: nothing touched in Metricool, 1 slot proven public, 2 Buffer videos proven, 1 not verifiable now, 0 uploads.",
+   "reply_to_mayor": "Order followed: nothing touched in Metricool, 2 new uploads and 3 Buffer videos proven, 0 uploads by me.",
    "good": [
-    "Heist part 1 went public by itself, 4 seconds after its slot",
-    "Coca-Cola Santa has 1,143 views after 5 hours"
+    "Swiss and Eiffel uploads both work, right files, 68 s each",
+    "Friday's heist went from 52 to 779 views overnight"
    ],
    "bad": [
-    "YouTube allowance is still used up, so no full checks or uploads through it until about 3 AM Saturday",
-    "What-if Japan has only 3 views after 24 hours",
-    "Saturday's Swiss video has no line in the posting queue yet"
+    "Swiss and Eiffel have no publish time; the upload tool can't set one",
+    "What-if Japan still has only 3 views"
    ],
    "approve": []
   },
