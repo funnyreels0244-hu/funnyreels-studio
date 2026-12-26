@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T11:42:11Z",
+ "updated": "2026-12-26T13:10:09Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -15,10 +15,10 @@
    "plain": "Paused since Dec 20. Claude is building the videos directly for now."
   },
   "youtube": {
-   "at": "2026-12-26T11:10:21Z",
-   "plain": "The Swiss video and the Eiffel Tower are up on YouTube and work, but neither is on a timer, and the 10 AM reminder still points to the old Swiss copy.",
-   "doing": "Next: 8:08 AM check, then 10:08 AM, make sure the corrected Swiss video is public and the old copy is not.",
-   "last": "6:08 AM: 2 of 2 waiting uploads read live (processed, 68 s each, file sizes match the approved files), 0 of 2 has a publish time. 3 of 3 Buffer bookings read live, no error, files whole (29.5, 22.3 and 24.3 s). Plates and the old Swiss copy are private. Friday's 3 videos still public (780, 1,170 and 775 views). 0 uploads by me.",
+   "at": "2026-12-26T13:10:09Z",
+   "plain": "Every YouTube video for today through Monday works, but the Swiss video and the Eiffel Tower are still not on a timer, and the 10 AM reminder still points to the old Swiss copy.",
+   "doing": "Next: 10:08 AM, make sure the corrected Swiss video is public and the old copy is not.",
+   "last": "8:08 AM: 2 of 2 waiting uploads read live (processed, 68 s each, file sizes match the approved files), 0 of 2 has a publish time. 3 of 3 Buffer bookings read live, no error, files whole (29.5, 22.3 and 24.3 s). Plates and the old Swiss copy are private. Friday's 3 videos still public (775, 1,170 and 779 views). 0 uploads by me.",
    "needs_asem": "Can you open YouTube Studio before 10 AM and set publish times: the newest Swiss upload (5:44 AM) for 10 AM, Eiffel Tower for 6 PM? There are two Swiss uploads with the same title; the 3:14 AM one is the old one and must stay private.",
    "screen": [
     "Sat 10:00 Swiss invasion (corrected copy): works, private, no publish time",
@@ -30,7 +30,7 @@
     "Mon 18:05 grapes: healthy, read in Buffer",
     "Fri 10:00 yule lads: healthy, public, 775 views",
     "Fri 13:00 coca-cola santa: healthy, public, 1,170 views",
-    "Fri 18:00 scone heist: healthy, public, 780 views",
+    "Fri 18:00 scone heist: healthy, public, 779 views",
     "Thu 18:00 what if Japan: public, but still 3 views"
    ],
    "stats": {
@@ -38,9 +38,9 @@
     "views": 66995,
     "videos": 90,
     "since": "2026-11-15",
-    "as_of": "2026-12-26T11:42:11Z"
+    "as_of": "2026-12-26T13:10:09Z"
    },
-   "reply_to_mayor": "2 uploads and 3 Buffer videos proven at 6:08 AM, 0 uploads by me, nothing touched in Metricool.",
+   "reply_to_mayor": "2 uploads and 3 Buffer videos proven at 8:08 AM, 0 uploads by me, nothing touched in Metricool.",
    "good": [
     "Swiss (corrected) and Eiffel uploads both work, right files, 68 s each",
     "All 3 Buffer bookings read live, no error"
