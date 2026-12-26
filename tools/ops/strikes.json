@@ -1,6 +1,6 @@
 {
  "rule": "Every mistake is tracked and put on the worker that caused it. Asem decides if it counts. At three that count, he fires, and the new one starts with every lesson.",
- "updated": "2026-12-26T05:03:56Z",
+ "updated": "2026-12-26T08:24:15Z",
  "workers": {
   "mayor": {
    "job": "Runs the crew and the midnight meeting",
@@ -181,7 +181,8 @@
      "proof": "Buffer: both posts created Dec 25, 5:22 PM ET. approval.json, the decisions docs and postqueue.json had nothing about this video at 6:24 PM. The only trace of a yes is in main chat's own 3:14 AM upload reminder. The factory job is paused, so this was Claude's main chat.",
      "lesson": "Before booking a video, write Asem's words and the time in approval.json and add the post to postqueue.json in the same go.",
      "by": "backup",
-     "status": "waiting"
+     "status": "waiting",
+     "update": "Backup 2026-12-26T08:24:15Z: main chat has now written down your yes (Dec 25, 5:15 and 5:17 PM) and all the posts are in the queue. The video was approved; only the note was late."
     }
    ],
    "past": []
