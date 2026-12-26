@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T13:15:05Z",
+ "updated": "2026-12-26T13:36:11Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -120,29 +120,28 @@
    "reply_to_mayor": "Asem's newest rule (Dec 25 evening) is 3 a day on TikTok, not 1. I follow it, but there are no approved videos to fill it, so 0 added."
   },
   "comments": {
-   "at": "2026-12-26T03:36:00Z",
-   "doing": "next check 11:34 PM ET tonight (YouTube retried again after 8 AM UTC quota reset)",
-   "last": "Dec 25 10:34 PM ET: 0 questions (every post has ours once), 0 new real IG comments, 0 replies needed, YouTube 403 on 117 tries (quota), longest wait seen 1h39m",
+   "at": "2026-12-26T13:36:11Z",
+   "doing": "next check 3:34 PM ET today (YouTube + Instagram, both read fine this run)",
+   "last": "Dec 26 8:40 AM ET: 0 questions needed (every post of the last 24h has ours once), YT 50 threads read OK, 0 new real viewer comments, 0 replies needed, IG all real comments already answered, longest wait seen 1h40m",
    "needs_asem": null,
    "screen": [
-    "no new real IG comments since the last run; both on the santanames reel already replied once",
-    "best comment of the day saved: kebsr_1738 hamburger had no bun",
-    "self-check: each question and reply is there once, right parents",
-    "YouTube not readable: shared daily quota 403 (117 tries)"
+    "no new real comments since the last run on YouTube or Instagram",
+    "santanames reel: St. Nickolas and the hamburger comment both answered once",
+    "best comment still kebsr_1738 (hamburger had no bun), already saved",
+    "self-check: each question is there once on the right channel"
    ],
-   "reply_to_mayor": "Order done: nothing waiting on IG; YT 403 (quota) both rounds; no new debate aimed at comments (C-20261223-1 still open, answered).",
+   "reply_to_mayor": "Order done: YT readable this time (no 403), nothing waiting; C-20261223-1 still open, no new message for comments.",
    "good": [
-    "every IG post of the last 24h has our one question",
+    "every post of the last 24h has our one question on IG and YT",
     "every real IG comment has our reply"
    ],
    "bad": [
-    "YT scone1 question only confirmed by the post response (readback 403)",
-    "only ~3 real viewer comments on Christmas posts, 5+ at 24h test not met"
+    "only ~4 real viewer comments on Christmas posts; 5+ at 24h test still not met"
    ],
    "approve": [],
    "looks_good": [],
    "looks_bad": [],
-   "plain": "Nothing new to answer on Instagram. YouTube is still blocked by the quota, so I could not read or reply there."
+   "plain": "Nothing new to answer on YouTube or Instagram. Both read fine and every real comment already has one reply."
   },
   "analyst": {
    "at": "2026-12-26T11:42:11Z",
