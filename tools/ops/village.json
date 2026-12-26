@@ -1,6 +1,6 @@
 {
  "note": "Live status board for the Funnyreels Village page. Each worker overwrites ONLY its own entry at the end of every run (read-modify-write with sha). Keep lines short and plain.",
- "updated": "2026-12-26T14:53:59Z",
+ "updated": "2026-12-26T15:03:53Z",
  "workers": {
   "factory": {
    "at": "2026-12-20T07:15:54Z",
@@ -237,17 +237,17 @@
    "reply_to_mayor": "7 booked videos and 1 new one: all pass, 3 small notes."
   },
   "backup": {
-   "at": "2026-12-26T11:27:42Z",
-   "plain": "All of today's videos work, but the 10 AM reminder still points to the old Swiss video.",
-   "doing": "Next check 9:22 AM ET. The YouTube worker checks at 8:08 and 10:08 AM.",
-   "last": "6:22 AM check. Read on YouTube: corrected Swiss and Eiffel are processed, 68 s each, private, no publish time; old Swiss and plates are private. Read in Buffer: 21 posts booked, 0 errors, Swiss on TikTok and Instagram uses the new file. Sunday's heist TikTok is the exact file that was checked. Friday's 3 YouTube videos and 2 Instagram reels are live. Comments read on YouTube: our question is once on each of Friday's 3.",
-   "needs_asem": "1) Before 10 AM, in YouTube Studio: set the Swiss upload from 5:44 AM to go public at 10 AM, and the Eiffel Tower at 6 PM. Leave the 3:14 AM Swiss copy private. 2) TikTok Dec 29 and 30 are empty: new single stories or skip? 3) Nothing is booked after Dec 31: turn the factory back on, or keep building in chat?",
+   "at": "2026-12-26T15:03:53Z",
+   "plain": "The right Swiss video went live on YouTube at 10 AM, and everything else booked for today is ready.",
+   "doing": "Next check 12:22 PM ET: did the noon TikTok and Instagram reel really go out?",
+   "last": "9:22 to 10:05 AM check. Swiss opened on our YouTube page, public once; the old copy is still private. Eiffel (6 PM today) and Mona Lisa (Sun 1 PM) are processed and on YouTube's own timer. Buffer read at 10:03 AM: 22 posts booked, no error on any of them. Opened one frame every 2 s of the new Eiffel, Mona Lisa and Monday TikTok renders: no fault seen. I can't hear the voices. Emergency off.",
+   "needs_asem": "Nothing due today or tomorrow needs you. When you have time: 1) TikTok Dec 29 and 30 are empty until you watch and OK the crown and bridge videos. 2) Nothing is booked after Dec 31: turn the factory back on, or keep building in chat?",
    "screen": [
-    "Sat 10 AM YouTube, Swiss: works, no timer, reminder names the old copy",
-    "Sat noon TikTok, Swiss: booked, new file",
-    "Sat noon and 1:15 PM, heist part 2: booked, no error",
-    "Sat 6 PM, Eiffel: booked on TikTok and Instagram; YouTube works, no timer",
-    "Sun noon TikTok, heist: booked, file checked",
+    "Sat 10 AM YouTube, Swiss: live, right copy",
+    "Sat noon, Swiss TikTok and heist reel: booked, no error",
+    "Sat 1:15 PM YouTube, heist part 2: booked, no error",
+    "Sat 6 PM, Eiffel: booked on TikTok and Instagram, YouTube timer on",
+    "Sun: 2 TikToks, 2 reels, 2 YouTube, all booked",
     "TikTok Dec 29 and 30: empty"
    ]
   },
