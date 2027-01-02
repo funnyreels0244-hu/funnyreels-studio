@@ -1,10 +1,10 @@
 {
- "generated_utc": "2027-01-01T13:34:51Z",
- "scout_date": "2027-01-01",
+ "generated_utc": "2027-01-02T12:07:13Z",
+ "scout_date": "2027-01-02",
  "how_to_use": "Pick from 'ideas' top-down. Skip anything with flags unless the evidence is huge. Fact-check hook+twist first.",
  "sources_status": {
-  "wikipedia": "55/57 topics got pageviews",
-  "wikipedia_client": "mwviews (plain-requests fallback for 7 titles)",
+  "wikipedia": "57/57 topics got pageviews",
+  "wikipedia_client": "mwviews (plain-requests fallback for 5 titles)",
   "reddit": "blocked/unavailable (signal skipped, weight 0)",
   "reddit_feeds": {
    "_mode": "anonymous",
@@ -33,19 +33,19 @@
    "tag": "epiphany",
    "name": "Epiphany / Three Kings",
    "date": "2027-01-06",
-   "days_away": 5
+   "days_away": 4
   },
   {
    "tag": "christmas",
    "name": "Orthodox Christmas",
    "date": "2027-01-07",
-   "days_away": 6
+   "days_away": 5
   },
   {
    "tag": "burns_night",
    "name": "Burns Night",
    "date": "2027-01-25",
-   "days_away": 24
+   "days_away": 23
   }
  ],
  "ideas": [
@@ -62,19 +62,19 @@
     "wikipedia": {
      "de": {
       "title": "Lebkuchen",
-      "last30": 17557,
-      "prev30": 11778,
+      "last30": 17252,
+      "prev30": 12064,
       "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Lebkuchen&range=latest-60"
      },
      "en": {
       "title": "Gingerbread",
-      "last30": 23621,
-      "prev30": 12444,
+      "last30": 23272,
+      "prev30": 12803,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Gingerbread&range=latest-60"
      }
     },
-    "wiki_total_last30": 41178,
-    "wiki_growth_vs_prev30": 1.7,
+    "wiki_total_last30": 40524,
+    "wiki_growth_vs_prev30": 1.63,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
@@ -82,12 +82,12 @@
      "tag": "christmas",
      "name": "Orthodox Christmas",
      "date": "2027-01-07",
-     "days_away": 6
+     "days_away": 5
     }
    },
-   "score": 68.9,
+   "score": 68.8,
    "score_parts": {
-    "interest_wiki": 19.4,
+    "interest_wiki": 19.3,
     "interest_reddit": 0.0,
     "rivalry": 14.5,
     "twist": 10.0,
@@ -113,12 +113,12 @@
     "wikipedia": {
      "en": {
       "title": "Haggis",
-      "last30": 23997,
-      "prev30": 31630,
+      "last30": 24092,
+      "prev30": 31669,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Haggis&range=latest-60"
      }
     },
-    "wiki_total_last30": 23997,
+    "wiki_total_last30": 24092,
     "wiki_growth_vs_prev30": 0.76,
     "reddit": [],
     "youtube_outliers": [],
@@ -127,7 +127,7 @@
      "tag": "burns_night",
      "name": "Burns Night",
      "date": "2027-01-25",
-     "days_away": 24
+     "days_away": 23
     }
    },
    "score": 56.4,
@@ -158,27 +158,27 @@
     "wikipedia": {
      "en": {
       "title": "Couscous",
-      "last30": 20983,
-      "prev30": 26636,
+      "last30": 20792,
+      "prev30": 26453,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Couscous&range=latest-60"
      },
      "ar": {
       "title": "كسكس",
-      "last30": 27721,
-      "prev30": 27837,
+      "last30": 27882,
+      "prev30": 27811,
       "link": "https://pageviews.wmcloud.org/?project=ar.wikipedia.org&pages=%D9%83%D8%B3%D9%83%D8%B3&range=latest-60"
      }
     },
-    "wiki_total_last30": 48704,
-    "wiki_growth_vs_prev30": 0.89,
+    "wiki_total_last30": 48674,
+    "wiki_growth_vs_prev30": 0.9,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 55.2,
+   "score": 55.1,
    "score_parts": {
-    "interest_wiki": 20.3,
+    "interest_wiki": 20.2,
     "interest_reddit": 0.0,
     "rivalry": 19.9,
     "twist": 10.0,
@@ -204,89 +204,37 @@
     "wikipedia": {
      "en": {
       "title": "Vodka",
-      "last30": 29259,
-      "prev30": 28356,
+      "last30": 29716,
+      "prev30": 28131,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Vodka&range=latest-60"
      },
      "pl": {
       "title": "Wódka",
-      "last30": 2380,
-      "prev30": 2159,
+      "last30": 2433,
+      "prev30": 2137,
       "link": "https://pageviews.wmcloud.org/?project=pl.wikipedia.org&pages=W%C3%B3dka&range=latest-60"
      },
      "ru": {
       "title": "Водка",
-      "last30": 8336,
-      "prev30": 8283,
+      "last30": 8590,
+      "prev30": 8210,
       "link": "https://pageviews.wmcloud.org/?project=ru.wikipedia.org&pages=%D0%92%D0%BE%D0%B4%D0%BA%D0%B0&range=latest-60"
      }
     },
-    "wiki_total_last30": 39975,
-    "wiki_growth_vs_prev30": 1.03,
+    "wiki_total_last30": 40739,
+    "wiki_growth_vs_prev30": 1.06,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 52.8,
+   "score": 53.6,
    "score_parts": {
-    "interest_wiki": 19.2,
+    "interest_wiki": 19.3,
     "interest_reddit": 0.0,
     "rivalry": 17.8,
     "twist": 10.0,
-    "rising": 0.8,
-    "season": 0.0,
-    "yt_proof": 0.0,
-    "format_fit": 5.0,
-    "penalty": -0.0
-   },
-   "flags": [],
-   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
-  },
-  {
-   "topic": "Sushi",
-   "countries": [
-    "JAPAN",
-    "CHINA"
-   ],
-   "hook": "The first sushi was fish fermented in rice for months - and people threw the rice away",
-   "twist": "It started as fermented fish in rice along the Mekong, in Southeast Asia",
-   "category": "food",
-   "evidence": {
-    "wikipedia": {
-     "en": {
-      "title": "Sushi",
-      "last30": 53210,
-      "prev30": 42554,
-      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sushi&range=latest-60"
-     },
-     "ja": {
-      "title": "寿司",
-      "last30": 24437,
-      "prev30": 29990,
-      "link": "https://pageviews.wmcloud.org/?project=ja.wikipedia.org&pages=%E5%AF%BF%E5%8F%B8&range=latest-60"
-     },
-     "zh": {
-      "title": "寿司",
-      "last30": 1650,
-      "prev30": 1506,
-      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E5%AF%BF%E5%8F%B8&range=latest-60"
-     }
-    },
-    "wiki_total_last30": 79297,
-    "wiki_growth_vs_prev30": 1.07,
-    "reddit": [],
-    "youtube_outliers": [],
-    "youtube_mentions": 0,
-    "upcoming_event": null
-   },
-   "score": 52.0,
-   "score_parts": {
-    "interest_wiki": 22.8,
-    "interest_reddit": 0.0,
-    "rivalry": 12.4,
-    "twist": 10.0,
-    "rising": 1.8,
+    "rising": 1.5,
     "season": 0.0,
     "yt_proof": 0.0,
     "format_fit": 5.0,
@@ -308,13 +256,13 @@
     "wikipedia": {
      "en": {
       "title": "World_Wide_Web",
-      "last30": 139364,
-      "prev30": 164887,
+      "last30": 137746,
+      "prev30": 164315,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=World_Wide_Web&range=latest-60"
      }
     },
-    "wiki_total_last30": 139364,
-    "wiki_growth_vs_prev30": 0.85,
+    "wiki_total_last30": 137746,
+    "wiki_growth_vs_prev30": 0.84,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
@@ -336,6 +284,58 @@
    "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
   },
   {
+   "topic": "Sushi",
+   "countries": [
+    "JAPAN",
+    "CHINA"
+   ],
+   "hook": "The first sushi was fish fermented in rice for months - and people threw the rice away",
+   "twist": "It started as fermented fish in rice along the Mekong, in Southeast Asia",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Sushi",
+      "last30": 53193,
+      "prev30": 42510,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sushi&range=latest-60"
+     },
+     "ja": {
+      "title": "寿司",
+      "last30": 23779,
+      "prev30": 29638,
+      "link": "https://pageviews.wmcloud.org/?project=ja.wikipedia.org&pages=%E5%AF%BF%E5%8F%B8&range=latest-60"
+     },
+     "zh": {
+      "title": "寿司",
+      "last30": 1634,
+      "prev30": 1544,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E5%AF%BF%E5%8F%B8&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 78606,
+    "wiki_growth_vs_prev30": 1.07,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 51.8,
+   "score_parts": {
+    "interest_wiki": 22.7,
+    "interest_reddit": 0.0,
+    "rivalry": 12.4,
+    "twist": 10.0,
+    "rising": 1.7,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
    "topic": "Tomato sauce",
    "countries": [
     "ITALY",
@@ -348,87 +348,35 @@
     "wikipedia": {
      "en": {
       "title": "Tomato",
-      "last30": 37406,
-      "prev30": 43920,
+      "last30": 37172,
+      "prev30": 43761,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tomato&range=latest-60"
      },
      "it": {
       "title": "Solanum_lycopersicum",
-      "last30": 1177,
-      "prev30": 2164,
+      "last30": 1168,
+      "prev30": 2145,
       "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Solanum_lycopersicum&range=latest-60"
      },
      "es": {
       "title": "Solanum_lycopersicum",
-      "last30": 2628,
-      "prev30": 5308,
+      "last30": 2527,
+      "prev30": 5272,
       "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Solanum_lycopersicum&range=latest-60"
      }
     },
-    "wiki_total_last30": 41211,
+    "wiki_total_last30": 40867,
     "wiki_growth_vs_prev30": 0.8,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 51.5,
+   "score": 51.4,
    "score_parts": {
-    "interest_wiki": 19.4,
+    "interest_wiki": 19.3,
     "interest_reddit": 0.0,
     "rivalry": 17.1,
-    "twist": 10.0,
-    "rising": 0.0,
-    "season": 0.0,
-    "yt_proof": 0.0,
-    "format_fit": 5.0,
-    "penalty": -0.0
-   },
-   "flags": [],
-   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
-  },
-  {
-   "topic": "Doner kebab",
-   "countries": [
-    "TURKEY",
-    "GERMANY"
-   ],
-   "hook": "The doner sandwich as most of Europe knows it is usually credited to Berlin in the 1970s",
-   "twist": "Turkey's Bursa had vertical-spit Iskender kebab in the 1800s",
-   "category": "food",
-   "evidence": {
-    "wikipedia": {
-     "en": {
-      "title": "Doner_kebab",
-      "last30": 21811,
-      "prev30": 27452,
-      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Doner_kebab&range=latest-60"
-     },
-     "tr": {
-      "title": "Döner",
-      "last30": 1191,
-      "prev30": 1286,
-      "link": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org&pages=D%C3%B6ner&range=latest-60"
-     },
-     "de": {
-      "title": "Döner_Kebab",
-      "last30": 8284,
-      "prev30": 9999,
-      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=D%C3%B6ner_Kebab&range=latest-60"
-     }
-    },
-    "wiki_total_last30": 31286,
-    "wiki_growth_vs_prev30": 0.81,
-    "reddit": [],
-    "youtube_outliers": [],
-    "youtube_mentions": 0,
-    "upcoming_event": null
-   },
-   "score": 50.1,
-   "score_parts": {
-    "interest_wiki": 17.9,
-    "interest_reddit": 0.0,
-    "rivalry": 17.2,
     "twist": 10.0,
     "rising": 0.0,
     "season": 0.0,
@@ -452,37 +400,89 @@
     "wikipedia": {
      "en": {
       "title": "Ice_cream",
-      "last30": 43306,
-      "prev30": 38907,
+      "last30": 43371,
+      "prev30": 37864,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ice_cream&range=latest-60"
      },
      "it": {
       "title": "Gelato",
-      "last30": 1969,
-      "prev30": 2205,
+      "last30": 1993,
+      "prev30": 2184,
       "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Gelato&range=latest-60"
      },
      "zh": {
       "title": "冰淇淋",
-      "last30": 1363,
-      "prev30": 1280,
+      "last30": 1359,
+      "prev30": 1264,
       "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E5%86%B0%E6%B7%87%E6%B7%8B&range=latest-60"
      }
     },
-    "wiki_total_last30": 46638,
-    "wiki_growth_vs_prev30": 1.1,
+    "wiki_total_last30": 46723,
+    "wiki_growth_vs_prev30": 1.13,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 49.8,
+   "score": 50.6,
    "score_parts": {
     "interest_wiki": 20.0,
     "interest_reddit": 0.0,
     "rivalry": 12.3,
     "twist": 10.0,
-    "rising": 2.5,
+    "rising": 3.3,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Doner kebab",
+   "countries": [
+    "TURKEY",
+    "GERMANY"
+   ],
+   "hook": "The doner sandwich as most of Europe knows it is usually credited to Berlin in the 1970s",
+   "twist": "Turkey's Bursa had vertical-spit Iskender kebab in the 1800s",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Doner_kebab",
+      "last30": 21660,
+      "prev30": 27449,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Doner_kebab&range=latest-60"
+     },
+     "tr": {
+      "title": "Döner",
+      "last30": 1187,
+      "prev30": 1289,
+      "link": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org&pages=D%C3%B6ner&range=latest-60"
+     },
+     "de": {
+      "title": "Döner_Kebab",
+      "last30": 8182,
+      "prev30": 10001,
+      "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=D%C3%B6ner_Kebab&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 31029,
+    "wiki_growth_vs_prev30": 0.8,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 50.0,
+   "score_parts": {
+    "interest_wiki": 17.9,
+    "interest_reddit": 0.0,
+    "rivalry": 17.1,
+    "twist": 10.0,
+    "rising": 0.0,
     "season": 0.0,
     "yt_proof": 0.0,
     "format_fit": 5.0,
@@ -504,25 +504,25 @@
     "wikipedia": {
      "en": {
       "title": "Kimchi",
-      "last30": 23675,
-      "prev30": 29416,
+      "last30": 23474,
+      "prev30": 29320,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Kimchi&range=latest-60"
      },
      "ko": {
       "title": "김치",
-      "last30": 2197,
-      "prev30": 1594,
+      "last30": 2236,
+      "prev30": 1663,
       "link": "https://pageviews.wmcloud.org/?project=ko.wikipedia.org&pages=%EA%B9%80%EC%B9%98&range=latest-60"
      },
      "zh": {
       "title": "韓式泡菜",
-      "last30": 1289,
-      "prev30": 1511,
+      "last30": 1280,
+      "prev30": 1510,
       "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E9%9F%93%E5%BC%8F%E6%B3%A1%E8%8F%9C&range=latest-60"
      }
     },
-    "wiki_total_last30": 27161,
-    "wiki_growth_vs_prev30": 0.84,
+    "wiki_total_last30": 26990,
+    "wiki_growth_vs_prev30": 0.83,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
@@ -556,18 +556,18 @@
     "wikipedia": {
      "it": {
       "title": "Pizza",
-      "last30": 5864,
-      "prev30": 8192,
+      "last30": 5943,
+      "prev30": 8140,
       "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Pizza&range=latest-60"
      },
      "en": {
       "title": "Pizza",
-      "last30": 52271,
-      "prev30": 46471,
+      "last30": 52299,
+      "prev30": 46598,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pizza&range=latest-60"
      }
     },
-    "wiki_total_last30": 58135,
+    "wiki_total_last30": 58242,
     "wiki_growth_vs_prev30": 1.06,
     "reddit": [],
     "youtube_outliers": [],
@@ -604,27 +604,27 @@
     "wikipedia": {
      "es": {
       "title": "Solanum_tuberosum",
-      "last30": 3839,
-      "prev30": 6061,
+      "last30": 3778,
+      "prev30": 6049,
       "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Solanum_tuberosum&range=latest-60"
      },
      "en": {
       "title": "Potato",
-      "last30": 42422,
-      "prev30": 53566,
+      "last30": 41935,
+      "prev30": 53584,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Potato&range=latest-60"
      }
     },
-    "wiki_total_last30": 46261,
-    "wiki_growth_vs_prev30": 0.78,
+    "wiki_total_last30": 45713,
+    "wiki_growth_vs_prev30": 0.77,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 48.2,
+   "score": 48.1,
    "score_parts": {
-    "interest_wiki": 20.0,
+    "interest_wiki": 19.9,
     "interest_reddit": 0.0,
     "rivalry": 13.2,
     "twist": 10.0,
@@ -632,6 +632,58 @@
     "season": 0.0,
     "yt_proof": 0.0,
     "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Fireworks",
+   "countries": [
+    "CHINA",
+    "ITALY"
+   ],
+   "hook": "China invented fireworks, but Italians get credit for adding the colors in the 1830s",
+   "twist": "The colors came much later, in the 1800s",
+   "category": "invention",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Fireworks",
+      "last30": 20291,
+      "prev30": 16633,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Fireworks&range=latest-60"
+     },
+     "zh": {
+      "title": "烟火",
+      "last30": 992,
+      "prev30": 678,
+      "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E7%83%9F%E7%81%AB&range=latest-60"
+     },
+     "it": {
+      "title": "Fuochi_d'artificio",
+      "last30": 2311,
+      "prev30": 1091,
+      "link": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&pages=Fuochi_d%27artificio&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 23594,
+    "wiki_growth_vs_prev30": 1.28,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 47.6,
+   "score_parts": {
+    "interest_wiki": 16.5,
+    "interest_reddit": 0.0,
+    "rivalry": 12.0,
+    "twist": 10.0,
+    "rising": 7.1,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 2.0,
     "penalty": -0.0
    },
    "flags": [],
@@ -650,21 +702,21 @@
     "wikipedia": {
      "en": {
       "title": "Schnitzel",
-      "last30": 16330,
-      "prev30": 18437,
+      "last30": 16217,
+      "prev30": 18393,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Schnitzel&range=latest-60"
      }
     },
-    "wiki_total_last30": 16330,
-    "wiki_growth_vs_prev30": 0.89,
+    "wiki_total_last30": 16217,
+    "wiki_growth_vs_prev30": 0.88,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 47.0,
+   "score": 46.9,
    "score_parts": {
-    "interest_wiki": 14.6,
+    "interest_wiki": 14.5,
     "interest_reddit": 0.0,
     "rivalry": 17.4,
     "twist": 10.0,
@@ -690,27 +742,33 @@
     "wikipedia": {
      "en": {
       "title": "Pho",
-      "last30": 30217,
-      "prev30": 29790,
+      "last30": 30117,
+      "prev30": 29955,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pho&range=latest-60"
+     },
+     "vi": {
+      "title": "Phở",
+      "last30": 3829,
+      "prev30": 2563,
+      "link": "https://pageviews.wmcloud.org/?project=vi.wikipedia.org&pages=Ph%E1%BB%9F&range=latest-60"
      },
      "fr": {
       "title": "Phở",
-      "last30": 2948,
-      "prev30": 5551,
+      "last30": 2850,
+      "prev30": 5513,
       "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Ph%E1%BB%9F&range=latest-60"
      }
     },
-    "wiki_total_last30": 33165,
-    "wiki_growth_vs_prev30": 0.94,
+    "wiki_total_last30": 36796,
+    "wiki_growth_vs_prev30": 0.97,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 46.1,
+   "score": 46.7,
    "score_parts": {
-    "interest_wiki": 18.2,
+    "interest_wiki": 18.8,
     "interest_reddit": 0.0,
     "rivalry": 12.9,
     "twist": 10.0,
@@ -736,37 +794,37 @@
     "wikipedia": {
      "en": {
       "title": "Bicycle",
-      "last30": 21370,
-      "prev30": 17959,
+      "last30": 21496,
+      "prev30": 17964,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Bicycle&range=latest-60"
      },
      "de": {
       "title": "Fahrrad",
-      "last30": 3920,
+      "last30": 3925,
       "prev30": 3316,
       "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Fahrrad&range=latest-60"
      },
      "fr": {
       "title": "Vélo",
-      "last30": 2205,
+      "last30": 2244,
       "prev30": 2645,
       "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=V%C3%A9lo&range=latest-60"
      }
     },
-    "wiki_total_last30": 27495,
-    "wiki_growth_vs_prev30": 1.15,
+    "wiki_total_last30": 27665,
+    "wiki_growth_vs_prev30": 1.16,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 45.7,
+   "score": 45.9,
    "score_parts": {
     "interest_wiki": 17.3,
     "interest_reddit": 0.0,
     "rivalry": 12.7,
     "twist": 10.0,
-    "rising": 3.7,
+    "rising": 3.9,
     "season": 0.0,
     "yt_proof": 0.0,
     "format_fit": 2.0,
@@ -788,21 +846,21 @@
     "wikipedia": {
      "en": {
       "title": "Jollof_rice",
-      "last30": 12990,
-      "prev30": 13760,
+      "last30": 12904,
+      "prev30": 13643,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Jollof_rice&range=latest-60"
      }
     },
-    "wiki_total_last30": 12990,
-    "wiki_growth_vs_prev30": 0.94,
+    "wiki_total_last30": 12904,
+    "wiki_growth_vs_prev30": 0.95,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 45.6,
+   "score": 45.5,
    "score_parts": {
-    "interest_wiki": 13.4,
+    "interest_wiki": 13.3,
     "interest_reddit": 0.0,
     "rivalry": 17.2,
     "twist": 10.0,
@@ -828,25 +886,25 @@
     "wikipedia": {
      "en": {
       "title": "Beer",
-      "last30": 20223,
-      "prev30": 22317,
+      "last30": 20176,
+      "prev30": 22271,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Beer&range=latest-60"
      },
      "de": {
       "title": "Bier",
-      "last30": 4653,
-      "prev30": 5121,
+      "last30": 4633,
+      "prev30": 5118,
       "link": "https://pageviews.wmcloud.org/?project=de.wikipedia.org&pages=Bier&range=latest-60"
      },
      "fr": {
       "title": "Bière",
-      "last30": 2677,
-      "prev30": 3003,
+      "last30": 2664,
+      "prev30": 3024,
       "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Bi%C3%A8re&range=latest-60"
      }
     },
-    "wiki_total_last30": 27553,
-    "wiki_growth_vs_prev30": 0.91,
+    "wiki_total_last30": 27473,
+    "wiki_growth_vs_prev30": 0.9,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
@@ -880,24 +938,24 @@
     "wikipedia": {
      "en": {
       "title": "Olympic_Games",
-      "last30": 49707,
-      "prev30": 54206,
+      "last30": 49673,
+      "prev30": 54059,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Olympic_Games&range=latest-60"
      },
      "el": {
       "title": "Ολυμπιακοί_Αγώνες",
-      "last30": 939,
-      "prev30": 1222,
+      "last30": 942,
+      "prev30": 1201,
       "link": "https://pageviews.wmcloud.org/?project=el.wikipedia.org&pages=%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CE%BF%CE%AF_%CE%91%CE%B3%CF%8E%CE%BD%CE%B5%CF%82&range=latest-60"
      },
      "fr": {
       "title": "Jeux_olympiques",
-      "last30": 7468,
-      "prev30": 8438,
+      "last30": 7435,
+      "prev30": 8329,
       "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Jeux_olympiques&range=latest-60"
      }
     },
-    "wiki_total_last30": 58114,
+    "wiki_total_last30": 58050,
     "wiki_growth_vs_prev30": 0.91,
     "reddit": [],
     "youtube_outliers": [],
@@ -920,58 +978,6 @@
    "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
   },
   {
-   "topic": "Yogurt",
-   "countries": [
-    "TURKEY",
-    "BULGARIA"
-   ],
-   "hook": "The bacteria in yogurt is literally named after Bulgaria - Lactobacillus bulgaricus",
-   "twist": "Central Asian nomads were fermenting milk long before either",
-   "category": "food",
-   "evidence": {
-    "wikipedia": {
-     "en": {
-      "title": "Yogurt",
-      "last30": 15208,
-      "prev30": 19635,
-      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Yogurt&range=latest-60"
-     },
-     "tr": {
-      "title": "Yoğurt",
-      "last30": 895,
-      "prev30": 990,
-      "link": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org&pages=Yo%C4%9Furt&range=latest-60"
-     },
-     "bg": {
-      "title": "Йогурт",
-      "last30": 92,
-      "prev30": 139,
-      "link": "https://pageviews.wmcloud.org/?project=bg.wikipedia.org&pages=%D0%99%D0%BE%D0%B3%D1%83%D1%80%D1%82&range=latest-60"
-     }
-    },
-    "wiki_total_last30": 16195,
-    "wiki_growth_vs_prev30": 0.78,
-    "reddit": [],
-    "youtube_outliers": [],
-    "youtube_mentions": 0,
-    "upcoming_event": null
-   },
-   "score": 44.5,
-   "score_parts": {
-    "interest_wiki": 14.5,
-    "interest_reddit": 0.0,
-    "rivalry": 15.0,
-    "twist": 10.0,
-    "rising": 0.0,
-    "season": 0.0,
-    "yt_proof": 0.0,
-    "format_fit": 5.0,
-    "penalty": -0.0
-   },
-   "flags": [],
-   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
-  },
-  {
    "topic": "Gin",
    "countries": [
     "NETHERLANDS",
@@ -985,30 +991,82 @@
      "nl": {
       "title": "Gin",
       "last30": 572,
-      "prev30": 586,
+      "prev30": 595,
       "link": "https://pageviews.wmcloud.org/?project=nl.wikipedia.org&pages=Gin&range=latest-60"
      },
      "en": {
       "title": "Gin",
-      "last30": 25318,
-      "prev30": 24714,
+      "last30": 25813,
+      "prev30": 24631,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Gin&range=latest-60"
      }
     },
-    "wiki_total_last30": 25890,
-    "wiki_growth_vs_prev30": 1.02,
+    "wiki_total_last30": 26385,
+    "wiki_growth_vs_prev30": 1.05,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 44.1,
+   "score": 44.7,
    "score_parts": {
-    "interest_wiki": 17.0,
+    "interest_wiki": 17.1,
     "interest_reddit": 0.0,
     "rivalry": 11.5,
     "twist": 10.0,
-    "rising": 0.6,
+    "rising": 1.1,
+    "season": 0.0,
+    "yt_proof": 0.0,
+    "format_fit": 5.0,
+    "penalty": -0.0
+   },
+   "flags": [],
+   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
+  },
+  {
+   "topic": "Yogurt",
+   "countries": [
+    "TURKEY",
+    "BULGARIA"
+   ],
+   "hook": "The bacteria in yogurt is literally named after Bulgaria - Lactobacillus bulgaricus",
+   "twist": "Central Asian nomads were fermenting milk long before either",
+   "category": "food",
+   "evidence": {
+    "wikipedia": {
+     "en": {
+      "title": "Yogurt",
+      "last30": 15033,
+      "prev30": 19020,
+      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Yogurt&range=latest-60"
+     },
+     "tr": {
+      "title": "Yoğurt",
+      "last30": 871,
+      "prev30": 993,
+      "link": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org&pages=Yo%C4%9Furt&range=latest-60"
+     },
+     "bg": {
+      "title": "Йогурт",
+      "last30": 85,
+      "prev30": 150,
+      "link": "https://pageviews.wmcloud.org/?project=bg.wikipedia.org&pages=%D0%99%D0%BE%D0%B3%D1%83%D1%80%D1%82&range=latest-60"
+     }
+    },
+    "wiki_total_last30": 15989,
+    "wiki_growth_vs_prev30": 0.79,
+    "reddit": [],
+    "youtube_outliers": [],
+    "youtube_mentions": 0,
+    "upcoming_event": null
+   },
+   "score": 44.4,
+   "score_parts": {
+    "interest_wiki": 14.4,
+    "interest_reddit": 0.0,
+    "rivalry": 15.0,
+    "twist": 10.0,
+    "rising": 0.0,
     "season": 0.0,
     "yt_proof": 0.0,
     "format_fit": 5.0,
@@ -1030,33 +1088,33 @@
     "wikipedia": {
      "en": {
       "title": "Chili_pepper",
-      "last30": 21292,
-      "prev30": 23843,
+      "last30": 21155,
+      "prev30": 23713,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Chili_pepper&range=latest-60"
      },
      "es": {
       "title": "Ají",
-      "last30": 1901,
-      "prev30": 2747,
+      "last30": 1836,
+      "prev30": 2765,
       "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Aj%C3%AD&range=latest-60"
      },
      "th": {
       "title": "พริก",
-      "last30": 396,
-      "prev30": 473,
+      "last30": 391,
+      "prev30": 458,
       "link": "https://pageviews.wmcloud.org/?project=th.wikipedia.org&pages=%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%81&range=latest-60"
      }
     },
-    "wiki_total_last30": 23589,
+    "wiki_total_last30": 23382,
     "wiki_growth_vs_prev30": 0.87,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 42.7,
+   "score": 42.6,
    "score_parts": {
-    "interest_wiki": 16.5,
+    "interest_wiki": 16.4,
     "interest_reddit": 0.0,
     "rivalry": 11.2,
     "twist": 10.0,
@@ -1082,24 +1140,24 @@
     "wikipedia": {
      "en": {
       "title": "Ramen",
-      "last30": 29690,
-      "prev30": 33020,
+      "last30": 29514,
+      "prev30": 32906,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ramen&range=latest-60"
      },
      "ja": {
       "title": "ラーメン",
-      "last30": 10917,
-      "prev30": 12627,
+      "last30": 11047,
+      "prev30": 12565,
       "link": "https://pageviews.wmcloud.org/?project=ja.wikipedia.org&pages=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&range=latest-60"
      },
      "zh": {
       "title": "日本拉面",
-      "last30": 2142,
-      "prev30": 2346,
+      "last30": 2153,
+      "prev30": 2328,
       "link": "https://pageviews.wmcloud.org/?project=zh.wikipedia.org&pages=%E6%97%A5%E6%9C%AC%E6%8B%89%E9%9D%A2&range=latest-60"
      }
     },
-    "wiki_total_last30": 42749,
+    "wiki_total_last30": 42714,
     "wiki_growth_vs_prev30": 0.89,
     "reddit": [],
     "youtube_outliers": [],
@@ -1136,24 +1194,24 @@
     "wikipedia": {
      "en": {
       "title": "Vanilla",
-      "last30": 19562,
-      "prev30": 20733,
+      "last30": 19508,
+      "prev30": 20648,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Vanilla&range=latest-60"
      },
      "es": {
       "title": "Vainilla",
-      "last30": 189,
-      "prev30": 239,
+      "last30": 190,
+      "prev30": 243,
       "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Vainilla&range=latest-60"
      },
      "fr": {
       "title": "Vanille",
-      "last30": 2819,
-      "prev30": 3138,
+      "last30": 2840,
+      "prev30": 3126,
       "link": "https://pageviews.wmcloud.org/?project=fr.wikipedia.org&pages=Vanille&range=latest-60"
      }
     },
-    "wiki_total_last30": 22570,
+    "wiki_total_last30": 22538,
     "wiki_growth_vs_prev30": 0.94,
     "reddit": [],
     "youtube_outliers": [],
@@ -1188,75 +1246,29 @@
     "wikipedia": {
      "en": {
       "title": "Ice_hockey",
-      "last30": 33192,
-      "prev30": 34024,
+      "last30": 33216,
+      "prev30": 34078,
       "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ice_hockey&range=latest-60"
      },
      "nl": {
       "title": "IJshockey",
-      "last30": 475,
-      "prev30": 446,
+      "last30": 468,
+      "prev30": 441,
       "link": "https://pageviews.wmcloud.org/?project=nl.wikipedia.org&pages=IJshockey&range=latest-60"
      }
     },
-    "wiki_total_last30": 33667,
+    "wiki_total_last30": 33684,
     "wiki_growth_vs_prev30": 0.98,
     "reddit": [],
     "youtube_outliers": [],
     "youtube_mentions": 0,
     "upcoming_event": null
    },
-   "score": 41.7,
+   "score": 41.6,
    "score_parts": {
     "interest_wiki": 18.3,
     "interest_reddit": 0.0,
-    "rivalry": 11.4,
-    "twist": 10.0,
-    "rising": 0.0,
-    "season": 0.0,
-    "yt_proof": 0.0,
-    "format_fit": 2.0,
-    "penalty": -0.0
-   },
-   "flags": [],
-   "fact_check": "REQUIRED - hook/twist are leads; verify with 2 sources before scripting"
-  },
-  {
-   "topic": "Tango",
-   "countries": [
-    "ARGENTINA",
-    "URUGUAY"
-   ],
-   "hook": "Argentina and Uruguay had to put tango on UNESCO's list together in 2009",
-   "twist": "African rhythms like candombe helped shape it",
-   "category": "tradition",
-   "evidence": {
-    "wikipedia": {
-     "en": {
-      "title": "Tango",
-      "last30": 11663,
-      "prev30": 13667,
-      "link": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tango&range=latest-60"
-     },
-     "es": {
-      "title": "Tango_(baile)",
-      "last30": 561,
-      "prev30": 675,
-      "link": "https://pageviews.wmcloud.org/?project=es.wikipedia.org&pages=Tango_%28baile%29&range=latest-60"
-     }
-    },
-    "wiki_total_last30": 12224,
-    "wiki_growth_vs_prev30": 0.85,
-    "reddit": [],
-    "youtube_outliers": [],
-    "youtube_mentions": 0,
-    "upcoming_event": null
-   },
-   "score": 41.5,
-   "score_parts": {
-    "interest_wiki": 13.0,
-    "interest_reddit": 0.0,
-    "rivalry": 16.5,
+    "rivalry": 11.3,
     "twist": 10.0,
     "rising": 0.0,
     "season": 0.0,
@@ -1272,83 +1284,65 @@
   {
    "channel": "MrSpherical",
    "title": "British Empire Collapse SPEEDRUN",
-   "views": 4721041,
-   "channel_median": 178461,
-   "ratio": 26.45,
+   "views": 4745459,
+   "channel_median": 299680,
+   "ratio": 15.84,
    "published": "2026-12-06",
    "link": "https://www.youtube.com/shorts/hmyIxvcA-aY"
   },
   {
+   "channel": "Canvas CountryBalls",
+   "title": "History of Antarctica 🇦🇶 #countryballs #history  #antarctica  #usa",
+   "views": 78473,
+   "channel_median": 5962,
+   "ratio": 13.16,
+   "published": "2026-11-28",
+   "link": "https://www.youtube.com/shorts/VvCbHuY4NKM"
+  },
+  {
    "channel": "MrSpherical",
    "title": "Everyone Invades Poland SPEEDRUN",
-   "views": 3577981,
-   "channel_median": 178461,
-   "ratio": 20.05,
+   "views": 3597926,
+   "channel_median": 299680,
+   "ratio": 12.01,
    "published": "2026-12-13",
    "link": "https://www.youtube.com/shorts/5nY4hChqWzM"
   },
   {
    "channel": "MrSpherical",
    "title": "Soviet Union Collapse SPEEDRUN",
-   "views": 2382502,
-   "channel_median": 178461,
-   "ratio": 13.35,
+   "views": 2478743,
+   "channel_median": 299680,
+   "ratio": 8.27,
    "published": "2026-12-24",
    "link": "https://www.youtube.com/shorts/i4Zf5e1bH7Y"
   },
   {
-   "channel": "Canvas CountryBalls",
-   "title": "History of Antarctica 🇦🇶 #countryballs #history  #antarctica  #usa",
-   "views": 78423,
-   "channel_median": 6061,
-   "ratio": 12.94,
-   "published": "2026-11-28",
-   "link": "https://www.youtube.com/shorts/VvCbHuY4NKM"
-  },
-  {
    "channel": "History Hit",
    "title": "Historian Debunks WW2's BIGGEST Myths",
-   "views": 1313179,
-   "channel_median": 225170,
-   "ratio": 5.83,
+   "views": 1373828,
+   "channel_median": 227040,
+   "ratio": 6.05,
    "published": "2026-12-27",
    "link": "https://www.youtube.com/watch?v=lpHmWFOeX3o"
   },
   {
-   "channel": "MrSpherical",
-   "title": "Grand Theft Ball VI",
-   "views": 835542,
-   "channel_median": 178461,
-   "ratio": 4.68,
-   "published": "2026-11-18",
-   "link": "https://www.youtube.com/shorts/FS8KA5lG4_0"
-  },
-  {
-   "channel": "MrSpherical",
-   "title": "Vive la Révolution",
-   "views": 688264,
-   "channel_median": 178461,
-   "ratio": 3.86,
-   "published": "2026-11-15",
-   "link": "https://www.youtube.com/shorts/o59gkHB51ow"
-  },
-  {
    "channel": "Tasting History",
    "title": "Salt Pork - The Ration of Soldiers, Sailors, & Pioneers",
-   "views": 3279036,
-   "channel_median": 936026,
-   "ratio": 3.5,
+   "views": 3331978,
+   "channel_median": 552410,
+   "ratio": 6.03,
    "published": "2026-12-08",
    "link": "https://www.youtube.com/watch?v=AgKn_LrZ2Yc"
   },
   {
-   "channel": "MrSpherical",
-   "title": "Russia and Ukraine make oil go boom",
-   "views": 586866,
-   "channel_median": 178461,
-   "ratio": 3.29,
-   "published": "2026-11-21",
-   "link": "https://www.youtube.com/shorts/Q5wci55hRy4"
+   "channel": "Tasting History",
+   "title": "Making Real Turkish Delight from the Ottoman Empire",
+   "views": 2001749,
+   "channel_median": 552410,
+   "ratio": 3.62,
+   "published": "2026-12-23",
+   "link": "https://www.youtube.com/shorts/DRdVrIgcT0A"
   }
  ],
  "new_leads_from_reddit": [],
